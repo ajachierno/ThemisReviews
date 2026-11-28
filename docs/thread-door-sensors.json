@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Door and window sensors",
- "data_captured": "2026-11-25",
- "updated": "2026-11-25",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,17 @@
   },
   {
    "label": "Best Budget",
+   "asin": "B0BTL8B72D",
+   "name": "Aqara Door and Window Sensor P2",
+   "price": 23.99,
+   "why": "Highest score (71) among the cheapest third of picks (up to $23.99 each): 3.7 stars from 1,155 reviews, $23.99."
+  },
+  {
+   "label": "Best 2-in-1",
    "asin": "B0G6ZH853W",
    "name": "Aqara Multi-State Sensor P100",
    "price": 25.49,
-   "why": "Highest score (77) among the cheapest third of picks (up to $25.49 each): 3.1 stars from 137 reviews, $25.49."
+   "why": "Highest score of the picks that fit this award (77): 3.1 stars from 140 reviews, $25.49."
   }
  ],
  "systems_note": "Every sensor here runs on Thread and joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -59,10 +66,10 @@
    "price": 25.49,
    "currency": "USD",
    "rating": 3.1,
-   "reviews_count": 137,
+   "reviews_count": 140,
    "score": 77,
    "awards": [
-    "Best Budget"
+    "Best 2-in-1"
    ],
    "works_with": [
     "Home Assistant",
@@ -175,7 +182,9 @@
    "rating": 3.7,
    "reviews_count": 1155,
    "score": 71,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -225,7 +234,7 @@
    "name": "arre Contact Sensor, Matter over Thread, Works with Apple Home, Google Home and SmartThings",
    "brand": "arre",
    "model": "Contact Sensor (Matter over Thread)",
-   "price": 29.99,
+   "price": 23.99,
    "currency": "USD",
    "rating": 2.9,
    "reviews_count": 21,
@@ -256,7 +265,7 @@
    "cons": [
     "2.9 stars",
     "Only 21 reviews",
-    "$29.99"
+    "$23.99"
    ],
    "specs": {
     "type": "Contact sensor",
@@ -295,6 +304,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "New Best Budget: Aqara Door and Window Sensor P2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

@@ -68,8 +68,18 @@
       "rule": {
         "type": "budget"
       },
+      "asin": "B0BTL8B72D",
+      "why": "Highest score (71) among the cheapest third of picks (up to $23.99 each): 3.7 stars from 1,155 reviews, $23.99."
+    },
+    {
+      "label": "Best 2-in-1",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "dual"
+      },
       "asin": "B0G6ZH853W",
-      "why": "Highest score (77) among the cheapest third of picks (up to $25.49 each): 3.1 stars from 137 reviews, $25.49."
+      "why": "Highest score of the picks that fit this award (77): 3.1 stars from 140 reviews, $25.49."
     }
   ],
   "products": [
@@ -202,7 +212,7 @@
       "image": "https://m.media-amazon.com/images/I/61thJJpG-wL._AC_SL1500_.jpg",
       "price": 25.49,
       "rating": 3.1,
-      "reviews_count": 137,
+      "reviews_count": 140,
       "bought": null
     },
     {
@@ -240,11 +250,11 @@
       "cons": [
         "2.9 stars",
         "Only 21 reviews",
-        "$29.99"
+        "$23.99"
       ],
       "name": "arre Contact Sensor, Matter over Thread, Works with Apple Home, Google Home and SmartThings",
       "image": "https://m.media-amazon.com/images/I/61znKwDtfdL._AC_SL1500_.jpg",
-      "price": 29.99,
+      "price": 23.99,
       "rating": 2.9,
       "reviews_count": 21,
       "bought": null

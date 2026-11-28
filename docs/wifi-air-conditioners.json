@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air conditioners",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0G34M7C1M",
-   "name": "Midea U Smart Inverter 6,000 BTU",
-   "price": 284.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $284.99 each): 4.5 stars from 311 reviews, $284.99."
+   "asin": "B0CRJXS26V",
+   "name": "TCL 10,000 BTU Smart Window AC",
+   "price": 261.85,
+   "why": "Highest score (71) among the cheapest third of picks (up to $261.85 each): 4.4 stars from 110 reviews, $261.85."
   }
  ],
  "systems_note": "These ACs connect to their makers' apps; Alexa and Google support is listed per model.",
@@ -113,9 +113,7 @@
    "rating": 4.5,
    "reviews_count": 311,
    "score": 89,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -310,12 +308,14 @@
    "name": "TCL 10,000 BTU Smart Window Air Conditioner, Fan, & Dehumidifier, Wi-Fi",
    "brand": "TCL",
    "model": "10,000 BTU Smart Window AC",
-   "price": 300.97,
+   "price": 261.85,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 110,
    "score": 71,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -469,6 +469,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "New Best Budget: TCL 10,000 BTU Smart Window AC.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [
