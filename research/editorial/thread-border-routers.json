@@ -41,10 +41,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Standalone Hub", "kind": "special", "rule": {"type": "feature", "key": "standalone"}},
-    {"label": "Best for Home Assistant", "kind": "premium", "rule": {"type": "system", "key": "home-assistant"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Standalone Hub",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "standalone"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "premium",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    }
   ],
   "products": [
     {
@@ -70,7 +96,7 @@
       "pros": [
         "Thread and Zigbee hub built in, per the listing",
         "Gigabit Wi-Fi 6",
-        "4.4 stars from 10,649 reviews",
+        "4.4 stars from 10,651 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -146,7 +172,7 @@
         "Supports 127 Thread devices, per the listing",
         "Ethernet with PoE or dual-band Wi-Fi",
         "IR blaster",
-        "1,742 reviews"
+        "1,747 reviews"
       ],
       "cons": [
         "$118.99",
@@ -215,12 +241,12 @@
         "Thread border router, Matter controller, and Matter bridge, per the listing",
         "PoE or dual-band Wi-Fi",
         "IR blaster with feedback",
-        "400+ bought in the past month"
+        "700+ bought in the past month"
       ],
       "cons": [
         "Up to 40 Thread devices, fewer than the M3's 127",
         "Zigbee for Aqara devices only",
-        "4.0 stars from 423 reviews"
+        "4.0 stars from 428 reviews"
       ]
     },
     {
@@ -245,7 +271,7 @@
       "verdict": "A cheap way to add Thread to Home Assistant: flash it as a Thread radio and run the border router add-on.",
       "pros": [
         "Switch between Zigbee and Thread firmware",
-        "4.6 stars, 1K+ bought in the past month",
+        "4.6 stars, 2K+ bought in the past month",
         "USB extension cable included"
       ],
       "cons": [

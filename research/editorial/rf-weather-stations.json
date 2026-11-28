@@ -47,9 +47,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Smart Home Station", "kind": "special", "rule": {"type": "feature", "key": "wifi"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Smart Home Station",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "wifi"
+      }
+    }
   ],
   "products": [
     {
@@ -75,7 +94,7 @@
       "pros": [
         "Wind speed, direction, and rainfall",
         "Color display with dimmer",
-        "7,149 reviews, sold by Amazon"
+        "7,150 reviews, sold by Amazon"
       ],
       "cons": [
         "No Wi-Fi",
@@ -105,7 +124,7 @@
       "verdict": "A cheap color station with a 12-hour forecast and moon phase.",
       "pros": [
         "$39.99",
-        "6,577 reviews, sold by Amazon",
+        "6,580 reviews, sold by Amazon",
         "433 MHz stated"
       ],
       "cons": [
@@ -135,7 +154,7 @@
       },
       "verdict": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
       "pros": [
-        "29,572 reviews, 5K+ bought in the past month",
+        "29,587 reviews, 6K+ bought in the past month",
         "Supports 3 sensors",
         "Always-on display with included adapter"
       ],
@@ -266,10 +285,10 @@
       "pros": [
         "Rain gauge with bubble level",
         "Dual-band Wi-Fi",
-        "4.7 stars"
+        "4.6 stars"
       ],
       "cons": [
-        "Only 51 reviews",
+        "Only 56 reviews",
         "Only 20 left at capture time",
         "Wind sensing isn't mentioned"
       ]

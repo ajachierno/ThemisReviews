@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-11-27",
- "updated": "2026-11-27",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
    "label": "Best Dry Contact",
    "asin": "B0DZHZDJXT",
    "name": "Shelly 1 Mini Gen4",
-   "price": 34.39,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 948 reviews, $34.39."
+   "price": 28.99,
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 952 reviews, $28.99."
   }
  ],
  "systems_note": "Matter relays work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey.",
@@ -177,10 +177,10 @@
    "name": "Shelly 1 Mini Gen4 Smart Relay Switch, Wi-Fi, Matter & Zigbee, 1-Channel 8A",
    "brand": "Shelly",
    "model": "1 Mini Gen4",
-   "price": 34.39,
+   "price": 28.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 948,
+   "reviews_count": 952,
    "score": 84,
    "awards": [
     "Best Dry Contact"
@@ -210,7 +210,7 @@
    "cons": [
     "8 A",
     "No power metering",
-    "$34.39"
+    "$28.99"
    ],
    "specs": {
     "channels": "1",
@@ -237,7 +237,7 @@
    "price": 10.32,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 549,
+   "reviews_count": 551,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -266,7 +266,7 @@
    "cons": [
     "Load rating isn't in the bullets",
     "Neutral required",
-    "Only 549 reviews"
+    "Only 551 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -521,6 +521,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

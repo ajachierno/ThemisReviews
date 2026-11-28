@@ -13,7 +13,7 @@
  },
  "product_type": "Air purifiers",
  "data_captured": "2026-11-28",
- "updated": "2026-11-26",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,14 +37,14 @@
    "asin": "B0DG5QLWP6",
    "name": "SwitchBot Air Purifier",
    "price": 76.49,
-   "why": "Highest score on the page (96): 4.5 stars from 740 reviews, $76.49."
+   "why": "Highest score on the page (96): 4.5 stars from 742 reviews, $76.49."
   },
   {
    "label": "Best Budget",
    "asin": "B0CYHBHRHW",
    "name": "GoveeLife Smart Air Purifier (1046 sq. ft.)",
    "price": 59.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $59.99 each): 4.7 stars from 1,223 reviews, $59.99."
+   "why": "Highest score (89) among the cheapest third of picks (up to $59.99 each): 4.7 stars from 1,225 reviews, $59.99."
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
@@ -58,7 +58,7 @@
    "price": 76.49,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 740,
+   "reviews_count": 742,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -78,7 +78,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A Matter purifier that works natively with Apple Home, Alexa, and Google.",
    "pros": [
     "Matter",
@@ -87,7 +87,7 @@
    ],
    "cons": [
     "4.5 stars",
-    "Only 740 reviews",
+    "Only 742 reviews",
     "2.4 GHz Wi-Fi"
    ],
    "specs": {
@@ -113,7 +113,7 @@
    "price": 108.29,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 11721,
+   "reviews_count": 11733,
    "score": 89,
    "awards": [],
    "works_with": [
@@ -127,10 +127,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "9K+ bought in past month",
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "An all-round smart purifier with schedules and a pet mode.",
    "pros": [
-    "4.7 stars from 11,721 reviews",
+    "4.7 stars from 11,733 reviews",
     "Sleep mode down to 25 dB",
     "Pet, auto, and sleep modes"
    ],
@@ -162,7 +162,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1223,
+   "reviews_count": 1225,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -176,7 +176,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A large-room Govee with real-time air-quality readings in the app.",
    "pros": [
     "4.7 stars",
@@ -185,7 +185,7 @@
    ],
    "cons": [
     "Alexa only",
-    "Only 1,223 reviews",
+    "Only 1,225 reviews",
     "No Apple Home"
    ],
    "specs": {
@@ -224,12 +224,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Govee's bigger purifier adds Google and a 24 dB sleep mode.",
    "pros": [
     "Alexa and Google",
     "24 dB sleep mode",
-    "700+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "$79.99",
@@ -259,7 +259,7 @@
    "price": 125.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 179,
+   "reviews_count": 184,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -274,7 +274,7 @@
    "pros": [
     "Odor filtering",
     "Auto mode",
-    "600+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "Voice assistants aren't named in the bullets",
@@ -297,62 +297,15 @@
   },
   {
    "rank": 6,
-   "asin": "B0C3QQMMRJ",
-   "name": "GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control",
-   "brand": "GoveeLife",
-   "model": "Smart Mini Air Purifier",
-   "price": 28.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 4000,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa"
-   ],
-   "works_with_note": "Govee Home",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A $35 bedroom purifier with app control, Alexa, and filter reminders.",
-   "pros": [
-    "$28.99",
-    "4.7 stars from 4,000 reviews",
-    "Energy Star"
-   ],
-   "cons": [
-    "Small rooms only",
-    "Alexa only",
-    "No air-quality sensor"
-   ],
-   "specs": {
-    "coverage": "376 sq. ft. once per hour",
-    "filter": "360° intake",
-    "app": "Govee Home"
-   },
-   "features": {
-    "voice": true,
-    "auto": false,
-    "matter": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71UwRqtlo7L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0C3QQMMRJ"
-  },
-  {
-   "rank": 7,
    "asin": "B08FJ678YK",
-   "name": "Levoit Air Purifier for Home Pets Bedroom Dorm Room, Smart & Voice Control",
+   "name": "Levoit Air Purifier for Home Pets Bedroom Dorm Room, Smart & Voice Control AHAM VERIFIDE, 3-in-1 Filter With HEPA Sleep Mode, for Pollen, Pollutants, Smoke, Dander, Dust, Pet Hair, Core 200S-P, White",
    "brand": "Levoit",
    "model": "Core 200S-P",
    "price": 66.46,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 125372,
-   "score": 79,
+   "rating": 4.7,
+   "reviews_count": 35912,
+   "score": 80,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -368,7 +321,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "A small, quiet bedroom purifier with app and voice control.",
    "pros": [
-    "125,372 reviews, 4.6 stars",
+    "35,912 reviews, 4.7 stars",
     "27 dB",
     "$66.46"
    ],
@@ -392,6 +345,53 @@
    "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B08FJ678YK"
   },
   {
+   "rank": 7,
+   "asin": "B0C3QQMMRJ",
+   "name": "GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control",
+   "brand": "GoveeLife",
+   "model": "Smart Mini Air Purifier",
+   "price": 28.99,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 4006,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa"
+   ],
+   "works_with_note": "Govee Home",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "4K+ bought in past month",
+   "verdict": "A $35 bedroom purifier with app control, Alexa, and filter reminders.",
+   "pros": [
+    "$28.99",
+    "4.7 stars from 4,006 reviews",
+    "Energy Star"
+   ],
+   "cons": [
+    "Small rooms only",
+    "Alexa only",
+    "No air-quality sensor"
+   ],
+   "specs": {
+    "coverage": "376 sq. ft. once per hour",
+    "filter": "360° intake",
+    "app": "Govee Home"
+   },
+   "features": {
+    "voice": true,
+    "auto": false,
+    "matter": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71UwRqtlo7L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0C3QQMMRJ"
+  },
+  {
    "rank": 8,
    "asin": "B0BN2LZ9JH",
    "name": "BLUEAIR Air Purifiers for Home up to 2,107 Ft², Blue 311i Max",
@@ -400,7 +400,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2641,
+   "reviews_count": 2644,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -410,11 +410,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "Fast, quiet cleaning for medium rooms, with auto mode.",
    "pros": [
     "Auto mode from built-in sensors",
-    "4.5 stars from 2,641 reviews",
+    "4.5 stars from 2,644 reviews",
     "Captures 99.97% down to 0.1 microns"
    ],
    "cons": [
@@ -498,6 +498,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

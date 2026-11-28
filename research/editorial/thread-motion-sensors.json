@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Presence Sensor", "kind": "premium", "rule": {"type": "feature", "key": "presence"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Presence Sensor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "presence"
+      }
+    }
   ],
   "products": [
     {
@@ -74,7 +93,7 @@
       "pros": [
         "mmWave presence plus PIR",
         "Battery powered",
-        "1K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "3.6 stars",
@@ -121,7 +140,8 @@
       ]
     },
     {
-      "asin": "B0GS5F4V6R", "name": "THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor",
+      "asin": "B0GS5F4V6R",
+      "name": "THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor",
       "brand": "THIRDREALITY",
       "model": "Smart Night Light-T",
       "systems": [
@@ -191,7 +211,7 @@
         "Matter over Thread"
       ],
       "cons": [
-        "Only 23 reviews",
+        "Only 24 reviews",
         "Motion only",
         "Lesser-known brand"
       ]

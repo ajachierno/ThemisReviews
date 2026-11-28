@@ -41,10 +41,35 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Most Capable", "kind": "premium", "rule": {"type": "most_features"}},
-    {"label": "Best for Baseboard Heat", "kind": "special", "rule": {"type": "feature", "key": "line_voltage"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Most Capable",
+      "kind": "premium",
+      "rule": {
+        "type": "most_features"
+      }
+    },
+    {
+      "label": "Best for Baseboard Heat",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "line_voltage"
+      }
+    }
   ],
   "products": [
     {
@@ -73,7 +98,7 @@
       },
       "verdict": "The best-selling smart thermostat on Amazon, and it reaches every platform through Matter.",
       "pros": [
-        "29,860 reviews",
+        "29,868 reviews",
         "Matter support",
         "Energy Star",
         "Sold by Amazon"
@@ -112,7 +137,7 @@
       "pros": [
         "Temperature sensor included",
         "Matter support, works with Siri and Alexa",
-        "4.4 stars, 2K+ bought in the past month"
+        "4.4 stars, 3K+ bought in the past month"
       ],
       "cons": [
         "$219.99",
@@ -146,7 +171,7 @@
       },
       "verdict": "A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.",
       "pros": [
-        "$64.99",
+        "$66.99",
         "Matter plus Apple Home, Alexa, and Google",
         "4.1 stars"
       ],
@@ -187,7 +212,7 @@
         "300+ bought in the past month"
       ],
       "cons": [
-        "4.0 stars from 78 reviews",
+        "4.0 stars from 79 reviews",
         "$149.99",
         "Sold by a third-party seller"
       ]
@@ -256,10 +281,10 @@
       "pros": [
         "Made for electric baseboard heat",
         "Matter plus Apple Home, Alexa, Google, and SmartThings",
-        "4.2 stars"
+        "4.1 stars"
       ],
       "cons": [
-        "Only 122 reviews",
+        "Only 252 reviews",
         "Only for line-voltage heaters",
         "One heater circuit per thermostat"
       ]
@@ -293,7 +318,7 @@
         "Matter over Thread",
         "Supports Apple Adaptive Temperature",
         "Works with Home Assistant, SmartThings, Alexa, and Google",
-        "1K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "$119.99",

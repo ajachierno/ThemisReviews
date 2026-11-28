@@ -45,9 +45,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Most Popular", "kind": "budget", "rule": {"type": "most_reviews"}},
-    {"label": "Best Bright Bulb", "kind": "special", "rule": {"type": "feature", "key": "bright"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Most Popular",
+      "kind": "budget",
+      "rule": {
+        "type": "most_reviews"
+      }
+    },
+    {
+      "label": "Best Bright Bulb",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "bright"
+      }
+    }
   ],
   "products": [
     {
@@ -106,9 +125,9 @@
       },
       "verdict": "The most-reviewed Wi-Fi bulb here, with 54 preset scenes in the Govee app.",
       "pros": [
-        "4.6 stars from 27,730 reviews",
+        "4.6 stars from 27,760 reviews",
         "54 preset scenes",
-        "8K+ bought in the past month"
+        "7K+ bought in the past month"
       ],
       "cons": [
         "800 lm",
@@ -140,7 +159,7 @@
       "pros": [
         "1,000 lumens, a 75 W equivalent",
         "Bluetooth backup",
-        "4.6 stars, 5K+ bought in the past month"
+        "4.6 stars, 7K+ bought in the past month"
       ],
       "cons": [
         "$32.28 for four",
@@ -172,7 +191,7 @@
       "verdict": "Kasa's color bulbs with auto-white that follows natural daylight, four to a box.",
       "pros": [
         "Auto white adjusts through the day",
-        "11,662 reviews",
+        "11,664 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -205,7 +224,7 @@
       },
       "verdict": "A dependable, dimmable white bulb for people who don't need color.",
       "pros": [
-        "17,688 reviews",
+        "17,691 reviews",
         "1% to 100% dimming",
         "$7.99"
       ],
@@ -270,7 +289,7 @@
       "pros": [
         "About $5.25 per bulb",
         "CRI 90+",
-        "4K+ bought in the past month, sold by Amazon"
+        "6K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "800 lm",
@@ -366,8 +385,8 @@
       "verdict": "A popular Wi-Fi bulb with Bluetooth for faster local control.",
       "pros": [
         "Wi-Fi plus Bluetooth",
-        "4.5 stars from 7,975 reviews",
-        "8K+ bought in the past month"
+        "4.5 stars from 7,991 reviews",
+        "10K+ bought in the past month"
       ],
       "cons": [
         "Brightness and pack size aren't in the bullets",

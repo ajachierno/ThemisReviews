@@ -51,9 +51,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Battery-Free", "kind": "premium", "rule": {"type": "feature", "key": "no_battery"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Battery-Free",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "no_battery"
+      }
+    }
   ],
   "products": [
     {
@@ -143,7 +162,7 @@
       "verdict": "One of the cheapest well-reviewed kits. Fine for a closet, attic, or a fixture with a pull chain.",
       "pros": [
         "$12.99",
-        "2,097 reviews, 500+ bought in the past month",
+        "2,098 reviews, 500+ bought in the past month",
         "Expandable with more switches, remotes, and receivers of the same model"
       ],
       "cons": [
@@ -239,7 +258,7 @@
         "Magnetic switch works on the wall or in your hand",
         "Fits standard and multi-gang wallplates",
         "Rated 15 A / 1,875 W",
-        "4.6 stars, 300+ bought in the past month"
+        "4.6 stars, 400+ bought in the past month"
       ],
       "cons": [
         "Review count is shared with the 3-way version",
@@ -339,7 +358,7 @@
       "cons": [
         "The transmitter is a remote, not a wall-style switch",
         "Spec table lists 220 V",
-        "Only 24 reviews"
+        "Only 25 reviews"
       ]
     },
     {

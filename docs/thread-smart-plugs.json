@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-11-25",
- "updated": "2026-11-25",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,14 +36,14 @@
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter)",
    "price": 28.95,
-   "why": "Highest score on the page (83): 4.2 stars from 769 reviews, $28.95."
+   "why": "Highest score on the page (82): 4.1 stars from 770 reviews, $28.95."
   },
   {
    "label": "Best Budget",
    "asin": "B0H7X7T22R",
    "name": "Onvis Thread plug with energy monitoring",
    "price": 14.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $15.99 each): 4.0 stars from 43 reviews, $14.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $15.99 each): 4.1 stars from 44 reviews, $14.99."
   },
   {
    "label": "Best Outdoor",
@@ -63,9 +63,9 @@
    "model": "Energy (Matter)",
    "price": 28.95,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 769,
-   "score": 83,
+   "rating": 4.1,
+   "reviews_count": 770,
+   "score": 82,
    "awards": [
     "Best Overall"
    ],
@@ -84,16 +84,16 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.",
    "pros": [
     "Power metering",
     "No cloud, no account, local control",
     "Works with Apple, Google, Amazon, and SmartThings hubs",
-    "300+ bought in the past month, sold by Amazon"
+    "1K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
-    "4.2 stars",
+    "4.1 stars",
     "Needs a Thread border router",
     "Load rating isn't in the bullets"
    ],
@@ -120,9 +120,9 @@
    "model": "Energy (Matter) 2-pack",
    "price": 57.9,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 769,
-   "score": 83,
+   "rating": 4.1,
+   "reviews_count": 770,
+   "score": 82,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -144,11 +144,11 @@
    "pros": [
     "About $30 per plug",
     "Power metering",
-    "500+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "Needs a Thread border router",
-    "4.2 stars",
+    "4.1 stars",
     "Bulkier than the Onvis mini"
    ],
    "specs": {
@@ -230,9 +230,9 @@
    "model": "Thread plug with energy monitoring",
    "price": 14.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 43,
-   "score": 76,
+   "rating": 4.1,
+   "reviews_count": 44,
+   "score": 77,
    "awards": [
     "Best Budget"
    ],
@@ -259,7 +259,7 @@
     "$14.99"
    ],
    "cons": [
-    "Only 43 reviews",
+    "Only 44 reviews",
     "Needs a Thread border router",
     "Sold by the brand, not Amazon"
    ],
@@ -396,13 +396,13 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 3.1,
-   "reviews_count": 1172,
+   "reviews_count": 1171,
    "flag": "Discontinued brand, Apple Home only, 3.1 stars",
    "verdict": "Belkin has wound down Wemo, this plug only works with Apple Home, and it's rated 3.1 stars by over a thousand buyers.",
    "reasons": [
     "Belkin ended support for Wemo products on January 31, 2026. The Thread models still work inside Apple Home, but there's no future development.",
     "Apple HomeKit only, per the listing.",
-    "3.1 stars from 1,172 reviews.",
+    "3.1 stars from 1,171 reviews.",
     "Sold by a third-party reseller, not Belkin or Amazon."
    ],
    "works_with": [
@@ -433,6 +433,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

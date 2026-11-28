@@ -31,9 +31,29 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Hands-Free", "kind": "premium", "rule": {"type": "feature", "key": "hands_free"}},
-    {"label": "Best Retrofit", "kind": "special", "rule": {"type": "feature", "key": "retrofit"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Hands-Free",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "hands_free"
+      }
+    },
+    {
+      "label": "Best Retrofit",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "retrofit"
+      }
+    }
   ],
   "products": [
     {
@@ -63,7 +83,7 @@
       },
       "verdict": "The best-selling Thread lock, with every unlock method and no separate bridge.",
       "pros": [
-        "10,395 reviews",
+        "10,399 reviews",
         "Fingerprint and keypad",
         "$75.99"
       ],
@@ -140,7 +160,7 @@
       "pros": [
         "UWB hands-free unlock",
         "Apple Home Key",
-        "1K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "$199.99",
@@ -181,7 +201,7 @@
       ],
       "cons": [
         "3.9 stars",
-        "Only 87 reviews",
+        "Only 89 reviews",
         "Apple features need a Thread Apple hub"
       ]
     },
@@ -214,10 +234,10 @@
       "pros": [
         "Sold by Amazon",
         "Backup key",
-        "304+ bought in the past month"
+        "400+ bought in the past month"
       ],
       "cons": [
-        "3.4 stars",
+        "3.5 stars",
         "Remote access needs a Matter hub",
         "$159.00"
       ]
@@ -404,7 +424,7 @@
       ],
       "cons": [
         "$239.99",
-        "Only 1,370 reviews",
+        "Only 1,371 reviews",
         "4.2 stars"
       ]
     }

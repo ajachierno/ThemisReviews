@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 118.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,742 reviews, $118.99."
+   "why": "Highest score on the page (92): 4.1 stars from 1,747 reviews, $118.99."
   },
   {
    "label": "Best Budget",
@@ -52,14 +52,14 @@
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 59.49,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 423 reviews, $59.49."
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 428 reviews, $59.49."
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 45.99,
-   "why": "Highest score (85) among picks that work with Home Assistant: 3.8 stars from 1,079 reviews, $45.99."
+   "why": "Highest score (85) among picks that work with Home Assistant: 3.8 stars from 1,080 reviews, $45.99."
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -73,7 +73,7 @@
    "price": 118.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1742,
+   "reviews_count": 1747,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -99,7 +99,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,742 reviews"
+    "1,747 reviews"
    ],
    "cons": [
     "$118.99",
@@ -131,7 +131,7 @@
    "price": 59.49,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 423,
+   "reviews_count": 428,
    "score": 91,
    "awards": [
     "Best Standalone Hub"
@@ -151,18 +151,18 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "700+ bought in past month",
    "verdict": "A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.",
    "pros": [
     "Thread border router, Matter controller, and Matter bridge, per the listing",
     "PoE or dual-band Wi-Fi",
     "IR blaster with feedback",
-    "400+ bought in the past month"
+    "700+ bought in the past month"
    ],
    "cons": [
     "Up to 40 Thread devices, fewer than the M3's 127",
     "Zigbee for Aqara devices only",
-    "4.0 stars from 423 reviews"
+    "4.0 stars from 428 reviews"
    ],
    "specs": {
     "type": "Hub",
@@ -189,7 +189,7 @@
    "price": 94.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10649,
+   "reviews_count": 10651,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -201,12 +201,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "If you need a new router anyway, this one adds Thread and Zigbee without another box.",
    "pros": [
     "Thread and Zigbee hub built in, per the listing",
     "Gigabit Wi-Fi 6",
-    "4.4 stars from 10,649 reviews",
+    "4.4 stars from 10,651 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -288,7 +288,7 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1079,
+   "reviews_count": 1080,
    "score": 85,
    "awards": [
     "Best for Home Assistant"
@@ -412,7 +412,7 @@
    "verdict": "A cheap way to add Thread to Home Assistant: flash it as a Thread radio and run the border router add-on.",
    "pros": [
     "Switch between Zigbee and Thread firmware",
-    "4.6 stars, 1K+ bought in the past month",
+    "4.6 stars, 2K+ bought in the past month",
     "USB extension cable included"
    ],
    "cons": [
@@ -541,10 +541,10 @@
    "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
    "brand": "Google",
    "model": "Nest Hub (2nd Gen) \"global\" bundle",
-   "price": 229.99,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1163,
+   "reviews_count": 1164,
    "flag": "Reseller import bundle priced above Google's list price",
    "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
    "reasons": [
@@ -555,7 +555,7 @@
    "works_with": [
     "Google Home"
    ],
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/51tx4G8JuXL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-border-routers.html#avoid-B0CLBN88HN"
@@ -576,6 +576,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-11-27",
- "updated": "2026-11-27",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,7 +37,7 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 75.99,
-   "why": "Highest score on the page (85): 4.3 stars from 10,395 reviews, $75.99."
+   "why": "Highest score on the page (85): 4.3 stars from 10,399 reviews, $75.99."
   },
   {
    "label": "Best Budget Home Key",
@@ -51,7 +51,7 @@
    "asin": "B0FP7PBL1F",
    "name": "Kwikset Halo Select Plus",
    "price": 309.0,
-   "why": "Most of this page's scored features: 3.5 stars from 111 reviews, $309.00."
+   "why": "Most of this page's scored features: 3.5 stars from 112 reviews, $309.00."
   }
  ],
  "systems_note": null,
@@ -65,7 +65,7 @@
    "price": 75.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 10395,
+   "reviews_count": 10399,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -85,13 +85,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "The Matter lock most people should buy: fingerprint, Wi-Fi for the app, and Matter over Thread, for under $90.",
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "A fingerprint Matter lock with Wi-Fi for the app and Matter over Thread, for under $90.",
    "pros": [
     "$75.99 with 10,396 reviews",
     "Fingerprint reader, up to 50 prints",
     "Built-in Wi-Fi plus Matter over Thread",
-    "1K+ bought in the past month"
+    "2K+ bought in the past month"
    ],
    "cons": [
     "No Apple Home Key",
@@ -122,7 +122,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 485,
+   "reviews_count": 492,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -140,13 +140,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A hands-free lock that uses UWB to sense you approaching and unlock, plus fingerprint and Home Key.",
    "pros": [
     "UWB detects presence and direction for hands-free unlocking",
     "Fingerprint and Apple Home Key",
     "Matter over Thread",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "$199.99",
@@ -177,7 +177,7 @@
    "price": 309.0,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 111,
+   "reviews_count": 112,
    "score": 79,
    "awards": [
     "Most Advanced"
@@ -343,9 +343,9 @@
    "model": "Halo Select",
    "price": 209.0,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 282,
-   "score": 74,
+   "rating": 3.8,
+   "reviews_count": 285,
+   "score": 73,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -371,7 +371,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "3.9 stars",
+    "3.8 stars",
     "$209.00",
     "No fingerprint reader"
    ],
@@ -452,9 +452,9 @@
    "model": "Smart Lock with Matter (Google)",
    "price": 159.0,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 304,
-   "score": 61,
+   "rating": 3.5,
+   "reviews_count": 306,
+   "score": 62,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -471,7 +471,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Yale's Matter deadbolt built around Google Home, with a BHMA Grade 2 rating.",
    "pros": [
     "BHMA Grade 2",
@@ -508,8 +508,8 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 88,
-   "score": 59,
+   "reviews_count": 89,
+   "score": 60,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -570,6 +570,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

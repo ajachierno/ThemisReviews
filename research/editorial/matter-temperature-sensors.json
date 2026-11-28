@@ -38,8 +38,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Outdoor", "kind": "premium", "rule": {"type": "feature", "key": "outdoor"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Outdoor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "outdoor"
+      }
+    }
   ],
   "products": [
     {
@@ -71,7 +84,7 @@
       "pros": [
         "Thread or Zigbee",
         "Programmable buttons",
-        "300+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "3.8 stars",
@@ -110,7 +123,7 @@
       "pros": [
         "4 IP65 sensors",
         "Hub 2 included",
-        "10,391 reviews"
+        "10,411 reviews"
       ],
       "cons": [
         "Sensors reach Matter only through the hub",

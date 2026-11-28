@@ -47,8 +47,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Multi-Room Kit", "kind": "premium", "rule": {"type": "feature", "key": "multi_sensor"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Multi-Room Kit",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "multi_sensor"
+      }
+    }
   ],
   "products": [
     {
@@ -73,7 +86,7 @@
       "verdict": "The most popular indoor-outdoor thermometer, with a long 500 ft. range.",
       "pros": [
         "500 ft. range",
-        "36,291 reviews, 7K+ bought in the past month",
+        "36,300 reviews, 9K+ bought in the past month",
         "Min/max records and trend arrows",
         "$17.99"
       ],
@@ -115,7 +128,8 @@
       ]
     },
     {
-      "asin": "B09R1TP7HF", "name": "Geevon Wireless Indoor Outdoor Thermometer with 3 Remote Sensors, Hygrometer, 200 ft Range",
+      "asin": "B09R1TP7HF",
+      "name": "Geevon Wireless Indoor Outdoor Thermometer with 3 Remote Sensors, Hygrometer, 200 ft Range",
       "brand": "Geevon",
       "model": "Indoor/outdoor thermometer (3 sensors)",
       "systems": [],
@@ -138,7 +152,7 @@
         "3 sensors included",
         "433 MHz stated in the listing",
         "Max/min and alarm functions",
-        "2,825 reviews"
+        "2,831 reviews"
       ],
       "cons": [
         "200 ft. range",
@@ -167,7 +181,7 @@
       },
       "verdict": "The replacement sensor for most AcuRite weather stations, with an A-B-C channel switch.",
       "pros": [
-        "4.6 stars from 12,137 reviews",
+        "4.6 stars from 12,138 reviews",
         "A-B-C channel switch",
         "Sold by Amazon"
       ],

@@ -13,7 +13,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-11-28",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 118.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,742 reviews, $118.99."
+   "why": "Highest score on the page (88): 4.1 stars from 1,747 reviews, $118.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 45.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $71.99 each): 3.8 stars from 1,079 reviews, $45.99."
+   "why": "Highest score (85) among the cheapest third of picks (up to $71.99 each): 3.8 stars from 1,080 reviews, $45.99."
   },
   {
    "label": "Best Local Hub",
@@ -66,7 +66,7 @@
    "price": 118.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1742,
+   "reviews_count": 1747,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -178,7 +178,7 @@
    "price": 45.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1079,
+   "reviews_count": 1080,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -550,8 +550,8 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 19,
-   "score": 62,
+   "reviews_count": 21,
+   "score": 63,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -637,6 +637,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

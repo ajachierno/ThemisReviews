@@ -50,9 +50,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Outdoor", "kind": "special", "rule": {"type": "feature", "key": "outdoor"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Outdoor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "outdoor"
+      }
+    }
   ],
   "products": [
     {
@@ -84,10 +103,10 @@
         "Power metering",
         "No cloud, no account, local control",
         "Works with Apple, Google, Amazon, and SmartThings hubs",
-        "300+ bought in the past month, sold by Amazon"
+        "1K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
-        "4.2 stars",
+        "4.1 stars",
         "Needs a Thread border router",
         "Load rating isn't in the bullets"
       ]
@@ -120,11 +139,11 @@
       "pros": [
         "About $30 per plug",
         "Power metering",
-        "500+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "Needs a Thread border router",
-        "4.2 stars",
+        "4.1 stars",
         "Bulkier than the Onvis mini"
       ]
     },
@@ -195,7 +214,7 @@
         "$14.99"
       ],
       "cons": [
-        "Only 43 reviews",
+        "Only 44 reviews",
         "Needs a Thread border router",
         "Sold by the brand, not Amazon"
       ]
@@ -275,7 +294,8 @@
   ],
   "avoid": [
     {
-      "asin": "B09T4S3QKC", "name": "Wemo Smart Plug with Thread for Apple HomeKit, NFC Setup",
+      "asin": "B09T4S3QKC",
+      "name": "Wemo Smart Plug with Thread for Apple HomeKit, NFC Setup",
       "brand": "Wemo",
       "model": "Smart Plug with Thread",
       "systems": [
@@ -286,7 +306,7 @@
       "reasons": [
         "Belkin ended support for Wemo products on January 31, 2026. The Thread models still work inside Apple Home, but there's no future development.",
         "Apple HomeKit only, per the listing.",
-        "3.1 stars from 1,172 reviews.",
+        "3.1 stars from 1,171 reviews.",
         "Sold by a third-party reseller, not Belkin or Amazon."
       ]
     }
