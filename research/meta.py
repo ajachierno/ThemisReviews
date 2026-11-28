@@ -125,7 +125,7 @@ DIM_GUIDE = [
 PAGES.update({
     "z-wave-dimmers": {
         "family": "dimmers", "family_title": "Dimmers", "noun": "dimmer",
-        "title": "The 10 Best Z-Wave Dimmer Switches",
+        "title": "The Best Z-Wave Dimmer Switches",
         "subtitle": "In-wall dimmers for Z-Wave hubs, ranked from live Amazon data.",
         "intro": "We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, and scored them on rating, review volume, and features: 800 Series Long Range radios, 3-way support without add-on switches, and adjustable dimming. On/off switches are on our Z-Wave light switches page.",
         "reviews_ceiling": 1000,

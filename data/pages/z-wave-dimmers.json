@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Z-Wave Dimmer Switches",
+  "title": "The Best Z-Wave Dimmer Switches",
   "subtitle": "In-wall dimmers for Z-Wave hubs, ranked from live Amazon data.",
   "intro": "We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, and scored them on rating, review volume, and features: 800 Series Long Range radios, 3-way support without add-on switches, and adjustable dimming. On/off switches are on our Z-Wave light switches page.",
   "reviews_ceiling": 1000,
@@ -81,8 +81,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0G1NB8ZFD",
-      "why": "Highest score (77) among the cheapest third of picks (up to $35.99 each): 4.2 stars from 29 reviews, $35.99."
+      "asin": "B0GTRJT4GK",
+      "why": "Highest score (76) among the cheapest third of picks (up to $35.99 each): 4.1 stars from 26 reviews, $35.99."
     }
   ],
   "products": [
@@ -109,7 +109,7 @@
         "led_tuning": true,
         "custom_led": true
       },
-      "verdict": "The Z-Wave dimmer to buy. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.",
+      "verdict": "Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.",
       "pros": [
         "Works with existing on/off switches in 3-, 4-, and 5-way circuits",
         "800 Series with Long Range",
@@ -128,48 +128,6 @@
       "rating": 4.3,
       "reviews_count": 169,
       "bought": null
-    },
-    {
-      "asin": "B09VCPYSKH",
-      "brand": "Zooz",
-      "model": "ZEN74 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "style": "Toggle",
-        "three_way": "Existing 3-way switch",
-        "led_load": "Not listed",
-        "neutral": "Required"
-      },
-      "features": {
-        "long_range": true,
-        "direct_3way": true,
-        "led_tuning": false,
-        "custom_led": false
-      },
-      "verdict": "The toggle version of Zooz's dimmer, with direct 3-way and Long Range.",
-      "pros": [
-        "One of the few smart toggle dimmers",
-        "Direct 3-way and 4-way with no add-on switch",
-        "800 Series Long Range",
-        "5-year warranty once registered"
-      ],
-      "cons": [
-        "Not compatible with Luminus, Lithonia, or Feit bulbs, per the listing",
-        "Needs a neutral wire",
-        "Wires differently from the older ZEN23 and ZEN24"
-      ],
-      "name": "Zooz ZEN76 800LR Z-Wave Long Range S2 On Off Switch, White, Direct 3-Way and 4-Way",
-      "image": "https://m.media-amazon.com/images/I/51duTGXmIHL._AC_SL1000_.jpg",
-      "price": 43.95,
-      "rating": 4.4,
-      "reviews_count": 214,
-      "bought": "300+ bought in past month"
     },
     {
       "asin": "B0D2DQXBC2",
@@ -211,7 +169,7 @@
       "price": 37.22,
       "rating": 4.2,
       "reviews_count": 109,
-      "bought": "200+ bought in past month"
+      "bought": "300+ bought in past month"
     },
     {
       "asin": "B0GTRJT4GK",
@@ -336,7 +294,7 @@
       "price": 38.74,
       "rating": 4.0,
       "reviews_count": 47,
-      "bought": "50+ bought in past month"
+      "bought": null
     },
     {
       "asin": "B0FWKJ5JWS",

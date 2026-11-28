@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor cameras",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-11-28",
+ "updated": "2026-11-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,21 +37,21 @@
    "asin": "B0CHSK6M21",
    "name": "Tapo MagCam C425",
    "price": 54.99,
-   "why": "Highest score on the page (93): 4.2 stars from 3,920 reviews, $54.99."
+   "why": "Highest score on the page (93): 4.2 stars from 3,919 reviews, $54.99."
   },
   {
    "label": "Most Popular",
    "asin": "B0BWSPP9HH",
    "name": "Wyze Cam Pan v3",
    "price": 52.98,
-   "why": "Most Amazon reviews on the page: 4.3 stars from 33,801 reviews, $52.98."
+   "why": "Most Amazon reviews on the page: 4.3 stars from 33,822 reviews, $52.98."
   },
   {
    "label": "Best Image",
    "asin": "B0FP2FKZ5Z",
    "name": "eufy SoloCam E42",
    "price": 99.99,
-   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 1,442 reviews, $99.99."
+   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 1,458 reviews, $99.99."
   }
  ],
  "systems_note": "Ring and Reolink cameras also have official Home Assistant integrations.",
@@ -65,7 +65,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3920,
+   "reviews_count": 3919,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -118,7 +118,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1442,
+   "reviews_count": 1458,
    "score": 93,
    "awards": [
     "Best Image"
@@ -130,7 +130,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "4K solar camera with on-device facial recognition and local storage.",
    "pros": [
     "4K with solar",
@@ -167,7 +167,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 7272,
+   "reviews_count": 7284,
    "score": 92,
    "awards": [],
    "works_with": [],
@@ -177,7 +177,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "A solar dual-lens camera that pans and zooms, with free local storage.",
    "pros": [
     "Built-in solar panel",
@@ -265,7 +265,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6659,
+   "reviews_count": 6661,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -305,6 +305,59 @@
   },
   {
    "rank": 6,
+   "asin": "B0F6CKH9BB",
+   "name": "Aqara 2K Indoor/Outdoor Security Camera G100, HomeKit Secure Video, White",
+   "brand": "Aqara",
+   "model": "Camera G100",
+   "price": 33.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 1930,
+   "score": 85,
+   "awards": [],
+   "works_with": [
+    "Apple Home",
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "A cheap 2K indoor/outdoor camera with HomeKit Secure Video and RTSP.",
+   "pros": [
+    "HomeKit Secure Video",
+    "RTSP stream and Home Assistant support",
+    "IP65",
+    "$33.99"
+   ],
+   "cons": [
+    "4.2 stars",
+    "Wired only",
+    "HomeKit Secure Video needs iCloud+"
+   ],
+   "specs": {
+    "resolution": "2K",
+    "power": "Wired",
+    "storage": "microSD or HomeKit Secure Video",
+    "extras": "IP65, RTSP",
+    "pack": "1 camera"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "wire_free": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61vxhvTfpSL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0F6CKH9BB"
+  },
+  {
+   "rank": 7,
    "asin": "B0BY8KN5CG",
    "name": "SEHMUA Solar Wireless Outdoor Security Camera, 2K 360° View, Battery Powered, Wi-Fi",
    "brand": "SEHMUA",
@@ -312,7 +365,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 7027,
+   "reviews_count": 7034,
    "score": 84,
    "awards": [],
    "works_with": [],
@@ -351,59 +404,6 @@
    "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0BY8KN5CG"
   },
   {
-   "rank": 7,
-   "asin": "B0F6CKH9BB",
-   "name": "Aqara 2K Indoor/Outdoor Security Camera G100, HomeKit Secure Video, White",
-   "brand": "Aqara",
-   "model": "Camera G100",
-   "price": 33.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 1913,
-   "score": 84,
-   "awards": [],
-   "works_with": [
-    "Apple Home",
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A cheap 2K indoor/outdoor camera with HomeKit Secure Video and RTSP.",
-   "pros": [
-    "HomeKit Secure Video",
-    "RTSP stream and Home Assistant support",
-    "IP65",
-    "$33.99"
-   ],
-   "cons": [
-    "4.1 stars",
-    "Wired only",
-    "HomeKit Secure Video needs iCloud+"
-   ],
-   "specs": {
-    "resolution": "2K",
-    "power": "Wired",
-    "storage": "microSD or HomeKit Secure Video",
-    "extras": "IP65, RTSP",
-    "pack": "1 camera"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "wire_free": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61vxhvTfpSL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0F6CKH9BB"
-  },
-  {
    "rank": 8,
    "asin": "B0BW2CYQZJ",
    "name": "TP-Link Tapo 1080P Outdoor Wired Pan/Tilt Security Camera, C500",
@@ -412,7 +412,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7273,
+   "reviews_count": 7282,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -456,6 +456,57 @@
   },
   {
    "rank": 9,
+   "asin": "B0C5QRZ47P",
+   "name": "Ring Outdoor Cam 2K (newest model), Wide-angle Retinal 2K video, White",
+   "brand": "Ring",
+   "model": "Outdoor Cam 2K",
+   "price": 48.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1297,
+   "score": 78,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": false
+   },
+   "bought_last_month": "10K+ bought in past month",
+   "verdict": "Ring's outdoor camera, now sold as the 2K model, and the natural fit for Ring and Alexa homes.",
+   "pros": [
+    "1,297 reviews at 4.4 stars",
+    "2K video with up to 6x zoom",
+    "Built-in siren you trigger from the Ring app",
+    "Live View and two-way talk in the Ring app"
+   ],
+   "cons": [
+    "Recording history needs a Ring Protect subscription",
+    "No local storage",
+    "The listing doesn't say whether it runs on battery or wired power"
+   ],
+   "specs": {
+    "resolution": "2K",
+    "power": "Not stated in bullets",
+    "storage": "Cloud (Ring subscription)",
+    "extras": "Weather resistant, siren, 6x zoom",
+    "pack": "1 camera"
+   },
+   "features": {
+    "local_storage": false,
+    "high_res": true,
+    "wire_free": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61Pc7SDrGlL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0C5QRZ47P"
+  },
+  {
+   "rank": 10,
    "asin": "B0BWSPP9HH",
    "name": "WYZE Cam Pan v3, Indoor/Outdoor Security Camera with 360° Pan/Tilt/Zoom",
    "brand": "Wyze",
@@ -463,7 +514,7 @@
    "price": 52.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 33801,
+   "reviews_count": 33822,
    "score": 77,
    "awards": [
     "Most Popular"
@@ -475,12 +526,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.",
    "pros": [
     "360° pan, tilt, and zoom",
     "IP65 for indoor or outdoor use",
-    "33,801 reviews"
+    "33,822 reviews"
    ],
    "cons": [
     "Some features need a Wyze subscription",
@@ -502,57 +553,6 @@
    "image": "https://m.media-amazon.com/images/I/51twbQ6sXgL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0BWSPP9HH"
-  },
-  {
-   "rank": 10,
-   "asin": "B0C5QRZ47P",
-   "name": "Ring Outdoor Cam (Stick Up Cam), Weather-Resistant HD Security Camera, Works with Alexa, White",
-   "brand": "Ring",
-   "model": "Outdoor Cam (Stick Up Cam)",
-   "price": 49.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1265,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": false
-   },
-   "bought_last_month": "10K+ bought in past month",
-   "verdict": "The most popular outdoor camera, and the natural fit for Ring and Alexa homes.",
-   "pros": [
-    "1,265 reviews at 4.4 stars",
-    "Battery or wired",
-    "Works with Alexa and Ring Alarm",
-    "8K+ bought in the past month"
-   ],
-   "cons": [
-    "Recordings need a Ring subscription",
-    "No local storage",
-    "HD, not 2K"
-   ],
-   "specs": {
-    "resolution": "HD",
-    "power": "Battery or wired",
-    "storage": "Cloud (Ring subscription)",
-    "extras": "Weather resistant",
-    "pack": "1 camera"
-   },
-   "features": {
-    "local_storage": false,
-    "high_res": false,
-    "wire_free": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61Pc7SDrGlL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0C5QRZ47P"
   }
  ],
  "avoid": [],
@@ -571,6 +571,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "The Ring Outdoor Cam listing now sells the newer 2K model, so its specs, pros and cons now come from the new listing: 2K video, up to 6x zoom and a built-in siren. The listing no longer states battery or wired power, so we no longer count it as wire-free. All picks kept. Prices and ratings re-checked; the Ring is $48.99 (was $49.99)."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

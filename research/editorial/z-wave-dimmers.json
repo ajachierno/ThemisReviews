@@ -52,8 +52,20 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
     {
@@ -80,7 +92,7 @@
         "led_tuning": true,
         "custom_led": true
       },
-      "verdict": "The Z-Wave dimmer to buy. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.",
+      "verdict": "Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.",
       "pros": [
         "Works with existing on/off switches in 3-, 4-, and 5-way circuits",
         "800 Series with Long Range",
@@ -92,43 +104,6 @@
         "The other switches in the circuit must be on/off switches, not dimmers",
         "Voice control only through a Z-Wave hub",
         "Sold by a third-party seller"
-      ]
-    },
-    {
-      "asin": "B09VCPYSKH",
-      "name": "Zooz ZEN76 800LR Z-Wave Long Range S2 On Off Switch, White, Direct 3-Way and 4-Way",
-      "brand": "Zooz",
-      "model": "ZEN74 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "style": "Toggle",
-        "three_way": "Existing 3-way switch",
-        "led_load": "Not listed",
-        "neutral": "Required"
-      },
-      "features": {
-        "long_range": true,
-        "direct_3way": true,
-        "led_tuning": false,
-        "custom_led": false
-      },
-      "verdict": "The toggle version of Zooz's dimmer, with direct 3-way and Long Range.",
-      "pros": [
-        "One of the few smart toggle dimmers",
-        "Direct 3-way and 4-way with no add-on switch",
-        "800 Series Long Range",
-        "5-year warranty once registered"
-      ],
-      "cons": [
-        "Not compatible with Luminus, Lithonia, or Feit bulbs, per the listing",
-        "Needs a neutral wire",
-        "Wires differently from the older ZEN23 and ZEN24"
       ]
     },
     {
