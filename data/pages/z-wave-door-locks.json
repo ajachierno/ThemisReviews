@@ -69,7 +69,7 @@
         "type": "overall"
       },
       "asin": "B0DTBJJ8KR",
-      "why": "Highest score on the page (76): 4.1 stars from 87 reviews, $181.03."
+      "why": "Highest score on the page (75): 4.0 stars from 88 reviews, $181.03."
     },
     {
       "label": "Best Budget",
@@ -78,7 +78,7 @@
         "type": "budget"
       },
       "asin": "B0DWGXFS8H",
-      "why": "Highest score (74) among the cheapest third of picks (up to $179.99 each): 4.1 stars from 377 reviews, $96.89."
+      "why": "Highest score (74) among the cheapest third of picks (up to $168.94 each): 4.1 stars from 383 reviews, $96.89."
     },
     {
       "label": "Best Long Range",
@@ -126,7 +126,7 @@
       },
       "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
       "pros": [
-        "5,473 reviews",
+        "5,474 reviews",
         "Snap 'n Stay holds the deadbolt in place while you install",
         "Works with Ring Alarm and SmartThings",
         "Sold by Amazon"
@@ -140,7 +140,7 @@
       "image": "https://m.media-amazon.com/images/I/71YvKowQ3aL._AC_SL1500_.jpg",
       "price": 197.0,
       "rating": 4.1,
-      "reviews_count": 5473,
+      "reviews_count": 5474,
       "bought": null
     },
     {
@@ -172,7 +172,6 @@
         "Works with Ring Alarm"
       ],
       "cons": [
-        "Sold by a third-party seller",
         "Basic keypad, no fingerprint",
         "4.1 stars"
       ],
@@ -180,7 +179,7 @@
       "image": "https://m.media-amazon.com/images/I/71rfV7RloQL._AC_SL1500_.jpg",
       "price": 96.89,
       "rating": 4.1,
-      "reviews_count": 377,
+      "reviews_count": 383,
       "bought": null
     },
     {
@@ -209,19 +208,19 @@
       "pros": [
         "Touchscreen keypad",
         "Z-Wave Long Range",
-        "100+ bought in the past month, sold by Amazon"
+        "200+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "$181.03",
-        "Only 87 reviews",
+        "Only 88 reviews",
         "Needs a Z-Wave hub"
       ],
       "name": "Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black",
       "image": "https://m.media-amazon.com/images/I/61dO899XLrL._AC_SL1500_.jpg",
       "price": 181.03,
-      "rating": 4.1,
-      "reviews_count": 87,
-      "bought": "100+ bought in past month"
+      "rating": 4.0,
+      "reviews_count": 88,
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0GT9NHTNB",
@@ -344,9 +343,9 @@
       "bought": null
     },
     {
-      "asin": "B0C2FQ3T5Z",
-      "brand": "Yale",
-      "model": "Assure Lock 2 Keypad (Z-Wave)",
+      "asin": "B07DXK99YS",
+      "brand": "Kwikset",
+      "model": "SmartCode 912",
       "systems": [
         "home-assistant",
         "smartthings",
@@ -354,33 +353,34 @@
         "homey"
       ],
       "specs": {
-        "series": "Z-Wave",
-        "entry": "Keypad, app, Auto-Unlock",
-        "key": "Not stated in bullets",
-        "extras": "Apple Watch unlock"
+        "series": "Z-Wave Plus",
+        "entry": "Keypad",
+        "key": "Yes, SmartKey",
+        "extras": "30 user codes, 30-second auto-lock, matching lever"
       },
       "features": {
         "long_range": false,
         "fingerprint": false,
         "touchscreen": false,
-        "auto_unlock": true
+        "auto_unlock": false
       },
-      "verdict": "The Assure 2 with a push-button keypad instead of a touchscreen.",
+      "verdict": "A keypad deadbolt that comes with a matching lever handle, for doors where you want the set to match.",
       "pros": [
-        "Auto-Unlock",
-        "Physical buttons work with gloves",
-        "100+ bought in the past month"
+        "Lever handle included",
+        "Up to 30 user codes",
+        "Auto-locks 30 seconds after entry",
+        "SmartKey rekeying"
       ],
       "cons": [
-        "3.8 stars",
-        "$179.99",
-        "Only about $15 less than the touchscreen model"
+        "Z-Wave Plus, not Long Range",
+        "Needs a Z-Wave hub",
+        "4 AA batteries"
       ],
-      "name": "Yale Assure Lock 2 Keypad Deadbolt with Z-Wave, Black Suede",
-      "image": "https://m.media-amazon.com/images/I/61XKd96ULTL._AC_SL1500_.jpg",
-      "price": 179.99,
-      "rating": 3.8,
-      "reviews_count": 80,
+      "name": "Kwikset SmartCode 912 Z-Wave Plus Keypad Lever Deadbolt Lock with SmartKey Security, Satin Nickel",
+      "image": "https://m.media-amazon.com/images/I/515R5jqDEmL._AC_SL1000_.jpg",
+      "price": 168.94,
+      "rating": 4.3,
+      "reviews_count": 663,
       "bought": "50+ bought in past month"
     },
     {

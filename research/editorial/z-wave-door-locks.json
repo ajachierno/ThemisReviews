@@ -1,73 +1,362 @@
 {
-  "feature_weights": {"long_range": 0.30, "fingerprint": 0.25, "touchscreen": 0.20, "auto_unlock": 0.25},
+  "feature_weights": {
+    "long_range": 0.3,
+    "fingerprint": 0.25,
+    "touchscreen": 0.2,
+    "auto_unlock": 0.25
+  },
   "spec_fields": [
-    {"key": "series", "label": "Z-Wave chip"},
-    {"key": "long_range", "label": "Long Range", "type": "bool"},
-    {"key": "entry", "label": "Entry methods"},
-    {"key": "key", "label": "Physical key"},
-    {"key": "extras", "label": "Extras"}
+    {
+      "key": "series",
+      "label": "Z-Wave chip"
+    },
+    {
+      "key": "long_range",
+      "label": "Long Range",
+      "type": "bool"
+    },
+    {
+      "key": "entry",
+      "label": "Entry methods"
+    },
+    {
+      "key": "key",
+      "label": "Physical key"
+    },
+    {
+      "key": "extras",
+      "label": "Extras"
+    }
   ],
   "table_columns": [
-    {"key": "series", "label": "Chip"},
-    {"key": "long_range", "label": "Long Range", "type": "bool"},
-    {"key": "entry", "label": "Entry"},
-    {"key": "key", "label": "Key"}
+    {
+      "key": "series",
+      "label": "Chip"
+    },
+    {
+      "key": "long_range",
+      "label": "Long Range",
+      "type": "bool"
+    },
+    {
+      "key": "entry",
+      "label": "Entry"
+    },
+    {
+      "key": "key",
+      "label": "Key"
+    }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Long Range", "kind": "special", "rule": {"type": "feature", "key": "long_range"}},
-    {"label": "Best Fingerprint", "kind": "premium", "rule": {"type": "feature", "key": "fingerprint"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Long Range",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "long_range"
+      }
+    },
+    {
+      "label": "Best Fingerprint",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "fingerprint"
+      }
+    }
   ],
   "products": [
-    {"asin": "B07KQPQMXS", "brand": "Schlage", "model": "Connect (Camelot trim)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave Plus", "entry": "Touchscreen keypad", "key": "Yes", "extras": "Snap 'n Stay install"},
-     "features": {"long_range": false, "fingerprint": false, "touchscreen": true, "auto_unlock": false},
-     "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
-     "pros": ["5,473 reviews", "Snap 'n Stay holds the deadbolt in place while you install", "Works with Ring Alarm and SmartThings", "Sold by Amazon"],
-     "cons": ["$197.00", "No Long Range", "Only 4 left in stock at capture time"]},
-    {"asin": "B0DWGXFS8H", "name": "Kwikset HomeConnect 620 Z-Wave Long Range Keypad Smart Lock, Ring Alarm Compatible, Satin Nickel", "brand": "Kwikset", "model": "HomeConnect 620", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "700 Series", "entry": "Keypad", "key": "Not stated in bullets", "extras": "Custom user codes"},
-     "features": {"long_range": true, "fingerprint": false, "touchscreen": false, "auto_unlock": false},
-     "verdict": "The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.",
-     "pros": ["Z-Wave Long Range", "S2 encryption and SmartStart", "Works with Ring Alarm"],
-     "cons": ["Sold by a third-party seller", "Basic keypad, no fingerprint", "4.1 stars"]},
-    {"asin": "B0DTBJJ8KR", "name": "Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black", "brand": "Kwikset", "model": "HomeConnect 918", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "700 Series", "entry": "Touchscreen", "key": "Not stated in bullets", "extras": "Contemporary design"},
-     "features": {"long_range": true, "fingerprint": false, "touchscreen": true, "auto_unlock": false},
-     "verdict": "Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.",
-     "pros": ["Touchscreen keypad", "Z-Wave Long Range", "100+ bought in the past month, sold by Amazon"],
-     "cons": ["$181.03", "Only 87 reviews", "Needs a Z-Wave hub"]},
-    {"asin": "B0GT9NHTNB", "brand": "ULTRALOQ", "model": "Bolt Z-Wave", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series (ZG28)", "entry": "Keypad", "key": "Not stated in bullets", "extras": "Remote access through your hub"},
-     "features": {"long_range": true, "fingerprint": false, "touchscreen": false, "auto_unlock": false},
-     "verdict": "A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.",
-     "pros": ["800 Series Long Range (Silicon Labs ZG28)", "Lists Home Assistant, SmartThings, and Alarm.com", "4.3 stars"],
-     "cons": ["Only 63 reviews", "Sold by the brand", "$149.99"]},
-    {"asin": "B07XHNZH2W", "brand": "Yale", "model": "Assure Lock Touchscreen (Z-Wave)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave", "entry": "Touchscreen", "key": "No (key-free)", "extras": "Fits doors 1-3/4 to 2-1/4 in."},
-     "features": {"long_range": false, "fingerprint": false, "touchscreen": true, "auto_unlock": false},
-     "verdict": "Yale's original Assure touchscreen with Z-Wave, guaranteed to fit standard doors.",
-     "pros": ["Easy install, guaranteed fit on standard doors", "Works with SmartThings, Ring Alarm, and other Z-Wave systems", "Sold by Amazon"],
-     "cons": ["No physical key", "$208.40", "Older Assure generation"]},
-    {"asin": "B0BMSVX3Z2", "name": "Yale Assure Lock 2 Touchscreen Deadbolt with Z-Wave, Key-Free, Black Suede (YRD450-ZW2-BSP)", "brand": "Yale", "model": "Assure Lock 2 Touchscreen (Z-Wave)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave", "entry": "Touchscreen, app, Auto-Unlock", "key": "No (key-free)", "extras": "Apple Watch unlock"},
-     "features": {"long_range": false, "fingerprint": false, "touchscreen": true, "auto_unlock": true},
-     "verdict": "The newer Assure 2 with Auto-Unlock and Apple Watch support, plus Z-Wave for your hub.",
-     "pros": ["Auto-Unlock when you arrive", "Unlock from an Apple Watch through the Yale Access app", "Works with SmartThings, Ring Alarm, and others"],
-     "cons": ["No physical key", "$229.99", "Only 38 reviews"]},
-    {"asin": "B0C2FQ3T5Z", "brand": "Yale", "model": "Assure Lock 2 Keypad (Z-Wave)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave", "entry": "Keypad, app, Auto-Unlock", "key": "Not stated in bullets", "extras": "Apple Watch unlock"},
-     "features": {"long_range": false, "fingerprint": false, "touchscreen": false, "auto_unlock": true},
-     "verdict": "The Assure 2 with a push-button keypad instead of a touchscreen.",
-     "pros": ["Auto-Unlock", "Physical buttons work with gloves", "100+ bought in the past month"],
-     "cons": ["3.8 stars", "$179.99", "Only about $15 less than the touchscreen model"]},
-    {"asin": "B0D97134GL", "brand": "Yale", "model": "Z-Wave fingerprint deadbolt", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave", "entry": "Fingerprint, keypad, Auto-Unlock", "key": "Not stated in bullets", "extras": "Scheduled and expiring codes"},
-     "features": {"long_range": false, "fingerprint": true, "touchscreen": false, "auto_unlock": true},
-     "verdict": "Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.",
-     "pros": ["Fingerprint unlock", "Scheduled and expiring access codes", "Works with SmartThings and Hubitat"],
-     "cons": ["3.4 stars", "$229.99", "Only 55 reviews"]}
+    {
+      "asin": "B07KQPQMXS",
+      "brand": "Schlage",
+      "model": "Connect (Camelot trim)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave Plus",
+        "entry": "Touchscreen keypad",
+        "key": "Yes",
+        "extras": "Snap 'n Stay install"
+      },
+      "features": {
+        "long_range": false,
+        "fingerprint": false,
+        "touchscreen": true,
+        "auto_unlock": false
+      },
+      "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
+      "pros": [
+        "5,474 reviews",
+        "Snap 'n Stay holds the deadbolt in place while you install",
+        "Works with Ring Alarm and SmartThings",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "$197.00",
+        "No Long Range",
+        "Only 4 left in stock at capture time"
+      ]
+    },
+    {
+      "asin": "B0DWGXFS8H",
+      "name": "Kwikset HomeConnect 620 Z-Wave Long Range Keypad Smart Lock, Ring Alarm Compatible, Satin Nickel",
+      "brand": "Kwikset",
+      "model": "HomeConnect 620",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "700 Series",
+        "entry": "Keypad",
+        "key": "Not stated in bullets",
+        "extras": "Custom user codes"
+      },
+      "features": {
+        "long_range": true,
+        "fingerprint": false,
+        "touchscreen": false,
+        "auto_unlock": false
+      },
+      "verdict": "The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.",
+      "pros": [
+        "Z-Wave Long Range",
+        "S2 encryption and SmartStart",
+        "Works with Ring Alarm"
+      ],
+      "cons": [
+        "Basic keypad, no fingerprint",
+        "4.1 stars"
+      ]
+    },
+    {
+      "asin": "B0DTBJJ8KR",
+      "name": "Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black",
+      "brand": "Kwikset",
+      "model": "HomeConnect 918",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "700 Series",
+        "entry": "Touchscreen",
+        "key": "Not stated in bullets",
+        "extras": "Contemporary design"
+      },
+      "features": {
+        "long_range": true,
+        "fingerprint": false,
+        "touchscreen": true,
+        "auto_unlock": false
+      },
+      "verdict": "Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.",
+      "pros": [
+        "Touchscreen keypad",
+        "Z-Wave Long Range",
+        "200+ bought in the past month, sold by Amazon"
+      ],
+      "cons": [
+        "$181.03",
+        "Only 88 reviews",
+        "Needs a Z-Wave hub"
+      ]
+    },
+    {
+      "asin": "B0GT9NHTNB",
+      "brand": "ULTRALOQ",
+      "model": "Bolt Z-Wave",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series (ZG28)",
+        "entry": "Keypad",
+        "key": "Not stated in bullets",
+        "extras": "Remote access through your hub"
+      },
+      "features": {
+        "long_range": true,
+        "fingerprint": false,
+        "touchscreen": false,
+        "auto_unlock": false
+      },
+      "verdict": "A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.",
+      "pros": [
+        "800 Series Long Range (Silicon Labs ZG28)",
+        "Lists Home Assistant, SmartThings, and Alarm.com",
+        "4.3 stars"
+      ],
+      "cons": [
+        "Only 63 reviews",
+        "Sold by the brand",
+        "$149.99"
+      ]
+    },
+    {
+      "asin": "B07XHNZH2W",
+      "brand": "Yale",
+      "model": "Assure Lock Touchscreen (Z-Wave)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave",
+        "entry": "Touchscreen",
+        "key": "No (key-free)",
+        "extras": "Fits doors 1-3/4 to 2-1/4 in."
+      },
+      "features": {
+        "long_range": false,
+        "fingerprint": false,
+        "touchscreen": true,
+        "auto_unlock": false
+      },
+      "verdict": "Yale's original Assure touchscreen with Z-Wave, guaranteed to fit standard doors.",
+      "pros": [
+        "Easy install, guaranteed fit on standard doors",
+        "Works with SmartThings, Ring Alarm, and other Z-Wave systems",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "No physical key",
+        "$208.40",
+        "Older Assure generation"
+      ]
+    },
+    {
+      "asin": "B0BMSVX3Z2",
+      "name": "Yale Assure Lock 2 Touchscreen Deadbolt with Z-Wave, Key-Free, Black Suede (YRD450-ZW2-BSP)",
+      "brand": "Yale",
+      "model": "Assure Lock 2 Touchscreen (Z-Wave)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave",
+        "entry": "Touchscreen, app, Auto-Unlock",
+        "key": "No (key-free)",
+        "extras": "Apple Watch unlock"
+      },
+      "features": {
+        "long_range": false,
+        "fingerprint": false,
+        "touchscreen": true,
+        "auto_unlock": true
+      },
+      "verdict": "The newer Assure 2 with Auto-Unlock and Apple Watch support, plus Z-Wave for your hub.",
+      "pros": [
+        "Auto-Unlock when you arrive",
+        "Unlock from an Apple Watch through the Yale Access app",
+        "Works with SmartThings, Ring Alarm, and others"
+      ],
+      "cons": [
+        "No physical key",
+        "$229.99",
+        "Only 38 reviews"
+      ]
+    },
+    {
+      "asin": "B07DXK99YS",
+      "name": "Kwikset SmartCode 912 Z-Wave Plus Keypad Lever Deadbolt Lock with SmartKey Security, Satin Nickel",
+      "brand": "Kwikset",
+      "model": "SmartCode 912",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave Plus",
+        "entry": "Keypad",
+        "key": "Yes, SmartKey",
+        "extras": "30 user codes, 30-second auto-lock, matching lever"
+      },
+      "features": {
+        "long_range": false,
+        "fingerprint": false,
+        "touchscreen": false,
+        "auto_unlock": false
+      },
+      "verdict": "A keypad deadbolt that comes with a matching lever handle, for doors where you want the set to match.",
+      "pros": [
+        "Lever handle included",
+        "Up to 30 user codes",
+        "Auto-locks 30 seconds after entry",
+        "SmartKey rekeying"
+      ],
+      "cons": [
+        "Z-Wave Plus, not Long Range",
+        "Needs a Z-Wave hub",
+        "4 AA batteries"
+      ]
+    },
+    {
+      "asin": "B0D97134GL",
+      "brand": "Yale",
+      "model": "Z-Wave fingerprint deadbolt",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave",
+        "entry": "Fingerprint, keypad, Auto-Unlock",
+        "key": "Not stated in bullets",
+        "extras": "Scheduled and expiring codes"
+      },
+      "features": {
+        "long_range": false,
+        "fingerprint": true,
+        "touchscreen": false,
+        "auto_unlock": true
+      },
+      "verdict": "Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.",
+      "pros": [
+        "Fingerprint unlock",
+        "Scheduled and expiring access codes",
+        "Works with SmartThings and Hubitat"
+      ],
+      "cons": [
+        "3.4 stars",
+        "$229.99",
+        "Only 55 reviews"
+      ]
+    }
   ],
   "avoid": []
 }
