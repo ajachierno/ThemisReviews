@@ -50,9 +50,29 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Kit", "kind": "budget", "rule": {"type": "feature", "key": "multi"}},
-    {"label": "Best Direct Wi-Fi Sensor", "kind": "premium", "rule": {"type": "feature", "key": "direct_wifi"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Kit",
+      "kind": "budget",
+      "rule": {
+        "type": "feature",
+        "key": "multi"
+      }
+    },
+    {
+      "label": "Best Direct Wi-Fi Sensor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "direct_wifi"
+      }
+    }
   ],
   "products": [
     {
@@ -82,7 +102,7 @@
         "No hub needed",
         "1 m probe also watches water levels in tubs or tanks",
         "Alexa, Google, SmartThings, and IFTTT",
-        "1,972 reviews"
+        "1,982 reviews"
       ],
       "cons": [
         "Wi-Fi limits battery life to about 2 years",
@@ -146,7 +166,7 @@
         "Three sensors plus base for $36.09",
         "Sensor and base both sound alarms",
         "Long sensor range",
-        "2,315 reviews, 500+ bought in the past month"
+        "2,317 reviews, 500+ bought in the past month"
       ],
       "cons": [
         "No voice assistant or smart home integration named",
@@ -209,7 +229,7 @@
       "pros": [
         "LoRa reaches about 2,000 ft in open air",
         "Works without your Wi-Fi or internet for local alerts",
-        "4.6 stars from 7,004 reviews"
+        "4.6 stars from 7,012 reviews"
       ],
       "cons": [
         "YoLink hub not included",
@@ -241,7 +261,7 @@
         "105 dB alarm",
         "Up to 5-year battery",
         "SMS, app, and email alerts",
-        "3K+ bought in the past month"
+        "4K+ bought in the past month"
       ],
       "cons": [
         "Needs Govee's gateway",
@@ -336,7 +356,7 @@
       },
       "verdict": "A cheap, well-rated sensor for homes already running a Tapo hub.",
       "pros": [
-        "4.6 stars, $14.99",
+        "4.7 stars, $14.99",
         "Siren in about 1 second",
         "Can sound the hub's alarm too"
       ],

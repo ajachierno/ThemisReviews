@@ -107,7 +107,7 @@ PAGES = {
         "Window air conditioners with Wi-Fi, app control, and voice control, ranked.",
         "We pulled the window air conditioners on Amazon with Wi-Fi control and scored them on rating, review volume, and features: quiet U-shaped designs, Energy Star, and Alexa and Google support.",
         10000, AC_GUIDE),
-    "wifi-fans": _p("fans", "Fans", "fan", "The 10 Best Smart Fans",
+    "wifi-fans": _p("fans", "Fans", "fan", "The Best Smart Fans",
         "Wi-Fi tower fans with app and voice control, ranked.",
         "We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.",
         20000, TOWER_FAN_GUIDE),

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Dehumidifiers",
- "data_captured": "2026-11-28",
- "updated": "2026-11-28",
+ "data_captured": "2026-11-29",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,7 +45,7 @@
    "asin": "B0GL7QFBJ9",
    "name": "Midea 50 Pint Dehumidifier",
    "price": 208.99,
-   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 284 reviews, $208.99."
+   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 285 reviews, $208.99."
   },
   {
    "label": "Best With a Pump",
@@ -58,8 +58,8 @@
    "label": "Best Compact",
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
-   "price": 111.94,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,249 reviews, $111.94."
+   "price": 174.99,
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $174.99."
   }
  ],
  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
@@ -88,7 +88,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The same Midea with a pump, for basements without a floor drain.",
    "pros": [
     "Built-in pump",
@@ -125,7 +125,7 @@
    "price": 208.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 284,
+   "reviews_count": 285,
    "score": 88,
    "awards": [
     "Best for Large Basements"
@@ -148,7 +148,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 284 reviews",
+    "Only 285 reviews",
     "No pump",
     "$208.99"
    ],
@@ -174,10 +174,10 @@
    "name": "Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "22 Pint Dehumidifier",
-   "price": 111.94,
+   "price": 174.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7249,
+   "reviews_count": 7256,
    "score": 82,
    "awards": [
     "Best Compact"
@@ -192,17 +192,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": null,
    "verdict": "An all-round smart dehumidifier for a bedroom or small basement.",
    "pros": [
-    "7,249 reviews",
+    "7,256 reviews",
     "Alexa and Google",
     "Energy Star"
    ],
    "cons": [
     "22 pints",
     "No pump",
-    "$111.94"
+    "$174.99"
    ],
    "specs": {
     "capacity": "22 pints/day",
@@ -229,7 +229,7 @@
    "price": 187.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 48,
+   "reviews_count": 49,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -239,7 +239,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "Dreo's current listing of its Energy Star dehumidifier, with real-time energy tracking and a 41 dB low setting in the app.",
    "pros": [
     "Energy tracking in the app",
@@ -247,7 +247,7 @@
     "$187.97, sold by Amazon"
    ],
    "cons": [
-    "Only 48 reviews on this listing",
+    "Only 49 reviews on this listing",
     "Voice control isn't in the bullets",
     "No pump"
    ],
@@ -269,56 +269,6 @@
   },
   {
    "rank": 5,
-   "asin": "B08ZMY8BC8",
-   "name": "Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
-   "brand": "Midea",
-   "model": "Cube 20 Pint",
-   "price": 152.98,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 2593,
-   "score": 79,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "SmartHome app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A compact cube that tucks its bucket underneath.",
-   "pros": [
-    "Compact",
-    "Alexa and Google",
-    "2,593 reviews"
-   ],
-   "cons": [
-    "4.1 stars",
-    "20 pints",
-    "$152.98"
-   ],
-   "specs": {
-    "capacity": "20 pints/day",
-    "coverage": "Up to 1,500 sq. ft.",
-    "drain": "Stacked bucket or hose",
-    "app": "Midea SmartHome"
-   },
-   "features": {
-    "big": false,
-    "pump": false,
-    "voice": true,
-    "energy_star": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61pkRwPkWkL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8"
-  },
-  {
-   "rank": 6,
    "asin": "B0DFZHBSZX",
    "name": "Frigidaire 22-Pint Portable Dehumidifier with Wi-Fi, Energy Star, Custom Humidity Control, Auto Shut Off",
    "brand": "Frigidaire",
@@ -367,6 +317,56 @@
    "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0DFZHBSZX"
   },
   {
+   "rank": 6,
+   "asin": "B08ZMY8BC8",
+   "name": "Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
+   "brand": "Midea",
+   "model": "Cube 20 Pint",
+   "price": 152.98,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 2596,
+   "score": 78,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "SmartHome app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "A compact cube that tucks its bucket underneath.",
+   "pros": [
+    "Compact",
+    "Alexa and Google",
+    "2,596 reviews"
+   ],
+   "cons": [
+    "4.0 stars",
+    "20 pints",
+    "$152.98"
+   ],
+   "specs": {
+    "capacity": "20 pints/day",
+    "coverage": "Up to 1,500 sq. ft.",
+    "drain": "Stacked bucket or hose",
+    "app": "Midea SmartHome"
+   },
+   "features": {
+    "big": false,
+    "pump": false,
+    "voice": true,
+    "energy_star": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61pkRwPkWkL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8"
+  },
+  {
    "rank": 7,
    "asin": "B0BR7RHQB9",
    "name": "GoveeLife Dehumidifier for Home 4,500ft², 50 to 137 Pints, 2.0Gal Bucket",
@@ -375,7 +375,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1622,
+   "reviews_count": 1624,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -388,12 +388,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A big-capacity unit with app, voice, and touch control.",
    "pros": [
     "Alexa and Google",
     "2-gallon bucket",
-    "1,622 reviews"
+    "1,624 reviews"
    ],
    "cons": [
     "4.0 stars",
@@ -533,7 +533,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "LG's 50-pint unit, controlled in the ThinQ app with your other LG appliances.",
    "pros": [
     "LG ThinQ app",
@@ -578,6 +578,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

@@ -13,7 +13,7 @@
  },
  "product_type": "Video doorbells",
  "data_captured": "2026-11-29",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,23 +34,75 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0B7S1HMPC",
-   "name": "Reolink Video Doorbell PoE V2",
-   "price": 95.99,
-   "why": "Highest score on the page (95): 4.4 stars from 1,587 reviews, $95.99."
+   "asin": "B0D8MKQ5RC",
+   "name": "Tapo D225",
+   "price": 84.99,
+   "why": "Highest score on the page (95): 4.4 stars from 2,386 reviews, $84.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0G62LKVGT",
    "name": "Blink Wired Doorbell 2K+",
    "price": 21.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $39.99 each): 4.2 stars from 1,944 reviews, $21.99."
+   "why": "Highest score (84) among the cheapest third of picks (up to $39.99 each): 4.2 stars from 1,993 reviews, $21.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
  "products": [
   {
    "rank": 1,
+   "asin": "B0D8MKQ5RC",
+   "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
+   "brand": "Tapo",
+   "model": "D225",
+   "price": 84.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 2386,
+   "score": 95,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "3K+ bought in past month",
+   "verdict": "The most complete doorbell for the money: wired or battery, local storage, and a chime included.",
+   "pros": [
+    "Wired or battery",
+    "Chime included",
+    "microSD storage, no subscription required",
+    "4.4 stars, sold by Amazon"
+   ],
+   "cons": [
+    "$84.99",
+    "Some smart detection needs Tapo Care",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "resolution": "2K+",
+    "power": "Wired or battery",
+    "storage": "microSD or cloud",
+    "extras": "No subscription required"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "chime": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61xWooax3rL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC"
+  },
+  {
+   "rank": 2,
    "asin": "B0B7S1HMPC",
    "name": "REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2",
    "brand": "Reolink",
@@ -58,11 +110,9 @@
    "price": 95.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1587,
+   "reviews_count": 1591,
    "score": 95,
-   "awards": [
-    "Best Overall"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant"
    ],
@@ -72,7 +122,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A wired Ethernet doorbell with local storage, for homes that want no Wi-Fi and no cloud.",
    "pros": [
     "Power over Ethernet, no Wi-Fi to drop",
@@ -101,56 +151,6 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0B7S1HMPC"
   },
   {
-   "rank": 2,
-   "asin": "B0D8MKQ5RC",
-   "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
-   "brand": "Tapo",
-   "model": "D225",
-   "price": 84.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 2382,
-   "score": 94,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "The most complete doorbell for the money: wired or battery, local storage, and a chime included.",
-   "pros": [
-    "Wired or battery",
-    "Chime included",
-    "microSD storage, no subscription required",
-    "4.3 stars, sold by Amazon"
-   ],
-   "cons": [
-    "$84.99",
-    "Some smart detection needs Tapo Care",
-    "2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "resolution": "2K+",
-    "power": "Wired or battery",
-    "storage": "microSD or cloud",
-    "extras": "No subscription required"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "chime": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61xWooax3rL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC"
-  },
-  {
    "rank": 3,
    "asin": "B0CD7NT4Y9",
    "name": "eufy Security Video Doorbell E340, Dual Cameras, 2K FHD, 8GB Local Storage",
@@ -159,7 +159,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 6844,
+   "reviews_count": 6862,
    "score": 92,
    "awards": [],
    "works_with": [
@@ -172,13 +172,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "Two cameras, one looking down at packages, with local storage and no subscription.",
    "pros": [
     "Second camera watches packages",
     "8 GB local storage",
     "Chime included",
-    "4K+ bought in the past month"
+    "8K+ bought in the past month"
    ],
    "cons": [
     "4.1 stars",
@@ -209,7 +209,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1605,
+   "reviews_count": 1619,
    "score": 90,
    "awards": [],
    "works_with": [
@@ -224,7 +224,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A HomeKit Secure Video doorbell with a chime and local storage.",
    "pros": [
     "HomeKit Secure Video",
@@ -260,7 +260,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3927,
+   "reviews_count": 3949,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -275,7 +275,7 @@
    "pros": [
     "No subscription required",
     "8 GB local storage",
-    "3K+ bought in the past month"
+    "2K+ bought in the past month"
    ],
    "cons": [
     "Voice assistants aren't named",
@@ -306,7 +306,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1944,
+   "reviews_count": 1993,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -358,7 +358,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 9631,
+   "reviews_count": 9860,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -408,7 +408,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3617,
+   "reviews_count": 3658,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -457,7 +457,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2098,
+   "reviews_count": 2108,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
    "verdict": "Ring's top wired doorbell, with 4K and 10x zoom.",
    "pros": [
     "4K with 10x zoom",
-    "9K+ bought in the past month",
+    "10K+ bought in the past month",
     "Sold by Amazon"
    ],
    "cons": [
@@ -506,7 +506,7 @@
    "price": 28.02,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2055,
+   "reviews_count": 2069,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -520,12 +520,12 @@
     "hub": true,
     "subscription": false
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.",
    "pros": [
     "Wired or battery",
     "Apple Home, Alexa, and Google",
-    "$28.02, 4K+ bought last month"
+    "$28.02, 5K+ bought last month"
    ],
    "cons": [
     "4.1 stars",
@@ -557,7 +557,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 4061,
+   "reviews_count": 4102,
    "flag": "Cloud-only storage, power source never stated",
    "verdict": "It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.",
    "reasons": [
@@ -584,6 +584,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "New Best Overall: Tapo D225.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

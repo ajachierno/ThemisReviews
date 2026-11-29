@@ -13,7 +13,7 @@
  },
  "product_type": "Fan controls",
  "data_captured": "2026-11-29",
- "updated": "2026-11-26",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B086PSPP4X",
    "name": "Treatlife Fan + dimmer combo (2-pack)",
    "price": 58.94,
-   "why": "Highest score on the page (90): 4.4 stars from 1,429 reviews, $58.94."
+   "why": "Highest score on the page (90): 4.4 stars from 1,430 reviews, $58.94."
   }
  ],
  "systems_note": "TP-Link Kasa and Tuya/Smart Life fan controls also have official Home Assistant integrations. Ring's Smart Fan Control isn't here because it connects over Amazon Sidewalk, not Wi-Fi.",
@@ -52,7 +52,7 @@
    "price": 58.94,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1429,
+   "reviews_count": 1430,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -68,11 +68,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Two Treatlife combos for two fans.",
    "pros": [
     "2 switches",
-    "1,429 reviews",
+    "1,430 reviews",
     "Fan and light in one"
    ],
    "cons": [
@@ -158,7 +158,7 @@
    "price": 32.29,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4752,
+   "reviews_count": 4753,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -172,10 +172,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed fan-and-light combo, for Alexa and Google homes.",
    "pros": [
-    "4,752 reviews",
+    "4,753 reviews",
     "Fan speeds and light dimming",
     "$32.29"
    ],
@@ -209,7 +209,7 @@
    "price": 15.92,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 185,
+   "reviews_count": 186,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -222,7 +222,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Goes inside the fan canopy and adds a 433 MHz remote, so the wall switch stays as it is.",
    "pros": [
     "$15.92",
@@ -410,7 +410,7 @@
    "price": 22.39,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 286,
+   "reviews_count": 287,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -461,7 +461,7 @@
    "price": 34.39,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 160,
+   "reviews_count": 161,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Leviton's quiet Wi-Fi fan control, with LEDs that show the speed.",
    "pros": [
     "Quiet 4-speed control",
@@ -511,7 +511,7 @@
    "price": 30.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 140,
+   "reviews_count": 141,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -523,7 +523,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap fan speed switch for Alexa-only homes.",
    "pros": [
     "$30.95",
@@ -532,7 +532,7 @@
    ],
    "cons": [
     "Alexa only",
-    "Only 140 reviews",
+    "Only 141 reviews",
     "Fan only"
    ],
    "specs": {
@@ -568,6 +568,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

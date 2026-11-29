@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Ceiling lights",
- "data_captured": "2026-11-25",
- "updated": "2026-11-25",
+ "data_captured": "2026-11-29",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0F2165SNY",
    "name": "Govee RGBIC Recessed Light 4-inch",
    "price": 99.99,
-   "why": "Highest score on the page (96): 4.5 stars from 405 reviews, $99.99."
+   "why": "Highest score on the page (96): 4.5 stars from 407 reviews, $99.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0C4FBK4RY",
    "name": "Govee Smart Recessed Lighting 4-inch",
    "price": 84.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $21.25 each): 4.6 stars from 1,250 reviews, $84.99."
+   "why": "Highest score (84) among the cheapest third of picks (up to $21.25 each): 4.6 stars from 1,252 reviews, $84.99."
   }
  ],
  "systems_note": "HALO and Philips lights use WiZ, which has an official Home Assistant integration.",
@@ -59,7 +59,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 405,
+   "reviews_count": 407,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -79,7 +79,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Downlights with a glowing color ring around the edge, and Matter.",
    "pros": [
     "Matter",
@@ -89,7 +89,7 @@
    "cons": [
     "$99.99",
     "2.4 GHz Wi-Fi only",
-    "Only 405 reviews"
+    "Only 407 reviews"
    ],
    "specs": {
     "size": "4 in",
@@ -131,7 +131,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A slim wafer that mounts below the ceiling with no housing, rated for damp and wet spots.",
    "pros": [
     "Apple HomeKit",
@@ -168,7 +168,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1250,
+   "reviews_count": 1252,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -218,7 +218,7 @@
    "price": 84.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1250,
+   "reviews_count": 1252,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -371,7 +371,7 @@
    "price": 98.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 101,
+   "reviews_count": 103,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -392,7 +392,7 @@
     "Group control"
    ],
    "cons": [
-    "Only 101 reviews",
+    "Only 103 reviews",
     "Pack size isn't in the title",
     "$98.99"
    ],
@@ -470,7 +470,7 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1320,
+   "reviews_count": 1319,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -488,7 +488,7 @@
    "pros": [
     "About $15 per light",
     "Sold by Amazon",
-    "1,320 reviews"
+    "1,319 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -520,7 +520,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 124,
+   "reviews_count": 127,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -577,6 +577,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

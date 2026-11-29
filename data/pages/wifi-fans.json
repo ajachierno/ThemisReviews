@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Smart Fans",
+  "title": "The Best Smart Fans",
   "subtitle": "Wi-Fi tower fans with app and voice control, ranked.",
   "intro": "We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.",
   "reviews_ceiling": 20000,
@@ -59,8 +59,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0CS5YG5YV",
-      "why": "Highest score on the page (96): 4.6 stars from 980 reviews, $117.99."
+      "asin": "B0CKQNHK1H",
+      "why": "Highest score on the page (90): 4.5 stars from 14,750 reviews, $129.99."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0BRKPCJ7P",
-      "why": "Highest score (84) among the cheapest third of picks (up to $89.99 each): 4.5 stars from 29,972 reviews, $89.99."
+      "why": "Highest score (84) among the cheapest third of picks (up to $89.99 each): 4.5 stars from 29,973 reviews, $89.99."
     },
     {
       "label": "Best Premium",
@@ -77,18 +77,8 @@
       "rule": {
         "type": "premium"
       },
-      "asin": "B0CKQNHK1H",
-      "why": "Highest score (90) among the priciest third of picks: 4.5 stars from 14,716 reviews, $129.99."
-    },
-    {
-      "label": "Best Wide Oscillation",
-      "kind": "special",
-      "rule": {
-        "type": "feature",
-        "key": "wide"
-      },
       "asin": "B09M8PMW26",
-      "why": "Highest score of the picks that fit this award (88): 4.5 stars from 6,144 reviews, $110.49."
+      "why": "Highest score (88) among the priciest third of picks: 4.5 stars from 6,148 reviews, $110.49."
     }
   ],
   "products": [
@@ -128,8 +118,8 @@
       "image": "https://m.media-amazon.com/images/I/71dOQTuap6L._AC_SL1500_.jpg",
       "price": 99.95,
       "rating": 4.5,
-      "reviews_count": 29972,
-      "bought": "100+ bought in past month"
+      "reviews_count": 29973,
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0BRKPCJ7P",
@@ -167,7 +157,7 @@
       "image": "https://m.media-amazon.com/images/I/71KilhRg6yL._AC_SL1500_.jpg",
       "price": 89.99,
       "rating": 4.5,
-      "reviews_count": 29972,
+      "reviews_count": 29973,
       "bought": "200+ bought in past month"
     },
     {
@@ -190,7 +180,7 @@
       },
       "verdict": "DREO's most-reviewed fan, with a DC motor and app control.",
       "pros": [
-        "98,640 reviews",
+        "98,717 reviews",
         "Brushless DC motor",
         "$79.91"
       ],
@@ -203,8 +193,8 @@
       "image": "https://m.media-amazon.com/images/I/71Nr3rT+LML._AC_SL1500_.jpg",
       "price": 79.91,
       "rating": 4.6,
-      "reviews_count": 98640,
-      "bought": "900+ bought in past month"
+      "reviews_count": 98717,
+      "bought": "800+ bought in past month"
     },
     {
       "asin": "B09M8PMW26",
@@ -231,7 +221,7 @@
       "pros": [
         "120° oscillation, adjustable",
         "DC motor",
-        "900+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "$110.49",
@@ -242,8 +232,8 @@
       "image": "https://m.media-amazon.com/images/I/71lLJhwij2L._AC_SL1500_.jpg",
       "price": 110.49,
       "rating": 4.5,
-      "reviews_count": 6144,
-      "bought": "900+ bought in past month"
+      "reviews_count": 6148,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0DG8PNJDD",
@@ -268,7 +258,7 @@
       },
       "verdict": "42-inch-class airflow in a shorter body.",
       "pros": [
-        "4.6 stars from 4,622 reviews",
+        "4.6 stars from 4,628 reviews",
         "28 ft/s airflow",
         "DC motor"
       ],
@@ -281,7 +271,7 @@
       "image": "https://m.media-amazon.com/images/I/71vgZjQLQVL._AC_SL1500_.jpg",
       "price": 109.99,
       "rating": 4.6,
-      "reviews_count": 4622,
+      "reviews_count": 4628,
       "bought": "100+ bought in past month"
     },
     {
@@ -320,46 +310,7 @@
       "image": "https://m.media-amazon.com/images/I/51nhmEVUjsL._AC_SL1254_.jpg",
       "price": 129.99,
       "rating": 4.5,
-      "reviews_count": 14716,
-      "bought": "100+ bought in past month"
-    },
-    {
-      "asin": "B0CS5YG5YV",
-      "brand": "GoveeLife",
-      "model": "42-inch Tower Fan (150°)",
-      "systems": [
-        "alexa",
-        "google-home"
-      ],
-      "systems_label": "GoveeLife app",
-      "specs": {
-        "height": "42 in",
-        "oscillation": "30° to 150°",
-        "noise": "27 dB",
-        "extras": "Thermostat sensor, aroma pad, ambient light"
-      },
-      "features": {
-        "dc": true,
-        "quiet": true,
-        "wide": true,
-        "voice": true
-      },
-      "verdict": "The most features in one fan: thermostat mode, aroma pad, and a 150° sweep.",
-      "pros": [
-        "150° oscillation",
-        "Built-in temperature sensor",
-        "Works with Siri as well"
-      ],
-      "cons": [
-        "$117.99",
-        "2.4 GHz Wi-Fi only",
-        "Only 980 reviews"
-      ],
-      "name": "GoveeLife 42 in. Tower Fan, 150 Deg Oscillation, 5 Modes 12 Speeds, Silver",
-      "image": "https://m.media-amazon.com/images/I/61dWsEA5l-L._AC_SL1500_.jpg",
-      "price": 117.99,
-      "rating": 4.6,
-      "reviews_count": 980,
+      "reviews_count": 14750,
       "bought": "100+ bought in past month"
     },
     {
@@ -385,21 +336,21 @@
       },
       "verdict": "A shorter GoveeLife fan for a desk or nightstand corner.",
       "pros": [
-        "$67.44",
+        "$69.99",
         "Alexa, Google, and Siri",
-        "200+ bought in the past month"
+        "50+ bought in the past month"
       ],
       "cons": [
         "AC motor",
         "75° oscillation",
         "29 dB"
       ],
-      "name": "GoveeLife 36 in. Black Tower Fan for Bedroom, 5 Modes 8 Speeds up to 25ft/s",
-      "image": "https://m.media-amazon.com/images/I/61M0yziaVlL._AC_SL1500_.jpg",
-      "price": 67.44,
+      "name": "GoveeLife 36 in. White Tower Fan for Bedroom, 5 Modes 8 Speeds up to 25ft/s",
+      "image": "https://m.media-amazon.com/images/I/61yxIiW1g8L._AC_SL1500_.jpg",
+      "price": 69.99,
       "rating": 4.4,
-      "reviews_count": 768,
-      "bought": "100+ bought in past month"
+      "reviews_count": 772,
+      "bought": "50+ bought in past month"
     },
     {
       "asin": "B0F8Q1GY69",
@@ -429,7 +380,7 @@
         "$99.96"
       ],
       "cons": [
-        "Only 281 reviews",
+        "Only 282 reviews",
         "Sold by a third party",
         "90° oscillation"
       ],
@@ -437,8 +388,8 @@
       "image": "https://m.media-amazon.com/images/I/61IJZEdIKcL._AC_SL1500_.jpg",
       "price": 99.96,
       "rating": 4.5,
-      "reviews_count": 281,
-      "bought": "50+ bought in past month"
+      "reviews_count": 282,
+      "bought": null
     }
   ],
   "avoid": [],

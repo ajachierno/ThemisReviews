@@ -81,7 +81,7 @@ PAGES = {
         "Thermostats that work with every major smart home platform.",
         "We pulled the Matter smart thermostats selling on Amazon and scored them on rating, review volume, and features. Matter thermostats can be controlled from Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.",
         30000, THERMO_GUIDE),
-    "wifi-indoor-cameras": _p("indoor-cameras", "Indoor cameras", "camera", "The 10 Best Indoor Wi-Fi Security Cameras",
+    "wifi-indoor-cameras": _p("indoor-cameras", "Indoor cameras", "camera", "The Best Indoor Wi-Fi Security Cameras",
         "Indoor cameras for home security, pets, and babies, ranked from live Amazon data.",
         "We pulled the best-selling indoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: pan and tilt, local storage, and resolution.",
         45000, CAM_GUIDE),

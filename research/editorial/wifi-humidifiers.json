@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Large Rooms", "kind": "premium", "rule": {"type": "feature", "key": "big"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Large Rooms",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "big"
+      }
+    }
   ],
   "products": [
     {
@@ -67,9 +86,9 @@
       },
       "verdict": "The bedroom humidifier to get: quiet, simple, and works with Alexa and Google.",
       "pros": [
-        "12,507 reviews",
+        "12,557 reviews",
         "Alexa and Google",
-        "9K+ bought in the past month"
+        "10K+ bought in the past month"
       ],
       "cons": [
         "Cool mist only",
@@ -102,7 +121,7 @@
       "pros": [
         "$29.99",
         "Auto humidity",
-        "5K+ bought in the past month"
+        "6K+ bought in the past month"
       ],
       "cons": [
         "4.2 stars",
@@ -132,7 +151,7 @@
       },
       "verdict": "The most-reviewed smart humidifier, with an auto mode.",
       "pros": [
-        "64,711 reviews",
+        "64,793 reviews",
         "Auto mode",
         "Quiet"
       ],
@@ -166,7 +185,7 @@
       "pros": [
         "6.2 L tank",
         "26 dB",
-        "7K+ bought in the past month"
+        "10K+ bought in the past month"
       ],
       "cons": [
         "Cool mist only",
@@ -196,11 +215,11 @@
       "pros": [
         "Warm and cool mist",
         "Auto humidity",
-        "4,513 reviews"
+        "4,523 reviews"
       ],
       "cons": [
         "Voice control isn't in the bullets",
-        "4.3 stars",
+        "4.2 stars",
         "$75.91"
       ]
     },
@@ -232,7 +251,7 @@
         "Alexa and Google"
       ],
       "cons": [
-        "Only 600 reviews",
+        "Only 602 reviews",
         "$56.98",
         "Govee Home app"
       ]
@@ -261,7 +280,7 @@
       "pros": [
         "Warm and cool mist",
         "Auto humidity",
-        "45,436 reviews"
+        "45,455 reviews"
       ],
       "cons": [
         "$93.49",
@@ -298,7 +317,7 @@
       ],
       "cons": [
         "$94.93",
-        "Only 1,028 reviews",
+        "Only 1,029 reviews",
         "Large footprint"
       ]
     },
@@ -326,12 +345,12 @@
       "pros": [
         "Evaporative, no white dust",
         "19 dB",
-        "3K+ bought in the past month"
+        "7K+ bought in the past month"
       ],
       "cons": [
         "$109.99",
         "Wick filters to replace",
-        "Only 4,228 reviews"
+        "Only 4,503 reviews"
       ]
     },
     {
@@ -356,10 +375,10 @@
       "pros": [
         "11 L, 100-hour runtime",
         "21 dB",
-        "1K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
-        "Only 179 reviews",
+        "Only 188 reviews",
         "Voice control isn't in the bullets",
         "$94.96"
       ]

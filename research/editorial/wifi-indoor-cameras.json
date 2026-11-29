@@ -48,10 +48,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Alexa", "kind": "special", "rule": {"type": "system", "key": "alexa"}},
-    {"label": "Best No Subscription", "kind": "premium", "rule": {"type": "feature", "key": "local_storage"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Alexa",
+      "kind": "special",
+      "rule": {
+        "type": "system",
+        "key": "alexa"
+      }
+    },
+    {
+      "label": "Best No Subscription",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "local_storage"
+      }
+    }
   ],
   "products": [
     {
@@ -77,7 +103,7 @@
       "pros": [
         "2K with pan and tilt",
         "microSD recording, no subscription needed",
-        "23,781 reviews, 3K+ bought in the past month",
+        "23,831 reviews, 3K+ bought in the past month",
         "Sold by Amazon"
       ],
       "cons": [
@@ -109,44 +135,12 @@
       "pros": [
         "$16.99",
         "microSD recording",
-        "29,587 reviews, 10K+ bought in the past month"
+        "29,636 reviews, 10K+ bought in the past month"
       ],
       "cons": [
         "1080p",
         "Fixed view",
         "Wired only"
-      ]
-    },
-    {
-      "asin": "B0B6GLQJMV",
-      "brand": "Ring",
-      "model": "Indoor Cam (newest)",
-      "systems": [
-        "alexa",
-        "home-assistant"
-      ],
-      "specs": {
-        "resolution": "1080p",
-        "storage": "Cloud (Ring subscription)",
-        "power": "Wired",
-        "pack": "1 camera"
-      },
-      "features": {
-        "pan_tilt": false,
-        "local_storage": false,
-        "high_res": false
-      },
-      "verdict": "The most-reviewed indoor camera, and the natural pick for Ring and Alexa homes.",
-      "pros": [
-        "4.7 stars from 47,560 reviews",
-        "Works with Alexa and Ring Alarm",
-        "Privacy cover",
-        "10K+ bought in the past month"
-      ],
-      "cons": [
-        "Recording history needs a Ring subscription",
-        "1080p",
-        "No local storage"
       ]
     },
     {
@@ -172,7 +166,7 @@
       "pros": [
         "Pan and tilt",
         "microSD recording",
-        "34,509 reviews"
+        "34,523 reviews"
       ],
       "cons": [
         "1080p",
@@ -205,7 +199,7 @@
         "4K resolution",
         "No subscription required",
         "Works with Apple HomeKit, Alexa, and Google",
-        "3K+ bought in the past month"
+        "6K+ bought in the past month"
       ],
       "cons": [
         "$49.99",
@@ -269,7 +263,7 @@
       ],
       "cons": [
         "The listing doesn't name voice assistants",
-        "Only 771 reviews",
+        "Only 777 reviews",
         "$54.99"
       ]
     },
@@ -300,7 +294,7 @@
       ],
       "cons": [
         "Sold by a reseller at capture time",
-        "4.2 stars",
+        "4.3 stars",
         "HomeKit Secure Video needs iCloud+"
       ]
     },
@@ -326,7 +320,7 @@
       "pros": [
         "2K with tilt",
         "$26.59",
-        "11,878 reviews"
+        "11,897 reviews"
       ],
       "cons": [
         "2.4 GHz Wi-Fi only",

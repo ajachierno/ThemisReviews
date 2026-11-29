@@ -42,24 +42,24 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0FQYM9DQS",
-   "name": "Chamberlain Belt Drive myQ Opener 1/2 HP",
-   "price": 219.0,
-   "why": "Highest score (83) among the cheapest third of picks (up to $227.00 each): 4.4 stars from 229 reviews, $219.00."
-  },
-  {
-   "label": "Best with Camera",
    "asin": "B0FQYSF58M",
    "name": "Chamberlain Belt Drive myQ Opener 3/4 HP with camera",
    "price": 252.79,
-   "why": "Highest score (87) among picks marked Yes for Camera: 4.2 stars from 291 reviews, $252.79."
+   "why": "Highest score (87) among the cheapest third of picks (up to $252.79 each): 4.2 stars from 296 reviews, $252.79."
+  },
+  {
+   "label": "Best with Camera",
+   "asin": "B0G95ZTYDG",
+   "name": "Chamberlain 1 HP Belt Drive myQ Opener with camera",
+   "price": 308.74,
+   "why": "Highest score (84) among picks marked Yes for Camera: 4.5 stars from 40 reviews, $308.74."
   },
   {
    "label": "Best Premium",
    "asin": "B0C7K97GX2",
    "name": "Chamberlain Wall Mount myQ Opener",
    "price": 458.15,
-   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 655 reviews, $458.15."
+   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 656 reviews, $458.15."
   }
  ],
  "systems_note": "Chamberlain, LiftMaster, and Craftsman openers use the myQ app. Genie openers use Aladdin Connect, which also has an official Home Assistant integration.",
@@ -90,7 +90,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.",
    "pros": [
     "5,111 reviews",
@@ -127,10 +127,10 @@
    "price": 252.79,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 291,
+   "reviews_count": 296,
    "score": 87,
    "awards": [
-    "Best with Camera"
+    "Best Budget"
    ],
    "works_with": [],
    "works_with_note": "myQ app",
@@ -176,7 +176,7 @@
    "price": 458.15,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 655,
+   "reviews_count": 656,
    "score": 84,
    "awards": [
     "Best Premium"
@@ -188,12 +188,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.",
    "pros": [
     "No ceiling rail",
     "Handles tall and heavy doors",
-    "4.5 stars from 655 reviews"
+    "4.5 stars from 656 reviews"
    ],
    "cons": [
     "$458.15",
@@ -227,7 +227,9 @@
    "rating": 4.5,
    "reviews_count": 40,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best with Camera"
+   ],
    "works_with": [],
    "works_with_note": "myQ app",
    "works_without": {
@@ -235,7 +237,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A 1 HP motor for heavy doors, with a camera and a 10-year warranty.",
    "pros": [
     "10-year motor and belt warranty",
@@ -272,11 +274,9 @@
    "price": 219.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 229,
+   "reviews_count": 232,
    "score": 83,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "myQ app",
    "works_without": {
@@ -294,7 +294,7 @@
    "cons": [
     "One bulb socket, bulb sold separately",
     "1/2 HP",
-    "Only 229 reviews"
+    "Only 232 reviews"
    ],
    "specs": {
     "drive": "Belt",
@@ -321,7 +321,7 @@
    "price": 260.18,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2052,
+   "reviews_count": 2054,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -335,11 +335,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A quiet belt drive that comes with a wireless keypad.",
    "pros": [
     "Keypad included",
-    "2,052 reviews",
+    "2,054 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -369,7 +369,7 @@
    "name": "Chamberlain Chain Drive myQ Garage Door Opener, 3/4HP w/Fixed Camera",
    "brand": "Chamberlain",
    "model": "Chain Drive myQ Opener 3/4 HP with camera",
-   "price": 204.0,
+   "price": 266.49,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 183,
@@ -382,7 +382,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The camera model with a chain drive for detached garages where noise matters less.",
    "pros": [
     "Built-in camera",
@@ -392,7 +392,7 @@
    "cons": [
     "Chain drive",
     "Bulbs sold separately",
-    "$204.00"
+    "$266.49"
    ],
    "specs": {
     "drive": "Chain",
@@ -419,7 +419,7 @@
    "price": 227.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 66,
+   "reviews_count": 67,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -429,7 +429,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Craftsman's myQ opener, with the battery included.",
    "pros": [
     "Battery included",
@@ -437,7 +437,7 @@
     "$227.00"
    ],
    "cons": [
-    "Only 66 reviews",
+    "Only 67 reviews",
     "Bulbs not included",
     "Low stock"
    ],
@@ -547,7 +547,9 @@
   {
    "date": "2026-11-29",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Budget: Chamberlain Belt Drive myQ Opener 3/4 HP with camera.",
+    "New Best with Camera: Chamberlain 1 HP Belt Drive myQ Opener with camera."
    ]
   },
   {

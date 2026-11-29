@@ -13,7 +13,7 @@
  },
  "product_type": "Litter boxes",
  "data_captured": "2026-11-29",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0DFYF2D7D",
    "name": "PETKIT PuraMax 2",
    "price": 282.99,
-   "why": "Highest score on the page (88): 4.2 stars from 2,749 reviews, $282.99."
+   "why": "Highest score on the page (88): 4.2 stars from 2,752 reviews, $282.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0GD73F98D",
    "name": "CATLINK Open-X",
    "price": 136.39,
-   "why": "Highest score (87) among the cheapest third of picks (up to $142.49 each): 4.1 stars from 300 reviews, $136.39."
+   "why": "Highest score (86) among the cheapest third of picks (up to $142.49 each): 4.0 stars from 304 reviews, $136.39."
   },
   {
    "label": "Best for Big Cats",
    "asin": "B0D1QWZDKT",
    "name": "Meowant Self-Cleaning Litter Box (75 L open top)",
    "price": 239.99,
-   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 1,406 reviews, $239.99."
+   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 1,409 reviews, $239.99."
   }
  ],
  "systems_note": "Litter boxes run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant.",
@@ -66,7 +66,7 @@
    "price": 282.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2749,
+   "reviews_count": 2752,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -78,10 +78,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The best-known smart litter box, with odor control and health tracking.",
    "pros": [
-    "2,749 reviews",
+    "2,752 reviews",
     "Weight and visit tracking",
     "2-year coverage"
    ],
@@ -108,55 +108,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0GD73F98D",
-   "name": "CATLINK Self Cleaning Cat Litter Box Open-X, 5G & 2.4G WiFi, Safe",
-   "brand": "CATLINK",
-   "model": "Open-X",
-   "price": 136.39,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 300,
-   "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [],
-   "works_with_note": "CATLINK app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.",
-   "pros": [
-    "5 GHz and 2.4 GHz Wi-Fi",
-    "Weight tracking",
-    "Open design"
-   ],
-   "cons": [
-    "4.1 stars",
-    "Only 300 reviews",
-    "$136.39"
-   ],
-   "specs": {
-    "design": "Open top",
-    "capacity": "Not stated in bullets",
-    "safety": "Safety sensors",
-    "tracking": "Weight"
-   },
-   "features": {
-    "weight": true,
-    "safety": true,
-    "big": false,
-    "dual_band": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71E9yjTkv9L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-litter-boxes.html#B0GD73F98D"
-  },
-  {
-   "rank": 3,
    "asin": "B0D1QWZDKT",
    "name": "Meowant Self-Cleaning Cat Litter Box, 75L Extra Large Open-Top, APP Control",
    "brand": "Meowant",
@@ -164,7 +115,7 @@
    "price": 239.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1406,
+   "reviews_count": 1409,
    "score": 86,
    "awards": [
     "Best for Big Cats"
@@ -176,7 +127,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "An extra-large open-top box for cats that won't use a covered one.",
    "pros": [
     "Open top",
@@ -205,6 +156,55 @@
    "page_url": "https://themisreviews.com/wifi-litter-boxes.html#B0D1QWZDKT"
   },
   {
+   "rank": 3,
+   "asin": "B0GD73F98D",
+   "name": "CATLINK Self Cleaning Cat Litter Box Open-X, 5G & 2.4G WiFi, Safe",
+   "brand": "CATLINK",
+   "model": "Open-X",
+   "price": 136.39,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 304,
+   "score": 86,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [],
+   "works_with_note": "CATLINK app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "700+ bought in past month",
+   "verdict": "An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.",
+   "pros": [
+    "5 GHz and 2.4 GHz Wi-Fi",
+    "Weight tracking",
+    "Open design"
+   ],
+   "cons": [
+    "4.0 stars",
+    "Only 304 reviews",
+    "$136.39"
+   ],
+   "specs": {
+    "design": "Open top",
+    "capacity": "Not stated in bullets",
+    "safety": "Safety sensors",
+    "tracking": "Weight"
+   },
+   "features": {
+    "weight": true,
+    "safety": true,
+    "big": false,
+    "dual_band": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71E9yjTkv9L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-litter-boxes.html#B0GD73F98D"
+  },
+  {
    "rank": 4,
    "asin": "B0GKDQ4VGT",
    "name": "UPFAS Automatic Self-Cleaning Cat Litter Box with App Control and Weight Monitoring, 2.4 GHz Wi-Fi or Bluetooth, Grey",
@@ -213,7 +213,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 642,
+   "reviews_count": 645,
    "score": 83,
    "awards": [],
    "works_with": [],
@@ -260,7 +260,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 605,
+   "reviews_count": 634,
    "score": 83,
    "awards": [],
    "works_with": [],
@@ -278,7 +278,7 @@
     "Safety sensor"
    ],
    "cons": [
-    "Only 605 reviews",
+    "Only 634 reviews",
     "$179.99",
     "Health tracking isn't in the bullets"
    ],
@@ -307,7 +307,7 @@
    "price": 189.93,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4709,
+   "reviews_count": 4769,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -317,11 +317,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "A roomy drum for large cats, with the most reviews of the budget brands.",
    "pros": [
     "95 L capacity",
-    "4,709 reviews",
+    "4,769 reviews",
     "Safety sensor"
    ],
    "cons": [
@@ -354,7 +354,7 @@
    "price": 142.49,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 418,
+   "reviews_count": 419,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -364,7 +364,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Another 90 L drum, slightly cheaper.",
    "pros": [
     "90 L",
@@ -373,7 +373,7 @@
    ],
    "cons": [
     "4.1 stars",
-    "Only 418 reviews",
+    "Only 419 reviews",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -401,7 +401,7 @@
    "price": 359.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 5148,
+   "reviews_count": 5159,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -411,10 +411,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "An open-top box for up to three cats from 3.3 to 33 lbs, with per-cat tracking in the Neakasa app and the most reviews on this page.",
    "pros": [
-    "5,148 reviews",
+    "5,159 reviews",
     "Open top suits large cats",
     "Tells cats apart in the app"
    ],
@@ -448,7 +448,7 @@
    "price": 95.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1372,
+   "reviews_count": 1381,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -463,7 +463,7 @@
    "pros": [
     "$95.99",
     "Weight monitoring",
-    "1,372 reviews"
+    "1,381 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -503,6 +503,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

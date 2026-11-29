@@ -13,7 +13,7 @@
  },
  "product_type": "Leak sensors",
  "data_captured": "2026-11-29",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,21 +37,21 @@
    "asin": "B0BDF94TMV",
    "name": "X-Sense SWS54 kit",
    "price": 36.09,
-   "why": "Highest score on the page (88): 4.5 stars from 2,315 reviews, $36.09."
+   "why": "Highest score on the page (88): 4.5 stars from 2,317 reviews, $36.09."
   },
   {
    "label": "Best Kit",
    "asin": "B0DFCMJH5L",
    "name": "X-Sense SWS0A41 ultra-slim kit",
    "price": 47.46,
-   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,315 reviews, $47.46."
+   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,317 reviews, $47.46."
   },
   {
    "label": "Best Direct Wi-Fi Sensor",
    "asin": "B0CRRMD559",
    "name": "SwitchBot Wi-Fi water leak detector",
    "price": 14.99,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 1,972 reviews, $14.99."
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 1,982 reviews, $14.99."
   }
  ],
  "systems_note": "Tuya-based sensors work with Home Assistant through its official Tuya integration; YoLink has an official Home Assistant integration.",
@@ -65,7 +65,7 @@
    "price": 36.09,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2315,
+   "reviews_count": 2317,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -83,7 +83,7 @@
     "Three sensors plus base for $36.09",
     "Sensor and base both sound alarms",
     "Long sensor range",
-    "2,315 reviews, 500+ bought in the past month"
+    "2,317 reviews, 500+ bought in the past month"
    ],
    "cons": [
     "No voice assistant or smart home integration named",
@@ -116,7 +116,7 @@
    "price": 47.46,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2315,
+   "reviews_count": 2317,
    "score": 88,
    "awards": [
     "Best Kit"
@@ -166,7 +166,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1972,
+   "reviews_count": 1976,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -217,7 +217,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1972,
+   "reviews_count": 1982,
    "score": 86,
    "awards": [
     "Best Direct Wi-Fi Sensor"
@@ -233,13 +233,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.",
    "pros": [
     "No hub needed",
     "1 m probe also watches water levels in tubs or tanks",
     "Alexa, Google, SmartThings, and IFTTT",
-    "1,972 reviews"
+    "1,982 reviews"
    ],
    "cons": [
     "Wi-Fi limits battery life to about 2 years",
@@ -272,7 +272,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3050,
+   "reviews_count": 3065,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -288,7 +288,7 @@
     "105 dB alarm",
     "Up to 5-year battery",
     "SMS, app, and email alerts",
-    "3K+ bought in the past month"
+    "4K+ bought in the past month"
    ],
    "cons": [
     "Needs Govee's gateway",
@@ -321,7 +321,7 @@
    "price": 19.66,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 425,
+   "reviews_count": 426,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -414,65 +414,15 @@
   },
   {
    "rank": 8,
-   "asin": "B083Z5Z9HM",
-   "name": "YoLink Water Leak Sensor 1, 3-Pack, YS7903",
-   "brand": "YoLink",
-   "model": "Water Leak Sensor 1 (3-pack)",
-   "price": 39.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 7004,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "The longest-range option, for sheds, detached garages, and big basements. You'll need YoLink's hub.",
-   "pros": [
-    "LoRa reaches about 2,000 ft in open air",
-    "Works without your Wi-Fi or internet for local alerts",
-    "4.6 stars from 7,004 reviews"
-   ],
-   "cons": [
-    "YoLink hub not included",
-    "No siren on the sensor",
-    "Proprietary system"
-   ],
-   "specs": {
-    "connection": "LoRa to YoLink hub (not included)",
-    "siren": "Through the hub",
-    "pack": "3 sensors",
-    "power": "Not listed",
-    "app": "YoLink",
-    "extras": "About 2,000 ft range"
-   },
-   "features": {
-    "siren": false,
-    "direct_wifi": false,
-    "multi": true
-   },
-   "image": "https://m.media-amazon.com/images/I/519l0Q74TDL._AC_SL1400_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B083Z5Z9HM"
-  },
-  {
-   "rank": 9,
    "asin": "B0CHZ83LQD",
    "name": "Tapo Smart Water Leak Detector, Requires Tapo Hub, T300",
    "brand": "Tapo",
    "model": "T300",
    "price": 14.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 557,
-   "score": 80,
+   "rating": 4.7,
+   "reviews_count": 562,
+   "score": 81,
    "awards": [],
    "works_with": [],
    "works_with_note": "Tapo app (needs Tapo hub)",
@@ -481,10 +431,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A cheap, well-rated sensor for homes already running a Tapo hub.",
    "pros": [
-    "4.6 stars, $14.99",
+    "4.7 stars, $14.99",
     "Siren in about 1 second",
     "Can sound the hub's alarm too"
    ],
@@ -509,6 +459,56 @@
    "image": "https://m.media-amazon.com/images/I/614yvqQQH9L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0CHZ83LQD"
+  },
+  {
+   "rank": 9,
+   "asin": "B083Z5Z9HM",
+   "name": "YoLink Water Leak Sensor 1, 3-Pack, YS7903",
+   "brand": "YoLink",
+   "model": "Water Leak Sensor 1 (3-pack)",
+   "price": 39.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 7012,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "The longest-range option, for sheds, detached garages, and big basements. You'll need YoLink's hub.",
+   "pros": [
+    "LoRa reaches about 2,000 ft in open air",
+    "Works without your Wi-Fi or internet for local alerts",
+    "4.6 stars from 7,012 reviews"
+   ],
+   "cons": [
+    "YoLink hub not included",
+    "No siren on the sensor",
+    "Proprietary system"
+   ],
+   "specs": {
+    "connection": "LoRa to YoLink hub (not included)",
+    "siren": "Through the hub",
+    "pack": "3 sensors",
+    "power": "Not listed",
+    "app": "YoLink",
+    "extras": "About 2,000 ft range"
+   },
+   "features": {
+    "siren": false,
+    "direct_wifi": false,
+    "multi": true
+   },
+   "image": "https://m.media-amazon.com/images/I/519l0Q74TDL._AC_SL1400_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B083Z5Z9HM"
   }
  ],
  "avoid": [],
@@ -531,6 +531,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [
