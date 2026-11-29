@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light strips",
- "data_captured": "2026-11-27",
- "updated": "2026-11-27",
+ "data_captured": "2026-11-29",
+ "updated": "2026-11-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0GNTM6WK1",
-   "name": "Philips Hue Flux 10 ft",
-   "price": 41.16,
-   "why": "Highest score (88) among the cheapest third of picks (up to $41.16 each): 4.4 stars from 96 reviews, $41.16."
+   "asin": "B0D326FYQ4",
+   "name": "Philips Hue Solo Lightstrip 16 ft",
+   "price": 69.79,
+   "why": "Highest score (82) among the cheapest third of picks (up to $69.79 each): 4.3 stars from 1,236 reviews, $69.79."
   },
   {
    "label": "Best Premium",
@@ -178,14 +178,12 @@
    "name": "Hue Flux 10-Feet LED Strip Light, 1-Pack",
    "brand": "Philips Hue",
    "model": "Flux 10 ft",
-   "price": 41.16,
+   "price": 99.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 96,
    "score": 88,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -206,7 +204,7 @@
    "pros": [
     "True white plus multicolor",
     "Cuttable and extendable",
-    "$41.16, 500+ bought in the past month"
+    "$99.00, 500+ bought in the past month"
    ],
    "cons": [
     "Only 96 reviews",
@@ -295,7 +293,9 @@
    "rating": 4.3,
    "reviews_count": 1236,
    "score": 82,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -653,6 +653,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-29",
+   "notes": [
+    "New Best Budget: Philips Hue Solo Lightstrip 16 ft.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [
