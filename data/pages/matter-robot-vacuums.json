@@ -69,8 +69,8 @@
         "type": "feature",
         "key": "power"
       },
-      "asin": "B0F6CJ6G2Z",
-      "why": "Highest score of the picks that fit this award (75): 3.1 stars from 77 reviews, $299.99."
+      "asin": "B0DR8W5H74",
+      "why": "Highest score of the picks that fit this award (88): 3.7 stars from 701 reviews, $349.00."
     }
   ],
   "products": [
@@ -115,7 +115,7 @@
       "image": "https://m.media-amazon.com/images/I/61ANDqWsOiL._AC_SL1500_.jpg",
       "price": 189.99,
       "rating": 3.9,
-      "reviews_count": 335,
+      "reviews_count": 336,
       "bought": null
     },
     {
@@ -205,6 +205,51 @@
       "rating": 3.1,
       "reviews_count": 77,
       "bought": null
+    },
+    {
+      "asin": "B0DR8W5H74",
+      "brand": "ECOVACS",
+      "model": "DEEBOT T50 MAX PRO OMNI",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "ECOVACS app",
+      "specs": {
+        "suction": "18,500 Pa",
+        "dock": "Empties dust, refills water, hot-water mop wash, hot-air drying",
+        "nav": "LiDAR plus AIVI 3D camera",
+        "extras": "Brush and mop extend 15 mm toward walls"
+      },
+      "features": {
+        "mop": true,
+        "self_empty": true,
+        "lidar": true,
+        "power": true
+      },
+      "verdict": "The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.",
+      "pros": [
+        "18,500 Pa suction",
+        "Dock empties dust and washes mops in hot water",
+        "LiDAR and camera obstacle avoidance",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "3.7 stars from 701 reviews",
+        "$349.00",
+        "Only 50+ bought in the past month"
+      ],
+      "name": "ECOVACS DEEBOT T50 MAX PRO OMNI Robot Vacuum and Mop, 18,500Pa Suction, Works with Matter, Alexa and Google",
+      "image": "https://m.media-amazon.com/images/I/61ZFYFckEtL._AC_SL1500_.jpg",
+      "price": 349.0,
+      "rating": 3.7,
+      "reviews_count": 701,
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [],

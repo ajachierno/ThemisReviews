@@ -42,10 +42,10 @@
   },
   {
    "label": "Best High-Suction",
-   "asin": "B0F6CJ6G2Z",
-   "name": "SwitchBot S20",
-   "price": 299.99,
-   "why": "Highest score of the picks that fit this award (74): 3.1 stars from 77 reviews, $299.99."
+   "asin": "B0DR8W5H74",
+   "name": "ECOVACS DEEBOT T50 MAX PRO OMNI",
+   "price": 349.0,
+   "why": "Highest score of the picks that fit this award (88): 3.7 stars from 701 reviews, $349.00."
   }
  ],
  "systems_note": "Only listings that name Matter are included. Other robot vacuums say they work with Siri, which means Siri Shortcuts, not Matter.",
@@ -109,6 +109,64 @@
   },
   {
    "rank": 2,
+   "asin": "B0DR8W5H74",
+   "name": "ECOVACS DEEBOT T50 MAX PRO OMNI Robot Vacuum and Mop, 18,500Pa Suction, Works with Matter, Alexa and Google",
+   "brand": "ECOVACS",
+   "model": "DEEBOT T50 MAX PRO OMNI",
+   "price": 349.0,
+   "currency": "USD",
+   "rating": 3.7,
+   "reviews_count": 701,
+   "score": 88,
+   "awards": [
+    "Best High-Suction"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "ECOVACS app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.",
+   "pros": [
+    "18,500 Pa suction",
+    "Dock empties dust and washes mops in hot water",
+    "LiDAR and camera obstacle avoidance",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "3.7 stars from 701 reviews",
+    "$349.00",
+    "Only 50+ bought in the past month"
+   ],
+   "specs": {
+    "suction": "18,500 Pa",
+    "dock": "Empties dust, refills water, hot-water mop wash, hot-air drying",
+    "nav": "LiDAR plus AIVI 3D camera",
+    "extras": "Brush and mop extend 15 mm toward walls"
+   },
+   "features": {
+    "mop": true,
+    "self_empty": true,
+    "lidar": true,
+    "power": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61ZFYFckEtL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DR8W5H74?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-robot-vacuums.html#B0DR8W5H74"
+  },
+  {
+   "rank": 3,
    "asin": "B0FBRK76L8",
    "name": "SwitchBot K11+ Robot Vacuum and Mop with Matter, 6000Pa Suction, 90-Day Self-Emptying, LDS Navigation, 3.6 in. Ultra-Slim",
    "brand": "SwitchBot",
@@ -116,7 +174,7 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 335,
+   "reviews_count": 336,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -163,7 +221,7 @@
    "page_url": "https://themisreviews.com/matter-robot-vacuums.html#B0FBRK76L8"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B0F6CJ6G2Z",
    "name": "SwitchBot S20 Robot Vacuum and Mop with Matter, 10000Pa Suction, Roller Mop, Auto Mop Washing and Drying, Self-Emptying",
    "brand": "SwitchBot",
@@ -173,9 +231,7 @@
    "rating": 3.1,
    "reviews_count": 77,
    "score": 74,
-   "awards": [
-    "Best High-Suction"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -239,7 +295,10 @@
   {
    "date": "2026-11-28",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added ECOVACS DEEBOT T50 MAX PRO OMNI.",
+    "New Best High-Suction: ECOVACS DEEBOT T50 MAX PRO OMNI.",
+    "Full audit. Added the ECOVACS DEEBOT T50 MAX PRO OMNI ($349.00, sold by Amazon), the first non-SwitchBot robot vacuum whose Amazon listing names Matter. Checked current Roborock, Ecovacs, Dreame, eufy, iRobot and Tapo listings; none of the others mention Matter. SwitchBot prices and ratings unchanged."
    ]
   },
   {

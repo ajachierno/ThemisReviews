@@ -172,6 +172,46 @@
         "$299.99",
         "Only 77 reviews"
       ]
+    },
+    {
+      "name": "ECOVACS DEEBOT T50 MAX PRO OMNI Robot Vacuum and Mop, 18,500Pa Suction, Works with Matter, Alexa and Google",
+      "asin": "B0DR8W5H74",
+      "brand": "ECOVACS",
+      "model": "DEEBOT T50 MAX PRO OMNI",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "ECOVACS app",
+      "specs": {
+        "suction": "18,500 Pa",
+        "dock": "Empties dust, refills water, hot-water mop wash, hot-air drying",
+        "nav": "LiDAR plus AIVI 3D camera",
+        "extras": "Brush and mop extend 15 mm toward walls"
+      },
+      "features": {
+        "mop": true,
+        "self_empty": true,
+        "lidar": true,
+        "power": true
+      },
+      "verdict": "The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.",
+      "pros": [
+        "18,500 Pa suction",
+        "Dock empties dust and washes mops in hot water",
+        "LiDAR and camera obstacle avoidance",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "3.7 stars from 701 reviews",
+        "$349.00",
+        "Only 50+ bought in the past month"
+      ]
     }
   ],
   "avoid": []
