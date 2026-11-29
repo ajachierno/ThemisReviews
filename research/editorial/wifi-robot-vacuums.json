@@ -131,38 +131,6 @@
       ]
     },
     {
-      "asin": "B0DWX69JVG",
-      "brand": "roborock",
-      "model": "Q7 M5+",
-      "systems": [
-        "home-assistant"
-      ],
-      "systems_label": "Roborock app",
-      "specs": {
-        "suction": "10,000 Pa",
-        "dock": "Self-empty, 2.7 L bag (7–9 weeks)",
-        "voice": "Not listed in bullets"
-      },
-      "features": {
-        "self_empty": true,
-        "mop": true,
-        "voice": false,
-        "strong": false
-      },
-      "verdict": "A self-emptying Roborock with a mop, an anti-tangle brush, and more than 25,000 reviews.",
-      "pros": [
-        "$199.99",
-        "7–9 weeks per bag",
-        "Anti-tangle main brush",
-        "25,726 reviews, 10K+ bought in the past month"
-      ],
-      "cons": [
-        "Basic mop, no washing dock",
-        "4.0 stars",
-        "Voice assistants aren't named in the bullets"
-      ]
-    },
-    {
       "asin": "B0DWXF15GF",
       "brand": "roborock",
       "model": "Q10 S5+",
@@ -187,7 +155,7 @@
       "pros": [
         "Self-emptying",
         "Alexa and Google",
-        "21,601 reviews, 1K+ bought in the past month"
+        "21,623 reviews, 3K+ bought in the past month"
       ],
       "cons": [
         "4.0 stars",
@@ -219,10 +187,10 @@
       "pros": [
         "25,000 Pa suction",
         "Brush and mop extend into corners",
-        "2K+ bought in the past month, sold by Amazon"
+        "2K+ bought in the past month"
       ],
       "cons": [
-        "Only 1,070 reviews",
+        "Only 1,083 reviews",
         "$432.23",
         "2.4 GHz Wi-Fi only"
       ]
@@ -285,7 +253,7 @@
       "pros": [
         "20,000 Pa suction",
         "Up to 120 days per dust bag",
-        "4.1 stars from 379 reviews",
+        "4.1 stars from 400 reviews",
         "$199.99"
       ],
       "cons": [
@@ -295,10 +263,10 @@
       ]
     },
     {
-      "asin": "B08QZVSC8D",
-      "name": "Shark AI Ultra AV2501AE Robot Vacuum with Bagless XL HEPA Self-Empty Base, LiDAR Navigation, Wi-Fi, Black",
+      "asin": "B09T4YZGQR",
+      "name": "Shark AI Ultra AV2511AE Robot Vacuum with Bagless XL Self-Empty Base, LiDAR Mapping, Wi-Fi, Black/Silver",
       "brand": "Shark",
-      "model": "AI Ultra (AV2501AE)",
+      "model": "AI Ultra (AV2511AE)",
       "systems": [
         "alexa",
         "google-home",
@@ -318,15 +286,112 @@
       },
       "verdict": "A bagless self-emptying Shark with LiDAR mapping that cleans in a grid pattern, sold by Amazon.",
       "pros": [
-        "Bagless base with HEPA filter holds up to 60 days of debris",
+        "Bagless base holds up to 60 days of debris",
         "LiDAR mapping and Matrix Clean grid pattern",
-        "3K+ bought in the past month, sold by Amazon",
+        "2K+ bought in the past month, sold by Amazon",
         "Official Home Assistant integration"
       ],
       "cons": [
         "Vacuum only, no mop",
         "4.0 stars",
         "Suction isn't stated in Pa"
+      ]
+    },
+    {
+      "asin": "B0F334DN9J",
+      "brand": "Roborock",
+      "model": "Q7 L5",
+      "systems": [
+        "alexa",
+        "google-home",
+        "home-assistant"
+      ],
+      "systems_label": "Roborock app",
+      "specs": {
+        "suction": "8,000 Pa",
+        "dock": "Charging dock only",
+        "voice": "Alexa, Google"
+      },
+      "features": {
+        "self_empty": false,
+        "mop": true,
+        "voice": true,
+        "strong": false
+      },
+      "verdict": "A low-cost Roborock with LiDAR mapping, a basic mop, and Alexa and Google control.",
+      "pros": [
+        "$119.99",
+        "LiDAR mapping with multi-floor maps",
+        "Anti-tangle main and side brushes",
+        "8K+ bought in the past month"
+      ],
+      "cons": [
+        "No self-empty dock",
+        "Small 270 ml water tank, pad mop only",
+        "2.4 GHz Wi-Fi only"
+      ]
+    },
+    {
+      "asin": "B0H7QWPWGH",
+      "brand": "Lefant",
+      "model": "M210 OMNI",
+      "systems": [
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Lefant app",
+      "specs": {
+        "suction": "20,000 Pa",
+        "dock": "Refills, washes and dries roller mop",
+        "voice": "Alexa, Google"
+      },
+      "features": {
+        "self_empty": false,
+        "mop": true,
+        "voice": true,
+        "strong": true
+      },
+      "verdict": "A roller-mop robot with a washing and drying base for about $200.",
+      "pros": [
+        "$199.99",
+        "Roller mop sprays fresh water as it cleans",
+        "Base washes and dries the roller",
+        "85 mm tall, fits under low furniture"
+      ],
+      "cons": [
+        "Base doesn't empty the dustbin",
+        "ToF navigation, not LiDAR",
+        "985 reviews"
+      ]
+    },
+    {
+      "asin": "B0GQSGPQZ9",
+      "brand": "dreame",
+      "model": "D30 Ultra CE",
+      "systems": [],
+      "systems_label": "Dreamehome app",
+      "specs": {
+        "suction": "25,000 Pa",
+        "dock": "Empties (3.2 L bag), washes mop pads",
+        "voice": "Not listed in bullets"
+      },
+      "features": {
+        "self_empty": true,
+        "mop": true,
+        "voice": false,
+        "strong": true
+      },
+      "verdict": "A full self-maintaining dock and 25,000 Pa suction for $349.99, sold by Amazon.",
+      "pros": [
+        "25,000 Pa suction",
+        "Dock empties dust and washes mop pads",
+        "Up to 100 days per dust bag",
+        "1K+ bought in the past month, sold by Amazon"
+      ],
+      "cons": [
+        "Only 238 reviews",
+        "2.4 GHz Wi-Fi only",
+        "Voice assistants aren't named in the bullets"
       ]
     }
   ],
