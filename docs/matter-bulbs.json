@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-11-29",
- "updated": "2026-11-28",
+ "data_captured": "2026-11-30",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,8 +36,8 @@
    "label": "Best Overall",
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Bulb T2",
-   "price": 17.99,
-   "why": "Highest score on the page (86): 4.1 stars from 243 reviews, $17.99."
+   "price": 23.99,
+   "why": "Highest score on the page (86): 4.1 stars from 243 reviews, $23.99."
   },
   {
    "label": "Best Budget",
@@ -62,7 +62,7 @@
    "name": "Aqara Thread/Zigbee Smart LED Light Bulb T2 E26, 1 Pack",
    "brand": "Aqara",
    "model": "LED Bulb T2",
-   "price": 17.99,
+   "price": 23.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 243,
@@ -95,7 +95,7 @@
    "cons": [
     "Needs a Thread border router for Matter",
     "4.1 stars",
-    "$17.99 for one"
+    "$23.99 for one"
    ],
    "specs": {
     "radio": "Thread (or Zigbee)",
@@ -629,6 +629,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

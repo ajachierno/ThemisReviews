@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-11-25",
- "updated": "2026-11-25",
+ "data_captured": "2026-11-30",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -40,10 +40,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0DXQF3NQ7",
-   "name": "NOUS Zigbee smart plug (energy)",
-   "price": 8.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $11.04 each): 4.5 stars from 43 reviews, $8.99."
+   "asin": "B0G4VZB6NC",
+   "name": "THIRDREALITY Smart Plug Gen3",
+   "price": 12.74,
+   "why": "Highest score (93) among the cheapest third of picks (up to $12.74 each): 4.4 stars from 76 reviews, $12.74."
   },
   {
    "label": "Best for Hue Homes",
@@ -171,7 +171,9 @@
    "rating": 4.4,
    "reviews_count": 76,
    "score": 93,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -222,9 +224,7 @@
    "rating": 4.5,
    "reviews_count": 43,
    "score": 88,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -369,7 +369,7 @@
    "name": "DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)",
    "brand": "DOGAIN",
    "model": "Zigbee smart plug",
-   "price": 20.39,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 340,
@@ -615,6 +615,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "New Best Budget: THIRDREALITY Smart Plug Gen3.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [
