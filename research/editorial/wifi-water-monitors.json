@@ -39,14 +39,33 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best with Shutoff", "kind": "special", "rule": {"type": "feature", "key": "shutoff"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Premium", "kind": "premium", "rule": {"type": "premium"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best with Shutoff",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "shutoff"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0FLF5Y2K6", "name": "Flume F2X Smart Home Water Monitor and Leak Detector, Real-Time Usage Tracking, No-Plumbing Install",
+      "asin": "B0FLF5Y2K6",
+      "name": "Flume F2X Smart Home Water Monitor and Leak Detector, Real-Time Usage Tracking, No-Plumbing Install",
       "brand": "Flume",
       "model": "F2X Smart Water Monitor",
       "systems": [],
@@ -76,7 +95,8 @@
       ]
     },
     {
-      "asin": "B0DSKG73XB", "name": "Frizzlife LP365 Smart Water Monitor and Automatic Shutoff Valve, Ultrasonic Leak Detection, Wi-Fi, 3/4 in. and 1 in.",
+      "asin": "B0DSKG73XB",
+      "name": "Frizzlife LP365 Smart Water Monitor and Automatic Shutoff Valve, Ultrasonic Leak Detection, Wi-Fi, 3/4 in. and 1 in.",
       "brand": "Frizzlife",
       "model": "LP365",
       "systems": [],
@@ -138,7 +158,8 @@
       ]
     },
     {
-      "asin": "B0FL1CZ447", "name": "Bluebot Mini Smart Water Meter Bundle, Wi-Fi Leak Detector, Clamp-On Ultrasonic Flow Meter, 3/4 in. and 1 in. Pipes",
+      "asin": "B0FL1CZ447",
+      "name": "Bluebot Mini Smart Water Meter Bundle, Wi-Fi Leak Detector, Clamp-On Ultrasonic Flow Meter, 3/4 in. and 1 in. Pipes",
       "brand": "Bluebot",
       "model": "Mini Smart Water Meter Bundle",
       "systems": [],
