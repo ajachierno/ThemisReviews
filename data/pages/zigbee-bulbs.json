@@ -74,18 +74,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0DHFSDV46",
-      "why": "Highest score (86) among the cheapest third of picks (up to $6.37 each): 4.3 stars from 667 reviews, $25.49."
-    },
-    {
-      "label": "Best for Hue Homes",
-      "kind": "premium",
-      "rule": {
-        "type": "brand",
-        "key": "Philips Hue"
-      },
       "asin": "B0FMGP1P6W",
-      "why": "Highest score (79) among Philips Hue picks: 4.5 stars from 1,163 reviews, $25.92."
+      "why": "Highest score (78) among the cheapest third of picks (up to $5.46 each): 4.4 stars from 1,177 reviews, $21.83."
     },
     {
       "label": "Best Bright Bulb",
@@ -138,7 +128,7 @@
       "image": "https://m.media-amazon.com/images/I/61RYtqaKfeL._AC_SL1500_.jpg",
       "price": 10.19,
       "rating": 4.3,
-      "reviews_count": 667,
+      "reviews_count": 670,
       "bought": "100+ bought in past month"
     },
     {
@@ -164,10 +154,10 @@
         "bright": false,
         "open_hub": true
       },
-      "verdict": "Four ZL1 bulbs for about $7.50 each, selling 1K+ a month.",
+      "verdict": "Four ZL1 bulbs for about $7.50 each, selling 2K+ a month.",
       "pros": [
         "About $7.50 per color bulb",
-        "1K+ bought in the past month",
+        "2K+ bought in the past month",
         "Zigbee repeaters"
       ],
       "cons": [
@@ -179,8 +169,8 @@
       "image": "https://m.media-amazon.com/images/I/61X+ACNuJGL._AC_SL1500_.jpg",
       "price": 25.49,
       "rating": 4.3,
-      "reviews_count": 667,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 670,
+      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B078HHWQWG",
@@ -210,7 +200,7 @@
       "pros": [
         "Works with Echo hubs, SmartThings, and Hubitat",
         "Google voice control through a hub",
-        "3,866 reviews"
+        "3,867 reviews"
       ],
       "cons": [
         "Sold by a reseller, not Sengled",
@@ -221,7 +211,7 @@
       "image": "https://m.media-amazon.com/images/I/71mHEiD4S4L._AC_SL1500_.jpg",
       "price": 14.8,
       "rating": 4.2,
-      "reviews_count": 3866,
+      "reviews_count": 3867,
       "bought": "50+ bought in past month"
     },
     {
@@ -263,8 +253,8 @@
       "image": "https://m.media-amazon.com/images/I/712Wfr0k-EL._AC_SL1500_.jpg",
       "price": 19.11,
       "rating": 4.2,
-      "reviews_count": 3866,
-      "bought": "50+ bought in past month"
+      "reviews_count": 3867,
+      "bought": "100+ bought in past month"
     },
     {
       "asin": "B0FMGP1P6W",
@@ -302,10 +292,10 @@
       ],
       "name": "Philips Hue Essential Smart LED A19 Bulb, 4-Pack",
       "image": "https://m.media-amazon.com/images/I/61EOL9hRBtL._AC_SL1500_.jpg",
-      "price": 25.92,
-      "rating": 4.5,
-      "reviews_count": 1163,
-      "bought": "6K+ bought in past month"
+      "price": 21.83,
+      "rating": 4.4,
+      "reviews_count": 1177,
+      "bought": null
     },
     {
       "asin": "B0FH59TRX1",
@@ -341,7 +331,7 @@
         "Only 39 reviews",
         "4.0 stars"
       ],
-      "name": "innr Smart Light Bulb, White & Color, for Hue* and Zigbee hubs, 2-Pack",
+      "name": "Innr Smart Light Bulb, White & Color, for Hue* and Zigbee hubs, 2-pack",
       "image": "https://m.media-amazon.com/images/I/71x+b-+JHgL._AC_SL1500_.jpg",
       "price": 29.99,
       "rating": 4.0,
@@ -378,7 +368,7 @@
         "Zigbee or Matter over Thread",
         "1,100 lumens",
         "16 million colors",
-        "300+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "4.1 stars",
@@ -390,7 +380,7 @@
       "price": 23.99,
       "rating": 4.1,
       "reviews_count": 243,
-      "bought": "400+ bought in past month"
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B07ZDHNN5M",
@@ -433,6 +423,47 @@
       "rating": 3.4,
       "reviews_count": 59,
       "bought": null
+    },
+    {
+      "asin": "B0F3XFPTGS",
+      "brand": "THIRDREALITY",
+      "model": "Smart Color Bulb ZB3 BR30 (4-pack)",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "light": "Color + white (2700-6500 K)",
+        "lumens": "650 lm",
+        "shape": "BR30 (recessed)",
+        "hub": "Echo with Zigbee, or any Zigbee 3.0 hub",
+        "pack": "4 bulbs"
+      },
+      "features": {
+        "color": true,
+        "bright": false,
+        "open_hub": true
+      },
+      "verdict": "Four Zigbee 3.0 color flood bulbs for 5- and 6-inch recessed cans, about $8 each.",
+      "pros": [
+        "About $8 per BR30 color bulb",
+        "Home Assistant, SmartThings, Hubitat and Homey named in the listing",
+        "Zigbee repeaters"
+      ],
+      "cons": [
+        "650 lumens, dimmer than most BR30 floods",
+        "Needs a Zigbee hub",
+        "Apple Home and Google Home need THIRDREALITY's separate MZ1 bridge"
+      ],
+      "name": "THIRDREALITY Zigbee Smart Color Bulb ZB3 4-Pack, BR30 Flood, RGB and 2700K-6500K, 650 Lumens",
+      "image": "https://m.media-amazon.com/images/I/51oW+SCwNrL._AC_SL1500_.jpg",
+      "price": 31.89,
+      "rating": 4.4,
+      "reviews_count": 102,
+      "bought": "300+ bought in past month"
     }
   ],
   "avoid": [],
