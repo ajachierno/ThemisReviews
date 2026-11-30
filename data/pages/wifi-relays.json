@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0DZJ1W814",
-      "why": "Highest score on the page (90): 4.6 stars from 952 reviews, $29.24."
+      "why": "Highest score on the page (90): 4.6 stars from 976 reviews, $29.24."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0DGXMZ9GD",
-      "why": "Highest score (85) among the cheapest third of picks (up to $14.19 each): 4.7 stars from 1,174 reviews, $11.92."
+      "why": "Highest score (85) among the cheapest third of picks (up to $12.99 each): 4.7 stars from 1,174 reviews, $11.92."
     },
     {
       "label": "Best With Power Metering",
@@ -177,8 +177,8 @@
       "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
       "price": 22.39,
       "rating": 4.4,
-      "reviews_count": 36,
-      "bought": null
+      "reviews_count": 43,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0DZJ1W814",
@@ -220,51 +220,8 @@
       "image": "https://m.media-amazon.com/images/I/81zHxzmkBdL._SL1500_.jpg",
       "price": 29.24,
       "rating": 4.6,
-      "reviews_count": 952,
+      "reviews_count": 976,
       "bought": "100+ bought in past month"
-    },
-    {
-      "asin": "B0DZHZDJXT",
-      "brand": "Shelly",
-      "model": "1 Mini Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "8 A dry contact",
-        "radios": "Wi-Fi, Zigbee, Matter",
-        "extras": "Fits in garage openers"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "matter": true,
-        "multi_channel": false
-      },
-      "verdict": "The compact Shelly for crowded boxes and garage openers.",
-      "pros": [
-        "Very compact",
-        "Three radios",
-        "500+ bought in the past month"
-      ],
-      "cons": [
-        "8 A",
-        "No power metering",
-        "$28.99"
-      ],
-      "name": "Shelly 1 Mini Gen4 Smart Relay Switch, Wi-Fi, Matter & Zigbee, 1-Channel 8A",
-      "image": "https://m.media-amazon.com/images/I/7194JASS1vL._SL1500_.jpg",
-      "price": 28.99,
-      "rating": 4.6,
-      "reviews_count": 952,
-      "bought": null
     },
     {
       "asin": "B0F9LJYSQS",

@@ -39,10 +39,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best With Power Metering", "kind": "special", "rule": {"type": "feature", "key": "power_meter"}},
-    {"label": "Best for Low-Voltage DIY", "kind": "premium", "rule": {"type": "feature", "key": "dry_contact"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best With Power Metering",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "power_meter"
+      }
+    },
+    {
+      "label": "Best for Low-Voltage DIY",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "dry_contact"
+      }
+    }
   ],
   "products": [
     {
@@ -155,43 +181,6 @@
         "$29.24",
         "Bigger than the Mini",
         "Neutral requirement isn't stated"
-      ]
-    },
-    {
-      "asin": "B0DZHZDJXT",
-      "brand": "Shelly",
-      "model": "1 Mini Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "8 A dry contact",
-        "radios": "Wi-Fi, Zigbee, Matter",
-        "extras": "Fits in garage openers"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "matter": true,
-        "multi_channel": false
-      },
-      "verdict": "The compact Shelly for crowded boxes and garage openers.",
-      "pros": [
-        "Very compact",
-        "Three radios",
-        "500+ bought in the past month"
-      ],
-      "cons": [
-        "8 A",
-        "No power metering",
-        "$28.99"
       ]
     },
     {

@@ -39,10 +39,37 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best With Power Metering", "kind": "budget", "rule": {"type": "feature", "key": "power_meter"}},
-    {"label": "Best Two-Channel", "kind": "special", "rule": {"type": "feature", "key": "multi_channel"}},
-    {"label": "Best Dry Contact", "kind": "premium", "rule": {"type": "feature", "key": "dry_contact"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best With Power Metering",
+      "kind": "budget",
+      "rule": {
+        "type": "feature",
+        "key": "power_meter"
+      }
+    },
+    {
+      "label": "Best Two-Channel",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "multi_channel"
+      }
+    },
+    {
+      "label": "Best Dry Contact",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "dry_contact"
+      }
+    }
   ],
   "products": [
     {
@@ -81,7 +108,7 @@
       "cons": [
         "Load rating isn't in the bullets",
         "Neutral required",
-        "Only 551 reviews"
+        "Only 555 reviews"
       ]
     },
     {
@@ -117,7 +144,7 @@
         "$8.99, 4.5 stars"
       ],
       "cons": [
-        "Only 275 reviews",
+        "Only 277 reviews",
         "Load rating isn't in the bullets",
         "Sold by SwitchBot"
       ]
@@ -232,43 +259,6 @@
         "No power metering",
         "Only 39 reviews on this UL listing",
         "$22.39"
-      ]
-    },
-    {
-      "asin": "B0DZHZDJXT",
-      "brand": "Shelly",
-      "model": "1 Mini Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "8 A dry contact",
-        "radios": "Matter, Wi-Fi, Zigbee",
-        "extras": "Compact"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "no_hub": true,
-        "multi_channel": false
-      },
-      "verdict": "The compact Matter Shelly for tight spaces.",
-      "pros": [
-        "Compact",
-        "Dry contacts",
-        "4.6 stars, 500+ bought in the past month"
-      ],
-      "cons": [
-        "8 A",
-        "No power metering",
-        "$28.99"
       ]
     },
     {

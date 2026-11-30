@@ -39,10 +39,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best With Power Metering", "kind": "special", "rule": {"type": "feature", "key": "power_meter"}},
-    {"label": "Best Multi-Channel", "kind": "premium", "rule": {"type": "feature", "key": "multi_channel"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best With Power Metering",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "power_meter"
+      }
+    },
+    {
+      "label": "Best Multi-Channel",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "multi_channel"
+      }
+    }
   ],
   "products": [
     {
@@ -75,7 +101,7 @@
         "4 relays in the pack",
         "Works with rocker or push-button switches",
         "Tiny enough for crowded boxes",
-        "4.6 stars from 1,639 reviews"
+        "4.6 stars from 1,660 reviews"
       ],
       "cons": [
         "Needs a neutral wire (one bullet says otherwise, but the title says required)",
@@ -118,7 +144,7 @@
       "cons": [
         "Motor loads limited to 8 W",
         "4.4 stars",
-        "Only 255 reviews"
+        "Only 268 reviews"
       ]
     },
     {
@@ -151,7 +177,7 @@
         "4.6 stars"
       ],
       "cons": [
-        "Only 107 reviews",
+        "Only 108 reviews",
         "Neutral requirement isn't stated",
         "Needs a Zigbee hub"
       ]
@@ -185,7 +211,7 @@
       "pros": [
         "Power metering per channel",
         "Zigbee, Wi-Fi, or Matter",
-        "4.6 stars from 952 reviews"
+        "4.6 stars from 976 reviews"
       ],
       "cons": [
         "$29.24",
@@ -226,44 +252,7 @@
       ],
       "cons": [
         "No power metering",
-        "Only 36 reviews on this UL listing",
-        "Neutral requirement isn't stated"
-      ]
-    },
-    {
-      "asin": "B0DZHZDJXT",
-      "brand": "Shelly",
-      "model": "1 Mini Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "8 A dry contact",
-        "extras": "Fits inside a garage opener",
-        "neutral": "Not stated in bullets"
-      },
-      "features": {
-        "no_neutral": false,
-        "dry_contact": true,
-        "power_meter": false,
-        "multi_channel": false
-      },
-      "verdict": "A compact Shelly for tight boxes and garage door openers.",
-      "pros": [
-        "Very compact",
-        "Zigbee, Wi-Fi, or Matter",
-        "4.6 stars, 500+ bought in the past month"
-      ],
-      "cons": [
-        "8 A",
-        "No power metering",
+        "Only 43 reviews on this UL listing",
         "Neutral requirement isn't stated"
       ]
     },
@@ -297,7 +286,7 @@
       "cons": [
         "Aqara Zigbee hub required",
         "Neutral required",
-        "Only 119 reviews"
+        "Only 120 reviews"
       ]
     },
     {
@@ -399,7 +388,7 @@
       "pros": [
         "No neutral wire needed",
         "Two relays for $23.92",
-        "1,010 reviews, 200+ bought last month"
+        "1,018 reviews, 300+ bought last month"
       ],
       "cons": [
         "Zigbee end device, so it doesn't repeat signal",

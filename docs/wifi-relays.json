@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-11-29",
- "updated": "2026-11-29",
+ "data_captured": "2026-11-30",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 29.24,
-   "why": "Highest score on the page (90): 4.6 stars from 952 reviews, $29.24."
+   "why": "Highest score on the page (90): 4.6 stars from 976 reviews, $29.24."
   },
   {
    "label": "Best Budget",
    "asin": "B0DGXMZ9GD",
    "name": "SONOFF MINI-D (Matter)",
    "price": 11.92,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.19 each): 4.7 stars from 1,174 reviews, $11.92."
+   "why": "Highest score (85) among the cheapest third of picks (up to $12.99 each): 4.7 stars from 1,174 reviews, $11.92."
   },
   {
    "label": "Best With Power Metering",
@@ -73,7 +73,7 @@
    "price": 29.24,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 952,
+   "reviews_count": 976,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -238,61 +238,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0DZHZDJXT",
-   "name": "Shelly 1 Mini Gen4 Smart Relay Switch, Wi-Fi, Matter & Zigbee, 1-Channel 8A",
-   "brand": "Shelly",
-   "model": "1 Mini Gen4",
-   "price": 28.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 952,
-   "score": 84,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "The compact Shelly for crowded boxes and garage openers.",
-   "pros": [
-    "Very compact",
-    "Three radios",
-    "500+ bought in the past month"
-   ],
-   "cons": [
-    "8 A",
-    "No power metering",
-    "$28.99"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "8 A dry contact",
-    "radios": "Wi-Fi, Zigbee, Matter",
-    "extras": "Fits in garage openers"
-   },
-   "features": {
-    "power_meter": false,
-    "dry_contact": true,
-    "matter": true,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/7194JASS1vL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DZHZDJXT?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-relays.html#B0DZHZDJXT"
-  },
-  {
-   "rank": 5,
    "asin": "B0F9LJYSQS",
    "name": "Shelly 1PM Mini Gen4 Smart Switch Wi-Fi Matter Zigbee 1-Channel 8A, 2 Pack",
    "brand": "Shelly",
@@ -349,7 +294,7 @@
    "page_url": "https://themisreviews.com/wifi-relays.html#B0F9LJYSQS"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0CQD1Z2K8",
    "name": "Shelly Plus Uni Smart Wi-Fi and Bluetooth Operated Module, Dry Contact",
    "brand": "Shelly",
@@ -401,7 +346,7 @@
    "page_url": "https://themisreviews.com/wifi-relays.html#B0CQD1Z2K8"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B09M6HTDVS",
    "name": "4-Channel Wi-Fi RF Bluetooth Dry Contact Relay Switch Module, Tuya, Alexa and Google (5 V AC/DC 7-32 V)",
    "brand": "MHCOZY",
@@ -450,6 +395,61 @@
    "image": "https://m.media-amazon.com/images/I/51hQmIX0Y6L._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-relays.html#B09M6HTDVS"
+  },
+  {
+   "rank": 7,
+   "asin": "B0H8YW595V",
+   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
+   "brand": "Shelly",
+   "model": "1 Gen4 UL",
+   "price": 22.39,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 43,
+   "score": 77,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "The UL-certified Shelly 1 Gen4, for installs where certification matters.",
+   "pros": [
+    "UL certified",
+    "Wi-Fi, Zigbee, or Matter",
+    "1K+ bought in the past month"
+   ],
+   "cons": [
+    "Only 36 reviews on this listing",
+    "15 A rather than 16 A",
+    "$22.39"
+   ],
+   "specs": {
+    "channels": "1",
+    "rating": "15 A dry contact",
+    "radios": "Wi-Fi, Zigbee, Matter",
+    "extras": "UL certified"
+   },
+   "features": {
+    "power_meter": false,
+    "dry_contact": true,
+    "matter": true,
+    "multi_channel": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-relays.html#B0H8YW595V"
   },
   {
    "rank": 8,
@@ -503,61 +503,6 @@
   },
   {
    "rank": 9,
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-   "brand": "Shelly",
-   "model": "1 Gen4 UL",
-   "price": 22.39,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 36,
-   "score": 76,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "The UL-certified Shelly 1 Gen4, for installs where certification matters.",
-   "pros": [
-    "UL certified",
-    "Wi-Fi, Zigbee, or Matter",
-    "1K+ bought in the past month"
-   ],
-   "cons": [
-    "Only 36 reviews on this listing",
-    "15 A rather than 16 A",
-    "$22.39"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "15 A dry contact",
-    "radios": "Wi-Fi, Zigbee, Matter",
-    "extras": "UL certified"
-   },
-   "features": {
-    "power_meter": false,
-    "dry_contact": true,
-    "matter": true,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-relays.html#B0H8YW595V"
-  },
-  {
-   "rank": 10,
    "asin": "B0C1GTGKQJ",
    "name": "SONOFF MINIR4 10 A Wi-Fi Smart Switch Module, Alexa and Google, No Hub Required, 4 Pack",
    "brand": "SONOFF",
@@ -624,6 +569,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "Dropped Shelly 1 Mini Gen4.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-29",
    "notes": [

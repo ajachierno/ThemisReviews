@@ -41,9 +41,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Local Hub", "kind": "premium", "rule": {"type": "feature", "key": "local"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Local Hub",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "local"
+      }
+    }
   ],
   "products": [
     {
@@ -76,7 +95,7 @@
         "Thread border router and Matter controller",
         "360° IR blaster with learning",
         "Ethernet with PoE or dual-band Wi-Fi",
-        "1,745 reviews, 500+ bought in the past month"
+        "1,745 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "Zigbee works with Aqara devices only, per the listing",
@@ -183,13 +202,14 @@
         "No subscription required"
       ],
       "cons": [
-        "3.9 stars",
+        "3.8 stars",
         "$184.76",
         "A Thread border router isn't listed"
       ]
     },
     {
-      "asin": "B0FQJKH248", "name": "SwitchBot Hub 3 (3rd Gen) with Screen and Dial, IR Remote Hub, Matter Bridge, 2.4 GHz Wi-Fi",
+      "asin": "B0FQJKH248",
+      "name": "SwitchBot Hub 3 (3rd Gen) with Screen and Dial, IR Remote Hub, Matter Bridge, 2.4 GHz Wi-Fi",
       "brand": "SwitchBot",
       "model": "Hub 3",
       "systems": [
@@ -255,10 +275,10 @@
         "$29.99, sold by Amazon",
         "IR control for 8,000+ brands",
         "Built-in 93 dB alarm for Tapo sensors",
-        "300+ bought in the past month"
+        "400+ bought in the past month"
       ],
       "cons": [
-        "Only 211 reviews",
+        "Only 213 reviews",
         "No Thread border router",
         "Hub features center on Tapo devices"
       ]
@@ -298,7 +318,8 @@
       ]
     },
     {
-      "asin": "B0G52DX5M3", "name": "Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter & Thread",
+      "asin": "B0G52DX5M3",
+      "name": "Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter & Thread",
       "brand": "Homey",
       "model": "Pro (2026)",
       "systems": [

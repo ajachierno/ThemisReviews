@@ -52,10 +52,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Fingerprint", "kind": "special", "rule": {"type": "feature", "key": "fingerprint"}},
-    {"label": "Best for iPhone", "kind": "premium", "rule": {"type": "feature", "key": "apple_home"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Fingerprint",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "fingerprint"
+      }
+    },
+    {
+      "label": "Best for iPhone",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "apple_home"
+      }
+    }
   ],
   "products": [
     {
@@ -80,7 +106,7 @@
       },
       "verdict": "The best-selling Wi-Fi lock for good reason: tough, well rated, and no hub needed.",
       "pros": [
-        "16,755 reviews, 2K+ bought in the past month",
+        "16,759 reviews, 3K+ bought in the past month",
         "Highest residential BHMA rating for security, durability, and finish, per the listing",
         "Up to 100 access codes and a built-in alarm",
         "Sold by Amazon"
@@ -147,7 +173,7 @@
       "pros": [
         "Up to 250 access codes",
         "Geofence auto-unlock as you arrive",
-        "5,351 reviews, sold by Amazon"
+        "5,352 reviews, sold by Amazon"
       ],
       "cons": [
         "3.9 stars",
@@ -178,7 +204,7 @@
       "pros": [
         "Fingerprint unlock in under a second",
         "Six unlock methods including Apple Watch",
-        "4,443 reviews, 2K+ bought in the past month"
+        "4,471 reviews, 5K+ bought in the past month"
       ],
       "cons": [
         "8 AA batteries last about 8 months",
@@ -238,7 +264,7 @@
       },
       "verdict": "The best-rated lock here, with a fast fingerprint reader and a rechargeable battery.",
       "pros": [
-        "4.5 stars from 883 reviews",
+        "4.5 stars from 886 reviews",
         "0.42-second fingerprint unlock, 100 prints",
         "Rechargeable battery rated for about a year"
       ],
@@ -306,7 +332,7 @@
       "cons": [
         "The listing doesn't mention Alexa or Google",
         "8 AA batteries last about 8 months",
-        "Only 775 reviews"
+        "Only 1,645 reviews"
       ]
     },
     {
@@ -333,7 +359,7 @@
         "$45.60",
         "Fingerprint, 100 PINs, unlimited one-time codes",
         "Auto-lock",
-        "400+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "BHMA Grade 3",
@@ -363,7 +389,7 @@
         "BHMA Grade 2",
         "Works on 2.4 or 5 GHz Wi-Fi",
         "Auto-unlock and auto-lock",
-        "500+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "3.6 stars",

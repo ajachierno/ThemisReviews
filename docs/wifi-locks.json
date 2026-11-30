@@ -13,7 +13,7 @@
  },
  "product_type": "Smart locks",
  "data_captured": "2026-11-30",
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,28 +37,28 @@
    "asin": "B0FD3WMV2T",
    "name": "Wyze Lock Bolt v2",
    "price": 79.0,
-   "why": "Highest score on the page (87): 4.5 stars from 775 reviews, $79.00."
+   "why": "Highest score on the page (88): 4.6 stars from 1,645 reviews, $79.00."
   },
   {
    "label": "Best Budget",
    "asin": "B0F6N86ZTM",
    "name": "Veise VE012W",
    "price": 45.6,
-   "why": "Highest score (85) among the cheapest third of picks (up to $79.00 each): 4.3 stars from 887 reviews, $45.60."
+   "why": "Highest score (85) among the cheapest third of picks (up to $79.00 each): 4.3 stars from 889 reviews, $45.60."
   },
   {
    "label": "Best Fingerprint",
    "asin": "B0DKQQ6Z7Q",
    "name": "Tapo DL110",
    "price": 109.93,
-   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 883 reviews, $109.93."
+   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 886 reviews, $109.93."
   },
   {
    "label": "Best for iPhone",
    "asin": "B09RS1Z1ZN",
    "name": "Schlage Encode Plus",
    "price": 284.97,
-   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 1,446 reviews, $284.97."
+   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 931 reviews, $284.97."
   }
  ],
  "systems_note": null,
@@ -71,9 +71,9 @@
    "model": "Lock Bolt v2",
    "price": 79.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 775,
-   "score": 87,
+   "rating": 4.6,
+   "reviews_count": 1645,
+   "score": 88,
    "awards": [
     "Best Overall"
    ],
@@ -95,7 +95,7 @@
    "cons": [
     "The listing doesn't mention Alexa or Google",
     "8 AA batteries last about 8 months",
-    "Only 775 reviews"
+    "Only 1,645 reviews"
    ],
    "specs": {
     "entry": "Fingerprint, app, code",
@@ -121,7 +121,7 @@
    "price": 45.6,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 887,
+   "reviews_count": 889,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -136,13 +136,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.",
    "pros": [
     "$45.60",
     "Fingerprint, 100 PINs, unlimited one-time codes",
     "Auto-lock",
-    "400+ bought in the past month"
+    "500+ bought in the past month"
    ],
    "cons": [
     "BHMA Grade 3",
@@ -173,7 +173,7 @@
    "price": 109.93,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 883,
+   "reviews_count": 886,
    "score": 79,
    "awards": [
     "Best Fingerprint"
@@ -188,7 +188,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The best-rated lock here, with a fast fingerprint reader and a rechargeable battery.",
    "pros": [
-    "4.5 stars from 883 reviews",
+    "4.5 stars from 886 reviews",
     "0.42-second fingerprint unlock, 100 prints",
     "Rechargeable battery rated for about a year"
    ],
@@ -221,7 +221,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4443,
+   "reviews_count": 4471,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -234,12 +234,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "A fingerprint lock with six ways in, for $89.99.",
    "pros": [
     "Fingerprint unlock in under a second",
     "Six unlock methods including Apple Watch",
-    "4,443 reviews, 2K+ bought in the past month"
+    "4,471 reviews, 5K+ bought in the past month"
    ],
    "cons": [
     "8 AA batteries last about 8 months",
@@ -270,7 +270,7 @@
    "price": 75.97,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1315,
+   "reviews_count": 1330,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -319,7 +319,7 @@
    "price": 284.97,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1446,
+   "reviews_count": 931,
    "score": 75,
    "awards": [
     "Best for iPhone"
@@ -372,7 +372,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1485,
+   "reviews_count": 1506,
    "score": 70,
    "awards": [],
    "works_with": [],
@@ -388,7 +388,7 @@
     "BHMA Grade 2",
     "Works on 2.4 or 5 GHz Wi-Fi",
     "Auto-unlock and auto-lock",
-    "500+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "3.6 stars",
@@ -419,7 +419,7 @@
    "price": 59.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 696,
+   "reviews_count": 700,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -470,7 +470,7 @@
    "price": 229.31,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 16755,
+   "reviews_count": 16759,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -487,7 +487,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "The best-selling Wi-Fi lock for good reason: tough, well rated, and no hub needed.",
    "pros": [
-    "16,755 reviews, 2K+ bought in the past month",
+    "16,759 reviews, 3K+ bought in the past month",
     "Highest residential BHMA rating for security, durability, and finish, per the listing",
     "Up to 100 access codes and a built-in alarm",
     "Sold by Amazon"
@@ -521,7 +521,7 @@
    "price": 95.97,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 5351,
+   "reviews_count": 5352,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -539,7 +539,7 @@
    "pros": [
     "Up to 250 access codes",
     "Geofence auto-unlock as you arrive",
-    "5,351 reviews, sold by Amazon"
+    "5,352 reviews, sold by Amazon"
    ],
    "cons": [
     "3.9 stars",
@@ -578,6 +578,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

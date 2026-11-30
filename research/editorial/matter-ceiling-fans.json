@@ -39,48 +39,22 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
-    {
-      "asin": "B0GQGY896M",
-      "brand": "Govee",
-      "model": "52-inch RGBIC Flush Mount Fan",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "Govee Home app",
-      "specs": {
-        "size": "52 in flush mount",
-        "airflow": "Up to 5,000 CFM",
-        "noise": "As low as 30 dB",
-        "light": "2,800 lm RGBWW + RGBICWW backlight"
-      },
-      "features": {
-        "dc": true,
-        "quiet": true,
-        "bright": true,
-        "big": true
-      },
-      "verdict": "A bright, quiet fan light with ambient color around the edge.",
-      "pros": [
-        "30 dB",
-        "2,800 lm main light",
-        "1K+ bought in the past month"
-      ],
-      "cons": [
-        "$159.99",
-        "Only 308 reviews",
-        "Flush mount only"
-      ]
-    },
     {
       "asin": "B0GR3WJL89",
       "brand": "Linkind",
@@ -154,7 +128,7 @@
       "cons": [
         "1,000 CFM",
         "Dual-layer lighting is app-only, not Matter",
-        "4.2 stars"
+        "4.3 stars"
       ]
     }
   ],

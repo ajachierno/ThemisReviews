@@ -3,7 +3,7 @@
  "page_url": "https://themisreviews.com/wifi-baby-monitors.html",
  "json_url": "https://themisreviews.com/wifi-baby-monitors.json",
  "slug": "wifi-baby-monitors",
- "title": "The 10 Best Smart Baby Monitors",
+ "title": "The Best Smart Baby Monitors",
  "subtitle": "Wi-Fi baby monitors with phone apps and parent displays, ranked.",
  "intro": "We pulled the smart baby monitors on Amazon and scored them on rating, review volume, and features: a parent display, pan and tilt, and no-subscription use.",
  "protocol": {
@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Baby monitors",
- "data_captured": "2026-11-28",
- "updated": "2026-11-28",
+ "data_captured": "2026-11-30",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0H5BR6R7Z",
    "name": "Blemil 5.5\" smart monitor",
    "price": 75.99,
-   "why": "Highest score on the page (90): 4.5 stars from 144 reviews, $75.99."
+   "why": "Highest score on the page (91): 4.6 stars from 145 reviews, $75.99."
   },
   {
    "label": "Best Smart Features",
    "asin": "B0H5BVB9CY",
    "name": "ARENTI C3 kit (PTZ)",
    "price": 79.99,
-   "why": "Highest score of the picks that fit this award (90): 4.3 stars from 49 reviews, $79.99."
+   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 50 reviews, $79.99."
   },
   {
    "label": "Best Budget (App Only)",
    "asin": "B09Y8TLP25",
    "name": "Tapo C210",
    "price": 22.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $75.99 each): 4.5 stars from 23,781 reviews, $22.99."
+   "why": "Highest score (88) among the cheapest third of picks (up to $56.99 each): 4.5 stars from 23,781 reviews, $22.99."
   }
  ],
  "systems_note": "Baby monitors mostly live in their own apps. Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -65,9 +65,9 @@
    "model": "5.5\" smart monitor",
    "price": 75.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 144,
-   "score": 90,
+   "rating": 4.6,
+   "reviews_count": 145,
+   "score": 91,
    "awards": [
     "Best Overall"
    ],
@@ -78,15 +78,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "700+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "The biggest parent screen here, with up to 22 hours of battery.",
    "pros": [
     "5.5\" display",
     "Up to 22 hours in eco mode",
-    "4.5 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 144 reviews",
+    "Only 145 reviews",
     "Cloud storage pricing isn't in the bullets",
     "$75.99"
    ],
@@ -113,9 +113,9 @@
    "model": "C3 kit (PTZ)",
    "price": 79.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 49,
-   "score": 90,
+   "rating": 4.2,
+   "reviews_count": 50,
+   "score": 89,
    "awards": [
     "Best Smart Features"
    ],
@@ -134,10 +134,10 @@
    "pros": [
     "Alexa and Google",
     "Feeding reminders",
-    "4.3 stars"
+    "4.2 stars"
    ],
    "cons": [
-    "Only 49 reviews",
+    "Only 50 reviews",
     "New model",
     "$79.99"
    ],
@@ -256,52 +256,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0DJS7WRJS",
-   "name": "ARENTI Baby Monitor 2 Cameras D3 Set, 3MP WiFi 6, 5\" Display(Beige)",
-   "brand": "ARENTI",
-   "model": "D3 set, 2 cameras",
-   "price": 79.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 2544,
-   "score": 86,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "ARENTI app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Two cameras, one screen, and free 7-day cloud clips.",
-   "pros": [
-    "2 cameras",
-    "Free 7-day looping cloud clips",
-    "500+ bought in the past month"
-   ],
-   "cons": [
-    "4.0 stars",
-    "$79.99",
-    "Monitoring zones need setup"
-   ],
-   "specs": {
-    "camera": "2x 3MP, Wi-Fi 6",
-    "display": "5\" display",
-    "alerts": "Sound and motion zones"
-   },
-   "features": {
-    "screen": true,
-    "no_fee": true,
-    "smart_alerts": true,
-    "voice": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61N7l95lK+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DJS7WRJS?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-baby-monitors.html#B0DJS7WRJS"
-  },
-  {
-   "rank": 6,
    "asin": "B0FM6T276Q",
    "name": "1080P WiFi Baby Monitor With Camera And Audio,4\" Screen,PTZ 360°,2.4GHz",
    "brand": "Jeeber",
@@ -309,7 +263,7 @@
    "price": 56.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1101,
+   "reviews_count": 1110,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -347,7 +301,7 @@
    "page_url": "https://themisreviews.com/wifi-baby-monitors.html#B0FM6T276Q"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0DQXPWHSK",
    "name": "Momcozy Smart WiFi Baby Monitor with Camera and Audio,5\" 1080P & Wall Mount",
    "brand": "Momcozy",
@@ -355,7 +309,7 @@
    "price": 135.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 830,
+   "reviews_count": 836,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -365,12 +319,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Works on Wi-Fi or straight to the parent unit when Wi-Fi drops.",
    "pros": [
     "Wi-Fi or direct connection",
     "Wall mount included",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "$135.99",
@@ -393,7 +347,7 @@
    "page_url": "https://themisreviews.com/wifi-baby-monitors.html#B0DQXPWHSK"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B07WCV632L",
    "name": "VTech VM901 Smart Wi-Fi Baby Monitor, 1080p Pan-Tilt-Zoom Camera, 5-inch Screen, Free App, Night Vision",
    "brand": "VTech",
@@ -439,7 +393,7 @@
    "page_url": "https://themisreviews.com/wifi-baby-monitors.html#B07WCV632L"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0CJN8C2KK",
    "name": "Simyke Video Baby Monitor with Wi-Fi App, 2.8-inch Display, 1200 ft Range, 2-Way Talk, Night Vision",
    "brand": "Simyke",
@@ -447,7 +401,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1293,
+   "reviews_count": 1296,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -485,7 +439,7 @@
    "page_url": "https://themisreviews.com/wifi-baby-monitors.html#B0CJN8C2KK"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0GWL492J9",
    "name": "Monai Pro 4K Smart WiFi Baby Monitor with Camera and Audio, Mount, AI App",
    "brand": "Monai",
@@ -547,6 +501,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "Dropped ARENTI D3 set, 2 cameras.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

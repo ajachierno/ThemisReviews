@@ -243,7 +243,7 @@ PAGES = {
         "Wi-Fi space heaters with thermostats, schedules, and safety cutoffs, ranked.",
         "We pulled the space heaters on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: thermostat control, tip-over protection, and voice control.",
         10000, HEATER_GUIDE),
-    "wifi-ceiling-fans": _p("ceiling-fans", "Ceiling fans", "fan", "The 10 Best Smart Ceiling Fans",
+    "wifi-ceiling-fans": _p("ceiling-fans", "Ceiling fans", "fan", "The Best Smart Ceiling Fans",
         "Ceiling fans with Wi-Fi built in, so you control the fan and light from your phone or voice, ranked.",
         "We pulled the smart ceiling fans on Amazon and scored them on rating, review volume, and features: a dimmable light, DC motor, reverse mode, and voice control.",
         10000, FAN_GUIDE),

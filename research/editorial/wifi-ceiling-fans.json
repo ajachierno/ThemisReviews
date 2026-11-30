@@ -38,8 +38,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Apple Home", "kind": "premium", "rule": {"type": "system", "key": "apple-home"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Apple Home",
+      "kind": "premium",
+      "rule": {
+        "type": "system",
+        "key": "apple-home"
+      }
+    }
   ],
   "products": [
     {
@@ -139,44 +152,6 @@
         "4.4 stars",
         "$128.24",
         "No Matter"
-      ]
-    },
-    {
-      "asin": "B0GQGY896M",
-      "brand": "Govee",
-      "model": "Ceiling Fan with RGBIC Light 52 in.",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "Govee Home",
-      "specs": {
-        "size": "52 in.",
-        "mount": "Flush mount",
-        "light": "RGBIC, dimmable",
-        "motor": "DC"
-      },
-      "features": {
-        "dc": true,
-        "voice": true,
-        "matter": true,
-        "reverse": false
-      },
-      "verdict": "A color-light fan that works in every major system through Matter.",
-      "pros": [
-        "Matter",
-        "RGBIC light",
-        "4.6 stars"
-      ],
-      "cons": [
-        "Only 310 reviews",
-        "$159.99",
-        "Reverse isn't named in the bullets"
       ]
     },
     {

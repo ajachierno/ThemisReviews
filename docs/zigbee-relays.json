@@ -45,21 +45,21 @@
    "asin": "B0GXZWRZXX",
    "name": "SONOFF MINI-ZBD dry contact",
    "price": 11.92,
-   "why": "Highest score (76) among the cheapest third of picks (up to $14.32 each): 4.4 stars from 255 reviews, $11.92."
+   "why": "Highest score (76) among the cheapest third of picks (up to $11.96 each): 4.4 stars from 268 reviews, $11.92."
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 29.24,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 952 reviews, $29.24."
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 976 reviews, $29.24."
   },
   {
    "label": "Best Multi-Channel",
    "asin": "B0D5XCFPTR",
    "name": "Aqara Dual Relay Module T2",
    "price": 27.99,
-   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 119 reviews, $27.99."
+   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 120 reviews, $27.99."
   }
  ],
  "systems_note": "Shelly Gen4 relays speak Zigbee, Wi-Fi, and Matter, so they also appear on our Wi-Fi and Matter relay pages.",
@@ -126,7 +126,7 @@
    "price": 29.24,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 952,
+   "reviews_count": 976,
    "score": 85,
    "awards": [
     "Best With Power Metering"
@@ -151,7 +151,7 @@
    "pros": [
     "Power metering per channel",
     "Zigbee, Wi-Fi, or Matter",
-    "4.6 stars from 952 reviews"
+    "4.6 stars from 976 reviews"
    ],
    "cons": [
     "$29.24",
@@ -197,7 +197,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A cheap low-voltage relay for garage doors that names Home Assistant support.",
    "pros": [
     "$16.90",
@@ -234,8 +234,8 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 119,
-   "score": 80,
+   "reviews_count": 120,
+   "score": 81,
    "awards": [
     "Best Multi-Channel"
    ],
@@ -250,7 +250,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A two-channel Aqara relay that can run tubular shade motors with interlock.",
    "pros": [
     "Dry contact mode",
@@ -260,7 +260,7 @@
    "cons": [
     "Aqara Zigbee hub required",
     "Neutral required",
-    "Only 119 reviews"
+    "Only 120 reviews"
    ],
    "specs": {
     "channels": "2",
@@ -280,61 +280,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0DZHZDJXT",
-   "name": "Shelly 1 Mini Gen4 Smart Relay Switch, Wi-Fi, Matter & Zigbee, 1-Channel 8A",
-   "brand": "Shelly",
-   "model": "1 Mini Gen4",
-   "price": 28.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 952,
-   "score": 78,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A compact Shelly for tight boxes and garage door openers.",
-   "pros": [
-    "Very compact",
-    "Zigbee, Wi-Fi, or Matter",
-    "4.6 stars, 500+ bought in the past month"
-   ],
-   "cons": [
-    "8 A",
-    "No power metering",
-    "Neutral requirement isn't stated"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "8 A dry contact",
-    "extras": "Fits inside a garage opener",
-    "neutral": "Not stated in bullets"
-   },
-   "features": {
-    "no_neutral": false,
-    "dry_contact": true,
-    "power_meter": false,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/7194JASS1vL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DZHZDJXT?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-relays.html#B0DZHZDJXT"
-  },
-  {
-   "rank": 6,
    "asin": "B0GXZWRZXX",
    "name": "SONOFF MINI-ZBD Zigbee 3.0 Dry Contact Relay, AC/DC Input, Zigbee Hub Required",
    "brand": "SONOFF",
@@ -342,7 +287,7 @@
    "price": 11.92,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 255,
+   "reviews_count": 268,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -361,7 +306,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.",
    "pros": [
     "$11.92",
@@ -372,7 +317,7 @@
    "cons": [
     "Motor loads limited to 8 W",
     "4.4 stars",
-    "Only 255 reviews"
+    "Only 268 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -391,7 +336,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0GXZWRZXX"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0BYNRF8GV",
    "name": "SONOFF ZBMINIL2 Zigbee Smart Light Switch Module, No Neutral, Hub Required, 2 Pack",
    "brand": "SONOFF",
@@ -399,7 +344,7 @@
    "price": 23.92,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1010,
+   "reviews_count": 1018,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -416,12 +361,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The no-neutral option: two Zigbee relays that fit behind old switches with no neutral wire in the box.",
    "pros": [
     "No neutral wire needed",
     "Two relays for $23.92",
-    "1,010 reviews, 200+ bought last month"
+    "1,018 reviews, 300+ bought last month"
    ],
    "cons": [
     "Zigbee end device, so it doesn't repeat signal",
@@ -445,7 +390,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0BYNRF8GV"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0DFLR468J",
    "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
    "brand": "SONOFF",
@@ -453,7 +398,7 @@
    "price": 36.72,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1639,
+   "reviews_count": 1660,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -470,13 +415,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The best value way to make several existing switches smart: four relays for $36.72.",
    "pros": [
     "4 relays in the pack",
     "Works with rocker or push-button switches",
     "Tiny enough for crowded boxes",
-    "4.6 stars from 1,639 reviews"
+    "4.6 stars from 1,660 reviews"
    ],
    "cons": [
     "Needs a neutral wire (one bullet says otherwise, but the title says required)",
@@ -500,7 +445,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0DFLR468J"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0HCZD5HS4",
    "name": "SONOFF MINI ONE MINI-ZB1GS Zigbee Smart Switch 16A Relay",
    "brand": "SONOFF",
@@ -508,7 +453,7 @@
    "price": 14.32,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 107,
+   "reviews_count": 108,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -524,7 +469,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A 16 A relay for lights and ceiling fans behind an existing switch.",
    "pros": [
     "16 A load",
@@ -532,7 +477,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "Only 107 reviews",
+    "Only 108 reviews",
     "Neutral requirement isn't stated",
     "Needs a Zigbee hub"
    ],
@@ -553,7 +498,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0HCZD5HS4"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0H8YW595V",
    "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
    "brand": "Shelly",
@@ -561,8 +506,8 @@
    "price": 22.39,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 36,
-   "score": 70,
+   "reviews_count": 43,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -579,7 +524,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.",
    "pros": [
     "Dry contacts",
@@ -588,7 +533,7 @@
    ],
    "cons": [
     "No power metering",
-    "Only 36 reviews on this UL listing",
+    "Only 43 reviews on this UL listing",
     "Neutral requirement isn't stated"
    ],
    "specs": {
@@ -627,7 +572,8 @@
   {
    "date": "2026-11-30",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Shelly 1 Mini Gen4."
    ]
   },
   {

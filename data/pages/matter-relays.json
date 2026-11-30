@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0DZJ1W814",
-      "why": "Highest score on the page (91): 4.6 stars from 952 reviews, $29.24."
+      "why": "Highest score on the page (91): 4.6 stars from 976 reviews, $29.24."
     },
     {
       "label": "Best With Power Metering",
@@ -70,7 +70,7 @@
         "key": "power_meter"
       },
       "asin": "B0DNQ9DKBV",
-      "why": "Highest score of the picks that fit this award (86): 4.5 stars from 275 reviews, $8.99."
+      "why": "Highest score of the picks that fit this award (86): 4.5 stars from 277 reviews, $8.99."
     },
     {
       "label": "Best Dry Contact",
@@ -79,8 +79,8 @@
         "type": "feature",
         "key": "dry_contact"
       },
-      "asin": "B0DZHZDJXT",
-      "why": "Highest score of the picks that fit this award (84): 4.6 stars from 952 reviews, $28.99."
+      "asin": "B0H8YW595V",
+      "why": "Highest score of the picks that fit this award (77): 4.4 stars from 43 reviews, $22.39."
     }
   ],
   "products": [
@@ -119,13 +119,13 @@
       "cons": [
         "Load rating isn't in the bullets",
         "Neutral required",
-        "Only 551 reviews"
+        "Only 555 reviews"
       ],
       "name": "SONOFF MINIR4M Matter Smart Switch Module, Wi-Fi, Neutral Required, 1-Pack",
       "image": "https://m.media-amazon.com/images/I/51RJlZY8umL._SL1500_.jpg",
       "price": 10.32,
-      "rating": 4.5,
-      "reviews_count": 551,
+      "rating": 4.6,
+      "reviews_count": 555,
       "bought": null
     },
     {
@@ -160,7 +160,7 @@
         "$8.99, 4.5 stars"
       ],
       "cons": [
-        "Only 275 reviews",
+        "Only 277 reviews",
         "Load rating isn't in the bullets",
         "Sold by SwitchBot"
       ],
@@ -168,7 +168,7 @@
       "image": "https://m.media-amazon.com/images/I/61XZ8GmgJ6L._SL1500_.jpg",
       "price": 8.99,
       "rating": 4.5,
-      "reviews_count": 275,
+      "reviews_count": 277,
       "bought": null
     },
     {
@@ -212,7 +212,7 @@
       "price": 7.99,
       "rating": 4.4,
       "reviews_count": 100,
-      "bought": null
+      "bought": "50+ bought in past month"
     },
     {
       "asin": "B0DZJ1W814",
@@ -254,7 +254,7 @@
       "image": "https://m.media-amazon.com/images/I/81zHxzmkBdL._SL1500_.jpg",
       "price": 29.24,
       "rating": 4.6,
-      "reviews_count": 952,
+      "reviews_count": 976,
       "bought": "100+ bought in past month"
     },
     {
@@ -297,51 +297,8 @@
       "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
       "price": 22.39,
       "rating": 4.4,
-      "reviews_count": 36,
-      "bought": null
-    },
-    {
-      "asin": "B0DZHZDJXT",
-      "brand": "Shelly",
-      "model": "1 Mini Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "8 A dry contact",
-        "radios": "Matter, Wi-Fi, Zigbee",
-        "extras": "Compact"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "no_hub": true,
-        "multi_channel": false
-      },
-      "verdict": "The compact Matter Shelly for tight spaces.",
-      "pros": [
-        "Compact",
-        "Dry contacts",
-        "4.6 stars, 500+ bought in the past month"
-      ],
-      "cons": [
-        "8 A",
-        "No power metering",
-        "$28.99"
-      ],
-      "name": "Shelly 1 Mini Gen4 Smart Relay Switch, Wi-Fi, Matter & Zigbee, 1-Channel 8A",
-      "image": "https://m.media-amazon.com/images/I/7194JASS1vL._SL1500_.jpg",
-      "price": 28.99,
-      "rating": 4.6,
-      "reviews_count": 952,
-      "bought": null
+      "reviews_count": 43,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0CNCHW258",

@@ -3,7 +3,7 @@
  "page_url": "https://themisreviews.com/wifi-ceiling-fans.html",
  "json_url": "https://themisreviews.com/wifi-ceiling-fans.json",
  "slug": "wifi-ceiling-fans",
- "title": "The 10 Best Smart Ceiling Fans",
+ "title": "The Best Smart Ceiling Fans",
  "subtitle": "Ceiling fans with Wi-Fi built in, so you control the fan and light from your phone or voice, ranked.",
  "intro": "We pulled the smart ceiling fans on Amazon and scored them on rating, review volume, and features: a dimmable light, DC motor, reverse mode, and voice control.",
  "protocol": {
@@ -13,7 +13,7 @@
  },
  "product_type": "Ceiling fans",
  "data_captured": "2026-11-30",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -166,61 +166,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0GQGY896M",
-   "name": "Govee Ceiling Fans with Lights and Remote, RGBIC Smart 52'' flush mount",
-   "brand": "Govee",
-   "model": "Ceiling Fan with RGBIC Light 52 in.",
-   "price": 159.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 310,
-   "score": 90,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Govee Home",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A color-light fan that works in every major system through Matter.",
-   "pros": [
-    "Matter",
-    "RGBIC light",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Only 310 reviews",
-    "$159.99",
-    "Reverse isn't named in the bullets"
-   ],
-   "specs": {
-    "size": "52 in.",
-    "mount": "Flush mount",
-    "light": "RGBIC, dimmable",
-    "motor": "DC"
-   },
-   "features": {
-    "dc": true,
-    "voice": true,
-    "matter": true,
-    "reverse": false
-   },
-   "image": "https://m.media-amazon.com/images/I/7184hv5AKUL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GQGY896M?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0GQGY896M"
-  },
-  {
-   "rank": 4,
    "asin": "B0FK9P8FKZ",
    "name": "Sofucor 52 Inch Smart Ceiling Fans with Lights, Low Profile Flush Mount",
    "brand": "Sofucor",
@@ -269,7 +214,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0FK9P8FKZ"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0D65VQMZR",
    "name": "DREO Smart RGBIC Ceiling Fan with Lights, Low Profile, 52 Inch, Dimmable, Alexa/App, 25dB Quiet, Black",
    "brand": "Dreo",
@@ -318,7 +263,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0D65VQMZR"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0CN38CD5J",
    "name": "Sofucor 52 Inch Smart Ceiling Fan with Light, 5 ABS Blades",
    "brand": "Sofucor",
@@ -368,7 +313,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0CN38CD5J"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0D7ZL3Z5T",
    "name": "DREO Ceiling Fans with Lights, 44'', RGBIC Flush Mount Smart Ceiling Fan",
    "brand": "Dreo",
@@ -418,7 +363,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0D7ZL3Z5T"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0CW9PK1K4",
    "name": "DREO Smart Ceiling Fan with Lights, 52 Inch, 12 Speeds, RGBIC Light, 22dB Quiet DC Motor, Remote/App/Alexa Control, White",
    "brand": "Dreo",
@@ -468,7 +413,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0CW9PK1K4"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0CLGRLM3C",
    "name": "52” Smart Low Profile Ceiling Fans with Light Remote,Wood,Flush Mount,White",
    "brand": "Qutaotao",
@@ -518,7 +463,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0CLGRLM3C"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0DRJYL93N",
    "name": "DREO Bedroom Ceiling Fans with Lights and Remote, Smart Ceiling Fan 42 Inch",
    "brand": "Dreo",
@@ -584,6 +529,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "Dropped Govee Ceiling Fan with RGBIC Light 52 in.."
+   ]
+  },
   {
    "date": "2026-11-29",
    "notes": [

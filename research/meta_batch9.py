@@ -269,7 +269,7 @@ PAGES = {
         "Treat-tossing and pan-tilt cameras for checking on pets, ranked.",
         "We pulled the pet cameras on Amazon and scored them on rating, review volume, and features: treat tossing, 360-degree view, and whether core features need a subscription.",
         20000, PET_CAM_GUIDE),
-    "wifi-baby-monitors": _p("baby-monitors", "Baby monitors", "monitor", "The 10 Best Smart Baby Monitors",
+    "wifi-baby-monitors": _p("baby-monitors", "Baby monitors", "monitor", "The Best Smart Baby Monitors",
         "Wi-Fi baby monitors with phone apps and parent displays, ranked.",
         "We pulled the smart baby monitors on Amazon and scored them on rating, review volume, and features: a parent display, pan and tilt, and no-subscription use.",
         20000, BABY_GUIDE),
