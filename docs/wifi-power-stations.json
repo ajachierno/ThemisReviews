@@ -38,21 +38,21 @@
    "asin": "B0FQVC4RF5",
    "name": "EcoFlow DELTA 3 Classic",
    "price": 479.0,
-   "why": "Highest score on the page (97): 4.7 stars from 1,433 reviews, $479.00."
+   "why": "Highest score on the page (97): 4.7 stars from 1,446 reviews, $479.00."
   },
   {
    "label": "Best Budget",
    "asin": "B0HD6GN86Q",
    "name": "BLUETTI Elite 100 mini",
    "price": 429.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $489.00 each): 4.5 stars from 1,864 reviews, $429.99."
+   "why": "Highest score (89) among the cheapest third of picks (up to $489.00 each): 4.5 stars from 1,877 reviews, $429.99."
   },
   {
    "label": "Best for Home Backup",
-   "asin": "B0FQV6LMVX",
-   "name": "EcoFlow DELTA 3 Max",
-   "price": 879.0,
-   "why": "Highest score (97) among picks marked Yes for UPS switchover: 4.7 stars from 684 reviews, $879.00."
+   "asin": "B0F42CSQWG",
+   "name": "BLUETTI Elite 100 V2",
+   "price": 549.0,
+   "why": "Highest score (96) among picks marked Yes for UPS switchover: 4.5 stars from 1,877 reviews, $549.00."
   }
  ],
  "systems_note": "All of these connect to their maker's app for monitoring and settings. None of the listings name Alexa, Google, or Home Assistant.",
@@ -66,7 +66,7 @@
    "price": 479.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1433,
+   "reviews_count": 1446,
    "score": 97,
    "awards": [
     "Best Overall"
@@ -78,7 +78,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.",
    "pros": [
     "Under 10 ms UPS",
@@ -88,7 +88,7 @@
    "cons": [
     "$479.00",
     "EcoFlow app",
-    "1,433 reviews"
+    "1,446 reviews"
    ],
    "specs": {
     "capacity": "1,024 Wh",
@@ -108,55 +108,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0FQV6LMVX",
-   "name": "EF ECOFLOW DELTA 3 Max Portable Power Station, 2048Wh LFP Battery, 2400W",
-   "brand": "EcoFlow",
-   "model": "DELTA 3 Max",
-   "price": 879.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 684,
-   "score": 97,
-   "awards": [
-    "Best for Home Backup"
-   ],
-   "works_with": [],
-   "works_with_note": "EcoFlow app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.",
-   "pros": [
-    "2 kWh",
-    "2,400 W output",
-    "Real-time energy monitoring in the app"
-   ],
-   "cons": [
-    "$879.00",
-    "Heavy",
-    "Only 684 reviews"
-   ],
-   "specs": {
-    "capacity": "2,048 Wh",
-    "output": "2,400 W",
-    "ups": "10 ms",
-    "extras": "0–80% in 1.13 hours, 5-year service"
-   },
-   "features": {
-    "big": true,
-    "ups": true,
-    "fast": true,
-    "lfp": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61XcQS5XuML._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-power-stations.html#B0FQV6LMVX"
-  },
-  {
-   "rank": 3,
    "asin": "B0F42CSQWG",
    "name": "BLUETTI Elite 100 V2 Portable Power Station for Camping 1024Wh 1800W",
    "brand": "BLUETTI",
@@ -164,9 +115,11 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1864,
+   "reviews_count": 1877,
    "score": 96,
-   "awards": [],
+   "awards": [
+    "Best for Home Backup"
+   ],
    "works_with": [],
    "works_with_note": "BLUETTI app",
    "works_without": {
@@ -174,11 +127,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A quiet 1 kWh unit that doubles as a UPS for your router and PC.",
    "pros": [
     "10 ms UPS",
-    "4.5 stars from 1,864 reviews",
+    "4.5 stars from 1,877 reviews",
     "Remote control from the app"
    ],
    "cons": [
@@ -203,7 +156,7 @@
    "page_url": "https://themisreviews.com/wifi-power-stations.html#B0F42CSQWG"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0GWGSKN54",
    "name": "Anker SOLIX C1000 Gen 2 Solar Powered Generator with 200W Solar Panel",
    "brand": "Anker SOLIX",
@@ -211,7 +164,7 @@
    "price": 1109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1830,
+   "reviews_count": 1845,
    "score": 96,
    "awards": [],
    "works_with": [],
@@ -221,7 +174,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A complete solar kit that can charge off-peak to save on your power bill.",
    "pros": [
     "200 W solar panel included",
@@ -250,6 +203,53 @@
    "page_url": "https://themisreviews.com/wifi-power-stations.html#B0GWGSKN54"
   },
   {
+   "rank": 4,
+   "asin": "B0FQV6LMVX",
+   "name": "EF ECOFLOW DELTA 3 Max Portable Power Station, 2048Wh LFP Battery, 2400W",
+   "brand": "EcoFlow",
+   "model": "DELTA 3 Max",
+   "price": 879.0,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 692,
+   "score": 96,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "EcoFlow app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "3K+ bought in past month",
+   "verdict": "Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.",
+   "pros": [
+    "2 kWh",
+    "2,400 W output",
+    "Real-time energy monitoring in the app"
+   ],
+   "cons": [
+    "$879.00",
+    "Heavy",
+    "Only 692 reviews"
+   ],
+   "specs": {
+    "capacity": "2,048 Wh",
+    "output": "2,400 W",
+    "ups": "10 ms",
+    "extras": "0–80% in 1.13 hours, 5-year service"
+   },
+   "features": {
+    "big": true,
+    "ups": true,
+    "fast": true,
+    "lfp": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61XcQS5XuML._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-power-stations.html#B0FQV6LMVX"
+  },
+  {
    "rank": 5,
    "asin": "B0C1SMJTDT",
    "name": "BLUETTI AC180 Portable Power Station, 1152Wh LiFePO4, 1800W (2700W Peak) AC Outlets, 0-80% in 45 Min",
@@ -258,7 +258,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2681,
+   "reviews_count": 2687,
    "score": 89,
    "awards": [],
    "works_with": [],
@@ -268,10 +268,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.",
    "pros": [
-    "2,681 reviews",
+    "2,687 reviews",
     "Sold by Amazon",
     "2,700 W boost mode"
    ],
@@ -305,7 +305,7 @@
    "price": 429.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1864,
+   "reviews_count": 1877,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -317,7 +317,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "1 kWh in a small vertical box, ideal for keeping a CPAP or network running.",
    "pros": [
     "$429.99",
@@ -327,7 +327,7 @@
    "cons": [
     "700 W output",
     "Won't run big appliances",
-    "Only 100+ bought last month"
+    "Only 3K+ bought last month"
    ],
    "specs": {
     "capacity": "1,004.8 Wh",
@@ -354,7 +354,7 @@
    "price": 559.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3754,
+   "reviews_count": 3772,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -367,9 +367,9 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "The most-reviewed 1 kWh station, with charging modes you pick in the app.",
    "pros": [
-    "4.7 stars from 3,754 reviews",
+    "4.7 stars from 3,772 reviews",
     "Full charge in about an hour",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "1,500 W is the lowest output among the 1 kWh units",
@@ -401,7 +401,7 @@
    "price": 489.0,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 86,
+   "reviews_count": 88,
    "score": 84,
    "awards": [],
    "works_with": [],
@@ -411,7 +411,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The most output per dollar here.",
    "pros": [
     "2,000 W for $489.00",
@@ -419,7 +419,7 @@
     "App monitoring"
    ],
    "cons": [
-    "Only 86 reviews",
+    "Only 88 reviews",
     "20 ms UPS is slower than rivals",
     "Lesser-known brand"
    ],
@@ -459,7 +459,8 @@
   {
    "date": "2026-12-01",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best for Home Backup: BLUETTI Elite 100 V2."
    ]
   },
   {

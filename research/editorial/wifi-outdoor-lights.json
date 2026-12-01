@@ -39,9 +39,27 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Premium", "kind": "premium", "rule": {"type": "premium"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Premium",
+      "kind": "premium",
+      "rule": {
+        "type": "premium"
+      }
+    }
   ],
   "products": [
     {
@@ -67,8 +85,8 @@
       },
       "verdict": "The best-selling permanent lights: install once and change colors for every holiday.",
       "pros": [
-        "7K+ bought in the past month",
-        "4.4 stars from 3,290 reviews",
+        "10K+ bought in the past month",
+        "4.4 stars from 3,317 reviews",
         "IP67 lights",
         "Alexa and Google"
       ],
@@ -108,7 +126,7 @@
         "Warm and cool white LEDs",
         "Matter, Alexa, and Google",
         "Cuttable and extendable",
-        "3K+ bought in the past month"
+        "10K+ bought in the past month"
       ],
       "cons": [
         "$399.99",
@@ -140,7 +158,7 @@
       "pros": [
         "Up to 90 lumens per light",
         "Dedicated warm and cool white",
-        "500+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "$129.99",
@@ -170,12 +188,12 @@
       "pros": [
         "ETL and NEC compliant",
         "Adjustable white light",
-        "4.5 stars"
+        "4.4 stars"
       ],
       "cons": [
         "$249.99",
         "Voice assistants aren't named in the bullets",
-        "Only 200 reviews"
+        "Only 201 reviews"
       ]
     },
     {
@@ -206,7 +224,7 @@
         "$117.99"
       ],
       "cons": [
-        "Only 251 reviews",
+        "Only 253 reviews",
         "No Matter",
         "AI features are a separate tier"
       ]
@@ -236,11 +254,11 @@
       "pros": [
         "External Wi-Fi antenna",
         "Works down to -22°F",
-        "4.5 stars"
+        "4.6 stars"
       ],
       "cons": [
         "$155.99",
-        "Only 522 reviews",
+        "Only 530 reviews",
         "Lesser-known brand"
       ]
     },
@@ -372,7 +390,7 @@
       "pros": [
         "Each bulb can be its own color",
         "Wet rated",
-        "300+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "Only 208 reviews",

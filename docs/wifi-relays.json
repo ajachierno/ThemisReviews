@@ -45,21 +45,21 @@
    "asin": "B0DGXMZ9GD",
    "name": "SONOFF MINI-D (Matter)",
    "price": 14.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,174 reviews, $14.90."
+   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,196 reviews, $14.90."
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0F9LJYSQS",
    "name": "Shelly 1PM Mini Gen4 (2-pack)",
    "price": 54.86,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 488 reviews, $54.86."
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 498 reviews, $54.86."
   },
   {
    "label": "Best for Low-Voltage DIY",
    "asin": "B0D8YPW46Y",
    "name": "Shelly 1 Gen3",
    "price": 22.99,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,429 reviews, $22.99."
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,484 reviews, $22.99."
   }
  ],
  "systems_note": "Shelly relays also have an official Home Assistant integration that runs locally. Tuya/Smart Life relays work with Home Assistant's Tuya integration.",
@@ -130,7 +130,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1174,
+   "reviews_count": 1196,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -150,13 +150,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.",
    "pros": [
     "Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant",
     "Normally open and normally closed outputs",
     "Takes AC or DC input",
-    "4.7 stars from 1,174 reviews"
+    "4.7 stars from 1,196 reviews"
    ],
    "cons": [
     "Outputs aren't for AC loads; DC motors and valves up to 8 W only",
@@ -187,7 +187,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1429,
+   "reviews_count": 1484,
    "score": 84,
    "awards": [
     "Best for Low-Voltage DIY"
@@ -207,7 +207,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.",
    "pros": [
     "16 A dry contacts",
@@ -245,7 +245,7 @@
    "price": 54.86,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 488,
+   "reviews_count": 498,
    "score": 84,
    "awards": [
     "Best With Power Metering"
@@ -265,7 +265,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Two small metered relays to track what lights and gadgets use.",
    "pros": [
     "Power metering",
@@ -295,58 +295,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0CQD1Z2K8",
-   "name": "Shelly Plus Uni Smart Wi-Fi and Bluetooth Operated Module, Dry Contact",
-   "brand": "Shelly",
-   "model": "Plus Uni",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 692,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "Google Home",
-    "SmartThings"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "A tiny low-voltage module that turns buttons and old gadgets smart.",
-   "pros": [
-    "$19.99",
-    "Names Alexa, Google, SmartThings, and Home Assistant",
-    "300+ bought in the past month"
-   ],
-   "cons": [
-    "Low-voltage systems only",
-    "No Matter",
-    "Needs DIY wiring"
-   ],
-   "specs": {
-    "channels": "2 outputs",
-    "rating": "Low voltage only",
-    "radios": "Wi-Fi, Bluetooth",
-    "extras": "Sensor and button inputs"
-   },
-   "features": {
-    "power_meter": false,
-    "dry_contact": true,
-    "matter": false,
-    "multi_channel": true
-   },
-   "image": "https://m.media-amazon.com/images/I/91aXpGiLLLL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-relays.html#B0CQD1Z2K8"
-  },
-  {
-   "rank": 6,
    "asin": "B09M6HTDVS",
    "name": "4-Channel Wi-Fi RF Bluetooth Dry Contact Relay Switch Module, Tuya, Alexa and Google (5 V AC/DC 7-32 V)",
    "brand": "MHCOZY",
@@ -395,6 +343,58 @@
    "image": "https://m.media-amazon.com/images/I/51hQmIX0Y6L._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-relays.html#B09M6HTDVS"
+  },
+  {
+   "rank": 6,
+   "asin": "B0CQD1Z2K8",
+   "name": "Shelly Plus Uni Smart Wi-Fi and Bluetooth Operated Module, Dry Contact",
+   "brand": "Shelly",
+   "model": "Plus Uni",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 694,
+   "score": 81,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "A tiny low-voltage module that turns buttons and old gadgets smart.",
+   "pros": [
+    "$19.99",
+    "Names Alexa, Google, SmartThings, and Home Assistant",
+    "500+ bought in the past month"
+   ],
+   "cons": [
+    "Low-voltage systems only",
+    "No Matter",
+    "Needs DIY wiring"
+   ],
+   "specs": {
+    "channels": "2 outputs",
+    "rating": "Low voltage only",
+    "radios": "Wi-Fi, Bluetooth",
+    "extras": "Sensor and button inputs"
+   },
+   "features": {
+    "power_meter": false,
+    "dry_contact": true,
+    "matter": false,
+    "multi_channel": true
+   },
+   "image": "https://m.media-amazon.com/images/I/91aXpGiLLLL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-relays.html#B0CQD1Z2K8"
   },
   {
    "rank": 7,
@@ -510,7 +510,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2843,
+   "reviews_count": 2870,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -529,7 +529,7 @@
     "About $10 per relay",
     "Detach relay mode keeps smart bulbs powered",
     "Takes momentary, latching, and SPDT wall switches",
-    "4.6 stars from 2,843 reviews"
+    "4.6 stars from 2,870 reviews"
    ],
    "cons": [
     "No Matter; eWeLink app with Alexa and Google",

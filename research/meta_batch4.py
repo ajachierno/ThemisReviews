@@ -89,7 +89,7 @@ PAGES = {
         "Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.",
         "We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: local storage, solar or battery power, and resolution.",
         65000, CAM_GUIDE),
-    "wifi-doorbells": _p("doorbells", "Video doorbells", "doorbell", "The 10 Best Video Doorbells",
+    "wifi-doorbells": _p("doorbells", "Video doorbells", "doorbell", "The Best Video Doorbells",
         "Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.",
         "We pulled the best-selling video doorbells on Amazon and scored them on rating, review volume, and features: local storage, wired or battery power, and resolution.",
         56000, DOORBELL_GUIDE),

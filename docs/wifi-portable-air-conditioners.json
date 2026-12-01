@@ -13,7 +13,7 @@
  },
  "product_type": "Air conditioners",
  "data_captured": "2026-12-01",
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,14 +45,14 @@
    "asin": "B01DLPUWGW",
    "name": "BLACK+DECKER BPACT12WT 12,000 BTU",
    "price": 399.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $399.99 each): 4.1 stars from 7,505 reviews, $399.99."
+   "why": "Highest score (79) among the cheapest third of picks (up to $399.99 each): 4.1 stars from 7,504 reviews, $399.99."
   },
   {
    "label": "Best for Big Rooms",
    "asin": "B0GMGR4BJV",
    "name": "Temprium 14,000 BTU Smart Portable AC",
    "price": 449.99,
-   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 380 reviews, $449.99."
+   "why": "Highest score of the picks that fit this award (87): 4.2 stars from 380 reviews, $449.99."
   }
  ],
  "systems_note": null,
@@ -114,7 +114,7 @@
    "model": "14,000 BTU Smart Portable AC",
    "price": 449.99,
    "currency": "USD",
-   "rating": 4.3,
+   "rating": 4.2,
    "reviews_count": 380,
    "score": 87,
    "awards": [
@@ -135,7 +135,7 @@
    "pros": [
     "41 dB silent mode",
     "Alexa and Google",
-    "4.3 stars"
+    "4.2 stars"
    ],
    "cons": [
     "$449.99",
@@ -167,7 +167,7 @@
    "price": 399.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 7505,
+   "reviews_count": 7504,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -185,7 +185,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "The mid-size BLACK+DECKER for bedrooms and offices.",
    "pros": [
-    "7,505 reviews",
+    "7,504 reviews",
     "Sold by Amazon",
     "Alexa and Google"
    ],
@@ -219,7 +219,7 @@
    "price": 469.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 9194,
+   "reviews_count": 9195,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -235,7 +235,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A popular big portable AC whose remote acts as the thermostat.",
    "pros": [
-    "9,194 reviews",
+    "9,195 reviews",
     "Sold by Amazon",
     "Follow Me remote"
    ],
@@ -269,7 +269,7 @@
    "price": 499.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 6092,
+   "reviews_count": 6095,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -286,7 +286,7 @@
    "verdict": "Cools in summer and heats in winter.",
    "pros": [
     "Heat mode",
-    "6,092 reviews",
+    "6,095 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -319,7 +319,7 @@
    "price": 299.9,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 13425,
+   "reviews_count": 13434,
    "score": 67,
    "awards": [],
    "works_with": [],
@@ -329,11 +329,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "The cheapest Wi-Fi portable AC here, for a small bedroom.",
    "pros": [
     "$299.90",
-    "13,425 reviews",
+    "13,434 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -374,6 +374,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

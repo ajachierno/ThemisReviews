@@ -38,9 +38,27 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Most Popular", "kind": "special", "rule": {"type": "most_reviews"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Most Popular",
+      "kind": "special",
+      "rule": {
+        "type": "most_reviews"
+      }
+    }
   ],
   "products": [
     {
@@ -73,7 +91,7 @@
       "pros": [
         "Matter and SmartThings",
         "Tunable white for daily use",
-        "2K+ bought in the past month"
+        "8K+ bought in the past month"
       ],
       "cons": [
         "$125.99",
@@ -115,7 +133,7 @@
       ],
       "cons": [
         "$118.99",
-        "Only 766 reviews",
+        "Only 776 reviews",
         "Takes more floor space"
       ]
     },
@@ -147,12 +165,12 @@
       },
       "verdict": "A soft glowing lantern that looks good switched off.",
       "pros": [
-        "4.8 stars",
+        "4.7 stars",
         "Touch-sensitive shade",
         "Matter"
       ],
       "cons": [
-        "Only 445 reviews",
+        "Only 460 reviews",
         "$99.99",
         "Decor light more than reading light"
       ]
@@ -190,7 +208,7 @@
         "$84.99"
       ],
       "cons": [
-        "Only 222 reviews",
+        "Only 232 reviews",
         "4.5 stars",
         "Corner use only"
       ]
@@ -218,7 +236,7 @@
       },
       "verdict": "The best-selling color corner lamp, for mood lighting behind a TV or desk.",
       "pros": [
-        "12,314 reviews",
+        "12,361 reviews",
         "$59.99",
         "Music sync"
       ],
@@ -252,7 +270,7 @@
       },
       "verdict": "A bright 1,500 lm color corner lamp.",
       "pros": [
-        "$32.89",
+        "$34.99",
         "1,500 lm",
         "Alexa and Google"
       ],
@@ -287,7 +305,7 @@
       "pros": [
         "$33.99",
         "Anti-tip base",
-        "1,243 reviews"
+        "1,251 reviews"
       ],
       "cons": [
         "Brightness isn't in the bullets",

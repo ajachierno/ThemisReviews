@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Apple Home", "kind": "premium", "rule": {"type": "system", "key": "apple-home"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Apple Home",
+      "kind": "premium",
+      "rule": {
+        "type": "system",
+        "key": "apple-home"
+      }
+    }
   ],
   "products": [
     {
@@ -68,7 +87,7 @@
       "verdict": "The best-known smart power strip: six outlets you control one at a time.",
       "pros": [
         "6 independent outlets",
-        "4.6 stars from 25,008 reviews",
+        "4.6 stars from 25,016 reviews",
         "Home Assistant integration"
       ],
       "cons": [
@@ -106,16 +125,17 @@
       "pros": [
         "Matter: Apple Home, Google, Alexa, SmartThings",
         "Energy monitoring per outlet",
-        "1K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "USB ports aren't switchable",
-        "Only 370 reviews",
+        "Only 372 reviews",
         "4.5 stars"
       ]
     },
     {
-      "asin": "B083JKSSR5", "name": "Kasa KP303 Smart Plug Power Strip, Surge Protector, 3 Smart Outlets and 2 USB Ports, Alexa and Google Home",
+      "asin": "B083JKSSR5",
+      "name": "Kasa KP303 Smart Plug Power Strip, Surge Protector, 3 Smart Outlets and 2 USB Ports, Alexa and Google Home",
       "brand": "Kasa",
       "model": "KP303 Smart Power Strip",
       "systems": [
@@ -138,7 +158,7 @@
       "verdict": "A compact three-outlet strip for a nightstand or TV stand.",
       "pros": [
         "$23.01",
-        "25,008 reviews",
+        "25,016 reviews",
         "Surge protection"
       ],
       "cons": [
@@ -178,11 +198,12 @@
       "cons": [
         "Surge protection isn't in the bullets",
         "$32.99",
-        "Only 666 reviews"
+        "Only 668 reviews"
       ]
     },
     {
-      "asin": "B0C453CLSY", "name": "Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only",
+      "asin": "B0C453CLSY",
+      "name": "Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only",
       "brand": "Amazon Basics",
       "model": "Smart Power Strip (6 outlets)",
       "systems": [
@@ -241,12 +262,13 @@
       ],
       "cons": [
         "Geeni app",
-        "Only 547 reviews",
+        "Only 548 reviews",
         "No Apple Home"
       ]
     },
     {
-      "asin": "B0DZWLRKGW", "name": "Yozisital Smart Power Strip, 6 Smart Outlets and 4 USB Ports, 5 ft Flat Plug Cord, Alexa and Google Home",
+      "asin": "B0DZWLRKGW",
+      "name": "Yozisital Smart Power Strip, 6 Smart Outlets and 4 USB Ports, 5 ft Flat Plug Cord, Alexa and Google Home",
       "brand": "Yozisital",
       "model": "Smart Power Strip (6 smart + 2)",
       "systems": [
@@ -271,7 +293,7 @@
       "pros": [
         "2 USB-C ports",
         "Flat plug",
-        "4.4 stars"
+        "4.3 stars"
       ],
       "cons": [
         "Surge protection isn't in the bullets",
@@ -280,7 +302,8 @@
       ]
     },
     {
-      "asin": "B097NJ8Y4N", "name": "BN-LINK Smart Plug Power Strip, Surge Protector, 6 Smart Outlets, 4 USB (incl. 20W USB-C), Alexa and Google Home",
+      "asin": "B097NJ8Y4N",
+      "name": "BN-LINK Smart Plug Power Strip, Surge Protector, 6 Smart Outlets, 4 USB (incl. 20W USB-C), Alexa and Google Home",
       "brand": "BN-LINK",
       "model": "Smart Power Strip (6 outlets)",
       "systems": [
@@ -307,12 +330,13 @@
       ],
       "cons": [
         "4.0 stars",
-        "$32.29",
+        "$35.99",
         "No Apple Home"
       ]
     },
     {
-      "asin": "B0B9WQL3FD", "name": "GHome Smart Outlet Extender, 3 Smart Outlets and 3 Smart USB Ports, Works with Alexa and Google Home, 15A",
+      "asin": "B0B9WQL3FD",
+      "name": "GHome Smart Outlet Extender, 3 Smart Outlets and 3 Smart USB Ports, Works with Alexa and Google Home, 15A",
       "brand": "GHome",
       "model": "Smart Outlet Extender",
       "systems": [

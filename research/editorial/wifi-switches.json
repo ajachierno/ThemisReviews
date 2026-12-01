@@ -49,9 +49,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for 3-Way", "kind": "special", "rule": {"type": "feature", "key": "three_way"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for 3-Way",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "three_way"
+      }
+    }
   ],
   "products": [
     {
@@ -78,7 +97,7 @@
       },
       "verdict": "The best-selling smart switch on Amazon for good reason: it's cheap, reliable, and the Kasa app is easy to live with.",
       "pros": [
-        "43,255 reviews at 4.5 stars and 7K+ bought in the past month",
+        "43,255 reviews at 4.5 stars and 10K+ bought in the past month",
         "Works with Alexa and Google Assistant, no hub",
         "Schedules, countdowns, and an away mode that randomizes the lights",
         "UL certified, sold by Amazon"
@@ -114,7 +133,7 @@
       "verdict": "The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.",
       "pros": [
         "Complete 3-way kit in one box",
-        "19,983 reviews at 4.6 stars",
+        "19,987 reviews at 4.6 stars",
         "Also works as a single-pole switch",
         "Alexa and Google with no hub"
       ],
@@ -182,7 +201,7 @@
       "pros": [
         "$19.99",
         "Sets up in the Alexa app with no extra app",
-        "4.4 stars from 4,231 reviews, sold by Amazon",
+        "4.4 stars from 4,236 reviews, sold by Amazon",
         "Schedules through Alexa routines"
       ],
       "cons": [
@@ -250,7 +269,7 @@
       "verdict": "TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.",
       "pros": [
         "Four switches for under $11 each",
-        "4.6 stars from 895 reviews",
+        "4.6 stars from 896 reviews",
         "UL certified with a 2-year warranty",
         "Away mode and schedules"
       ],
@@ -297,7 +316,8 @@
     },
     {
       "asin": "B078ZNJNSK",
-      "name": "Nexete Smart WiFi Light Switch, Wall Switch Compatible with Alexa, Google Home and IFTTT, No Hub Required (1-Pack)", "brand": "Nexete",
+      "name": "Nexete Smart WiFi Light Switch, Wall Switch Compatible with Alexa, Google Home and IFTTT, No Hub Required (1-Pack)",
+      "brand": "Nexete",
       "model": "Smart Wi-Fi switch",
       "systems": [
         "alexa",
@@ -365,7 +385,8 @@
     },
     {
       "asin": "B07KYX37T8",
-      "name": "BN-LINK WiFi Smart In-Wall Light Switch with Timer, No Hub Required, Works with Alexa and Google Assistant, Neutral Wire Needed, 2.4 GHz Only, White", "brand": "BN-LINK",
+      "name": "BN-LINK WiFi Smart In-Wall Light Switch with Timer, No Hub Required, Works with Alexa and Google Assistant, Neutral Wire Needed, 2.4 GHz Only, White",
+      "brand": "BN-LINK",
       "model": "In-wall smart switch",
       "systems": [
         "alexa",

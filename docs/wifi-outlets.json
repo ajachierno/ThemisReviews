@@ -38,14 +38,14 @@
    "asin": "B0DLLQR3K7",
    "name": "Tapo P210M",
    "price": 17.99,
-   "why": "Highest score on the page (90): 4.4 stars from 438 reviews, $17.99."
+   "why": "Highest score on the page (90): 4.4 stars from 445 reviews, $17.99."
   },
   {
    "label": "Best Budget",
    "asin": "B07N3CK3MM",
    "name": "Kasa KP200",
    "price": 14.73,
-   "why": "Highest score (78) among the cheapest third of picks (up to $14.99 each): 4.6 stars from 7,825 reviews, $14.73."
+   "why": "Highest score (78) among the cheapest third of picks (up to $14.99 each): 4.6 stars from 7,829 reviews, $14.73."
   },
   {
    "label": "Best With Energy Monitoring",
@@ -59,7 +59,7 @@
    "asin": "B0DR3BNNLM",
    "name": "Leviton Decora D215R (2nd Gen)",
    "price": 26.19,
-   "why": "Highest score (77) among picks that work with Apple Home: 4.6 stars from 132 reviews, $26.19."
+   "why": "Highest score (77) among picks that work with Apple Home: 4.6 stars from 135 reviews, $26.19."
   }
  ],
  "systems_note": "Kasa and Tapo outlets have an official TP-Link integration in Home Assistant. Smart Life (Tuya) outlets work with Home Assistant's Tuya integration.",
@@ -73,7 +73,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 438,
+   "reviews_count": 445,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -93,16 +93,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "Energy monitoring and Matter in an in-wall outlet for $17.99.",
    "pros": [
     "Matter certified",
     "Energy monitoring",
-    "500+ bought in the past month"
+    "2K+ bought in the past month"
    ],
    "cons": [
     "Neutral required",
-    "Only 438 reviews",
+    "Only 445 reviews",
     "4.4 stars"
    ],
    "specs": {
@@ -129,7 +129,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 341,
+   "reviews_count": 342,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -179,7 +179,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 472,
+   "reviews_count": 473,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -229,7 +229,7 @@
    "price": 14.73,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7825,
+   "reviews_count": 7829,
    "score": 78,
    "awards": [
     "Best Budget"
@@ -245,11 +245,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "The proven in-wall outlet: two sockets you can name and control separately.",
    "pros": [
     "Each socket controlled separately",
-    "4.6 stars from 7,825 reviews",
+    "4.6 stars from 7,829 reviews",
     "Away mode",
     "Home Assistant integration"
    ],
@@ -282,7 +282,7 @@
    "price": 26.19,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 132,
+   "reviews_count": 135,
    "score": 77,
    "awards": [
     "Best for Apple Home"
@@ -300,7 +300,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.",
    "pros": [
     "HomeKit, Alexa, Google, and SmartThings",
@@ -309,7 +309,7 @@
    ],
    "cons": [
     "One switched socket",
-    "Only 132 reviews",
+    "Only 135 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -398,7 +398,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "One of the cheapest two-socket smart outlets here, and tamper resistant.",
    "pros": [
     "$14.99",

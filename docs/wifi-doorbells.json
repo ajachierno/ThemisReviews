@@ -3,7 +3,7 @@
  "page_url": "https://themisreviews.com/wifi-doorbells.html",
  "json_url": "https://themisreviews.com/wifi-doorbells.json",
  "slug": "wifi-doorbells",
- "title": "The 10 Best Video Doorbells",
+ "title": "The Best Video Doorbells",
  "subtitle": "Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.",
  "intro": "We pulled the best-selling video doorbells on Amazon and scored them on rating, review volume, and features: local storage, wired or battery power, and resolution.",
  "protocol": {
@@ -44,7 +44,7 @@
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Wireless video doorbell",
    "price": 52.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,949 reviews, $52.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $52.99 each): 4.3 stars from 3,949 reviews, $52.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -152,56 +152,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0CD7NT4Y9",
-   "name": "eufy Security Video Doorbell E340, Dual Cameras, 2K FHD, 8GB Local Storage",
-   "brand": "eufy",
-   "model": "Video Doorbell E340",
-   "price": 89.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 6862,
-   "score": 92,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "8K+ bought in past month",
-   "verdict": "Two cameras, one looking down at packages, with local storage and no subscription.",
-   "pros": [
-    "Second camera watches packages",
-    "8 GB local storage",
-    "Chime included",
-    "8K+ bought in the past month"
-   ],
-   "cons": [
-    "4.1 stars",
-    "$89.99",
-    "Sold by the brand"
-   ],
-   "specs": {
-    "resolution": "2K",
-    "power": "Battery or wired",
-    "storage": "8 GB local",
-    "extras": "Dual camera for packages"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "chime": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71QyIxfvwgL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CD7NT4Y9?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0CD7NT4Y9"
-  },
-  {
-   "rank": 4,
    "asin": "B0F6CJ93GS",
    "name": "Aqara Smart Doorbell Camera G410 with Chime, HomeKit Secure Video, Black",
    "brand": "Aqara",
@@ -252,7 +202,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F6CJ93GS"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD",
    "brand": "BOIFUN",
@@ -300,7 +250,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0CZLFJKYB"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0G62LKVGT",
    "name": "Blink Wired Doorbell 2K+ (newest model), Head-to-Toe 2K Video Doorbell, Hardwired Power",
    "brand": "Blink",
@@ -350,7 +300,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0G62LKVGT"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0G2D1R15Q",
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
@@ -400,7 +350,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0G2D1R15Q"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0FJJ66YZ1",
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
@@ -449,7 +399,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0FJJ66YZ1"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0F151GFYR",
    "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
    "brand": "Ring",
@@ -498,7 +448,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F151GFYR"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0C683F516",
    "name": "Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam",
    "brand": "Arlo",
@@ -588,7 +538,8 @@
    "date": "2026-12-01",
    "notes": [
     "New Best Budget: BOIFUN Wireless video doorbell.",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped eufy Video Doorbell E340."
    ]
   },
   {

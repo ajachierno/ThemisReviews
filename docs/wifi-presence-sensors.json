@@ -37,14 +37,14 @@
    "asin": "B0FX7FXQGB",
    "name": "AKAMATIS Presence Sensor v2.2",
    "price": 22.99,
-   "why": "Highest score on the page (84): 4.4 stars from 59 reviews, $22.99."
+   "why": "Highest score on the page (84): 4.4 stars from 60 reviews, $22.99."
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0DYC9235W",
-   "name": "meross MS600",
-   "price": 25.99,
-   "why": "Highest score (82) among picks that work with Home Assistant: 3.8 stars from 199 reviews, $25.99."
+   "asin": "B0H2QYVWZ7",
+   "name": "Akamatis Litos v3",
+   "price": 26.99,
+   "why": "Highest score (83) among picks that work with Home Assistant: 4.4 stars from 46 reviews, $26.99."
   }
  ],
  "systems_note": "The Akamatis sensors run ESPHome and work only with Home Assistant. SwitchBot's sensor is Bluetooth and reaches Wi-Fi through a SwitchBot hub. GoveeLife's listing says it doesn't support Home Assistant.",
@@ -58,7 +58,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 59,
+   "reviews_count": 60,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -81,7 +81,7 @@
    ],
    "cons": [
     "Home Assistant only",
-    "Only 59 reviews",
+    "Only 60 reviews",
     "No zones"
    ],
    "specs": {
@@ -101,6 +101,56 @@
   },
   {
    "rank": 2,
+   "asin": "B0H2QYVWZ7",
+   "name": "Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
+   "brand": "Akamatis",
+   "model": "Litos v3",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 46,
+   "score": 83,
+   "awards": [
+    "Best for Home Assistant"
+   ],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": "ESPHome",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Akamatis's newer sensor adds a proper ambient light sensor.",
+   "pros": [
+    "Light sensor for dark-only automations",
+    "Fully local",
+    "4.4 stars"
+   ],
+   "cons": [
+    "Home Assistant only",
+    "Only 46 reviews",
+    "$26.99"
+   ],
+   "specs": {
+    "radar": "24 GHz (HLK-LD2401)",
+    "power": "USB",
+    "extras": "Light (VEML7700)",
+    "hub": "Home Assistant"
+   },
+   "features": {
+    "zones": false,
+    "local": true,
+    "consumer": true
+   },
+   "image": "https://m.media-amazon.com/images/I/31Qnm10TMhL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0H2QYVWZ7"
+  },
+  {
+   "rank": 3,
    "asin": "B0DYC9235W",
    "name": "meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor",
    "brand": "meross",
@@ -110,9 +160,7 @@
    "rating": 3.8,
    "reviews_count": 199,
    "score": 82,
-   "awards": [
-    "Best for Home Assistant"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -157,63 +205,15 @@
    "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0DYC9235W"
   },
   {
-   "rank": 3,
-   "asin": "B0H2QYVWZ7",
-   "name": "Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
-   "brand": "Akamatis",
-   "model": "Litos v3",
-   "price": 26.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 42,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "ESPHome",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Akamatis's newer sensor adds a proper ambient light sensor.",
-   "pros": [
-    "Light sensor for dark-only automations",
-    "Fully local",
-    "4.4 stars"
-   ],
-   "cons": [
-    "Home Assistant only",
-    "Only 42 reviews",
-    "$26.99"
-   ],
-   "specs": {
-    "radar": "24 GHz (HLK-LD2401)",
-    "power": "USB",
-    "extras": "Light (VEML7700)",
-    "hub": "Home Assistant"
-   },
-   "features": {
-    "zones": false,
-    "local": true,
-    "consumer": true
-   },
-   "image": "https://m.media-amazon.com/images/I/31Qnm10TMhL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0H2QYVWZ7"
-  },
-  {
    "rank": 4,
    "asin": "B0BXWZMQJ3",
    "name": "Aqara Presence Sensor FP2, mmWave Radar Wired Smart Motion Sensor",
    "brand": "Aqara",
    "model": "FP2",
-   "price": 57.99,
+   "price": 67.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 2548,
+   "reviews_count": 2556,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -228,17 +228,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The most capable presence sensor: zones, up to five people, and fall detection.",
    "pros": [
     "Multiple detection zones",
     "Tracks up to 5 people",
     "Fall detection",
-    "2,548 reviews"
+    "2,556 reviews"
    ],
    "cons": [
     "3.6 stars",
-    "$57.99",
+    "$67.99",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -265,7 +265,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 463,
+   "reviews_count": 470,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -280,7 +280,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A battery presence sensor with zones, for SwitchBot homes.",
    "pros": [
     "Battery up to 2 years",
@@ -313,10 +313,10 @@
    "name": "GoveeLife Human Presence Sensor, mmWave Radar & PIR Wired Motion Sensor",
    "brand": "GoveeLife",
    "model": "Human Presence Sensor",
-   "price": 23.74,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 266,
+   "reviews_count": 269,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -329,17 +329,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A Wi-Fi radar and PIR presence sensor for Govee homes, with Alexa and Google support.",
    "pros": [
     "Radar plus PIR for steadier detection",
     "Automations by presence, duration, and distance",
-    "100+ bought in the past month"
+    "300+ bought in the past month"
    ],
    "cons": [
     "The listing says it doesn't support Home Assistant",
-    "4.0 stars from 266 reviews",
-    "$23.74"
+    "4.0 stars from 269 reviews",
+    "$24.99"
    ],
    "specs": {
     "radar": "mmWave + PIR",
@@ -376,7 +376,8 @@
   {
    "date": "2026-12-01",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best for Home Assistant: Akamatis Litos v3."
    ]
   },
   {

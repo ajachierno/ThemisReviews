@@ -38,8 +38,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Home Assistant", "kind": "budget", "rule": {"type": "system", "key": "home-assistant"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "budget",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    }
   ],
   "products": [
     {
@@ -68,11 +81,11 @@
         "Multiple detection zones",
         "Tracks up to 5 people",
         "Fall detection",
-        "2,548 reviews"
+        "2,556 reviews"
       ],
       "cons": [
         "3.6 stars",
-        "$57.99",
+        "$67.99",
         "2.4 GHz Wi-Fi only"
       ]
     },
@@ -104,7 +117,7 @@
       ],
       "cons": [
         "Home Assistant only",
-        "Only 59 reviews",
+        "Only 60 reviews",
         "No zones"
       ]
     },
@@ -136,7 +149,7 @@
       ],
       "cons": [
         "Home Assistant only",
-        "Only 42 reviews",
+        "Only 46 reviews",
         "$26.99"
       ]
     },
@@ -236,12 +249,12 @@
       "pros": [
         "Radar plus PIR for steadier detection",
         "Automations by presence, duration, and distance",
-        "100+ bought in the past month"
+        "300+ bought in the past month"
       ],
       "cons": [
         "The listing says it doesn't support Home Assistant",
-        "4.0 stars from 266 reviews",
-        "$23.74"
+        "4.0 stars from 269 reviews",
+        "$24.99"
       ]
     }
   ],
