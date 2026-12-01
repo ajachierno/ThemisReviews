@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Video doorbells",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,10 +41,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0G62LKVGT",
-   "name": "Blink Wired Doorbell 2K+",
-   "price": 21.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $39.99 each): 4.2 stars from 1,993 reviews, $21.99."
+   "asin": "B0CZLFJKYB",
+   "name": "BOIFUN Wireless video doorbell",
+   "price": 52.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,949 reviews, $52.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -107,7 +107,7 @@
    "name": "REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2",
    "brand": "Reolink",
    "model": "Video Doorbell PoE V2",
-   "price": 95.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1591,
@@ -206,7 +206,7 @@
    "name": "Aqara Smart Doorbell Camera G410 with Chime, HomeKit Secure Video, Black",
    "brand": "Aqara",
    "model": "Doorbell Camera G410",
-   "price": 99.99,
+   "price": 124.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1619,
@@ -262,7 +262,9 @@
    "rating": 4.3,
    "reviews_count": 3949,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "BOIFUN app",
    "works_without": {
@@ -308,9 +310,7 @@
    "rating": 4.2,
    "reviews_count": 1993,
    "score": 84,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -355,7 +355,7 @@
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
    "model": "Battery Doorbell 2K (newest)",
-   "price": 38.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 9860,
@@ -405,7 +405,7 @@
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
    "model": "Wired Doorbell 2K (newest)",
-   "price": 39.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3658,
@@ -454,7 +454,7 @@
    "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
    "brand": "Ring",
    "model": "Wired Doorbell 4K Pro",
-   "price": 149.99,
+   "price": 249.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2108,
@@ -503,7 +503,7 @@
    "name": "Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam",
    "brand": "Arlo",
    "model": "Video Doorbell 2K (2nd gen)",
-   "price": 28.02,
+   "price": 27.07,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 2069,
@@ -584,6 +584,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: BOIFUN Wireless video doorbell.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [
