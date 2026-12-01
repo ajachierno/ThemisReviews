@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 118.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,749 reviews, $118.99."
+   "price": 159.99,
+   "why": "Highest score on the page (92): 4.1 stars from 1,749 reviews, $159.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
-   "price": 29.9,
-   "why": "Highest score (76) among the cheapest third of picks (up to $29.90 each): 4.6 stars from 825 reviews, $29.90."
+   "price": 35.9,
+   "why": "Highest score (76) among the cheapest third of picks (up to $35.90 each): 4.6 stars from 825 reviews, $35.90."
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
-   "price": 59.49,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 430 reviews, $59.49."
+   "price": 74.99,
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 430 reviews, $74.99."
   },
   {
    "label": "Best for Home Assistant",
@@ -70,7 +70,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 118.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1749,
@@ -102,7 +102,7 @@
     "1,749 reviews"
    ],
    "cons": [
-    "$118.99",
+    "$159.99",
     "Zigbee for Aqara devices only",
     "4.1 stars"
    ],
@@ -128,7 +128,7 @@
    "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
    "brand": "Aqara",
    "model": "Hub M200",
-   "price": 59.49,
+   "price": 74.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 430,
@@ -186,7 +186,7 @@
    "name": "Amazon eero 6+ mesh wifi router - Supports internet plans up to a Gigabit, Coverage up to 1,500 sq. ft., Connect 75+ devices, 1-pack",
    "brand": "eero",
    "model": "6+",
-   "price": 94.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 10652,
@@ -236,7 +236,7 @@
    "name": "Amazon Echo Hub (newest model), 8\", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices",
    "brand": "Amazon",
    "model": "Echo Hub",
-   "price": 74.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1859,
@@ -261,7 +261,7 @@
    "cons": [
     "3.9 stars",
     "Alexa only",
-    "$74.99"
+    "$179.99"
    ],
    "specs": {
     "type": "Wall panel",
@@ -342,7 +342,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 34.9,
+   "price": 42.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 746,
@@ -366,7 +366,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$34.90",
+    "$42.90",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -391,7 +391,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 29.9,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 825,
@@ -442,7 +442,7 @@
    "name": "SONOFF Zigbee 3.0 & Thread USB Dongle (Dongle-LMG21)",
    "brand": "SONOFF",
    "model": "Dongle Lite (MG21)",
-   "price": 18.68,
+   "price": 24.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 515,
@@ -458,9 +458,9 @@
     "subscription": true
    },
    "bought_last_month": "400+ bought in past month",
-   "verdict": "The cheapest Thread radio for Home Assistant, at $18.68.",
+   "verdict": "The cheapest Thread radio for Home Assistant, at $24.90.",
    "pros": [
-    "$18.68",
+    "$24.90",
     "Thread RCP firmware available",
     "Compact, with an extension cable"
    ],
@@ -491,7 +491,7 @@
    "name": "SONOFF Zigbee USB Dongle Plus CC2674P10(Dongle-PP10)",
    "brand": "SONOFF",
    "model": "Dongle Plus PP10",
-   "price": 28.72,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 124,
@@ -576,6 +576,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

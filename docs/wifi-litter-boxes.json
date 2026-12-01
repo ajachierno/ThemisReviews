@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Litter boxes",
- "data_captured": "2026-11-29",
- "updated": "2026-11-29",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0DFYF2D7D",
    "name": "PETKIT PuraMax 2",
-   "price": 282.99,
-   "why": "Highest score on the page (88): 4.2 stars from 2,752 reviews, $282.99."
+   "price": 299.99,
+   "why": "Highest score on the page (88): 4.2 stars from 2,752 reviews, $299.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0GD73F98D",
-   "name": "CATLINK Open-X",
-   "price": 136.39,
-   "why": "Highest score (86) among the cheapest third of picks (up to $142.49 each): 4.0 stars from 304 reviews, $136.39."
+   "asin": "B0GKDQ4VGT",
+   "name": "UPFAS Automatic Cat Litter Box (app, weight monitoring)",
+   "price": 149.99,
+   "why": "Highest score (83) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 645 reviews, $149.99."
   },
   {
    "label": "Best for Big Cats",
@@ -53,6 +53,13 @@
    "name": "Meowant Self-Cleaning Litter Box (75 L open top)",
    "price": 239.99,
    "why": "Highest score of the picks that fit this award (86): 4.0 stars from 1,409 reviews, $239.99."
+  },
+  {
+   "label": "Best Connectivity",
+   "asin": "B0GD73F98D",
+   "name": "CATLINK Open-X",
+   "price": 169.0,
+   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 304 reviews, $169.00."
   }
  ],
  "systems_note": "Litter boxes run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant.",
@@ -63,7 +70,7 @@
    "name": "PETKIT PuraMax 2 Odor Free Automatic Cat Litter Box,with 2-Year Coverage",
    "brand": "PETKIT",
    "model": "PuraMax 2",
-   "price": 282.99,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2752,
@@ -86,7 +93,7 @@
     "2-year coverage"
    ],
    "cons": [
-    "$282.99",
+    "$299.99",
     "4.2 stars",
     "2.4 GHz Wi-Fi"
    ],
@@ -161,13 +168,13 @@
    "name": "CATLINK Self Cleaning Cat Litter Box Open-X, 5G & 2.4G WiFi, Safe",
    "brand": "CATLINK",
    "model": "Open-X",
-   "price": 136.39,
+   "price": 169.0,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 304,
    "score": 86,
    "awards": [
-    "Best Budget"
+    "Best Connectivity"
    ],
    "works_with": [],
    "works_with_note": "CATLINK app",
@@ -186,7 +193,7 @@
    "cons": [
     "4.0 stars",
     "Only 304 reviews",
-    "$136.39"
+    "$169.00"
    ],
    "specs": {
     "design": "Open top",
@@ -215,7 +222,9 @@
    "rating": 4.2,
    "reviews_count": 645,
    "score": 83,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -257,7 +266,7 @@
    "name": "Automatic Litter Box,Safety Sensor,App Control,Washable Litter Tray",
    "brand": "Fumoi",
    "model": "Automatic Litter Box (washable tray)",
-   "price": 179.99,
+   "price": 189.98,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 634,
@@ -279,7 +288,7 @@
    ],
    "cons": [
     "Only 634 reviews",
-    "$179.99",
+    "$189.98",
     "Health tracking isn't in the bullets"
    ],
    "specs": {
@@ -304,7 +313,7 @@
    "name": "Cumrige Automatic Litter Box,Safety Sensor,App Control,95L Large Capacity",
    "brand": "Cumrige",
    "model": "Automatic Litter Box (95 L)",
-   "price": 189.93,
+   "price": 199.92,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 4769,
@@ -398,7 +407,7 @@
    "name": "Neakasa M1 Plus Open-Top Automatic Self-Cleaning Cat Litter Box with App Control and 2-Year Protection Plan",
    "brand": "Neakasa",
    "model": "M1 Plus (with 2-year protection plan)",
-   "price": 359.99,
+   "price": 379.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 5159,
@@ -419,7 +428,7 @@
     "Tells cats apart in the app"
    ],
    "cons": [
-    "$359.99 with the protection plan bundled",
+    "$379.99 with the protection plan bundled",
     "2.4 GHz Wi-Fi only",
     "4.0 stars"
    ],
@@ -445,7 +454,7 @@
    "name": "Mintakawa Automatic Self-Cleaning Cat Litter Box with App Control and Weight Monitoring, Anti-Pinch, White",
    "brand": "Mintakawa",
    "model": "Automatic Cat Litter Box",
-   "price": 95.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1381,
@@ -461,7 +470,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A quiet budget box with weight monitoring in the app.",
    "pros": [
-    "$95.99",
+    "$119.99",
     "Weight monitoring",
     "1,381 reviews"
    ],
@@ -503,6 +512,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: UPFAS Automatic Cat Litter Box (app, weight monitoring).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-29",
    "notes": [

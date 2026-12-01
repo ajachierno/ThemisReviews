@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 118.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,749 reviews, $118.99."
+   "price": 159.99,
+   "why": "Highest score on the page (88): 4.1 stars from 1,749 reviews, $159.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 47.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $71.99 each): 3.8 stars from 1,084 reviews, $47.99."
+   "why": "Highest score (85) among the cheapest third of picks (up to $89.99 each): 3.8 stars from 1,084 reviews, $47.99."
   },
   {
    "label": "Best Local Hub",
    "asin": "B0G52DX5M3",
    "name": "Homey Pro (2026)",
-   "price": 399.0,
-   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 76 reviews, $399.00."
+   "price": 449.0,
+   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 76 reviews, $449.00."
   }
  ],
  "systems_note": "Hubs that act as Matter bridges can share their devices with every Matter platform. The icons show where each hub's devices can be controlled.",
@@ -63,7 +63,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 118.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1749,
@@ -96,7 +96,7 @@
    ],
    "cons": [
     "Zigbee works with Aqara devices only, per the listing",
-    "$118.99",
+    "$159.99",
     "4.1 stars"
    ],
    "specs": {
@@ -121,7 +121,7 @@
    "name": "Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter & Thread",
    "brand": "Homey",
    "model": "Pro (2026)",
-   "price": 399.0,
+   "price": 449.0,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 76,
@@ -233,7 +233,7 @@
    "name": "Amazon Echo Hub (newest model), 8\", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices",
    "brand": "Amazon",
    "model": "Echo Hub",
-   "price": 74.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1859,
@@ -283,7 +283,7 @@
    "name": "SONOFF Bridge Max Smart Home Hub (Bridge-M)",
    "brand": "SONOFF",
    "model": "Bridge Max (Bridge-M)",
-   "price": 50.9,
+   "price": 59.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 93,
@@ -311,7 +311,7 @@
    "cons": [
     "Only 94 reviews",
     "Bridge only, it can't control other Matter devices",
-    "$50.90"
+    "$59.90"
    ],
    "specs": {
     "thread_br": false,
@@ -335,7 +335,7 @@
    "name": "Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter",
    "brand": "Hubitat",
    "model": "Elevation C-8 Pro",
-   "price": 184.76,
+   "price": 239.95,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 412,
@@ -362,7 +362,7 @@
    ],
    "cons": [
     "3.8 stars",
-    "$184.76",
+    "$239.95",
     "A Thread border router isn't listed"
    ],
    "specs": {
@@ -495,7 +495,7 @@
    "name": "Matter Smart Home Hub M1 Pro, Thread Border Router, Zigbee and IR Hub",
    "brand": "Zemismart",
    "model": "M1 Pro",
-   "price": 71.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 9,
@@ -547,7 +547,7 @@
    "name": "SwitchBot Hub 3 (3rd Gen) with Screen and Dial, IR Remote Hub, Matter Bridge, 2.4 GHz Wi-Fi",
    "brand": "SwitchBot",
    "model": "Hub 3",
-   "price": 79.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 21,
@@ -637,6 +637,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

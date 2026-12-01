@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Baby monitors",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B0H5BR6R7Z",
    "name": "Blemil 5.5\" smart monitor",
-   "price": 75.99,
-   "why": "Highest score on the page (91): 4.6 stars from 145 reviews, $75.99."
+   "price": 99.99,
+   "why": "Highest score on the page (91): 4.6 stars from 145 reviews, $99.99."
   },
   {
    "label": "Best Smart Features",
@@ -51,8 +51,8 @@
    "label": "Best Budget (App Only)",
    "asin": "B09Y8TLP25",
    "name": "Tapo C210",
-   "price": 22.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $56.99 each): 4.5 stars from 23,781 reviews, $22.99."
+   "price": 23.83,
+   "why": "Highest score (88) among the cheapest third of picks (up to $61.99 each): 4.5 stars from 23,781 reviews, $23.83."
   }
  ],
  "systems_note": "Baby monitors mostly live in their own apps. Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -63,7 +63,7 @@
    "name": "Blemil 5.5-inch Smart WiFi Baby Monitor with Camera and Audio",
    "brand": "Blemil",
    "model": "5.5\" smart monitor",
-   "price": 75.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 145,
@@ -88,7 +88,7 @@
    "cons": [
     "Only 145 reviews",
     "Cloud storage pricing isn't in the bullets",
-    "$75.99"
+    "$99.99"
    ],
    "specs": {
     "camera": "Auto-tracking",
@@ -162,7 +162,7 @@
    "name": "Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210",
    "brand": "Tapo",
    "model": "C210",
-   "price": 22.99,
+   "price": 23.83,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 23781,
@@ -184,7 +184,7 @@
    "bought_last_month": "7K+ bought in past month",
    "verdict": "A $30 security camera that works fine as an app-only baby monitor.",
    "pros": [
-    "$22.99",
+    "$23.83",
     "Free crying alerts",
     "23,444 reviews"
    ],
@@ -260,7 +260,7 @@
    "name": "1080P WiFi Baby Monitor With Camera And Audio,4\" Screen,PTZ 360°,2.4GHz",
    "brand": "Jeeber",
    "model": "1080p PTZ monitor",
-   "price": 56.99,
+   "price": 61.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1110,
@@ -276,7 +276,7 @@
    "bought_last_month": "700+ bought in past month",
    "verdict": "A cheap screen-and-app monitor with cry alerts.",
    "pros": [
-    "$56.99",
+    "$61.99",
     "4.3 stars",
     "700+ bought in the past month"
    ],
@@ -306,7 +306,7 @@
    "name": "Momcozy Smart WiFi Baby Monitor with Camera and Audio,5\" 1080P & Wall Mount",
    "brand": "Momcozy",
    "model": "Smart Wi-Fi monitor (BM04)",
-   "price": 135.99,
+   "price": 189.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 836,
@@ -327,7 +327,7 @@
     "3K+ bought in the past month"
    ],
    "cons": [
-    "$135.99",
+    "$189.99",
     "4.2 stars",
     "1080p"
    ],
@@ -352,7 +352,7 @@
    "name": "VTech VM901 Smart Wi-Fi Baby Monitor, 1080p Pan-Tilt-Zoom Camera, 5-inch Screen, Free App, Night Vision",
    "brand": "VTech",
    "model": "Smart Wi-Fi Baby Monitor",
-   "price": 106.99,
+   "price": 106.0,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 7660,
@@ -375,7 +375,7 @@
    "cons": [
     "4.1 stars",
     "1080p",
-    "$106.99"
+    "$106.00"
    ],
    "specs": {
     "camera": "1080p, pan-tilt-zoom, night vision",
@@ -444,7 +444,7 @@
    "name": "Monai Pro 4K Smart WiFi Baby Monitor with Camera and Audio, Mount, AI App",
    "brand": "Monai",
    "model": "Pro 4K",
-   "price": 159.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 66,
@@ -465,7 +465,7 @@
     "Dual-band Wi-Fi"
    ],
    "cons": [
-    "$159.99",
+    "$199.99",
     "Only 66 reviews",
     "No parent screen"
    ],
@@ -501,6 +501,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

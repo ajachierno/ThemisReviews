@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-11-30",
- "updated": "2026-11-29",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B01N5TEHLI",
    "name": "Ambient Weather WS-2902",
-   "price": 159.99,
-   "why": "Highest score on the page (95): 4.4 stars from 13,189 reviews, $159.99."
+   "price": 199.99,
+   "why": "Highest score on the page (95): 4.4 stars from 13,189 reviews, $199.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0BBH688XG",
-   "name": "Ambient Weather WS-1965",
-   "price": 112.49,
-   "why": "Highest score (88) among the cheapest third of picks (up to $112.49 each): 4.2 stars from 575 reviews, $112.49."
+   "asin": "B07D9D6CXW",
+   "name": "AcuRite Iris 5-in-1 with Wi-Fi",
+   "price": 139.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $142.99 each): 4.0 stars from 3,006 reviews, $139.99."
   }
  ],
  "systems_note": "Ambient Weather and Tempest stations have official Home Assistant integrations.",
@@ -56,7 +56,7 @@
    "name": "Ambient Weather WS-2902 Wi-Fi Smart Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-2902",
-   "price": 159.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 13189,
@@ -82,7 +82,7 @@
     "Home Assistant integration"
    ],
    "cons": [
-    "$159.99",
+    "$199.99",
     "4.4 stars",
     "Mounting pole sold separately"
    ],
@@ -108,7 +108,7 @@
    "name": "Ambient Weather WS-2000 Smart Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-2000",
-   "price": 239.99,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3003,
@@ -131,7 +131,7 @@
     "Home Assistant integration"
    ],
    "cons": [
-    "$239.99",
+    "$299.99",
     "Alexa isn't named in the bullets",
     "4.4 stars"
    ],
@@ -157,14 +157,12 @@
    "name": "Ambient Weather WS-1965 Wi-Fi Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-1965",
-   "price": 112.49,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 575,
    "score": 88,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -178,7 +176,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A cheaper Ambient station with wind and rain.",
    "pros": [
-    "$112.49",
+    "$149.99",
     "Alexa",
     "Home Assistant integration"
    ],
@@ -209,7 +207,7 @@
    "name": "Tempest Weather Station with Built-in Wind Meter, Rain Gauge, and Accurate Weather Forecasts, Wireless, App and Alexa Enabled",
    "brand": "Tempest",
    "model": "Weather System",
-   "price": 279.2,
+   "price": 349.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2238,
@@ -233,7 +231,7 @@
     "Home Assistant integration"
    ],
    "cons": [
-    "$279.20",
+    "$349.00",
     "No display console",
     "4.2 stars"
    ],
@@ -259,12 +257,14 @@
    "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)",
    "brand": "AcuRite",
    "model": "Iris 5-in-1 with Wi-Fi",
-   "price": 109.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 3006,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "My AcuRite",
    "works_without": {
@@ -282,7 +282,7 @@
    "cons": [
     "4.0 stars",
     "No solar sensor",
-    "$109.99"
+    "$139.99"
    ],
    "specs": {
     "sensors": "Wind, rain, temperature, humidity",
@@ -306,7 +306,7 @@
    "name": "VEVOR 7-in-1 Wi-Fi Weather Station, 7.5-Inch Display, Solar Outdoor Sensor, Rain Gauge",
    "brand": "VEVOR",
    "model": "7-in-1 Wi-Fi Weather Station",
-   "price": 73.99,
+   "price": 72.75,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 385,
@@ -322,7 +322,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "The cheapest full station with wind, rain, and a solar sensor.",
    "pros": [
-    "$73.99",
+    "$72.75",
     "Solar outdoor sensor",
     "Big display"
    ],
@@ -353,7 +353,7 @@
    "name": "Sainlogic 5GHz/2.4GHz Dual-Band WiFi Weather Station, 12-in-1, Supports WU",
    "brand": "Sainlogic",
    "model": "12-in-1 Dual-Band Wi-Fi Weather Station",
-   "price": 123.48,
+   "price": 142.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1032,
@@ -375,7 +375,7 @@
     "Phone alerts for temperature, humidity, and pressure"
    ],
    "cons": [
-    "$123.48",
+    "$142.99",
     "Sold by a third-party seller",
     "No smart home platforms named in the bullets"
    ],
@@ -401,7 +401,7 @@
    "name": "Sainlogic 5GHz/2.4GHz WiFi Weather Station with 24H/7D AI Weather Forecast",
    "brand": "Sainlogic",
    "model": "5G/2.4G Wi-Fi Weather Station (AI forecast)",
-   "price": 159.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 513,
@@ -422,7 +422,7 @@
     "AI forecasts"
    ],
    "cons": [
-    "$159.99",
+    "$179.99",
     "Only 513 reviews",
     "Forecast service details aren't in the bullets"
    ],
@@ -448,7 +448,7 @@
    "name": "La Crosse Technology Professional Smart Wi-Fi Weather Station, Wind and Rain Gauges, 400 ft Range",
    "brand": "La Crosse Technology",
    "model": "Professional Smart Wi-Fi Weather Station",
-   "price": 206.43,
+   "price": 211.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1413,
@@ -470,7 +470,7 @@
    ],
    "cons": [
     "4.1 stars",
-    "$206.43",
+    "$211.99",
     "No Weather Underground listed"
    ],
    "specs": {
@@ -506,6 +506,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: AcuRite Iris 5-in-1 with Wi-Fi.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-29",
    "notes": [

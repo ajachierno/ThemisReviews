@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air purifiers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-28",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,15 +36,15 @@
    "label": "Best Overall",
    "asin": "B0DG5QLWP6",
    "name": "SwitchBot Air Purifier",
-   "price": 76.49,
-   "why": "Highest score on the page (96): 4.5 stars from 742 reviews, $76.49."
+   "price": 89.99,
+   "why": "Highest score on the page (96): 4.5 stars from 742 reviews, $89.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0CYHBHRHW",
    "name": "GoveeLife Smart Air Purifier (1046 sq. ft.)",
-   "price": 59.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $59.99 each): 4.7 stars from 1,225 reviews, $59.99."
+   "price": 74.99,
+   "why": "Highest score (89) among the cheapest third of picks (up to $74.99 each): 4.7 stars from 1,225 reviews, $74.99."
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
@@ -55,7 +55,7 @@
    "name": "SwitchBot Air Purifier with Matter, Up to 3,620 sq ft, Washable Pre-Filter, Pet Mode, Alexa, HomeKit, Google Home",
    "brand": "SwitchBot",
    "model": "Air Purifier",
-   "price": 76.49,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 742,
@@ -83,7 +83,7 @@
    "pros": [
     "Matter",
     "20 dB",
-    "$76.49"
+    "$89.99"
    ],
    "cons": [
     "4.5 stars",
@@ -110,7 +110,7 @@
    "name": "LEVOIT Air Purifier for Home Pets Bedroom Washable Pre-Filter",
    "brand": "Levoit",
    "model": "Vital 100S-P",
-   "price": 108.29,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 11733,
@@ -135,7 +135,7 @@
     "Pet, auto, and sleep modes"
    ],
    "cons": [
-    "$108.29",
+    "$139.99",
     "No Apple Home",
     "Use genuine Levoit filters"
    ],
@@ -159,7 +159,7 @@
    "name": "GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²",
    "brand": "GoveeLife",
    "model": "Smart Air Purifier (1046 sq. ft.)",
-   "price": 59.99,
+   "price": 74.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1225,
@@ -181,7 +181,7 @@
    "pros": [
     "4.7 stars",
     "Real-time air quality in the app",
-    "$59.99"
+    "$74.99"
    ],
    "cons": [
     "Alexa only",
@@ -208,7 +208,7 @@
    "name": "GoveeLife Air Purifier for Home Large Room, Up to 1162ft², 360° Air Intake",
    "brand": "GoveeLife",
    "model": "Air Purifier (1162 sq. ft.)",
-   "price": 79.99,
+   "price": 84.99,
    "currency": "USD",
    "rating": 4.8,
    "reviews_count": 643,
@@ -232,7 +232,7 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "$79.99",
+    "$84.99",
     "Only 643 reviews",
     "No Apple Home"
    ],
@@ -301,7 +301,7 @@
    "name": "Levoit Core 200S-P Smart Air Purifier with Voice Control, 3-in-1 HEPA Filter, White",
    "brand": "Levoit",
    "model": "Core 200S-P",
-   "price": 66.46,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 35912,
@@ -323,7 +323,7 @@
    "pros": [
     "35,912 reviews, 4.7 stars",
     "27 dB",
-    "$66.46"
+    "$89.99"
    ],
    "cons": [
     "Small rooms",
@@ -350,7 +350,7 @@
    "name": "GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control",
    "brand": "GoveeLife",
    "model": "Smart Mini Air Purifier",
-   "price": 28.99,
+   "price": 37.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4006,
@@ -368,7 +368,7 @@
    "bought_last_month": "4K+ bought in past month",
    "verdict": "A $35 bedroom purifier with app control, Alexa, and filter reminders.",
    "pros": [
-    "$28.99",
+    "$37.99",
     "4.7 stars from 4,006 reviews",
     "Energy Star"
    ],
@@ -498,6 +498,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-28",
    "notes": [

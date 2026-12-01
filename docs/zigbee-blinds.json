@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,7 +37,7 @@
    "asin": "B0FF4YL1MW",
    "name": "JaeJaes Smart roller shades 23\" x 72\"",
    "price": 119.99,
-   "why": "Highest score on the page (91): 4.2 stars from 92 reviews, $119.99."
+   "why": "Highest score on the page (90): 4.2 stars from 92 reviews, $119.99."
   },
   {
    "label": "Best Custom Shades",
@@ -48,10 +48,10 @@
   },
   {
    "label": "Best Premium",
-   "asin": "B07TDHMCLB",
-   "name": "Graywind Motorized blackout roller shades",
-   "price": 148.99,
-   "why": "Highest score (80) among the priciest third of picks: 4.3 stars from 69 reviews, $148.99."
+   "asin": "B09STSWQCB",
+   "name": "THIRDREALITY ZigBee Smart Blind (honeycomb)",
+   "price": 158.99,
+   "why": "Highest score (80) among the priciest third of picks: 4.0 stars from 108 reviews, $158.99."
   }
  ],
  "systems_note": "Tuya Zigbee motors need a Tuya / Smart Life Zigbee gateway and work with Home Assistant through the Tuya integration or Zigbee2MQTT. Graywind and Yoolax sell several motor types on one listing; pick the Zigbee option.",
@@ -66,7 +66,7 @@
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 92,
-   "score": 91,
+   "score": 90,
    "awards": [
     "Best Overall"
    ],
@@ -168,12 +168,14 @@
    "name": "THIRDREALITY ZigBee Smart Blind, Motorized Blackout Cordless Honeycomb Shade with Remote, AA Battery Powered, 29 in. x 72 in., Beige/White",
    "brand": "THIRDREALITY",
    "model": "ZigBee Smart Blind (honeycomb)",
-   "price": 118.99,
+   "price": 158.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 108,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Premium"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -197,7 +199,7 @@
    "cons": [
     "4.0 stars",
     "Only 8 left at capture time",
-    "$118.99"
+    "$158.99"
    ],
    "specs": {
     "type": "Cordless blackout honeycomb blind",
@@ -224,9 +226,7 @@
    "rating": 4.3,
    "reviews_count": 69,
    "score": 80,
-   "awards": [
-    "Best Premium"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant",
@@ -519,7 +519,7 @@
    "name": "AM22 Tuya Zigbee Blinds Motor Kit for 1.25 in. (32 mm) Tubes, Rechargeable, App/Voice Control, Alexa and Google Home",
    "brand": "Sortfle",
    "model": "AM22 Zigbee motor kit (1.25\")",
-   "price": 78.31,
+   "price": 97.89,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 7,
@@ -579,6 +579,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Premium: THIRDREALITY ZigBee Smart Blind (honeycomb).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

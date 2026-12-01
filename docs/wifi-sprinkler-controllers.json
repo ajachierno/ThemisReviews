@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Sprinklers and timers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,21 +45,21 @@
    "asin": "B0F883P8N1",
    "name": "HiOazo 4-zone Wi-Fi controller",
    "price": 39.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $60.04 each): 4.3 stars from 474 reviews, $39.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $61.27 each): 4.3 stars from 474 reviews, $39.99."
   },
   {
    "label": "Best Outdoor",
    "asin": "B01D15HOTU",
    "name": "Orbit B-hyve 12-zone indoor/outdoor",
-   "price": 118.79,
-   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,918 reviews, $118.79."
+   "price": 116.89,
+   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,918 reviews, $116.89."
   },
   {
    "label": "Best for Big Yards",
    "asin": "B07CZ5K355",
    "name": "Rachio Rachio 3 (16-zone)",
-   "price": 188.09,
-   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,128 reviews, $188.09."
+   "price": 199.0,
+   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,128 reviews, $199.00."
   }
  ],
  "systems_note": "Rachio and Rain Bird also have official Home Assistant integrations.",
@@ -124,7 +124,7 @@
    "name": "Rachio 3 Smart Sprinkler Controller, 16-Zone, Auto Scheduling with Local Weather Intelligence, Rain, Freeze and Wind Skip",
    "brand": "Rachio",
    "model": "Rachio 3 (16-zone)",
-   "price": 188.09,
+   "price": 199.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3128,
@@ -151,7 +151,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "$188.09",
+    "$199.00",
     "Indoor only without an enclosure",
     "Overkill for small yards"
    ],
@@ -226,7 +226,7 @@
    "name": "Orbit B-hyve Smart Indoor/Outdoor Sprinkler Controller 57950, 12-Zone, App Controlled, Weatherproof",
    "brand": "Orbit",
    "model": "B-hyve 12-zone indoor/outdoor",
-   "price": 118.79,
+   "price": 116.89,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6918,
@@ -324,7 +324,7 @@
    "name": "Orbit B-hyve Smart Sprinkler Controller, 6-Zone - 57946",
    "brand": "Orbit",
    "model": "B-hyve 6-zone indoor/outdoor",
-   "price": 103.49,
+   "price": 101.76,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 9462,
@@ -342,7 +342,7 @@
    "pros": [
     "Indoor or outdoor",
     "9,462 reviews at 4.5 stars",
-    "$103.49"
+    "$101.76"
    ],
    "cons": [
     "Sold by a reseller with 1 left at capture time",
@@ -371,7 +371,7 @@
    "name": "Orbit B-hyve Indoor Smart Sprinkler Controller, 8-Zone - 57925",
    "brand": "Orbit",
    "model": "B-hyve 8-zone indoor",
-   "price": 89.99,
+   "price": 88.79,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2963,
@@ -387,7 +387,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "An 8-zone indoor B-hyve with Wi-Fi and Bluetooth setup.",
    "pros": [
-    "8 zones for $89.99",
+    "8 zones for $88.79",
     "Wi-Fi and Bluetooth",
     "Sold by Amazon"
    ],
@@ -418,7 +418,7 @@
    "name": "Indoor Smart Sprinkler Controller, Wi-Fi, 6 Zones and 16 Plans, App Control, Auto Skip for Rain, Freeze and Wind",
    "brand": "HiOazo",
    "model": "6-zone indoor Wi-Fi controller",
-   "price": 28.04,
+   "price": 42.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 122,
@@ -434,7 +434,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "The 6-zone HiOazo, with a 5-year warranty.",
    "pros": [
-    "$28.04",
+    "$42.99",
     "Weather skips",
     "5-year care, per the listing"
    ],
@@ -465,7 +465,7 @@
    "name": "Orbit 57915 B-hyve 4-Zone Indoor Smart Sprinkler Controller",
    "brand": "Orbit",
    "model": "B-hyve 4-zone indoor (57915)",
-   "price": 60.04,
+   "price": 61.27,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3764,
@@ -481,7 +481,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "The cheapest name-brand smart controller, for 4-zone systems.",
    "pros": [
-    "$60.04",
+    "$61.27",
     "4.5 stars from 3,764 reviews",
     "Sold by Amazon"
    ],
@@ -523,6 +523,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

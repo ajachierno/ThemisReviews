@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Range extenders",
- "data_captured": "2026-11-30",
- "updated": "2026-11-27",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,15 +44,15 @@
    "label": "Best Budget",
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee Smart Plug (power monitoring)",
-   "price": 11.04,
-   "why": "Highest score (87) among the cheapest third of picks (up to $12.74 each): 4.4 stars from 278 reviews, $11.04."
+   "price": 12.99,
+   "why": "Highest score (87) among the cheapest third of picks (up to $14.99 each): 4.4 stars from 278 reviews, $12.99."
   },
   {
    "label": "Best Multi-Use",
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3",
-   "price": 12.74,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 76 reviews, $12.74."
+   "price": 14.99,
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 76 reviews, $14.99."
   }
  ],
  "systems_note": "Any mains-powered Zigbee device repeats the mesh; these are sold partly for that. The LinkTap extender only works with LinkTap's own gateway.",
@@ -117,7 +117,7 @@
    "name": "THIRDREALITY Zigbee Smart Plug with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant",
    "brand": "THIRDREALITY",
    "model": "Zigbee Smart Plug (power monitoring)",
-   "price": 11.04,
+   "price": 12.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 278,
@@ -139,9 +139,9 @@
     "subscription": true
    },
    "bought_last_month": "400+ bought in past month",
-   "verdict": "Repeat the mesh and switch a lamp, with energy tracking, for $11.04.",
+   "verdict": "Repeat the mesh and switch a lamp, with energy tracking, for $12.99.",
    "pros": [
-    "$11.04",
+    "$12.99",
     "Power monitoring",
     "Doesn't block the second outlet"
    ],
@@ -171,7 +171,7 @@
    "name": "THIRDREALITY Smart Plug Gen3 with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant",
    "brand": "THIRDREALITY",
    "model": "Smart Plug Gen3",
-   "price": 12.74,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 76,
@@ -202,7 +202,7 @@
    "cons": [
     "Only 77 reviews",
     "4.4 stars",
-    "$12.74"
+    "$14.99"
    ],
    "specs": {
     "type": "Smart plug that repeats",
@@ -225,7 +225,7 @@
    "name": "THIRDREALITY Multi-Function Night Light, Zigbee Repeater with Motion Sensor and RGB Light",
    "brand": "THIRDREALITY",
    "model": "Multi-Function Night Light",
-   "price": 19.89,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 256,
@@ -252,7 +252,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "$19.89",
+    "$29.99",
     "Only 256 reviews",
     "Hub required"
    ],
@@ -334,6 +334,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Garage door opener units",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B07SKCGMY7",
    "name": "Genie StealthDrive Connect 7155-TKV",
-   "price": 272.0,
-   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $272.00."
+   "price": 331.39,
+   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $331.39."
   },
   {
    "label": "Best Budget",
    "asin": "B0FQYM9DQS",
    "name": "Chamberlain Belt Drive myQ Opener 1/2 HP",
    "price": 219.0,
-   "why": "Highest score (83) among the cheapest third of picks (up to $227.00 each): 4.4 stars from 232 reviews, $219.00."
+   "why": "Highest score (83) among the cheapest third of picks (up to $229.72 each): 4.4 stars from 232 reviews, $219.00."
   },
   {
    "label": "Best with Camera",
@@ -58,8 +58,8 @@
    "label": "Best Premium",
    "asin": "B0C7K97GX2",
    "name": "Chamberlain Wall Mount myQ Opener",
-   "price": 458.15,
-   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 656 reviews, $458.15."
+   "price": 460.95,
+   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 656 reviews, $460.95."
   }
  ],
  "systems_note": "Chamberlain, LiftMaster, and Craftsman openers use the myQ app. Genie openers use Aladdin Connect, which also has an official Home Assistant integration.",
@@ -70,7 +70,7 @@
    "name": "Genie StealthDrive Connect Smart Belt Drive Garage Door Opener, 7155-TKV",
    "brand": "Genie",
    "model": "StealthDrive Connect 7155-TKV",
-   "price": 272.0,
+   "price": 331.39,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 5111,
@@ -98,7 +98,7 @@
     "Works with SmartThings"
    ],
    "cons": [
-    "$272.00",
+    "$331.39",
     "8 ft doors need an extension kit",
     "No camera"
    ],
@@ -173,7 +173,7 @@
    "name": "Chamberlain Wall Mount myQ Garage Door Opener, Battery Backup",
    "brand": "Chamberlain",
    "model": "Wall Mount myQ Opener",
-   "price": 458.15,
+   "price": 460.95,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 656,
@@ -196,7 +196,7 @@
     "4.5 stars from 656 reviews"
    ],
    "cons": [
-    "$458.15",
+    "$460.95",
     "Motor rating isn't in the bullets",
     "No camera"
    ],
@@ -222,7 +222,7 @@
    "name": "Chamberlain 1 HP Belt Drive Smart Garage Door Opener with Built-in Camera, Single LED Lighting, Battery Backup, and myQ Connectivity",
    "brand": "Chamberlain",
    "model": "1 HP Belt Drive myQ Opener with camera",
-   "price": 308.74,
+   "price": 325.0,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 40,
@@ -244,7 +244,7 @@
    ],
    "cons": [
     "Only 40 reviews",
-    "$308.74",
+    "$325.00",
     "Single light"
    ],
    "specs": {
@@ -318,7 +318,7 @@
    "name": "Genie QuietLift Connect Wi-Fi Smart Garage Door Opener with Wireless Keypad, 3/4 HPc Belt Drive, Model 3053-TKV",
    "brand": "Genie",
    "model": "QuietLift Connect (with keypad)",
-   "price": 260.18,
+   "price": 229.72,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2054,
@@ -345,7 +345,7 @@
    "cons": [
     "Battery backup isn't in the bullets",
     "Doors up to 7 ft without a kit",
-    "$260.18"
+    "$229.72"
    ],
    "specs": {
     "drive": "Belt",
@@ -369,7 +369,7 @@
    "name": "Chamberlain Chain Drive myQ Garage Door Opener, 3/4HP w/Fixed Camera",
    "brand": "Chamberlain",
    "model": "Chain Drive myQ Opener 3/4 HP with camera",
-   "price": 204.0,
+   "price": 246.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 183,
@@ -392,7 +392,7 @@
    "cons": [
     "Chain drive",
     "Bulbs sold separately",
-    "$204.00"
+    "$246.99"
    ],
    "specs": {
     "drive": "Chain",
@@ -463,7 +463,7 @@
    "name": "Chamberlain C2212T Smart Wi-Fi Garage Door Opener, 1/2-HP Chain Drive Motor - Quantity 1 , Blue",
    "brand": "Chamberlain",
    "model": "C2212T",
-   "price": 275.09,
+   "price": 309.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 510,
@@ -484,7 +484,7 @@
     "4.4 stars"
    ],
    "cons": [
-    "Sold by a third party at $275.09",
+    "Sold by a third party at $309.99",
     "Chain drive",
     "Low stock"
    ],
@@ -544,6 +544,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

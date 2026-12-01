@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Sprinklers and timers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0HDS4CTKS",
    "name": "RAINPOINT 2-zone with flow meter (HWG023 gateway)",
-   "price": 119.99,
-   "why": "Highest score on the page (97): 4.9 stars from 66 reviews, $119.99."
+   "price": 95.99,
+   "why": "Highest score on the page (97): 4.9 stars from 66 reviews, $95.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0H11D2TS9",
    "name": "GoveeLife H5901 with gateway",
-   "price": 44.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $44.99 each): 4.1 stars from 141 reviews, $44.99."
+   "price": 49.99,
+   "why": "Highest score (79) among the cheapest third of picks (up to $49.99 each): 4.1 stars from 141 reviews, $49.99."
   },
   {
    "label": "Best Water Tracking",
@@ -58,8 +58,8 @@
    "label": "Best Multi-Zone",
    "asin": "B0B1QWVQPY",
    "name": "Orbit B-hyve XD 4-port",
-   "price": 73.37,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,912 reviews, $73.37."
+   "price": 74.25,
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,912 reviews, $74.25."
   }
  ],
  "systems_note": "Smart Life / Tuya timers also have an official Home Assistant integration. Most timers here talk to a plug-in gateway over Bluetooth or their own radio; the gateway connects to Wi-Fi.",
@@ -70,7 +70,7 @@
    "name": "RAINPOINT 2 Zone WiFi Water Timer for Garden Hose, Sprinkler Hose Timer",
    "brand": "RAINPOINT",
    "model": "2-zone with flow meter (HWG023 gateway)",
-   "price": 119.99,
+   "price": 95.99,
    "currency": "USD",
    "rating": 4.9,
    "reviews_count": 66,
@@ -95,7 +95,7 @@
    ],
    "cons": [
     "Only 66 reviews",
-    "$119.99"
+    "$95.99"
    ],
    "specs": {
     "zones": "2",
@@ -171,7 +171,7 @@
    "name": "Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634",
    "brand": "Orbit",
    "model": "B-hyve XD 4-port",
-   "price": 73.37,
+   "price": 74.25,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1912,
@@ -196,7 +196,7 @@
    "cons": [
     "4.0 stars",
     "Remote control needs a B-hyve Wi-Fi hub",
-    "$73.37"
+    "$74.25"
    ],
    "specs": {
     "zones": "4",
@@ -267,7 +267,7 @@
    "name": "GoveeLife H5901 Smart WiFi Sprinkler Timer with Gateway, 1 Water Outlet",
    "brand": "GoveeLife",
    "model": "H5901 with gateway",
-   "price": 44.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 141,
@@ -415,7 +415,7 @@
    "name": "Smart WiFi Sprinkler Timer 3 Zone, Water Timer for Garden Hose Irrigation",
    "brand": "OlsenXF",
    "model": "3-zone Wi-Fi timer",
-   "price": 53.59,
+   "price": 66.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 193,
@@ -442,7 +442,7 @@
    "cons": [
     "The bullets call it dual-zone in one place",
     "4.2 stars",
-    "$53.59"
+    "$66.99"
    ],
    "specs": {
     "zones": "3",
@@ -466,7 +466,7 @@
    "name": "Insoma Wi-Fi Sprinkler Timer with Hub, 2.4 GHz Wi-Fi and Bluetooth, Rain Delay, Works with Alexa and Google",
    "brand": "Insoma",
    "model": "Wi-Fi hose timer with hub",
-   "price": 28.99,
+   "price": 26.09,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 64,
@@ -486,7 +486,7 @@
    "bought_last_month": null,
    "verdict": "The cheapest Smart Life timer, with Alexa, Google, and Bluetooth control if Wi-Fi drops.",
    "pros": [
-    "$28.99",
+    "$26.09",
     "Alexa and Google",
     "Bluetooth control without Wi-Fi",
     "4.4 stars"
@@ -570,7 +570,7 @@
    "name": "WiFi Sprinkler Timer 2 Zone, Smart Water Timer for Garden Hose Irrigation",
    "brand": "OlsenXF",
    "model": "\"2 Zone\" Wi-Fi timer",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 125,
@@ -607,6 +607,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

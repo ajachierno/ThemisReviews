@@ -74,8 +74,18 @@
       "rule": {
         "type": "budget"
       },
+      "asin": "B0DHFSDV46",
+      "why": "Highest score (86) among the cheapest third of picks (up to $7.50 each): 4.3 stars from 670 reviews, $29.99."
+    },
+    {
+      "label": "Best for Hue Homes",
+      "kind": "premium",
+      "rule": {
+        "type": "brand",
+        "key": "Philips Hue"
+      },
       "asin": "B0FMGP1P6W",
-      "why": "Highest score (78) among the cheapest third of picks (up to $5.46 each): 4.4 stars from 1,177 reviews, $21.83."
+      "why": "Highest score (78) among Philips Hue picks: 4.4 stars from 1,177 reviews, $41.99."
     },
     {
       "label": "Best Bright Bulb",
@@ -114,7 +124,7 @@
       },
       "verdict": "Cheap color that works with nearly any Zigbee hub and strengthens your mesh.",
       "pros": [
-        "$10.19 for full color",
+        "$11.99 for full color",
         "Pairs with Echo (4th gen) and other Zigbee 3.0 hubs",
         "Acts as a Zigbee repeater",
         "4.3 stars"
@@ -126,7 +136,7 @@
       ],
       "name": "THIRDREALITY Smart Color Bulb ZL1, Zigbee, A19 RGBCW, 800 Lumens, Zigbee Hub Required",
       "image": "https://m.media-amazon.com/images/I/61RYtqaKfeL._AC_SL1500_.jpg",
-      "price": 10.19,
+      "price": 11.99,
       "rating": 4.3,
       "reviews_count": 670,
       "bought": "100+ bought in past month"
@@ -167,7 +177,7 @@
       ],
       "name": "THIRDREALITY Zigbee Smart Color Bulb ZL1 4-Pack, A19 RGBCW, 2700K-6500K, 800 Lumens",
       "image": "https://m.media-amazon.com/images/I/61X+ACNuJGL._AC_SL1500_.jpg",
-      "price": 25.49,
+      "price": 29.99,
       "rating": 4.3,
       "reviews_count": 670,
       "bought": "2K+ bought in past month"
@@ -251,7 +261,7 @@
       ],
       "name": "Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack",
       "image": "https://m.media-amazon.com/images/I/712Wfr0k-EL._AC_SL1500_.jpg",
-      "price": 19.11,
+      "price": 23.45,
       "rating": 4.2,
       "reviews_count": 3867,
       "bought": "100+ bought in past month"
@@ -279,7 +289,7 @@
         "bright": false,
         "open_hub": false
       },
-      "verdict": "Hue's more affordable color line, four bulbs for about $17.50 each.",
+      "verdict": "Hue's more affordable color line, four bulbs for about $10.50 each.",
       "pros": [
         "Hue app and scene library",
         "About $17.50 per color bulb",
@@ -292,7 +302,7 @@
       ],
       "name": "Philips Hue Essential Smart LED A19 Bulb, 4-Pack",
       "image": "https://m.media-amazon.com/images/I/61EOL9hRBtL._AC_SL1500_.jpg",
-      "price": 21.83,
+      "price": 41.99,
       "rating": 4.4,
       "reviews_count": 1177,
       "bought": null
@@ -460,7 +470,7 @@
       ],
       "name": "THIRDREALITY Zigbee Smart Color Bulb ZB3 4-Pack, BR30 Flood, RGB and 2700K-6500K, 650 Lumens",
       "image": "https://m.media-amazon.com/images/I/51oW+SCwNrL._AC_SL1500_.jpg",
-      "price": 31.89,
+      "price": 39.99,
       "rating": 4.4,
       "reviews_count": 102,
       "bought": "300+ bought in past month"

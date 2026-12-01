@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-11-27",
- "updated": "2026-11-27",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -40,11 +40,11 @@
    "why": "Highest score on the page (82): 3.8 stars from 199 reviews, $25.99."
   },
   {
-   "label": "Best Budget",
+   "label": "Best Presence Sensor",
    "asin": "B0F9YVNJ1C",
    "name": "GL Technologies LWR01",
-   "price": 14.8,
-   "why": "Highest score (76) among the cheapest third of picks (up to $14.80 each): 3.2 stars from 147 reviews, $14.80."
+   "price": 39.99,
+   "why": "Highest score of the picks that fit this award (76): 3.2 stars from 147 reviews, $39.99."
   }
  ],
  "systems_note": null,
@@ -167,13 +167,13 @@
    "name": "GL Technologies LWR01 mmWave Presence Sensor, Battery-Powered, Matter over Thread",
    "brand": "GL Technologies",
    "model": "LWR01",
-   "price": 14.8,
+   "price": 39.99,
    "currency": "USD",
    "rating": 3.2,
    "reviews_count": 147,
    "score": 76,
    "awards": [
-    "Best Budget"
+    "Best Presence Sensor"
    ],
    "works_with": [
     "Home Assistant",
@@ -235,6 +235,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

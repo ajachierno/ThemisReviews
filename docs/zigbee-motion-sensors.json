@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-11-27",
- "updated": "2026-11-27",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,8 +36,8 @@
    "label": "Best Overall",
    "asin": "B0H4GD6GGK",
    "name": "Shelly BLU Motion ZB",
-   "price": 21.59,
-   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 104 reviews, $21.59."
+   "price": 26.99,
+   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 104 reviews, $26.99."
   },
   {
    "label": "Best Presence Sensor",
@@ -50,8 +50,8 @@
    "label": "Most Capable",
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
-   "price": 39.99,
-   "why": "Most of this page's scored features: 3.6 stars from 1,025 reviews, $39.99."
+   "price": 44.99,
+   "why": "Most of this page's scored features: 3.6 stars from 1,025 reviews, $44.99."
   }
  ],
  "systems_note": null,
@@ -117,7 +117,7 @@
    "name": "Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor",
    "brand": "Aqara",
    "model": "Presence Sensor FP300",
-   "price": 39.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 1025,
@@ -150,7 +150,7 @@
    ],
    "cons": [
     "3.6 stars",
-    "$39.99",
+    "$44.99",
     "Adaptive AI features take time to learn the room"
    ],
    "specs": {
@@ -174,7 +174,7 @@
    "name": "Shelly BLU Motion ZB Smart Bluetooth & Zigbee Light Sensor",
    "brand": "Shelly",
    "model": "BLU Motion ZB",
-   "price": 21.59,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 104,
@@ -206,7 +206,7 @@
    "cons": [
     "Only 104 reviews",
     "Battery life isn't in the bullets",
-    "$21.59"
+    "$26.99"
    ],
    "specs": {
     "type": "PIR motion",
@@ -229,7 +229,7 @@
    "name": "SONOFF SNZB-03P Zigbee Motion Sensor, 3-Year Battery Life, Zigbee Bridge Required (1 Pack)",
    "brand": "SONOFF",
    "model": "SNZB-03P",
-   "price": 13.2,
+   "price": 16.5,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 934,
@@ -281,7 +281,7 @@
    "name": "SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with 5.8GHZ cmWave Radar, Requires ZigBee Bridge (1-Pack)",
    "brand": "SONOFF",
    "model": "SNZB-06P",
-   "price": 15.2,
+   "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 527,
@@ -304,7 +304,7 @@
    "verdict": "Cheap presence detection. It sees people sitting still, so lights don't switch off on you mid-book.",
    "pros": [
     "Detects stationary people",
-    "$15.20",
+    "$17.90",
     "527 reviews"
    ],
    "cons": [
@@ -333,7 +333,7 @@
    "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
    "brand": "Aqara",
    "model": "Presence Sensor FP1E",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 512,
@@ -387,7 +387,7 @@
    "name": "Aqara Zigbee 3.0 Motion Sensor P1 1 Pack, for Alert System Automations",
    "brand": "Aqara",
    "model": "Motion Sensor P1",
-   "price": 18.99,
+   "price": 22.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 837,
@@ -414,7 +414,7 @@
    "cons": [
     "Needs an Aqara hub; not compatible with other Zigbee hubs, per the listing",
     "No light sensor listed",
-    "$18.99"
+    "$22.99"
    ],
    "specs": {
     "type": "PIR motion",
@@ -437,7 +437,7 @@
    "name": "Aeotec SmartThings Motion Sensor, Zigbee, Magnetic Mounting, Works with Smart Home Hub and Compatible Zigbee Hubs",
    "brand": "Aeotec",
    "model": "SmartThings Motion Sensor",
-   "price": 38.99,
+   "price": 48.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 422,
@@ -464,7 +464,7 @@
     "Made for SmartThings, works with other Zigbee hubs"
    ],
    "cons": [
-    "$38.99, several times the price of the SONOFF",
+    "$48.99, several times the price of the SONOFF",
     "No light sensor",
     "Battery life isn't listed"
    ],
@@ -605,6 +605,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

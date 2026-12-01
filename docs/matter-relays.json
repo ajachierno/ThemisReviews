@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
-   "price": 29.24,
-   "why": "Highest score on the page (91): 4.6 stars from 976 reviews, $29.24."
+   "price": 38.99,
+   "why": "Highest score on the page (91): 4.6 stars from 976 reviews, $38.99."
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0DNQ9DKBV",
    "name": "SwitchBot Relay Switch 1PM",
-   "price": 8.99,
-   "why": "Highest score of the picks that fit this award (86): 4.5 stars from 277 reviews, $8.99."
+   "price": 14.99,
+   "why": "Highest score of the picks that fit this award (86): 4.5 stars from 277 reviews, $14.99."
   },
   {
    "label": "Best Dry Contact",
    "asin": "B0H8YW595V",
    "name": "Shelly 1 Gen4",
-   "price": 22.39,
-   "why": "Highest score of the picks that fit this award (77): 4.4 stars from 43 reviews, $22.39."
+   "price": 27.99,
+   "why": "Highest score of the picks that fit this award (77): 4.4 stars from 43 reviews, $27.99."
   }
  ],
  "systems_note": "Matter relays work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey.",
@@ -63,7 +63,7 @@
    "name": "Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel",
    "brand": "Shelly",
    "model": "2PM Gen4",
-   "price": 29.24,
+   "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 976,
@@ -94,7 +94,7 @@
     "4.6 stars from 974 reviews"
    ],
    "cons": [
-    "$29.24",
+    "$38.99",
     "Larger than single relays",
     "Neutral requirement isn't stated"
    ],
@@ -120,7 +120,7 @@
    "name": "SwitchBot Relay Switch 1PM, Wi-Fi and Bluetooth, Power-Measuring Relay Module, 16 A",
    "brand": "SwitchBot",
    "model": "Relay Switch 1PM",
-   "price": 8.99,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 277,
@@ -148,7 +148,7 @@
    "pros": [
     "Power measuring",
     "Bluetooth repeater for SwitchBot devices",
-    "$8.99, 4.5 stars"
+    "$14.99, 4.5 stars"
    ],
    "cons": [
     "Only 277 reviews",
@@ -233,7 +233,7 @@
    "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
    "brand": "Shelly",
    "model": "1 Gen4",
-   "price": 22.39,
+   "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 43,
@@ -266,7 +266,7 @@
    "cons": [
     "No power metering",
     "Only 39 reviews on this UL listing",
-    "$22.39"
+    "$27.99"
    ],
    "specs": {
     "channels": "1",
@@ -290,7 +290,7 @@
    "name": "SwitchBot Wi-Fi Relay Switch with Dry Contact, Power Measuring, Matter via Hub, 16 A",
    "brand": "SwitchBot",
    "model": "Relay Switch (Matter via hub)",
-   "price": 7.99,
+   "price": 11.74,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 100,
@@ -314,7 +314,7 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "A cheaper SwitchBot relay; Wi-Fi works alone, but Matter needs a SwitchBot hub.",
    "pros": [
-    "$7.99",
+    "$11.74",
     "Power measuring",
     "Local Bluetooth control if the internet drops"
    ],
@@ -345,7 +345,7 @@
    "name": "2-Pack Matter Smart Switch 16A Mini Wi-Fi Relay Module, Apple Home, Alexa, Google Home",
    "brand": "RODOT",
    "model": "Matter mini relay (2-pack)",
-   "price": 19.54,
+   "price": 22.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 29,
@@ -369,7 +369,7 @@
    "bought_last_month": null,
    "verdict": "Two cheap Matter relays that skip the maker's app entirely.",
    "pros": [
-    "2 relays for $19.54",
+    "2 relays for $22.99",
     "No extra app account",
     "16 A"
    ],
@@ -466,6 +466,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

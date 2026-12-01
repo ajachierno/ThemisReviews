@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 34.9,
-   "why": "Highest score on the page (86): 4.3 stars from 746 reviews, $34.90."
+   "price": 42.9,
+   "why": "Highest score on the page (86): 4.3 stars from 746 reviews, $42.90."
   },
   {
    "label": "Best Zigbee + Thread",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
-   "price": 29.9,
-   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 825 reviews, $29.90."
+   "price": 35.9,
+   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 825 reviews, $35.90."
   },
   {
    "label": "Best No-Computer Hub",
@@ -63,7 +63,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 34.9,
+   "price": 42.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 746,
@@ -90,7 +90,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$34.90",
+    "$42.90",
     "Network setup takes more work than a USB stick"
    ],
    "specs": {
@@ -116,7 +116,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 29.9,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 825,
@@ -142,7 +142,7 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "$29.90",
+    "$35.90",
     "Runs Zigbee or Thread, one at a time",
     "Needs a computer running hub software"
    ],
@@ -228,7 +228,7 @@
    "name": "SONOFF Zigbee USB Dongle Plus CC2674P10(Dongle-PP10)",
    "brand": "SONOFF",
    "model": "Dongle Plus PP10",
-   "price": 28.72,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 124,
@@ -252,7 +252,7 @@
    ],
    "cons": [
     "Only 124 reviews",
-    "$28.72",
+    "$35.90",
     "Needs a computer running hub software"
    ],
    "specs": {
@@ -328,7 +328,7 @@
    "name": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
    "brand": "SONOFF",
    "model": "ZBDongle-E",
-   "price": 20.9,
+   "price": 24.9,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 3856,
@@ -349,7 +349,7 @@
     "4.7 stars from 3,856 reviews",
     "External antenna, +20 dBm output",
     "Pre-flashed coordinator firmware",
-    "$20.90, 500+ bought in the past month"
+    "$24.90, 500+ bought in the past month"
    ],
    "cons": [
     "Needs a computer running hub software",
@@ -379,7 +379,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus Gateway with Antenna for Home Assistant (1 Pack)",
    "brand": "SONOFF",
    "model": "ZBDongle-P",
-   "price": 29.9,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 5785,
@@ -403,7 +403,7 @@
    ],
    "cons": [
     "Sold by Amazon Germany at capture time",
-    "$29.90, more than the newer ZBDongle-E",
+    "$39.99, more than the newer ZBDongle-E",
     "Zigbee only"
    ],
    "specs": {
@@ -429,7 +429,7 @@
    "name": "SONOFF Zigbee 3.0 & Thread USB Dongle (Dongle-LMG21)",
    "brand": "SONOFF",
    "model": "Dongle Lite (MG21)",
-   "price": 18.68,
+   "price": 24.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 515,
@@ -447,7 +447,7 @@
    "bought_last_month": "400+ bought in past month",
    "verdict": "A compact, cheap stick that fits crowded USB ports and can be flashed for Thread.",
    "pros": [
-    "$18.68",
+    "$24.90",
     "Compact, with a USB extension cable",
     "Zigbee coordinator, router, or Thread RCP firmware"
    ],
@@ -479,7 +479,7 @@
    "name": "SONOFF Bridge Max Smart Home Hub (Bridge-M)",
    "brand": "SONOFF",
    "model": "Bridge Max (Bridge-M)",
-   "price": 50.9,
+   "price": 59.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 93,
@@ -508,7 +508,7 @@
    "cons": [
     "Only 93 reviews",
     "Home Assistant support is through MQTT",
-    "$50.90"
+    "$59.90"
    ],
    "specs": {
     "type": "Hub",
@@ -617,6 +617,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

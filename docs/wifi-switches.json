@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Light switches",
- "data_captured": "2026-11-29",
- "updated": "2026-11-29",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,10 +41,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B01EZV35QU",
-   "name": "Kasa HS200",
-   "price": 10.49,
-   "why": "Highest score (86) among the cheapest third of picks (up to $12.82 each): 4.5 stars from 43,304 reviews, $10.49."
+   "asin": "B0DHYLF7PQ",
+   "name": "Tapo S500 (4-pack)",
+   "price": 33.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $15.97 each): 4.6 stars from 895 reviews, $33.99."
   },
   {
    "label": "Best for 3-Way",
@@ -117,14 +117,12 @@
    "name": "Kasa Smart Light Switch, Single Pole, Need Neutral Wire, HS200",
    "brand": "Kasa",
    "model": "HS200",
-   "price": 10.49,
+   "price": 15.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 43304,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -177,7 +175,9 @@
    "rating": 4.6,
    "reviews_count": 895,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -330,7 +330,7 @@
    "name": "TREATLIFE Single Pole Smart Light Switch, Neutral Wire Required, 2.4GHz Wi-Fi Light Switch, Works with Alexa and Google Home, Schedule, Remote Control",
    "brand": "TREATLIFE",
    "model": "Single pole smart switch",
-   "price": 16.14,
+   "price": 18.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 4267,
@@ -643,6 +643,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: Tapo S500 (4-pack).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-29",
    "notes": [

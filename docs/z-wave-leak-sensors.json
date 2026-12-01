@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Leak sensors",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0GXW53RZP",
-   "name": "Ezlo Water leak detector (LR)",
-   "price": 28.95,
-   "why": "Highest score (61) among the cheapest third of picks (up to $28.95 each): 3.7 stars from 11 reviews, $28.95."
+   "asin": "B08VJ9TWBB",
+   "name": "Aeotec Water Sensor 7 Pro",
+   "price": 29.99,
+   "why": "Highest score (75) among the cheapest third of picks (up to $29.99 each): 4.1 stars from 119 reviews, $29.99."
   },
   {
    "label": "Best Long Range",
@@ -56,10 +56,10 @@
   },
   {
    "label": "Best Multi-Sensor",
-   "asin": "B08VJ9TWBB",
-   "name": "Aeotec Water Sensor 7 Pro",
-   "price": 29.99,
-   "why": "Highest score of the picks that fit this award (75): 4.1 stars from 119 reviews, $29.99."
+   "asin": "B0GYZRCWCB",
+   "name": "Aeotec Water Sensor 8",
+   "price": 39.95,
+   "why": "Highest score of the picks that fit this award (68): 4.2 stars from 7 reviews, $39.95."
   }
  ],
  "systems_note": null,
@@ -131,7 +131,7 @@
    "reviews_count": 119,
    "score": 75,
    "awards": [
-    "Best Multi-Sensor"
+    "Best Budget"
    ],
    "works_with": [
     "Home Assistant",
@@ -238,7 +238,9 @@
    "rating": 4.2,
    "reviews_count": 7,
    "score": 68,
-   "awards": [],
+   "awards": [
+    "Best Multi-Sensor"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -290,9 +292,7 @@
    "rating": 3.7,
    "reviews_count": 11,
    "score": 61,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -339,7 +339,7 @@
    "name": "NEO Z-Wave Plus 700 Water Leak Sensor with Probe, Z-Wave Hub Required",
    "brand": "NEO",
    "model": "Z-Wave Plus 700 leak sensor",
-   "price": 25.64,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 15,
@@ -362,7 +362,7 @@
    "pros": [
     "Probe for hard-to-reach spots",
     "Names Home Assistant and Hubitat",
-    "$25.64"
+    "$29.99"
    ],
    "cons": [
     "Only 15 reviews",
@@ -510,6 +510,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: Aeotec Water Sensor 7 Pro.",
+    "New Best Multi-Sensor: Aeotec Water Sensor 8.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Leak sensors",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,24 +41,24 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B09GYFN8VL",
-   "name": "THIRDREALITY Zigbee leak sensor",
-   "price": 12.89,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.95 each): 4.2 stars from 359 reviews, $12.89."
+   "asin": "B0GK19F6Z2",
+   "name": "THIRDREALITY WL2",
+   "price": 17.99,
+   "why": "Highest score (79) among the cheapest third of picks (up to $17.99 each): 4.1 stars from 48 reviews, $17.99."
   },
   {
    "label": "Best with Alarm",
-   "asin": "B0GWQKHST5",
-   "name": "Haozee Zigbee water detector",
-   "price": 14.99,
-   "why": "Highest score (64) among picks marked Yes for Built-in siren: 3.5 stars from 12 reviews, $14.99."
+   "asin": "B09GYFN8VL",
+   "name": "THIRDREALITY Zigbee leak sensor",
+   "price": 20.99,
+   "why": "Highest score (85) among picks marked Yes for Built-in siren: 4.2 stars from 359 reviews, $20.99."
   },
   {
    "label": "Best for SmartThings",
    "asin": "B0DFVY6HS9",
    "name": "SONOFF SNZB-05P",
-   "price": 15.62,
-   "why": "Highest score (87) among picks that work with SmartThings: 4.5 stars from 447 reviews, $15.62."
+   "price": 24.99,
+   "why": "Highest score (87) among picks that work with SmartThings: 4.5 stars from 447 reviews, $24.99."
   }
  ],
  "systems_note": null,
@@ -123,7 +123,7 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor for Alarm System and Smart Home Automation, Wireless Mini Flood Detector for Kitchen Bathroom Basement 1Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P",
-   "price": 15.62,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 447,
@@ -178,7 +178,7 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor with Detection Cable, 1-Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P with cable",
-   "price": 18.32,
+   "price": 22.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 231,
@@ -202,7 +202,7 @@
    "pros": [
     "Sensing cable covers more floor",
     "5-year battery",
-    "$18.32"
+    "$22.90"
    ],
    "cons": [
     "No built-in siren",
@@ -230,13 +230,13 @@
    "name": "THIRDREALITY Zigbee Water Leak Sensor with Dripping Detection, 120dB Alarm, Zigbee Hub Required",
    "brand": "THIRDREALITY",
    "model": "Zigbee leak sensor",
-   "price": 12.89,
+   "price": 20.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 359,
    "score": 85,
    "awards": [
-    "Best Budget"
+    "Best with Alarm"
    ],
    "works_with": [
     "Home Assistant",
@@ -285,12 +285,14 @@
    "name": "THIRDREALITY Zigbee Water Leak Sensor WL2, Dripping and Leaking Detection, Zigbee Hub Needed",
    "brand": "THIRDREALITY",
    "model": "WL2",
-   "price": 11.99,
+   "price": 17.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 48,
    "score": 79,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -307,7 +309,7 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "ThirdReality's newer, cheaper sensor with a 3-year battery.",
    "pros": [
-    "$11.99",
+    "$17.99",
     "Up to 3-year battery",
     "Pairs with Echo (4th gen) and other Zigbee hubs"
    ],
@@ -389,7 +391,7 @@
    "name": "Aqara Water Leak Sensor 1 Pack, Zigbee Water Leak Detector for Alarm System",
    "brand": "Aqara",
    "model": "Water Leak Sensor",
-   "price": 16.14,
+   "price": 17.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3688,
@@ -444,9 +446,7 @@
    "rating": 3.5,
    "reviews_count": 12,
    "score": 64,
-   "awards": [
-    "Best with Alarm"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -534,6 +534,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: THIRDREALITY WL2.",
+    "New Best with Alarm: THIRDREALITY Zigbee leak sensor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

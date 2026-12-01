@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air quality monitors",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B097YW5Q72",
    "name": "Airthings View Plus (2960)",
-   "price": 309.99,
-   "why": "Highest score on the page (91): 4.0 stars from 2,009 reviews, $309.99."
+   "price": 329.99,
+   "why": "Highest score on the page (91): 4.0 stars from 2,009 reviews, $329.99."
   },
   {
    "label": "Best for Alexa",
    "asin": "B0FFMZL15X",
    "name": "GoveeLife H5140 CO2 monitor",
-   "price": 59.99,
-   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 274 reviews, $59.99."
+   "price": 69.99,
+   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 274 reviews, $69.99."
   }
  ],
  "systems_note": "Airthings and SwitchBot also have official Home Assistant integrations.",
@@ -56,7 +56,7 @@
    "name": "Airthings 2960 View Plus - Battery Powered Radon & Air Quality Monitor (PM, CO2, VOC, Humidity, Temp, Pressure)",
    "brand": "Airthings",
    "model": "View Plus (2960)",
-   "price": 309.99,
+   "price": 329.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 2009,
@@ -83,7 +83,7 @@
     "Free 5-year warranty with registration"
    ],
    "cons": [
-    "$309.99",
+    "$329.99",
     "4.0 stars",
     "Radon readings take days to settle"
    ],
@@ -109,7 +109,7 @@
    "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
    "brand": "GoveeLife",
    "model": "H5140 CO2 monitor",
-   "price": 59.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 274,
@@ -138,7 +138,7 @@
    "cons": [
     "No PM2.5 or VOCs",
     "Only 274 reviews",
-    "$59.99"
+    "$69.99"
    ],
    "specs": {
     "measures": "CO2, temperature, humidity",
@@ -162,7 +162,7 @@
    "name": "SwitchBot CO2 Detector, Air Quality Monitor Indoor, CO2 Monitor for CO2/TEMP/Humidity, Portable Carbon Dioxide Detector for Home/Car/Office/Greenhouse",
    "brand": "SwitchBot",
    "model": "CO2 Detector (Meter Pro)",
-   "price": 48.99,
+   "price": 59.48,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1736,
@@ -212,7 +212,7 @@
    "name": "SONOFF AirGuard CO2 SAWF-08P Smart Air Quality Monitor, CO2, Temperature, Humidity, Matter, 2.4 GHz Wi-Fi",
    "brand": "SONOFF",
    "model": "AirGuard CO2 SAWF-08P",
-   "price": 39.92,
+   "price": 49.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 204,
@@ -239,7 +239,7 @@
     "Matter over Wi-Fi",
     "NDIR CO2 sensor",
     "4.3 stars",
-    "$39.92"
+    "$49.90"
    ],
    "cons": [
     "Only 204 reviews",
@@ -268,7 +268,7 @@
    "name": "BREATHE Smart Air Quality Monitor Indoor, CO2 Detector for Home, PM2.5 VOC",
    "brand": "BREATHE",
    "model": "Airmonitor Plus Gen 2",
-   "price": 99.99,
+   "price": 107.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 529,
@@ -291,7 +291,7 @@
    ],
    "cons": [
     "4.1 stars",
-    "$99.99",
+    "$107.99",
     "Voice assistants aren't named"
    ],
    "specs": {
@@ -316,7 +316,7 @@
    "name": "Amazon Smart Air Quality Monitor, Detects Temperature, Humidity, Carbon Monoxide, PM2.5 and VOCs, Works with Alexa",
    "brand": "Amazon",
    "model": "Smart Air Quality Monitor",
-   "price": 48.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 5607,
@@ -337,7 +337,7 @@
     "Alexa routines can run purifiers, fans, and dehumidifiers",
     "Announcements on Echo devices",
     "5,607 reviews, sold by Amazon",
-    "$48.99"
+    "$69.99"
    ],
    "cons": [
     "No CO2 sensor",
@@ -421,7 +421,7 @@
    "name": "GoveeLife Smart Air Quality Monitor with PM2.5 H5106, LED Display Wired",
    "brand": "GoveeLife",
    "model": "H5106 PM2.5 monitor",
-   "price": 35.99,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1059,
@@ -437,7 +437,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A cheap PM2.5 monitor that can switch on a Govee air purifier.",
    "pros": [
-    "$35.99",
+    "$39.98",
     "Controls Govee purifiers",
     "4.3 stars, 1K+ bought in the past month"
    ],
@@ -468,7 +468,7 @@
    "name": "Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor",
    "brand": "Temtop",
    "model": "M10+",
-   "price": 129.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 170,
@@ -491,7 +491,7 @@
    "cons": [
     "Check you're getting the Wi-Fi model; a Bluetooth model exists",
     "4.3 stars",
-    "$129.99"
+    "$99.99"
    ],
    "specs": {
     "measures": "CO2, PM2.5, TVOC, temperature, humidity",
@@ -573,6 +573,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

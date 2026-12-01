@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Padlocks",
- "data_captured": "2026-11-26",
- "updated": "2026-11-26",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0D228BZJM",
    "name": "eLinkSmart Fingerprint Gym Locker Lock",
-   "price": 31.19,
-   "why": "Highest score on the page (87): 4.2 stars from 576 reviews, $31.19."
+   "price": 38.99,
+   "why": "Highest score on the page (87): 4.2 stars from 576 reviews, $38.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0CCXR9ZVN",
-   "name": "eLinkSmart Fingerprint Padlock with Key Backup",
-   "price": 46.89,
-   "why": "Highest score (87) among the cheapest third of picks (up to $46.89 each): 4.2 stars from 295 reviews, $46.89."
+   "asin": "B0CNCN7RKY",
+   "name": "Dhiedas Fingerprint Gym Locker Lock",
+   "price": 26.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $47.59 each): 4.1 stars from 692 reviews, $26.99."
   },
   {
    "label": "Best for Sharing Access",
    "asin": "B0BYYR57GQ",
    "name": "igloohome Smart Padlock 2 (SP2)",
-   "price": 147.99,
-   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 315 reviews, $147.99."
+   "price": 184.99,
+   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 315 reviews, $184.99."
   }
  ],
  "systems_note": null,
@@ -63,7 +63,7 @@
    "name": "Fingerprint Gym Locker Lock, Keyless Biometric Padlock, Bluetooth App, Weatherproof, Black",
    "brand": "eLinkSmart",
    "model": "Fingerprint Gym Locker Lock",
-   "price": 31.19,
+   "price": 38.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 576,
@@ -81,7 +81,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A small fingerprint padlock for lockers and bags.",
    "pros": [
-    "$31.19",
+    "$38.99",
     "576 reviews",
     "Fingerprint"
    ],
@@ -112,14 +112,12 @@
    "name": "Fingerprint Padlock with Key Backup, Heavy Duty, Weatherproof, Bluetooth App",
    "brand": "eLinkSmart",
    "model": "Fingerprint Padlock with Key Backup",
-   "price": 46.89,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 295,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "eLinkSmart app",
    "works_without": {
@@ -135,7 +133,7 @@
     "Rechargeable"
    ],
    "cons": [
-    "$46.89",
+    "$69.99",
     "4.2 stars",
     "No remote access listed"
    ],
@@ -208,12 +206,14 @@
    "name": "Dhiedas Fingerprint Gym Locker Lock with Bluetooth App, Keyless Biometric Padlock, Waterproof",
    "brand": "Dhiedas",
    "model": "Fingerprint Gym Locker Lock",
-   "price": 21.59,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 692,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -224,7 +224,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "A cheap fingerprint lock for gym lockers and luggage.",
    "pros": [
-    "$21.59",
+    "$26.99",
     "692 reviews",
     "Fingerprint"
    ],
@@ -349,7 +349,7 @@
    "name": "Fingerprint Padlock, Pothunder Smart Padlock, Locker Lock, Fingerprint Lock with APP Unlock, USB Rechargeable, Suitable for Gym Locker, Door(Black)",
    "brand": "Pothunder",
    "model": "Fingerprint Padlock (locker)",
-   "price": 21.59,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1341,
@@ -366,7 +366,7 @@
    "verdict": "The most-reviewed fingerprint padlock here, for indoor lockers.",
    "pros": [
     "1,341 reviews",
-    "$21.59",
+    "$26.99",
     "Fingerprint"
    ],
    "cons": [
@@ -396,7 +396,7 @@
    "name": "igloohome Smart Padlock 2 (SP2), Bluetooth App Access Sharing, Waterproof, Rechargeable",
    "brand": "igloohome",
    "model": "Smart Padlock 2 (SP2)",
-   "price": 147.99,
+   "price": 184.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 315,
@@ -419,7 +419,7 @@
     "315 reviews"
    ],
    "cons": [
-    "$147.99",
+    "$184.99",
     "4.0 stars",
     "Some remote features need an igloohome bridge"
    ],
@@ -550,6 +550,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: Dhiedas Fingerprint Gym Locker Lock.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

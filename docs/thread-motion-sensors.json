@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
-   "price": 39.99,
-   "why": "Highest score on the page (82): 3.6 stars from 1,025 reviews, $39.99."
+   "price": 44.99,
+   "why": "Highest score on the page (82): 3.6 stars from 1,025 reviews, $44.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0GS5F4V6R",
-   "name": "THIRDREALITY Smart Night Light-T",
-   "price": 19.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $23.99 each): 3.6 stars from 53 reviews, $19.99."
+   "asin": "B0CT8W9NRB",
+   "name": "Aqara Motion and Light Sensor P2",
+   "price": 26.99,
+   "why": "Highest score (74) among the cheapest third of picks (up to $26.99 each): 3.5 stars from 686 reviews, $26.99."
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -56,7 +56,7 @@
    "name": "Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor",
    "brand": "Aqara",
    "model": "Presence Sensor FP300",
-   "price": 39.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 1025,
@@ -88,7 +88,7 @@
    ],
    "cons": [
     "3.6 stars",
-    "$39.99",
+    "$44.99",
     "Some features need an Aqara hub"
    ],
    "specs": {
@@ -118,7 +118,9 @@
    "rating": 3.5,
    "reviews_count": 686,
    "score": 74,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -173,9 +175,7 @@
    "rating": 3.6,
    "reviews_count": 53,
    "score": 71,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -225,7 +225,7 @@
    "name": "Matter Motion Sensor, PIR Movement Sensor, Thread Indoor Sensor",
    "brand": "mirsz",
    "model": "Matter Motion Sensor (PIR)",
-   "price": 23.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 24,
@@ -250,7 +250,7 @@
    "verdict": "A plain, cheap Thread motion sensor.",
    "pros": [
     "4.3 stars",
-    "$23.99",
+    "$29.99",
     "Matter over Thread"
    ],
    "cons": [
@@ -344,6 +344,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "New Best Budget: Aqara Motion and Light Sensor P2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

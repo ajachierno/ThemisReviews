@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "EV chargers",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0FP886BVQ",
    "name": "IYILO 48 A hardwired",
-   "price": 319.99,
-   "why": "Highest score on the page (90): 4.4 stars from 180 reviews, $319.99."
+   "price": 399.99,
+   "why": "Highest score on the page (90): 4.4 stars from 180 reviews, $399.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
    "price": 169.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $294.46 each): 4.6 stars from 1,384 reviews, $169.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $379.99 each): 4.6 stars from 1,384 reviews, $169.99."
   }
  ],
  "systems_note": "Smart EV chargers run in their own apps; none of these listings name Alexa, Google, or Apple Home. Smart Life chargers work with Home Assistant's Tuya integration. All use J1772, so Tesla and other NACS cars need an adapter unless noted.",
@@ -56,7 +56,7 @@
    "name": "Level 2 EV Charger, 48Amp/11.5KW/240V, UL 2594, ETL & Energy Star",
    "brand": "IYILO",
    "model": "48 A hardwired",
-   "price": 319.99,
+   "price": 399.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 180,
@@ -245,7 +245,7 @@
    "name": "ChargePoint HomeFlex Level 2 EV Fast Charger, J1772, Smart, Hardwired, 50A",
    "brand": "ChargePoint",
    "model": "HomeFlex 50 A",
-   "price": 466.59,
+   "price": 547.82,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2343,
@@ -266,7 +266,7 @@
     "24/7 support"
    ],
    "cons": [
-    "$466.59",
+    "$547.82",
     "4.2 stars",
     "Sold by a reseller"
    ],
@@ -291,7 +291,7 @@
    "name": "Upgraded 48 Amp Level 2 EV Charger, Hardwired, 11.5kW J1772 Home Charging",
    "brand": "Grasside",
    "model": "48 A hardwired",
-   "price": 294.46,
+   "price": 379.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 47,
@@ -309,7 +309,7 @@
    "pros": [
     "Adjust in 1 A steps",
     "4.7 stars",
-    "$294.46"
+    "$379.99"
    ],
    "cons": [
     "Only 47 reviews",
@@ -337,7 +337,7 @@
    "name": "Level 2 EV Charger, 40Amp/9.6KW/240V, NEMA 14-50P, Wi-Fi(2.4 GHz)",
    "brand": "IYILO",
    "model": "40 A NEMA 14-50",
-   "price": 314.92,
+   "price": 389.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 180,
@@ -355,7 +355,7 @@
    "pros": [
     "Time-of-use rates",
     "Connector overheat protection",
-    "$314.92"
+    "$389.99"
    ],
    "cons": [
     "4.4 stars",
@@ -431,7 +431,7 @@
    "name": "Lectron Level 2 J1772 Charger (WiFi Version), 240 V, 40 A, NEMA 14-50 Plug, 16 ft Cord, Portable",
    "brand": "Lectron",
    "model": "40 A portable (Wi-Fi version)",
-   "price": 269.99,
+   "price": 289.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 97,
@@ -454,7 +454,7 @@
    "cons": [
     "16 ft cord is shorter than the 25 ft on most picks",
     "4.5 stars from 97 reviews",
-    "$269.99"
+    "$289.99"
    ],
    "specs": {
     "power": "40 A / 9.6 kW",
@@ -477,7 +477,7 @@
    "name": "Autel 50A Level 2 EV Charger, 240V Hardwired , 25ft Cable",
    "brand": "Autel",
    "model": "50 A hardwired",
-   "price": 419.0,
+   "price": 499.0,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 11,
@@ -499,7 +499,7 @@
    ],
    "cons": [
     "Only 11 reviews on this listing",
-    "$419.00",
+    "$499.00",
     "Needs an electrician"
    ],
    "specs": {
@@ -534,6 +534,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [

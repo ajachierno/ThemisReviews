@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-11-25",
- "updated": "2026-11-25",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B0CNGKFG9Y",
    "name": "SONOFF SNZB-06P",
-   "price": 15.2,
-   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 527 reviews, $15.20."
+   "price": 17.9,
+   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 527 reviews, $17.90."
   },
   {
    "label": "Best With Zones",
@@ -51,15 +51,15 @@
    "label": "Best Battery-Powered",
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
-   "price": 39.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,025 reviews, $39.99."
+   "price": 44.99,
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,025 reviews, $44.99."
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B0D5QPH3T6",
    "name": "Aqara FP1E",
-   "price": 39.99,
-   "why": "Highest score (66) among Aqara picks: 4.0 stars from 512 reviews, $39.99."
+   "price": 49.99,
+   "why": "Highest score (66) among Aqara picks: 4.0 stars from 512 reviews, $49.99."
   }
  ],
  "systems_note": null,
@@ -126,7 +126,7 @@
    "name": "Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor",
    "brand": "Aqara",
    "model": "FP300",
-   "price": 39.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 1025,
@@ -159,7 +159,7 @@
    ],
    "cons": [
     "3.6 stars",
-    "$39.99",
+    "$44.99",
     "AI learning period after setup"
    ],
    "specs": {
@@ -184,7 +184,7 @@
    "name": "SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with 5.8GHZ cmWave Radar, Requires ZigBee Bridge (1-Pack)",
    "brand": "SONOFF",
    "model": "SNZB-06P",
-   "price": 15.2,
+   "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 527,
@@ -209,7 +209,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "The best cheap presence sensor: detects people sitting still and only turns lights on when it's dark.",
    "pros": [
-    "$15.20",
+    "$17.90",
     "Detects stationary people",
     "Built-in light sensor",
     "Names Home Assistant and SmartThings"
@@ -343,7 +343,7 @@
    "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
    "brand": "Aqara",
    "model": "FP1E",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 512,
@@ -611,6 +611,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

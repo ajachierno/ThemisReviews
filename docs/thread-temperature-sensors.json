@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-11-30",
- "updated": "2026-11-30",
+ "data_captured": "2026-12-01",
+ "updated": "2026-12-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,15 +36,15 @@
    "label": "Best Overall",
    "asin": "B0DWSK5H33",
    "name": "Aqara Climate Sensor W100",
-   "price": 31.99,
-   "why": "Highest score on the page (88): 3.8 stars from 147 reviews, $31.99."
+   "price": 39.99,
+   "why": "Highest score on the page (88): 3.8 stars from 147 reviews, $39.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0HB4LXMWL",
    "name": "mirsz Matter Temperature Humidity Sensor",
-   "price": 23.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $23.99 each): 4.0 stars from 28 reviews, $23.99."
+   "price": 29.99,
+   "why": "Highest score (73) among the cheapest third of picks (up to $29.99 each): 4.0 stars from 28 reviews, $29.99."
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -55,7 +55,7 @@
    "name": "Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control",
    "brand": "Aqara",
    "model": "Climate Sensor W100",
-   "price": 31.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 147,
@@ -88,7 +88,7 @@
    "cons": [
     "3.8 stars",
     "AC remote control needs an Aqara hub",
-    "$31.99"
+    "$39.99"
    ],
    "specs": {
     "type": "Sensor with 3.4 in display",
@@ -111,7 +111,7 @@
    "name": "Matter over Thread Temperature and Humidity Sensor with LCD",
    "brand": "mirsz",
    "model": "Matter Temperature Humidity Sensor",
-   "price": 23.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 28,
@@ -236,6 +236,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-30",
    "notes": [
