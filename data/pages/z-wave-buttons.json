@@ -67,8 +67,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B09B6S4TSL",
-      "why": "Highest score on the page (96): 4.6 stars from 335 reviews, $47.95."
+      "asin": "B0CV8RXT5W",
+      "why": "Highest score on the page (83): 4.3 stars from 77 reviews, $46.95."
     },
     {
       "label": "Best Battery Remote",
@@ -78,52 +78,11 @@
         "key": "battery_free",
         "value": false
       },
-      "asin": "B0CV8RXT5W",
-      "why": "Highest score of the picks that fit this award (83): 4.3 stars from 77 reviews, $46.95."
+      "asin": "B08TMWLY74",
+      "why": "Highest score of the picks that fit this award (82): 4.4 stars from 414 reviews, $37.95."
     }
   ],
   "products": [
-    {
-      "asin": "B09B6S4TSL",
-      "brand": "Zooz",
-      "model": "ZEN32 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat"
-      ],
-      "specs": {
-        "type": "Wired scene controller",
-        "buttons": "1 main + 4",
-        "series": "800 Series LR",
-        "power": "Wired (neutral required)",
-        "notes": "Controls a 120 V light up to 150 W LED"
-      },
-      "features": {
-        "long_range": true,
-        "buttons": true,
-        "battery_free": true,
-        "mount": true
-      },
-      "verdict": "A wall switch that runs a light and four scene buttons, and it never needs a battery.",
-      "pros": [
-        "Main button switches a light directly",
-        "Four extra scene buttons",
-        "Direct 3-way with regular switches",
-        "4.6 stars, 200+ bought in the past month"
-      ],
-      "cons": [
-        "Needs a neutral wire",
-        "SmartThings needs a custom driver",
-        "$47.95, and only 1 left at capture time"
-      ],
-      "name": "Zooz 800 Series Z-Wave Long Range Scene Controller ZEN32 800LR, White | Z-Wave Hub Required",
-      "image": "https://m.media-amazon.com/images/I/51H1AOPvtDL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-      "price": 47.95,
-      "rating": 4.6,
-      "reviews_count": 335,
-      "bought": "200+ bought in past month"
-    },
     {
       "asin": "B08TMWLY74",
       "brand": "Zooz",
@@ -202,7 +161,7 @@
       "price": 46.95,
       "rating": 4.3,
       "reviews_count": 77,
-      "bought": "100+ bought in past month"
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0987K9VS3",

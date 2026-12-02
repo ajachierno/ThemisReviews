@@ -13,7 +13,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-02",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0GTV1R5JY",
    "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
    "price": 69.99,
-   "why": "Highest score on the page (96): 4.6 stars from 189 reviews, $69.99."
+   "why": "Highest score on the page (96): 4.6 stars from 195 reviews, $69.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0G7VC5D3F",
    "name": "X-Sense Temperature and humidity monitor kit",
    "price": 36.08,
-   "why": "Highest score (89) among the cheapest third of picks (up to $39.99 each): 4.5 stars from 573 reviews, $36.08."
+   "why": "Highest score (88) among the cheapest third of picks (up to $39.99 each): 4.4 stars from 574 reviews, $36.08."
   },
   {
    "label": "Best Multi-Sensor Kit",
    "asin": "B0CZ8ZSP67",
    "name": "MOCREO Freezer alarm kit (H5Lite hub)",
    "price": 59.99,
-   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 2,152 reviews, $59.99."
+   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 2,155 reviews, $59.99."
   }
  ],
  "systems_note": "Govee's Bluetooth sensors, YoLink, SwitchBot, and Tuya/Smart Life devices also have official Home Assistant integrations.",
@@ -66,7 +66,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 189,
+   "reviews_count": 195,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -88,7 +88,7 @@
    ],
    "cons": [
     "$69.99",
-    "Only 189 reviews",
+    "Only 195 reviews",
     "Weather forecast needs the gateway"
    ],
    "specs": {
@@ -117,7 +117,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2152,
+   "reviews_count": 2155,
    "score": 89,
    "awards": [
     "Best Multi-Sensor Kit"
@@ -129,13 +129,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "700+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.",
    "pros": [
     "Thin probes fit through fridge seals",
     "80 dB alarm plus app and email alerts",
     "Alerts if the hub goes offline",
-    "600+ bought in the past month"
+    "800+ bought in the past month"
    ],
    "cons": [
     "Temperature only",
@@ -167,9 +167,9 @@
    "model": "Temperature and humidity monitor kit",
    "price": 36.08,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 573,
-   "score": 89,
+   "rating": 4.4,
+   "reviews_count": 574,
+   "score": 88,
    "awards": [
     "Best Budget"
    ],
@@ -180,18 +180,18 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The best value here: three accurate sensors and a long-range base station for about $36.",
    "pros": [
     "$36.08 for 3 sensors",
     "±0.36°F, ±2% RH",
     "Base links up to 50 X-Sense devices",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "Up to 1 year on AAA batteries",
     "Voice assistants aren't named",
-    "Only 573 reviews"
+    "Only 574 reviews"
    ],
    "specs": {
     "connection": "Base station on Wi-Fi",
@@ -219,7 +219,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2005,
+   "reviews_count": 2008,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -231,12 +231,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "The Wi-Fi Govee with an E-Ink screen you can read at a glance.",
    "pros": [
     "E-Ink display",
     "Direct Wi-Fi",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "$37.99",
@@ -269,7 +269,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 784,
+   "reviews_count": 796,
    "score": 87,
    "awards": [],
    "works_with": [],
@@ -279,12 +279,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Three small sensors and a gateway, with app and email alerts.",
    "pros": [
     "3 sensors, room for 10 on one gateway",
     "App and email alerts",
-    "1K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "No displays",
@@ -317,7 +317,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1014,
+   "reviews_count": 1036,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -336,7 +336,7 @@
     "LoRa reaches farther than Wi-Fi",
     "Up to 5 years on AA batteries",
     "Text, email, and push alerts",
-    "4.7 stars, 900+ bought in the past month"
+    "4.7 stars, 1K+ bought in the past month"
    ],
    "cons": [
     "Alexa reports temperature only",
@@ -369,7 +369,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 7964,
+   "reviews_count": 7970,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -381,12 +381,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The best-selling Wi-Fi sensor: no gateway, accurate, and cheap.",
    "pros": [
     "Connects straight to Wi-Fi, no gateway",
     "±0.54°F and ±3% RH",
-    "7,964 reviews, 3K+ bought in the past month",
+    "7,970 reviews, 4K+ bought in the past month",
     "Export up to 2 years of data"
    ],
    "cons": [
@@ -420,7 +420,7 @@
    "price": 88.39,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10391,
+   "reviews_count": 10431,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -443,7 +443,7 @@
    "pros": [
     "IP65 for indoors or out",
     "Hub 2 bridges the sensors to Matter",
-    "10,391 reviews"
+    "10,431 reviews"
    ],
    "cons": [
     "$88.39",
@@ -476,7 +476,7 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3971,
+   "reviews_count": 3974,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -492,7 +492,7 @@
     "Unlimited text, app, and email alerts",
     "No subscription",
     "Uploads up to a month of data after an outage",
-    "Made in the USA, 3,971 reviews"
+    "Made in the USA, 3,974 reviews"
    ],
    "cons": [
     "$149",
@@ -525,7 +525,7 @@
    "price": 12.34,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 800,
+   "reviews_count": 803,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -607,6 +607,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

@@ -47,9 +47,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Multi-Sensor Kit", "kind": "special", "rule": {"type": "feature", "key": "multi_sensor"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Multi-Sensor Kit",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "multi_sensor"
+      }
+    }
   ],
   "products": [
     {
@@ -77,7 +96,7 @@
       "pros": [
         "Connects straight to Wi-Fi, no gateway",
         "±0.54°F and ±3% RH",
-        "7,964 reviews, 3K+ bought in the past month",
+        "7,970 reviews, 4K+ bought in the past month",
         "Export up to 2 years of data"
       ],
       "cons": [
@@ -111,7 +130,7 @@
       "pros": [
         "E-Ink display",
         "Direct Wi-Fi",
-        "2K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "$37.99",
@@ -142,7 +161,7 @@
       "pros": [
         "3 sensors, room for 10 on one gateway",
         "App and email alerts",
-        "1K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "No displays",
@@ -178,12 +197,13 @@
       ],
       "cons": [
         "$69.99",
-        "Only 189 reviews",
+        "Only 195 reviews",
         "Weather forecast needs the gateway"
       ]
     },
     {
-      "asin": "B01HH7YD2Y", "name": "Temp Stick Remote WiFi Temperature & Humidity Sensor, No Subscription, Text/App/Email Alerts",
+      "asin": "B01HH7YD2Y",
+      "name": "Temp Stick Remote WiFi Temperature & Humidity Sensor, No Subscription, Text/App/Email Alerts",
       "brand": "Temp Stick",
       "model": "Remote Wi-Fi sensor",
       "systems": [],
@@ -206,7 +226,7 @@
         "Unlimited text, app, and email alerts",
         "No subscription",
         "Uploads up to a month of data after an outage",
-        "Made in the USA, 3,971 reviews"
+        "Made in the USA, 3,974 reviews"
       ],
       "cons": [
         "$149",
@@ -238,16 +258,17 @@
         "$36.08 for 3 sensors",
         "±0.36°F, ±2% RH",
         "Base links up to 50 X-Sense devices",
-        "4.5 stars"
+        "4.4 stars"
       ],
       "cons": [
         "Up to 1 year on AAA batteries",
         "Voice assistants aren't named",
-        "Only 573 reviews"
+        "Only 574 reviews"
       ]
     },
     {
-      "asin": "B0CCP6HLN5", "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
+      "asin": "B0CCP6HLN5",
+      "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
       "brand": "SwitchBot",
       "model": "4 outdoor sensors + Hub 2",
       "systems": [
@@ -276,7 +297,7 @@
       "pros": [
         "IP65 for indoors or out",
         "Hub 2 bridges the sensors to Matter",
-        "10,391 reviews"
+        "10,431 reviews"
       ],
       "cons": [
         "$88.39",
@@ -285,7 +306,8 @@
       ]
     },
     {
-      "asin": "B0CZ8ZSP67", "name": "MOCREO WiFi Freezer Thermometer Alarm with Hub and 2 Remote Sensors, No Subscription",
+      "asin": "B0CZ8ZSP67",
+      "name": "MOCREO WiFi Freezer Thermometer Alarm with Hub and 2 Remote Sensors, No Subscription",
       "brand": "MOCREO",
       "model": "Freezer alarm kit (H5Lite hub)",
       "systems": [],
@@ -308,7 +330,7 @@
         "Thin probes fit through fridge seals",
         "80 dB alarm plus app and email alerts",
         "Alerts if the hub goes offline",
-        "600+ bought in the past month"
+        "800+ bought in the past month"
       ],
       "cons": [
         "Temperature only",
@@ -342,7 +364,7 @@
         "LoRa reaches farther than Wi-Fi",
         "Up to 5 years on AA batteries",
         "Text, email, and push alerts",
-        "4.7 stars, 900+ bought in the past month"
+        "4.7 stars, 1K+ bought in the past month"
       ],
       "cons": [
         "Alexa reports temperature only",
@@ -351,7 +373,8 @@
       ]
     },
     {
-      "asin": "B0B58VSJDG", "name": "WiFi Temperature Humidity Sensor, Indoor Thermometer Hygrometer with App Alerts (Tuya)",
+      "asin": "B0B58VSJDG",
+      "name": "WiFi Temperature Humidity Sensor, Indoor Thermometer Hygrometer with App Alerts (Tuya)",
       "brand": "Gaoducash",
       "model": "Tuya Wi-Fi sensor",
       "systems": [
@@ -387,7 +410,8 @@
   ],
   "avoid": [
     {
-      "asin": "B0971SJGW1", "name": "Thermote Wireless Remote Temperature Sensor, WiFi, 24/7 Text/Email Alerts, No Subscription",
+      "asin": "B0971SJGW1",
+      "name": "Thermote Wireless Remote Temperature Sensor, WiFi, 24/7 Text/Email Alerts, No Subscription",
       "brand": "Thermote",
       "model": "Wireless remote temperature sensor",
       "systems": [],

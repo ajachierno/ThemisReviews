@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Buttons and remotes",
- "data_captured": "2026-11-28",
- "updated": "2026-11-25",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,32 +35,32 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B09B6S4TSL",
-   "name": "Zooz ZEN32 800LR",
-   "price": 47.95,
-   "why": "Highest score on the page (96): 4.6 stars from 335 reviews, $47.95."
-  },
-  {
-   "label": "Best Battery Remote",
    "asin": "B0CV8RXT5W",
    "name": "Zooz ZEN37 800LR",
    "price": 46.95,
-   "why": "Highest score of the picks that fit this award (83): 4.3 stars from 77 reviews, $46.95."
+   "why": "Highest score on the page (83): 4.3 stars from 77 reviews, $46.95."
+  },
+  {
+   "label": "Best Battery Remote",
+   "asin": "B08TMWLY74",
+   "name": "Zooz ZEN34 800LR",
+   "price": 37.95,
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 414 reviews, $37.95."
   }
  ],
  "systems_note": "Scene control needs a hub that supports multi-tap Central Scene events; the icons show the platforms each listing names.",
  "products": [
   {
    "rank": 1,
-   "asin": "B09B6S4TSL",
-   "name": "Zooz 800 Series Z-Wave Long Range Scene Controller ZEN32 800LR, White | Z-Wave Hub Required",
+   "asin": "B0CV8RXT5W",
+   "name": "Zooz 800 Series Z-Wave Long Range Wall Remote & Scene Controller ZEN37 (Battery Powered), White | Z-Wave Hub Required",
    "brand": "Zooz",
-   "model": "ZEN32 800LR",
-   "price": 47.95,
+   "model": "ZEN37 800LR",
+   "price": 46.95,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 335,
-   "score": 96,
+   "rating": 4.3,
+   "reviews_count": 77,
+   "score": 83,
    "awards": [
     "Best Overall"
    ],
@@ -76,61 +76,6 @@
     "subscription": true
    },
    "bought_last_month": "200+ bought in past month",
-   "verdict": "A wall switch that runs a light and four scene buttons, and it never needs a battery.",
-   "pros": [
-    "Main button switches a light directly",
-    "Four extra scene buttons",
-    "Direct 3-way with regular switches",
-    "4.6 stars, 200+ bought in the past month"
-   ],
-   "cons": [
-    "Needs a neutral wire",
-    "SmartThings needs a custom driver",
-    "$47.95, and only 1 left at capture time"
-   ],
-   "specs": {
-    "type": "Wired scene controller",
-    "buttons": "1 main + 4",
-    "series": "800 Series LR",
-    "power": "Wired (neutral required)",
-    "notes": "Controls a 120 V light up to 150 W LED"
-   },
-   "features": {
-    "long_range": true,
-    "buttons": true,
-    "battery_free": true,
-    "mount": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51H1AOPvtDL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09B6S4TSL?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-buttons.html#B09B6S4TSL"
-  },
-  {
-   "rank": 2,
-   "asin": "B0CV8RXT5W",
-   "name": "Zooz 800 Series Z-Wave Long Range Wall Remote & Scene Controller ZEN37 (Battery Powered), White | Z-Wave Hub Required",
-   "brand": "Zooz",
-   "model": "ZEN37 800LR",
-   "price": 46.95,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 77,
-   "score": 83,
-   "awards": [
-    "Best Battery Remote"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
    "verdict": "Four buttons and up to 24 scenes on a rechargeable remote you can mount or carry.",
    "pros": [
     "Up to 24 scenes",
@@ -161,7 +106,7 @@
    "page_url": "https://themisreviews.com/z-wave-buttons.html#B0CV8RXT5W"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B08TMWLY74",
    "name": "Zooz 800 Series Z-Wave Long Range Remote Control & Scene Controller ZEN34 (Battery Powered), White | Z-Wave Hub Required",
    "brand": "Zooz",
@@ -171,7 +116,9 @@
    "rating": 4.4,
    "reviews_count": 414,
    "score": 82,
-   "awards": [],
+   "awards": [
+    "Best Battery Remote"
+   ],
    "works_with": [
     "Home Assistant",
     "Hubitat Elevation"
@@ -212,7 +159,7 @@
    "page_url": "https://themisreviews.com/z-wave-buttons.html#B08TMWLY74"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0987K9VS3",
    "name": "Aeotec WallMote 7 Z-Wave Plus Wireless Remote and Scene Controller, Battery Powered",
    "brand": "Aeotec",
@@ -281,6 +228,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Dropped Zooz ZEN32 800LR.",
+    "New Best Overall: Zooz ZEN37 800LR.",
+    "New Best Battery Remote: Zooz ZEN34 800LR."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

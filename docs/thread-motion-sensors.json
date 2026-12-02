@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CT8W9NRB",
-   "name": "Aqara Motion and Light Sensor P2",
-   "price": 26.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $26.99 each): 3.5 stars from 686 reviews, $26.99."
+   "asin": "B0GS5F4V6R",
+   "name": "THIRDREALITY Smart Night Light-T",
+   "price": 19.99,
+   "why": "Highest score (71) among the cheapest third of picks (up to $29.99 each): 3.6 stars from 53 reviews, $19.99."
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -113,14 +113,12 @@
    "name": "Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor",
    "brand": "Aqara",
    "model": "Motion and Light Sensor P2",
-   "price": 26.99,
+   "price": 33.99,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 686,
+   "reviews_count": 687,
    "score": 74,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -139,8 +137,8 @@
    "bought_last_month": "200+ bought in past month",
    "verdict": "A basic Thread motion sensor that also reports light level.",
    "pros": [
-    "$26.99",
-    "686 reviews",
+    "$33.99",
+    "687 reviews",
     "No Aqara hub needed"
    ],
    "cons": [
@@ -175,7 +173,9 @@
    "rating": 3.6,
    "reviews_count": 53,
    "score": 71,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -191,7 +191,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A night light that also works as a motion sensor and Thread repeater.",
    "pros": [
     "Night light plus motion sensor",
@@ -227,9 +227,9 @@
    "model": "Matter Motion Sensor (PIR)",
    "price": 29.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 24,
-   "score": 63,
+   "rating": 4.4,
+   "reviews_count": 27,
+   "score": 65,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -249,12 +249,12 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "A plain, cheap Thread motion sensor.",
    "pros": [
-    "4.3 stars",
+    "4.4 stars",
     "$29.99",
     "Matter over Thread"
    ],
    "cons": [
-    "Only 24 reviews",
+    "Only 27 reviews",
     "Motion only",
     "Lesser-known brand"
    ],
@@ -344,6 +344,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "New Best Budget: THIRDREALITY Smart Night Light-T.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

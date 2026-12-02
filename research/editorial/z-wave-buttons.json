@@ -20,12 +20,6 @@
     {"label": "Best Battery Remote", "kind": "special", "rule": {"type": "feature", "key": "battery_free", "value": false}}
   ],
   "products": [
-    {"asin": "B09B6S4TSL", "brand": "Zooz", "model": "ZEN32 800LR", "systems": ["home-assistant", "smartthings", "hubitat"],
-     "specs": {"type": "Wired scene controller", "buttons": "1 main + 4", "series": "800 Series LR", "power": "Wired (neutral required)", "notes": "Controls a 120 V light up to 150 W LED"},
-     "features": {"long_range": true, "buttons": true, "battery_free": true, "mount": true},
-     "verdict": "A wall switch that runs a light and four scene buttons, and it never needs a battery.",
-     "pros": ["Main button switches a light directly", "Four extra scene buttons", "Direct 3-way with regular switches", "4.6 stars, 200+ bought in the past month"],
-     "cons": ["Needs a neutral wire", "SmartThings needs a custom driver", "$47.95, and only 1 left at capture time"]},
     {"asin": "B08TMWLY74", "brand": "Zooz", "model": "ZEN34 800LR", "systems": ["home-assistant", "hubitat"],
      "specs": {"type": "Battery paddle remote", "buttons": "2 paddles", "series": "800 Series LR", "power": "Battery", "notes": "Magnetic base, fits a switch box"},
      "features": {"long_range": true, "buttons": false, "battery_free": false, "mount": true},

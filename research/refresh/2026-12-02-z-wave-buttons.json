@@ -6,7 +6,7 @@
   "rating": "4.4 out of 5 stars",
   "reviews": "(414)",
   "bought": "100+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A19WE1Q7HSJY7Q\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B08TMWLY74\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "JT Tech LLC",
   "image": "https://m.media-amazon.com/images/I/51vYNKllrBL._AC_SL1500_.jpg",
   "bullets": [
@@ -24,9 +24,7 @@
   },
   "first_available": null,
   "asin": "B08TMWLY74",
-  "captured": "2026-12-02",
-  "rating_captured": "2026-11-25",
-  "price_source": "creators_api"
+  "captured": "2026-12-02"
  },
  "B0CV8RXT5W": {
   "title": "Zooz 800 Series Z-Wave Long Range Wall Remote & Scene Controller ZEN37 (Battery Powered), White | Z-Wave Hub Required",
@@ -34,8 +32,8 @@
   "price": "$46.95",
   "rating": "4.3 out of 5 stars",
   "reviews": "(77)",
-  "bought": "100+ bought in past month",
-  "availability": "In Stock",
+  "bought": "200+ bought in past month",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A19WE1Q7HSJY7Q\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0CV8RXT5W\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "JT Tech LLC",
   "image": "https://m.media-amazon.com/images/I/41iU3eL97OL._AC_SL1000_.jpg",
   "bullets": [
@@ -54,9 +52,7 @@
   },
   "first_available": null,
   "asin": "B0CV8RXT5W",
-  "captured": "2026-12-02",
-  "rating_captured": "2026-11-25",
-  "price_source": "creators_api"
+  "captured": "2026-12-02"
  },
  "B0987K9VS3": {
   "title": "Z-Wave Wireless Remote Control/Scene Controller, Aeotec WallMote 7, on/Off, dim, Trigger Scenes, add a new Switch Anywhere, Battery Powered, Z-Wave hub Required, Z-Wave Plus, illumino",
@@ -66,7 +62,7 @@
   "reviews": "(31)",
   "bought": null,
   "availability": "In Stock",
-  "seller": "Aeotec Official",
+  "seller": "Aeotec Home",
   "image": "https://m.media-amazon.com/images/I/51HcaU4d1DS._SL1200_.jpg",
   "bullets": [
    "Wireless Z-Wave 700 switch commands Z-Wave devices and scenes plus non- Z-Wave devices if compatible hub/gateway controls multiple wireless protocols",
@@ -84,8 +80,40 @@
   },
   "first_available": null,
   "asin": "B0987K9VS3",
-  "captured": "2026-12-02",
-  "rating_captured": "2026-11-25",
-  "price_source": "creators_api"
+  "captured": "2026-12-02"
+ },
+ "B09B6S4TSL": {
+  "title": "Zooz 800 Series Z-Wave Long Range Scene Controller ZEN32 800LR, White | Z-Wave Hub Required",
+  "byline": "Visit the ZOOZ Store",
+  "price": "$49.95",
+  "rating": "4.6 out of 5 stars",
+  "reviews": "(335)",
+  "bought": null,
+  "availability": "P.when(\"A\", \"load\").execute(\"aod-assets-loaded\", function(A){\n        function logAssetsNotLoaded() {\n            if (window.ueLogError) {\n                var customError = { message: 'Failed to load AOD assets for WDG: ce_display_on_website, Device: web' };\n                var additionalInfo = {\n                    logLevel : 'ERROR',\n                    attribution : 'aod_assets_not_loaded'\n                };\n                ueLogError (customError, additionalInfo);\n            }\n            if (window.ue && window.ue.count) {\n                window.ue.count(\"aod-assets-not-loaded\", 1);\n            }\n        }\n\n        function verifyAssetsLoaded() {\n            var assetsLoadedPageState = A.state('aod:assetsLoaded');\n            var logAssetsNotLoadedState = A.state('aod:logAssetsNotLoaded');\n\n            if((assetsLoadedPageState == null || !assetsLoadedPageState.isAodAssetsLoaded)\n                && (logAssetsNotLoadedState == null || !logAssetsNotLoadedState.isAodAssetsNotLoadedLogged)) {\n                A.state('aod:logAssetsNotLoaded', {isAodAssetsNotLoadedLogged: true});\n                logAssetsNotLoaded();\n            }\n        }\n\n        setTimeout(verifyAssetsLoaded, 50000)\n    });\n                     Currently unavailable.                     We don't know when or if this item will be back in stock.",
+  "seller": null,
+  "image": "https://m.media-amazon.com/images/I/51H1AOPvtDL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+  "bullets": [
+   "MAIN BUTTON: Connect a 120 V light fixture (up to 150 W for LED's) to control it via Z-Wave or use the main button for wireless control only with up to 7 button triggers available. Z-Wave hub required, sold separately. NOTE: your smart speaker is NOT a Z-Wave hub.",
+   "4 REMOTE BUTTONS: Program each button to activate scenes or other devices in your network for one-touch control of your favorite smart lighting presets. Use the buttons to enter \"Away\" mode on your way out or to turn off all of the lights before you go to bed with a single click.",
+   "DIRECT 3-WAY SOLUTION: No add-on switch needed! Works with regular 3-way switches as long as NEUTRAL is present. Wire it just like the ZEN71 model. Please follow the appropriate diagram in the manual and rewire both boxes exactly as shown. Works great as a single pole switch too!",
+   "Z-WAVE HUB COMPATIBILITY: Most basic Z-Wave systems aren't advanced enough to allow scene control programming. All Zooz devices work best with the Z-Box Hub. The ZEN32 Scene Controller is supported by: SmartThings (with a custom driver, instructions included with the product), Hubitat, Home Assistant, and HomeSeer. Please do NOT buy this device if your hub isn't listed here, it will not be recognized correctly by your system.",
+   "NEW 800 SERIES: This product is built on the latest 800 series Z-Wave chip for better signal coverage than ever, faster communication, with S2 authenticated security and SmartStart for effortless pairing. It supports the new Z-Wave Long Range technology as well as traditional mesh network.",
+   "EASY INSTALLATION: Clear diagrams and 7-day a week support included. No side tabs and just 1.1\" deep to fit shallow and crowded switch boxes. NEUTRAL WIRE REQUIRED (check before buying). The device is ETL certified and conforms with North American safety standards. Backed by a 1-year warranty, register your product for an extended 5-year warranty."
+  ],
+  "specs": {
+   "Operation Mode": "ON-OFF",
+   "Current Rating": "15 A",
+   "Operating Voltage": "120 volts_of_alternating_current",
+   "Connector Type": "Screw",
+   "Brand": "ZOOZ",
+   "Switch Type": "Push Button",
+   "Terminal": "Screw",
+   "Material": "Plastic",
+   "Item dimensions L x W x H": "1.75 x 1.5 x 4.25 inches",
+   "Circuit Type": "3-way"
+  },
+  "first_available": null,
+  "asin": "B09B6S4TSL",
+  "captured": "2026-12-02"
  }
 }

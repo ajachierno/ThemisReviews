@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Leak sensors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,14 +45,14 @@
    "asin": "B08VJ9TWBB",
    "name": "Aeotec Water Sensor 7 Pro",
    "price": 29.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $29.99 each): 4.1 stars from 119 reviews, $29.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $29.99 each): 4.1 stars from 118 reviews, $29.99."
   },
   {
    "label": "Best Long Range",
    "asin": "B09JKJNFMX",
    "name": "Zooz ZSE42 800LR",
    "price": 39.95,
-   "why": "Highest score (70) among picks marked Yes for Long Range: 3.8 stars from 157 reviews, $39.95."
+   "why": "Highest score (70) among picks marked Yes for Long Range: 3.8 stars from 156 reviews, $39.95."
   },
   {
    "label": "Best Multi-Sensor",
@@ -128,7 +128,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 119,
+   "reviews_count": 118,
    "score": 75,
    "awards": [
     "Best Budget"
@@ -182,7 +182,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 157,
+   "reviews_count": 156,
    "score": 70,
    "awards": [
     "Best Long Range"
@@ -263,7 +263,7 @@
    "cons": [
     "Only 7 reviews",
     "17 left in stock at capture time",
-    "$39.95"
+    "$39.99"
    ],
    "specs": {
     "series": "800 Series",
@@ -287,7 +287,7 @@
    "name": "Z-Wave Smart Water Leak Detector, Long Range, Z-Wave Hub required",
    "brand": "Ezlo",
    "model": "Water leak detector (LR)",
-   "price": 28.95,
+   "price": 29.99,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 11,
@@ -310,7 +310,7 @@
    "pros": [
     "Probe or direct placement",
     "800 Series",
-    "$28.95"
+    "$29.99"
    ],
    "cons": [
     "Only 11 reviews",
@@ -510,6 +510,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

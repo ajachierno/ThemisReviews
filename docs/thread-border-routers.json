@@ -38,7 +38,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,749 reviews, $159.99."
+   "why": "Highest score on the page (92): 4.1 stars from 1,750 reviews, $159.99."
   },
   {
    "label": "Best Budget",
@@ -52,14 +52,14 @@
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 74.99,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 430 reviews, $74.99."
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 432 reviews, $74.99."
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 47.99,
-   "why": "Highest score (85) among picks that work with Home Assistant: 3.8 stars from 1,084 reviews, $47.99."
+   "why": "Highest score (85) among picks that work with Home Assistant: 3.8 stars from 1,087 reviews, $47.99."
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -73,7 +73,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1749,
+   "reviews_count": 1750,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -99,7 +99,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,749 reviews"
+    "1,750 reviews"
    ],
    "cons": [
     "$159.99",
@@ -131,7 +131,7 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 430,
+   "reviews_count": 432,
    "score": 91,
    "awards": [
     "Best Standalone Hub"
@@ -151,18 +151,18 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.",
    "pros": [
     "Thread border router, Matter controller, and Matter bridge, per the listing",
     "PoE or dual-band Wi-Fi",
     "IR blaster with feedback",
-    "900+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "Up to 40 Thread devices, fewer than the M3's 127",
     "Zigbee for Aqara devices only",
-    "4.0 stars from 430 reviews"
+    "4.0 stars from 432 reviews"
    ],
    "specs": {
     "type": "Hub",
@@ -189,7 +189,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10652,
+   "reviews_count": 10657,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -206,7 +206,7 @@
    "pros": [
     "Thread and Zigbee hub built in, per the listing",
     "Gigabit Wi-Fi 6",
-    "4.4 stars from 10,652 reviews",
+    "4.4 stars from 10,657 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -288,7 +288,7 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1084,
+   "reviews_count": 1087,
    "score": 85,
    "awards": [
     "Best for Home Assistant"
@@ -541,21 +541,21 @@
    "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
    "brand": "Google",
    "model": "Nest Hub (2nd Gen) \"global\" bundle",
-   "price": 249.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1164,
    "flag": "Reseller import bundle priced above Google's list price",
-   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $249.99.",
+   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $119.99.",
    "reasons": [
     "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-    "$249.99 is about $150 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 4 left.",
+    "$119.99 is $20 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 8 left.",
     "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
    ],
    "works_with": [
     "Google Home"
    ],
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "image": "https://m.media-amazon.com/images/I/51tx4G8JuXL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-border-routers.html#avoid-B0CLBN88HN"

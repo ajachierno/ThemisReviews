@@ -13,7 +13,7 @@
  },
  "product_type": "IR blasters and remotes",
  "data_captured": "2026-12-02",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0CXJC5ZZT",
    "name": "SwitchBot Universal Remote with Hub Mini (Matter)",
    "price": 85.49,
-   "why": "Highest score on the page (87): 4.2 stars from 5,358 reviews, $85.49."
+   "why": "Highest score on the page (87): 4.2 stars from 5,367 reviews, $85.49."
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0FT3F7ZGZ",
-   "name": "SwitchBot Universal Remote with Hub 3",
-   "price": 142.49,
-   "why": "Highest score of the picks that fit this award (83): 3.8 stars from 1,827 reviews, $142.49."
+   "asin": "B0FYPR3KLW",
+   "name": "SofaBaton X2",
+   "price": 359.99,
+   "why": "Highest score of the picks that fit this award (77): 4.1 stars from 89 reviews, $359.99."
   }
  ],
  "systems_note": "SwitchBot remotes join Matter through the included hub. SofaBaton's X2 has a Home Assistant integration.",
@@ -59,7 +59,7 @@
    "price": 85.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5358,
+   "reviews_count": 5367,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -79,10 +79,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.",
    "pros": [
-    "5,358 reviews",
+    "5,367 reviews",
     "Matter through the hub",
     "$85.49"
    ],
@@ -109,63 +109,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0FT3F7ZGZ",
-   "name": "SwitchBot Universal Remote with Hub 3, Controls 25 IR/Bluetooth Devices and 10 Scenes",
-   "brand": "SwitchBot",
-   "model": "Universal Remote with Hub 3",
-   "price": 142.49,
-   "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 1827,
-   "score": 83,
-   "awards": [
-    "Best for Home Assistant"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "SwitchBot app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "The same remote bundled with the bigger Hub 3.",
-   "pros": [
-    "Hub 3 included",
-    "Matter and Apple Home",
-    "1,827 reviews"
-   ],
-   "cons": [
-    "3.8 stars",
-    "$142.49",
-    "Check compatibility first"
-   ],
-   "specs": {
-    "hub": "Hub 3",
-    "devices": "25 (10 IR + 15 Bluetooth)",
-    "screen": "No",
-    "extras": "10 scenes, IR learning"
-   },
-   "features": {
-    "matter": true,
-    "ha": true,
-    "voice": true,
-    "screen": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61gwD+eBUrL._AC_SL1402_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FT3F7ZGZ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0FT3F7ZGZ"
-  },
-  {
-   "rank": 3,
    "asin": "B0FYPR3KLW",
    "name": "SofaBaton X2 Universal Remote with Hub & Charing Dock & APP & Touchscreen",
    "brand": "SofaBaton",
@@ -175,7 +118,9 @@
    "rating": 4.1,
    "reviews_count": 89,
    "score": 77,
-   "awards": [],
+   "awards": [
+    "Best for Home Assistant"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -185,7 +130,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A touchscreen home theater remote that doubles as a Home Assistant controller.",
    "pros": [
     "Home Assistant integration",
@@ -214,7 +159,7 @@
    "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0FYPR3KLW"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0CTH5HGGT",
    "name": "SofaBaton X1S Universal Remote with Hub & Customize APP",
    "brand": "SofaBaton",
@@ -222,7 +167,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 483,
+   "reviews_count": 484,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -262,6 +207,61 @@
    "image": "https://m.media-amazon.com/images/I/61R86Jqr0bL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CTH5HGGT?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0CTH5HGGT"
+  },
+  {
+   "rank": 4,
+   "asin": "B0FT3F7ZGZ",
+   "name": "SwitchBot Universal Remote with Hub 3, Controls 25 IR/Bluetooth Devices and 10 Scenes",
+   "brand": "SwitchBot",
+   "model": "Universal Remote with Hub 3",
+   "price": 142.49,
+   "currency": "USD",
+   "rating": 3.3,
+   "reviews_count": 28,
+   "score": 68,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "SwitchBot app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "The same remote bundled with the bigger Hub 3.",
+   "pros": [
+    "Hub 3 included",
+    "Matter and Apple Home",
+    "28 reviews"
+   ],
+   "cons": [
+    "3.3 stars",
+    "$142.49",
+    "Check compatibility first"
+   ],
+   "specs": {
+    "hub": "Hub 3",
+    "devices": "25 (10 IR + 15 Bluetooth)",
+    "screen": "No",
+    "extras": "10 scenes, IR learning"
+   },
+   "features": {
+    "matter": true,
+    "ha": true,
+    "voice": true,
+    "screen": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61gwD+eBUrL._AC_SL1402_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FT3F7ZGZ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0FT3F7ZGZ"
   }
  ],
  "avoid": [],
@@ -280,6 +280,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "New Best for Home Assistant: SofaBaton X2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [
