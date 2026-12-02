@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Sprinklers and timers",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -58,8 +58,8 @@
    "label": "Best Multi-Zone",
    "asin": "B0B1QWVQPY",
    "name": "Orbit B-hyve XD 4-port",
-   "price": 74.25,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,912 reviews, $74.25."
+   "price": 79.99,
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,912 reviews, $79.99."
   }
  ],
  "systems_note": "Smart Life / Tuya timers also have an official Home Assistant integration. Most timers here talk to a plug-in gateway over Bluetooth or their own radio; the gateway connects to Wi-Fi.",
@@ -171,7 +171,7 @@
    "name": "Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634",
    "brand": "Orbit",
    "model": "B-hyve XD 4-port",
-   "price": 74.25,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1912,
@@ -196,7 +196,7 @@
    "cons": [
     "4.0 stars",
     "Remote control needs a B-hyve Wi-Fi hub",
-    "$74.25"
+    "$79.99"
    ],
    "specs": {
     "zones": "4",
@@ -607,6 +607,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

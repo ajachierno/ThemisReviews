@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -239,7 +239,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1859,
+   "reviews_count": 1861,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -541,15 +541,15 @@
    "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
    "brand": "Google",
    "model": "Nest Hub (2nd Gen) \"global\" bundle",
-   "price": 299.99,
+   "price": 249.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1164,
    "flag": "Reseller import bundle priced above Google's list price",
-   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
+   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $249.99.",
    "reasons": [
     "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-    "$299.99 is about $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 4 left.",
+    "$249.99 is about $150 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 4 left.",
     "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
    ],
    "works_with": [
@@ -576,6 +576,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

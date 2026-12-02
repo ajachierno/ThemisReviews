@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Garage door opener units",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B07SKCGMY7",
    "name": "Genie StealthDrive Connect 7155-TKV",
-   "price": 331.39,
-   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $331.39."
+   "price": 326.47,
+   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $326.47."
   },
   {
    "label": "Best Budget",
@@ -58,8 +58,8 @@
    "label": "Best Premium",
    "asin": "B0C7K97GX2",
    "name": "Chamberlain Wall Mount myQ Opener",
-   "price": 460.95,
-   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 656 reviews, $460.95."
+   "price": 527.4,
+   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 656 reviews, $527.40."
   }
  ],
  "systems_note": "Chamberlain, LiftMaster, and Craftsman openers use the myQ app. Genie openers use Aladdin Connect, which also has an official Home Assistant integration.",
@@ -70,7 +70,7 @@
    "name": "Genie StealthDrive Connect Smart Belt Drive Garage Door Opener, 7155-TKV",
    "brand": "Genie",
    "model": "StealthDrive Connect 7155-TKV",
-   "price": 331.39,
+   "price": 326.47,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 5111,
@@ -98,7 +98,7 @@
     "Works with SmartThings"
    ],
    "cons": [
-    "$331.39",
+    "$326.47",
     "8 ft doors need an extension kit",
     "No camera"
    ],
@@ -173,7 +173,7 @@
    "name": "Chamberlain Wall Mount myQ Garage Door Opener, Battery Backup",
    "brand": "Chamberlain",
    "model": "Wall Mount myQ Opener",
-   "price": 460.95,
+   "price": 527.4,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 656,
@@ -196,7 +196,7 @@
     "4.5 stars from 656 reviews"
    ],
    "cons": [
-    "$460.95",
+    "$527.40",
     "Motor rating isn't in the bullets",
     "No camera"
    ],
@@ -544,6 +544,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

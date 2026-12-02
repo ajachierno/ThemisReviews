@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,7 +45,7 @@
    "asin": "B07JQSX11M",
    "name": "BN-LINK Outdoor Smart Plug (3 outlets)",
    "price": 21.99,
-   "why": "Highest score (81) among the cheapest third of picks (up to $21.99 each): 4.3 stars from 13,795 reviews, $21.99."
+   "why": "Highest score (81) among the cheapest third of picks (up to $22.88 each): 4.3 stars from 13,795 reviews, $21.99."
   },
   {
    "label": "Best for Apple Home",
@@ -58,8 +58,8 @@
    "label": "Best for Holiday Lights",
    "asin": "B08NXY7WWX",
    "name": "Wyze Plug Outdoor",
-   "price": 23.73,
-   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 3,699 reviews, $23.73."
+   "price": 23.67,
+   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 3,699 reviews, $23.67."
   }
  ],
  "systems_note": "Kasa plugs have an official TP-Link integration in Home Assistant; Smart Life (Tuya) plugs work with its Tuya integration.",
@@ -179,7 +179,7 @@
    "name": "Wyze Plug Outdoor, Dual Outlets Energy Monitoring, IP64, 2.4GHz WiFi Smart Plug, Works with Alexa, Google Assistant, IFTTT, No Hub Required, Black",
    "brand": "Wyze",
    "model": "Plug Outdoor",
-   "price": 23.73,
+   "price": 23.67,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3699,
@@ -205,7 +205,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "$23.73",
+    "$23.67",
     "No Apple Home",
     "Wyze app"
    ],
@@ -379,7 +379,7 @@
    "name": "Kasa KP405 Outdoor Smart Dimmer Plug, IP64, Works with Alexa, Google Assistant and SmartThings",
    "brand": "Kasa",
    "model": "Outdoor Smart Dimmer Plug",
-   "price": 16.47,
+   "price": 22.88,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 5894,
@@ -591,6 +591,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

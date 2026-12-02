@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Garage door openers",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0GV57H4YQ",
-   "name": "Genie Aladdin Connect ALKT2-R",
-   "price": 33.74,
-   "why": "Highest score (80) among the cheapest third of picks (up to $33.74 each): 4.6 stars from 201 reviews, $33.74."
+   "asin": "B07TZJYSR7",
+   "name": "eKyro Smart Garage Door Opener",
+   "price": 34.99,
+   "why": "Highest score (79) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 3,963 reviews, $34.99."
   },
   {
    "label": "Best for Apple Home",
@@ -286,7 +286,7 @@
    "name": "CHAMBERLAIN Smart Garage Control - Wireless Garage Hub and Sensor with Wifi & Bluetooth - Smartphone Controlled, myQ-G0401-ES, White",
    "brand": "Chamberlain",
    "model": "myQ Smart Garage Control",
-   "price": 62.99,
+   "price": 64.0,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 61096,
@@ -334,14 +334,12 @@
    "name": "Genie Aladdin Connect Smart Garage Door Controller, Single Door Kit ALKT2-R",
    "brand": "Genie",
    "model": "Aladdin Connect ALKT2-R",
-   "price": 33.74,
+   "price": 49.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 201,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -392,7 +390,9 @@
    "rating": 4.5,
    "reviews_count": 3963,
    "score": 79,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -608,6 +608,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "New Best Budget: eKyro Smart Garage Door Opener.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

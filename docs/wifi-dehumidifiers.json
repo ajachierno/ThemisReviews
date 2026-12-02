@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Dehumidifiers",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B0GL7R3RJV",
    "name": "Midea 50 Pint Dehumidifier with Pump",
-   "price": 294.99,
-   "why": "Highest score on the page (93): 4.2 stars from 184 reviews, $294.99."
+   "price": 250.56,
+   "why": "Highest score on the page (93): 4.2 stars from 184 reviews, $250.56."
   },
   {
    "label": "Best for Large Basements",
@@ -58,8 +58,8 @@
    "label": "Best Compact",
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
-   "price": 188.07,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $188.07."
+   "price": 189.31,
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $189.31."
   }
  ],
  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
@@ -70,7 +70,7 @@
    "name": "Midea 50 Pint Dehumidifier with Pump, 4,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "50 Pint Dehumidifier with Pump",
-   "price": 294.99,
+   "price": 250.56,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 184,
@@ -98,7 +98,7 @@
    "cons": [
     "4.2 stars",
     "Only 184 reviews",
-    "$294.99"
+    "$250.56"
    ],
    "specs": {
     "capacity": "50 pints/day",
@@ -174,7 +174,7 @@
    "name": "Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "22 Pint Dehumidifier",
-   "price": 188.07,
+   "price": 189.31,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 7256,
@@ -202,7 +202,7 @@
    "cons": [
     "22 pints",
     "No pump",
-    "$188.07"
+    "$189.31"
    ],
    "specs": {
     "capacity": "22 pints/day",
@@ -226,7 +226,7 @@
    "name": "DREO 4500 Sq Ft Smart Dehumidifier, 1.85 Gal Water Tank, Energy Star 2025",
    "brand": "Dreo",
    "model": "Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)",
-   "price": 237.58,
+   "price": 246.45,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 49,
@@ -244,7 +244,7 @@
    "pros": [
     "Energy tracking in the app",
     "Energy Star 2025 certified",
-    "$237.58, sold by Amazon"
+    "$246.45, sold by Amazon"
    ],
    "cons": [
     "Only 49 reviews on this listing",
@@ -578,6 +578,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

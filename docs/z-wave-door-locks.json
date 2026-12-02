@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
    "label": "Best Long Range",
    "asin": "B0DTBJJ8KR",
    "name": "Kwikset HomeConnect 918",
-   "price": 208.95,
-   "why": "Highest score (74) among picks marked Yes for Long Range: 4.0 stars from 88 reviews, $208.95."
+   "price": 213.0,
+   "why": "Highest score (74) among picks marked Yes for Long Range: 4.0 stars from 88 reviews, $213.00."
   },
   {
    "label": "Best Fingerprint",
@@ -123,7 +123,7 @@
    "name": "Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black",
    "brand": "Kwikset",
    "model": "HomeConnect 918",
-   "price": 208.95,
+   "price": 213.0,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 88,
@@ -151,7 +151,7 @@
     "200+ bought in the past month, sold by Amazon"
    ],
    "cons": [
-    "$208.95",
+    "$213.00",
     "Only 88 reviews",
     "Needs a Z-Wave hub"
    ],
@@ -231,7 +231,7 @@
    "name": "Yale Assure Lock Touchscreen Deadbolt with Z-Wave, Black Suede",
    "brand": "Yale",
    "model": "Assure Lock Touchscreen (Z-Wave)",
-   "price": 215.21,
+   "price": 221.63,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 225,
@@ -258,7 +258,7 @@
    ],
    "cons": [
     "No physical key",
-    "$215.21",
+    "$221.63",
     "Older Assure generation"
    ],
    "specs": {
@@ -506,6 +506,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

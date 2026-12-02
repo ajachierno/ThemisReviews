@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Security systems",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,15 @@
    "label": "Best Overall",
    "asin": "B07C38HT49",
    "name": "SimpliSafe 8-Piece System",
-   "price": 119.99,
-   "why": "Highest score on the page (90): 4.5 stars from 2,708 reviews, $119.99."
+   "price": 167.99,
+   "why": "Highest score on the page (90): 4.5 stars from 2,708 reviews, $167.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B08LKXCL65",
-   "name": "tolviviov 8-Piece Door Alarm Kit",
-   "price": 59.99,
-   "why": "Highest score (82) among the cheapest third of picks (up to $119.99 each): 4.2 stars from 4,202 reviews, $59.99."
-  },
-  {
-   "label": "Best With 4G Backup",
    "asin": "B0D3LC2HNV",
    "name": "LWOHSI PG108",
    "price": 139.99,
-   "why": "Highest score of the picks that fit this award (86): 4.1 stars from 523 reviews, $139.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $139.99 each): 4.1 stars from 523 reviews, $139.99."
   }
  ],
  "systems_note": "Ring, SimpliSafe, and Abode all have official Home Assistant integrations. Smart Life alarms work with Home Assistant's Tuya integration.",
@@ -63,7 +56,7 @@
    "name": "SimpliSafe 8-Piece Wireless Home Security System, Optional 24/7 Professional Monitoring, No Contract, Alexa and Google Assistant, White",
    "brand": "SimpliSafe",
    "model": "8-Piece System",
-   "price": 119.99,
+   "price": 167.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2708,
@@ -85,7 +78,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A cheaper whole-home kit that works with Alexa and Google, with no contract.",
    "pros": [
-    "$119.99 for 8 pieces",
+    "$167.99 for 8 pieces",
     "Alexa and Google",
     "No contract",
     "Secret Alerts on entry sensors"
@@ -221,7 +214,7 @@
    "reviews_count": 523,
    "score": 86,
    "awards": [
-    "Best With 4G Backup"
+    "Best Budget"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -320,9 +313,7 @@
    "rating": 4.2,
    "reviews_count": 4202,
    "score": 82,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -510,7 +501,7 @@
    "name": "ADT Blu Home Security System Starter Kit, DIY Wireless Alarm, Plan Required",
    "brand": "ADT",
    "model": "Blu Starter Kit",
-   "price": 249.0,
+   "price": 161.85,
    "currency": "USD",
    "rating": 3.3,
    "reviews_count": 47,
@@ -543,6 +534,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "New Best Budget: LWOHSI PG108.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

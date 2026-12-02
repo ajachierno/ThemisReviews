@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Baby monitors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
    "label": "Best Budget (App Only)",
    "asin": "B09Y8TLP25",
    "name": "Tapo C210",
-   "price": 23.83,
-   "why": "Highest score (88) among the cheapest third of picks (up to $61.99 each): 4.5 stars from 23,781 reviews, $23.83."
+   "price": 30.65,
+   "why": "Highest score (88) among the cheapest third of picks (up to $62.99 each): 4.5 stars from 23,851 reviews, $30.65."
   }
  ],
  "systems_note": "Baby monitors mostly live in their own apps. Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -162,10 +162,10 @@
    "name": "Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210",
    "brand": "Tapo",
    "model": "C210",
-   "price": 23.83,
+   "price": 30.65,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 23781,
+   "reviews_count": 23851,
    "score": 88,
    "awards": [
     "Best Budget (App Only)"
@@ -181,10 +181,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "7K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "A $30 security camera that works fine as an app-only baby monitor.",
    "pros": [
-    "$23.83",
+    "$30.65",
     "Free crying alerts",
     "23,444 reviews"
    ],
@@ -260,7 +260,7 @@
    "name": "1080P WiFi Baby Monitor With Camera And Audio,4\" Screen,PTZ 360°,2.4GHz",
    "brand": "Jeeber",
    "model": "1080p PTZ monitor",
-   "price": 61.99,
+   "price": 62.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1110,
@@ -276,7 +276,7 @@
    "bought_last_month": "700+ bought in past month",
    "verdict": "A cheap screen-and-app monitor with cry alerts.",
    "pros": [
-    "$61.99",
+    "$62.99",
     "4.3 stars",
     "700+ bought in the past month"
    ],
@@ -501,6 +501,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

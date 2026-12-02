@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Video doorbells",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,8 +43,8 @@
    "label": "Best Budget",
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Wireless video doorbell",
-   "price": 52.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $52.99 each): 4.3 stars from 3,949 reviews, $52.99."
+   "price": 49.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $49.99 each): 4.3 stars from 3,949 reviews, $49.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -207,7 +207,7 @@
    "name": "BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD",
    "brand": "BOIFUN",
    "model": "Wireless video doorbell",
-   "price": 52.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3949,
@@ -534,6 +534,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

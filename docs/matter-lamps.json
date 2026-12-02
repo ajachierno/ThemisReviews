@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Lamps",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-02",
+ "updated": "2026-12-02",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0GQTF4X6H",
    "name": "Govee Lantern Floor Lamp",
    "price": 99.99,
-   "why": "Highest score on the page (94): 4.8 stars from 445 reviews, $99.99."
+   "why": "Highest score on the page (94): 4.7 stars from 460 reviews, $99.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0D41XL87F",
    "name": "Govee RGBIC Smart Table Lamp 2",
    "price": 53.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $63.99 each): 4.7 stars from 2,706 reviews, $53.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $63.98 each): 4.7 stars from 2,706 reviews, $53.99."
   },
   {
    "label": "Best Bright Lamp",
@@ -65,8 +65,8 @@
    "model": "Lantern Floor Lamp",
    "price": 99.99,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 445,
+   "rating": 4.7,
+   "reviews_count": 460,
    "score": 94,
    "awards": [
     "Best Overall"
@@ -86,7 +86,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A soft lantern that looks good switched off.",
    "pros": [
     "4.7 stars",
@@ -293,7 +293,7 @@
    "price": 118.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 766,
+   "reviews_count": 776,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -311,7 +311,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "Three aimable heads for reading and accent light at once.",
    "pros": [
     "1,500 lm",
@@ -348,7 +348,7 @@
    "price": 125.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1545,
+   "reviews_count": 1566,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -366,7 +366,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "A ripple projector, color column, and reading light in one Matter lamp.",
    "pros": [
     "4.6 stars from 1,547 reviews",
@@ -400,7 +400,7 @@
    "name": "Govee Smart Cordless Table Lamp Classic (No Adapter) , RGBIC Desk Lamp",
    "brand": "Govee",
    "model": "Cordless Table Lamp Classic",
-   "price": 63.99,
+   "price": 63.98,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 217,
@@ -635,6 +635,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-02",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [
