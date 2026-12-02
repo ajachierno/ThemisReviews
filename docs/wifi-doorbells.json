@@ -34,75 +34,23 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0D8MKQ5RC",
-   "name": "Tapo D225",
-   "price": 84.99,
-   "why": "Highest score on the page (95): 4.4 stars from 2,386 reviews, $84.99."
+   "asin": "B0B7S1HMPC",
+   "name": "Reolink Video Doorbell PoE V2",
+   "price": 119.99,
+   "why": "Highest score on the page (95): 4.4 stars from 1,597 reviews, $119.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Wireless video doorbell",
    "price": 49.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $49.99 each): 4.3 stars from 3,949 reviews, $49.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,979 reviews, $49.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
  "products": [
   {
    "rank": 1,
-   "asin": "B0D8MKQ5RC",
-   "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
-   "brand": "Tapo",
-   "model": "D225",
-   "price": 84.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 2386,
-   "score": 95,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "3K+ bought in past month",
-   "verdict": "The most complete doorbell for the money: wired or battery, local storage, and a chime included.",
-   "pros": [
-    "Wired or battery",
-    "Chime included",
-    "microSD storage, no subscription required",
-    "4.4 stars, sold by Amazon"
-   ],
-   "cons": [
-    "$84.99",
-    "Some smart detection needs Tapo Care",
-    "2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "resolution": "2K+",
-    "power": "Wired or battery",
-    "storage": "microSD or cloud",
-    "extras": "No subscription required"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "chime": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61xWooax3rL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC"
-  },
-  {
-   "rank": 2,
    "asin": "B0B7S1HMPC",
    "name": "REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2",
    "brand": "Reolink",
@@ -110,9 +58,11 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1591,
+   "reviews_count": 1597,
    "score": 95,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -151,7 +101,106 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0B7S1HMPC"
   },
   {
+   "rank": 2,
+   "asin": "B0D8MKQ5RC",
+   "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
+   "brand": "Tapo",
+   "model": "D225",
+   "price": 84.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 2392,
+   "score": 94,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "4K+ bought in past month",
+   "verdict": "The most complete doorbell for the money: wired or battery, local storage, and a chime included.",
+   "pros": [
+    "Wired or battery",
+    "Chime included",
+    "microSD storage, no subscription required",
+    "4.3 stars, sold by Amazon"
+   ],
+   "cons": [
+    "$84.99",
+    "Some smart detection needs Tapo Care",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "resolution": "2K+",
+    "power": "Wired or battery",
+    "storage": "microSD or cloud",
+    "extras": "No subscription required"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "chime": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61xWooax3rL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC"
+  },
+  {
    "rank": 3,
+   "asin": "B0DCJB43TH",
+   "name": "WYZE Wireless Duo Cam Doorbell Camera Video Doorbell w Wi-Fi Chime, 2K HD",
+   "brand": "Wyze",
+   "model": "Duo Cam Doorbell",
+   "price": 89.98,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 2067,
+   "score": 93,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "A two-camera doorbell: one lens watches visitors and a second looks down at packages on the step.",
+   "pros": [
+    "Wi-Fi chime included",
+    "Free local recording to a microSD card",
+    "Runs on its removable battery or on doorbell wiring"
+   ],
+   "cons": [
+    "microSD card sold separately",
+    "Cloud history needs a Cam Plus subscription",
+    "$89.98"
+   ],
+   "specs": {
+    "resolution": "2K, two cameras",
+    "power": "Removable battery or wired",
+    "storage": "microSD (not included), optional Cam Plus cloud",
+    "extras": "Wi-Fi chime included; second camera aimed at the doorstep"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "chime": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71gUueCJHzL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DCJB43TH?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0DCJB43TH"
+  },
+  {
+   "rank": 4,
    "asin": "B0F6CJ93GS",
    "name": "Aqara Smart Doorbell Camera G410 with Chime, HomeKit Secure Video, Black",
    "brand": "Aqara",
@@ -159,7 +208,7 @@
    "price": 124.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1619,
+   "reviews_count": 1629,
    "score": 90,
    "awards": [],
    "works_with": [
@@ -202,7 +251,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F6CJ93GS"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD",
    "brand": "BOIFUN",
@@ -210,7 +259,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3949,
+   "reviews_count": 3979,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -222,12 +271,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A no-subscription battery doorbell with 8 GB of local storage.",
    "pros": [
     "No subscription required",
     "8 GB local storage",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "Voice assistants aren't named",
@@ -250,7 +299,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0CZLFJKYB"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0G62LKVGT",
    "name": "Blink Wired Doorbell 2K+ (newest model), Head-to-Toe 2K Video Doorbell, Hardwired Power",
    "brand": "Blink",
@@ -258,7 +307,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1993,
+   "reviews_count": 2025,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -300,7 +349,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0G62LKVGT"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0G2D1R15Q",
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
@@ -308,7 +357,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 9860,
+   "reviews_count": 10029,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -350,7 +399,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0G2D1R15Q"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0FJJ66YZ1",
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
@@ -358,7 +407,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3658,
+   "reviews_count": 3699,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -399,7 +448,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0FJJ66YZ1"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B0F151GFYR",
    "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
    "brand": "Ring",
@@ -407,7 +456,7 @@
    "price": 249.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2108,
+   "reviews_count": 2119,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -448,7 +497,7 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F151GFYR"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B0C683F516",
    "name": "Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam",
    "brand": "Arlo",
@@ -456,7 +505,7 @@
    "price": 27.07,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2069,
+   "reviews_count": 2077,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -470,12 +519,12 @@
     "hub": true,
     "subscription": false
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.",
    "pros": [
     "Wired or battery",
     "Apple Home, Alexa, and Google",
-    "$27.07, 5K+ bought last month"
+    "$27.07, 6K+ bought last month"
    ],
    "cons": [
     "4.1 stars",
@@ -507,7 +556,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 4102,
+   "reviews_count": 4139,
    "flag": "Cloud-only storage, power source never stated",
    "verdict": "It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.",
    "reasons": [
@@ -537,7 +586,10 @@
   {
    "date": "2026-12-02",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Wyze Duo Cam Doorbell.",
+    "New Best Overall: Reolink Video Doorbell PoE V2.",
+    "Added the Wyze Duo Cam Doorbell ($89.98, 4.2 stars from 2,067 reviews), a two-camera doorbell with a Wi-Fi chime and microSD recording, to fill the spot left by the eufy E340. All other picks kept; prices and ratings re-checked."
    ]
   },
   {

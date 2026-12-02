@@ -68,8 +68,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0D8MKQ5RC",
-      "why": "Highest score on the page (95): 4.4 stars from 2,386 reviews, $84.99."
+      "asin": "B0B7S1HMPC",
+      "why": "Highest score on the page (95): 4.4 stars from 1,597 reviews, $119.99."
     },
     {
       "label": "Best Budget",
@@ -78,7 +78,7 @@
         "type": "budget"
       },
       "asin": "B0CZLFJKYB",
-      "why": "Highest score (86) among the cheapest third of picks (up to $49.99 each): 4.3 stars from 3,949 reviews, $49.99."
+      "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,979 reviews, $49.99."
     }
   ],
   "products": [
@@ -106,7 +106,7 @@
         "Wired or battery",
         "Chime included",
         "microSD storage, no subscription required",
-        "4.4 stars, sold by Amazon"
+        "4.3 stars, sold by Amazon"
       ],
       "cons": [
         "$84.99",
@@ -116,9 +116,9 @@
       "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
       "image": "https://m.media-amazon.com/images/I/61xWooax3rL._AC_SL1500_.jpg",
       "price": 84.99,
-      "rating": 4.4,
-      "reviews_count": 2386,
-      "bought": "3K+ bought in past month"
+      "rating": 4.3,
+      "reviews_count": 2392,
+      "bought": "4K+ bought in past month"
     },
     {
       "asin": "B0G2D1R15Q",
@@ -155,7 +155,7 @@
       "image": "https://m.media-amazon.com/images/I/71RqdVcRgDL._SL1500_.jpg",
       "price": 99.99,
       "rating": 4.3,
-      "reviews_count": 9860,
+      "reviews_count": 10029,
       "bought": "10K+ bought in past month"
     },
     {
@@ -192,7 +192,7 @@
       "image": "https://m.media-amazon.com/images/I/71Q-hpEwnfL._SL1500_.jpg",
       "price": 79.99,
       "rating": 4.2,
-      "reviews_count": 3658,
+      "reviews_count": 3699,
       "bought": "10K+ bought in past month"
     },
     {
@@ -229,7 +229,7 @@
       "image": "https://m.media-amazon.com/images/I/819MRg02R2L._SL1500_.jpg",
       "price": 249.99,
       "rating": 4.3,
-      "reviews_count": 2108,
+      "reviews_count": 2119,
       "bought": "10K+ bought in past month"
     },
     {
@@ -267,7 +267,7 @@
       "image": "https://m.media-amazon.com/images/I/616J8F-xXEL._SL1500_.jpg",
       "price": 21.99,
       "rating": 4.2,
-      "reviews_count": 1993,
+      "reviews_count": 2025,
       "bought": "10K+ bought in past month"
     },
     {
@@ -294,7 +294,7 @@
       "pros": [
         "Wired or battery",
         "Apple Home, Alexa, and Google",
-        "$27.07, 5K+ bought last month"
+        "$27.07, 6K+ bought last month"
       ],
       "cons": [
         "4.1 stars",
@@ -305,8 +305,8 @@
       "image": "https://m.media-amazon.com/images/I/61vfnn5IHkL._AC_SL1500_.jpg",
       "price": 27.07,
       "rating": 4.1,
-      "reviews_count": 2069,
-      "bought": "5K+ bought in past month"
+      "reviews_count": 2077,
+      "bought": "6K+ bought in past month"
     },
     {
       "asin": "B0B7S1HMPC",
@@ -342,7 +342,7 @@
       "image": "https://m.media-amazon.com/images/I/51fCOMfOt4L._AC_SL1500_.jpg",
       "price": 119.99,
       "rating": 4.4,
-      "reviews_count": 1591,
+      "reviews_count": 1597,
       "bought": "2K+ bought in past month"
     },
     {
@@ -381,7 +381,7 @@
       "image": "https://m.media-amazon.com/images/I/61cioHPOb6L._AC_SL1500_.jpg",
       "price": 124.99,
       "rating": 3.9,
-      "reviews_count": 1619,
+      "reviews_count": 1629,
       "bought": "2K+ bought in past month"
     },
     {
@@ -405,7 +405,7 @@
       "pros": [
         "No subscription required",
         "8 GB local storage",
-        "2K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "Voice assistants aren't named",
@@ -416,7 +416,44 @@
       "image": "https://m.media-amazon.com/images/I/71lqF4S+o7L._AC_SL1500_.jpg",
       "price": 49.99,
       "rating": 4.3,
-      "reviews_count": 3949,
+      "reviews_count": 3979,
+      "bought": "3K+ bought in past month"
+    },
+    {
+      "asin": "B0DCJB43TH",
+      "brand": "Wyze",
+      "model": "Duo Cam Doorbell",
+      "systems": [
+        "alexa",
+        "google-home"
+      ],
+      "specs": {
+        "resolution": "2K, two cameras",
+        "power": "Removable battery or wired",
+        "storage": "microSD (not included), optional Cam Plus cloud",
+        "extras": "Wi-Fi chime included; second camera aimed at the doorstep"
+      },
+      "features": {
+        "local_storage": true,
+        "high_res": true,
+        "chime": true
+      },
+      "verdict": "A two-camera doorbell: one lens watches visitors and a second looks down at packages on the step.",
+      "pros": [
+        "Wi-Fi chime included",
+        "Free local recording to a microSD card",
+        "Runs on its removable battery or on doorbell wiring"
+      ],
+      "cons": [
+        "microSD card sold separately",
+        "Cloud history needs a Cam Plus subscription",
+        "$89.98"
+      ],
+      "name": "WYZE Wireless Duo Cam Doorbell Camera Video Doorbell w Wi-Fi Chime, 2K HD",
+      "image": "https://m.media-amazon.com/images/I/71gUueCJHzL._AC_SL1500_.jpg",
+      "price": 89.98,
+      "rating": 4.2,
+      "reviews_count": 2067,
       "bought": "2K+ bought in past month"
     }
   ],
@@ -439,7 +476,7 @@
       "image": "https://m.media-amazon.com/images/I/71R2w3k1c8L._AC_SL1500_.jpg",
       "price": 9.99,
       "rating": 3.9,
-      "reviews_count": 4102,
+      "reviews_count": 4139,
       "bought": "10K+ bought in past month"
     }
   ],

@@ -88,7 +88,7 @@
         "Wired or battery",
         "Chime included",
         "microSD storage, no subscription required",
-        "4.4 stars, sold by Amazon"
+        "4.3 stars, sold by Amazon"
       ],
       "cons": [
         "$84.99",
@@ -247,7 +247,7 @@
       "pros": [
         "Wired or battery",
         "Apple Home, Alexa, and Google",
-        "$27.07, 5K+ bought last month"
+        "$27.07, 6K+ bought last month"
       ],
       "cons": [
         "4.1 stars",
@@ -340,12 +340,43 @@
       "pros": [
         "No subscription required",
         "8 GB local storage",
-        "2K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "Voice assistants aren't named",
         "Sold by the brand",
         "4.3 stars"
+      ]
+    },
+    {
+      "asin": "B0DCJB43TH",
+      "brand": "Wyze",
+      "model": "Duo Cam Doorbell",
+      "systems": [
+        "alexa",
+        "google-home"
+      ],
+      "specs": {
+        "resolution": "2K, two cameras",
+        "power": "Removable battery or wired",
+        "storage": "microSD (not included), optional Cam Plus cloud",
+        "extras": "Wi-Fi chime included; second camera aimed at the doorstep"
+      },
+      "features": {
+        "local_storage": true,
+        "high_res": true,
+        "chime": true
+      },
+      "verdict": "A two-camera doorbell: one lens watches visitors and a second looks down at packages on the step.",
+      "pros": [
+        "Wi-Fi chime included",
+        "Free local recording to a microSD card",
+        "Runs on its removable battery or on doorbell wiring"
+      ],
+      "cons": [
+        "microSD card sold separately",
+        "Cloud history needs a Cam Plus subscription",
+        "$89.98"
       ]
     }
   ],
