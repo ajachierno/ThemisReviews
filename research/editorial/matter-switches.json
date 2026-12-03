@@ -97,7 +97,7 @@
         "Works single-pole, 3-way, or 4-way",
         "Tracks energy use of the connected lights",
         "Matter certified, plus Alexa, Siri, Google, and Bixby",
-        "3K+ bought in the past month, sold by Amazon"
+        "4K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "Needs a neutral wire",
@@ -132,7 +132,7 @@
       },
       "verdict": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
       "pros": [
-        "$16.88 with 4.6 stars from 593 reviews",
+        "$16.88 with 4.6 stars from 594 reviews",
         "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
         "Local control when the internet is down",
         "Sold by Amazon"
@@ -170,7 +170,7 @@
       },
       "verdict": "Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.",
       "pros": [
-        "4.6 stars from 1,200 reviews",
+        "4.6 stars from 1,203 reviews",
         "Matter multi-admin plus Siri, Alexa, and Google",
         "Away mode and countdown timers",
         "Sold by Amazon"
@@ -208,7 +208,7 @@
       },
       "verdict": "Leviton's Decora smart switch with Matter ready out of the box. It's selling faster than anything else in this category.",
       "pros": [
-        "5K+ bought in the past month",
+        "6K+ bought in the past month",
         "Works with Alexa, Google, Apple Home, SmartThings, and Home Assistant",
         "Decora styling from a major electrical brand",
         "Sold by Amazon"
@@ -411,10 +411,9 @@
       ]
     },
     {
-      "asin": "B0GLN62QJ7",
-      "name": "LYSOME Matter Smart Light Switch, 3 Way, 2.4 GHz Wi-Fi, Neutral Wire Required",
-      "brand": "LYSOME",
-      "model": "Matter smart switch",
+      "asin": "B0CBNX6Q51",
+      "brand": "Tapo",
+      "model": "S505 (2-pack)",
       "systems": [
         "home-assistant",
         "apple-home",
@@ -427,26 +426,26 @@
       "specs": {
         "radio": "Wi-Fi",
         "neutral": "Required",
-        "three_way_text": "Yes, with mechanical switches",
-        "style": "Push button",
-        "extras": "UL, cUL, FCC"
+        "three_way_text": "No (single pole)",
+        "style": "Paddle",
+        "extras": "Local LAN control, UL certified"
       },
       "features": {
-        "three_way": true,
+        "three_way": false,
         "no_neutral": false,
         "energy_monitoring": false
       },
-      "verdict": "A budget Matter switch that handles 3-way with an ordinary switch at the other end and lists UL certification.",
+      "verdict": "Two Tapo S505 Matter switches for about $11.50 each, for doing a couple of rooms at once.",
       "pros": [
-        "3-way with standard mechanical switches",
-        "UL, cUL, and FCC certified",
-        "Overload and overheat protection",
-        "Under 0.5 W standby power"
+        "About $11.50 per switch",
+        "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
+        "Local control when the internet is down",
+        "Sold by Amazon"
       ],
       "cons": [
-        "Only 27 reviews",
-        "Sold by a third-party seller",
-        "Spec table lists a 5 A rating"
+        "Single-pole only",
+        "Needs a neutral wire",
+        "Needs 2.4 GHz Wi-Fi"
       ]
     }
   ],
