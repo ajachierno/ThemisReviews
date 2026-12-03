@@ -38,10 +38,35 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Home Assistant", "kind": "special", "rule": {"type": "system", "key": "home-assistant"}},
-    {"label": "Best Premium", "kind": "premium", "rule": {"type": "premium"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "special",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    },
+    {
+      "label": "Best Premium",
+      "kind": "premium",
+      "rule": {
+        "type": "premium"
+      }
+    }
   ],
   "products": [
     {
@@ -69,7 +94,7 @@
       },
       "verdict": "The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.",
       "pros": [
-        "4.7 stars from 4,053 reviews",
+        "4.7 stars from 4,260 reviews",
         "Magnetic remote doubles as a wall switch",
         "Cycles through four scenes",
         "Sold by Amazon"
@@ -105,7 +130,7 @@
       "pros": [
         "$17.99",
         "Single, double, and long press",
-        "3,123 reviews, 500+ bought in the past month"
+        "3,130 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "Aqara hubs only, per the listing",
@@ -141,11 +166,11 @@
         "16 scene triggers",
         "Zigbee binding works without the hub",
         "Names SmartThings and Home Assistant",
-        "400+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "4.2 stars",
-        "Only 434 reviews",
+        "4.1 stars",
+        "Only 449 reviews",
         "$19.90"
       ]
     },
@@ -177,12 +202,12 @@
       "pros": [
         "$16.90",
         "Open Zigbee 3.0",
-        "400+ bought in the past month"
+        "600+ bought in the past month"
       ],
       "cons": [
         "One button",
         "Alexa routines need a SONOFF hub",
-        "4.3 stars"
+        "4.2 stars"
       ]
     },
     {
@@ -213,7 +238,7 @@
       "pros": [
         "Names SmartThings, Hubitat, and Home Assistant",
         "Magnet or tape mount",
-        "4.3 stars from 757 reviews"
+        "4.3 stars from 765 reviews"
       ],
       "cons": [
         "One button",
@@ -247,13 +272,13 @@
       },
       "verdict": "A one-button Hue remote that sets the right light for the time of day.",
       "pros": [
-        "4.6 stars",
+        "4.7 stars",
         "Hold to dim",
-        "500+ bought in the past month, sold by Amazon"
+        "1K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "Requires a Hue Bridge",
-        "Only 194 reviews",
+        "Only 4,260 reviews",
         "$32.99"
       ]
     },
@@ -284,7 +309,7 @@
       "pros": [
         "Rotary dial for dimming",
         "Four scene buttons",
-        "4.7 stars from 973 reviews"
+        "4.7 stars from 981 reviews"
       ],
       "cons": [
         "$54.99",
@@ -388,8 +413,8 @@
         "Encrypted, suits garage door control"
       ],
       "cons": [
-        "Only 29 reviews",
-        "4.1 stars",
+        "Only 32 reviews",
+        "4.0 stars",
         "$23.99"
       ]
     }

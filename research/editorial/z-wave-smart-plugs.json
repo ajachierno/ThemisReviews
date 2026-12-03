@@ -1,86 +1,437 @@
 {
-  "feature_weights": {"long_range": 0.35, "energy": 0.35, "outdoor": 0.15, "dual": 0.15},
+  "feature_weights": {
+    "long_range": 0.35,
+    "energy": 0.35,
+    "outdoor": 0.15,
+    "dual": 0.15
+  },
   "spec_fields": [
-    {"key": "series", "label": "Z-Wave chip"},
-    {"key": "long_range", "label": "Long Range", "type": "bool"},
-    {"key": "energy", "label": "Energy monitoring", "type": "bool"},
-    {"key": "location", "label": "Use"},
-    {"key": "outlets", "label": "Outlets"},
-    {"key": "load", "label": "Max load"}
+    {
+      "key": "series",
+      "label": "Z-Wave chip"
+    },
+    {
+      "key": "long_range",
+      "label": "Long Range",
+      "type": "bool"
+    },
+    {
+      "key": "energy",
+      "label": "Energy monitoring",
+      "type": "bool"
+    },
+    {
+      "key": "location",
+      "label": "Use"
+    },
+    {
+      "key": "outlets",
+      "label": "Outlets"
+    },
+    {
+      "key": "load",
+      "label": "Max load"
+    }
   ],
   "table_columns": [
-    {"key": "series", "label": "Chip"},
-    {"key": "long_range", "label": "Long Range", "type": "bool"},
-    {"key": "energy", "label": "Energy", "type": "bool"},
-    {"key": "location", "label": "Use"}
+    {
+      "key": "series",
+      "label": "Chip"
+    },
+    {
+      "key": "long_range",
+      "label": "Long Range",
+      "type": "bool"
+    },
+    {
+      "key": "energy",
+      "label": "Energy",
+      "type": "bool"
+    },
+    {
+      "key": "location",
+      "label": "Use"
+    }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Outdoor", "kind": "special", "rule": {"type": "feature", "key": "outdoor"}},
-    {"label": "Best Dual Outlet", "kind": "premium", "rule": {"type": "feature", "key": "dual"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Outdoor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "outdoor"
+      }
+    },
+    {
+      "label": "Best Dual Outlet",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "dual"
+      }
+    }
   ],
   "products": [
-    {"asin": "B0BHL9MBRZ", "brand": "Zooz", "model": "ZEN04 800LR", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Indoor", "outlets": "1", "load": "15 A resistive"},
-     "features": {"long_range": true, "energy": true, "outdoor": false, "dual": false},
-     "verdict": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
-     "pros": ["4.8 stars, 300+ bought in the past month", "800 Series Long Range with S2 and SmartStart", "Real-time energy monitoring"],
-     "cons": ["No dimming", "Sold by a third-party seller", "Long Range needs a hub that supports it"]},
-    {"asin": "B01NAO4B9Z", "brand": "Leviton", "model": "DZPA1-2BW", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave Plus", "location": "Indoor", "outlets": "1", "load": "15 A"},
-     "features": {"long_range": false, "energy": false, "outdoor": false, "dual": false},
-     "verdict": "A long-running name-brand Z-Wave plug with the second-most reviews here.",
-     "pros": ["733 reviews at 4.5 stars", "15 A grounded receptacle", "Repeats Z-Wave signal"],
-     "cons": ["Older Z-Wave Plus chip", "No energy monitoring", "Sold by a third-party seller"]},
-    {"asin": "B0CQX4JFV2", "name": "Minoston Z-Wave 800 Series Mini Smart Plug, 15A, Built-in Repeater (MP21Z)", "brand": "Minoston", "model": "Mini plug (800 Series)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Indoor", "outlets": "1", "load": "15 A"},
-     "features": {"long_range": false, "energy": false, "outdoor": false, "dual": false},
-     "verdict": "A compact 800 Series plug that leaves the second outlet free, with 513 reviews.",
-     "pros": ["Mini size leaves the other outlet usable", "800 Series with S2 and SmartStart", "513 reviews at 4.5 stars"],
-     "cons": ["Long Range isn't mentioned in the listing", "No energy monitoring", "Sold by a third-party seller"]},
-    {"asin": "B0CGHR5NV1", "brand": "Minoston", "model": "Mini plug (800 Series LR)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Indoor", "outlets": "1", "load": "Not listed"},
-     "features": {"long_range": true, "energy": false, "outdoor": false, "dual": false},
-     "verdict": "Minoston's mini plug with Z-Wave Long Range.",
-     "pros": ["Z-Wave Long Range", "Compact size", "ETL listed"],
-     "cons": ["No energy monitoring", "118 reviews", "Load rating isn't in the listing"]},
-    {"asin": "B0CRL5F1QY", "name": "Minoston 800 Series Z-Wave LR Dual Outlet Plug, 2 Independent Sockets, Repeater", "brand": "Minoston", "model": "Dual outlet plug (800 Series LR)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Indoor", "outlets": "2, independent", "load": "Not listed"},
-     "features": {"long_range": true, "energy": false, "outdoor": false, "dual": true},
-     "verdict": "Two independently controlled outlets in one plug, with Long Range.",
-     "pros": ["Each outlet controlled separately", "Z-Wave Long Range", "Repeats signal"],
-     "cons": ["No energy monitoring", "59 reviews", "Covers both sockets of a duplex outlet"]},
-    {"asin": "B0BWY63YVX", "name": "NEO Z-Wave Plus Smart Mini Plug 3-Pack, 500 Series S2", "brand": "NEO", "model": "Smart mini plug (3-pack)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "Z-Wave Plus (500, S2)", "location": "Indoor", "outlets": "1", "load": "Not listed"},
-     "features": {"long_range": false, "energy": true, "outdoor": false, "dual": false},
-     "verdict": "The lowest price per plug here, sold as a 3-pack, and it still meters energy.",
-     "pros": ["$19.99 for three, about $19 each", "Energy monitoring", "Compact, repeats signal"],
-     "cons": ["Sold only as a 3-pack", "Older 500 Series chip", "Load rating isn't listed", "Sold by a third-party seller"]},
-    {"asin": "B081DWCYP3", "name": "Minoston Outdoor Z-Wave 800 Series LR Smart Plug, IP65 Weather-Resistant, Built-in Repeater, Black (MP22Z)", "brand": "Minoston", "model": "MP22Z outdoor plug (800 Series LR)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Outdoor (IP65)", "outlets": "1", "load": "15 A, 1,875 W"},
-     "features": {"long_range": true, "energy": false, "outdoor": true, "dual": false},
-     "verdict": "A weather-resistant Long Range plug for outdoor lights, pumps, and fountains, with the most reviews of any outdoor plug here.",
-     "pros": ["IP65 weather-resistant housing", "800 Series chip with Long Range, per the listing", "15 A, 1,875 W load rating", "4.3 stars from 884 reviews"],
-     "cons": ["No energy monitoring", "Sold by a third-party seller", "Alexa and Google only through a Z-Wave hub"]},
-    {"asin": "B0BHC73DLB", "brand": "Zooz", "model": "ZEN14 outdoor double", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Outdoor (IP65)", "outlets": "2, independent", "load": "15 A total"},
-     "features": {"long_range": true, "energy": false, "outdoor": true, "dual": true},
-     "verdict": "Two outdoor outlets controlled separately, in an IP65 housing.",
-     "pros": ["Two independently controlled outdoor outlets", "IP65 weatherproof", "Long Range"],
-     "cons": ["15 A total shared between both outlets", "4.2 stars", "No energy monitoring"]},
-    {"asin": "B0GXW9HZRK", "brand": "Ezlo", "model": "Energy monitoring plug (LR)", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Indoor", "outlets": "1", "load": "Not listed"},
-     "features": {"long_range": true, "energy": true, "outdoor": false, "dual": false},
-     "verdict": "A Long Range plug that tracks watts and kWh, with over-current protection.",
-     "pros": ["Energy monitoring in watts and kWh", "Z-Wave Long Range", "Over-current protection"],
-     "cons": ["Only 23 reviews", "Load rating isn't listed", "Newer brand on Amazon"]},
-    {"asin": "B0BHF6MPNK", "brand": "Zooz", "model": "ZEN05 outdoor", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
-     "specs": {"series": "800 Series", "location": "Outdoor (IP65)", "outlets": "1", "load": "15 A resistive"},
-     "features": {"long_range": true, "energy": false, "outdoor": true, "dual": false},
-     "verdict": "A weatherproof Long Range plug for outdoor lights and pumps.",
-     "pros": ["IP65 weatherproof", "Long Range up to 1,300 ft", "S2 and SmartStart"],
-     "cons": ["No energy monitoring", "No dimming", "Sold by a third-party seller"]}
+    {
+      "asin": "B0BHL9MBRZ",
+      "brand": "Zooz",
+      "model": "ZEN04 800LR",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "15 A resistive"
+      },
+      "features": {
+        "long_range": true,
+        "energy": true,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
+      "pros": [
+        "4.8 stars, 400+ bought in the past month",
+        "800 Series Long Range with S2 and SmartStart",
+        "Real-time energy monitoring"
+      ],
+      "cons": [
+        "No dimming",
+        "Sold by a third-party seller",
+        "Long Range needs a hub that supports it"
+      ]
+    },
+    {
+      "asin": "B01NAO4B9Z",
+      "brand": "Leviton",
+      "model": "DZPA1-2BW",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave Plus",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "15 A"
+      },
+      "features": {
+        "long_range": false,
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "A long-running name-brand Z-Wave plug with the second-most reviews here.",
+      "pros": [
+        "734 reviews at 4.5 stars",
+        "15 A grounded receptacle",
+        "Repeats Z-Wave signal"
+      ],
+      "cons": [
+        "Older Z-Wave Plus chip",
+        "No energy monitoring",
+        "Sold by a third-party seller"
+      ]
+    },
+    {
+      "asin": "B0CQX4JFV2",
+      "name": "Minoston Z-Wave 800 Series Mini Smart Plug, 15A, Built-in Repeater (MP21Z)",
+      "brand": "Minoston",
+      "model": "Mini plug (800 Series)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "15 A"
+      },
+      "features": {
+        "long_range": false,
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "A compact 800 Series plug that leaves the second outlet free, with 513 reviews.",
+      "pros": [
+        "Mini size leaves the other outlet usable",
+        "800 Series with S2 and SmartStart",
+        "513 reviews at 4.5 stars"
+      ],
+      "cons": [
+        "Long Range isn't mentioned in the listing",
+        "No energy monitoring",
+        "Sold by a third-party seller"
+      ]
+    },
+    {
+      "asin": "B0CGHR5NV1",
+      "brand": "Minoston",
+      "model": "Mini plug (800 Series LR)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "Not listed"
+      },
+      "features": {
+        "long_range": true,
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "Minoston's mini plug with Z-Wave Long Range.",
+      "pros": [
+        "Z-Wave Long Range",
+        "Compact size",
+        "ETL listed"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "119 reviews",
+        "Load rating isn't in the listing"
+      ]
+    },
+    {
+      "asin": "B0CRL5F1QY",
+      "name": "Minoston 800 Series Z-Wave LR Dual Outlet Plug, 2 Independent Sockets, Repeater",
+      "brand": "Minoston",
+      "model": "Dual outlet plug (800 Series LR)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Indoor",
+        "outlets": "2, independent",
+        "load": "Not listed"
+      },
+      "features": {
+        "long_range": true,
+        "energy": false,
+        "outdoor": false,
+        "dual": true
+      },
+      "verdict": "Two independently controlled outlets in one plug, with Long Range.",
+      "pros": [
+        "Each outlet controlled separately",
+        "Z-Wave Long Range",
+        "Repeats signal"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "59 reviews",
+        "Covers both sockets of a duplex outlet"
+      ]
+    },
+    {
+      "asin": "B0BWY63YVX",
+      "name": "NEO Z-Wave Plus Smart Mini Plug 3-Pack, 500 Series S2",
+      "brand": "NEO",
+      "model": "Smart mini plug (3-pack)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "Z-Wave Plus (500, S2)",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "Not listed"
+      },
+      "features": {
+        "long_range": false,
+        "energy": true,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "The lowest price per plug here, sold as a 3-pack, and it still meters energy.",
+      "pros": [
+        "$56.99 for three, about $19 each",
+        "Energy monitoring",
+        "Compact, repeats signal"
+      ],
+      "cons": [
+        "Sold only as a 3-pack",
+        "Older 500 Series chip",
+        "Load rating isn't listed",
+        "Sold by a third-party seller"
+      ]
+    },
+    {
+      "asin": "B081DWCYP3",
+      "name": "Minoston Outdoor Z-Wave 800 Series LR Smart Plug, IP65 Weather-Resistant, Built-in Repeater, Black (MP22Z)",
+      "brand": "Minoston",
+      "model": "MP22Z outdoor plug (800 Series LR)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Outdoor (IP65)",
+        "outlets": "1",
+        "load": "15 A, 1,875 W"
+      },
+      "features": {
+        "long_range": true,
+        "energy": false,
+        "outdoor": true,
+        "dual": false
+      },
+      "verdict": "A weather-resistant Long Range plug for outdoor lights, pumps, and fountains, with the most reviews of any outdoor plug here.",
+      "pros": [
+        "IP65 weather-resistant housing",
+        "800 Series chip with Long Range, per the listing",
+        "15 A, 1,875 W load rating",
+        "4.3 stars from 884 reviews"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "Sold by a third-party seller",
+        "Alexa and Google only through a Z-Wave hub"
+      ]
+    },
+    {
+      "asin": "B0BHC73DLB",
+      "brand": "Zooz",
+      "model": "ZEN14 outdoor double",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Outdoor (IP65)",
+        "outlets": "2, independent",
+        "load": "15 A total"
+      },
+      "features": {
+        "long_range": true,
+        "energy": false,
+        "outdoor": true,
+        "dual": true
+      },
+      "verdict": "Two outdoor outlets controlled separately, in an IP65 housing.",
+      "pros": [
+        "Two independently controlled outdoor outlets",
+        "IP65 weatherproof",
+        "Long Range"
+      ],
+      "cons": [
+        "15 A total shared between both outlets",
+        "4.2 stars",
+        "No energy monitoring"
+      ]
+    },
+    {
+      "asin": "B0GXW9HZRK",
+      "brand": "Ezlo",
+      "model": "Energy monitoring plug (LR)",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "Not listed"
+      },
+      "features": {
+        "long_range": true,
+        "energy": true,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "A Long Range plug that tracks watts and kWh, with over-current protection.",
+      "pros": [
+        "Energy monitoring in watts and kWh",
+        "Z-Wave Long Range",
+        "Over-current protection"
+      ],
+      "cons": [
+        "Only 23 reviews",
+        "Load rating isn't listed",
+        "Newer brand on Amazon"
+      ]
+    },
+    {
+      "asin": "B0BHF6MPNK",
+      "brand": "Zooz",
+      "model": "ZEN05 outdoor",
+      "systems": [
+        "home-assistant",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "series": "800 Series",
+        "location": "Outdoor (IP65)",
+        "outlets": "1",
+        "load": "15 A resistive"
+      },
+      "features": {
+        "long_range": true,
+        "energy": false,
+        "outdoor": true,
+        "dual": false
+      },
+      "verdict": "A weatherproof Long Range plug for outdoor lights and pumps.",
+      "pros": [
+        "IP65 weatherproof",
+        "Long Range up to 1,300 ft",
+        "S2 and SmartStart"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "No dimming",
+        "Sold by a third-party seller"
+      ]
+    }
   ],
   "avoid": []
 }

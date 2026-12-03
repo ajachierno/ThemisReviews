@@ -58,18 +58,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0CNGKFG9Y",
-      "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 527 reviews, $17.90."
-    },
-    {
-      "label": "Best With Zones",
-      "kind": "budget",
-      "rule": {
-        "type": "feature",
-        "key": "zones"
-      },
       "asin": "B0GZVPQQRX",
-      "why": "Highest score of the picks that fit this award (85): 3.9 stars from 246 reviews, $24.90."
+      "why": "Highest score on the page (86): 4.0 stars from 265 reviews, $24.90."
     },
     {
       "label": "Best Battery-Powered",
@@ -79,7 +69,7 @@
         "key": "battery"
       },
       "asin": "B0FG2MD3YP",
-      "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,025 reviews, $49.99."
+      "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,053 reviews, $49.99."
     },
     {
       "label": "Best for Aqara Homes",
@@ -89,7 +79,7 @@
         "key": "Aqara"
       },
       "asin": "B0D5QPH3T6",
-      "why": "Highest score (66) among Aqara picks: 4.0 stars from 512 reviews, $44.99."
+      "why": "Highest score (66) among Aqara picks: 4.0 stars from 516 reviews, $44.99."
     }
   ],
   "products": [
@@ -133,8 +123,8 @@
       "image": "https://m.media-amazon.com/images/I/51f3jD8nNiL._AC_SL1500_.jpg",
       "price": 17.9,
       "rating": 4.0,
-      "reviews_count": 527,
-      "bought": "300+ bought in past month"
+      "reviews_count": 535,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0GZVPQQRX",
@@ -164,18 +154,18 @@
         "24 GHz mmWave",
         "7 configurable zones",
         "Self-learning calibration",
-        "200+ bought in the past month"
+        "300+ bought in the past month"
       ],
       "cons": [
-        "3.9 stars",
+        "4.0 stars",
         "USB-C powered",
         "4 m range"
       ],
       "name": "SONOFF SNZB-06P24 Zigbee Presence Sensor, 24GHz mmWave and Light Sensor, Zone Positioning, USB-C Powered, Hub Required",
       "image": "https://m.media-amazon.com/images/I/615r5alixWL._AC_SL1500_.jpg",
       "price": 24.9,
-      "rating": 3.9,
-      "reviews_count": 246,
+      "rating": 4.0,
+      "reviews_count": 265,
       "bought": "300+ bought in past month"
     },
     {
@@ -208,7 +198,7 @@
         "Battery powered",
         "mmWave and PIR together",
         "Temperature, humidity, and light",
-        "1K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "3.6 stars",
@@ -219,8 +209,8 @@
       "image": "https://m.media-amazon.com/images/I/61rVKe4shTL._AC_SL1500_.jpg",
       "price": 49.99,
       "rating": 3.6,
-      "reviews_count": 1025,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 1053,
+      "bought": "3K+ bought in past month"
     },
     {
       "asin": "B0D5QPH3T6",
@@ -247,7 +237,7 @@
       "pros": [
         "AI filtering for pets and fans",
         "Matter through an Aqara hub",
-        "512 reviews"
+        "516 reviews"
       ],
       "cons": [
         "Aqara hub required",
@@ -255,10 +245,10 @@
         "No light sensor"
       ],
       "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
-      "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._SL1500_.jpg",
+      "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._AC_SL1500_.jpg",
       "price": 44.99,
       "rating": 4.0,
-      "reviews_count": 512,
+      "reviews_count": 516,
       "bought": "100+ bought in past month"
     },
     {
@@ -300,7 +290,7 @@
       "price": 37.99,
       "rating": 3.2,
       "reviews_count": 71,
-      "bought": "100+ bought in past month"
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0GWM6YVQL",
@@ -341,7 +331,7 @@
       "price": 39.99,
       "rating": 3.2,
       "reviews_count": 22,
-      "bought": "100+ bought in past month"
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0GY3ZBWFL",
@@ -370,15 +360,15 @@
       ],
       "cons": [
         "3.9 stars",
-        "Only 60 reviews",
+        "Only 62 reviews",
         "Power source isn't in the bullets"
       ],
       "name": "Zigbee Presence Sensor, Built-in Temperature, Humidity and Light Sensor",
       "image": "https://m.media-amazon.com/images/I/61ZcZeUE+OL._AC_SL1500_.jpg",
       "price": 29.99,
       "rating": 3.9,
-      "reviews_count": 60,
-      "bought": null
+      "reviews_count": 62,
+      "bought": "50+ bought in past month"
     },
     {
       "asin": "B0H5CLBGWV",
@@ -446,14 +436,14 @@
       ],
       "cons": [
         "3.8 stars",
-        "Only 50 reviews",
+        "Only 51 reviews",
         "Tuya app"
       ],
       "name": "WenzhiIoT Zigbee mmWave Presence Sensor, 5.8 GHz Radar with Luminance and Distance Tuning, Tuya Smart Life, Home Assistant",
       "image": "https://m.media-amazon.com/images/I/31kF6s2uaeL._AC_SL1000_.jpg",
       "price": 15.99,
       "rating": 3.8,
-      "reviews_count": 50,
+      "reviews_count": 51,
       "bought": null
     },
     {
@@ -486,7 +476,7 @@
         "$18.99"
       ],
       "cons": [
-        "Only 15 reviews",
+        "Only 18 reviews",
         "3.5 stars",
         "Unknown brand"
       ],
@@ -494,7 +484,7 @@
       "image": "https://m.media-amazon.com/images/I/61ulb-p+ThL._AC_SL1500_.jpg",
       "price": 18.99,
       "rating": 3.5,
-      "reviews_count": 15,
+      "reviews_count": 18,
       "bought": "100+ bought in past month"
     }
   ],

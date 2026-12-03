@@ -13,7 +13,7 @@
  },
  "product_type": "Dimmers",
  "data_captured": "2026-12-03",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,7 +37,7 @@
    "asin": "B08428GDS8",
    "name": "Enbrighten Zigbee in-wall dimmer",
    "price": 43.19,
-   "why": "Highest score on the page (81): 3.9 stars from 314 reviews, $43.19."
+   "why": "Highest score on the page (81): 3.9 stars from 315 reviews, $43.19."
   }
  ],
  "systems_note": null,
@@ -51,7 +51,7 @@
    "price": 43.19,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 314,
+   "reviews_count": 315,
    "score": 81,
    "awards": [
     "Best Overall"
@@ -73,7 +73,7 @@
    "verdict": "The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.",
    "pros": [
     "Pairs with Echo Studio, Echo Show 10, and Echo Plus with no extra hub",
-    "314 reviews, sold by Amazon",
+    "315 reviews, sold by Amazon",
     "Auto-detecting line and load terminals",
     "Zigbee 3.0 without well-known network keys"
    ],
@@ -106,9 +106,9 @@
    "model": "H2 dimmer",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 64,
-   "score": 76,
+   "rating": 3.8,
+   "reviews_count": 65,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -125,7 +125,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A Zigbee or Thread dimmer that works without a neutral and lets you cap brightness to stop LED flicker.",
    "pros": [
     "Choose Zigbee or Matter over Thread",
@@ -135,7 +135,7 @@
    ],
    "cons": [
     "3-way isn't covered in the listing",
-    "3.9 stars",
+    "3.8 stars",
     "Zigbee mode needs an Aqara hub for full features"
    ],
    "specs": {
@@ -213,6 +213,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

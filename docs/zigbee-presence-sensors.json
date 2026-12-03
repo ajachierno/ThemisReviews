@@ -35,31 +35,24 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0CNGKFG9Y",
-   "name": "SONOFF SNZB-06P",
-   "price": 17.9,
-   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 527 reviews, $17.90."
-  },
-  {
-   "label": "Best With Zones",
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 24.9,
-   "why": "Highest score of the picks that fit this award (85): 3.9 stars from 246 reviews, $24.90."
+   "why": "Highest score on the page (86): 4.0 stars from 265 reviews, $24.90."
   },
   {
    "label": "Best Battery-Powered",
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,025 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,053 reviews, $49.99."
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B0D5QPH3T6",
    "name": "Aqara FP1E",
    "price": 44.99,
-   "why": "Highest score (66) among Aqara picks: 4.0 stars from 512 reviews, $44.99."
+   "why": "Highest score (66) among Aqara picks: 4.0 stars from 516 reviews, $44.99."
   }
  ],
  "systems_note": null,
@@ -72,11 +65,11 @@
    "model": "SNZB-06P24",
    "price": 24.9,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 246,
-   "score": 85,
+   "rating": 4.0,
+   "reviews_count": 265,
+   "score": 86,
    "awards": [
-    "Best With Zones"
+    "Best Overall"
    ],
    "works_with": [
     "Home Assistant",
@@ -97,10 +90,10 @@
     "24 GHz mmWave",
     "7 configurable zones",
     "Self-learning calibration",
-    "200+ bought in the past month"
+    "300+ bought in the past month"
    ],
    "cons": [
-    "3.9 stars",
+    "4.0 stars",
     "USB-C powered",
     "4 m range"
    ],
@@ -129,7 +122,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1025,
+   "reviews_count": 1053,
    "score": 81,
    "awards": [
     "Best Battery-Powered"
@@ -149,13 +142,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.",
    "pros": [
     "Battery powered",
     "mmWave and PIR together",
     "Temperature, humidity, and light",
-    "1K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "3.6 stars",
@@ -187,11 +180,9 @@
    "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 527,
+   "reviews_count": 535,
    "score": 80,
-   "awards": [
-    "Best Overall"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -206,7 +197,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The best cheap presence sensor: detects people sitting still and only turns lights on when it's dark.",
    "pros": [
     "$17.90",
@@ -244,7 +235,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 60,
+   "reviews_count": 62,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -256,7 +247,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A 3-in-1 presence sensor built with Home Assistant users in mind.",
    "pros": [
     "Temperature, humidity, and light",
@@ -265,7 +256,7 @@
    ],
    "cons": [
     "3.9 stars",
-    "Only 60 reviews",
+    "Only 62 reviews",
     "Power source isn't in the bullets"
    ],
    "specs": {
@@ -309,7 +300,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A 60 GHz sensor with an RGB light that can show status or act as a night light.",
    "pros": [
     "60 GHz mmWave",
@@ -346,7 +337,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 512,
+   "reviews_count": 516,
    "score": 66,
    "awards": [
     "Best for Aqara Homes"
@@ -367,7 +358,7 @@
    "pros": [
     "AI filtering for pets and fans",
     "Matter through an Aqara hub",
-    "512 reviews"
+    "516 reviews"
    ],
    "cons": [
     "Aqara hub required",
@@ -386,7 +377,7 @@
     "open_zigbee": false,
     "battery": false
    },
-   "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0D5QPH3T6"
   },
@@ -399,7 +390,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 50,
+   "reviews_count": 51,
    "score": 63,
    "awards": [],
    "works_with": [
@@ -420,7 +411,7 @@
    ],
    "cons": [
     "3.8 stars",
-    "Only 50 reviews",
+    "Only 51 reviews",
     "Tuya app"
    ],
    "specs": {
@@ -513,7 +504,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A battery-powered mmWave sensor that names ZHA, Zigbee2MQTT, SmartThings, and Homey.",
    "pros": [
     "AA battery powered",
@@ -550,8 +541,8 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 15,
-   "score": 55,
+   "reviews_count": 18,
+   "score": 56,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -574,7 +565,7 @@
     "$18.99"
    ],
    "cons": [
-    "Only 15 reviews",
+    "Only 18 reviews",
     "3.5 stars",
     "Unknown brand"
    ],
@@ -614,7 +605,8 @@
   {
    "date": "2026-12-03",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Overall: SONOFF SNZB-06P24."
    ]
   },
   {

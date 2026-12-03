@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Curtain motors",
- "data_captured": "2026-11-29",
- "updated": "2026-11-25",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,10 +34,10 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B09ZY917TZ",
-   "name": "Aqara Curtain Motor E1 (Track)",
-   "price": 79.99,
-   "why": "Highest score on the page (84): 4.0 stars from 213 reviews, $79.99."
+   "asin": "B0CYP7KNR6",
+   "name": "Aqara Curtain Motor E1 (Rod)",
+   "price": 99.99,
+   "why": "Highest score on the page (68): 4.2 stars from 35 reviews, $99.99."
   },
   {
    "label": "Best for Zigbee2MQTT",
@@ -51,58 +51,6 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B09ZY917TZ",
-   "name": "Aqara Smart Curtain Motor E1 Track Version, 1 Pack",
-   "brand": "Aqara",
-   "model": "Curtain Motor E1 (Track)",
-   "price": 79.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 213,
-   "score": 84,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa"
-   ],
-   "works_with_note": "Aqara Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Mounts on your existing track in minutes and runs a year per charge.",
-   "pros": [
-    "About a year per charge",
-    "26.4 lb load",
-    "213 reviews"
-   ],
-   "cons": [
-    "Aqara hub sold separately",
-    "4.0 stars",
-    "$79.99"
-   ],
-   "specs": {
-    "type": "Track robot",
-    "hub": "Aqara Zigbee 3.0 hub",
-    "power": "6,400 mAh rechargeable, about a year",
-    "extras": "Up to 26.4 lb load, Siri, Alexa, Google"
-   },
-   "features": {
-    "track": true,
-    "battery": true,
-    "ha": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61JRPIZBfTL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09ZY917TZ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-curtain-motors.html#B09ZY917TZ"
-  },
-  {
-   "rank": 2,
    "asin": "B0CYP7KNR6",
    "name": "Aqara Smart Curtain Motor E1 Rod Version 1Pack, Support HomeKit Alexa IFTTT",
    "brand": "Aqara",
@@ -112,7 +60,9 @@
    "rating": 4.2,
    "reviews_count": 35,
    "score": 68,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Apple Home",
     "Google Home",
@@ -152,7 +102,7 @@
    "page_url": "https://themisreviews.com/zigbee-curtain-motors.html#B0CYP7KNR6"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0DS6XY9H4",
    "name": "DILANG Zigbee Curtain Robot, Automatic Curtain Opener for U/T Rails, Works with Tuya and Smart Life",
    "brand": "DILANG",
@@ -218,6 +168,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Dropped Aqara Curtain Motor E1 (Track).",
+    "New Best Overall: Aqara Curtain Motor E1 (Rod)."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

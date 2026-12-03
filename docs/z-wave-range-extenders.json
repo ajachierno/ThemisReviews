@@ -13,7 +13,7 @@
  },
  "product_type": "Range extenders",
  "data_captured": "2026-12-03",
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,14 +45,14 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR Smart Plug",
    "price": 35.95,
-   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 79 reviews, $35.95."
+   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 80 reviews, $35.95."
   },
   {
    "label": "Best for Ring Alarm",
    "asin": "B07ZB2VP4K",
    "name": "Ring Alarm Range Extender (2nd Gen)",
    "price": 14.99,
-   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,211 reviews, $14.99."
+   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,217 reviews, $14.99."
   }
  ],
  "systems_note": "Every plug-in Z-Wave device repeats the mesh; the plugs here are sold partly as range extenders. The Ring extender only works inside a Ring Alarm system.",
@@ -83,7 +83,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap 800 Series plug sold as a repeater and range extender.",
    "pros": [
     "$28.99",
@@ -119,7 +119,7 @@
    "price": 35.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "score": 86,
    "awards": [
     "Best Long Range Plug"
@@ -136,7 +136,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A Long Range smart plug that strengthens the mesh while it switches a lamp.",
    "pros": [
     "4.8 stars",
@@ -144,7 +144,7 @@
     "800 Series Long Range"
    ],
    "cons": [
-    "Only 79 reviews",
+    "Only 80 reviews",
     "$35.95",
     "Not a dimmer"
    ],
@@ -187,12 +187,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The standard fix for a weak spot in a Z-Wave mesh.",
    "pros": [
     "Works with any Z-Wave hub",
     "Repeats S2 security devices",
-    "400+ bought in the past month"
+    "300+ bought in the past month"
    ],
    "cons": [
     "700 Series",
@@ -223,7 +223,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 34,
+   "reviews_count": 35,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -238,7 +238,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "An 800 Series plug that relays signals up to four hops deep.",
    "pros": [
     "4.7 stars",
@@ -246,7 +246,7 @@
     "$26.99"
    ],
    "cons": [
-    "Only 34 reviews",
+    "Only 35 reviews",
     "Doesn't work with Echo hubs",
     "Lesser-known brand"
    ],
@@ -274,7 +274,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4211,
+   "reviews_count": 4217,
    "score": 76,
    "awards": [
     "Best for Ring Alarm"
@@ -292,7 +292,7 @@
    "verdict": "Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.",
    "pros": [
     "$14.99",
-    "4,211 reviews",
+    "4,217 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -332,6 +332,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

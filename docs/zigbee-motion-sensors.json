@@ -34,24 +34,24 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0H4GD6GGK",
-   "name": "Shelly BLU Motion ZB",
-   "price": 26.99,
-   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 104 reviews, $26.99."
-  },
-  {
-   "label": "Best Presence Sensor",
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 24.9,
-   "why": "Highest score (83) among picks marked Yes for Detects still people: 3.9 stars from 246 reviews, $24.90."
+   "why": "Highest score on the page (84): 4.0 stars from 265 reviews, $24.90."
   },
   {
-   "label": "Most Capable",
+   "label": "Best Presence Sensor",
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 49.99,
-   "why": "Most of this page's scored features: 3.6 stars from 1,025 reviews, $49.99."
+   "why": "Highest score (80) among picks marked Yes for Detects still people: 3.6 stars from 1,053 reviews, $49.99."
+  },
+  {
+   "label": "Most Capable",
+   "asin": "B0CNGKFG9Y",
+   "name": "SONOFF SNZB-06P",
+   "price": 17.9,
+   "why": "Most of this page's scored features: 4.0 stars from 535 reviews, $17.90."
   }
  ],
  "systems_note": null,
@@ -64,11 +64,11 @@
    "model": "SNZB-06P24",
    "price": 24.9,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 246,
-   "score": 83,
+   "rating": 4.0,
+   "reviews_count": 265,
+   "score": 84,
    "awards": [
-    "Best Presence Sensor"
+    "Best Overall"
    ],
    "works_with": [
     "Home Assistant",
@@ -89,10 +89,10 @@
     "Detects micro-movements like breathing",
     "Zone positioning",
     "Light sensor built in",
-    "200+ bought in the past month"
+    "300+ bought in the past month"
    ],
    "cons": [
-    "3.9 stars",
+    "4.0 stars",
     "Needs USB-C power",
     "More setup than a PIR sensor"
    ],
@@ -120,10 +120,10 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1025,
+   "reviews_count": 1053,
    "score": 80,
    "awards": [
-    "Most Capable"
+    "Best Presence Sensor"
    ],
    "works_with": [
     "Home Assistant",
@@ -140,13 +140,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A wireless presence sensor that combines PIR and mmWave, on Zigbee or Matter over Thread. Popular, with mixed ratings.",
    "pros": [
     "PIR plus 60 GHz mmWave",
     "Wireless, battery powered",
     "Zigbee or Matter over Thread",
-    "1K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "3.6 stars",
@@ -177,11 +177,9 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 104,
+   "reviews_count": 120,
    "score": 78,
-   "awards": [
-    "Best Overall"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Google Home",
@@ -196,15 +194,15 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A compact motion and light sensor that speaks Zigbee or Bluetooth.",
    "pros": [
     "Motion plus light level",
     "Zigbee or Bluetooth",
-    "4.5 stars, 200+ bought in the past month"
+    "4.5 stars, 500+ bought in the past month"
    ],
    "cons": [
-    "Only 104 reviews",
+    "Only 120 reviews",
     "Battery life isn't in the bullets",
     "$26.99"
    ],
@@ -232,7 +230,7 @@
    "price": 16.5,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 934,
+   "reviews_count": 952,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -248,12 +246,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A fast, cheap Zigbee motion sensor with a battery that lasts years.",
    "pros": [
     "Retriggers in as little as 5 seconds",
     "Rated for about 3 years on a battery",
-    "934 reviews, 400+ bought in the past month"
+    "952 reviews, 500+ bought in the past month"
    ],
    "cons": [
     "The title says a SONOFF Zigbee Bridge is required; the bullets say any Zigbee hub",
@@ -277,6 +275,56 @@
   },
   {
    "rank": 5,
+   "asin": "B09QKVMMTB",
+   "name": "Aqara Zigbee 3.0 Motion Sensor P1 1 Pack, for Alert System Automations",
+   "brand": "Aqara",
+   "model": "Motion Sensor P1",
+   "price": 22.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 901,
+   "score": 76,
+   "awards": [],
+   "works_with": [
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "A long-lasting motion sensor for Aqara homes, with a 5-year battery rating.",
+   "pros": [
+    "Up to 5-year battery life",
+    "901 reviews, 300+ bought in the past month",
+    "Apple Home, Alexa, and Google through the Aqara hub"
+   ],
+   "cons": [
+    "Needs an Aqara hub; not compatible with other Zigbee hubs, per the listing",
+    "No light sensor listed",
+    "$22.99"
+   ],
+   "specs": {
+    "type": "PIR motion",
+    "power": "Battery, up to 5 years",
+    "hub": "Aqara hub only",
+    "extras": "Works in low temperatures"
+   },
+   "features": {
+    "presence": false,
+    "light_sensor": false,
+    "long_battery": true
+   },
+   "image": "https://m.media-amazon.com/images/I/6197566IwpL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09QKVMMTB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-motion-sensors.html#B09QKVMMTB"
+  },
+  {
+   "rank": 6,
    "asin": "B0CNGKFG9Y",
    "name": "SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with 5.8GHZ cmWave Radar, Requires ZigBee Bridge (1-Pack)",
    "brand": "SONOFF",
@@ -284,9 +332,11 @@
    "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 527,
+   "reviews_count": 535,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Most Capable"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -300,12 +350,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Cheap presence detection. It sees people sitting still, so lights don't switch off on you mid-book.",
    "pros": [
     "Detects stationary people",
     "$17.90",
-    "527 reviews"
+    "535 reviews"
    ],
    "cons": [
     "Needs power, not a battery",
@@ -328,7 +378,7 @@
    "page_url": "https://themisreviews.com/zigbee-motion-sensors.html#B0CNGKFG9Y"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0D5QPH3T6",
    "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
    "brand": "Aqara",
@@ -336,7 +386,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 512,
+   "reviews_count": 516,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -359,7 +409,7 @@
    "pros": [
     "mmWave presence detection",
     "Matter bridging through the Aqara hub",
-    "512 reviews"
+    "516 reviews"
    ],
    "cons": [
     "Needs an Aqara hub",
@@ -377,59 +427,9 @@
     "light_sensor": false,
     "long_battery": false
    },
-   "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61gblrXx8SL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-motion-sensors.html#B0D5QPH3T6"
-  },
-  {
-   "rank": 7,
-   "asin": "B09QKVMMTB",
-   "name": "Aqara Zigbee 3.0 Motion Sensor P1 1 Pack, for Alert System Automations",
-   "brand": "Aqara",
-   "model": "Motion Sensor P1",
-   "price": 22.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 837,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "A long-lasting motion sensor for Aqara homes, with a 5-year battery rating.",
-   "pros": [
-    "Up to 5-year battery life",
-    "837 reviews, 200+ bought in the past month",
-    "Apple Home, Alexa, and Google through the Aqara hub"
-   ],
-   "cons": [
-    "Needs an Aqara hub; not compatible with other Zigbee hubs, per the listing",
-    "No light sensor listed",
-    "$22.99"
-   ],
-   "specs": {
-    "type": "PIR motion",
-    "power": "Battery, up to 5 years",
-    "hub": "Aqara hub only",
-    "extras": "Works in low temperatures"
-   },
-   "features": {
-    "presence": false,
-    "light_sensor": false,
-    "long_battery": true
-   },
-   "image": "https://m.media-amazon.com/images/I/6197566IwpL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09QKVMMTB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-motion-sensors.html#B09QKVMMTB"
   },
   {
    "rank": 8,
@@ -456,7 +456,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The official SmartThings motion sensor, with the best rating here.",
    "pros": [
     "4.6 stars from 422 reviews",
@@ -492,7 +492,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1293,
+   "reviews_count": 1298,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -508,10 +508,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A well-known Zigbee motion sensor that pairs straight to Echo hubs for Alexa routines.",
    "pros": [
-    "$19.99 with 1,293 reviews",
+    "$19.99 with 1,298 reviews",
     "Pairs directly with Echo devices that have Zigbee",
     "Pet friendly",
     "Lists Home Assistant, SmartThings, Hubitat, and Homey"
@@ -545,7 +545,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 140,
+   "reviews_count": 141,
    "score": 62,
    "awards": [],
    "works_with": [
@@ -561,7 +561,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "ThirdReality's newer sensor with adjustable sensitivity that isn't fooled by heat or sunlight, per the listing.",
    "pros": [
     "Adjustable sensitivity",
@@ -571,7 +571,7 @@
    "cons": [
     "3.7 stars",
     "Power source isn't spelled out in the bullets",
-    "140 reviews"
+    "141 reviews"
    ],
    "specs": {
     "type": "Motion (not heat-based)",
@@ -608,7 +608,10 @@
   {
    "date": "2026-12-03",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Overall: SONOFF SNZB-06P24.",
+    "New Best Presence Sensor: Aqara Presence Sensor FP300.",
+    "New Most Capable: SONOFF SNZB-06P."
    ]
   },
   {

@@ -52,13 +52,33 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Presence Sensor", "kind": "special", "rule": {"type": "feature", "key": "presence"}},
-    {"label": "Most Capable", "kind": "premium", "rule": {"type": "most_features"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Presence Sensor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "presence"
+      }
+    },
+    {
+      "label": "Most Capable",
+      "kind": "premium",
+      "rule": {
+        "type": "most_features"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0C1GB4DVR", "name": "SONOFF SNZB-03P Zigbee Motion Sensor, 3-Year Battery Life, Zigbee Bridge Required (1 Pack)",
+      "asin": "B0C1GB4DVR",
+      "name": "SONOFF SNZB-03P Zigbee Motion Sensor, 3-Year Battery Life, Zigbee Bridge Required (1 Pack)",
       "brand": "SONOFF",
       "model": "SNZB-03P",
       "systems": [
@@ -83,7 +103,7 @@
       "pros": [
         "Retriggers in as little as 5 seconds",
         "Rated for about 3 years on a battery",
-        "934 reviews, 400+ bought in the past month"
+        "952 reviews, 500+ bought in the past month"
       ],
       "cons": [
         "The title says a SONOFF Zigbee Bridge is required; the bullets say any Zigbee hub",
@@ -92,7 +112,8 @@
       ]
     },
     {
-      "asin": "B08RRRWK6B", "name": "THIRDREALITY Zigbee Motion Sensor, Pet Friendly, Works with Home Assistant, SmartThings, Hubitat and Echo Zigbee Hubs",
+      "asin": "B08RRRWK6B",
+      "name": "THIRDREALITY Zigbee Motion Sensor, Pet Friendly, Works with Home Assistant, SmartThings, Hubitat and Echo Zigbee Hubs",
       "brand": "THIRDREALITY",
       "model": "Zigbee motion sensor",
       "systems": [
@@ -115,7 +136,7 @@
       },
       "verdict": "A well-known Zigbee motion sensor that pairs straight to Echo hubs for Alexa routines.",
       "pros": [
-        "$19.99 with 1,293 reviews",
+        "$19.99 with 1,298 reviews",
         "Pairs directly with Echo devices that have Zigbee",
         "Pet friendly",
         "Lists Home Assistant, SmartThings, Hubitat, and Homey"
@@ -127,7 +148,8 @@
       ]
     },
     {
-      "asin": "B0DX61CQPW", "name": "THIRDREALITY Zigbee Motion Sensor R1, Adjustable Sensitivity, Zigbee Hub Required",
+      "asin": "B0DX61CQPW",
+      "name": "THIRDREALITY Zigbee Motion Sensor R1, Adjustable Sensitivity, Zigbee Hub Required",
       "brand": "THIRDREALITY",
       "model": "Motion Sensor R1",
       "systems": [
@@ -157,7 +179,7 @@
       "cons": [
         "3.7 stars",
         "Power source isn't spelled out in the bullets",
-        "140 reviews"
+        "141 reviews"
       ]
     },
     {
@@ -183,7 +205,7 @@
       "verdict": "A long-lasting motion sensor for Aqara homes, with a 5-year battery rating.",
       "pros": [
         "Up to 5-year battery life",
-        "837 reviews, 200+ bought in the past month",
+        "901 reviews, 300+ bought in the past month",
         "Apple Home, Alexa, and Google through the Aqara hub"
       ],
       "cons": [
@@ -252,7 +274,7 @@
       "pros": [
         "Detects stationary people",
         "$17.90",
-        "527 reviews"
+        "535 reviews"
       ],
       "cons": [
         "Needs power, not a battery",
@@ -261,7 +283,8 @@
       ]
     },
     {
-      "asin": "B0GZVPQQRX", "name": "SONOFF SNZB-06P24 Zigbee Presence Sensor, 24 GHz mmWave and Light Sensor, USB-C Powered, Hub Required",
+      "asin": "B0GZVPQQRX",
+      "name": "SONOFF SNZB-06P24 Zigbee Presence Sensor, 24 GHz mmWave and Light Sensor, USB-C Powered, Hub Required",
       "brand": "SONOFF",
       "model": "SNZB-06P24",
       "systems": [
@@ -287,10 +310,10 @@
         "Detects micro-movements like breathing",
         "Zone positioning",
         "Light sensor built in",
-        "200+ bought in the past month"
+        "300+ bought in the past month"
       ],
       "cons": [
-        "3.9 stars",
+        "4.0 stars",
         "Needs USB-C power",
         "More setup than a PIR sensor"
       ]
@@ -323,7 +346,7 @@
       "pros": [
         "mmWave presence detection",
         "Matter bridging through the Aqara hub",
-        "512 reviews"
+        "516 reviews"
       ],
       "cons": [
         "Needs an Aqara hub",
@@ -360,7 +383,7 @@
         "PIR plus 60 GHz mmWave",
         "Wireless, battery powered",
         "Zigbee or Matter over Thread",
-        "1K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "3.6 stars",
@@ -395,10 +418,10 @@
       "pros": [
         "Motion plus light level",
         "Zigbee or Bluetooth",
-        "4.5 stars, 200+ bought in the past month"
+        "4.5 stars, 500+ bought in the past month"
       ],
       "cons": [
-        "Only 104 reviews",
+        "Only 120 reviews",
         "Battery life isn't in the bullets",
         "$26.99"
       ]

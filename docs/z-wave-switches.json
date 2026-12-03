@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,7 +45,7 @@
    "asin": "B0FX3CTLW2",
    "name": "UltraPro 800 Series LR paddle",
    "price": 24.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $39.99 each): 3.9 stars from 97 reviews, $24.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 98 reviews, $24.99."
   }
  ],
  "systems_note": null,
@@ -116,7 +116,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 97,
+   "reviews_count": 98,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -143,7 +143,7 @@
    ],
    "cons": [
     "Not compatible with UltraPro add-on switches",
-    "3.9-star rating is the lowest on this list",
+    "3.9-star rating, one of the lowest here",
     "Needs a neutral wire"
    ],
    "specs": {
@@ -172,7 +172,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 62,
+   "reviews_count": 63,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -242,7 +242,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The same Long Range switch in a toggle, for rooms where a paddle would look out of place.",
    "pros": [
     "One of the few 800 Series Long Range toggle switches",
@@ -295,7 +295,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Two controls in one gang: the paddle dims a light and the button switches a fan on or off. Good for a bathroom or bedroom where the light and fan share one box.",
    "pros": [
     "Controls two loads separately from one switch",
@@ -391,7 +391,7 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 161,
+   "reviews_count": 162,
    "score": 68,
    "awards": [],
    "works_with": [
@@ -406,7 +406,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A solid, name-brand 800 Series switch that's rated for fans and motors as well as lights. It's sold and shipped by Amazon.",
    "pros": [
     "800 Series with S2 security, SmartStart, and over-the-air updates",
@@ -442,10 +442,10 @@
    "name": "Enbrighten Z-Wave On/Off Switch, Toggle, Light Almond, 1 Pack",
    "brand": "Enbrighten",
    "model": "On/Off toggle (Z-Wave Plus)",
-   "price": 19.99,
+   "price": 18.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 242,
+   "reviews_count": 243,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -496,11 +496,11 @@
    "name": "Eaton Z-Wave Plus RF9601DW Wireless Switch, Single Pole, 3-Way, White",
    "brand": "Eaton",
    "model": "RF9601DW",
-   "price": 39.99,
+   "price": 39.58,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 88,
-   "score": 66,
+   "rating": 4.6,
+   "reviews_count": 89,
+   "score": 67,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -654,6 +654,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

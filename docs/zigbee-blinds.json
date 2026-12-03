@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,8 +36,8 @@
    "label": "Best Overall",
    "asin": "B0FF4YL1MW",
    "name": "JaeJaes Smart roller shades 23\" x 72\"",
-   "price": 119.99,
-   "why": "Highest score on the page (90): 4.2 stars from 92 reviews, $119.99."
+   "price": 200.99,
+   "why": "Highest score on the page (91): 4.2 stars from 96 reviews, $200.99."
   },
   {
    "label": "Best Custom Shades",
@@ -59,14 +59,14 @@
   {
    "rank": 1,
    "asin": "B0FF4YL1MW",
-   "name": "Smart Roller Shades for Windows, Works with Alexa, 20\" W x 72\" H, Black",
+   "name": "Smart Roller Shades for Windows, Works with Alexa, 52\" W x 72\" H, Black",
    "brand": "JaeJaes",
    "model": "Smart roller shades 23\" x 72\"",
-   "price": 119.99,
+   "price": 200.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 92,
-   "score": 90,
+   "reviews_count": 96,
+   "score": 91,
    "awards": [
     "Best Overall"
    ],
@@ -88,7 +88,7 @@
    "pros": [
     "No gateway with a Zigbee Echo",
     "2200 mAh battery",
-    "$119.99"
+    "$200.99"
    ],
    "cons": [
     "4.2 stars",
@@ -136,7 +136,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The most-reviewed custom shades here; choose the Zigbee motor at checkout.",
    "pros": [
     "1,225 reviews, 4.4 stars",
@@ -323,7 +323,7 @@
    "name": "1.5 in. Zigbee Blinds Motor, Rechargeable, No Wiring, App or Timer Control, Works with Alexa and Google Home",
    "brand": "Sortfle",
    "model": "1.5\" Zigbee blinds motor",
-   "price": 79.83,
+   "price": 99.79,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 43,
@@ -417,104 +417,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0FKBBWQPC",
-   "name": "AM25 Zigbee Smart Blinds Motor for 1.5 in. Shade Tube, Type-C Rechargeable, 10 lb Load, Works with Alexa and Google Home",
-   "brand": "TeFei",
-   "model": "AM25 Zigbee motor kit (1.5\")",
-   "price": 98.88,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 8,
-   "score": 60,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "Smart Life (Tuya Zigbee gateway)",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A USB-C rechargeable AM25 motor for 1.5-inch roller, zebra, and Roman shades.",
-   "pros": [
-    "USB-C charging",
-    "10 lb load",
-    "Works with Smart Life schedules"
-   ],
-   "cons": [
-    "Only 8 reviews",
-    "Tuya gateway needed",
-    "1.5\" tubes only"
-   ],
-   "specs": {
-    "type": "Retrofit motor for 1.5\" tubes",
-    "power": "USB-C rechargeable",
-    "hub": "Tuya Zigbee gateway"
-   },
-   "features": {
-    "complete": false,
-    "echo_direct": false,
-    "rechargeable": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61EhK7fc3IL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FKBBWQPC?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-blinds.html#B0FKBBWQPC"
-  },
-  {
-   "rank": 9,
-   "asin": "B0GSR8294G",
-   "name": "AM25 Zigbee Smart Blinds Motor Only for 1.5 in. Roller Tube, Rechargeable, Works with Alexa and Google Home (No Brackets/Remote)",
-   "brand": "TeFei",
-   "model": "AM25 Zigbee motor only",
-   "price": 89.88,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 8,
-   "score": 60,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "Smart Life (Tuya Zigbee gateway)",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A drop-in replacement for a failed AM25 shade motor.",
-   "pros": [
-    "Reuse your existing fittings",
-    "$89.88",
-    "Fits AM25 series"
-   ],
-   "cons": [
-    "Motor only, no brackets",
-    "Only 8 reviews",
-    "Tuya gateway needed"
-   ],
-   "specs": {
-    "type": "Replacement AM25 motor",
-    "power": "Rechargeable",
-    "hub": "Tuya Zigbee gateway"
-   },
-   "features": {
-    "complete": false,
-    "echo_direct": false,
-    "rechargeable": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51sdc27yF5L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GSR8294G?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-blinds.html#B0GSR8294G"
-  },
-  {
-   "rank": 10,
    "asin": "B0DDCCVG3F",
    "name": "AM22 Tuya Zigbee Blinds Motor Kit for 1.25 in. (32 mm) Tubes, Rechargeable, App/Voice Control, Alexa and Google Home",
    "brand": "Sortfle",
@@ -561,6 +463,104 @@
    "image": "https://m.media-amazon.com/images/I/51HMWZGR4HL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DDCCVG3F?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-blinds.html#B0DDCCVG3F"
+  },
+  {
+   "rank": 9,
+   "asin": "B0FKBBWQPC",
+   "name": "AM25 Zigbee Smart Blinds Motor for 1.5 in. Shade Tube, Type-C Rechargeable, 10 lb Load, Works with Alexa and Google Home",
+   "brand": "TeFei",
+   "model": "AM25 Zigbee motor kit (1.5\")",
+   "price": 98.88,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 9,
+   "score": 55,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": "Smart Life (Tuya Zigbee gateway)",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A USB-C rechargeable AM25 motor for 1.5-inch roller, zebra, and Roman shades.",
+   "pros": [
+    "USB-C charging",
+    "10 lb load",
+    "Works with Smart Life schedules"
+   ],
+   "cons": [
+    "Only 9 reviews",
+    "Tuya gateway needed",
+    "1.5\" tubes only"
+   ],
+   "specs": {
+    "type": "Retrofit motor for 1.5\" tubes",
+    "power": "USB-C rechargeable",
+    "hub": "Tuya Zigbee gateway"
+   },
+   "features": {
+    "complete": false,
+    "echo_direct": false,
+    "rechargeable": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61EhK7fc3IL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FKBBWQPC?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-blinds.html#B0FKBBWQPC"
+  },
+  {
+   "rank": 10,
+   "asin": "B0GSR8294G",
+   "name": "AM25 Zigbee Smart Blinds Motor Only for 1.5 in. Roller Tube, Rechargeable, Works with Alexa and Google Home (No Brackets/Remote)",
+   "brand": "TeFei",
+   "model": "AM25 Zigbee motor only",
+   "price": 89.88,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 9,
+   "score": 55,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": "Smart Life (Tuya Zigbee gateway)",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A drop-in replacement for a failed AM25 shade motor.",
+   "pros": [
+    "Reuse your existing fittings",
+    "$89.88",
+    "Fits AM25 series"
+   ],
+   "cons": [
+    "Motor only, no brackets",
+    "Only 9 reviews",
+    "Tuya gateway needed"
+   ],
+   "specs": {
+    "type": "Replacement AM25 motor",
+    "power": "Rechargeable",
+    "hub": "Tuya Zigbee gateway"
+   },
+   "features": {
+    "complete": false,
+    "echo_direct": false,
+    "rechargeable": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51sdc27yF5L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GSR8294G?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-blinds.html#B0GSR8294G"
   }
  ],
  "avoid": [],
@@ -579,6 +579,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

@@ -45,8 +45,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Retrofit", "kind": "budget", "rule": {"type": "feature", "key": "retrofit"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Retrofit",
+      "kind": "budget",
+      "rule": {
+        "type": "feature",
+        "key": "retrofit"
+      }
+    }
   ],
   "products": [
     {
@@ -74,7 +87,7 @@
       "pros": [
         "Fingerprint reader, up to 50 prints",
         "Apple Home Key tap to unlock",
-        "2,614 reviews, 500+ bought in the past month"
+        "2,618 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "Remote and voice features need an Aqara Zigbee hub",
@@ -184,7 +197,7 @@
       ],
       "cons": [
         "4.0 stars",
-        "$214.99",
+        "$219.00",
         "Up to 30 user codes"
       ]
     }

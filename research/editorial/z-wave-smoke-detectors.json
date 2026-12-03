@@ -39,8 +39,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Wired Alarms", "kind": "special", "rule": {"type": "feature", "key": "relay"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Wired Alarms",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "relay"
+      }
+    }
   ],
   "products": [
     {
@@ -69,10 +82,10 @@
       "pros": [
         "Smoke and CO in one",
         "No battery changes for 10 years",
-        "500+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "3.6 stars",
+        "3.7 stars",
         "Not interconnected with wired alarms",
         "$64.98"
       ]

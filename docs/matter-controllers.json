@@ -13,7 +13,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-03",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -285,9 +285,9 @@
    "model": "Bridge Max (Bridge-M)",
    "price": 59.9,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 93,
-   "score": 82,
+   "rating": 4.3,
+   "reviews_count": 102,
+   "score": 81,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -301,12 +301,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Bridges Zigbee and BTHome devices into Matter, with a local web console and no cloud.",
    "pros": [
     "Matter bridge for Alexa, Google, and Apple Home",
     "Local web console",
-    "4.3 stars"
+    "4.4 stars"
    ],
    "cons": [
     "Only 94 reviews",
@@ -637,6 +637,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0GNTQR5S1",
    "name": "Philips Hue Flux 16 ft",
    "price": 109.99,
-   "why": "Highest score on the page (94): 4.4 stars from 96 reviews, $109.99."
+   "why": "Highest score on the page (95): 4.4 stars from 98 reviews, $109.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0D326FYQ4",
    "name": "Philips Hue Solo Lightstrip 16 ft",
    "price": 69.79,
-   "why": "Highest score (82) among the cheapest third of picks (up to $69.79 each): 4.3 stars from 1,236 reviews, $69.79."
+   "why": "Highest score (82) among the cheapest third of picks (up to $69.79 each): 4.3 stars from 1,240 reviews, $69.79."
   },
   {
    "label": "Best Premium",
    "asin": "B0FQLNRJCG",
    "name": "Philips Hue OmniGlow 9.8 ft",
    "price": 127.47,
-   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 181 reviews, $127.47."
+   "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 186 reviews, $127.47."
   }
  ],
  "systems_note": "Hue strips connect through the Hue Bridge (Zigbee), which shares them with every Matter platform; most also pair over Bluetooth without a bridge. The controllers drive any standard LED strip you supply.",
@@ -66,8 +66,8 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 96,
-   "score": 94,
+   "reviews_count": 98,
+   "score": 95,
    "awards": [
     "Best Overall"
    ],
@@ -86,17 +86,17 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.",
    "pros": [
     "3,000 lumens",
     "Dedicated white and warm-white LEDs",
     "Cut or extend to fit",
-    "Sold by Amazon, 400+ bought in the past month"
+    "Sold by Amazon, 1K+ bought in the past month"
    ],
    "cons": [
     "$109.99",
-    "Only 96 reviews",
+    "Only 98 reviews",
     "Full features need a Hue Bridge"
    ],
    "specs": {
@@ -123,9 +123,9 @@
    "model": "OmniGlow 9.8 ft",
    "price": 127.47,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 181,
-   "score": 88,
+   "rating": 4.5,
+   "reviews_count": 186,
+   "score": 89,
    "awards": [
     "Best Premium"
    ],
@@ -144,17 +144,17 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Hue's premium micro-LED strip, which shows an even line of light with no visible dots.",
    "pros": [
     "Uniform, dot-free light",
     "Ultra-bright true white",
-    "4.4 stars, 400+ bought in the past month"
+    "4.5 stars, 500+ bought in the past month"
    ],
    "cons": [
     "$127.47",
     "9.8 ft",
-    "Only 181 reviews"
+    "Only 186 reviews"
    ],
    "specs": {
     "type": "Micro-LED strip",
@@ -181,7 +181,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 96,
+   "reviews_count": 98,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -199,15 +199,15 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The shorter Flux for shelves, desks, and TV walls.",
    "pros": [
     "True white plus multicolor",
     "Cuttable and extendable",
-    "$79.99, 500+ bought in the past month"
+    "$79.99, 2K+ bought in the past month"
    ],
    "cons": [
-    "Only 96 reviews",
+    "Only 98 reviews",
     "10 ft",
     "Hue Bridge for automations"
    ],
@@ -233,7 +233,7 @@
    "name": "Philips Hue Indoor 6-Foot Smart LED Light Strip Base Kit with Plug, Flowing Multicolor Effect, Works with Alexa, Google and Apple HomeKit",
    "brand": "Philips Hue",
    "model": "Gradient Lightstrip 6 ft",
-   "price": 79.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 630,
@@ -262,7 +262,7 @@
     "Matter through the Hue Bridge"
    ],
    "cons": [
-    "$79.99 for 6 ft",
+    "$89.99 for 6 ft",
     "Sold by a reseller",
     "4.2 stars"
    ],
@@ -291,7 +291,7 @@
    "price": 69.79,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1236,
+   "reviews_count": 1240,
    "score": 82,
    "awards": [
     "Best Budget"
@@ -316,7 +316,7 @@
    "pros": [
     "1,700 lumens",
     "RGBWW for true whites",
-    "1,236 reviews"
+    "1,240 reviews"
    ],
    "cons": [
     "Sold by a reseller, 9 left at capture time",
@@ -421,7 +421,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A bendable Hue strip for outlining mirrors and making neon-style shapes.",
    "pros": [
     "Bends into shapes",
@@ -511,9 +511,9 @@
    "model": "Zigbee 3.0 RGBCCT controller Pro",
    "price": 21.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 45,
-   "score": 68,
+   "rating": 4.2,
+   "reviews_count": 46,
+   "score": 69,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -533,10 +533,10 @@
    "pros": [
     "Names Hue Bridge, Homey, Alexa, and SmartThings",
     "RGB plus tunable white",
-    "4.1 stars"
+    "4.2 stars"
    ],
    "cons": [
-    "Only 45 reviews",
+    "Only 46 reviews",
     "Strip not included",
     "No reseller stock shown"
    ],
@@ -581,7 +581,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap controller that makes almost any 12-24 V LED strip a Zigbee light.",
    "pros": [
     "$24.99",
@@ -653,6 +653,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

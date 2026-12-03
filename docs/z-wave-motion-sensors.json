@@ -13,7 +13,7 @@
  },
  "product_type": "Motion sensors",
  "data_captured": "2026-12-03",
- "updated": "2026-11-25",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -220,7 +220,7 @@
    "price": 47.95,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 65,
+   "reviews_count": 66,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -235,7 +235,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.",
    "pros": [
     "Indoor or outdoor",
@@ -427,7 +427,7 @@
    "name": "Ecolink Intelligent Technology Z-Wave Pet Immunity Motion Detector with Pet Immunity, White (PIRZWAVE2-ECO)",
    "brand": "Ecolink",
    "model": "PIRZWAVE2-ECO",
-   "price": 34.0,
+   "price": 33.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 409,
@@ -450,7 +450,7 @@
    "pros": [
     "Pet immunity up to 55 lbs",
     "Flush and corner brackets included",
-    "$34.00"
+    "$33.99"
    ],
    "cons": [
     "Only 1 left in stock at capture time",
@@ -542,6 +542,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

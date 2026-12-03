@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR",
    "price": 35.95,
-   "why": "Highest score on the page (86): 4.8 stars from 79 reviews, $35.95."
+   "why": "Highest score on the page (86): 4.8 stars from 80 reviews, $35.95."
   },
   {
    "label": "Best Budget",
    "asin": "B0CGHR5NV1",
    "name": "Minoston Mini plug (800 Series LR)",
    "price": 27.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.6 stars from 118 reviews, $27.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.6 stars from 119 reviews, $27.99."
   },
   {
    "label": "Best Outdoor",
@@ -73,7 +73,7 @@
    "price": 35.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 79,
+   "reviews_count": 80,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -90,10 +90,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
    "pros": [
-    "4.8 stars, 300+ bought in the past month",
+    "4.8 stars, 400+ bought in the past month",
     "800 Series Long Range with S2 and SmartStart",
     "Real-time energy monitoring"
    ],
@@ -199,7 +199,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Two outdoor outlets controlled separately, in an IP65 housing.",
    "pros": [
     "Two independently controlled outdoor outlets",
@@ -236,7 +236,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 118,
+   "reviews_count": 119,
    "score": 77,
    "awards": [
     "Best Budget"
@@ -253,7 +253,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Minoston's mini plug with Z-Wave Long Range.",
    "pros": [
     "Z-Wave Long Range",
@@ -262,7 +262,7 @@
    ],
    "cons": [
     "No energy monitoring",
-    "118 reviews",
+    "119 reviews",
     "Load rating isn't in the listing"
    ],
    "specs": {
@@ -287,7 +287,7 @@
    "name": "Minoston 800 Series Z-Wave LR Dual Outlet Plug, 2 Independent Sockets, Repeater",
    "brand": "Minoston",
    "model": "Dual outlet plug (800 Series LR)",
-   "price": 29.74,
+   "price": 34.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 59,
@@ -305,7 +305,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Two independently controlled outlets in one plug, with Long Range.",
    "pros": [
     "Each outlet controlled separately",
@@ -339,7 +339,7 @@
    "name": "NEO Z-Wave Plus Smart Mini Plug 3-Pack, 500 Series S2",
    "brand": "NEO",
    "model": "Smart mini plug (3-pack)",
-   "price": 19.99,
+   "price": 56.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 107,
@@ -357,10 +357,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "The lowest price per plug here, sold as a 3-pack, and it still meters energy.",
    "pros": [
-    "$19.99 for three, about $19 each",
+    "$56.99 for three, about $19 each",
     "Energy monitoring",
     "Compact, repeats signal"
    ],
@@ -444,7 +444,7 @@
    "name": "Z-Wave Smart Plug with Energy Monitoring, Z-Wave Hub required",
    "brand": "Ezlo",
    "model": "Energy monitoring plug (LR)",
-   "price": 17.95,
+   "price": 25.95,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 23,
@@ -462,7 +462,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A Long Range plug that tracks watts and kWh, with over-current protection.",
    "pros": [
     "Energy monitoring in watts and kWh",
@@ -499,7 +499,7 @@
    "price": 32.8,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 733,
+   "reviews_count": 734,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -517,7 +517,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A long-running name-brand Z-Wave plug with the second-most reviews here.",
    "pros": [
-    "733 reviews at 4.5 stars",
+    "734 reviews at 4.5 stars",
     "15 A grounded receptacle",
     "Repeats Z-Wave signal"
    ],
@@ -566,7 +566,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A compact 800 Series plug that leaves the second outlet free, with 513 reviews.",
    "pros": [
     "Mini size leaves the other outlet usable",
@@ -615,6 +615,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [
