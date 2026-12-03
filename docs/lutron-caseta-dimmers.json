@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#lutron-clear-connect"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-02",
- "updated": "2026-11-26",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B00KLAXFQA",
-   "name": "Lutron Caseta smart dimmer",
-   "price": 54.95,
-   "why": "Highest score (85) among the cheapest third of picks (up to $64.95 each): 4.7 stars from 5,679 reviews, $54.95."
+   "asin": "B07SJJBTYY",
+   "name": "Lutron Caseta smart dimmer with wallplate",
+   "price": 69.2,
+   "why": "Highest score (86) among the cheapest third of picks (up to $69.20 each): 4.8 stars from 1,060 reviews, $69.20."
   },
   {
    "label": "Best Starter Kit",
@@ -184,7 +184,9 @@
    "rating": 4.8,
    "reviews_count": 1060,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Apple Home",
     "Google Home",
@@ -237,9 +239,7 @@
    "rating": 4.7,
    "reviews_count": 5679,
    "score": 85,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Apple Home",
     "Google Home",
@@ -288,7 +288,7 @@
    "name": "Lutron Caseta Diva Smart Dimmer Switch (Smart Hub Required), w Wallplate",
    "brand": "Lutron",
    "model": "Caseta Diva smart dimmer",
-   "price": 62.95,
+   "price": 74.2,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 700,
@@ -630,6 +630,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Lutron Caseta smart dimmer with wallplate.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-26",
    "notes": [

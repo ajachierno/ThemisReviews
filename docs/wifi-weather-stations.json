@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,8 +44,8 @@
    "label": "Best Budget",
    "asin": "B07D9D6CXW",
    "name": "AcuRite Iris 5-in-1 with Wi-Fi",
-   "price": 136.12,
-   "why": "Highest score (86) among the cheapest third of picks (up to $142.99 each): 4.0 stars from 3,010 reviews, $136.12."
+   "price": 139.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $139.99 each): 4.0 stars from 3,010 reviews, $139.99."
   }
  ],
  "systems_note": "Ambient Weather and Tempest stations have official Home Assistant integrations.",
@@ -257,7 +257,7 @@
    "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)",
    "brand": "AcuRite",
    "model": "Iris 5-in-1 with Wi-Fi",
-   "price": 136.12,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 3010,
@@ -282,7 +282,7 @@
    "cons": [
     "4.0 stars",
     "No solar sensor",
-    "$136.12"
+    "$139.99"
    ],
    "specs": {
     "sensors": "Wind, rain, temperature, humidity",
@@ -306,7 +306,7 @@
    "name": "VEVOR 7-in-1 Wi-Fi Weather Station, 7.5-Inch Display, Solar Outdoor Sensor, Rain Gauge",
    "brand": "VEVOR",
    "model": "7-in-1 Wi-Fi Weather Station",
-   "price": 85.77,
+   "price": 72.75,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 389,
@@ -322,7 +322,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "The cheapest full station with wind, rain, and a solar sensor.",
    "pros": [
-    "$85.77",
+    "$72.75",
     "Solar outdoor sensor",
     "Big display"
    ],
@@ -353,7 +353,7 @@
    "name": "Sainlogic 5GHz/2.4GHz Dual-Band WiFi Weather Station, 12-in-1, Supports WU",
    "brand": "Sainlogic",
    "model": "12-in-1 Dual-Band Wi-Fi Weather Station",
-   "price": 142.99,
+   "price": 135.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1036,
@@ -375,7 +375,7 @@
     "Phone alerts for temperature, humidity, and pressure"
    ],
    "cons": [
-    "$142.99",
+    "$135.99",
     "Sold by a third-party seller",
     "No smart home platforms named in the bullets"
    ],
@@ -506,6 +506,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

@@ -100,7 +100,8 @@ def api():
         rating = prev.get("rating") or num(cap.get("rating"))
         reviews = prev.get("reviews_count") or num(cap.get("reviews"), int)
         price = num(r["price"])
-        if r["notfound"] or not r["buybox"] or None in (price, rating, reviews):
+        used = (r.get("condition") or "New").strip().lower() != "new"  # used/renewed buy box (2026-12-03)
+        if r["notfound"] or not r["buybox"] or used or None in (price, rating, reviews):
             failed.append(asin)
             continue
         prices[asin] = {"price": price, "rating": rating, "reviews_count": reviews, "checked": TODAY}

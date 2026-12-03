@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air purifiers",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,10 +41,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CYHBHRHW",
-   "name": "GoveeLife Smart Air Purifier (1046 sq. ft.)",
-   "price": 74.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $74.99 each): 4.7 stars from 1,225 reviews, $74.99."
+   "asin": "B08FJ678YK",
+   "name": "Levoit Core 200S-P",
+   "price": 69.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $69.99 each): 4.7 stars from 35,912 reviews, $69.99."
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
@@ -164,9 +164,7 @@
    "rating": 4.7,
    "reviews_count": 1225,
    "score": 89,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -301,12 +299,14 @@
    "name": "Levoit Core 200S-P Smart Air Purifier with Voice Control, 3-in-1 HEPA Filter, White",
    "brand": "Levoit",
    "model": "Core 200S-P",
-   "price": 89.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 35912,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -323,7 +323,7 @@
    "pros": [
     "35,912 reviews, 4.7 stars",
     "27 dB",
-    "$89.99"
+    "$69.99"
    ],
    "cons": [
     "Small rooms",
@@ -397,7 +397,7 @@
    "name": "BLUEAIR Air Purifiers for Home up to 2,107 Ft², Blue 311i Max",
    "brand": "Blueair",
    "model": "Blue Pure 311i Max",
-   "price": 205.0,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2644,
@@ -418,7 +418,7 @@
     "Captures 99.97% down to 0.1 microns"
    ],
    "cons": [
-    "$205.00",
+    "$229.99",
     "Voice assistants aren't named in the bullets",
     "No Matter"
    ],
@@ -498,6 +498,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Levoit Core 200S-P.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

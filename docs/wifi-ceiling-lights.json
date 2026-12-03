@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Ceiling lights",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0C4FBK4RY",
-   "name": "Govee Smart Recessed Lighting 4-inch",
-   "price": 84.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $21.25 each): 4.6 stars from 1,252 reviews, $84.99."
+   "asin": "B0B1V6G21S",
+   "name": "Govee Smart Recessed Lighting 6-inch",
+   "price": 89.99,
+   "why": "Highest score (84) among the cheapest third of picks (up to $22.50 each): 4.6 stars from 1,252 reviews, $89.99."
   }
  ],
  "systems_note": "HALO and Philips lights use WiZ, which has an official Home Assistant integration.",
@@ -170,7 +170,9 @@
    "rating": 4.6,
    "reviews_count": 1252,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -220,9 +222,7 @@
    "rating": 4.6,
    "reviews_count": 1252,
    "score": 84,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -267,7 +267,7 @@
    "name": "PHILIPS Smart 5-6 Inch Retrofit Recessed Downlight 4-Pack, 750 Lumens, Color, Wi-Fi, Powered by WiZ",
    "brand": "Philips",
    "model": "Smart Retrofit Downlight 5/6-inch (WiZ)",
-   "price": 79.95,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 39,
@@ -486,7 +486,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "Retrofit downlights from a big lighting brand at about $17 per light.",
    "pros": [
-    "About $15 per light",
+    "About $17 per light",
     "Sold by Amazon",
     "1,319 reviews"
    ],
@@ -577,6 +577,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Govee Smart Recessed Lighting 6-inch.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

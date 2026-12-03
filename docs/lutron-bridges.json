@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#lutron-clear-connect"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-02",
- "updated": "2026-11-27",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
    "label": "Best Starter Kit",
    "asin": "B07G5V6M6G",
    "name": "Lutron Caseta Smart Dimmer Starter Kit",
-   "price": 91.95,
-   "why": "Highest score (94) among picks marked Yes for Pico remote: 4.7 stars from 2,705 reviews, $91.95."
+   "price": 115.03,
+   "why": "Highest score (94) among picks marked Yes for Pico remote: 4.7 stars from 2,705 reviews, $115.03."
   }
  ],
  "systems_note": "Caseta works with Alexa, Apple Home, Google Home, SmartThings, and Home Assistant's official Lutron Caseta integration. Hubitat's Lutron integration needs the Smart Hub Pro.",
@@ -119,7 +119,7 @@
    "name": "Lutron Caseta Smart Dimmer Starter Kit w/ 1 OG Dimmer, Pico, Bracket & Hub",
    "brand": "Lutron",
    "model": "Caseta Smart Dimmer Starter Kit",
-   "price": 91.95,
+   "price": 115.03,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2705,
@@ -141,7 +141,7 @@
     "subscription": true
    },
    "bought_last_month": "500+ bought in past month",
-   "verdict": "A simple way to start Caseta: the hub, a dimmer, and a Pico remote for about $2 more than the hub alone.",
+   "verdict": "A simple way to start Caseta: the hub, a dimmer, and a Pico remote for about $25 more than the hub alone.",
    "pros": [
     "Hub, dimmer, and Pico in one box",
     "4.7 stars from 2,705 reviews",
@@ -175,7 +175,7 @@
    "name": "Lutron Caseta Deluxe Smart Dimmer Starter Kit; 2 Smart Dimmers, Hub & More",
    "brand": "Lutron",
    "model": "Caseta Deluxe Smart Dimmer Kit",
-   "price": 151.9,
+   "price": 269.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 2587,
@@ -202,7 +202,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$151.90",
+    "$269.99",
     "Standard hub, no integration port",
     "Dimmers need a compatible load"
    ],
@@ -228,7 +228,7 @@
    "name": "Lutron Caseta Diva Smart Dimmer Starter Kit; Dimmer, Hub, Remote, & More",
    "brand": "Lutron",
    "model": "Caseta Diva Smart Dimmer Starter Kit",
-   "price": 99.95,
+   "price": 124.96,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 350,
@@ -255,7 +255,7 @@
     "4.7 stars, 500+ bought in the past month"
    ],
    "cons": [
-    "$99.95",
+    "$124.96",
     "Only 350 reviews",
     "One dimmer"
    ],
@@ -281,7 +281,7 @@
    "name": "Lutron Caseta Deluxe Smart Switch Kit; 2 Switches, Hub, Remote, Wallplate",
    "brand": "Lutron",
    "model": "Caseta Deluxe Smart Switch Kit",
-   "price": 143.95,
+   "price": 179.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 331,
@@ -308,7 +308,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$143.95",
+    "$179.95",
     "Neutral wires required for the switches",
     "4.6 stars from 331 reviews"
    ],
@@ -506,6 +506,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-27",
    "notes": [

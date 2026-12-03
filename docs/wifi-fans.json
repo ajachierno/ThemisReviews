@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Fans",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0BRKPCJ7P",
-   "name": "DREO Smart Tower Fan (90°)",
-   "price": 89.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $89.99 each): 4.5 stars from 29,973 reviews, $89.99."
+   "asin": "B0F8Q1GY69",
+   "name": "Della 42-inch Smart Tower Fan",
+   "price": 99.96,
+   "why": "Highest score (90) among the cheapest third of picks (up to $99.96 each): 4.5 stars from 282 reviews, $99.96."
   },
   {
    "label": "Best Premium",
@@ -120,7 +120,9 @@
    "rating": 4.5,
    "reviews_count": 282,
    "score": 90,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -272,9 +274,7 @@
    "rating": 4.5,
    "reviews_count": 29973,
    "score": 84,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -416,7 +416,7 @@
    "name": "GoveeLife 36 in. White Tower Fan for Bedroom, 5 Modes 8 Speeds up to 25ft/s",
    "brand": "GoveeLife",
    "model": "36-inch Tower Fan",
-   "price": 69.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 772,
@@ -435,7 +435,7 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "A shorter GoveeLife fan for a desk or nightstand corner.",
    "pros": [
-    "$69.99",
+    "$99.99",
     "Alexa, Google, and Siri",
     "50+ bought in the past month"
    ],
@@ -477,6 +477,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Della 42-inch Smart Tower Fan.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

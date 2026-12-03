@@ -97,6 +97,10 @@ def main(slugs):
                 why = f"no price ({r['avail']})"
             elif not r["buybox"]:
                 why = f"no buy-box winner ({r['avail']})"
+            elif (r.get("condition") or "New").strip().lower() != "new":
+                # A used or renewed buy box (Amazon Resale, a reseller's used offer) is not the
+                # product's new price; keep the last new price and flag it (added 2026-12-03).
+                why = f"used buy box: {r.get('condition')} from {r.get('seller')} at {r['price']}"
             else:
                 a_w, o_w = words(r["title"]), words(old.get("title"))
                 if len(a_w & o_w) < 0.5 * min(len(a_w), len(o_w)):

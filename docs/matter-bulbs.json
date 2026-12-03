@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,10 +41,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CFG9SHPQ",
-   "name": "Tapo L535E (2-pack)",
-   "price": 17.99,
-   "why": "Highest score (81) among the cheapest third of picks (up to $9.93 each): 4.3 stars from 1,710 reviews, $17.99."
+   "asin": "B0FGK5D33V",
+   "name": "Nanoleaf Essentials A19 (2-pack)",
+   "price": 21.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $10.99 each): 4.2 stars from 1,606 reviews, $21.99."
   },
   {
    "label": "Best Bright Bulb",
@@ -176,14 +176,12 @@
    "name": "Tapo Multicolor Dimmable Smart Light Bulbs, L535E(2-Pack), A19 E26, 1100LM",
    "brand": "Tapo",
    "model": "L535E (2-pack)",
-   "price": 17.99,
+   "price": 22.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1710,
    "score": 81,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -234,12 +232,14 @@
    "name": "Nanoleaf Essentials Smart Light Bulbs, Matter LED Bulbs A19 E26 60W 2PK",
    "brand": "Nanoleaf",
    "model": "Essentials A19 (2-pack)",
-   "price": 19.99,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1606,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -265,7 +265,7 @@
    "cons": [
     "4.2 stars",
     "Doesn't support 5 GHz Wi-Fi",
-    "$15 per bulb"
+    "$11 per bulb"
    ],
    "specs": {
     "radio": "Wi-Fi",
@@ -369,7 +369,7 @@
    "verdict": "Four Matter BR30 bulbs for recessed cans.",
    "pros": [
     "BR30 for recessed lights",
-    "About $7.50 per bulb",
+    "About $10 per bulb",
     "1K+ bought in the past month"
    ],
    "cons": [
@@ -629,6 +629,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Nanoleaf Essentials A19 (2-pack).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

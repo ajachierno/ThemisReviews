@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-03",
+ "updated": "2026-12-03",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M",
-   "price": 18.99,
-   "why": "Highest score on the page (86): 4.5 stars from 1,145 reviews, $18.99."
+   "price": 25.94,
+   "why": "Highest score on the page (86): 4.5 stars from 1,145 reviews, $25.94."
   },
   {
    "label": "Best Budget",
-   "asin": "B0CVMXZMDM",
-   "name": "Kasa EP40M",
-   "price": 18.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $18.99 each): 4.6 stars from 437 reviews, $18.99."
+   "asin": "B07X52W1J8",
+   "name": "Minoston Matter outdoor plug (heavy duty)",
+   "price": 19.99,
+   "why": "Highest score (75) among the cheapest third of picks (up to $25.94 each): 4.3 stars from 3,844 reviews, $19.99."
   },
   {
    "label": "Best for Holiday Lights",
-   "asin": "B0GTZWZTMK",
-   "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
-   "price": 25.99,
-   "why": "Highest score of the picks that fit this award (78): 4.7 stars from 58 reviews, $25.99."
+   "asin": "B0CVMXZMDM",
+   "name": "Kasa EP40M",
+   "price": 28.06,
+   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 437 reviews, $28.06."
   }
  ],
  "systems_note": null,
@@ -63,7 +63,7 @@
    "name": "Tapo Matter Outdoor Smart Plug, 2 Individual Outlets, P400M",
    "brand": "Tapo",
    "model": "P400M",
-   "price": 18.99,
+   "price": 25.94,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1145,
@@ -120,13 +120,13 @@
    "name": "Kasa Matter Smart Outdoor Plug, Dual Outlet, EP40M, No Hub Required",
    "brand": "Kasa",
    "model": "EP40M",
-   "price": 18.99,
+   "price": 28.06,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 437,
    "score": 80,
    "awards": [
-    "Best Budget"
+    "Best for Holiday Lights"
    ],
    "works_with": [
     "Home Assistant",
@@ -153,7 +153,7 @@
    "cons": [
     "Weather rating isn't in the bullets",
     "Only 437 reviews",
-    "$18.99"
+    "$28.06"
    ],
    "specs": {
     "outlets": "2, independent",
@@ -182,9 +182,7 @@
    "rating": 4.7,
    "reviews_count": 58,
    "score": 78,
-   "awards": [
-    "Best for Holiday Lights"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -239,7 +237,9 @@
    "rating": 4.3,
    "reviews_count": 3844,
    "score": 75,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -574,6 +574,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-03",
+   "notes": [
+    "New Best Budget: Minoston Matter outdoor plug (heavy duty).",
+    "New Best for Holiday Lights: Kasa EP40M.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [
