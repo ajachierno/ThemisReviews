@@ -1,0 +1,44 @@
+{
+ "slug": "gnome-spotlight",
+ "title": "Gnome spotlight",
+ "platform": "SmartThings",
+ "checked": "2026-12-02",
+ "hook": "Sir Reginald is a garden gnome nobody has ever noticed. We spent $176.93 on smart home gear to give him a stage.",
+ "extra": "Props not included: one bubble machine, one moth, one gnome.",
+ "total": 176.93,
+ "devices": [
+  {
+   "label": "Zooz ZSE70 Outdoor Motion Sensor",
+   "role": "trigger",
+   "price": 47.95,
+   "asin": "B0DCL43CS2",
+   "review": "z-wave-motion-sensors"
+  },
+  {
+   "label": "Tapo P400M Outdoor Plug",
+   "role": "power",
+   "price": 18.99,
+   "asin": "B0CVN3CNCD",
+   "review": "matter-outdoor-plugs"
+  },
+  {
+   "label": "Govee Outdoor Pathway Lights 2 Lite",
+   "role": "payoff",
+   "price": 109.99,
+   "asin": "B0FWKP22YT",
+   "review": "wifi-path-lights"
+  }
+ ],
+ "needs": [
+  "a SmartThings hub with Z-Wave that also works as a Matter controller",
+  "Zooz's SmartThings Edge driver for the ZSE70, installed before pairing"
+ ],
+ "rules": [
+  "When the Zooz sensor detects motion, turn on one outlet of the Tapo outdoor plug (the bubble machine is plugged into it) and turn on the Govee pathway lights."
+ ],
+ "caveats": [
+  "In a real routine the plug and the pathway lights switch on at the same moment. The video spaces them out so you can see each one.",
+  "The Govee pathway lights connect over Matter. Their power unit needs a covered, weatherproof GFCI outlet."
+ ],
+ "video": ""
+}

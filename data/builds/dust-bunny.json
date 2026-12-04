@@ -1,0 +1,52 @@
+{
+ "slug": "dust-bunny",
+ "title": "Dust bunny eviction",
+ "platform": "Home Assistant",
+ "checked": "2026-12-02",
+ "hook": "Fluff has lived behind the curtain for six years. We spent $150.86 on smart home gear to move him. We own a broom.",
+ "extra": "Props not included: one marble, one ramp, one box fan, one dustpan.",
+ "total": 150.86,
+ "devices": [
+  {
+   "label": "Philips Hue Dimmer Switch V2",
+   "role": "trigger",
+   "price": 27.98,
+   "asin": "B08W8GLPD5",
+   "review": "zigbee-buttons"
+  },
+  {
+   "label": "SwitchBot Curtain 3",
+   "role": "mover",
+   "price": 89.99,
+   "asin": "B0C6XZYFS7",
+   "review": "bluetooth-blinds"
+  },
+  {
+   "label": "THIRDREALITY Vibration Sensor",
+   "role": "trigger",
+   "price": 19.99,
+   "asin": "B0C9DP249C",
+   "review": "zigbee-vibration-sensors"
+  },
+  {
+   "label": "SONOFF MINIR4M Relay",
+   "role": "power",
+   "price": 12.9,
+   "asin": "B0DF1T9V3G",
+   "review": "matter-relays"
+  }
+ ],
+ "needs": [
+  "Home Assistant",
+  "a Hue Bridge or a Zigbee coordinator (ZHA or Zigbee2MQTT) for the dimmer and the vibration sensor",
+  "a Bluetooth adapter or ESPHome Bluetooth proxy near the curtain (or a SwitchBot hub)"
+ ],
+ "rules": [
+  "When the Hue dimmer's top button is pressed, open the SwitchBot curtain.",
+  "When the vibration sensor detects vibration, turn on the SONOFF relay."
+ ],
+ "caveats": [
+  "The SONOFF MINIR4M is an in-wall relay module (it needs live and neutral wires) rated 10 A max for resistive loads. The fan has to be wired through it. If you're not comfortable with mains wiring, hire an electrician."
+ ],
+ "video": ""
+}

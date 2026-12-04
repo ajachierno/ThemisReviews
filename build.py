@@ -2099,6 +2099,85 @@ def build_sitemap(site, urls):
     write_robots(base)
 
 
+def build_builds(site, today):
+    """Build-list pages for the Rube Goldberg YouTube Shorts (data/builds/<slug>.json, written by the
+    themis-shorts pipeline). Each video's end card says themisreviews.com/build/<slug>, so the page lives
+    at build-<slug>.html (root, where every relative link works) and build/<slug>.html redirects to it.
+    build.html lists them all, and build/index.html sends /build/ there."""
+    src = sorted((DATA / "builds").glob("*.json"))
+    if not src:
+        return []
+    base = base_url(site)
+    (OUT / "build").mkdir(exist_ok=True)
+
+    def redirect(target, title):
+        return (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><title>{esc(title)}</title>\n'
+                f'<link rel="canonical" href="{esc(f"{base}/{target}" if base else "../" + target)}">\n'
+                f'<meta name="robots" content="noindex, follow">\n'
+                f'<meta http-equiv="refresh" content="0; url=../{target}">\n'
+                f'<script>location.replace("../{target}" + location.search + location.hash);</script>\n'
+                f'</head><body><p><a href="../{target}">{esc(title)}</a></p></body></html>\n')
+
+    urls, cards = [], []
+    for f in src:
+        b = json.loads(f.read_text(encoding="utf-8"))
+        slug, name = b["slug"], f"build-{b['slug']}"
+        # one row per device: name and job on the left, price and buy button on the right (fits a phone,
+        # which is where people arrive from a Short)
+        rows = "".join(
+            f'<li style="display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 8px;'
+            f'background:var(--card);border:1px solid var(--line);border-radius:10px">'
+            f'<div style="flex:1;min-width:0"><b>{i}.</b> <a href="{esc(d["review"])}.html">{esc(d["label"])}</a>'
+            f'<div class="unit">{esc(d["role"])}</div></div>'
+            f'<b style="white-space:nowrap">{money(d["price"])}</b>'
+            f'<a class="btn btn-sm" href="{esc(amazon_url(site, d["asin"]))}" target="_blank" '
+            f'rel="sponsored nofollow noopener">Amazon</a></li>'
+            for i, d in enumerate(b["devices"], 1))
+        video = (f'<p><a href="{esc(b["video"])}" target="_blank" rel="noopener">Watch the video on YouTube</a></p>'
+                 if b.get("video") else "")
+        body = f"""
+  <nav class="crumbs"><a href="./">Home</a> &rsaquo; <a href="build.html">Builds</a> &rsaquo; {esc(b['title'])}</nav>
+  <section class="lead prose">
+    <h1>{esc(b['title'])}: the build list</h1>
+    <p class="intro">{esc(b['hook'])} Everything in the video, in the order it fires. {esc(b['extra'])}</p>
+    {video}
+  </section>
+  <section>
+    <ul style="list-style:none;padding:0;margin:0">{rows}</ul>
+    <p>Total: <b>{money(b['total'])}</b> at Amazon prices checked {esc(nice_date(b['checked']))}. Each device name links to our ranked review of its category.</p>
+  </section>
+  <section class="prose">
+    <h2>What else you need</h2>
+    <ul>{"".join(f"<li>{esc(n[0].upper() + n[1:])}.</li>" for n in b['needs'])}</ul>
+    <h2>The {esc(b['platform'])} automations</h2>
+    <ol>{"".join(f"<li>{esc(r)}</li>" for r in b['rules'])}</ol>
+    {"".join(f"<p>{esc(c)}</p>" for c in b['caveats'])}
+    <p>Real automations take a second or two to fire. The video speeds that up for comedy.</p>
+  </section>"""
+        url = f"{base}/{name}.html" if base else ""
+        (OUT / f"{name}.html").write_text(
+            page(site, f"{b['title']} build list ({b['platform']}) | {site['brand']}", body,
+                 description=f"{b['hook']} Every device, price and {b['platform']} automation from the video.",
+                 canonical=url, updated=nice_date(b["checked"])), encoding="utf-8")
+        (OUT / "build" / f"{slug}.html").write_text(redirect(f"{name}.html", f"{b['title']} build list"), encoding="utf-8")
+        urls.append((url, b["checked"]))
+        cards.append(f'<li><a href="{name}.html"><b>{esc(b["title"])}</b></a> ({esc(b["platform"])}, '
+                     f'{money(b["total"])}): {esc(b["hook"])}</li>')
+    hub = f"""
+  <nav class="crumbs"><a href="./">Home</a> &rsaquo; Builds</nav>
+  <section class="lead prose">
+    <h1>Smart home builds from our videos</h1>
+    <p class="intro">Each of our YouTube Shorts is a ridiculous machine made from real smart home gear. These pages list every device, what it cost, and the automations that run it.</p>
+  </section>
+  <section class="prose"><ul>{"".join(cards)}</ul></section>"""
+    (OUT / "build.html").write_text(
+        page(site, f"Smart Home Builds | {site['brand']}", hub,
+             description="Every device, price and automation from the Themis Reviews YouTube Shorts.",
+             canonical=f"{base}/build.html" if base else "", updated=nice_date(today)), encoding="utf-8")
+    (OUT / "build" / "index.html").write_text(redirect("build.html", "Smart home builds"), encoding="utf-8")
+    return urls + [(f"{base}/build.html", today)]
+
+
 def main():
     site = load("site.json")
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -2133,7 +2212,8 @@ def main():
     if best:  # public from best_of.REVEAL_DATE: sitemap + agent index, same as the seasonal pages
         seas.append(best)
     tracker = [(f"{base_url(site)}/{slug}.html", d) for slug, d in build_price_tracker(site)]
-    urls += fam + seas + tracker + build_trust_pages(site)
+    builds = build_builds(site, datetime.date.today().isoformat())
+    urls += fam + seas + tracker + build_trust_pages(site) + builds
     n_search = build_search(site)
     build_sitemap(site, urls)
     if base_url(site):

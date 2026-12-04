@@ -1,0 +1,51 @@
+{
+ "slug": "penguin-breeze",
+ "title": "Penguin breeze",
+ "platform": "Apple Home",
+ "checked": "2026-12-02",
+ "hook": "Professor Waddles is a penguin and his apartment reads 78°F. We spent $284.96 on smart home gear to cool him down.",
+ "extra": "Props not included: one very small conveyor belt, one ice cube, one penguin.",
+ "total": 284.96,
+ "devices": [
+  {
+   "label": "Aqara Climate Sensor W100",
+   "role": "trigger",
+   "price": 39.99,
+   "asin": "B0DWSK5H33",
+   "review": "matter-temperature-sensors"
+  },
+  {
+   "label": "Tapo P316M Power Strip",
+   "role": "power",
+   "price": 39.99,
+   "asin": "B0F5LNYTR7",
+   "review": "matter-power-strips"
+  },
+  {
+   "label": "Aqara Presence Sensor FP300",
+   "role": "trigger",
+   "price": 44.99,
+   "asin": "B0FG2MD3YP",
+   "review": "matter-presence-sensors"
+  },
+  {
+   "label": "Linkind Matter Ceiling Fan",
+   "role": "payoff",
+   "price": 159.99,
+   "asin": "B0GR3WJL89",
+   "review": "matter-ceiling-fans"
+  }
+ ],
+ "needs": [
+  "an Apple home hub with Thread (HomePod mini, HomePod 2nd gen, or Apple TV 4K Wi-Fi + Ethernet) for the two Aqara sensors and for running automations"
+ ],
+ "rules": [
+  "When the Aqara FP300 detects someone, turn on outlet 1 of the Tapo power strip.",
+  "When outlet 1 of the Tapo strip turns on (\"An Accessory is Controlled\"), turn on the Linkind ceiling fan."
+ ],
+ "caveats": [
+  "The Aqara W100 only shows the temperature in this build. No automation runs off it.",
+  "Linkind lists the ceiling fan as Matter certified on its Amazon listing."
+ ],
+ "video": ""
+}

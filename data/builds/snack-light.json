@@ -1,0 +1,48 @@
+{
+ "slug": "snack-light",
+ "title": "Snack light",
+ "platform": "Alexa",
+ "checked": "2026-11-30",
+ "hook": "Gerald the cat wanted a snack. We spent $82.96 on smart home gear to light his bowl.",
+ "extra": "Props not included: one cat, one paper boat, forty dominoes.",
+ "total": 82.96,
+ "devices": [
+  {
+   "label": "Aqara Motion Sensor P2",
+   "role": "trigger",
+   "price": 26.99,
+   "asin": "B0CT8W9NRB",
+   "review": "matter-motion-sensors"
+  },
+  {
+   "label": "Tapo P125M Smart Plug",
+   "role": "power",
+   "price": 7.99,
+   "asin": "B0BNWGZ545",
+   "review": "matter-smart-plugs"
+  },
+  {
+   "label": "Aqara Door Sensor P2",
+   "role": "trigger",
+   "price": 29.99,
+   "asin": "B0BTL8B72D",
+   "review": "matter-door-sensors"
+  },
+  {
+   "label": "Tapo L535E Color Bulbs",
+   "role": "payoff",
+   "price": 17.99,
+   "asin": "B0CFG9SHPQ",
+   "review": "matter-bulbs"
+  }
+ ],
+ "needs": [
+  "an Amazon Echo that works as a Thread border router (for example Echo 4th Gen) for the two Aqara sensors"
+ ],
+ "rules": [
+  "When the Aqara motion sensor detects motion, turn on the Tapo smart plug.",
+  "When the Aqara door sensor opens, set the Tapo bulbs to orange."
+ ],
+ "caveats": [],
+ "video": ""
+}
