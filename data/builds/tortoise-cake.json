@@ -3,9 +3,9 @@
  "title": "Shellbert's 100th",
  "platform": "Hubitat",
  "checked": "2026-12-03",
- "hook": "Shellbert the tortoise turned 100 and can't blow out his own candles. We spent $163.83 on smart home gear to do it for him.",
+ "hook": "Shellbert the tortoise turned 100 and can't blow out his own candles. We spent $149.58 on smart home gear (plus the hub) to do it for him.",
  "extra": "Props not included: one toy train, one watering can, one lettuce cake, one tortoise.",
- "total": 163.83,
+ "total": 149.58,
  "devices": [
   {
    "label": "SONOFF AirGuard CO2 Monitor",
@@ -15,11 +15,11 @@
    "review": "matter-air-quality-monitors"
   },
   {
-   "label": "Tapo P210M Outlet",
+   "label": "Tapo P125M Smart Plug",
    "role": "power",
-   "price": 25.99,
-   "asin": "B0DLLQR3K7",
-   "review": "matter-outlets"
+   "price": 11.74,
+   "asin": "B0BNWGZ545",
+   "review": "matter-smart-plugs"
   },
   {
    "label": "Shelly Flood Gen4 Sensor",
@@ -37,16 +37,15 @@
   }
  ],
  "needs": [
-  "a Hubitat Elevation hub: C-8 or C-8 Pro (Matter for the SONOFF and Tapo, Z-Wave for the Zooz; Z-Wave Long Range needs a C-8 or newer)",
+  "a Hubitat Elevation hub with Matter and Z-Wave (C-5 or newer; the C-8 Pro was $229.95 on Amazon on 2026-12-03)",
   "Hubitat platform 2.4.4 or later (adds the AirGuard CO2 to the compatibility list and the native Shelly Flood Gen4 Wi-Fi driver)"
  ],
  "rules": [
-  "Rule Machine: when the SONOFF AirGuard's carbon dioxide value rises above 1000 ppm, turn on the Tapo outlet (the toy train is plugged into it).",
+  "Rule Machine: when the SONOFF AirGuard's carbon dioxide value rises above 1000 ppm, turn on the Tapo plug (the toy train is plugged into it).",
   "Rule Machine: when the Shelly Flood sensor reports water wet, play a sound on the Zooz ZSE50 (Sound Chime > Play Sound)."
  ],
  "caveats": [
-  "The Tapo P210M is Matter-certified and Hubitat pairs Matter-over-Wi-Fi devices, but it isn't on Hubitat's compatibility list yet, so treat it as \"should work over Matter\".",
-  "The ZSE50 ships with 25 tones; for an actual fanfare, upload your own MP3 to it.",
+  "The ZSE50 ships with 25 numbered tones and can also play MP3 or WAV files, so for an actual fanfare, load one and pick its sound number.",
   "Please don't pour water on a cake with lit candles near electronics. The tortoise stayed dry."
  ],
  "video": ""
