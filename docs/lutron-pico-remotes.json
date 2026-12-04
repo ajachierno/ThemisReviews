@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#lutron-clear-connect"
  },
  "product_type": "Buttons and remotes",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,15 +36,15 @@
    "label": "Best Overall",
    "asin": "B00JR202JQ",
    "name": "Lutron Pico wall-mounting kit",
-   "price": 38.75,
-   "why": "Highest score on the page (99): 4.9 stars from 417 reviews, $38.75."
+   "price": 39.95,
+   "why": "Highest score on the page (99): 4.9 stars from 418 reviews, $39.95."
   },
   {
    "label": "Best Wall Kit",
    "asin": "B07HM6L48C",
    "name": "Lutron Caseta 3-way dimmer kit",
    "price": 74.95,
-   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,067 reviews, $74.95."
+   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,070 reviews, $74.95."
   },
   {
    "label": "Best Starter Kit",
@@ -62,10 +62,10 @@
    "name": "Lutron Pico Remote Wall-Mounting Kit: Wireless Remote, Bracket & Wallplate",
    "brand": "Lutron",
    "model": "Pico wall-mounting kit",
-   "price": 38.75,
+   "price": 39.95,
    "currency": "USD",
    "rating": 4.9,
-   "reviews_count": 417,
+   "reviews_count": 418,
    "score": 99,
    "awards": [
     "Best Overall"
@@ -88,8 +88,8 @@
     "No wiring needed"
    ],
    "cons": [
-    "$38.75",
-    "Only 417 reviews",
+    "$39.95",
+    "Only 418 reviews",
     "Caseta devices only"
    ],
    "specs": {
@@ -116,7 +116,7 @@
    "price": 74.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3067,
+   "reviews_count": 3070,
    "score": 97,
    "awards": [
     "Best Wall Kit"
@@ -138,7 +138,7 @@
    "verdict": "A dimmer and Pico together for a 3-way setup without new wiring.",
    "pros": [
     "Dimmer, Pico, and bracket",
-    "3,067 reviews, 1K+ bought in the past month",
+    "3,070 reviews, 1K+ bought in the past month",
     "Works with Alexa, Apple, and Google through the hub"
    ],
    "cons": [
@@ -193,7 +193,7 @@
    "pros": [
     "No wiring at all",
     "Dimmer or switch mode",
-    "1,826 reviews"
+    "1,829 reviews"
    ],
    "cons": [
     "$54.95",
@@ -217,55 +217,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0CJ6FCGWB",
-   "name": "Lutron Pico Paddle Remote Wall-Mount Kit: Remote, Wallplate, & Bracket",
-   "brand": "Lutron",
-   "model": "Paddle Pico wall-mount kit",
-   "price": 39.95,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 88,
-   "score": 93,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "The paddle Pico with a bracket and matching Claro wallplate.",
-   "pros": [
-    "Complete wall kit",
-    "Matches Claro and Diva",
-    "Wire label stickers included"
-   ],
-   "cons": [
-    "Only 88 reviews",
-    "Sold by a reseller",
-    "$39.95"
-   ],
-   "specs": {
-    "controls": "Caseta switches and dimmers",
-    "buttons": "Paddle",
-    "included": "Paddle Pico, bracket, Claro wallplate",
-    "hub": "No"
-   },
-   "features": {
-    "mount": true,
-    "no_hub": true,
-    "bundle": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61lnfICZS0L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CJ6FCGWB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B0CJ6FCGWB"
-  },
-  {
-   "rank": 5,
    "asin": "B085D7LKDZ",
    "name": "Lutron Pico Remote for Caseta Smart Switch, 2-Button Control, Remote",
    "brand": "Lutron",
@@ -273,7 +224,7 @@
    "price": 53.52,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1494,
+   "reviews_count": 1495,
    "score": 89,
    "awards": [],
    "works_with": [
@@ -313,7 +264,7 @@
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B085D7LKDZ"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B00KLAXFQ0",
    "name": "Lutron Pico Remote for Caseta Smart Dimmer Switch, 3-Button Control",
    "brand": "Lutron",
@@ -321,7 +272,7 @@
    "price": 24.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2853,
+   "reviews_count": 2855,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -337,7 +288,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "The Pico most people need: on, off, and dimming for any Caseta dimmer.",
    "pros": [
-    "4.8 stars from 2,853 reviews",
+    "4.8 stars from 2,855 reviews",
     "Dims and brightens",
     "1K+ bought in the past month, sold by Amazon"
    ],
@@ -362,7 +313,7 @@
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B00KLAXFQ0"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B00KLAXOE8",
    "name": "Lutron Pico Remote for Caseta Smart Switch, Wireless 2-Button Switch",
    "brand": "Lutron",
@@ -370,7 +321,7 @@
    "price": 25.89,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1494,
+   "reviews_count": 1495,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -411,7 +362,7 @@
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B00KLAXOE8"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B07NQDT39V",
    "name": "Lutron Pico Remote for Caseta Smart Fan Speed Control, 3 Button Control",
    "brand": "Lutron",
@@ -419,7 +370,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 634,
+   "reviews_count": 635,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -460,7 +411,7 @@
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B07NQDT39V"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0CJ6FDN63",
    "name": "Lutron Paddle Pico Remote for Caseta Smart Dimmers/Switches",
    "brand": "Lutron",
@@ -468,7 +419,7 @@
    "price": 24.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 191,
+   "reviews_count": 196,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -489,7 +440,7 @@
     "500+ bought in the past month"
    ],
    "cons": [
-    "Only 191 reviews",
+    "Only 196 reviews",
     "Preset feature may need a hub firmware update",
     "Remote only"
    ],
@@ -509,7 +460,7 @@
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#B0CJ6FDN63"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B01LC7O9MY",
    "name": "Lutron Pico Remote for Audio, Works with Sonos (Smart Hub Required)",
    "brand": "Lutron",
@@ -566,7 +517,7 @@
    "price": 53.25,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 2853,
+   "reviews_count": 2855,
    "flag": "Same Pico, about double the price",
    "verdict": "This listing has the same title and bullets as the $24.95 Pico, but costs $53.25 and never says how many are in the box.",
    "reasons": [
@@ -599,6 +550,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Dropped Lutron Paddle Pico wall-mount kit.",
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Removed the Paddle Pico wall-mount kit: its Amazon listing now sells the plain Paddle Pico ($24.95) with no bracket or wallplate. Pico wall-mounting kit $38.75 -> $39.95. Other picks kept; prices and ratings re-checked."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

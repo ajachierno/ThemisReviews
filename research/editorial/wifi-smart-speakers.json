@@ -4,7 +4,7 @@
     "sound": 0.35,
     "display": 0.3
   },
-  "systems_note": "Echo speakers run Alexa; the Echo Dot Max has a smart home hub built in. Nest speakers run Google Assistant. Sonos Era 100 has Alexa built in.",
+  "systems_note": "Echo speakers run Alexa; the Echo Dot Max, Echo Studio and newest Echo Dot have a smart home hub built in. Nest speakers run Google Assistant. Sonos Era 100 has Alexa built in.",
   "spec_fields": [
     {
       "key": "assistant",
@@ -72,7 +72,7 @@
     {
       "asin": "B09B8V1LZ3",
       "brand": "Amazon",
-      "model": "Echo Dot (newest)",
+      "model": "Echo Dot (5th gen)",
       "systems": [
         "alexa"
       ],
@@ -88,7 +88,7 @@
       "verdict": "A smart speaker for most rooms: cheap, small, and the most-reviewed speaker on Amazon.",
       "pros": [
         "$79.99",
-        "202,855 reviews at 4.7 stars",
+        "203,001 reviews at 4.7 stars",
         "Built-in motion and temperature sensors trigger routines",
         "Sold by Amazon"
       ],
@@ -118,7 +118,7 @@
       "verdict": "The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.",
       "pros": [
         "Built-in smart home hub, no separate hub needed",
-        "Nearly 3x the bass of the Echo Dot",
+        "Nearly 2x the bass of the newest Echo Dot, per the listing",
         "Extends eero Wi-Fi",
         "10K+ bought in the past month"
       ],
@@ -148,7 +148,7 @@
       "pros": [
         "Clock, weather, and song titles on screen",
         "Wake-up routines with gradual light",
-        "47,525 reviews at 4.5 stars"
+        "47,638 reviews at 4.5 stars"
       ],
       "cons": [
         "Small screen, no video",
@@ -214,6 +214,7 @@
       ]
     },
     {
+      "name": "Google Nest Audio Smart Speaker, Chalk (reseller listing)",
       "asin": "B0CL7P33RH",
       "brand": "Google",
       "model": "Nest Audio (reseller)",
@@ -239,6 +240,94 @@
         "Sold by a reseller at $129.99",
         "Only 349 reviews on this listing",
         "Buying from the Google Store is usually cheaper"
+      ]
+    },
+    {
+      "asin": "B0DMQ1QMVV",
+      "brand": "Amazon",
+      "model": "Echo Studio (newest)",
+      "systems": [
+        "alexa"
+      ],
+      "specs": {
+        "assistant": "Alexa",
+        "extras": "Dolby Atmos, built-in smart home hub, eero Wi-Fi extender, room adaptation"
+      },
+      "features": {
+        "hub": true,
+        "sound": true,
+        "display": false
+      },
+      "verdict": "Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.",
+      "pros": [
+        "Dolby Atmos and spatial audio",
+        "Built-in smart home hub",
+        "Tunes itself to the room",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "$219.99",
+        "4.0 stars from 1,568 reviews",
+        "Alexa only"
+      ]
+    },
+    {
+      "name": "Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White",
+      "asin": "B0GFQH35ZY",
+      "brand": "Amazon",
+      "model": "Echo Dot (newest, with hub)",
+      "systems": [
+        "alexa"
+      ],
+      "specs": {
+        "assistant": "Alexa",
+        "extras": "Built-in smart home hub, eero Wi-Fi extender, stereo pairing"
+      },
+      "features": {
+        "hub": true,
+        "sound": false,
+        "display": false
+      },
+      "verdict": "The newest Echo Dot, and the first one with a smart home hub built in.",
+      "pros": [
+        "Built-in smart home hub",
+        "1.5x the bass of the previous Echo Dot, per the listing",
+        "Adds up to 1,000 sq. ft. to an eero network",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "$99.99, $20 more than the 5th-gen Echo Dot",
+        "Only 122 reviews so far",
+        "Alexa only"
+      ]
+    },
+    {
+      "asin": "B09B2SBHQK",
+      "brand": "Amazon",
+      "model": "Echo Show 5 (newest)",
+      "systems": [
+        "alexa"
+      ],
+      "specs": {
+        "assistant": "Alexa",
+        "extras": "5.5-inch screen, 2 MP camera with shutter"
+      },
+      "features": {
+        "hub": false,
+        "sound": false,
+        "display": true
+      },
+      "verdict": "A small Alexa screen for a nightstand or kitchen counter, with video calls and camera feeds.",
+      "pros": [
+        "5.5-inch screen for video, cameras, and photos",
+        "74,742 reviews at 4.2 stars",
+        "Built-in camera with a shutter",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "$99.99",
+        "No built-in hub",
+        "Alexa only"
       ]
     }
   ],

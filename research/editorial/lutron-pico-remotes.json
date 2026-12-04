@@ -38,9 +38,29 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Wall Kit", "kind": "budget", "rule": {"type": "feature", "key": "mount"}},
-    {"label": "Best Starter Kit", "kind": "special", "rule": {"type": "feature", "key": "bundle"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Wall Kit",
+      "kind": "budget",
+      "rule": {
+        "type": "feature",
+        "key": "mount"
+      }
+    },
+    {
+      "label": "Best Starter Kit",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "bundle"
+      }
+    }
   ],
   "products": [
     {
@@ -64,7 +84,7 @@
       },
       "verdict": "The Pico most people need: on, off, and dimming for any Caseta dimmer.",
       "pros": [
-        "4.8 stars from 2,853 reviews",
+        "4.8 stars from 2,855 reviews",
         "Dims and brightens",
         "1K+ bought in the past month, sold by Amazon"
       ],
@@ -131,7 +151,7 @@
         "500+ bought in the past month"
       ],
       "cons": [
-        "Only 191 reviews",
+        "Only 196 reviews",
         "Preset feature may need a hub firmware update",
         "Remote only"
       ]
@@ -162,40 +182,9 @@
         "No wiring needed"
       ],
       "cons": [
-        "$38.75",
-        "Only 417 reviews",
+        "$39.95",
+        "Only 418 reviews",
         "Caseta devices only"
-      ]
-    },
-    {
-      "asin": "B0CJ6FCGWB",
-      "brand": "Lutron",
-      "model": "Paddle Pico wall-mount kit",
-      "systems": [
-        "home-assistant",
-        "apple-home"
-      ],
-      "specs": {
-        "controls": "Caseta switches and dimmers",
-        "buttons": "Paddle",
-        "included": "Paddle Pico, bracket, Claro wallplate",
-        "hub": "No"
-      },
-      "features": {
-        "mount": true,
-        "no_hub": true,
-        "bundle": true
-      },
-      "verdict": "The paddle Pico with a bracket and matching Claro wallplate.",
-      "pros": [
-        "Complete wall kit",
-        "Matches Claro and Diva",
-        "Wire label stickers included"
-      ],
-      "cons": [
-        "Only 88 reviews",
-        "Sold by a reseller",
-        "$39.95"
       ]
     },
     {
@@ -223,7 +212,7 @@
       "verdict": "A dimmer and Pico together for a 3-way setup without new wiring.",
       "pros": [
         "Dimmer, Pico, and bracket",
-        "3,067 reviews, 1K+ bought in the past month",
+        "3,070 reviews, 1K+ bought in the past month",
         "Works with Alexa, Apple, and Google through the hub"
       ],
       "cons": [
@@ -258,7 +247,7 @@
       "pros": [
         "No wiring at all",
         "Dimmer or switch mode",
-        "1,826 reviews"
+        "1,829 reviews"
       ],
       "cons": [
         "$54.95",
