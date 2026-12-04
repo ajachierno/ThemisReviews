@@ -39,10 +39,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Home Tanks", "kind": "premium", "rule": {"type": "feature", "key": "big"}},
-    {"label": "Best Anywhere Alerts", "kind": "special", "rule": {"type": "feature", "key": "range"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Home Tanks",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "big"
+      }
+    },
+    {
+      "label": "Best Anywhere Alerts",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "range"
+      }
+    }
   ],
   "products": [
     {
@@ -65,7 +91,7 @@
       },
       "verdict": "The standard for grill and RV tanks: it reads the level through the steel.",
       "pros": [
-        "2,861 reviews",
+        "2,868 reviews",
         "No tools to install",
         "Works with Mopeka's Wi-Fi bridge"
       ],
@@ -97,7 +123,7 @@
       "pros": [
         "99.5% accuracy",
         "Up to 5-year battery",
-        "4.2 stars"
+        "4.3 stars"
       ],
       "cons": [
         "North America only",
@@ -130,7 +156,7 @@
         "Replaceable battery"
       ],
       "cons": [
-        "$159.99",
+        "$199.99",
         "Wi-Fi bridge sold separately",
         "North America only"
       ]
@@ -166,7 +192,8 @@
       ]
     },
     {
-      "asin": "B0FBSQV5HR", "name": "Senso4s Wireless Propane Tank Gauge Sensor, Bluetooth Level Indicator for Steel, Aluminum and Composite Cylinders",
+      "asin": "B0FBSQV5HR",
+      "name": "Senso4s Wireless Propane Tank Gauge Sensor, Bluetooth Level Indicator for Steel, Aluminum and Composite Cylinders",
       "brand": "Senso4s",
       "model": "Wireless Propane Tank Gauge",
       "systems": [],
@@ -193,36 +220,6 @@
         "3.7 stars",
         "Only 30 reviews",
         "$69"
-      ]
-    },
-    {
-      "asin": "B07NRC2W4C", "name": "Flame King Smart Wireless Propane Tank Scale, Bluetooth Gas Gauge with App, 20/30/40 lb Tanks",
-      "brand": "Flame King",
-      "model": "Smart Wireless Propane Tank Scale",
-      "systems": [],
-      "systems_label": "Smart Scale app",
-      "specs": {
-        "type": "Scale under the tank",
-        "tanks": "Most grill tanks",
-        "range": "Bluetooth",
-        "extras": "Battery lasts 3 months to a year"
-      },
-      "features": {
-        "range": false,
-        "big": false,
-        "battery": false,
-        "accuracy": false
-      },
-      "verdict": "The cheapest way to see your grill tank level on your phone.",
-      "pros": [
-        "$19.99",
-        "Sold by Amazon",
-        "Simple setup"
-      ],
-      "cons": [
-        "3.4 stars",
-        "Short battery life",
-        "Bluetooth range only"
       ]
     }
   ],

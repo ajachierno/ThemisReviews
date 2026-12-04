@@ -3,7 +3,7 @@
  "page_url": "https://themisreviews.com/thread-border-routers.html",
  "json_url": "https://themisreviews.com/thread-border-routers.json",
  "slug": "thread-border-routers",
- "title": "The 9 Best Thread Border Routers",
+ "title": "The 7 Best Thread Border Routers",
  "subtitle": "The speakers, routers, hubs, and USB sticks that put Thread devices on your network.",
  "intro": "We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.",
  "protocol": {
@@ -38,28 +38,28 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 143.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,750 reviews, $143.99."
+   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $143.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0FMJD288B",
-   "name": "SONOFF Dongle Plus MG24",
-   "price": 38.97,
-   "why": "Highest score (76) among the cheapest third of picks (up to $38.97 each): 4.6 stars from 848 reviews, $38.97."
+   "asin": "B0DWK8318H",
+   "name": "Aqara Hub M100",
+   "price": 47.99,
+   "why": "Highest score (85) among the cheapest third of picks (up to $47.99 each): 3.8 stars from 1,094 reviews, $47.99."
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 62.99,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 432 reviews, $62.99."
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $62.99."
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0DWK8318H",
-   "name": "Aqara Hub M100",
-   "price": 47.99,
-   "why": "Highest score (85) among picks that work with Home Assistant: 3.8 stars from 1,087 reviews, $47.99."
+   "asin": "B0FMJH4DPN",
+   "name": "SONOFF Dongle Max (Dongle-M)",
+   "price": 43.66,
+   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $43.66."
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -73,7 +73,7 @@
    "price": 143.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1750,
+   "reviews_count": 1752,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -99,7 +99,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,750 reviews"
+    "1,752 reviews"
    ],
    "cons": [
     "$143.99",
@@ -131,7 +131,7 @@
    "price": 62.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 432,
+   "reviews_count": 434,
    "score": 91,
    "awards": [
     "Best Standalone Hub"
@@ -162,7 +162,7 @@
    "cons": [
     "Up to 40 Thread devices, fewer than the M3's 127",
     "Zigbee for Aqara devices only",
-    "4.0 stars from 432 reviews"
+    "4.0 stars from 434 reviews"
    ],
    "specs": {
     "type": "Hub",
@@ -189,7 +189,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10657,
+   "reviews_count": 10661,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -201,12 +201,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "If you need a new router anyway, this one adds Thread and Zigbee without another box.",
    "pros": [
     "Thread and Zigbee hub built in, per the listing",
     "Gigabit Wi-Fi 6",
-    "4.4 stars from 10,657 reviews",
+    "4.4 stars from 10,661 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -288,10 +288,10 @@
    "price": 47.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1087,
+   "reviews_count": 1094,
    "score": 85,
    "awards": [
-    "Best for Home Assistant"
+    "Best Budget"
    ],
    "works_with": [
     "Home Assistant",
@@ -347,7 +347,9 @@
    "rating": 4.3,
    "reviews_count": 766,
    "score": 77,
-   "awards": [],
+   "awards": [
+    "Best for Home Assistant"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -396,9 +398,7 @@
    "rating": 4.6,
    "reviews_count": 848,
    "score": 76,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant"
    ],
@@ -435,104 +435,6 @@
    "image": "https://m.media-amazon.com/images/I/41cndlAw3bL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-border-routers.html#B0FMJD288B"
-  },
-  {
-   "rank": 8,
-   "asin": "B0G2LTBM1M",
-   "name": "SONOFF Zigbee 3.0 & Thread USB Dongle (Dongle-LMG21)",
-   "brand": "SONOFF",
-   "model": "Dongle Lite (MG21)",
-   "price": 24.9,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 523,
-   "score": 76,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "The cheapest Thread radio for Home Assistant, at $24.90.",
-   "pros": [
-    "$24.90",
-    "Thread RCP firmware available",
-    "Compact, with an extension cable"
-   ],
-   "cons": [
-    "Internal antenna",
-    "Older MG21 chip",
-    "Needs Home Assistant"
-   ],
-   "specs": {
-    "type": "USB stick",
-    "controller": false,
-    "radios": "Zigbee (one at a time)",
-    "needs": "Home Assistant OpenThread Border Router"
-   },
-   "features": {
-    "standalone": false,
-    "matter_controller": false,
-    "extra_radios": true,
-    "network": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51z07OVe5+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G2LTBM1M?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-border-routers.html#B0G2LTBM1M"
-  },
-  {
-   "rank": 9,
-   "asin": "B0H5HYZ3LP",
-   "name": "SONOFF Zigbee USB Dongle Plus CC2674P10(Dongle-PP10)",
-   "brand": "SONOFF",
-   "model": "Dongle Plus PP10",
-   "price": 35.9,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 128,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A high-power stick that names the OpenThread Border Router as a supported platform.",
-   "pros": [
-    "Works with OpenThread Border Router, per the listing",
-    "4.5 dBi antenna, 20 dBm output",
-    "2-year warranty"
-   ],
-   "cons": [
-    "Only 126 reviews",
-    "Ships with Zigbee firmware; Thread needs a flash",
-    "Needs a computer"
-   ],
-   "specs": {
-    "type": "USB stick",
-    "controller": false,
-    "radios": "Zigbee (one at a time)",
-    "needs": "Home Assistant or OTBR"
-   },
-   "features": {
-    "standalone": false,
-    "matter_controller": false,
-    "extra_radios": true,
-    "network": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61YdfBJjNPL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H5HYZ3LP?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-border-routers.html#B0H5HYZ3LP"
   }
  ],
  "avoid": [
@@ -544,7 +446,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1164,
+   "reviews_count": 1166,
    "flag": "Reseller import bundle priced above Google's list price",
    "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $119.99.",
    "reasons": [
@@ -579,7 +481,10 @@
   {
    "date": "2026-12-04",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped SONOFF Dongle Plus PP10, SONOFF Dongle Lite (MG21).",
+    "New Best Budget: Aqara Hub M100.",
+    "New Best for Home Assistant: SONOFF Dongle Max (Dongle-M)."
    ]
   },
   {

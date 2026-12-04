@@ -49,9 +49,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Ethernet (PoE)", "kind": "special", "rule": {"type": "feature", "key": "ethernet"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Ethernet (PoE)",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "ethernet"
+      }
+    }
   ],
   "products": [
     {
@@ -78,11 +97,11 @@
       "pros": [
         "24 x 24 mm with a case",
         "Supported by ESPHome's ready-made Bluetooth proxy",
-        "$15.10, 500+ bought in the past month"
+        "$15.47, 500+ bought in the past month"
       ],
       "cons": [
         "Wi-Fi only",
-        "Only 82 reviews",
+        "Only 84 reviews",
         "Sold by a reseller"
       ]
     },
@@ -106,14 +125,14 @@
         "ethernet": false,
         "usb_c": true
       },
-      "verdict": "The newer ESP36-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
+      "verdict": "The newer ESP41-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
       "pros": [
-        "ESP36-S3 with 8 MB flash",
+        "ESP41-S3 with 8 MB flash",
         "Cased, with an IR LED and RGB LED",
         "4.8 stars, sold by M5Stack"
       ],
       "cons": [
-        "Only 36 reviews",
+        "Only 41 reviews",
         "Wi-Fi only",
         "Needs your own ESPHome config"
       ]
@@ -216,7 +235,8 @@
       ]
     },
     {
-      "asin": "B08D5ZD528", "name": "Aitrip ESP-WROOM-32 ESP32 Development Board, Dual-Mode WiFi + Bluetooth (3 Pack)",
+      "asin": "B08D5ZD528",
+      "name": "Aitrip ESP-WROOM-32 ESP32 Development Board, Dual-Mode WiFi + Bluetooth (3 Pack)",
       "brand": "Aitrip",
       "model": "ESP-WROOM-32 board",
       "systems": [
@@ -237,7 +257,7 @@
       },
       "verdict": "The most-reviewed generic ESP32 board here.",
       "pros": [
-        "1,292 reviews",
+        "1,294 reviews",
         "1K+ bought in the past month",
         "Works with generic ESP32 proxy firmware"
       ],
@@ -271,11 +291,11 @@
       "pros": [
         "6 boards for $29.96",
         "USB-C",
-        "400+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "No cases",
-        "Only 87 reviews",
+        "Only 88 reviews",
         "Sold by a reseller"
       ]
     },
@@ -309,11 +329,12 @@
       "cons": [
         "Check which of the four versions you're buying",
         "Needs your own ESPHome config",
-        "Only 49 reviews"
+        "Only 51 reviews"
       ]
     },
     {
-      "asin": "B0DKJ21JD4", "name": "Waveshare ESP32-S3 ETH Development Board, 10/100 RJ45 Ethernet, PoE, OV2640 Camera Support",
+      "asin": "B0DKJ21JD4",
+      "name": "Waveshare ESP32-S3 ETH Development Board, 10/100 RJ45 Ethernet, PoE, OV2640 Camera Support",
       "brand": "Waveshare",
       "model": "ESP32-S3 ETH (camera + PoE)",
       "systems": [

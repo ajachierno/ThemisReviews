@@ -13,7 +13,7 @@
  },
  "product_type": "Range extenders",
  "data_captured": "2026-12-04",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -52,7 +52,7 @@
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3",
    "price": 14.99,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 76 reviews, $14.99."
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 81 reviews, $14.99."
   }
  ],
  "systems_note": "Any mains-powered Zigbee device repeats the mesh; these are sold partly for that. The LinkTap extender only works with LinkTap's own gateway.",
@@ -84,12 +84,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The simplest fix for Zigbee dead spots.",
    "pros": [
     "Purpose-built repeater",
     "4.5 stars",
-    "300+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "Does nothing else",
@@ -138,7 +138,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "600+ bought in past month",
    "verdict": "Repeat the mesh and switch a lamp, with energy tracking, for $12.99.",
    "pros": [
     "$12.99",
@@ -174,7 +174,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 76,
+   "reviews_count": 81,
    "score": 86,
    "awards": [
     "Best Multi-Use"
@@ -192,12 +192,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The newer plug, with an enhanced radio for repeating.",
    "pros": [
     "Enhanced repeater radio",
     "±1% power monitoring",
-    "500+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "Only 77 reviews",
@@ -228,7 +228,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 256,
+   "reviews_count": 258,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -244,7 +244,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Three devices in one plug: night light, motion sensor, and repeater.",
    "pros": [
     "Motion and light sensors",
@@ -253,7 +253,7 @@
    ],
    "cons": [
     "$29.99",
-    "Only 256 reviews",
+    "Only 258 reviews",
     "Hub required"
    ],
    "specs": {
@@ -334,6 +334,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

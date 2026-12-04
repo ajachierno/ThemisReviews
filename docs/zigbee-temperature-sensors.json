@@ -38,14 +38,14 @@
    "asin": "B0G56QWSSZ",
    "name": "SONOFF SNZB-02DR2 AirGuard TH",
    "price": 14.9,
-   "why": "Highest score on the page (95): 4.4 stars from 809 reviews, $14.90."
+   "why": "Highest score on the page (95): 4.4 stars from 842 reviews, $14.90."
   },
   {
    "label": "Best Budget",
    "asin": "B0BYZP8NK2",
    "name": "SONOFF SNZB-02D",
    "price": 15.9,
-   "why": "Highest score (89) among the cheapest third of picks (up to $19.90 each): 4.3 stars from 3,519 reviews, $15.90."
+   "why": "Highest score (89) among the cheapest third of picks (up to $19.90 each): 4.3 stars from 3,563 reviews, $15.90."
   }
  ],
  "systems_note": null,
@@ -59,7 +59,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 809,
+   "reviews_count": 842,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -77,17 +77,17 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "600+ bought in past month",
    "verdict": "A big, readable display with daily highs and lows, and it can show a second room's sensor too.",
    "pros": [
     "3.6 in. display, readable from across a room",
     "Can display another sensor's readings",
     "6 months of history in the app",
-    "$14.90, 300+ bought in the past month"
+    "$14.90, 600+ bought in the past month"
    ],
    "cons": [
     "Bigger than a mini sensor",
-    "Only 809 reviews",
+    "Only 842 reviews",
     "Needs a Zigbee hub"
    ],
    "specs": {
@@ -116,7 +116,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 221,
+   "reviews_count": 233,
    "score": 94,
    "awards": [],
    "works_with": [
@@ -132,7 +132,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "An E-Ink display with time, weather, and a 6-hour trend on screen.",
    "pros": [
     "2.9 in. E-Ink, readable in bright light",
@@ -140,7 +140,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 221 reviews",
+    "Only 233 reviews",
     "$24.90",
     "Weather info needs a hub"
    ],
@@ -163,6 +163,61 @@
   },
   {
    "rank": 3,
+   "asin": "B0FCG88WW6",
+   "name": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor, Waterproof",
+   "brand": "SONOFF",
+   "model": "SNZB-02WD",
+   "price": 25.14,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 653,
+   "score": 90,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "An IP65 waterproof sensor with a display, for greenhouses, bathrooms, and garages.",
+   "pros": [
+    "IP65 waterproof with a breathable membrane",
+    "Magnetic or hanging mount",
+    "4.4 stars",
+    "$25.14"
+   ],
+   "cons": [
+    "Accuracy isn't in the bullets",
+    "Only 653 reviews",
+    "Needs a Zigbee hub"
+   ],
+   "specs": {
+    "display": "LCD",
+    "accuracy": "Not stated in bullets",
+    "extras": "IP65 waterproof",
+    "power": "Battery",
+    "hub": "Zigbee hub"
+   },
+   "features": {
+    "open_zigbee": true,
+    "display": true,
+    "extras": true,
+    "accuracy": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51ULY6-qEoL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0FCG88WW6"
+  },
+  {
+   "rank": 4,
    "asin": "B0BYZP8NK2",
    "name": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor, Zigbee 3.0 Hub Required",
    "brand": "SONOFF",
@@ -170,7 +225,7 @@
    "price": 15.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3519,
+   "reviews_count": 3563,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -189,12 +244,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.",
    "pros": [
     "±0.4°F and ±2% RH stated accuracy",
     "LCD display",
-    "3,519 reviews at 4.3 stars",
+    "3,563 reviews at 4.3 stars",
     "$15.90"
    ],
    "cons": [
@@ -220,61 +275,6 @@
    "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0BYZP8NK2"
   },
   {
-   "rank": 4,
-   "asin": "B0FCG88WW6",
-   "name": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor, Waterproof",
-   "brand": "SONOFF",
-   "model": "SNZB-02WD",
-   "price": 25.14,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 638,
-   "score": 89,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "An IP65 waterproof sensor with a display, for greenhouses, bathrooms, and garages.",
-   "pros": [
-    "IP65 waterproof with a breathable membrane",
-    "Magnetic or hanging mount",
-    "4.3 stars",
-    "$25.14"
-   ],
-   "cons": [
-    "Accuracy isn't in the bullets",
-    "Only 638 reviews",
-    "Needs a Zigbee hub"
-   ],
-   "specs": {
-    "display": "LCD",
-    "accuracy": "Not stated in bullets",
-    "extras": "IP65 waterproof",
-    "power": "Battery",
-    "hub": "Zigbee hub"
-   },
-   "features": {
-    "open_zigbee": true,
-    "display": true,
-    "extras": true,
-    "accuracy": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51ULY6-qEoL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0FCG88WW6"
-  },
-  {
    "rank": 5,
    "asin": "B0FCG8N5NC",
    "name": "SONOFF SNZB-02LD Zigbee Waterproof Temperature Sensor with 1.5 m Stainless Steel Probe, LCD",
@@ -282,9 +282,9 @@
    "model": "SNZB-02LD (probe)",
    "price": 19.9,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1132,
-   "score": 88,
+   "rating": 4.1,
+   "reviews_count": 1170,
+   "score": 87,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -299,17 +299,17 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A probe sensor for fridges, freezers, pools, and ducts that a room sensor can't reach.",
    "pros": [
     "1.5 m stainless steel probe",
     "Reads -40°F to 239°F",
     "IP65 main unit",
-    "1,132 reviews, 600+ bought in the past month"
+    "1,170 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "Temperature only, no humidity",
-    "4.2 stars",
+    "4.1 stars",
     "Needs a Zigbee hub"
    ],
    "specs": {
@@ -338,7 +338,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 466,
+   "reviews_count": 468,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -354,7 +354,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The display version of the THIRDREALITY sensor, running on easy-to-find AAA batteries.",
    "pros": [
     "LCD display",
@@ -392,9 +392,9 @@
    "model": "SNZB-02M AirGuard TH Pressure",
    "price": 19.9,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 280,
-   "score": 82,
+   "rating": 3.9,
+   "reviews_count": 288,
+   "score": 83,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -417,8 +417,8 @@
     "Names SmartThings, Echo, and Home Assistant"
    ],
    "cons": [
-    "Only 280 reviews",
-    "3.8 stars",
+    "Only 288 reviews",
+    "3.9 stars",
     "Display isn't mentioned"
    ],
    "specs": {
@@ -440,60 +440,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0D2NVJTS3",
-   "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor Lite, Hub Required",
-   "brand": "THIRDREALITY",
-   "model": "Temperature and Humidity Sensor Lite",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 515,
-   "score": 81,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "A simple Zigbee 3.0 sensor that pairs straight to an Echo with a Zigbee hub built in.",
-   "pros": [
-    "Works with Echo devices that have a Zigbee hub",
-    "Sensirion sensor",
-    "4.3 stars"
-   ],
-   "cons": [
-    "The Alexa app shows temperature only, not humidity",
-    "No display",
-    "$19.99"
-   ],
-   "specs": {
-    "display": "No display",
-    "accuracy": "Sensirion sensor",
-    "extras": "Matter via THIRDREALITY bridge",
-    "power": "Battery",
-    "hub": "Zigbee hub or Echo with Zigbee"
-   },
-   "features": {
-    "open_zigbee": true,
-    "display": false,
-    "extras": false,
-    "accuracy": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41SEeIXPtmL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D2NVJTS3?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0D2NVJTS3"
-  },
-  {
-   "rank": 9,
    "asin": "B0DWSK5H33",
    "name": "Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control",
    "brand": "Aqara",
@@ -501,7 +447,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 147,
+   "reviews_count": 148,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -519,13 +465,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "700+ bought in past month",
    "verdict": "A climate display with three programmable buttons that works over Zigbee or Matter over Thread.",
    "pros": [
     "Zigbee or Thread, Matter compatible",
     "3 buttons with 9 actions",
     "Large display",
-    "300+ bought in the past month"
+    "700+ bought in the past month"
    ],
    "cons": [
     "3.8 stars",
@@ -550,15 +496,69 @@
    "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0DWSK5H33"
   },
   {
+   "rank": 9,
+   "asin": "B0D2NVJTS3",
+   "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor Lite, Hub Required",
+   "brand": "THIRDREALITY",
+   "model": "Temperature and Humidity Sensor Lite",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 527,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "800+ bought in past month",
+   "verdict": "A simple Zigbee 3.0 sensor that pairs straight to an Echo with a Zigbee hub built in.",
+   "pros": [
+    "Works with Echo devices that have a Zigbee hub",
+    "Sensirion sensor",
+    "4.2 stars"
+   ],
+   "cons": [
+    "The Alexa app shows temperature only, not humidity",
+    "No display",
+    "$19.99"
+   ],
+   "specs": {
+    "display": "No display",
+    "accuracy": "Sensirion sensor",
+    "extras": "Matter via THIRDREALITY bridge",
+    "power": "Battery",
+    "hub": "Zigbee hub or Echo with Zigbee"
+   },
+   "features": {
+    "open_zigbee": true,
+    "display": false,
+    "extras": false,
+    "accuracy": true
+   },
+   "image": "https://m.media-amazon.com/images/I/41SEeIXPtmL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D2NVJTS3?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-temperature-sensors.html#B0D2NVJTS3"
+  },
+  {
    "rank": 10,
    "asin": "B07D37FKGY",
    "name": "Aqara Zigbee Temperature and Humidity Sensor 1 Pack, Thermometer Hygrometer",
    "brand": "Aqara",
    "model": "Temperature and Humidity Sensor",
-   "price": 15.98,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5670,
+   "reviews_count": 6710,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -575,7 +575,7 @@
    "bought_last_month": null,
    "verdict": "The most-reviewed sensor here: tiny, with air pressure too, for homes that already run an Aqara hub.",
    "pros": [
-    "5,670 reviews",
+    "6,710 reviews",
     "Temperature, humidity, and air pressure",
     "Tiny with 3M adhesive",
     "400+ bought in the past month"
@@ -612,7 +612,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 14,
+   "reviews_count": 15,
    "flag": "Bullets describe a door sensor",
    "verdict": "The bullets were copied from a door sensor listing, so you can't tell what this temperature sensor actually does.",
    "reasons": [

@@ -13,7 +13,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-04",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0D8T53CQ5",
    "name": "ELEGOO ESP-32 dev boards (3-pack)",
    "price": 19.99,
-   "why": "Highest score on the page (84): 4.7 stars from 578 reviews, $19.99."
+   "why": "Highest score on the page (84): 4.7 stars from 582 reviews, $19.99."
   },
   {
    "label": "Best Budget",
    "asin": "B08D5ZD528",
    "name": "Aitrip ESP-WROOM-32 board",
    "price": 16.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,292 reviews, $16.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,294 reviews, $16.99."
   },
   {
    "label": "Best Ethernet (PoE)",
    "asin": "B0DKXFB7PW",
    "name": "UeeKKoo ESP32-S3 PoE Ethernet board",
    "price": 30.71,
-   "why": "Highest score of the picks that fit this award (74): 4.6 stars from 49 reviews, $30.71."
+   "why": "Highest score of the picks that fit this award (74): 4.6 stars from 51 reviews, $30.71."
   }
  ],
  "systems_note": "Bluetooth proxies run ESPHome and work only with Home Assistant.",
@@ -66,7 +66,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 578,
+   "reviews_count": 582,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -115,11 +115,11 @@
    "name": "M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey",
    "brand": "M5Stack",
    "model": "ATOM Lite",
-   "price": 15.1,
+   "price": 15.47,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 82,
-   "score": 83,
+   "reviews_count": 84,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -135,11 +135,11 @@
    "pros": [
     "24 x 24 mm with a case",
     "Supported by ESPHome's ready-made Bluetooth proxy",
-    "$15.10, 500+ bought in the past month"
+    "$15.47, 500+ bought in the past month"
    ],
    "cons": [
     "Wi-Fi only",
-    "Only 82 reviews",
+    "Only 84 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -168,7 +168,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1292,
+   "reviews_count": 1294,
    "score": 77,
    "awards": [
     "Best Budget"
@@ -185,7 +185,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "The most-reviewed generic ESP32 board here.",
    "pros": [
-    "1,292 reviews",
+    "1,294 reviews",
     "1K+ bought in the past month",
     "Works with generic ESP32 proxy firmware"
    ],
@@ -213,6 +213,56 @@
   },
   {
    "rank": 4,
+   "asin": "B0D6S1LD1G",
+   "name": "M5Stack Official ATOMS3 Lite ESP32S3 Dev Kit",
+   "brand": "M5Stack",
+   "model": "ATOMS3 Lite",
+   "price": 14.9,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 41,
+   "score": 76,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "The newer ESP41-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
+   "pros": [
+    "ESP41-S3 with 8 MB flash",
+    "Cased, with an IR LED and RGB LED",
+    "4.8 stars, sold by M5Stack"
+   ],
+   "cons": [
+    "Only 41 reviews",
+    "Wi-Fi only",
+    "Needs your own ESPHome config"
+   ],
+   "specs": {
+    "chip": "ESP32-S3",
+    "connection": "Wi-Fi",
+    "case": true,
+    "setup": "ESPHome (custom config)",
+    "pack": "1"
+   },
+   "features": {
+    "case": true,
+    "ready_firmware": false,
+    "ethernet": false,
+    "usb_c": true
+   },
+   "image": "https://m.media-amazon.com/images/I/5163fMrXJmL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D6S1LD1G?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0D6S1LD1G"
+  },
+  {
+   "rank": 5,
    "asin": "B0D2NKVB34",
    "name": "Seeed Studio XIAO ESP32C6-2.4 GHz WiFi 6, Bluetooth 5.3, Zigbee, Thread (802.15.4), ESP Rain Maker, AWS IoT, Support Microsoft Azure, Smart Home",
    "brand": "Seeed Studio",
@@ -220,7 +270,7 @@
    "price": 11.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 175,
+   "reviews_count": 178,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -263,7 +313,7 @@
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0D2NKVB34"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0DSZBH9N9",
    "name": "6-Pack ESP32-DevKitC-32 Development Board, Type-C, 38-Pin",
    "brand": "XKD",
@@ -271,7 +321,7 @@
    "price": 29.96,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 87,
+   "reviews_count": 88,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -283,16 +333,16 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Six USB-C ESP32 boards for about $5 each.",
    "pros": [
     "6 boards for $29.96",
     "USB-C",
-    "400+ bought in the past month"
+    "500+ bought in the past month"
    ],
    "cons": [
     "No cases",
-    "Only 87 reviews",
+    "Only 88 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -313,56 +363,6 @@
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DSZBH9N9"
   },
   {
-   "rank": 6,
-   "asin": "B0D6S1LD1G",
-   "name": "M5Stack Official ATOMS3 Lite ESP32S3 Dev Kit",
-   "brand": "M5Stack",
-   "model": "ATOMS3 Lite",
-   "price": 14.9,
-   "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 36,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "The newer ESP36-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
-   "pros": [
-    "ESP36-S3 with 8 MB flash",
-    "Cased, with an IR LED and RGB LED",
-    "4.8 stars, sold by M5Stack"
-   ],
-   "cons": [
-    "Only 36 reviews",
-    "Wi-Fi only",
-    "Needs your own ESPHome config"
-   ],
-   "specs": {
-    "chip": "ESP32-S3",
-    "connection": "Wi-Fi",
-    "case": true,
-    "setup": "ESPHome (custom config)",
-    "pack": "1"
-   },
-   "features": {
-    "case": true,
-    "ready_firmware": false,
-    "ethernet": false,
-    "usb_c": true
-   },
-   "image": "https://m.media-amazon.com/images/I/5163fMrXJmL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D6S1LD1G?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0D6S1LD1G"
-  },
-  {
    "rank": 7,
    "asin": "B0DKXFB7PW",
    "name": "ESP32-S3 PoE Ethernet Development Board, with POE Module, 240MHz",
@@ -371,7 +371,7 @@
    "price": 30.71,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 49,
+   "reviews_count": 51,
    "score": 74,
    "awards": [
     "Best Ethernet (PoE)"
@@ -396,7 +396,7 @@
    "cons": [
     "Check which of the four versions you're buying",
     "Needs your own ESPHome config",
-    "Only 49 reviews"
+    "Only 51 reviews"
    ],
    "specs": {
     "chip": "ESP32-S3",
@@ -424,7 +424,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 129,
+   "reviews_count": 133,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
    "price": 10.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 71,
+   "reviews_count": 77,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -582,6 +582,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

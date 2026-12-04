@@ -51,13 +51,33 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Hue Homes", "kind": "premium", "rule": {"type": "brand", "key": "Philips Hue"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Hue Homes",
+      "kind": "premium",
+      "rule": {
+        "type": "brand",
+        "key": "Philips Hue"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0BPY2KRHH", "name": "THIRDREALITY Zigbee Smart Plug with Real-Time Power Monitoring, 15A, Zigbee Repeater",
+      "asin": "B0BPY2KRHH",
+      "name": "THIRDREALITY Zigbee Smart Plug with Real-Time Power Monitoring, 15A, Zigbee Repeater",
       "brand": "THIRDREALITY",
       "model": "Zigbee smart plug (power monitoring)",
       "systems": [
@@ -82,7 +102,7 @@
         "Real-time power monitoring",
         "Pairs with Echo (4th gen), Echo Show 10, and other Zigbee hubs",
         "Doesn't block the second outlet",
-        "300+ bought in the past month"
+        "600+ bought in the past month"
       ],
       "cons": [
         "Needs a Zigbee hub",
@@ -91,7 +111,8 @@
       ]
     },
     {
-      "asin": "B0G4VZB6NC", "name": "THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater",
+      "asin": "B0G4VZB6NC",
+      "name": "THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater",
       "brand": "THIRDREALITY",
       "model": "Smart Plug Gen3",
       "systems": [
@@ -115,45 +136,12 @@
       "pros": [
         "Upgraded Zigbee chip and RF module for repeating",
         "Precise power monitoring",
-        "500+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "Only 76 reviews so far",
+        "Only 81 reviews so far",
         "$2 more than the original",
         "Needs a Zigbee hub"
-      ]
-    },
-    {
-      "asin": "B09LV53X62", "name": "SONOFF S40 Lite Zigbee Smart Plug, 15A, Zigbee Repeater, ETL Certified",
-      "brand": "SONOFF",
-      "model": "S40 Lite",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "hub": "SmartThings, Echo with Zigbee, other Zigbee hubs",
-        "load": "15 A",
-        "pack": "1 plug",
-        "extras": "ETL, Zigbee repeater"
-      },
-      "features": {
-        "energy": false,
-        "open_hub": true
-      },
-      "verdict": "A cheap, well-rated, ETL-certified plug that does on/off and repeats signal.",
-      "pros": [
-        "4.4 stars at $8.99",
-        "ETL certified",
-        "Repeats Zigbee signal"
-      ],
-      "cons": [
-        "No energy monitoring",
-        "Needs a Zigbee hub",
-        "Scheduling depends on your hub"
       ]
     },
     {
@@ -178,7 +166,7 @@
       "verdict": "A solid energy-monitoring plug for homes already running an Aqara hub.",
       "pros": [
         "Energy monitoring and overload protection",
-        "713 reviews, 400+ bought in the past month",
+        "714 reviews, 1K+ bought in the past month",
         "Works with Apple Home, Alexa, and Google through the Aqara hub"
       ],
       "cons": [
@@ -221,7 +209,8 @@
       ]
     },
     {
-      "asin": "B08CRYGLGN", "name": "Philips Hue Smart Plug, White, 2 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
+      "asin": "B08CRYGLGN",
+      "name": "Philips Hue Smart Plug, White, 2 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
       "brand": "Philips Hue",
       "model": "Smart Plug (2-pack)",
       "systems": [
@@ -241,9 +230,9 @@
         "energy": false,
         "open_hub": false
       },
-      "verdict": "The plug for Hue households, with 5,409 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+      "verdict": "The plug for Hue households, with 5,412 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
       "pros": [
-        "4.7 stars from 5,409 reviews",
+        "4.7 stars from 5,412 reviews",
         "Works with Alexa, Google, and Apple Home through the Hue Bridge",
         "Bluetooth control without a bridge"
       ],
@@ -254,7 +243,8 @@
       ]
     },
     {
-      "asin": "B08K45W4LR", "name": "CMARS Zigbee Mini Smart Plug, Range Extender, Hub Required (2 Pack)",
+      "asin": "B08K45W4LR",
+      "name": "CMARS Zigbee Mini Smart Plug, Range Extender, Hub Required (2 Pack)",
       "brand": "CMARS",
       "model": "Zigbee mini plug",
       "systems": [
@@ -285,7 +275,8 @@
       ]
     },
     {
-      "asin": "B08G46WWBB", "name": "DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)",
+      "asin": "B08G46WWBB",
+      "name": "DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)",
       "brand": "DOGAIN",
       "model": "Zigbee smart plug",
       "systems": [
@@ -306,7 +297,7 @@
       "verdict": "A basic plug-and-play Zigbee outlet for Echo or SmartThings homes.",
       "pros": [
         "Works through Alexa with no extra app",
-        "340 reviews",
+        "341 reviews",
         "Works with SmartThings"
       ],
       "cons": [
@@ -316,7 +307,8 @@
       ]
     },
     {
-      "asin": "B0DXQF3NQ7", "name": "NOUS Zigbee Smart Plug with Energy Monitoring, Zigbee Hub Required, ETL Certified",
+      "asin": "B0DXQF3NQ7",
+      "name": "NOUS Zigbee Smart Plug with Energy Monitoring, Zigbee Hub Required, ETL Certified",
       "brand": "NOUS",
       "model": "Zigbee smart plug (energy)",
       "systems": [
@@ -350,7 +342,8 @@
       ]
     },
     {
-      "asin": "B0FCLZDMR8", "name": "THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring",
+      "asin": "B0FCLZDMR8",
+      "name": "THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring",
       "brand": "THIRDREALITY",
       "model": "Smart Dual Plug",
       "systems": [

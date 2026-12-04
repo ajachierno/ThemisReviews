@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,7 +51,7 @@
    "asin": "B0DN1H69ZP",
    "name": "Aqara H2 switch (1 channel)",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (76): 3.8 stars from 75 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (76): 3.8 stars from 76 reviews, $49.99."
   },
   {
    "label": "Best Thread Dimmer",
@@ -128,7 +128,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 75,
+   "reviews_count": 76,
    "score": 76,
    "awards": [
     "Best for No-Neutral Boxes"
@@ -148,7 +148,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.",
    "pros": [
     "Works with or without a neutral",
@@ -216,7 +216,7 @@
    ],
    "cons": [
     "3-way isn't covered in the listing",
-    "3.9-star rating",
+    "3.8-star rating",
     "Pricier than the THIRDREALITY MT1"
    ],
    "specs": {
@@ -264,7 +264,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.",
    "pros": [
     "Matter over Thread with no Eve cloud, registration, or tracking",
@@ -355,7 +355,7 @@
    "name": "Wemo Smart Light Switch with Thread for Apple HomeKit, 3-Way Compatible",
    "brand": "Wemo",
    "model": "Smart Light Switch with Thread",
-   "price": 25.24,
+   "price": 24.74,
    "currency": "USD",
    "rating": 2.9,
    "reviews_count": 236,
@@ -395,6 +395,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

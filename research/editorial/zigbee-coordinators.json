@@ -182,38 +182,6 @@
       ]
     },
     {
-      "asin": "B0G2LTBM1M",
-      "brand": "SONOFF",
-      "model": "Dongle Lite (MG21)",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "EFR32MG21",
-        "thread": true,
-        "connection": "USB",
-        "needs": "Home Assistant, Zigbee2MQTT, or openHAB"
-      },
-      "features": {
-        "standalone": false,
-        "thread": true,
-        "antenna": false,
-        "network": false
-      },
-      "verdict": "A compact, cheap stick that fits crowded USB ports and can be flashed for Thread.",
-      "pros": [
-        "$24.90",
-        "Compact, with a USB extension cable",
-        "Zigbee coordinator, router, or Thread RCP firmware"
-      ],
-      "cons": [
-        "Internal antenna",
-        "4.6 stars",
-        "Needs a computer running hub software"
-      ]
-    },
-    {
       "asin": "B0FMJH4DPN",
       "brand": "SONOFF",
       "model": "Dongle Max (Dongle-M)",
@@ -244,38 +212,6 @@
         "4.3 stars",
         "$43.66",
         "Network setup takes more work than a USB stick"
-      ]
-    },
-    {
-      "asin": "B0H5HYZ3LP",
-      "brand": "SONOFF",
-      "model": "Dongle Plus PP10",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "TI CC2674P10",
-        "thread": true,
-        "connection": "USB",
-        "needs": "Home Assistant, Zigbee2MQTT, or OTBR"
-      },
-      "features": {
-        "standalone": false,
-        "thread": true,
-        "antenna": true,
-        "network": false
-      },
-      "verdict": "A high-power TI stick built for large Zigbee or Thread networks.",
-      "pros": [
-        "TI CC2674P10 chip for large networks",
-        "4.5 dBi antenna, 20 dBm output",
-        "2-year warranty"
-      ],
-      "cons": [
-        "Only 128 reviews",
-        "$35.90",
-        "Needs a computer running hub software"
       ]
     },
     {

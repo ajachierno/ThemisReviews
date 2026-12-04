@@ -35,12 +35,26 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Aqara Homes", "kind": "special", "rule": {"type": "brand", "key": "Aqara"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Aqara Homes",
+      "kind": "special",
+      "rule": {
+        "type": "brand",
+        "key": "Aqara"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0C9DP249C", "name": "THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
+      "asin": "B0C9DP249C",
+      "name": "THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
       "brand": "THIRDREALITY",
       "model": "Smart Vibration Sensor",
       "systems": [
@@ -66,7 +80,7 @@
       "pros": [
         "Built-in 110 dB alarm",
         "Works with Echo, Home Assistant, SmartThings",
-        "400+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "4.1 stars",
@@ -75,7 +89,8 @@
       ]
     },
     {
-      "asin": "B0DG4KD97V", "name": "THIRDREALITY Zigbee Vibration Sensor 3 Pack with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
+      "asin": "B0DG4KD97V",
+      "name": "THIRDREALITY Zigbee Vibration Sensor 3 Pack with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
       "brand": "THIRDREALITY",
       "model": "Smart Vibration Sensor (3-pack)",
       "systems": [
@@ -101,7 +116,7 @@
       "pros": [
         "3-pack",
         "Built-in alarm",
-        "Same 641-review sensor"
+        "Same 648-review sensor"
       ],
       "cons": [
         "$56.99",
@@ -133,7 +148,7 @@
       "verdict": "The most capable sensor here, for homes with an Aqara hub.",
       "pros": [
         "Vibration, tilt, and drop",
-        "1,928 reviews",
+        "1,932 reviews",
         "Apple Home through the Aqara hub"
       ],
       "cons": [
@@ -176,7 +191,7 @@
       "cons": [
         "3.1 stars",
         "Vibration mode needs an Aqara hub",
-        "$25.49"
+        "$28.49"
       ]
     },
     {
@@ -206,13 +221,14 @@
         "Zigbee2MQTT support"
       ],
       "cons": [
-        "Only 37 reviews",
-        "3.9 stars",
+        "Only 39 reviews",
+        "4.0 stars",
         "Lesser-known brand"
       ]
     },
     {
-      "asin": "B0FNF8VNNK", "name": "Frient Zigbee Vibration and Tilt Sensor, 15 Sensitivity Levels, Temperature Sensor, Works with Homey and SmartThings",
+      "asin": "B0FNF8VNNK",
+      "name": "Frient Zigbee Vibration and Tilt Sensor, 15 Sensitivity Levels, Temperature Sensor, Works with Homey and SmartThings",
       "brand": "frient",
       "model": "Vibration Sensor",
       "systems": [

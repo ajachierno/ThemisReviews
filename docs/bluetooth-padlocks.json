@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Padlocks",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,21 +38,21 @@
    "asin": "B0D228BZJM",
    "name": "eLinkSmart Fingerprint Gym Locker Lock",
    "price": 38.99,
-   "why": "Highest score on the page (87): 4.2 stars from 576 reviews, $38.99."
+   "why": "Highest score on the page (87): 4.2 stars from 578 reviews, $38.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0CNCN7RKY",
-   "name": "Dhiedas Fingerprint Gym Locker Lock",
-   "price": 26.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $47.59 each): 4.1 stars from 692 reviews, $26.99."
+   "asin": "B0D8DNHRM8",
+   "name": "Pothunder Heavy Duty Smart Padlock",
+   "price": 53.19,
+   "why": "Highest score (87) among the cheapest third of picks (up to $53.19 each): 4.2 stars from 276 reviews, $53.19."
   },
   {
    "label": "Best for Sharing Access",
    "asin": "B0BYYR57GQ",
    "name": "igloohome Smart Padlock 2 (SP2)",
    "price": 184.99,
-   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 315 reviews, $184.99."
+   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 317 reviews, $184.99."
   }
  ],
  "systems_note": null,
@@ -66,7 +66,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 576,
+   "reviews_count": 578,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -82,7 +82,7 @@
    "verdict": "A small fingerprint padlock for lockers and bags.",
    "pros": [
     "$38.99",
-    "576 reviews",
+    "578 reviews",
     "Fingerprint"
    ],
    "cons": [
@@ -115,7 +115,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 295,
+   "reviews_count": 294,
    "score": 87,
    "awards": [],
    "works_with": [],
@@ -159,12 +159,14 @@
    "name": "Heavy Duty Smart Padlock with Key, Code and RFID, Weatherproof, Biometric",
    "brand": "Pothunder",
    "model": "Heavy Duty Smart Padlock",
-   "price": 69.99,
+   "price": 53.19,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 275,
+   "reviews_count": 276,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -177,11 +179,11 @@
    "pros": [
     "Fingerprint, code, RFID, and key",
     "Weatherproof",
-    "$69.99"
+    "$53.19"
    ],
    "cons": [
     "4.2 stars",
-    "Only 275 reviews",
+    "Only 276 reviews",
     "Lesser-known brand"
    ],
    "specs": {
@@ -209,11 +211,9 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 692,
+   "reviews_count": 694,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -225,7 +225,7 @@
    "verdict": "A cheap fingerprint lock for gym lockers and luggage.",
    "pros": [
     "$26.99",
-    "692 reviews",
+    "694 reviews",
     "Fingerprint"
    ],
    "cons": [
@@ -255,7 +255,7 @@
    "name": "Anweller Heavy Duty Fingerprint Padlock with Key and Keypad, Bluetooth, Weatherproof",
    "brand": "Anweller",
    "model": "Heavy Duty Fingerprint Padlock",
-   "price": 67.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 63,
@@ -277,7 +277,7 @@
    ],
    "cons": [
     "Only 63 reviews",
-    "$67.99",
+    "$99.99",
     "Lesser-known brand"
    ],
    "specs": {
@@ -302,10 +302,10 @@
    "name": "Heavy Duty Smart Padlock with Key, Keypad and RFID, Bluetooth, Weatherproof",
    "brand": "eLinkSmart",
    "model": "Heavy Duty Smart Padlock (keypad)",
-   "price": 47.59,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 412,
+   "reviews_count": 413,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -320,12 +320,12 @@
    "pros": [
     "Keypad and RFID",
     "Key backup",
-    "412 reviews"
+    "413 reviews"
    ],
    "cons": [
     "No fingerprint",
     "4.1 stars",
-    "$47.59"
+    "$69.99"
    ],
    "specs": {
     "unlock": "Code keypad, RFID, app",
@@ -352,7 +352,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1341,
+   "reviews_count": 1296,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -365,7 +365,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed fingerprint padlock here, for indoor lockers.",
    "pros": [
-    "1,341 reviews",
+    "1,296 reviews",
     "$26.99",
     "Fingerprint"
    ],
@@ -399,7 +399,7 @@
    "price": 184.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 315,
+   "reviews_count": 317,
    "score": 78,
    "awards": [
     "Best for Sharing Access"
@@ -411,12 +411,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Share time-limited codes with contractors or guests from anywhere.",
    "pros": [
     "Remote access sharing",
     "Toughened build",
-    "315 reviews"
+    "317 reviews"
    ],
    "cons": [
     "$184.99",
@@ -494,9 +494,9 @@
    "model": "Bluetooth Smart Padlock 4401LHEC",
    "price": 125.55,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 89,
-   "score": 66,
+   "rating": 3.7,
+   "reviews_count": 91,
+   "score": 65,
    "awards": [],
    "works_with": [],
    "works_with_note": "Master Lock Vault",
@@ -513,9 +513,9 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "3.8 stars",
+    "3.7 stars",
     "$125.55",
-    "Only 89 reviews"
+    "Only 91 reviews"
    ],
    "specs": {
     "unlock": "App",
@@ -550,6 +550,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "New Best Budget: Pothunder Heavy Duty Smart Padlock.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

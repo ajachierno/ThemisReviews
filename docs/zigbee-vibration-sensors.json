@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Vibration sensors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0C9DP249C",
    "name": "THIRDREALITY Smart Vibration Sensor",
    "price": 19.99,
-   "why": "Highest score on the page (86): 4.1 stars from 641 reviews, $19.99."
+   "why": "Highest score on the page (86): 4.1 stars from 648 reviews, $19.99."
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B07PJT939B",
    "name": "Aqara Vibration Sensor",
    "price": 19.99,
-   "why": "Highest score (70) among Aqara picks: 3.8 stars from 1,928 reviews, $19.99."
+   "why": "Highest score (70) among Aqara picks: 3.8 stars from 1,932 reviews, $19.99."
   }
  ],
  "systems_note": "Aqara sensors need an Aqara hub, which adds Apple Home, Google, and Alexa.",
@@ -59,7 +59,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 641,
+   "reviews_count": 648,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -77,12 +77,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
    "pros": [
     "Built-in 110 dB alarm",
     "Works with Echo, Home Assistant, SmartThings",
-    "400+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "4.1 stars",
@@ -114,7 +114,7 @@
    "price": 56.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 641,
+   "reviews_count": 648,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -130,12 +130,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Three of the same sensor for washer, dryer, and mailbox.",
    "pros": [
     "3-pack",
     "Built-in alarm",
-    "Same 641-review sensor"
+    "Same 648-review sensor"
    ],
    "cons": [
     "$56.99",
@@ -219,9 +219,9 @@
    "model": "Smart Vibration Sensor",
    "price": 14.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 37,
-   "score": 71,
+   "rating": 4.0,
+   "reviews_count": 39,
+   "score": 72,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -240,8 +240,8 @@
     "Zigbee2MQTT support"
    ],
    "cons": [
-    "Only 37 reviews",
-    "3.9 stars",
+    "Only 39 reviews",
+    "4.0 stars",
     "Lesser-known brand"
    ],
    "specs": {
@@ -269,7 +269,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1928,
+   "reviews_count": 1932,
    "score": 70,
    "awards": [
     "Best for Aqara Homes"
@@ -285,11 +285,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The most capable sensor here, for homes with an Aqara hub.",
    "pros": [
     "Vibration, tilt, and drop",
-    "1,928 reviews",
+    "1,932 reviews",
     "Apple Home through the Aqara hub"
    ],
    "cons": [
@@ -319,10 +319,10 @@
    "name": "Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White",
    "brand": "Aqara",
    "model": "Multi-State Sensor P100",
-   "price": 25.49,
+   "price": 28.49,
    "currency": "USD",
    "rating": 3.1,
-   "reviews_count": 140,
+   "reviews_count": 146,
    "score": 64,
    "awards": [],
    "works_with": [
@@ -350,7 +350,7 @@
    "cons": [
     "3.1 stars",
     "Vibration mode needs an Aqara hub",
-    "$25.49"
+    "$28.49"
    ],
    "specs": {
     "detects": "Open/close, or vibration and tilt",
@@ -385,6 +385,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

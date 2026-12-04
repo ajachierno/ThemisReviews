@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
-   "price": 69.0,
-   "why": "Highest score on the page (85): 4.6 stars from 325 reviews, $69.00."
+   "price": 60.46,
+   "why": "Highest score on the page (85): 4.6 stars from 327 reviews, $60.46."
   },
   {
    "label": "Best Budget",
    "asin": "B0CC8KRB2N",
    "name": "Kasa KS225",
    "price": 20.68,
-   "why": "Highest score (71) among the cheapest third of picks (up to $20.68 each): 4.6 stars from 1,076 reviews, $20.68."
+   "why": "Highest score (71) among the cheapest third of picks (up to $20.68 each): 4.6 stars from 1,078 reviews, $20.68."
   },
   {
    "label": "Best No-Neutral",
@@ -63,10 +63,10 @@
    "name": "Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW",
    "brand": "Leviton",
    "model": "D26HD-1RW (2nd gen)",
-   "price": 69.0,
+   "price": 60.46,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 325,
+   "reviews_count": 327,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -124,7 +124,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 454,
+   "reviews_count": 456,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -142,13 +142,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The Matter dimmer to get for a light you control from two places. It tracks energy use too.",
    "pros": [
     "Complete 3-way kit",
     "Energy monitoring",
     "Works with Alexa, Siri, Google, and Bixby through Matter",
-    "1K+ bought in the past month, sold by Amazon"
+    "2K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
     "Needs a neutral wire",
@@ -211,7 +211,7 @@
    "cons": [
     "Needs a Thread border router for Matter",
     "3-way isn't covered in the listing",
-    "3.9 stars"
+    "3.8 stars"
    ],
    "specs": {
     "radio": "Thread (or Zigbee)",
@@ -238,7 +238,7 @@
    "price": 20.68,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1076,
+   "reviews_count": 1078,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -261,7 +261,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
    "pros": [
-    "4.6 stars from 1,076 reviews",
+    "4.6 stars from 1,078 reviews",
     "Local control over your network when the internet is down",
     "1% to 100% dimming",
     "Sold by Amazon"
@@ -295,9 +295,9 @@
    "model": "S505D",
    "price": 17.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 843,
-   "score": 71,
+   "rating": 4.5,
+   "reviews_count": 846,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -317,7 +317,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "One of the cheapest well-reviewed Matter dimmers, with fade on and off.",
    "pros": [
-    "$17.99 with 4.6 stars from 843 reviews",
+    "$17.99 with 4.5 stars from 846 reviews",
     "Fade on and off",
     "Away mode and schedules",
     "Sold by Amazon"
@@ -351,9 +351,9 @@
    "model": "S505D (2-pack)",
    "price": 30.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 843,
-   "score": 71,
+   "rating": 4.5,
+   "reviews_count": 846,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -370,11 +370,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Two S505D dimmers for about $15.50 each, and it's selling faster than the single.",
    "pros": [
     "About $15.50 per dimmer",
-    "2K+ bought in the past month",
+    "3K+ bought in the past month",
     "Same 4.6-star dimmer as the single"
    ],
    "cons": [
@@ -511,6 +511,61 @@
   },
   {
    "rank": 9,
+   "asin": "B0HFKB8KR7",
+   "name": "Enbrighten Smart Dimmer Light Switch, Matter, Plastic Yoke, Flying Leads",
+   "brand": "Enbrighten",
+   "model": "Matter smart dimmer",
+   "price": 24.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 13,
+   "score": 55,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Enbrighten's new Matter dimmer with flying leads and a shallow body. Very new, with few reviews.",
+   "pros": [
+    "Color-coded flying leads, 20% shallower housing",
+    "Keeps dimming at the wall when the internet is down",
+    "Matter or the Enbrighten app, no hub"
+   ],
+   "cons": [
+    "Only 13 reviews",
+    "Sold by a reseller with 1 left in stock at capture time",
+    "Listing doesn't cover neutral or 3-way"
+   ],
+   "specs": {
+    "radio": "Wi-Fi",
+    "neutral": "Not stated in listing",
+    "three_way_text": "Not stated in listing",
+    "pack": "1 dimmer"
+   },
+   "features": {
+    "three_way": false,
+    "no_neutral": false,
+    "dim_tuning": false,
+    "energy_monitoring": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71FGqYIER8L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HFKB8KR7?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-dimmers.html#B0HFKB8KR7"
+  },
+  {
+   "rank": 10,
    "asin": "B0F18PM6JK",
    "name": "Eve Dimmer Switch (Matter over Thread), Single-Pole, Neutral Wire Required",
    "brand": "Eve",
@@ -563,61 +618,6 @@
    "image": "https://m.media-amazon.com/images/I/61g4aLZi1+L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-dimmers.html#B0F18PM6JK"
-  },
-  {
-   "rank": 10,
-   "asin": "B0HFKB8KR7",
-   "name": "Enbrighten Smart Dimmer Light Switch, Matter, Plastic Yoke, Flying Leads",
-   "brand": "Enbrighten",
-   "model": "Matter smart dimmer",
-   "price": 24.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 12,
-   "score": 53,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Enbrighten's new Matter dimmer with flying leads and a shallow body. Very new, with few reviews.",
-   "pros": [
-    "Color-coded flying leads, 20% shallower housing",
-    "Keeps dimming at the wall when the internet is down",
-    "Matter or the Enbrighten app, no hub"
-   ],
-   "cons": [
-    "Only 12 reviews",
-    "Sold by a reseller with 1 left in stock at capture time",
-    "Listing doesn't cover neutral or 3-way"
-   ],
-   "specs": {
-    "radio": "Wi-Fi",
-    "neutral": "Not stated in listing",
-    "three_way_text": "Not stated in listing",
-    "pack": "1 dimmer"
-   },
-   "features": {
-    "three_way": false,
-    "no_neutral": false,
-    "dim_tuning": false,
-    "energy_monitoring": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71FGqYIER8L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HFKB8KR7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-dimmers.html#B0HFKB8KR7"
   }
  ],
  "avoid": [

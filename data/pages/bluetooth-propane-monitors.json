@@ -59,8 +59,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0BKLFQ3CL",
-      "why": "Highest score on the page (92): 4.1 stars from 314 reviews, $159.99."
+      "asin": "B09J6MXJKT",
+      "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $65.99."
     },
     {
       "label": "Best Budget",
@@ -68,8 +68,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B09J6MXJKT",
-      "why": "Highest score (80) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 2,861 reviews, $65.99."
+      "asin": "B0FBSQV5HR",
+      "why": "Highest score (60) among the cheapest third of picks (up to $69.00 each): 3.7 stars from 30 reviews, $69.00."
     },
     {
       "label": "Best for Home Tanks",
@@ -78,8 +78,18 @@
         "type": "feature",
         "key": "big"
       },
-      "asin": "B0FCPN9JLW",
+      "asin": "B0BKLFQ3CL",
       "why": "Highest score of the picks that fit this award (77): 4.0 stars from 16 reviews, $199.99."
+    },
+    {
+      "label": "Best Anywhere Alerts",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "range"
+      },
+      "asin": "B0FCPN9JLW",
+      "why": "Highest score (77) among picks marked Yes for Range: 4.0 stars from 16 reviews, $199.99."
     }
   ],
   "products": [
@@ -103,7 +113,7 @@
       },
       "verdict": "The standard for grill and RV tanks: it reads the level through the steel.",
       "pros": [
-        "2,861 reviews",
+        "2,868 reviews",
         "No tools to install",
         "Works with Mopeka's Wi-Fi bridge"
       ],
@@ -116,8 +126,8 @@
       "image": "https://m.media-amazon.com/images/I/7126aqlTcML._AC_SL1500_.jpg",
       "price": 65.99,
       "rating": 4.3,
-      "reviews_count": 2861,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 2868,
+      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B0C7HJ9J14",
@@ -141,7 +151,7 @@
       "pros": [
         "99.5% accuracy",
         "Up to 5-year battery",
-        "4.2 stars"
+        "4.3 stars"
       ],
       "cons": [
         "North America only",
@@ -151,8 +161,8 @@
       "name": "Mopeka Pro Check Universal Bluetooth Sensor for Steel Tanks, 250-Gallon",
       "image": "https://m.media-amazon.com/images/I/71HNkXKYDuL._AC_SL1500_.jpg",
       "price": 72.99,
-      "rating": 4.2,
-      "reviews_count": 1024,
+      "rating": 4.3,
+      "reviews_count": 1031,
       "bought": "1K+ bought in past month"
     },
     {
@@ -180,16 +190,16 @@
         "Replaceable battery"
       ],
       "cons": [
-        "$159.99",
+        "$199.99",
         "Wi-Fi bridge sold separately",
         "North America only"
       ],
-      "name": "Mopeka PRO+ Long-Range Bluetooth Propane Tank Monitor, 2,000-Gallon Max",
-      "image": "https://m.media-amazon.com/images/I/615RiHOmo9L._AC_SL1500_.jpg",
-      "price": 159.99,
-      "rating": 4.1,
-      "reviews_count": 314,
-      "bought": "100+ bought in past month",
+      "name": "Mopeka PRO+ Cellular and Bluetooth Propane Tank Sensor, 2,000-Gallon Max",
+      "image": "https://m.media-amazon.com/images/I/61n0EuB7UTL._AC_SL1500_.jpg",
+      "price": 199.99,
+      "rating": 4.0,
+      "reviews_count": 16,
+      "bought": "50+ bought in past month",
       "first_available": "2022-10-26"
     },
     {
@@ -264,42 +274,6 @@
       "rating": 3.7,
       "reviews_count": 30,
       "bought": null
-    },
-    {
-      "asin": "B07NRC2W4C",
-      "brand": "Flame King",
-      "model": "Smart Wireless Propane Tank Scale",
-      "systems": [],
-      "systems_label": "Smart Scale app",
-      "specs": {
-        "type": "Scale under the tank",
-        "tanks": "Most grill tanks",
-        "range": "Bluetooth",
-        "extras": "Battery lasts 3 months to a year"
-      },
-      "features": {
-        "range": false,
-        "big": false,
-        "battery": false,
-        "accuracy": false
-      },
-      "verdict": "The cheapest way to see your grill tank level on your phone.",
-      "pros": [
-        "$19.99",
-        "Sold by Amazon",
-        "Simple setup"
-      ],
-      "cons": [
-        "3.4 stars",
-        "Short battery life",
-        "Bluetooth range only"
-      ],
-      "name": "Flame King Smart Wireless Propane Tank Scale, Bluetooth Gas Gauge with App, 20/30/40 lb Tanks",
-      "image": "https://m.media-amazon.com/images/I/81SPRaMb5mL._AC_SL1500_.jpg",
-      "price": 19.99,
-      "rating": 3.4,
-      "reviews_count": 771,
-      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [],

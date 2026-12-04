@@ -13,7 +13,7 @@
  },
  "product_type": "Door and window sensors",
  "data_captured": "2026-12-04",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,7 +44,7 @@
    "asin": "B07ZB2QLC2",
    "name": "Ring Alarm Contact Sensor (2nd gen)",
    "price": 10.99,
-   "why": "Highest score (72) among Ring picks: 4.7 stars from 29,683 reviews, $10.99."
+   "why": "Highest score (72) among Ring picks: 4.7 stars from 29,688 reviews, $10.99."
   },
   {
    "label": "Best Multi-Sensor",
@@ -182,7 +182,7 @@
    "price": 10.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 29683,
+   "reviews_count": 29688,
    "score": 72,
    "awards": [
     "Best for Ring Alarm"
@@ -196,10 +196,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.",
    "pros": [
-    "4.7 stars from 29,683 reviews",
+    "4.7 stars from 29,688 reviews",
     "$10.99, about 3-year battery",
     "Tool-free installation",
     "Sold by Amazon"
@@ -452,6 +452,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

@@ -46,12 +46,25 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0BYZP8NK2", "name": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor, Zigbee 3.0 Hub Required",
+      "asin": "B0BYZP8NK2",
+      "name": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor, Zigbee 3.0 Hub Required",
       "brand": "SONOFF",
       "model": "SNZB-02D",
       "systems": [
@@ -79,7 +92,7 @@
       "pros": [
         "±0.4°F and ±2% RH stated accuracy",
         "LCD display",
-        "3,519 reviews at 4.3 stars",
+        "3,563 reviews at 4.3 stars",
         "$15.90"
       ],
       "cons": [
@@ -89,7 +102,8 @@
       ]
     },
     {
-      "asin": "B0G56QWSSZ", "name": "SONOFF SNZB-02DR2 AirGuard TH Zigbee Temperature and Humidity Sensor, 3.6-Inch LCD",
+      "asin": "B0G56QWSSZ",
+      "name": "SONOFF SNZB-02DR2 AirGuard TH Zigbee Temperature and Humidity Sensor, 3.6-Inch LCD",
       "brand": "SONOFF",
       "model": "SNZB-02DR2 AirGuard TH",
       "systems": [
@@ -117,11 +131,11 @@
         "3.6 in. display, readable from across a room",
         "Can display another sensor's readings",
         "6 months of history in the app",
-        "$14.90, 300+ bought in the past month"
+        "$14.90, 600+ bought in the past month"
       ],
       "cons": [
         "Bigger than a mini sensor",
-        "Only 809 reviews",
+        "Only 842 reviews",
         "Needs a Zigbee hub"
       ]
     },
@@ -149,7 +163,7 @@
       },
       "verdict": "The most-reviewed sensor here: tiny, with air pressure too, for homes that already run an Aqara hub.",
       "pros": [
-        "5,670 reviews",
+        "6,710 reviews",
         "Temperature, humidity, and air pressure",
         "Tiny with 3M adhesive",
         "400+ bought in the past month"
@@ -161,7 +175,8 @@
       ]
     },
     {
-      "asin": "B0D2NVJTS3", "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor Lite, Hub Required",
+      "asin": "B0D2NVJTS3",
+      "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor Lite, Hub Required",
       "brand": "THIRDREALITY",
       "model": "Temperature and Humidity Sensor Lite",
       "systems": [
@@ -188,7 +203,7 @@
       "pros": [
         "Works with Echo devices that have a Zigbee hub",
         "Sensirion sensor",
-        "4.3 stars"
+        "4.2 stars"
       ],
       "cons": [
         "The Alexa app shows temperature only, not humidity",
@@ -197,7 +212,8 @@
       ]
     },
     {
-      "asin": "B0BF9W3WMK", "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor with Digital LCD Display, Hub Required",
+      "asin": "B0BF9W3WMK",
+      "name": "THIRDREALITY Zigbee Temperature and Humidity Sensor with Digital LCD Display, Hub Required",
       "brand": "THIRDREALITY",
       "model": "Temperature and Humidity Sensor (LCD)",
       "systems": [
@@ -234,7 +250,8 @@
       ]
     },
     {
-      "asin": "B0FCG88WW6", "name": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor, Waterproof",
+      "asin": "B0FCG88WW6",
+      "name": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor, Waterproof",
       "brand": "SONOFF",
       "model": "SNZB-02WD",
       "systems": [
@@ -261,17 +278,18 @@
       "pros": [
         "IP65 waterproof with a breathable membrane",
         "Magnetic or hanging mount",
-        "4.3 stars",
+        "4.4 stars",
         "$25.14"
       ],
       "cons": [
         "Accuracy isn't in the bullets",
-        "Only 638 reviews",
+        "Only 653 reviews",
         "Needs a Zigbee hub"
       ]
     },
     {
-      "asin": "B0FCG8N5NC", "name": "SONOFF SNZB-02LD Zigbee Waterproof Temperature Sensor with 1.5 m Stainless Steel Probe, LCD",
+      "asin": "B0FCG8N5NC",
+      "name": "SONOFF SNZB-02LD Zigbee Waterproof Temperature Sensor with 1.5 m Stainless Steel Probe, LCD",
       "brand": "SONOFF",
       "model": "SNZB-02LD (probe)",
       "systems": [
@@ -299,11 +317,11 @@
         "1.5 m stainless steel probe",
         "Reads -40°F to 239°F",
         "IP65 main unit",
-        "1,132 reviews, 600+ bought in the past month"
+        "1,170 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "Temperature only, no humidity",
-        "4.2 stars",
+        "4.1 stars",
         "Needs a Zigbee hub"
       ]
     },
@@ -338,8 +356,8 @@
         "Names SmartThings, Echo, and Home Assistant"
       ],
       "cons": [
-        "Only 280 reviews",
-        "3.8 stars",
+        "Only 288 reviews",
+        "3.9 stars",
         "Display isn't mentioned"
       ]
     },
@@ -374,7 +392,7 @@
         "4.3 stars"
       ],
       "cons": [
-        "Only 221 reviews",
+        "Only 233 reviews",
         "$24.90",
         "Weather info needs a hub"
       ]
@@ -410,7 +428,7 @@
         "Zigbee or Thread, Matter compatible",
         "3 buttons with 9 actions",
         "Large display",
-        "300+ bought in the past month"
+        "700+ bought in the past month"
       ],
       "cons": [
         "3.8 stars",

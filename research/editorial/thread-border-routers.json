@@ -96,7 +96,7 @@
       "pros": [
         "Thread and Zigbee hub built in, per the listing",
         "Gigabit Wi-Fi 6",
-        "4.4 stars from 10,657 reviews",
+        "4.4 stars from 10,661 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -172,7 +172,7 @@
         "Supports 127 Thread devices, per the listing",
         "Ethernet with PoE or dual-band Wi-Fi",
         "IR blaster",
-        "1,750 reviews"
+        "1,752 reviews"
       ],
       "cons": [
         "$143.99",
@@ -246,7 +246,7 @@
       "cons": [
         "Up to 40 Thread devices, fewer than the M3's 127",
         "Zigbee for Aqara devices only",
-        "4.0 stars from 432 reviews"
+        "4.0 stars from 434 reviews"
       ]
     },
     {
@@ -281,37 +281,6 @@
       ]
     },
     {
-      "asin": "B0H5HYZ3LP",
-      "brand": "SONOFF",
-      "model": "Dongle Plus PP10",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "controller": false,
-        "radios": "Zigbee (one at a time)",
-        "needs": "Home Assistant or OTBR"
-      },
-      "features": {
-        "standalone": false,
-        "matter_controller": false,
-        "extra_radios": true,
-        "network": false
-      },
-      "verdict": "A high-power stick that names the OpenThread Border Router as a supported platform.",
-      "pros": [
-        "Works with OpenThread Border Router, per the listing",
-        "4.5 dBi antenna, 20 dBm output",
-        "2-year warranty"
-      ],
-      "cons": [
-        "Only 126 reviews",
-        "Ships with Zigbee firmware; Thread needs a flash",
-        "Needs a computer"
-      ]
-    },
-    {
       "asin": "B0FMJH4DPN",
       "brand": "SONOFF",
       "model": "Dongle Max (Dongle-M)",
@@ -340,37 +309,6 @@
         "4.3 stars",
         "$43.66",
         "Thread or Zigbee, not both at once"
-      ]
-    },
-    {
-      "asin": "B0G2LTBM1M",
-      "brand": "SONOFF",
-      "model": "Dongle Lite (MG21)",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "controller": false,
-        "radios": "Zigbee (one at a time)",
-        "needs": "Home Assistant OpenThread Border Router"
-      },
-      "features": {
-        "standalone": false,
-        "matter_controller": false,
-        "extra_radios": true,
-        "network": false
-      },
-      "verdict": "The cheapest Thread radio for Home Assistant, at $24.90.",
-      "pros": [
-        "$24.90",
-        "Thread RCP firmware available",
-        "Compact, with an extension cable"
-      ],
-      "cons": [
-        "Internal antenna",
-        "Older MG21 chip",
-        "Needs Home Assistant"
       ]
     }
   ],

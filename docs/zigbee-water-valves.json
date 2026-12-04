@@ -13,7 +13,7 @@
  },
  "product_type": "Water shutoff valves",
  "data_captured": "2026-12-04",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B0DB8KS8Q3",
    "name": "Aqara Valve Controller T1",
    "price": 66.49,
-   "why": "Highest score on the page (84): 3.9 stars from 417 reviews, $66.49."
+   "why": "Highest score on the page (84): 3.9 stars from 418 reviews, $66.49."
   }
  ],
  "systems_note": "Every valve here needs a Zigbee hub. Aqara's T1 needs an Aqara hub; the rest pair with any Zigbee 3.0 or Tuya hub.",
@@ -52,7 +52,7 @@
    "price": 66.49,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 417,
+   "reviews_count": 418,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -71,12 +71,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The only valve here that reaches every major system, through Matter from the Aqara hub.",
    "pros": [
     "No plumbing work",
     "Matter through the hub",
-    "417 reviews"
+    "418 reviews"
    ],
    "cons": [
     "3.9 stars",
@@ -240,6 +240,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

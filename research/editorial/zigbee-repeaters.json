@@ -31,9 +31,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Multi-Use", "kind": "special", "rule": {"type": "feature", "key": "bonus"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Multi-Use",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "bonus"
+      }
+    }
   ],
   "products": [
     {
@@ -62,7 +81,7 @@
       "pros": [
         "Purpose-built repeater",
         "4.5 stars",
-        "300+ bought in the past month"
+        "400+ bought in the past month"
       ],
       "cons": [
         "Does nothing else",
@@ -132,7 +151,7 @@
       "pros": [
         "Enhanced repeater radio",
         "±1% power monitoring",
-        "500+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "Only 77 reviews",
@@ -171,7 +190,7 @@
       ],
       "cons": [
         "$29.99",
-        "Only 256 reviews",
+        "Only 258 reviews",
         "Hub required"
       ]
     },

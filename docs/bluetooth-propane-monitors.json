@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Tank monitors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,39 +35,46 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0BKLFQ3CL",
-   "name": "Mopeka PRO+ Long-Range",
-   "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 314 reviews, $159.99."
-  },
-  {
-   "label": "Best Budget",
    "asin": "B09J6MXJKT",
    "name": "Mopeka Pro Check",
    "price": 65.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 2,861 reviews, $65.99."
+   "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $65.99."
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B0FBSQV5HR",
+   "name": "Senso4s Wireless Propane Tank Gauge",
+   "price": 69.0,
+   "why": "Highest score (59) among the cheapest third of picks (up to $69.00 each): 3.7 stars from 30 reviews, $69.00."
   },
   {
    "label": "Best for Home Tanks",
+   "asin": "B0BKLFQ3CL",
+   "name": "Mopeka PRO+ Long-Range",
+   "price": 199.99,
+   "why": "Highest score of the picks that fit this award (77): 4.0 stars from 16 reviews, $199.99."
+  },
+  {
+   "label": "Best Anywhere Alerts",
    "asin": "B0FCPN9JLW",
    "name": "Mopeka PRO+ Cellular and Bluetooth",
    "price": 199.99,
-   "why": "Highest score of the picks that fit this award (77): 4.0 stars from 16 reviews, $199.99."
+   "why": "Highest score (77) among picks marked Yes for Range: 4.0 stars from 16 reviews, $199.99."
   }
  ],
  "systems_note": "These sensors connect to your phone over Bluetooth. Mopeka's Wi-Fi bridge, sold separately, sends their readings to the app from anywhere.",
  "products": [
   {
    "rank": 1,
-   "asin": "B0BKLFQ3CL",
-   "name": "Mopeka PRO+ Long-Range Bluetooth Propane Tank Monitor, 2,000-Gallon Max",
+   "asin": "B09J6MXJKT",
+   "name": "Mopeka Pro Check Bluetooth Propane Tank Sensor, Magnetic, 250 Gallon Max",
    "brand": "Mopeka",
-   "model": "PRO+ Long-Range",
-   "price": 159.99,
+   "model": "Pro Check",
+   "price": 65.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 314,
-   "score": 92,
+   "rating": 4.3,
+   "reviews_count": 2868,
+   "score": 80,
    "awards": [
     "Best Overall"
    ],
@@ -78,59 +85,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "For big home tanks out in the yard.",
-   "pros": [
-    "1,000 ft range",
-    "2,000-gallon tanks",
-    "Replaceable battery"
-   ],
-   "cons": [
-    "$159.99",
-    "Wi-Fi bridge sold separately",
-    "North America only"
-   ],
-   "specs": {
-    "type": "Ultrasonic sensor",
-    "tanks": "Up to 2,000 gal above ground",
-    "range": "Up to 1,000 ft; Wi-Fi bridge extends it",
-    "extras": "Up to 5-year replaceable battery"
-   },
-   "features": {
-    "range": true,
-    "big": true,
-    "battery": true,
-    "accuracy": true
-   },
-   "image": "https://m.media-amazon.com/images/I/615RiHOmo9L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BKLFQ3CL?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-propane-monitors.html#B0BKLFQ3CL"
-  },
-  {
-   "rank": 2,
-   "asin": "B09J6MXJKT",
-   "name": "Mopeka Pro Check Bluetooth Propane Tank Sensor, Magnetic, 250 Gallon Max",
-   "brand": "Mopeka",
-   "model": "Pro Check",
-   "price": 65.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 2861,
-   "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [],
-   "works_with_note": "Mopeka Tank Check app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The standard for grill and RV tanks: it reads the level through the steel.",
    "pros": [
-    "2,861 reviews",
+    "2,868 reviews",
     "No tools to install",
     "Works with Mopeka's Wi-Fi bridge"
    ],
@@ -156,16 +114,16 @@
    "page_url": "https://themisreviews.com/bluetooth-propane-monitors.html#B09J6MXJKT"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0C7HJ9J14",
    "name": "Mopeka Pro Check Universal Bluetooth Sensor for Steel Tanks, 250-Gallon",
    "brand": "Mopeka",
    "model": "Pro Check Universal",
    "price": 72.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1024,
-   "score": 79,
+   "rating": 4.3,
+   "reviews_count": 1031,
+   "score": 80,
    "awards": [],
    "works_with": [],
    "works_with_note": "Mopeka Tank Check app",
@@ -179,7 +137,7 @@
    "pros": [
     "99.5% accuracy",
     "Up to 5-year battery",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "cons": [
     "North America only",
@@ -203,6 +161,55 @@
    "page_url": "https://themisreviews.com/bluetooth-propane-monitors.html#B0C7HJ9J14"
   },
   {
+   "rank": 3,
+   "asin": "B0BKLFQ3CL",
+   "name": "Mopeka PRO+ Cellular and Bluetooth Propane Tank Sensor, 2,000-Gallon Max",
+   "brand": "Mopeka",
+   "model": "PRO+ Long-Range",
+   "price": 199.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 16,
+   "score": 77,
+   "awards": [
+    "Best for Home Tanks"
+   ],
+   "works_with": [],
+   "works_with_note": "Mopeka Tank Check app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "For big home tanks out in the yard.",
+   "pros": [
+    "1,000 ft range",
+    "2,000-gallon tanks",
+    "Replaceable battery"
+   ],
+   "cons": [
+    "$199.99",
+    "Wi-Fi bridge sold separately",
+    "North America only"
+   ],
+   "specs": {
+    "type": "Ultrasonic sensor",
+    "tanks": "Up to 2,000 gal above ground",
+    "range": "Up to 1,000 ft; Wi-Fi bridge extends it",
+    "extras": "Up to 5-year replaceable battery"
+   },
+   "features": {
+    "range": true,
+    "big": true,
+    "battery": true,
+    "accuracy": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61n0EuB7UTL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BKLFQ3CL?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-propane-monitors.html#B0BKLFQ3CL"
+  },
+  {
    "rank": 4,
    "asin": "B0FCPN9JLW",
    "name": "Mopeka PRO+ Cellular and Bluetooth Propane Tank Sensor, 2,000-Gallon Max",
@@ -214,7 +221,7 @@
    "reviews_count": 16,
    "score": 77,
    "awards": [
-    "Best for Home Tanks"
+    "Best Anywhere Alerts"
    ],
    "works_with": [],
    "works_with_note": "Mopeka Tank Check app",
@@ -253,53 +260,6 @@
   },
   {
    "rank": 5,
-   "asin": "B07NRC2W4C",
-   "name": "Flame King Smart Wireless Propane Tank Scale, Bluetooth Gas Gauge with App, 20/30/40 lb Tanks",
-   "brand": "Flame King",
-   "model": "Smart Wireless Propane Tank Scale",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 771,
-   "score": 61,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Smart Scale app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "The cheapest way to see your grill tank level on your phone.",
-   "pros": [
-    "$19.99",
-    "Sold by Amazon",
-    "Simple setup"
-   ],
-   "cons": [
-    "3.4 stars",
-    "Short battery life",
-    "Bluetooth range only"
-   ],
-   "specs": {
-    "type": "Scale under the tank",
-    "tanks": "Most grill tanks",
-    "range": "Bluetooth",
-    "extras": "Battery lasts 3 months to a year"
-   },
-   "features": {
-    "range": false,
-    "big": false,
-    "battery": false,
-    "accuracy": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81SPRaMb5mL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07NRC2W4C?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-propane-monitors.html#B07NRC2W4C"
-  },
-  {
-   "rank": 6,
    "asin": "B0FBSQV5HR",
    "name": "Senso4s Wireless Propane Tank Gauge Sensor, Bluetooth Level Indicator for Steel, Aluminum and Composite Cylinders",
    "brand": "Senso4s",
@@ -309,7 +269,9 @@
    "rating": 3.7,
    "reviews_count": 30,
    "score": 59,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Senso4s app",
    "works_without": {
@@ -362,6 +324,16 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Dropped Flame King Smart Wireless Propane Tank Scale.",
+    "New Best Overall: Mopeka Pro Check.",
+    "New Best Budget: Senso4s Wireless Propane Tank Gauge.",
+    "New Best for Home Tanks: Mopeka PRO+ Long-Range.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

@@ -70,7 +70,7 @@
         "type": "overall"
       },
       "asin": "B0D8T53CQ5",
-      "why": "Highest score on the page (84): 4.7 stars from 578 reviews, $19.99."
+      "why": "Highest score on the page (84): 4.7 stars from 582 reviews, $19.99."
     },
     {
       "label": "Best Budget",
@@ -79,7 +79,7 @@
         "type": "budget"
       },
       "asin": "B08D5ZD528",
-      "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,292 reviews, $16.99."
+      "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,294 reviews, $16.99."
     },
     {
       "label": "Best Ethernet (PoE)",
@@ -89,7 +89,7 @@
         "key": "ethernet"
       },
       "asin": "B0DKXFB7PW",
-      "why": "Highest score of the picks that fit this award (74): 4.6 stars from 49 reviews, $30.71."
+      "why": "Highest score of the picks that fit this award (74): 4.6 stars from 51 reviews, $30.71."
     }
   ],
   "products": [
@@ -117,18 +117,18 @@
       "pros": [
         "24 x 24 mm with a case",
         "Supported by ESPHome's ready-made Bluetooth proxy",
-        "$15.10, 500+ bought in the past month"
+        "$15.47, 500+ bought in the past month"
       ],
       "cons": [
         "Wi-Fi only",
-        "Only 82 reviews",
+        "Only 84 reviews",
         "Sold by a reseller"
       ],
       "name": "M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey",
       "image": "https://m.media-amazon.com/images/I/31bLD167EGL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-      "price": 15.1,
+      "price": 15.47,
       "rating": 4.4,
-      "reviews_count": 82,
+      "reviews_count": 84,
       "bought": "500+ bought in past month"
     },
     {
@@ -151,14 +151,14 @@
         "ethernet": false,
         "usb_c": true
       },
-      "verdict": "The newer ESP36-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
+      "verdict": "The newer ESP41-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
       "pros": [
-        "ESP36-S3 with 8 MB flash",
+        "ESP41-S3 with 8 MB flash",
         "Cased, with an IR LED and RGB LED",
         "4.8 stars, sold by M5Stack"
       ],
       "cons": [
-        "Only 36 reviews",
+        "Only 41 reviews",
         "Wi-Fi only",
         "Needs your own ESPHome config"
       ],
@@ -166,8 +166,8 @@
       "image": "https://m.media-amazon.com/images/I/5163fMrXJmL._SL1500_.jpg",
       "price": 14.9,
       "rating": 4.8,
-      "reviews_count": 36,
-      "bought": "300+ bought in past month"
+      "reviews_count": 41,
+      "bought": "400+ bought in past month"
     },
     {
       "asin": "B0D2NKVB34",
@@ -205,7 +205,7 @@
       "image": "https://m.media-amazon.com/images/I/61jbprRXYVL._AC_SL1400_.jpg",
       "price": 11.9,
       "rating": 4.7,
-      "reviews_count": 175,
+      "reviews_count": 178,
       "bought": "500+ bought in past month"
     },
     {
@@ -243,7 +243,7 @@
       "image": "https://m.media-amazon.com/images/I/51hL10Vv9EL._AC_SL1400_.jpg",
       "price": 22.99,
       "rating": 4.6,
-      "reviews_count": 129,
+      "reviews_count": 133,
       "bought": "1K+ bought in past month"
     },
     {
@@ -281,7 +281,7 @@
       "image": "https://m.media-amazon.com/images/I/71seE5QkHtL._AC_SL1500_.jpg",
       "price": 19.99,
       "rating": 4.7,
-      "reviews_count": 578,
+      "reviews_count": 582,
       "bought": "3K+ bought in past month"
     },
     {
@@ -306,7 +306,7 @@
       },
       "verdict": "The most-reviewed generic ESP32 board here.",
       "pros": [
-        "1,292 reviews",
+        "1,294 reviews",
         "1K+ bought in the past month",
         "Works with generic ESP32 proxy firmware"
       ],
@@ -319,7 +319,7 @@
       "image": "https://m.media-amazon.com/images/I/610bpa9nnrL._AC_SL1001_.jpg",
       "price": 16.99,
       "rating": 4.4,
-      "reviews_count": 1292,
+      "reviews_count": 1294,
       "bought": "1K+ bought in past month"
     },
     {
@@ -346,19 +346,19 @@
       "pros": [
         "6 boards for $29.96",
         "USB-C",
-        "400+ bought in the past month"
+        "500+ bought in the past month"
       ],
       "cons": [
         "No cases",
-        "Only 87 reviews",
+        "Only 88 reviews",
         "Sold by a reseller"
       ],
       "name": "6-Pack ESP32-DevKitC-32 Development Board, Type-C, 38-Pin",
       "image": "https://m.media-amazon.com/images/I/81B9mjSNnNL._AC_SL1500_.jpg",
       "price": 29.96,
       "rating": 4.2,
-      "reviews_count": 87,
-      "bought": "400+ bought in past month"
+      "reviews_count": 88,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0DKXFB7PW",
@@ -390,13 +390,13 @@
       "cons": [
         "Check which of the four versions you're buying",
         "Needs your own ESPHome config",
-        "Only 49 reviews"
+        "Only 51 reviews"
       ],
       "name": "ESP32-S3 PoE Ethernet Development Board, with POE Module, 240MHz",
       "image": "https://m.media-amazon.com/images/I/71yEF3UxCmL._AC_SL1500_.jpg",
       "price": 30.71,
       "rating": 4.6,
-      "reviews_count": 49,
+      "reviews_count": 51,
       "bought": "100+ bought in past month"
     },
     {
@@ -472,7 +472,7 @@
       "image": "https://m.media-amazon.com/images/I/6136W+7SIIL._AC_SL1400_.jpg",
       "price": 10.99,
       "rating": 4.6,
-      "reviews_count": 71,
+      "reviews_count": 77,
       "bought": "500+ bought in past month"
     }
   ],

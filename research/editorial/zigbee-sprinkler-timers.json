@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Two-Zone", "kind": "special", "rule": {"type": "feature", "key": "multi_zone"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Two-Zone",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "multi_zone"
+      }
+    }
   ],
   "products": [
     {
@@ -73,7 +92,7 @@
         "50+ bought in the past month"
       ],
       "cons": [
-        "3.9 stars from 47 reviews",
+        "3.9 stars from 49 reviews",
         "Needs a Zigbee hub",
         "4 AA batteries"
       ]
@@ -145,41 +164,6 @@
       ]
     },
     {
-      "name": "SONOFF SWV-NH Zigbee Sprinkler Timer, Gateway Required, Works with Alexa and Google Home, Black",
-      "asin": "B0D5B8S8N8",
-      "brand": "SONOFF",
-      "model": "Zigbee sprinkler timer (original)",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "google-home"
-      ],
-      "systems_label": "eWeLink app",
-      "specs": {
-        "zones": "1",
-        "hub": "SONOFF Zigbee gateway",
-        "inlet": "Not stated in bullets",
-        "extras": "Timed or fixed-volume watering"
-      },
-      "features": {
-        "flow_meter": false,
-        "weather": false,
-        "brass": false,
-        "multi_zone": false
-      },
-      "verdict": "SONOFF's older Zigbee timer, with Alexa and Google through the eWeLink app.",
-      "pros": [
-        "Alexa and Google through eWeLink",
-        "Timed or fixed-volume watering",
-        "222 reviews, the most here"
-      ],
-      "cons": [
-        "3.4 stars",
-        "No weather adjustment listed",
-        "Plastic inlet"
-      ]
-    },
-    {
       "name": "GIEX Zigbee Smart Water Timer with Flow Meter, Brass Inlet, Tuya Smart Life, ZHA and Zigbee2MQTT, Requires Zigbee Hub (Not Included)",
       "asin": "B0GWXCG5YT",
       "brand": "GIEX",
@@ -207,7 +191,7 @@
         "Watering cycles from 1 second for drip lines"
       ],
       "cons": [
-        "3.4 stars from 27 reviews",
+        "3.4 stars from 28 reviews",
         "Needs a Zigbee hub",
         "Weather adjustment isn't listed"
       ]
