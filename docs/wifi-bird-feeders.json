@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Bird feeders",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0DYDGBGQT",
-   "name": "HARYMOR Bird Feeder Camera (2K, 3x zoom)",
-   "price": 69.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $89.99 each): 4.5 stars from 574 reviews, $69.99."
+   "asin": "B0FHWJF8Q7",
+   "name": "Birdfy Smart Bird Feeder (60 fps slow motion)",
+   "price": 109.99,
+   "why": "Highest score (84) among the cheapest third of picks (up to $109.99 each): 4.5 stars from 160 reviews, $109.99."
   },
   {
    "label": "Best 4K",
@@ -166,7 +166,9 @@
    "rating": 4.5,
    "reviews_count": 160,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Birdfy app",
    "works_without": {
@@ -213,9 +215,7 @@
    "rating": 4.5,
    "reviews_count": 574,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "HARYMOR app",
    "works_without": {
@@ -398,7 +398,7 @@
    "name": "NETVUE by Birdfy Smart Bird Feeder with 2K Camera, Lifetime Bird ID Free",
    "brand": "NETVUE Birdfy",
    "model": "Smart Bird Feeder 2K (beginner)",
-   "price": 89.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1474,
@@ -420,7 +420,7 @@
    ],
    "cons": [
     "No solar panel listed",
-    "$89.99",
+    "$119.99",
     "2K"
    ],
    "specs": {
@@ -456,6 +456,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "New Best Budget: Birdfy Smart Bird Feeder (60 fps slow motion).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

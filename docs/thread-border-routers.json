@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,15 +37,15 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,750 reviews, $159.99."
+   "price": 143.99,
+   "why": "Highest score on the page (92): 4.1 stars from 1,750 reviews, $143.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
-   "price": 35.9,
-   "why": "Highest score (76) among the cheapest third of picks (up to $35.90 each): 4.6 stars from 825 reviews, $35.90."
+   "price": 38.97,
+   "why": "Highest score (76) among the cheapest third of picks (up to $38.97 each): 4.6 stars from 848 reviews, $38.97."
   },
   {
    "label": "Best Standalone Hub",
@@ -70,7 +70,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 159.99,
+   "price": 143.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1750,
@@ -102,7 +102,7 @@
     "1,750 reviews"
    ],
    "cons": [
-    "$159.99",
+    "$143.99",
     "Zigbee for Aqara devices only",
     "4.1 stars"
    ],
@@ -342,10 +342,10 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 42.9,
+   "price": 43.66,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 746,
+   "reviews_count": 766,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -357,7 +357,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
    "pros": [
     "Ethernet with PoE, Wi-Fi, or USB",
@@ -366,7 +366,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$42.90",
+    "$43.66",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -391,10 +391,10 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 35.9,
+   "price": 38.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 825,
+   "reviews_count": 848,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -408,7 +408,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A cheap way to add Thread to Home Assistant: flash it as a Thread radio and run the border router add-on.",
    "pros": [
     "Switch between Zigbee and Thread firmware",
@@ -445,7 +445,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 515,
+   "reviews_count": 523,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -457,7 +457,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The cheapest Thread radio for Home Assistant, at $24.90.",
    "pros": [
     "$24.90",
@@ -494,7 +494,7 @@
    "price": 35.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 124,
+   "reviews_count": 128,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -506,7 +506,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A high-power stick that names the OpenThread Border Router as a supported platform.",
    "pros": [
     "Works with OpenThread Border Router, per the listing",
@@ -576,6 +576,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

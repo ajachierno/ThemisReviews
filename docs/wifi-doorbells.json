@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Video doorbells",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -41,10 +41,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CZLFJKYB",
-   "name": "BOIFUN Wireless video doorbell",
+   "asin": "B0G62LKVGT",
+   "name": "Blink Wired Doorbell 2K+",
    "price": 49.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,979 reviews, $49.99."
+   "why": "Highest score (84) among the cheapest third of picks (up to $49.99 each): 4.2 stars from 2,025 reviews, $49.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -106,7 +106,7 @@
    "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
    "brand": "Tapo",
    "model": "D225",
-   "price": 99.95,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2392,
@@ -131,7 +131,7 @@
     "4.3 stars, sold by Amazon"
    ],
    "cons": [
-    "$99.95",
+    "$99.99",
     "Some smart detection needs Tapo Care",
     "2.4 GHz Wi-Fi"
    ],
@@ -261,9 +261,7 @@
    "rating": 4.3,
    "reviews_count": 3979,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "BOIFUN app",
    "works_without": {
@@ -309,7 +307,9 @@
    "rating": 4.2,
    "reviews_count": 2025,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -354,7 +354,7 @@
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
    "model": "Battery Doorbell 2K (newest)",
-   "price": 99.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 10029,
@@ -373,7 +373,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "Ring's newest battery doorbell at a low price, for Ring and Alexa homes.",
    "pros": [
-    "$99.99",
+    "$39.99",
     "2K with 6x zoom",
     "10K+ bought in the past month",
     "Works with Alexa"
@@ -404,7 +404,7 @@
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
    "model": "Wired Doorbell 2K (newest)",
-   "price": 79.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3699,
@@ -583,6 +583,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "New Best Budget: Blink Wired Doorbell 2K+.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

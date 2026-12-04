@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Thermostats",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,8 +36,8 @@
    "label": "Best Overall",
    "asin": "B09XXS48P8",
    "name": "ecobee Smart Thermostat Premium",
-   "price": 249.0,
-   "why": "Highest score on the page (94): 4.3 stars from 4,250 reviews, $249.00."
+   "price": 257.0,
+   "why": "Highest score on the page (94): 4.3 stars from 4,250 reviews, $257.00."
   },
   {
    "label": "Best Budget",
@@ -50,8 +50,8 @@
    "label": "Most Features",
    "asin": "B09XXTQPXC",
    "name": "ecobee Smart Thermostat Enhanced",
-   "price": 179.99,
-   "why": "Most of this page's scored features: 4.4 stars from 3,827 reviews, $179.99."
+   "price": 198.99,
+   "why": "Most of this page's scored features: 4.4 stars from 3,827 reviews, $198.99."
   }
  ],
  "systems_note": "ecobee and Honeywell Home thermostats also have official Home Assistant integrations.",
@@ -62,7 +62,7 @@
    "name": "ecobee Smart Thermostat Premium - WiFi, Siri & Alexa Built-In, Smart Sensor",
    "brand": "ecobee",
    "model": "Smart Thermostat Premium",
-   "price": 249.0,
+   "price": 257.0,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 4250,
@@ -89,7 +89,7 @@
     "4,250 reviews"
    ],
    "cons": [
-    "$249.00",
+    "$257.00",
     "Google isn't named in the bullets",
     "Overkill if you won't use the speaker"
    ],
@@ -114,7 +114,7 @@
    "name": "ecobee Smart Thermostat Enhanced, Programmable Wifi Thermostat",
    "brand": "ecobee",
    "model": "Smart Thermostat Enhanced",
-   "price": 179.99,
+   "price": 198.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3827,
@@ -144,7 +144,7 @@
    ],
    "cons": [
     "Sensors sold separately",
-    "$179.99",
+    "$198.99",
     "Check C-wire needs before buying"
    ],
    "specs": {
@@ -168,7 +168,7 @@
    "name": "ecobee Smart Thermostat Essential - WiFi Thermostat, Energy Star Certified",
    "brand": "ecobee",
    "model": "Smart Thermostat Essential",
-   "price": 123.59,
+   "price": 139.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2026,
@@ -187,7 +187,7 @@
     "subscription": true
    },
    "bought_last_month": "8K+ bought in past month",
-   "verdict": "ecobee's entry model, with Apple Home and sensor support for $123.59.",
+   "verdict": "ecobee's entry model, with Apple Home and sensor support for $139.00.",
    "pros": [
     "Apple Home, Alexa, and Google",
     "8K+ bought in the past month",
@@ -416,7 +416,7 @@
    "name": "Honeywell Home T5 Smart Wi-Fi Thermostat",
    "brand": "Honeywell Home",
    "model": "T5",
-   "price": 69.99,
+   "price": 84.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1571,
@@ -430,9 +430,9 @@
     "subscription": true
    },
    "bought_last_month": "1K+ bought in past month",
-   "verdict": "A simpler Honeywell smart thermostat for $69.99.",
+   "verdict": "A simpler Honeywell smart thermostat for $84.00.",
    "pros": [
-    "$69.99",
+    "$84.00",
     "1K+ bought in the past month",
     "Energy Star"
    ],
@@ -570,6 +570,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Garage door openers",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -113,8 +113,8 @@
    "price": 45.75,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 190,
-   "score": 81,
+   "reviews_count": 191,
+   "score": 82,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -255,6 +255,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

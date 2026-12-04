@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,8 +44,8 @@
    "label": "Best Budget",
    "asin": "B07D9D6CXW",
    "name": "AcuRite Iris 5-in-1 with Wi-Fi",
-   "price": 139.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $139.99 each): 4.0 stars from 3,010 reviews, $139.99."
+   "price": 143.09,
+   "why": "Highest score (86) among the cheapest third of picks (up to $143.09 each): 4.0 stars from 3,010 reviews, $143.09."
   }
  ],
  "systems_note": "Ambient Weather and Tempest stations have official Home Assistant integrations.",
@@ -257,7 +257,7 @@
    "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)",
    "brand": "AcuRite",
    "model": "Iris 5-in-1 with Wi-Fi",
-   "price": 139.99,
+   "price": 143.09,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 3010,
@@ -282,7 +282,7 @@
    "cons": [
     "4.0 stars",
     "No solar sensor",
-    "$139.99"
+    "$143.09"
    ],
    "specs": {
     "sensors": "Wind, rain, temperature, humidity",
@@ -506,6 +506,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

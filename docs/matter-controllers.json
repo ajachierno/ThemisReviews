@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 159.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,750 reviews, $159.99."
+   "price": 143.99,
+   "why": "Highest score on the page (88): 4.1 stars from 1,750 reviews, $143.99."
   },
   {
    "label": "Best Budget",
@@ -63,7 +63,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 159.99,
+   "price": 143.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1750,
@@ -96,7 +96,7 @@
    ],
    "cons": [
     "Zigbee works with Aqara devices only, per the listing",
-    "$159.99",
+    "$143.99",
     "4.1 stars"
    ],
    "specs": {
@@ -387,7 +387,7 @@
    "name": "Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote",
    "brand": "Tapo",
    "model": "H110",
-   "price": 29.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 211,
@@ -409,9 +409,9 @@
     "subscription": true
    },
    "bought_last_month": "300+ bought in past month",
-   "verdict": "A $29.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.",
+   "verdict": "A $26.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.",
    "pros": [
-    "$29.99, sold by Amazon",
+    "$26.99, sold by Amazon",
     "IR control for 8,000+ brands",
     "Built-in 93 dB alarm for Tapo sensors",
     "400+ bought in the past month"
@@ -637,6 +637,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

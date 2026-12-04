@@ -12,8 +12,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Robot vacuums",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-04",
+ "updated": "2026-12-04",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,15 +44,15 @@
    "label": "Best Mopping",
    "asin": "B0FSJPFDPV",
    "name": "dreame L40 Ultra Gen 2",
-   "price": 749.99,
-   "why": "Highest score (94) among picks marked Yes for Mops: 4.3 stars from 1,083 reviews, $749.99."
+   "price": 569.99,
+   "why": "Highest score (94) among picks marked Yes for Mops: 4.3 stars from 1,083 reviews, $569.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0H7QWPWGH",
    "name": "Lefant M210 OMNI",
    "price": 219.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $249.99 each): 4.3 stars from 985 reviews, $219.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $239.99 each): 4.3 stars from 985 reviews, $219.99."
   }
  ],
  "systems_note": "Roborock, iRobot Roomba, and Shark also have official Home Assistant integrations.",
@@ -115,7 +115,7 @@
    "name": "DREAME L40 Ultra Gen 2 Robot Vacuum and Mop with 25,000Pa Suction",
    "brand": "dreame",
    "model": "L40 Ultra Gen 2",
-   "price": 749.99,
+   "price": 569.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1083,
@@ -142,7 +142,7 @@
    ],
    "cons": [
     "Only 1,083 reviews",
-    "$749.99",
+    "$569.99",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -315,7 +315,7 @@
    "name": "DREAME D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction",
    "brand": "dreame",
    "model": "D20 Air Plus",
-   "price": 269.99,
+   "price": 239.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 400,
@@ -334,7 +334,7 @@
     "20,000 Pa suction",
     "Up to 120 days per dust bag",
     "4.1 stars from 400 reviews",
-    "$269.99"
+    "$239.99"
    ],
    "cons": [
     "Mop pad isn't washed by the dock",
@@ -578,6 +578,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [
