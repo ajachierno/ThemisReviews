@@ -2127,13 +2127,13 @@ def build_builds(site, today):
         rows = "".join(
             f'<li style="display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 8px;'
             f'background:var(--card);border:1px solid var(--line);border-radius:10px">'
-            f'<div style="flex:1;min-width:0"><b>{i}.</b> <a href="{esc(d["review"])}.html">{esc(d["label"])}</a>'
+            f'<div style="flex:1;min-width:0"><b>{i}.</b> <a href="{esc(d["review"])}.html" style="color:#6ea8ff;text-decoration:underline;text-underline-offset:2px">{esc(d["label"])}</a>'
             f'<div class="unit">{esc(d["role"])}</div></div>'
             f'<b style="white-space:nowrap">{money(d["price"])}</b>'
             f'<a class="btn btn-sm" href="{esc(amazon_url(site, d["asin"]))}" target="_blank" '
             f'rel="sponsored nofollow noopener">Amazon</a></li>'
             for i, d in enumerate(b["devices"], 1))
-        video = (f'<p><a href="{esc(b["video"])}" target="_blank" rel="noopener">Watch the video on YouTube</a></p>'
+        video = (f'<p><a href="{esc(b["video"])}" target="_blank" rel="noopener" style="color:#6ea8ff;text-decoration:underline;text-underline-offset:2px">Watch the video on YouTube</a></p>'
                  if b.get("video") else "")
         body = f"""
   <nav class="crumbs"><a href="./">Home</a> &rsaquo; <a href="build.html">Builds</a> &rsaquo; {esc(b['title'])}</nav>
@@ -2161,7 +2161,7 @@ def build_builds(site, today):
                  canonical=url, updated=nice_date(b["checked"])), encoding="utf-8")
         (OUT / "build" / f"{slug}.html").write_text(redirect(f"{name}.html", f"{b['title']} build list"), encoding="utf-8")
         urls.append((url, b["checked"]))
-        cards.append(f'<li><a href="{name}.html"><b>{esc(b["title"])}</b></a> ({esc(b["platform"])}, '
+        cards.append(f'<li><a href="{name}.html" style="color:#6ea8ff;text-decoration:underline;text-underline-offset:2px"><b>{esc(b["title"])}</b></a> ({esc(b["platform"])}, '
                      f'{money(b["total"])}): {esc(b["hook"])}</li>')
     hub = f"""
   <nav class="crumbs"><a href="./">Home</a> &rsaquo; Builds</nav>
