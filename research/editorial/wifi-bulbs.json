@@ -125,9 +125,9 @@
       },
       "verdict": "The most-reviewed Wi-Fi bulb here, with 54 preset scenes in the Govee app.",
       "pros": [
-        "4.6 stars from 27,760 reviews",
+        "4.6 stars from 27,852 reviews",
         "54 preset scenes",
-        "7K+ bought in the past month"
+        "10K+ bought in the past month"
       ],
       "cons": [
         "800 lm",
@@ -159,7 +159,7 @@
       "pros": [
         "1,000 lumens, a 75 W equivalent",
         "Bluetooth backup",
-        "4.6 stars, 7K+ bought in the past month"
+        "4.6 stars, 8K+ bought in the past month"
       ],
       "cons": [
         "$36.99 for four",
@@ -191,7 +191,7 @@
       "verdict": "Kasa's color bulbs with auto-white that follows natural daylight, four to a box.",
       "pros": [
         "Auto white adjusts through the day",
-        "11,664 reviews",
+        "11,690 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -224,7 +224,7 @@
       },
       "verdict": "A dependable, dimmable white bulb for people who don't need color.",
       "pros": [
-        "17,691 reviews",
+        "17,701 reviews",
         "1% to 100% dimming",
         "$14.16"
       ],
@@ -289,7 +289,7 @@
       "pros": [
         "About $3.33 per bulb",
         "CRI 90+",
-        "6K+ bought in the past month, sold by Amazon"
+        "8K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "800 lm",
@@ -348,17 +348,18 @@
       "features": {
         "color": true,
         "bright": true,
-        "bluetooth": false
+        "bluetooth": true
       },
       "verdict": "Bright 1,350 lm color bulbs on the Smart Life app, two for under $20.",
       "pros": [
         "1,350 lumens",
         "Two for $19.97",
+        "Bluetooth control if Wi-Fi drops",
         "Smart Life works with Home Assistant's Tuya integration"
       ],
       "cons": [
         "Cloud-based Smart Life app",
-        "553 reviews",
+        "554 reviews",
         "Sold by the brand"
       ]
     },
@@ -385,7 +386,7 @@
       "verdict": "A popular Wi-Fi bulb with Bluetooth for faster local control.",
       "pros": [
         "Wi-Fi plus Bluetooth",
-        "4.5 stars from 7,991 reviews",
+        "4.5 stars from 8,015 reviews",
         "10K+ bought in the past month"
       ],
       "cons": [
