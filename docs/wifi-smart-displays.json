@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart displays",
- "data_captured": "2026-12-04",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,22 +38,29 @@
    "label": "Best Overall",
    "asin": "B0DC8ZMR1P",
    "name": "Amazon Echo Show 8 (newest)",
-   "price": 199.99,
-   "why": "Highest score on the page (93): 4.2 stars from 9,681 reviews, $199.99."
+   "price": 99.99,
+   "why": "Highest score on the page (93): 4.2 stars from 9,681 reviews, $99.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0BCR7M9KX",
-   "name": "Amazon Echo Hub",
-   "price": 179.99,
-   "why": "Highest score (78) among the cheapest third of picks (up to $179.99 each): 3.9 stars from 1,861 reviews, $179.99."
+   "asin": "B09B2SBHQK",
+   "name": "Amazon Echo Show 5 (newest)",
+   "price": 64.99,
+   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 74,742 reviews, $64.99."
   },
   {
    "label": "Best for Kitchens",
    "asin": "B0DC91H3JK",
    "name": "Amazon Echo Show 11 (newest)",
-   "price": 249.99,
-   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 9,681 reviews, $249.99."
+   "price": 154.99,
+   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 9,681 reviews, $154.99."
+  },
+  {
+   "label": "Best Control Panel",
+   "asin": "B0BCR7M9KX",
+   "name": "Amazon Echo Hub",
+   "price": 129.99,
+   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,861 reviews, $129.99."
   }
  ],
  "systems_note": "Echo displays run Alexa. Google doesn't sell Nest displays on Amazon, so every Nest Hub listing is a reseller or an import; we found none worth recommending.",
@@ -64,7 +71,7 @@
    "name": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
    "brand": "Amazon",
    "model": "Echo Show 8 (newest)",
-   "price": 199.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 9681,
@@ -115,7 +122,7 @@
    "name": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
    "brand": "Amazon",
    "model": "Echo Show 11 (newest)",
-   "price": 249.99,
+   "price": 154.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 9681,
@@ -140,7 +147,7 @@
     "10K+ bought in the past month"
    ],
    "cons": [
-    "$249.99",
+    "$154.99",
     "4.2 stars",
     "Alexa only"
    ],
@@ -165,7 +172,7 @@
    "name": "Amazon Echo Show 15, Full HD 15.6\" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+",
    "brand": "Amazon",
    "model": "Echo Show 15 (newest)",
-   "price": 349.99,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6794,
@@ -189,7 +196,7 @@
     "4.4 stars"
    ],
    "cons": [
-    "$349.99",
+    "$229.99",
     "Built-in hub isn't mentioned in the bullets",
     "Streaming apps may need subscriptions"
    ],
@@ -214,7 +221,7 @@
    "name": "Amazon Echo Show 21 (newest model), Full HD 21\" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+",
    "brand": "Amazon",
    "model": "Echo Show 21 (newest)",
-   "price": 499.99,
+   "price": 349.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 6794,
@@ -237,7 +244,7 @@
     "4.4 stars"
    ],
    "cons": [
-    "$499.99",
+    "$349.99",
     "Big for most counters",
     "Built-in hub isn't mentioned in the bullets"
    ],
@@ -262,13 +269,13 @@
    "name": "Amazon Echo Hub (newest model), 8\", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices",
    "brand": "Amazon",
    "model": "Echo Hub",
-   "price": 179.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1861,
    "score": 78,
    "awards": [
-    "Best Budget"
+    "Best Control Panel"
    ],
    "works_with": [
     "Amazon Alexa"
@@ -289,7 +296,7 @@
    "cons": [
     "3.9 stars",
     "Not for watching shows",
-    "$179.99"
+    "$129.99"
    ],
    "specs": {
     "screen": "8 in., wall mount",
@@ -312,12 +319,14 @@
    "name": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
    "brand": "Amazon",
    "model": "Echo Show 5 (newest)",
-   "price": 99.99,
+   "price": 64.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 74630,
+   "reviews_count": 74742,
    "score": 73,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -330,8 +339,8 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "A cheap, compact display for nightstands and desks.",
    "pros": [
-    "$99.99",
-    "74,630 reviews",
+    "$64.99",
+    "74,742 reviews",
     "Views compatible cameras",
     "10K+ bought in the past month"
    ],
@@ -408,7 +417,7 @@
    "name": "Amazon Echo Show 5 Kids (newest model), Designed for kids, Designed for Alexa+, parental controls, Includes 1 year of Amazon Kids+, Galaxy",
    "brand": "Amazon",
    "model": "Echo Show 5 Kids",
-   "price": 109.99,
+   "price": 64.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 3700,
@@ -428,7 +437,7 @@
    "pros": [
     "Parental controls",
     "1 year of Amazon Kids+ included",
-    "$109.99"
+    "$64.99"
    ],
    "cons": [
     "Kids+ costs extra after a year",
@@ -492,6 +501,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "New Best Budget: Amazon Echo Show 5 (newest).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

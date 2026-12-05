@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -59,8 +59,8 @@
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 43.66,
-   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $43.66."
+   "price": 43.63,
+   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $43.63."
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -237,7 +237,7 @@
    "name": "Amazon Echo Hub (newest model), 8\", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices",
    "brand": "Amazon",
    "model": "Echo Hub",
-   "price": 179.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1861,
@@ -262,7 +262,7 @@
    "cons": [
     "3.9 stars",
     "Alexa only",
-    "$179.99"
+    "$129.99"
    ],
    "specs": {
     "type": "Wall panel",
@@ -343,7 +343,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 43.66,
+   "price": 43.63,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 766,
@@ -369,7 +369,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$43.66",
+    "$43.63",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -394,7 +394,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 38.97,
+   "price": 39.03,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 848,
@@ -479,6 +479,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B01N5TEHLI",
    "name": "Ambient Weather WS-2902",
-   "price": 199.99,
-   "why": "Highest score on the page (95): 4.4 stars from 13,199 reviews, $199.99."
+   "price": 169.99,
+   "why": "Highest score on the page (95): 4.4 stars from 13,199 reviews, $169.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B07D9D6CXW",
-   "name": "AcuRite Iris 5-in-1 with Wi-Fi",
-   "price": 143.09,
-   "why": "Highest score (86) among the cheapest third of picks (up to $143.09 each): 4.0 stars from 3,010 reviews, $143.09."
+   "asin": "B0BBH688XG",
+   "name": "Ambient Weather WS-1965",
+   "price": 127.49,
+   "why": "Highest score (88) among the cheapest third of picks (up to $135.99 each): 4.2 stars from 576 reviews, $127.49."
   }
  ],
  "systems_note": "Ambient Weather and Tempest stations have official Home Assistant integrations.",
@@ -57,7 +57,7 @@
    "name": "Ambient Weather WS-2902 Wi-Fi Smart Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-2902",
-   "price": 199.99,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 13199,
@@ -83,7 +83,7 @@
     "Home Assistant integration"
    ],
    "cons": [
-    "$199.99",
+    "$169.99",
     "4.4 stars",
     "Mounting pole sold separately"
    ],
@@ -109,7 +109,7 @@
    "name": "Ambient Weather WS-2000 Smart Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-2000",
-   "price": 299.99,
+   "price": 254.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3012,
@@ -132,7 +132,7 @@
     "Home Assistant integration"
    ],
    "cons": [
-    "$299.99",
+    "$254.99",
     "Alexa isn't named in the bullets",
     "4.4 stars"
    ],
@@ -158,12 +158,14 @@
    "name": "Ambient Weather WS-1965 Wi-Fi Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-1965",
-   "price": 149.99,
+   "price": 127.49,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 576,
    "score": 88,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -177,7 +179,7 @@
    "bought_last_month": "400+ bought in past month",
    "verdict": "A cheaper Ambient station with wind and rain.",
    "pros": [
-    "$149.99",
+    "$127.49",
     "Alexa",
     "Home Assistant integration"
    ],
@@ -263,9 +265,7 @@
    "rating": 4.0,
    "reviews_count": 3010,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "My AcuRite",
    "works_without": {
@@ -507,6 +507,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "New Best Budget: Ambient Weather WS-1965.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-12-03",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,8 +38,8 @@
    "label": "Best Overall",
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
-   "price": 149.99,
-   "why": "Highest score on the page (88): 4.2 stars from 576 reviews, $149.99."
+   "price": 127.49,
+   "why": "Highest score on the page (88): 4.2 stars from 576 reviews, $127.49."
   },
   {
    "label": "Best Budget",
@@ -64,7 +64,7 @@
    "name": "Ambient Weather WS-1965 Wi-Fi Weather Station",
    "brand": "Ambient Weather",
    "model": "WS-1965",
-   "price": 149.99,
+   "price": 127.49,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 576,
@@ -92,7 +92,7 @@
     "Official Home Assistant integration"
    ],
    "cons": [
-    "$149.99",
+    "$127.49",
     "4.2 stars",
     "Some features depend on Ambient Weather Network"
    ],
@@ -471,6 +471,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

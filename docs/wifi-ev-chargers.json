@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "EV chargers",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -46,7 +46,7 @@
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
    "price": 169.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $379.99 each): 4.6 stars from 1,384 reviews, $169.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,384 reviews, $169.99."
   }
  ],
  "systems_note": "Smart EV chargers run in their own apps; none of these listings name Alexa, Google, or Apple Home. Smart Life chargers work with Home Assistant's Tuya integration. All use J1772, so Tesla and other NACS cars need an adapter unless noted.",
@@ -292,7 +292,7 @@
    "name": "Upgraded 48 Amp Level 2 EV Charger, Hardwired, 11.5kW J1772 Home Charging",
    "brand": "Grasside",
    "model": "48 A hardwired",
-   "price": 379.99,
+   "price": 309.96,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 47,
@@ -310,7 +310,7 @@
    "pros": [
     "Adjust in 1 A steps",
     "4.7 stars",
-    "$379.99"
+    "$309.96"
    ],
    "cons": [
     "Only 47 reviews",
@@ -535,6 +535,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

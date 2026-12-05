@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,22 +38,22 @@
    "label": "Best Overall",
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M",
-   "price": 25.91,
-   "why": "Highest score on the page (86): 4.5 stars from 1,145 reviews, $25.91."
+   "price": 26.05,
+   "why": "Highest score on the page (86): 4.5 stars from 1,145 reviews, $26.05."
   },
   {
    "label": "Best Budget",
-   "asin": "B07X52W1J8",
-   "name": "Minoston Matter outdoor plug (heavy duty)",
-   "price": 19.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $25.91 each): 4.3 stars from 3,844 reviews, $19.99."
+   "asin": "B0GTZWZTMK",
+   "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
+   "price": 25.99,
+   "why": "Highest score (78) among the cheapest third of picks (up to $25.99 each): 4.7 stars from 58 reviews, $25.99."
   },
   {
    "label": "Best for Holiday Lights",
    "asin": "B0CVMXZMDM",
    "name": "Kasa EP40M",
-   "price": 28.06,
-   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 437 reviews, $28.06."
+   "price": 28.99,
+   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 437 reviews, $28.99."
   }
  ],
  "systems_note": null,
@@ -64,7 +64,7 @@
    "name": "Tapo Matter Outdoor Smart Plug, 2 Individual Outlets, P400M",
    "brand": "Tapo",
    "model": "P400M",
-   "price": 25.91,
+   "price": 26.05,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1145,
@@ -121,7 +121,7 @@
    "name": "Kasa Matter Smart Outdoor Plug, Dual Outlet, EP40M, No Hub Required",
    "brand": "Kasa",
    "model": "EP40M",
-   "price": 28.06,
+   "price": 28.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 437,
@@ -154,7 +154,7 @@
    "cons": [
     "Weather rating isn't in the bullets",
     "Only 437 reviews",
-    "$28.06"
+    "$28.99"
    ],
    "specs": {
     "outlets": "2, independent",
@@ -183,7 +183,9 @@
    "rating": 4.7,
    "reviews_count": 58,
    "score": 78,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -238,9 +240,7 @@
    "rating": 4.3,
    "reviews_count": 3844,
    "score": 75,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -509,7 +509,7 @@
    "name": "Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack",
    "brand": "Legrand",
    "model": "Radiant Wi-Fi Matter Dual Outdoor Plug",
-   "price": 27.12,
+   "price": 26.17,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 73,
@@ -535,7 +535,7 @@
    "pros": [
     "Two outlets",
     "Sold by Amazon",
-    "$27.12"
+    "$26.17"
    ],
    "cons": [
     "3.8 stars",
@@ -575,6 +575,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "New Best Budget: Enbrighten Matter Outdoor Smart Plug (2 outlets).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -117,7 +117,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 75,
+   "reviews_count": 76,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -135,7 +135,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The only Matter switch here that installs without a neutral. It runs Matter over Thread or Zigbee and handles 3-way.",
    "pros": [
     "Works with or without a neutral wire",
@@ -191,7 +191,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The privacy pick. Eve runs entirely local over Thread with no Eve cloud or account, and it handles 3-way by replacing one switch.",
    "pros": [
     "Matter over Thread, so it doesn't load your Wi-Fi",
@@ -226,7 +226,7 @@
    "name": "Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire",
    "brand": "Kasa",
    "model": "KS205",
-   "price": 21.47,
+   "price": 21.51,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1203,
@@ -675,6 +675,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [
