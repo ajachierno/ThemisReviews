@@ -1,0 +1,55 @@
+{
+ "slug": "goldfish-sunset",
+ "title": "Barnaby's First Sunset",
+ "platform": "Google Home",
+ "checked": "2026-12-04",
+ "hook": "Barnaby the goldfish's bowl faces a wall, so he has never seen a sunset. We spent $143.96 on smart home gear (plus the hub) to give him one.",
+ "extra": "Props not included: one wind-up crab, one record player, one cardboard sun, one hand warmer, one goldfish.",
+ "total": 143.96,
+ "devices": [
+  {
+   "label": "Eve Door & Window Sensor",
+   "role": "trigger",
+   "price": 29.99,
+   "asin": "B0BZSY26WP",
+   "review": "thread-door-sensors"
+  },
+  {
+   "label": "Tapo P210M Smart Outlet",
+   "role": "power",
+   "price": 25.99,
+   "asin": "B0DLLQR3K7",
+   "review": "matter-outlets"
+  },
+  {
+   "label": "Aqara Motion Sensor P2",
+   "role": "trigger",
+   "price": 33.99,
+   "asin": "B0CT8W9NRB",
+   "review": "matter-motion-sensors"
+  },
+  {
+   "label": "Govee Table Lamp 2",
+   "role": "payoff",
+   "price": 53.99,
+   "asin": "B0D41XL87F",
+   "review": "wifi-desk-lamps"
+  }
+ ],
+ "needs": [
+  "a Google Home hub that is a Thread border router and Matter controller (the Google TV Streamer 4K was $149.00 on Amazon on 2026-12-04; a Nest Hub 2nd gen, Nest Hub Max or Nest Wifi Pro also works)",
+  "all four devices added to Google Home over Matter"
+ ],
+ "rules": [
+  "Google Home automation: when the Eve Door & Window sensor opens, turn on the Tapo P210M outlet (the record player is plugged into it).",
+  "Google Home automation (script editor): when the Aqara Motion and Light Sensor P2 detects occupancy, turn on the Govee Table Lamp 2 and set it to orange."
+ ],
+ "caveats": [
+  "The Tapo P210M is an in-wall outlet: it replaces a standard receptacle and has to be wired in (hire an electrician if you're not comfortable doing it).",
+  "The Aqara P2 is a PIR sensor, so it sees heat, not cardboard. Tape a hand warmer to the back of the sun or it won't trigger.",
+  "On Matter the Aqara P2 shows up in Google Home as an occupancy sensor, so pick occupancy as the starter. Its detection timeout can only be changed in the Aqara app.",
+  "Set the lamp color in the script editor; the Home app's simple editor may not offer color for every light.",
+  "No goldfish were turned around. Barnaby turned himself."
+ ],
+ "video": "https://www.youtube.com/shorts/PSKXmNAB9Tg"
+}
