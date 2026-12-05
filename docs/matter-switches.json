@@ -38,14 +38,14 @@
    "asin": "B0DKHCF53T",
    "name": "Tapo S515",
    "price": 18.99,
-   "why": "Highest score on the page (88): 4.4 stars from 626 reviews, $18.99."
+   "why": "Highest score on the page (88): 4.4 stars from 630 reviews, $18.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0C2B6RSDX",
    "name": "Tapo S505",
    "price": 15.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $18.99 each): 4.6 stars from 594 reviews, $15.99."
+   "why": "Highest score (71) among the cheapest third of picks (up to $18.99 each): 4.6 stars from 598 reviews, $15.99."
   }
  ],
  "systems_note": null,
@@ -59,7 +59,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 626,
+   "reviews_count": 630,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -229,7 +229,7 @@
    "price": 21.51,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1203,
+   "reviews_count": 1206,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -250,7 +250,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.",
    "pros": [
-    "4.6 stars from 1,203 reviews",
+    "4.6 stars from 1,206 reviews",
     "Matter multi-admin plus Siri, Alexa, and Google",
     "Away mode and countdown timers",
     "Sold by Amazon"
@@ -285,7 +285,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 594,
+   "reviews_count": 598,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -308,7 +308,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
    "pros": [
-    "$15.99 with 4.6 stars from 594 reviews",
+    "$15.99 with 4.6 stars from 598 reviews",
     "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
     "Local control when the internet is down",
     "Sold by Amazon"
@@ -336,71 +336,15 @@
   },
   {
    "rank": 6,
-   "asin": "B0CBNX6Q51",
-   "name": "TP-Link Tapo S505 Matter Smart Light Switch, 2-Pack, Single Pole, Neutral Wire Required",
-   "brand": "Tapo",
-   "model": "S505 (2-pack)",
-   "price": 22.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 900,
-   "score": 70,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "4K+ bought in past month",
-   "verdict": "Two Tapo S505 Matter switches for about $11.50 each, for doing a couple of rooms at once.",
-   "pros": [
-    "About $11.50 per switch",
-    "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
-    "Local control when the internet is down",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "Single-pole only",
-    "Needs a neutral wire",
-    "Needs 2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "radio": "Wi-Fi",
-    "neutral": "Required",
-    "three_way_text": "No (single pole)",
-    "style": "Paddle",
-    "extras": "Local LAN control, UL certified"
-   },
-   "features": {
-    "three_way": false,
-    "no_neutral": false,
-    "energy_monitoring": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61juFJrXcQL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-switches.html#B0CBNX6Q51"
-  },
-  {
-   "rank": 7,
    "asin": "B0GR1TR26Y",
    "name": "Leviton Decora Smart Switch, Wi-Fi, D315S-1RW, White",
    "brand": "Leviton",
    "model": "D315S-1RW",
    "price": 34.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 272,
-   "score": 70,
+   "rating": 4.6,
+   "reviews_count": 279,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -447,6 +391,62 @@
    "page_url": "https://themisreviews.com/matter-switches.html#B0GR1TR26Y"
   },
   {
+   "rank": 7,
+   "asin": "B0CBNX6Q51",
+   "name": "TP-Link Tapo S505 Matter Smart Light Switch, 2-Pack, Single Pole, Neutral Wire Required",
+   "brand": "Tapo",
+   "model": "S505 (2-pack)",
+   "price": 22.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 906,
+   "score": 70,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "5K+ bought in past month",
+   "verdict": "Two Tapo S505 Matter switches for about $11.50 each, for doing a couple of rooms at once.",
+   "pros": [
+    "About $11.50 per switch",
+    "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
+    "Local control when the internet is down",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "Single-pole only",
+    "Needs a neutral wire",
+    "Needs 2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "radio": "Wi-Fi",
+    "neutral": "Required",
+    "three_way_text": "No (single pole)",
+    "style": "Paddle",
+    "extras": "Local LAN control, UL certified"
+   },
+   "features": {
+    "three_way": false,
+    "no_neutral": false,
+    "energy_monitoring": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61juFJrXcQL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-switches.html#B0CBNX6Q51"
+  },
+  {
    "rank": 8,
    "asin": "B0FSRR5K9J",
    "name": "SONOFF TX Gen2 T6-1C-120M Smart Wall Touch Switch, 1-Channel, Wi-Fi, Matter Compatible",
@@ -455,7 +455,7 @@
    "price": 15.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 96,
+   "reviews_count": 97,
    "score": 70,
    "awards": [],
    "works_with": [

@@ -44,7 +44,7 @@ RFBRIDGE_GUIDE = [
 ]
 
 PAGES = {
-    "bluetooth-trackers": _p("trackers", "Trackers", "tracker", "The 10 Best Bluetooth Trackers",
+    "bluetooth-trackers": _p("trackers", "Trackers", "tracker", "The Best Bluetooth Trackers",
         "AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.",
         "We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.",
         15000, TRACKER_GUIDE),

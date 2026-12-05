@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-05",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B07Y36FWTT",
    "name": "Govee H5075",
    "price": 12.99,
-   "why": "Highest score on the page (96): 4.5 stars from 48,815 reviews, $12.99."
+   "why": "Highest score on the page (96): 4.5 stars from 48,865 reviews, $12.99."
   }
  ],
  "systems_note": "Home Assistant reads Govee, SwitchBot, SensorPush, and Inkbird Bluetooth sensors through official integrations, using a Bluetooth adapter or an ESPHome Bluetooth proxy.",
@@ -53,7 +53,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 48815,
+   "reviews_count": 48865,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -71,7 +71,7 @@
    "verdict": "The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.",
    "pros": [
     "$12.99",
-    "48,815 reviews, 10K+ bought in the past month",
+    "48,865 reviews, 10K+ bought in the past month",
     "3 in. LCD with min/max and comfort indicator",
     "Official Home Assistant support"
    ],
@@ -106,7 +106,7 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1061,
+   "reviews_count": 1062,
    "score": 95,
    "awards": [],
    "works_with": [
@@ -118,7 +118,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Three palm-sized sensors that can go online later with Govee's Wi-Fi gateway.",
    "pros": [
     "3 sensors for $31.99",
@@ -128,7 +128,7 @@
    "cons": [
     "Gateway sold separately",
     "Small screen",
-    "Only 1,061 reviews"
+    "Only 1,062 reviews"
    ],
    "specs": {
     "display": "Small LCD",
@@ -156,7 +156,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 13380,
+   "reviews_count": 13391,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -168,13 +168,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A tiny sensor for drawers, cases, and closets, with 20 days of storage on board.",
    "pros": [
     "Very small",
     "262 ft. range in the open",
     "20 days of on-board data",
-    "13,380 reviews"
+    "13,391 reviews"
    ],
    "cons": [
     "No display",
@@ -207,7 +207,7 @@
    "price": 31.59,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10397,
+   "reviews_count": 10454,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -219,13 +219,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "Three weatherproof sensors with the best stated accuracy and range here.",
    "pros": [
     "IP65 for outdoors, fridges, and freezers",
     "±0.36°F and ±1.8% RH",
     "394 ft. Bluetooth range",
-    "10,397 reviews"
+    "10,454 reviews"
    ],
    "cons": [
     "4.2 stars",
@@ -258,7 +258,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1684,
+   "reviews_count": 1686,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -308,9 +308,9 @@
    "model": "HTP.xw",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1023,
-   "score": 83,
+   "rating": 4.6,
+   "reviews_count": 1027,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -326,7 +326,7 @@
    "pros": [
     "Adds barometric pressure",
     "On-board logging plus unlimited app history",
-    "4.5 stars, 500+ bought in the past month"
+    "4.6 stars, 500+ bought in the past month"
    ],
    "cons": [
     "$89.99",
@@ -409,7 +409,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1911,
+   "reviews_count": 1936,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -419,13 +419,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A backlit sensor whose app stores two years of data and doesn't need an account.",
    "pros": [
     "Backlit display",
     "2 years of data storage",
     "No app registration required",
-    "3K+ bought in the past month"
+    "4K+ bought in the past month"
    ],
    "cons": [
     "±0.9°F, less precise than Govee or SwitchBot",
@@ -458,7 +458,7 @@
    "price": 10.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 965,
+   "reviews_count": 972,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -468,15 +468,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "A cheap, accurate sensor with two years of data logging.",
    "pros": [
     "$10.99",
     "±0.5°F, ±2% RH",
-    "Auto-connects, 600+ bought in the past month"
+    "Auto-connects, 800+ bought in the past month"
    ],
    "cons": [
-    "Only 965 reviews",
+    "Only 972 reviews",
     "No Home Assistant integration",
     "Bluetooth only"
    ],
@@ -506,7 +506,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 391,
+   "reviews_count": 392,
    "score": 72,
    "awards": [],
    "works_with": [],
@@ -516,7 +516,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A compliance-grade logger for vaccine fridges and medical storage.",
    "pros": [
     "Designed for CDC/VFC and FDA 21 CFR Part 11 requirements",
@@ -562,6 +562,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

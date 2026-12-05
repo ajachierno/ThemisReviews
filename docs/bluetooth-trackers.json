@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/bluetooth-trackers.json",
  "csv_url": "https://themisreviews.com/bluetooth-trackers.csv",
  "slug": "bluetooth-trackers",
- "title": "The 10 Best Bluetooth Trackers",
+ "title": "The Best Bluetooth Trackers",
  "subtitle": "AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.",
  "intro": "We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.",
  "protocol": {
@@ -36,87 +36,38 @@
  "awards": [
   {
    "label": "Best Budget",
-   "asin": "B0G1Y9GB16",
-   "name": "ZHXING Android + Apple tags (4-pack)",
-   "price": 24.29,
-   "why": "Highest score (87) among the cheapest third of picks (up to $6.07 each): 4.3 stars from 1,732 reviews, $24.29."
+   "asin": "B0F82HR8QZ",
+   "name": "UGREEN FineTrack (4-pack)",
+   "price": 20.99,
+   "why": "Highest score (83) among the cheapest third of picks (up to $5.25 each): 4.4 stars from 6,357 reviews, $20.99."
   },
   {
    "label": "Best for Samsung",
    "asin": "B0CCBXRYRC",
    "name": "Samsung Galaxy SmartTag2",
-   "price": 29.0,
-   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,530 reviews, $29.00."
+   "price": 23.99,
+   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,569 reviews, $23.99."
   },
   {
    "label": "Best for Mixed Households",
    "asin": "B0FLKG9NWT",
    "name": "Chipolo LOOP",
    "price": 39.0,
-   "why": "Highest score of the picks that fit this award (87): 4.2 stars from 696 reviews, $39.00."
+   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 740 reviews, $39.00."
   }
  ],
  "systems_note": "Trackers report to phone networks (Apple Find My, Google Find Hub, SmartThings Find, or Tile), not to smart home hubs. Samsung's SmartTag2 is the exception: it can also trigger SmartThings devices.",
  "products": [
   {
    "rank": 1,
-   "asin": "B0GJTFXNRX",
-   "name": "Apple AirTag (2nd Generation) Item Tracker with Precision Finding",
-   "brand": "Apple",
-   "model": "AirTag (2nd Gen)",
-   "price": 23.0,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 13582,
-   "score": 91,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Apple Find My",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "10K+ bought in past month",
-   "verdict": "For iPhone owners: the biggest finding network and step-by-step Precision Finding.",
-   "pros": [
-    "Precision Finding on iPhone and Apple Watch",
-    "50% louder speaker than the first AirTag",
-    "13,582 reviews, 10K+ bought in the past month",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "iPhone and iPad only",
-    "No keyring hole; needs a holder",
-    "$23.00 each, $89 for a 4-pack"
-   ],
-   "specs": {
-    "network": "Apple Find My",
-    "phones": "iPhone, iPad",
-    "battery": "Replaceable coin cell",
-    "extras": "UWB Precision Finding, louder speaker",
-    "pack": "1"
-   },
-   "features": {
-    "big_network": true,
-    "precision": true,
-    "battery": true,
-    "both_phones": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61Qd9Z9caRL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GJTFXNRX?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0GJTFXNRX"
-  },
-  {
-   "rank": 2,
    "asin": "B0CCBXRYRC",
    "name": "Samsung Galaxy SmartTag2 Bluetooth Tracker, for Android 11 or Later, 1 Pack, Black",
    "brand": "Samsung",
    "model": "Galaxy SmartTag2",
-   "price": 29.0,
+   "price": 23.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 12530,
+   "reviews_count": 12569,
    "score": 90,
    "awards": [
     "Best for Samsung"
@@ -141,7 +92,7 @@
    "cons": [
     "Galaxy phones only",
     "CR2032 battery not included, per the listing",
-    "$29.00"
+    "$23.99"
    ],
    "specs": {
     "network": "SmartThings Find",
@@ -161,66 +112,15 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0CCBXRYRC"
   },
   {
-   "rank": 3,
-   "asin": "B0G1Y9GB16",
-   "name": "ZHXING Air Tracker Tags 4 Pack with Cases, for Google Find Hub and Apple Find My, IP65",
-   "brand": "ZHXING",
-   "model": "Android + Apple tags (4-pack)",
-   "price": 24.29,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1732,
-   "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [],
-   "works_with_note": "Google Find Hub or Apple Find My",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "3K+ bought in past month",
-   "verdict": "A cheap four-pack for Android users, which also works with Apple Find My.",
-   "pros": [
-    "Works with Google Find Hub and Apple Find My",
-    "4 tags with cases",
-    "Up to 2-year battery",
-    "3K+ bought in the past month"
-   ],
-   "cons": [
-    "Unknown brand",
-    "4.3 stars",
-    "Not for GPS or Huawei phones, per the listing"
-   ],
-   "specs": {
-    "network": "Google Find Hub or Apple Find My",
-    "phones": "Android or iPhone",
-    "battery": "Up to 2 years",
-    "extras": "105 dB speaker, IP65, cases",
-    "pack": "4"
-   },
-   "features": {
-    "big_network": true,
-    "precision": false,
-    "battery": true,
-    "both_phones": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71zrR403ENL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G1Y9GB16?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0G1Y9GB16"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "asin": "B0FLKG9NWT",
    "name": "Chipolo LOOP - Rechargeable Bluetooth Tracker for Key and Item Locator",
    "brand": "Chipolo",
    "model": "LOOP",
    "price": 39.0,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 696,
+   "rating": 4.3,
+   "reviews_count": 740,
    "score": 87,
    "awards": [
     "Best for Mixed Households"
@@ -232,7 +132,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A rechargeable tracker that works on either Apple's or Google's network, so it fits any phone.",
    "pros": [
     "Apple Find My or Google Find Hub",
@@ -241,7 +141,7 @@
    ],
    "cons": [
     "$39.00",
-    "4.2 stars from 696 reviews",
+    "4.3 stars from 740 reviews",
     "One network at a time"
    ],
    "specs": {
@@ -262,7 +162,7 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0FLKG9NWT"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "asin": "B0FVYDTHZ3",
    "name": "Pebblebee Card 5, Bluetooth Wallet Tracker | Alt to Air Tag, 18-Mo Battery",
    "brand": "Pebblebee",
@@ -270,7 +170,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 505,
+   "reviews_count": 528,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -280,13 +180,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "A credit-card tracker for wallets and passports that charges wirelessly.",
    "pros": [
     "Thin enough for a wallet",
     "Up to 18 months per wireless charge",
     "Apple or Google network",
-    "4K+ bought in the past month"
+    "6K+ bought in the past month"
    ],
    "cons": [
     "4.0 stars",
@@ -311,65 +211,19 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0FVYDTHZ3"
   },
   {
-   "rank": 6,
-   "asin": "B0FSKPVR91",
-   "name": "Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67",
-   "brand": "Ultrbeka",
-   "model": "Air Tracker Tag (4-pack)",
-   "price": 15.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 699,
-   "score": 84,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Apple Find My",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "An MFi-certified Find My four-pack with replaceable batteries for $15.99.",
-   "pros": [
-    "MFi certified",
-    "Replaceable battery",
-    "$15.99 for 4"
-   ],
-   "cons": [
-    "iPhone only",
-    "Only 699 reviews",
-    "Sold by a reseller"
-   ],
-   "specs": {
-    "network": "Apple Find My",
-    "phones": "iPhone, iPad",
-    "battery": "Replaceable",
-    "extras": "MFi certified",
-    "pack": "4"
-   },
-   "features": {
-    "big_network": true,
-    "precision": false,
-    "battery": true,
-    "both_phones": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51GQ5fEqICL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0FSKPVR91"
-  },
-  {
-   "rank": 7,
+   "rank": 4,
    "asin": "B0F82HR8QZ",
-   "name": "UGREEN FineTrack Air Tracker Tags (iOS Only) 4 Pack Key Finder",
+   "name": "UGREEN FineTrack Air Tracker Tags (iOS Only) 4 Pack Key Finder Bluetooth Tracker Tags 2-Year Replaceable Battery Compatible with Apple Find My for Keys, Luggage [Apple Find My Certified]",
    "brand": "UGREEN",
    "model": "FineTrack (4-pack)",
    "price": 20.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4951,
+   "reviews_count": 6357,
    "score": 83,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Apple Find My",
    "works_without": {
@@ -377,13 +231,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
-   "verdict": "Four Find My tags with longer battery life than an AirTag, for the price of one.",
+   "bought_last_month": "10K+ bought in past month",
+   "verdict": "Four Find My tags with longer battery life than an AirTag, for $20.99.",
    "pros": [
     "$20.99 for 4",
     "Replaceable battery up to 2 years",
     "Built-in keyring hole",
-    "6K+ bought in the past month"
+    "10K+ bought in the past month"
    ],
    "cons": [
     "iPhone only",
@@ -408,15 +262,63 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0F82HR8QZ"
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "asin": "B0FSKPVR91",
+   "name": "Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67",
+   "brand": "Ultrbeka",
+   "model": "Air Tracker Tag (4-pack)",
+   "price": 15.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 716,
+   "score": 83,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Apple Find My",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "An MFi-certified Find My four-pack with replaceable batteries for $15.99.",
+   "pros": [
+    "MFi certified",
+    "Replaceable battery",
+    "$15.99 for 4"
+   ],
+   "cons": [
+    "iPhone only",
+    "Only 716 reviews",
+    "Sold by a reseller"
+   ],
+   "specs": {
+    "network": "Apple Find My",
+    "phones": "iPhone, iPad",
+    "battery": "Replaceable",
+    "extras": "MFi certified",
+    "pack": "4"
+   },
+   "features": {
+    "big_network": true,
+    "precision": false,
+    "battery": true,
+    "both_phones": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51GQ5fEqICL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0FSKPVR91"
+  },
+  {
+   "rank": 6,
    "asin": "B0DZXTLD38",
    "name": "Chipolo POP Tracking Tag – Bluetooth key finder, luggage tracker",
    "brand": "Chipolo",
    "model": "POP",
-   "price": 24.65,
+   "price": 29.0,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1464,
+   "reviews_count": 1481,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -426,7 +328,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A colorful tracker for iPhone or Android with a keyring hole and a 120 dB ring.",
    "pros": [
     "Apple Find My or Google Find Hub",
@@ -456,7 +358,7 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0DZXTLD38"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "asin": "B0C2ZL46QC",
    "name": "ATUVOS Air Tracker Tags 4 Pack, Works with Apple Find My (iOS Only)",
    "brand": "ATUVOS",
@@ -464,7 +366,7 @@
    "price": 19.98,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 17199,
+   "reviews_count": 17286,
    "score": 75,
    "awards": [],
    "works_with": [],
@@ -474,10 +376,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The most-reviewed cheap Find My tags, with a loud speaker.",
    "pros": [
-    "17,199 reviews",
+    "17,286 reviews",
     "80 to 100 dB speaker",
     "No fees",
     "$19.98 for 4"
@@ -505,7 +407,7 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0C2ZL46QC"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "asin": "B0D63657GY",
    "name": "Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 1-Pack (Black)",
    "brand": "Tile",
@@ -513,7 +415,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 17179,
+   "reviews_count": 17282,
    "score": 73,
    "awards": [],
    "works_with": [],
@@ -523,13 +425,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "Works on iPhone and Android, with an SOS button and a phone finder built in.",
    "pros": [
     "iPhone and Android",
     "SOS alert to family",
     "Press it to ring your phone",
-    "17,179 reviews, 8K+ bought in the past month"
+    "17,282 reviews, 10K+ bought in the past month"
    ],
    "cons": [
     "Tile's network is smaller than Apple's or Google's",
@@ -554,31 +456,7 @@
    "page_url": "https://themisreviews.com/bluetooth-trackers.html#B0D63657GY"
   }
  ],
- "avoid": [
-  {
-   "asin": "B0FNN5WX7B",
-   "name": "Air Tags-2 Pack, Apple Find My Item Finders for Keys (iOS Only)",
-   "brand": "QingMai",
-   "model": "\"Air Tags\" 2-pack",
-   "price": 12.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 3098,
-   "flag": "Short battery life, quiet, not water-resistant on its own",
-   "verdict": "It's $12.99, but the listing itself admits a short battery life, a quiet speaker, and that the tag isn't water-resistant.",
-   "reasons": [
-    "The battery \"typically lasts about 5–8 months,\" and as little as about 3 months with frequent use, per the listing.",
-    "The speaker reaches \"approximately 70dB,\" well below the 100 dB-plus of most tags here.",
-    "\"The tracker tag itself is not water-resistant\"; the IP67 rating applies only inside the silicone holder.",
-    "It's sold as \"Air Tags\" but isn't an Apple product."
-   ],
-   "works_with": [],
-   "bought_last_month": "2K+ bought in past month",
-   "image": "https://m.media-amazon.com/images/I/61TC2aIc1xL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FNN5WX7B?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-trackers.html#avoid-B0FNN5WX7B"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "Which tracker works with my phone?",
@@ -597,7 +475,10 @@
   {
    "date": "2026-12-05",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Apple AirTag (2nd Gen), ZHXING Android + Apple tags (4-pack).",
+    "New Best Budget: UGREEN FineTrack (4-pack).",
+    "Removed QingMai \"Air Tags\" 2-pack from the avoid list."
    ]
   },
   {

@@ -73,39 +73,6 @@
   ],
   "products": [
     {
-      "asin": "B0GJTFXNRX",
-      "name": "Apple AirTag (2nd Generation) Item Tracker with Precision Finding",
-      "brand": "Apple",
-      "model": "AirTag (2nd Gen)",
-      "systems": [],
-      "systems_label": "Apple Find My",
-      "specs": {
-        "network": "Apple Find My",
-        "phones": "iPhone, iPad",
-        "battery": "Replaceable coin cell",
-        "extras": "UWB Precision Finding, louder speaker",
-        "pack": "1"
-      },
-      "features": {
-        "big_network": true,
-        "precision": true,
-        "battery": true,
-        "both_phones": false
-      },
-      "verdict": "For iPhone owners: the biggest finding network and step-by-step Precision Finding.",
-      "pros": [
-        "Precision Finding on iPhone and Apple Watch",
-        "50% louder speaker than the first AirTag",
-        "13,582 reviews, 10K+ bought in the past month",
-        "Sold by Amazon"
-      ],
-      "cons": [
-        "iPhone and iPad only",
-        "No keyring hole; needs a holder",
-        "$23.00 each, $89 for a 4-pack"
-      ]
-    },
-    {
       "asin": "B0D63657GY",
       "brand": "Tile",
       "model": "Mate (Life360)",
@@ -129,7 +96,7 @@
         "iPhone and Android",
         "SOS alert to family",
         "Press it to ring your phone",
-        "17,179 reviews, 8K+ bought in the past month"
+        "17,282 reviews, 10K+ bought in the past month"
       ],
       "cons": [
         "Tile's network is smaller than Apple's or Google's",
@@ -156,12 +123,12 @@
         "battery": true,
         "both_phones": false
       },
-      "verdict": "Four Find My tags with longer battery life than an AirTag, for the price of one.",
+      "verdict": "Four Find My tags with longer battery life than an AirTag, for $20.99.",
       "pros": [
         "$20.99 for 4",
         "Replaceable battery up to 2 years",
         "Built-in keyring hole",
-        "6K+ bought in the past month"
+        "10K+ bought in the past month"
       ],
       "cons": [
         "iPhone only",
@@ -200,7 +167,7 @@
       "cons": [
         "Galaxy phones only",
         "CR2032 battery not included, per the listing",
-        "$29.00"
+        "$23.99"
       ]
     },
     {
@@ -225,7 +192,7 @@
       },
       "verdict": "The most-reviewed cheap Find My tags, with a loud speaker.",
       "pros": [
-        "17,199 reviews",
+        "17,286 reviews",
         "80 to 100 dB speaker",
         "No fees",
         "$19.98 for 4"
@@ -263,7 +230,7 @@
       ],
       "cons": [
         "$39.00",
-        "4.2 stars from 696 reviews",
+        "4.3 stars from 740 reviews",
         "One network at a time"
       ]
     },
@@ -322,45 +289,12 @@
         "Thin enough for a wallet",
         "Up to 18 months per wireless charge",
         "Apple or Google network",
-        "4K+ bought in the past month"
+        "6K+ bought in the past month"
       ],
       "cons": [
         "4.0 stars",
         "$39.99",
         "One network at a time"
-      ]
-    },
-    {
-      "asin": "B0G1Y9GB16",
-      "name": "ZHXING Air Tracker Tags 4 Pack with Cases, for Google Find Hub and Apple Find My, IP65",
-      "brand": "ZHXING",
-      "model": "Android + Apple tags (4-pack)",
-      "systems": [],
-      "systems_label": "Google Find Hub or Apple Find My",
-      "specs": {
-        "network": "Google Find Hub or Apple Find My",
-        "phones": "Android or iPhone",
-        "battery": "Up to 2 years",
-        "extras": "105 dB speaker, IP65, cases",
-        "pack": "4"
-      },
-      "features": {
-        "big_network": true,
-        "precision": false,
-        "battery": true,
-        "both_phones": true
-      },
-      "verdict": "A cheap four-pack for Android users, which also works with Apple Find My.",
-      "pros": [
-        "Works with Google Find Hub and Apple Find My",
-        "4 tags with cases",
-        "Up to 2-year battery",
-        "3K+ bought in the past month"
-      ],
-      "cons": [
-        "Unknown brand",
-        "4.3 stars",
-        "Not for GPS or Huawei phones, per the listing"
       ]
     },
     {
@@ -390,26 +324,10 @@
       ],
       "cons": [
         "iPhone only",
-        "Only 699 reviews",
+        "Only 716 reviews",
         "Sold by a reseller"
       ]
     }
   ],
-  "avoid": [
-    {
-      "asin": "B0FNN5WX7B",
-      "brand": "QingMai",
-      "model": "\"Air Tags\" 2-pack",
-      "systems": [],
-      "systems_label": "Apple Find My",
-      "flag": "Short battery life, quiet, not water-resistant on its own",
-      "verdict": "It's $12.99, but the listing itself admits a short battery life, a quiet speaker, and that the tag isn't water-resistant.",
-      "reasons": [
-        "The battery \"typically lasts about 5–8 months,\" and as little as about 3 months with frequent use, per the listing.",
-        "The speaker reaches \"approximately 70dB,\" well below the 100 dB-plus of most tags here.",
-        "\"The tracker tag itself is not water-resistant\"; the IP67 rating applies only inside the silicone holder.",
-        "It's sold as \"Air Tags\" but isn't an Apple product."
-      ]
-    }
-  ]
+  "avoid": []
 }

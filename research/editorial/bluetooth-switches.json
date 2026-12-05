@@ -50,8 +50,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Local-Only", "kind": "premium", "rule": {"type": "feature", "key": "local_bluetooth"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Local-Only",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "local_bluetooth"
+      }
+    }
   ],
   "products": [
     {
@@ -113,7 +126,7 @@
         "Bluetooth control when Wi-Fi is unavailable",
         "Alexa and Google voice control",
         "Physical push button instead of a touch panel",
-        "100+ bought in the past month"
+        "200+ bought in the past month"
       ],
       "cons": [
         "Single-pole only",

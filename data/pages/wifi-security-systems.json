@@ -52,7 +52,7 @@
         "type": "overall"
       },
       "asin": "B07C38HT49",
-      "why": "Highest score on the page (90): 4.5 stars from 2,708 reviews, $167.99."
+      "why": "Highest score on the page (90): 4.5 stars from 2,709 reviews, $167.99."
     },
     {
       "label": "Best Budget",
@@ -60,49 +60,21 @@
       "rule": {
         "type": "budget"
       },
+      "asin": "B08LKXCL65",
+      "why": "Highest score (82) among the cheapest third of picks (up to $139.99 each): 4.2 stars from 4,205 reviews, $59.99."
+    },
+    {
+      "label": "Best With 4G Backup",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "cellular"
+      },
       "asin": "B0D3LC2HNV",
-      "why": "Highest score (86) among the cheapest third of picks (up to $139.99 each): 4.1 stars from 523 reviews, $139.99."
+      "why": "Highest score of the picks that fit this award (75): 4.1 stars from 32 reviews, $139.99."
     }
   ],
   "products": [
-    {
-      "asin": "B07ZPMCW64",
-      "brand": "Ring",
-      "model": "Alarm 8-Piece Kit",
-      "systems": [
-        "alexa",
-        "home-assistant"
-      ],
-      "specs": {
-        "kit": "Base station, keypad, 4 contact sensors, motion detector, range extender",
-        "monitoring": "App alerts; optional 24/7 pro monitoring",
-        "backup": "Not stated in bullets"
-      },
-      "features": {
-        "no_fee": true,
-        "pro_option": true,
-        "big_platforms": false,
-        "cellular": false
-      },
-      "verdict": "The best-reviewed DIY alarm, sized for 1-2 bedroom homes.",
-      "pros": [
-        "4.7 stars from 18,089 reviews",
-        "Optional pro monitoring",
-        "Range extender included",
-        "Lots of add-on sensors"
-      ],
-      "cons": [
-        "Alexa only for voice",
-        "No Apple Home or Google",
-        "$249.99"
-      ],
-      "name": "Ring Alarm 8-piece kit (newest model), Home security system",
-      "image": "https://m.media-amazon.com/images/I/61zbiStD6WL._SL1500_.jpg",
-      "price": 249.99,
-      "rating": 4.7,
-      "reviews_count": 18089,
-      "bought": "1K+ bought in past month"
-    },
     {
       "asin": "B08YMBQJ49",
       "brand": "Ring",
@@ -126,7 +98,7 @@
       "pros": [
         "Two keypads",
         "8 contact sensors",
-        "4.6 stars from 6,470 reviews"
+        "4.6 stars from 6,474 reviews"
       ],
       "cons": [
         "$329.99",
@@ -137,8 +109,8 @@
       "image": "https://m.media-amazon.com/images/I/71r9c8WvxPL._SL1500_.jpg",
       "price": 329.99,
       "rating": 4.6,
-      "reviews_count": 6470,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 6474,
+      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B08HSVCB5M",
@@ -163,7 +135,7 @@
       "pros": [
         "Built-in eero Wi-Fi 6 router, up to 1,500 sq ft",
         "Two keypads, eight contact sensors, two motion detectors",
-        "4.4 stars from 1,716 reviews"
+        "4.4 stars from 1,717 reviews"
       ],
       "cons": [
         "$379.99",
@@ -174,45 +146,8 @@
       "image": "https://m.media-amazon.com/images/I/71314+bJW5L._SL1500_.jpg",
       "price": 379.99,
       "rating": 4.4,
-      "reviews_count": 1716,
-      "bought": "200+ bought in past month"
-    },
-    {
-      "asin": "B07ZDTXJ93",
-      "brand": "Ring",
-      "model": "Alarm 5-Piece Kit",
-      "systems": [
-        "alexa",
-        "home-assistant"
-      ],
-      "specs": {
-        "kit": "Base station, keypad, contact sensor, motion detector, range extender",
-        "monitoring": "App alerts; optional 24/7 pro monitoring",
-        "backup": "Not stated in bullets"
-      },
-      "features": {
-        "no_fee": true,
-        "pro_option": true,
-        "big_platforms": false,
-        "cellular": false
-      },
-      "verdict": "The starter Ring kit for condos and apartments.",
-      "pros": [
-        "$199.99",
-        "4.7 stars from 5,425 reviews",
-        "Expandable later"
-      ],
-      "cons": [
-        "Only one contact sensor",
-        "Alexa only for voice",
-        "Base kit is thin for houses"
-      ],
-      "name": "Ring Alarm 5-Piece Kit (newest model), Wireless Home Security System, Optional 24/7 Professional Monitoring, Alexa Compatible",
-      "image": "https://m.media-amazon.com/images/I/717HwuqIdCL._SL1500_.jpg",
-      "price": 199.99,
-      "rating": 4.7,
-      "reviews_count": 5425,
-      "bought": "500+ bought in past month"
+      "reviews_count": 1717,
+      "bought": "400+ bought in past month"
     },
     {
       "asin": "B07C38HT49",
@@ -250,8 +185,8 @@
       "image": "https://m.media-amazon.com/images/I/61bDb5ohttL._AC_SL1500_.jpg",
       "price": 167.99,
       "rating": 4.5,
-      "reviews_count": 2708,
-      "bought": "500+ bought in past month"
+      "reviews_count": 2709,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B083KC44TG",
@@ -274,7 +209,7 @@
       "pros": [
         "No monthly fees",
         "Installs in minutes",
-        "1,232 reviews"
+        "1,234 reviews"
       ],
       "cons": [
         "No voice assistant listed",
@@ -285,7 +220,7 @@
       "image": "https://m.media-amazon.com/images/I/614l9uEeC3L._AC_SL1500_.jpg",
       "price": 259.99,
       "rating": 4.3,
-      "reviews_count": 1232,
+      "reviews_count": 1234,
       "bought": null
     },
     {
@@ -322,7 +257,7 @@
       "image": "https://m.media-amazon.com/images/I/71wcOoVtwTL._AC_SL1500_.jpg",
       "price": 139.99,
       "rating": 4.1,
-      "reviews_count": 523,
+      "reviews_count": 32,
       "bought": null
     },
     {
@@ -358,7 +293,7 @@
       "image": "https://m.media-amazon.com/images/I/71zJlutdgKL._AC_SL1500_.jpg",
       "price": 114.99,
       "rating": 4.2,
-      "reviews_count": 927,
+      "reviews_count": 930,
       "bought": "100+ bought in past month"
     },
     {
@@ -380,10 +315,10 @@
         "big_platforms": true,
         "cellular": false
       },
-      "verdict": "A cheap starter alarm for apartments, with 4,202 reviews.",
+      "verdict": "A cheap starter alarm for apartments, with 4,205 reviews.",
       "pros": [
         "$59.99",
-        "4,202 reviews",
+        "4,205 reviews",
         "Add water, motion, and doorbell sensors later"
       ],
       "cons": [
@@ -395,7 +330,7 @@
       "image": "https://m.media-amazon.com/images/I/71e3gJyiIBL._AC_SL1500_.jpg",
       "price": 59.99,
       "rating": 4.2,
-      "reviews_count": 4202,
+      "reviews_count": 4205,
       "bought": null
     }
   ],
@@ -410,13 +345,13 @@
       "reasons": [
         "Title: \"DIY Wireless Alarm, Plan Required.\"",
         "Bullet: \"30 Days Free Monitoring with paid subscription.\"",
-        "3.3 stars from 47 reviews."
+        "3.4 stars from 49 reviews."
       ],
-      "name": "ADT Blu Home Security System Starter Kit, DIY Wireless Alarm, Plan Required",
+      "name": "ADT Blu Home Security System Starter Kit, DIY Home Alarm System, ADT+ App",
       "image": "https://m.media-amazon.com/images/I/61hS0Myy6kL._AC_SL1500_.jpg",
       "price": 161.85,
-      "rating": 3.3,
-      "reviews_count": 47,
+      "rating": 3.4,
+      "reviews_count": 49,
       "bought": null
     }
   ],

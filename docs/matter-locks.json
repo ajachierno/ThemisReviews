@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-05",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,14 +45,14 @@
    "asin": "B0CZNZGGS7",
    "name": "Aqara Smart Lock U50",
    "price": 119.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $119.99 each): 4.0 stars from 688 reviews, $119.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $119.99 each): 4.0 stars from 697 reviews, $119.99."
   },
   {
    "label": "Most Advanced",
    "asin": "B0FP7PBL1F",
    "name": "Kwikset Halo Select Plus",
    "price": 309.0,
-   "why": "Most of this page's scored features: 3.5 stars from 112 reviews, $309.00."
+   "why": "Most of this page's scored features: 3.7 stars from 120 reviews, $309.00."
   }
  ],
  "systems_note": null,
@@ -147,7 +147,7 @@
     "UWB detects presence and direction for hands-free unlocking",
     "Fingerprint and Apple Home Key",
     "Matter over Thread",
-    "3K+ bought in the past month"
+    "5K+ bought in the past month"
    ],
    "cons": [
     "$219.99",
@@ -177,9 +177,9 @@
    "model": "Halo Select Plus",
    "price": 309.0,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 112,
-   "score": 79,
+   "rating": 3.7,
+   "reviews_count": 120,
+   "score": 81,
    "awards": [
     "Most Advanced"
    ],
@@ -207,7 +207,7 @@
    ],
    "cons": [
     "$309.00, the most expensive here",
-    "3.5 stars",
+    "3.7 stars",
     "No fingerprint reader"
    ],
    "specs": {
@@ -234,7 +234,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 688,
+   "reviews_count": 697,
    "score": 75,
    "awards": [
     "Best Budget Home Key"
@@ -254,7 +254,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.",
    "pros": [
     "Apple Home Key",
@@ -291,7 +291,7 @@
    "price": 170.99,
    "currency": "USD",
    "rating": 5.0,
-   "reviews_count": 10,
+   "reviews_count": 11,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -317,7 +317,7 @@
     "Works with Alexa, Google, and SmartThings"
    ],
    "cons": [
-    "Only 10 reviews",
+    "Only 11 reviews",
     "$170.99",
     "Sold by the brand"
    ],
@@ -344,9 +344,9 @@
    "model": "Halo Select",
    "price": 209.0,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 285,
-   "score": 73,
+   "rating": 3.9,
+   "reviews_count": 292,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -372,7 +372,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "3.8 stars",
+    "3.9 stars",
     "$209.00",
     "No fingerprint reader"
    ],
@@ -509,7 +509,7 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 89,
+   "reviews_count": 95,
    "score": 60,
    "awards": [],
    "works_with": [
@@ -527,12 +527,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "An invisible retrofit: it replaces the bolt inside your door and keeps your existing keys and hardware.",
    "pros": [
     "Keeps your current keys, handles, and look",
     "Matter over Thread on up to 3 platforms at once",
-    "300+ bought in the past month"
+    "500+ bought in the past month"
    ],
    "cons": [
     "3.6 stars",
@@ -571,6 +571,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

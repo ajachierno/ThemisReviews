@@ -14,7 +14,7 @@
  },
  "product_type": "Smart scales",
  "data_captured": "2026-12-05",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,21 +39,21 @@
    "asin": "B0H6FPSYXM",
    "name": "Etekcity WiFi 8-Electrode Smart Scale",
    "price": 169.99,
-   "why": "Highest score on the page (97): 4.7 stars from 153,727 reviews, $169.99."
+   "why": "Highest score on the page (97): 4.7 stars from 137,480 reviews, $169.99."
   },
   {
    "label": "Best Budget",
    "asin": "B09HCJD6H1",
    "name": "Etekcity Smart Scale (Wi-Fi, color display)",
    "price": 63.99,
-   "why": "Highest score (91) among the cheapest third of picks (up to $67.99 each): 4.7 stars from 201,168 reviews, $63.99."
+   "why": "Highest score (91) among the cheapest third of picks (up to $67.99 each): 4.7 stars from 211,351 reviews, $63.99."
   },
   {
    "label": "Best Body Composition",
    "asin": "B0GYP37RZW",
    "name": "RENPHO Smart Scale with Handle Display",
    "price": 159.99,
-   "why": "Highest score of the picks that fit this award (94): 4.3 stars from 1,731 reviews, $159.99."
+   "why": "Highest score of the picks that fit this award (96): 4.5 stars from 7,123 reviews, $159.99."
   }
  ],
  "systems_note": "Only Wi-Fi scales are included, so readings sync without your phone nearby. Many popular scales are Bluetooth only.",
@@ -67,7 +67,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 153727,
+   "reviews_count": 137480,
    "score": 97,
    "awards": [
     "Best Overall"
@@ -79,7 +79,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Etekcity's top scale, with hand electrodes for arm and leg readings.",
    "pros": [
     "8 electrodes",
@@ -115,9 +115,9 @@
    "model": "Smart Scale with Handle Display",
    "price": 159.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1731,
-   "score": 94,
+   "rating": 4.5,
+   "reviews_count": 7123,
+   "score": 96,
    "awards": [
     "Best Body Composition"
    ],
@@ -137,7 +137,7 @@
    ],
    "cons": [
     "$159.99",
-    "4.3 stars",
+    "4.5 stars",
     "Bulky"
    ],
    "specs": {
@@ -165,7 +165,7 @@
    "price": 63.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 201168,
+   "reviews_count": 211351,
    "score": 91,
    "awards": [
     "Best Budget"
@@ -182,7 +182,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.",
    "pros": [
-    "201,168 reviews",
+    "211,351 reviews",
     "Wi-Fi auto sync",
     "Syncs with every major health app"
    ],
@@ -216,7 +216,7 @@
    "price": 99.98,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 24673,
+   "reviews_count": 24672,
    "score": 90,
    "awards": [],
    "works_with": [],
@@ -230,7 +230,7 @@
    "verdict": "A full body scan at a Wyze price.",
    "pros": [
     "8-electrode BIA",
-    "24,673 reviews",
+    "24,672 reviews",
     "FSA/HSA eligible"
    ],
    "cons": [
@@ -263,7 +263,7 @@
    "price": 67.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 313,
+   "reviews_count": 322,
    "score": 84,
    "awards": [],
    "works_with": [],
@@ -281,7 +281,7 @@
     "$67.99"
    ],
    "cons": [
-    "Only 313 reviews",
+    "Only 322 reviews",
     "Foot electrodes only",
     "RENPHO app"
    ],
@@ -310,7 +310,7 @@
    "price": 44.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1880,
+   "reviews_count": 1887,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -357,7 +357,7 @@
    "price": 129.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 39896,
+   "reviews_count": 39913,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -372,7 +372,7 @@
    "pros": [
     "Clinically validated",
     "Heart rate at weigh-in",
-    "39,896 reviews"
+    "39,913 reviews"
    ],
    "cons": [
     "$129.95",
@@ -412,6 +412,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

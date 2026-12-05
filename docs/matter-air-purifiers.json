@@ -14,7 +14,7 @@
  },
  "product_type": "Air purifiers",
  "data_captured": "2026-12-05",
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B0DG5S291H",
    "name": "SwitchBot Air Purifier Table",
    "price": 179.99,
-   "why": "Highest score on the page (95): 4.4 stars from 383 reviews, $179.99."
+   "why": "Highest score on the page (95): 4.4 stars from 388 reviews, $179.99."
   }
  ],
  "systems_note": null,
@@ -52,7 +52,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 383,
+   "reviews_count": 388,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -72,7 +72,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Same purifier, built into a side table with a lamp and wireless charger.",
    "pros": [
     "Wireless charger (15 W Android, 7.5 W iPhone)",
@@ -81,7 +81,7 @@
    ],
    "cons": [
     "$179.99",
-    "Only 383 reviews",
+    "Only 388 reviews",
     "Big footprint"
    ],
    "specs": {
@@ -130,7 +130,7 @@
    "pros": [
     "Matter over Wi-Fi",
     "20 dB",
-    "742 reviews"
+    "746 reviews"
    ],
    "cons": [
     "4.5 stars",
@@ -221,6 +221,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-05",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [
