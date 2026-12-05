@@ -3,6 +3,7 @@
 Reads data/site.json and writes the static site into docs/ for GitHub Pages.
 Zero dependencies. Run:  python build.py
 """
+import csv
 import datetime
 import html
 import json
@@ -224,6 +225,85 @@ def _agent_product(p, site, canonical, slug):
             "amazon_url": amazon_url(site, p["asin"]), "page_url": f"{canonical}#{p['asin']}"}
 
 
+# --------------------------------------------------------------------------- CSV downloads
+# Every review page offers <slug>.csv (top-right button) with the same data the page ranks;
+# the home page offers ALL_CSV, every review page's rows in one file. Same columns in both.
+ALL_CSV = "themis-reviews-data.csv"
+CSV_ROWS = []          # filled by write_page_csv as each review page builds, written by write_all_csv
+CSV_COLUMNS = ["page", "page_title", "page_url", "protocol", "product_type", "data_captured", "list", "rank",
+               "awards", "asin", "brand", "model", "name", "price_usd", "rating", "reviews_count",
+               "bought_last_month", "score", "works_with", "needs_neutral_wire", "needs_hub",
+               "needs_subscription", "specs", "verdict", "pros", "cons", "avoid_reasons", "amazon_url"]
+
+
+def _csv_specs(item, cat):
+    """'Label: value; ...' using the page's spec fields, so the column reads like the page's spec table."""
+    out = []
+    for f in cat.get("spec_fields", []):
+        if f.get("type") == "bool":
+            v = "Yes" if item.get("features", {}).get(f["key"]) else "No"
+        else:
+            v = item.get("specs", {}).get(f["key"])
+        if v not in (None, ""):
+            out.append(f"{f['label']}: {v}")
+    return "; ".join(out)
+
+
+def _csv_needs(slug, asin):
+    """Requirement columns from data/requirements.json: yes / no / not applicable / unknown, blank if unchecked."""
+    r = REQ.get(slug, {}).get(asin)
+    if not r:
+        return {"needs_neutral_wire": "", "needs_hub": "", "needs_subscription": ""}
+    word = {"yes": "yes", "no": "no", "na": "not applicable", "?": "unknown", True: "yes", False: "no", None: "unknown"}
+    return {"needs_neutral_wire": word.get(r.get("neutral"), r.get("neutral") or ""),
+            "needs_hub": word.get(r.get("hub"), ""), "needs_subscription": "yes" if r.get("sub") else "no"}
+
+
+def write_page_csv(site, proto, sub, cat, ranked, canonical):
+    """<slug>.csv: one row per ranked pick, then the avoid pick(s)."""
+    common = {"page": sub["slug"], "page_title": cat["title"], "page_url": canonical, "protocol": proto["name"],
+              "product_type": cat.get("family_title") or cat.get("family") or "", "data_captured": cat["data_captured"]}
+    rows = []
+    for p in ranked:
+        rows.append({**common, **_csv_needs(sub["slug"], p["asin"]), "list": "ranked", "rank": p.get("rank"),
+                     "awards": "; ".join(a["label"] for a in p.get("awards", [])),
+                     "asin": p["asin"], "brand": p["brand"], "model": p["model"], "name": p["name"],
+                     "price_usd": p.get("price"), "rating": p.get("rating"), "reviews_count": p.get("reviews_count"),
+                     "bought_last_month": p.get("bought") or "", "score": p.get("score"),
+                     "works_with": "; ".join(SYSTEM_NAMES.get(x, x) for x in p.get("systems", [])),
+                     "specs": _csv_specs(p, cat), "verdict": p.get("verdict") or "",
+                     "pros": "; ".join(p.get("pros", [])), "cons": "; ".join(p.get("cons", [])),
+                     "avoid_reasons": "", "amazon_url": amazon_url(site, p["asin"])})
+    for a in cat.get("avoid", []):
+        rows.append({**common, **_csv_needs(sub["slug"], a["asin"]), "list": "avoid", "rank": "", "awards": "", "asin": a["asin"], "brand": a["brand"],
+                     "model": a["model"], "name": a["name"], "price_usd": a.get("price"), "rating": a.get("rating"),
+                     "reviews_count": a.get("reviews_count"), "bought_last_month": a.get("bought") or "", "score": "",
+                     "works_with": "; ".join(SYSTEM_NAMES.get(x, x) for x in a.get("systems", [])),
+                     "specs": _csv_specs(a, cat), "verdict": a.get("verdict") or "", "pros": "", "cons": "",
+                     "avoid_reasons": "; ".join(a.get("reasons", [])), "amazon_url": amazon_url(site, a["asin"])})
+    _write_csv(OUT / f"{sub['slug']}.csv", rows)
+    CSV_ROWS.extend(rows)
+
+
+def _write_csv(path, rows):
+    # utf-8-sig so Excel opens accented brand names correctly; csv handles commas and quotes in the text
+    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_COLUMNS)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def write_all_csv():
+    """The home page's download: every review page's rows, in site order."""
+    _write_csv(OUT / ALL_CSV, CSV_ROWS)
+    return len(CSV_ROWS)
+
+
+def csv_button(href, label="Download data (CSV)"):
+    return (f'<a class="csv-dl" href="{esc(href)}" download title="The data behind this page as a spreadsheet">'
+            f'<span aria-hidden="true">&#8681;</span> {esc(label)}</a>')
+
+
 def write_page_json(site, proto, sub, cat, ranked, canonical):
     """<slug>.json: the data behind the page, so an agent gets the ranking in one fetch
     instead of parsing HTML. Also records the summary row for index.json and llms.txt."""
@@ -234,7 +314,8 @@ def write_page_json(site, proto, sub, cat, ranked, canonical):
                "price": by_asin[a["asin"]].get("price"), "why": a.get("why")} for a in cat.get("awards", [])
               if a["asin"] in by_asin]
     data = {
-        "site": site["brand"], "page_url": canonical, "json_url": json_url, "slug": sub["slug"],
+        "site": site["brand"], "page_url": canonical, "json_url": json_url,
+        "csv_url": f"{base}/{sub['slug']}.csv", "slug": sub["slug"],
         "title": cat["title"], "subtitle": cat.get("subtitle"), "intro": cat.get("intro"),
         "protocol": {"slug": proto["slug"], "name": proto["name"], "url": f"{base}/#{proto['slug']}"},
         "product_type": cat.get("family_title") or cat.get("family"),
@@ -338,7 +419,7 @@ def short_desc(text, limit=160):
 
 
 def page(site, title, body, is_home=False, description=None, canonical="",
-         structured_data="", updated=None, noindex=False, image=None, alternate=None):
+         structured_data="", updated=None, noindex=False, image=None, alternate=None, download=None):
     desc = short_desc(description or site["description"])
     base = base_url(site)
     image = image or (f"{base}/assets/logo.jpg" if base else "assets/logo.jpg")
@@ -353,6 +434,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     canonical_tag = f'\n<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
     alt_tag = (f'\n<link rel="alternate" type="application/json" href="{esc(alternate)}" '
                f'title="{esc(site["brand"])} data for this page">' if alternate else "")
+    dl = f"\n  {csv_button(download)}" if download else ""
     tag_state = ("" if site["affiliate_tag"] else
                  '<div class="notice">Preview build. Affiliate links are untagged until '
                  'the Amazon Associates account is approved.</div>')
@@ -364,7 +446,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     <input type="search" name="q" id="ss-q" placeholder="Search products, models, brands" aria-label="Search the site"
       role="combobox" aria-autocomplete="list" aria-controls="ss-list" aria-expanded="false">
     <div class="ss-panel" id="ss-list" role="listbox" hidden></div>
-  </form>{hol_head()[1]}
+  </form>{dl}{hol_head()[1]}
 </header>"""
     else:
         header = f"""<header class="site{hol_head()[0]}">
@@ -375,7 +457,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     <input type="search" name="q" id="ss-q" placeholder="Search products, models, brands" aria-label="Search the site"
       role="combobox" aria-autocomplete="list" aria-controls="ss-list" aria-expanded="false">
     <div class="ss-panel" id="ss-list" role="listbox" hidden></div>
-  </form>{hol_head()[1]}
+  </form>{dl}{hol_head()[1]}
 </header>"""
     home_link = "" if is_home else '<a href="./">&larr; All protocols</a> &nbsp; '
     return f"""<!doctype html>
@@ -710,7 +792,8 @@ def build_home(site):
                "url": f"{base}/" if base else "", "description": site["description"]}
     (OUT / "index.html").write_text(
         page(site, f"{site['brand']}: smart home protocols compared", body, is_home=True,
-             canonical=f"{base}/" if base else "", structured_data=jsonld(org, website)),
+             canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
+             download=ALL_CSV if base else None),
         encoding="utf-8")
 
 
@@ -1054,10 +1137,12 @@ def build_category(site, proto, sub):
         page(site, title, body,
              description=cat["intro"], canonical=url, structured_data=jsonld(items, webpage, faq),
              updated=nice_date(cat.get("updated", cat["data_captured"])),
-             alternate=f"{sub['slug']}.json" if url else None, image=share_img),
+             alternate=f"{sub['slug']}.json" if url else None, image=share_img,
+             download=f"{sub['slug']}.csv" if url else None),
         encoding="utf-8")
     if url:
         write_page_json(site, proto, sub, cat, ranked, url)
+        write_page_csv(site, proto, sub, cat, ranked, url)
     picks = ", ".join(f"{a['label']} = {by_asin[a['asin']]['brand']} {by_asin[a['asin']]['model']}" for a in cat["awards"])
     print(f"  {sub['slug']}: {n} products + {len(cat['avoid'])} avoid; {picks}")
     return url, cat["data_captured"]
@@ -2206,6 +2291,7 @@ def main():
             if sub.get("ready"):
                 urls.append(build_category(site, proto, sub))
     n_cat = len(urls) - 1
+    print(f"CSV downloads: {n_cat} page files + {ALL_CSV} ({write_all_csv()} rows)")
     fam = build_family_pages(site)
     seas = build_seasonal(site)
     best = build_best_of(site, datetime.date.today().isoformat())
@@ -2223,7 +2309,9 @@ def main():
                   for u, _d in fam + seas]
                  + [{"title": "Price tracker: tracked Amazon prices, biggest drops and rises, dataset download" if u.endswith("price-tracker.html")
                      else f"Price report {u[-12:-5]}", "url": u} for u, _d in tracker]
-                 + [{"title": "Price history dataset (CSV)", "url": f"{base_url(site)}/price-history.csv"}])
+                 + [{"title": "Price history dataset (CSV)", "url": f"{base_url(site)}/price-history.csv"},
+                    {"title": "Every review page's picks, prices, ratings and scores (CSV)",
+                     "url": f"{base_url(site)}/{ALL_CSV}"}])
         write_agent_index(site, other)
     print(f"search index: {n_search} entries")
     print(f"{n_cat} category pages + {len(fam)} product-type pages + {len(seas)} seasonal pages -> {OUT}")
@@ -2541,6 +2629,12 @@ footer a{color:var(--gold-ink)}
 .stat-box span{font-size:.8rem;color:var(--muted)}
 @media (max-width:600px){.stat-box{grid-template-columns:repeat(2,1fr)}}
 .site-search{position:relative;margin-left:auto;flex:0 1 320px}
+header.site:not(.home-head) .site-search:has(+ .csv-dl){flex-basis:260px}
+.csv-dl{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--gold);color:var(--gold);font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.csv-dl:hover,.csv-dl:focus{background:var(--gold);color:#0b0a17}
+header.home-head{position:relative}
+.home-head .csv-dl{position:absolute;top:12px;right:20px;height:34px;background:rgba(11,10,23,.75)}
+@media (max-width:720px){.csv-dl{margin-left:auto}.home-head .csv-dl{top:8px;right:10px;height:30px;font-size:.78rem}}
 .home-head .site-search{flex:1 1 100%;max-width:640px;margin:14px auto 0}
 .site-search input{width:100%;box-sizing:border-box;height:40px;padding:0 12px 0 36px;border-radius:10px;border:1px solid var(--line);
   background:var(--card-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Ccircle cx='7' cy='7' r='5' fill='none' stroke='%23a7a1bd' stroke-width='1.6'/%3E%3Cpath d='M11 11l3.5 3.5' stroke='%23a7a1bd' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 12px center;
