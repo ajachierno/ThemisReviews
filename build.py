@@ -299,9 +299,12 @@ def write_all_csv():
     return len(CSV_ROWS)
 
 
-def csv_button(href, label="Download data (CSV)"):
-    return (f'<a class="csv-dl" href="{esc(href)}" download title="The data behind this page as a spreadsheet">'
-            f'<span aria-hidden="true">&#8681;</span> {esc(label)}</a>')
+def csv_button(href, is_home=False):
+    """Small download note for the bottom of the page (above the footer disclosure)."""
+    what = ("every page on Themis Reviews in one file" if is_home else "the data behind this page")
+    return (f'<p class="data-dl">Want to run your own analysis? Download {what}: '
+            f'<a class="csv-dl" href="{esc(href)}" download>CSV file <span aria-hidden="true">&#8681;</span></a>. '
+            'Prices, ratings, review counts, scores and specs as of the date shown. Free to use.</p>')
 
 
 def write_page_json(site, proto, sub, cat, ranked, canonical):
@@ -434,7 +437,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     canonical_tag = f'\n<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
     alt_tag = (f'\n<link rel="alternate" type="application/json" href="{esc(alternate)}" '
                f'title="{esc(site["brand"])} data for this page">' if alternate else "")
-    dl = f"\n  {csv_button(download)}" if download else ""
+    dl = csv_button(download, is_home) if download else ""
     tag_state = ("" if site["affiliate_tag"] else
                  '<div class="notice">Preview build. Affiliate links are untagged until '
                  'the Amazon Associates account is approved.</div>')
@@ -446,7 +449,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     <input type="search" name="q" id="ss-q" placeholder="Search products, models, brands" aria-label="Search the site"
       role="combobox" aria-autocomplete="list" aria-controls="ss-list" aria-expanded="false">
     <div class="ss-panel" id="ss-list" role="listbox" hidden></div>
-  </form>{dl}{hol_head()[1]}
+  </form>{hol_head()[1]}
 </header>"""
     else:
         header = f"""<header class="site{hol_head()[0]}">
@@ -457,7 +460,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     <input type="search" name="q" id="ss-q" placeholder="Search products, models, brands" aria-label="Search the site"
       role="combobox" aria-autocomplete="list" aria-controls="ss-list" aria-expanded="false">
     <div class="ss-panel" id="ss-list" role="listbox" hidden></div>
-  </form>{dl}{hol_head()[1]}
+  </form>{hol_head()[1]}
 </header>"""
     home_link = "" if is_home else '<a href="./">&larr; All protocols</a> &nbsp; '
     return f"""<!doctype html>
@@ -490,6 +493,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
 {body}
 </main>
 <footer>
+  {dl}
   <p class="disclosure"><b>Affiliate disclosure.</b> {esc(site['brand'])} is reader-supported.
   When you buy through links on this site we may earn an Amazon Associates commission, at no
   extra cost to you. Prices and ratings come from Amazon and change over time.</p>
@@ -2629,12 +2633,8 @@ footer a{color:var(--gold-ink)}
 .stat-box span{font-size:.8rem;color:var(--muted)}
 @media (max-width:600px){.stat-box{grid-template-columns:repeat(2,1fr)}}
 .site-search{position:relative;margin-left:auto;flex:0 1 320px}
-header.site:not(.home-head) .site-search:has(+ .csv-dl){flex-basis:260px}
-.csv-dl{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--gold);color:var(--gold);font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.csv-dl:hover,.csv-dl:focus{background:var(--gold);color:#0b0a17}
-header.home-head{position:relative}
-.home-head .csv-dl{position:absolute;top:12px;right:20px;height:34px;background:rgba(11,10,23,.75)}
-@media (max-width:720px){.csv-dl{margin-left:auto}.home-head .csv-dl{top:8px;right:10px;height:30px;font-size:.78rem}}
+.data-dl{font-size:.8rem;color:var(--muted);margin:0 0 14px}
+.data-dl .csv-dl{color:var(--gold);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .home-head .site-search{flex:1 1 100%;max-width:640px;margin:14px auto 0}
 .site-search input{width:100%;box-sizing:border-box;height:40px;padding:0 12px 0 36px;border-radius:10px;border:1px solid var(--line);
   background:var(--card-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Ccircle cx='7' cy='7' r='5' fill='none' stroke='%23a7a1bd' stroke-width='1.6'/%3E%3Cpath d='M11 11l3.5 3.5' stroke='%23a7a1bd' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 12px center;
