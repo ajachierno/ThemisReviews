@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ThemisReviews", "url": "https://themisreviews.com/", "logo": "https://themisreviews.com/assets/logo.jpg", "sameAs": ["https://www.pinterest.com/themisreviews/", "https://github.com/ajachierno/ThemisReviews"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ThemisReviews", "url": "https://themisreviews.com/", "description": "Side-by-side reviews of smart home gear. Start with the system that runs your house, pick the protocol it speaks, then choose the switches, sensors, and locks that work on it."}</script>
-<link rel="stylesheet" href="assets/styles.css?v=338755ea">
+<link rel="stylesheet" href="assets/styles.css?v=8966f448">
 </head>
 <body>
 <header class="site home-head hol-head hol-cyber-monday">
@@ -324,6 +324,51 @@
       <ul class="sub-grid"><li><a class="sub-link" href="rf-light-switches.html">RF wireless light switch kits <span class="arrow">&rarr;</span></a></li><li><a class="sub-link" href="rf-weather-stations.html">433 MHz weather stations <span class="arrow">&rarr;</span></a></li><li><a class="sub-link" href="rf-temperature-sensors.html">433 MHz temperature sensors <span class="arrow">&rarr;</span></a></li><li><a class="sub-link" href="rf-bridges.html">RF bridges and SDR receivers <span class="arrow">&rarr;</span></a></li><li><a class="sub-link" href="rf-remote-outlets.html">Remote control outlets <span class="arrow">&rarr;</span></a></li></ul>
     </details>
   </section>
+  
+  <section class="req-box" aria-labelledby="req-head">
+    <h2 id="req-head">Missing a protocol, device type or feature?</h2>
+    <p class="group-sub">Tell us what you&#x27;d like reviewed or added, and we&#x27;ll email you when it&#x27;s live.</p>
+    <button type="button" class="btn" id="req-open" hidden>Request it here</button>
+    <noscript><p class="group-sub">The request form needs JavaScript turned on.</p></noscript>
+  </section>
+  <dialog id="req-dlg" class="req-dlg" aria-labelledby="req-title">
+    <form id="req-form" novalidate>
+      <h2 id="req-title">Missing a protocol, device type or feature?</h2>
+      <label for="req-text">What should we add?</label>
+      <textarea id="req-text" name="request" maxlength="500" rows="5" required placeholder="A device type, protocol or feature you couldn&#x27;t find here"></textarea>
+      <div class="req-count"><span id="req-n">0</span>/500</div>
+      <label for="req-email">Your email, so we can tell you when it&rsquo;s added</label>
+      <input id="req-email" name="email" type="email" required autocomplete="email" maxlength="254" placeholder="you@example.com">
+      <div class="req-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="req-msg" id="req-msg" role="status" aria-live="polite"></p>
+      <div class="req-actions">
+        <button type="button" class="req-cancel" id="req-cancel">Cancel</button>
+        <button type="submit" class="btn" id="req-send">Send request</button>
+      </div>
+    </form>
+  </dialog>
+  <script>(function(){var C={"endpoint": "https://site-requests.site-requests.workers.dev/", "max": 500},$=function(i){return document.getElementById(i)};
+var d=$('req-dlg'),f=$('req-form'),t=$('req-text'),m=$('req-email'),n=$('req-n'),msg=$('req-msg'),send=$('req-send'),open=$('req-open'),t0=0;
+if(!d||typeof d.showModal!=='function'){return;}
+open.hidden=false;
+function say(s,ok){msg.textContent=s;msg.className='req-msg'+(ok?' ok':s?' err':'');}
+open.addEventListener('click',function(){f.hidden=false;say('');send.disabled=false;send.textContent='Send request';t0=Date.now();d.showModal();t.focus();});
+$('req-cancel').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+t.addEventListener('input',function(){n.textContent=t.value.length;});
+f.addEventListener('submit',function(e){e.preventDefault();
+var r=t.value.trim(),em=m.value.trim();
+if(!r){say('Tell us what you’d like added.');t.focus();return;}
+if(r.length>C.max){say('Keep it under '+C.max+' characters.');t.focus();return;}
+if(!m.checkValidity()||!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(em)){say('Enter a valid email address.');m.focus();return;}
+send.disabled=true;send.textContent='Sending…';say('');
+fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({request:r,email:em,website:f.website.value,elapsed:Date.now()-t0,page:location.pathname})})
+.then(function(res){return res.json().catch(function(){return {};}).then(function(j){return {ok:res.ok&&j.ok,j:j};});})
+.then(function(x){if(x.ok){f.reset();n.textContent='0';say('Thanks, got it. We’ll email you when it’s added.',true);send.textContent='Sent';setTimeout(function(){if(d.open)d.close();},3500);}
+else{say((x.j&&x.j.error)||'Couldn’t send that. Try again in a few minutes.');send.disabled=false;send.textContent='Send request';}})
+.catch(function(){say('Couldn’t send that. Check your connection and try again.');send.disabled=false;send.textContent='Send request';});});
+})();</script>
 </main>
 <footer>
   <p class="data-dl">Want to run your own analysis? Download every page on Themis Reviews in one file: <a class="csv-dl" href="themis-reviews-data.csv" download>CSV file <span aria-hidden="true">&#8681;</span></a>. Prices, ratings, review counts, scores and specs as of the date shown. Free to use.</p>

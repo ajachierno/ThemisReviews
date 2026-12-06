@@ -23,6 +23,7 @@ HOLIDAY_PRICES = json.loads((DATA / "holiday-prices.json").read_text(encoding="u
 import price_tracker  # noqa: E402  price-tracker hub, monthly reports and data downloads (same folder)
 import listing_age  # noqa: E402  review counts weighted by how long a listing has been on Amazon (same folder)
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
+import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
 import awards  # noqa: E402  score + data-driven award picks (same folder); merge.py uses the same module
 from awards import PACK_RE, KIT_RE, pack_size, unit_price  # noqa: E402,F401
 
@@ -765,6 +766,14 @@ def render_picker(site):
 WIRED_FAMILIES = {"light-switches", "dimmers", "fan-controls", "outlets", "relays"}
 
 
+def render_request_form(site):
+    return request_form.render(
+        site.get("request_endpoint", ""),
+        "Missing a protocol, device type or feature?",
+        "Tell us what you'd like reviewed or added, and we'll email you when it's live.",
+        "A device type, protocol or feature you couldn't find here")
+
+
 def build_home(site):
     protos = site["protocols"]
     body = f"""
@@ -783,7 +792,8 @@ def build_home(site):
   {render_compare(protos)}
   <h2 class="section-head">Pros and cons by protocol</h2>
   <p class="group-sub">Open the reviews list under any protocol to see the device types we cover on it.</p>
-  {''.join(render_protocol(p) for p in protos)}"""
+  {''.join(render_protocol(p) for p in protos)}
+  {render_request_form(site)}"""
     base = base_url(site)
     org = {"@context": "https://schema.org", "@type": "Organization", "name": site["brand"],
            "url": f"{base}/" if base else "", "logo": f"{base}/assets/logo.jpg" if base else ""}
@@ -2923,7 +2933,7 @@ header.hol-head .banner::after{content:"";display:block;height:10px;background:v
 .home-head .site-search{order:2}
 """
 
-CSS = CSS + price_tracker.CSS + hol_logo_css()
+CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)")
 CSS_VERSION = hashlib.md5(CSS.encode('utf-8')).hexdigest()[:8]
 
 if __name__ == "__main__":
