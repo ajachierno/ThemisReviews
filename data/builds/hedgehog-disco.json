@@ -1,0 +1,54 @@
+{
+ "slug": "hedgehog-disco",
+ "title": "Prickles' Disco Debut",
+ "platform": "Alexa",
+ "checked": "2026-12-06",
+ "hook": "Prickles the hedgehog crosses the patio every night hoping someone will notice. We spent $262.96 on smart home gear (plus an Echo) to throw him a disco.",
+ "extra": "Props not included: one toy jukebox, two porch lanterns, one hedgehog.",
+ "total": 262.96,
+ "devices": [
+  {
+   "label": "Ring Floodlight Cam Wired Plus",
+   "role": "trigger",
+   "price": 179.99,
+   "asin": "B08F6GPQQ7",
+   "review": "wifi-floodlight-cameras"
+  },
+  {
+   "label": "Amazon Basics Smart Power Strip",
+   "role": "power",
+   "price": 39.99,
+   "asin": "B0C453CLSY",
+   "review": "wifi-power-strips"
+  },
+  {
+   "label": "THIRDREALITY Vibration Sensor",
+   "role": "trigger",
+   "price": 19.99,
+   "asin": "B0C9DP249C",
+   "review": "zigbee-vibration-sensors"
+  },
+  {
+   "label": "Tapo L535E Color Bulbs",
+   "role": "payoff",
+   "price": 22.99,
+   "asin": "B0CFG9SHPQ",
+   "review": "matter-bulbs"
+  }
+ ],
+ "needs": [
+  "an Echo with a built-in Zigbee hub for the THIRDREALITY sensor (the Echo Dot Max was $49.99 on Amazon on 2026-12-06; an Echo 4th gen, Echo Hub or Echo Studio also works)",
+  "the Ring skill linked in the Alexa app, and the Tapo bulbs added to Alexa"
+ ],
+ "rules": [
+  "Alexa routine: when the Ring Floodlight Cam Wired Plus detects motion, turn on the Amazon Basics strip outlet the jukebox is plugged into.",
+  "Alexa routine: when the THIRDREALITY sensor detects motion (Alexa lists the vibration sensor as a motion sensor), set both Tapo L535E bulbs to purple."
+ ],
+ "caveats": [
+  "Use Ring's regular motion alerts, not people-only Smart Alerts, or a hedgehog won't count. Ring doesn't publish how small an animal it catches, so test it on your patio before you count on it.",
+  "Set the THIRDREALITY sensor to its Very High sensitivity with the dip switches and turn its 110 dB siren off. It should trip on a thumping speaker, but how hard it has to shake isn't published.",
+  "The Amazon Basics strip works with Alexa only and sets up in the Alexa app. Each of its 6 outlets switches on its own.",
+  "No hedgehogs were startled. Prickles is a cartoon: please don't point floodlights or music at real wildlife."
+ ],
+ "video": "https://www.youtube.com/shorts/b3tUaOW4jNU"
+}
