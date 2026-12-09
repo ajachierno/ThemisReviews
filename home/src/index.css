@@ -527,8 +527,5 @@ main { padding-bottom: 72px; }
   .gifts-compact .anywhere .more-btn { min-height: 32px; }
 }
 
-/* Holiday sales calendar in the hero gifts card: one column, one line per holiday */
-.gifts-compact .deal-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; overflow: visible; padding: 0; margin: var(--s3) 0 0; list-style: none; }
-.gifts-compact .deal { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; align-items: baseline; gap: 10px; min-width: 0; padding: 8px 12px; }
-.gifts-compact .deal b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.gifts-compact .deal small { text-align: right; white-space: nowrap; }
+/* The "I use" router spans both hero columns. */
+.hero-router { grid-column: 1 / -1; min-width: 0; }

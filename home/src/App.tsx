@@ -157,6 +157,9 @@ export default function App() {
             </Note>
             <div className="hero-side">
               <Gifts now={now} system={system} compact />
+            </div>
+            {/* Full width under both hero columns, so the headline side doesn't leave a gap. */}
+            <div className="hero-router">
               <Note id="router">
               <RouterCard system={system} setSystem={setSystem} notSure={notSure} setNotSure={setNotSure} type={type} setType={setType} proto={proto} setProto={setProto} avoid={avoid} setAvoid={setAvoid} onSearch={() => setSearchOpen(true)} />
               </Note>
