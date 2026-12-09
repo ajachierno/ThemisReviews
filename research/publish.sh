@@ -14,7 +14,13 @@ open(f,'w',encoding='utf-8').write(json.dumps(s,indent=2,ensure_ascii=False)+'\n
 PY
 python -X utf8 research/changelog.py
 python -X utf8 research/requirements.py
-python -X utf8 build.py | tail -1
+# Keep the build output in a file: the last line plus every WARNING (the
+# React home page's and the long-name guard's) must stay visible, and a
+# crashed build must stop the push.
+B=$(mktemp)
+python -X utf8 build.py > "$B" 2>&1 || { tail -30 "$B"; rm -f "$B"; exit 1; }
+grep -E "WARNING|^Built home page" "$B" || true
+tail -1 "$B"; rm -f "$B"
 python -X utf8 - "$@" <<'PY'
 import re,os,sys
 bad=0

@@ -176,14 +176,22 @@ def home_text():
 
 # --------------------------------------------------------------------------- build
 def _npm():
+    """npm on PATH, or a Node install a scheduled run's thinner PATH may miss."""
     npm = shutil.which("npm") or shutil.which("npm.cmd")
+    if not npm:
+        local = Path(os.environ.get("LOCALAPPDATA", ""))
+        spots = sorted(local.glob("Microsoft/WinGet/Packages/OpenJS.NodeJS*/node-*/npm.cmd"), reverse=True)
+        spots += [Path(os.environ.get("ProgramFiles", r"C:\Program Files")) / "nodejs" / "npm.cmd"]
+        npm = next((str(p) for p in spots if p.exists()), None)
     if not npm:
         raise RuntimeError("npm is not installed on this machine (Node.js is needed to build the home page)")
     return npm
 
 
 def _run(cmd, cwd):
-    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    env = dict(os.environ)
+    env["PATH"] = str(Path(cmd[0]).parent) + os.pathsep + env.get("PATH", "")  # node beside npm
+    r = subprocess.run(cmd, cwd=cwd, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         raise RuntimeError(f"{' '.join(map(str, cmd))} failed:\n{(r.stdout + r.stderr)[-1500:]}")
     return r.stdout
