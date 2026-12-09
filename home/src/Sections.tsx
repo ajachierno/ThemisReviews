@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { data, PROTOCOL_ORDER, SYSTEMS, pagesByProtocol, pageBySlug, rankUrl, money, fmtDate, SITE, updates, ASSOCIATE, worksWith, siteLive, stripNow, localDate, type Product } from './data'
+import { data, PROTOCOL_ORDER, SYSTEMS, pagesByProtocol, pageBySlug, rankUrl, money, fmtDate, SITE, updates, ASSOCIATE, worksWith, siteLive, stripNow, salesCalendar, localDate, type Product } from './data'
 import { systems, glance, glanceHead, protocolDetail, footerLinks, notAffiliated } from './home'
 import { Note } from './notes'
 import { directProtocols } from './Router'
@@ -55,9 +55,12 @@ function giftPicks(system: string, budget: number) {
   }).slice(0, 6)
 }
 
+const md = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+
 export function Gifts({ now, system = 'any', compact = false }: { now: Date; system?: string; compact?: boolean }) {
   const strip = stripNow(now)
   const hols = strip.filter((x) => x.holiday), gifts = strip.filter((x) => !x.holiday)
+  const cal = salesCalendar(now)
   const [open, setOpen] = useState(false)
   const [budget, setBudget] = useState(50)
   const sysLabel = SYSTEMS.find((x) => x.id === system)?.label ?? ''
@@ -73,6 +76,18 @@ export function Gifts({ now, system = 'any', compact = false }: { now: Date; sys
           ))}
         </div>
       </Note>
+      {cal.length > 0 && (
+        <ul className="deal-row" aria-label="Holiday sales calendar">
+          {cal.map((c) => {
+            const body = <>
+              <span className={`st ${c.status}`}>{c.status === 'live' ? 'Live now' : c.status === 'soon' ? 'Coming up' : 'Ended'}</span>
+              <b>{c.label}</b>
+              <small>{c.status === 'soon' ? `Deals open ${md(c.from)}` : c.status === 'live' ? `Through ${md(c.lastDay)}` : `Ended ${md(c.lastDay)}`}</small>
+            </>
+            return <li key={c.slug}>{c.status === 'live' ? <a className="deal live" href={`${SITE}${c.slug}.html`}>{body}</a> : <div className={`deal ${c.status}`}>{body}</div>}</li>
+          })}
+        </ul>
+      )}
       <div className="anywhere">
         <button className="more-btn" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'Show'} easy gifts: plug in, no hub, no wiring</button>
         {open && (

@@ -118,6 +118,23 @@ export function localDate(s: string) {
   return new Date(p[0], p[1] - 1, p[2], p[3] || 0, p[4] || 0)
 }
 export const inWindow = (now: Date, from: string | null, until: string | null) => (!from || now >= localDate(from)) && (!until || now < localDate(until))
+/** Sales calendar: holidays that ended in the last 30 days, the live one, and those opening in the next 90.
+    Only a live holiday is a link; the others show their dates, so no page is reachable outside its window. */
+export function salesCalendar(now: Date) {
+  const day = 864e5
+  const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+  return siteLive.strip
+    .filter((x) => x.holiday && x.from && x.until)
+    .map((x) => {
+      const from = localDate(x.from!), until = localDate(x.until!)
+      const status = now < from ? 'soon' : now < until ? 'live' : 'past'
+      const ph = x.phase && now >= localDate(x.phase.from) ? x.phase : null
+      return { slug: x.slug, label: (ph?.label ?? x.label).replace(/\s*Smart Home Deals.*$/i, ''), status, from: x.from!,
+               lastDay: iso(new Date(until.getTime() - day)), theme: ph?.theme ?? x.theme, start: from, end: until }
+    })
+    .filter((c) => (c.status === 'past' ? now.getTime() - c.end.getTime() < 30 * day : c.status === 'live' || c.start.getTime() - now.getTime() < 90 * day))
+    .sort((a, b) => a.start.getTime() - b.start.getTime())
+}
 /** Gift guides and holiday deal pages linked from the home page right now (holiday pages only inside their window). */
 export function stripNow(now: Date) {
   return siteLive.strip.filter((x) => inWindow(now, x.from, x.until)).map((x) => {
