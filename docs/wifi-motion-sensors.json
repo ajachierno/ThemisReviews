@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CQR8TDZV",
-   "name": "Jiestar Wi-Fi motion sensor (4-pack)",
-   "price": 39.99,
-   "why": "Highest score (70) among the cheapest third of picks (up to $12.99 each): 3.6 stars from 1,005 reviews, $39.99."
+   "asin": "B0CLY75LMK",
+   "name": "Jiestar Wi-Fi motion sensor",
+   "price": 13.99,
+   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,005 reviews, $13.99."
   },
   {
    "label": "Best Presence Sensor",
@@ -56,10 +56,10 @@
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0CLY75LMK",
-   "name": "Jiestar Wi-Fi motion sensor",
-   "price": 13.99,
-   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,005 reviews, $13.99."
+   "asin": "B0CQR8TDZV",
+   "name": "Jiestar Wi-Fi motion sensor (4-pack)",
+   "price": 39.99,
+   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,005 reviews, $39.99."
   }
  ],
  "systems_note": null,
@@ -230,7 +230,7 @@
    "reviews_count": 1005,
    "score": 70,
    "awards": [
-    "Best for Home Assistant"
+    "Best Budget"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -282,7 +282,7 @@
    "reviews_count": 1005,
    "score": 70,
    "awards": [
-    "Best Budget"
+    "Best for Home Assistant"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -328,7 +328,7 @@
    "name": "GoveeLife Wireless Smart Motion Sensor, Group Control Multiple Devices",
    "brand": "GoveeLife",
    "model": "Wireless motion sensor",
-   "price": 12.99,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 454,
@@ -344,7 +344,7 @@
    "bought_last_month": "700+ bought in past month",
    "verdict": "A cheap motion trigger for Govee lights. It needs another Govee Wi-Fi product as a gateway and doesn't work with voice assistants.",
    "pros": [
-    "$12.99, 4.1 stars from 454 reviews",
+    "$14.99, 4.1 stars from 454 reviews",
     "Controls Govee lights directly",
     "Adjustable trigger interval"
    ],
@@ -486,6 +486,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: Jiestar Wi-Fi motion sensor.",
+    "New Best for Home Assistant: Jiestar Wi-Fi motion sensor (4-pack).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

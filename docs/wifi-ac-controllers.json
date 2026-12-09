@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "AC controllers",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,22 +37,22 @@
    "label": "Best Overall",
    "asin": "B0C7VMZ9FG",
    "name": "Cielo Breez Max",
-   "price": 97.27,
-   "why": "Highest score on the page (96): 4.6 stars from 1,104 reviews, $97.27."
+   "price": 114.1,
+   "why": "Highest score on the page (96): 4.6 stars from 1,104 reviews, $114.10."
   },
   {
    "label": "Best Budget",
    "asin": "B0BMTRCNG3",
    "name": "Cielo Breez Lite",
-   "price": 68.0,
-   "why": "Highest score (88) among the cheapest third of picks (up to $73.34 each): 4.5 stars from 738 reviews, $68.00."
+   "price": 61.2,
+   "why": "Highest score (88) among the cheapest third of picks (up to $73.34 each): 4.5 stars from 738 reviews, $61.20."
   },
   {
    "label": "Best for Apple Home",
    "asin": "B07MTGD3D9",
    "name": "Sensibo Sky",
-   "price": 99.0,
-   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,060 reviews, $99.00."
+   "price": 89.0,
+   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,060 reviews, $89.00."
   }
  ],
  "systems_note": "Sensibo has an official Home Assistant integration. Cielo names Home Assistant on the Breez Max listing. Smart Life (Tuya) controllers work with Home Assistant's Tuya integration.",
@@ -63,7 +63,7 @@
    "name": "Breez Max Smart WiFi Thermostat for Mini-Split, Window, Portable AC (White)",
    "brand": "Cielo",
    "model": "Breez Max",
-   "price": 97.27,
+   "price": 114.1,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1104,
@@ -91,7 +91,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "$97.27",
+    "$114.10",
     "2.4 GHz Wi-Fi",
     "IR line of sight needed"
    ],
@@ -115,7 +115,7 @@
    "name": "Sensibo Sky Smart Wireless Air Conditioner Controller, Wi-Fi, Google, Alexa and Siri Compatible",
    "brand": "Sensibo",
    "model": "Sky",
-   "price": 99.0,
+   "price": 89.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 6060,
@@ -144,7 +144,7 @@
    ],
    "cons": [
     "4.2 stars",
-    "$99.00",
+    "$89.00",
     "Older design"
    ],
    "specs": {
@@ -167,7 +167,7 @@
    "name": "Breez Lite Smart AC Controller for Mini-Split, Window, Portable ACS (Black)",
    "brand": "Cielo",
    "model": "Breez Lite",
-   "price": 68.0,
+   "price": 61.2,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 738,
@@ -189,7 +189,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "Cielo's cheapest controller still gets SmartThings and both voice assistants.",
    "pros": [
-    "$68.00",
+    "$61.20",
     "No monthly subscription",
     "4.5 stars"
    ],
@@ -218,7 +218,7 @@
    "name": "Sensibo Air Smart Air Conditioner Controller",
    "brand": "Sensibo",
    "model": "Air",
-   "price": 124.0,
+   "price": 109.0,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1378,
@@ -242,7 +242,7 @@
    ],
    "cons": [
     "Voice assistants aren't named in the bullets",
-    "$124.00",
+    "$109.00",
     "4.1 stars"
    ],
    "specs": {
@@ -418,6 +418,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

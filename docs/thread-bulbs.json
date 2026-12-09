@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-05",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,8 +43,8 @@
    "label": "Best White Bulb",
    "asin": "B0DN1542G5",
    "name": "Aqara LED Light Bulb T2 (Tunable White)",
-   "price": 21.99,
-   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 123 reviews, $21.99."
+   "price": 16.99,
+   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 123 reviews, $16.99."
   }
  ],
  "systems_note": "Thread bulbs are rare: most Matter bulbs on Amazon, including Nanoleaf's current Essentials listings, don't name Thread. These Aqara bulbs join Matter directly over Thread.",
@@ -110,7 +110,7 @@
    "name": "Aqara Thread/Zigbee Smart LED Light Bulb T2 E26, 1 Pack",
    "brand": "Aqara",
    "model": "LED Light Bulb T2 (Tunable White)",
-   "price": 21.99,
+   "price": 16.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 123,
@@ -138,7 +138,7 @@
    "pros": [
     "1,100 lm",
     "Thread or Zigbee",
-    "$21.99"
+    "$16.99"
    ],
    "cons": [
     "White only",
@@ -180,6 +180,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

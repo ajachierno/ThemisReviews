@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Camera systems",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,22 +38,22 @@
    "label": "Best Overall",
    "asin": "B082KGF6FX",
    "name": "Reolink RLK16-800B8 (16-channel, 8 x 4K)",
-   "price": 1259.99,
-   "why": "Highest score on the page (95): 4.4 stars from 1,589 reviews, $1,259.99."
+   "price": 1069.99,
+   "why": "Highest score on the page (95): 4.4 stars from 1,589 reviews, $1,069.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0CF9Y9WMK",
    "name": "Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)",
    "price": 349.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $359.99 each): 4.2 stars from 549 reviews, $349.99."
+   "why": "Highest score (87) among the cheapest third of picks (up to $299.96 each): 4.2 stars from 549 reviews, $349.99."
   },
   {
    "label": "Best 4K",
    "asin": "B07W4WBKKJ",
    "name": "Reolink RLK8-800B6 (8-channel, 6 x 4K)",
-   "price": 889.99,
-   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 919 reviews, $889.99."
+   "price": 755.99,
+   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 919 reviews, $755.99."
   }
  ],
  "systems_note": "Reolink systems have an official Home Assistant integration. Most NVR systems also expose RTSP streams for other software.",
@@ -64,7 +64,7 @@
    "name": "REOLINK 16CH 4K Security Bullet Camera System with 4TB HDD RLK16-800B8",
    "brand": "Reolink",
    "model": "RLK16-800B8 (16-channel, 8 x 4K)",
-   "price": 1259.99,
+   "price": 1069.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1589,
@@ -115,7 +115,7 @@
    "name": "REOLINK 8CH 4K/8MP Security Camera System with 2TB HDD RLK8-800B6",
    "brand": "Reolink",
    "model": "RLK8-800B6 (8-channel, 6 x 4K)",
-   "price": 889.99,
+   "price": 755.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 919,
@@ -140,7 +140,7 @@
     "919 reviews"
    ],
    "cons": [
-    "$889.99",
+    "$755.99",
     "2 TB fills faster at 4K",
     "Cable install"
    ],
@@ -264,7 +264,7 @@
    "name": "REOLINK 8CH 5MP PoE Security Camera System with 2TB HDD RLK8-410B4-5MP",
    "brand": "Reolink",
    "model": "RLK8-410B4 (8-channel, 4 x 5MP)",
-   "price": 542.99,
+   "price": 459.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 2896,
@@ -289,7 +289,7 @@
    "cons": [
     "5MP, not 4K",
     "Running cable takes work",
-    "$542.99"
+    "$459.99"
    ],
    "specs": {
     "cameras": "4 x 5MP bullets",
@@ -313,7 +313,7 @@
    "name": "REOLINK 5MP 8CH Home Security Camera System with 2TB HDD RLK8-520D4-5MP",
    "brand": "Reolink",
    "model": "RLK8-520D4 (8-channel, 4 x 5MP domes)",
-   "price": 542.99,
+   "price": 459.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 2804,
@@ -337,7 +337,7 @@
    ],
    "cons": [
     "5MP",
-    "$542.99",
+    "$459.99",
     "Domes are harder to aim"
    ],
    "specs": {
@@ -362,7 +362,7 @@
    "name": "ANNKE Wireless Security Camera System, 10CH NVR, 4 Dual-Lens Cams, 1TB HDD",
    "brand": "ANNKE",
    "model": "Wireless 4K NVR System (4 dual-lens PT cameras)",
-   "price": 249.99,
+   "price": 239.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 37,
@@ -456,7 +456,7 @@
    "name": "aosu D1 Classic 4-Cam Kit, Security Cameras Wireless Outdoor, Solar Powered",
    "brand": "aosu",
    "model": "D1 Classic 4-Cam Kit (solar)",
-   "price": 359.99,
+   "price": 299.96,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 4435,
@@ -479,7 +479,7 @@
    "cons": [
     "Not continuous recording like an NVR",
     "Wi-Fi range limits placement",
-    "$359.99"
+    "$299.96"
    ],
    "specs": {
     "cameras": "4 wireless cameras",
@@ -503,7 +503,7 @@
    "name": "Hiseeu Wireless Security Camera, 5MP WiFi Security Camera System, 500GB HDD",
    "brand": "Hiseeu",
    "model": "5MP Wi-Fi Camera System",
-   "price": 199.99,
+   "price": 179.98,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 858,
@@ -519,7 +519,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "The cheapest whole system, with no data cables to run.",
    "pros": [
-    "$199.99",
+    "$179.98",
     "Wi-Fi, no cable runs",
     "Color night vision with floodlights"
    ],
@@ -561,6 +561,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

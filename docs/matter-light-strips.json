@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,17 +43,17 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0D7MHL8YB",
-   "name": "Govee Strip Light 2 Pro 6.56 ft",
-   "price": 44.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $44.99 each): 4.4 stars from 650 reviews, $44.99."
+   "asin": "B0DB69D1YJ",
+   "name": "Cync GE Cync strip (Matter)",
+   "price": 11.71,
+   "why": "Highest score (77) among the cheapest third of picks (up to $59.98 each): 4.4 stars from 710 reviews, $11.71."
   },
   {
    "label": "Best Premium",
    "asin": "B0DL9G5F5R",
    "name": "Govee RGBIC Neon 32.8 ft (Matter)",
-   "price": 119.99,
-   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,358 reviews, $119.99."
+   "price": 105.99,
+   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,358 reviews, $105.99."
   }
  ],
  "systems_note": "Matter strips work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey. Several popular strips (Tapo L930, PAUTIX, Tatazone) aren't here because their listings don't mention Matter.",
@@ -121,7 +121,7 @@
    "name": "Govee RGBIC Neon Lights 32.8ft Works with Matter, Alexa, Google Assistant",
    "brand": "Govee",
    "model": "RGBIC Neon 32.8 ft (Matter)",
-   "price": 119.99,
+   "price": 105.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1358,
@@ -153,7 +153,7 @@
     "4.6 stars from 1,358 reviews"
    ],
    "cons": [
-    "$119.99",
+    "$105.99",
     "Mixed-RGB white",
     "Neon rope is bulkier than tape"
    ],
@@ -178,14 +178,12 @@
    "name": "Govee RGBWWIC LED Strip Light 2 Pro 6.56ft, Smart Control, APP, WiFi",
    "brand": "Govee",
    "model": "Strip Light 2 Pro 6.56 ft",
-   "price": 44.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 650,
    "score": 85,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -206,7 +204,7 @@
    "pros": [
     "Real white LEDs",
     "Multicolor effects",
-    "$44.99"
+    "$59.99"
    ],
    "cons": [
     "6.56 ft",
@@ -239,7 +237,9 @@
    "rating": 4.4,
    "reviews_count": 710,
    "score": 77,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -353,6 +353,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: Cync GE Cync strip (Matter).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

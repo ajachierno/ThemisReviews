@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,10 +43,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0FWKP22YT",
-   "name": "Govee Outdoor Pathway Lights 2 Lite",
-   "price": 109.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $13.75 each): 4.3 stars from 176 reviews, $109.99."
+   "asin": "B0GKP32WT3",
+   "name": "Lumary Smart Landscape Lights (56 ft)",
+   "price": 80.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $15.00 each): 4.2 stars from 195 reviews, $80.99."
   }
  ],
  "systems_note": null,
@@ -106,14 +106,12 @@
    "name": "Govee Outdoor Pathway Lights 2 Lite, 8 pack, 190 Lumens, IP67 Waterproof",
    "brand": "Govee",
    "model": "Outdoor Pathway Lights 2 Lite",
-   "price": 109.99,
+   "price": 144.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 176,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -137,7 +135,7 @@
     "Music sync"
    ],
    "cons": [
-    "$109.99",
+    "$144.99",
     "190 lm",
     "4.3 stars"
    ],
@@ -168,7 +166,9 @@
    "rating": 4.2,
    "reviews_count": 195,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -260,7 +260,7 @@
    "name": "Pathway Lights,RGBCW Walkway Lights with APP Control,4 Pack",
    "brand": "APPECK",
    "model": "RGBCW Pathway Lights",
-   "price": 62.57,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 62,
@@ -279,7 +279,7 @@
    "bought_last_month": null,
    "verdict": "Budget color path lights with a remote and Smart Life app.",
    "pros": [
-    "$62.57",
+    "$59.99",
     "4.3 stars",
     "Remote included"
    ],
@@ -361,7 +361,7 @@
    "name": "Feit Electric Smart Outdoor Cone Path Lights, 100 Lumens, Color and Tunable White, Alexa and Google, PATH/RGBW/AG/4, 4-Pack",
    "brand": "Feit Electric",
    "model": "Smart Outdoor Cone Path Lights",
-   "price": 75.42,
+   "price": 87.89,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 9,
@@ -469,6 +469,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: Lumary Smart Landscape Lights (56 ft).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

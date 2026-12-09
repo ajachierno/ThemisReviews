@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Video doorbells",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,8 +44,8 @@
    "label": "Best Budget",
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Wireless video doorbell",
-   "price": 49.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.3 stars from 3,979 reviews, $49.99."
+   "price": 44.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $44.99 each): 4.3 stars from 3,979 reviews, $44.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -107,7 +107,7 @@
    "name": "Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225",
    "brand": "Tapo",
    "model": "D225",
-   "price": 99.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2392,
@@ -132,7 +132,7 @@
     "4.3 stars, sold by Amazon"
    ],
    "cons": [
-    "$99.99",
+    "$89.99",
     "Some smart detection needs Tapo Care",
     "2.4 GHz Wi-Fi"
    ],
@@ -157,7 +157,7 @@
    "name": "WYZE Wireless Duo Cam Doorbell Camera Video Doorbell w Wi-Fi Chime, 2K HD",
    "brand": "Wyze",
    "model": "Duo Cam Doorbell",
-   "price": 89.98,
+   "price": 117.36,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2067,
@@ -183,7 +183,7 @@
    "cons": [
     "microSD card sold separately",
     "Cloud history needs a Cam Plus subscription",
-    "$89.98"
+    "$117.36"
    ],
    "specs": {
     "resolution": "2K, two cameras",
@@ -206,7 +206,7 @@
    "name": "Aqara Smart Doorbell Camera G410 with Chime, HomeKit Secure Video, Black",
    "brand": "Aqara",
    "model": "Doorbell Camera G410",
-   "price": 124.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1629,
@@ -233,7 +233,7 @@
    ],
    "cons": [
     "3.9 stars",
-    "$124.99",
+    "$99.99",
     "HomeKit Secure Video needs iCloud+"
    ],
    "specs": {
@@ -257,7 +257,7 @@
    "name": "BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD",
    "brand": "BOIFUN",
    "model": "Wireless video doorbell",
-   "price": 49.99,
+   "price": 44.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3979,
@@ -305,7 +305,7 @@
    "name": "Blink Wired Doorbell 2K+ (newest model), Head-to-Toe 2K Video Doorbell, Hardwired Power",
    "brand": "Blink",
    "model": "Wired Doorbell 2K+",
-   "price": 49.99,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2025,
@@ -324,7 +324,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "A low-cost wired 2K doorbell for Alexa homes.",
    "pros": [
-    "$49.99",
+    "$21.99",
     "2K head-to-toe video",
     "Rings your existing chime",
     "10K+ bought in the past month"
@@ -355,7 +355,7 @@
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
    "model": "Battery Doorbell 2K (newest)",
-   "price": 99.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 10029,
@@ -374,7 +374,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "Ring's newest battery doorbell at a low price, for Ring and Alexa homes.",
    "pros": [
-    "$99.99",
+    "$39.99",
     "2K with 6x zoom",
     "10K+ bought in the past month",
     "Works with Alexa"
@@ -405,7 +405,7 @@
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
    "model": "Wired Doorbell 2K (newest)",
-   "price": 79.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3699,
@@ -454,7 +454,7 @@
    "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
    "brand": "Ring",
    "model": "Wired Doorbell 4K Pro",
-   "price": 249.99,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2119,
@@ -478,7 +478,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$249.99",
+    "$149.99",
     "Recordings need a Ring subscription",
     "Needs doorbell wiring"
    ],
@@ -503,7 +503,7 @@
    "name": "Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam",
    "brand": "Arlo",
    "model": "Video Doorbell 2K (2nd gen)",
-   "price": 27.07,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 2077,
@@ -525,7 +525,7 @@
    "pros": [
     "Wired or battery",
     "Apple Home, Alexa, and Google",
-    "$27.07, 6K+ bought last month"
+    "$49.99, 6K+ bought last month"
    ],
    "cons": [
     "4.1 stars",
@@ -584,6 +584,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

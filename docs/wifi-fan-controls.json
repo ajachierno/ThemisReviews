@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Fan controls",
- "data_captured": "2026-12-05",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,8 +38,8 @@
    "label": "Best Overall",
    "asin": "B086PSPP4X",
    "name": "Treatlife Fan + dimmer combo (2-pack)",
-   "price": 65.35,
-   "why": "Highest score on the page (90): 4.4 stars from 1,430 reviews, $65.35."
+   "price": 75.99,
+   "why": "Highest score on the page (90): 4.4 stars from 1,430 reviews, $75.99."
   }
  ],
  "systems_note": "TP-Link Kasa and Tuya/Smart Life fan controls also have official Home Assistant integrations. Ring's Smart Fan Control isn't here because it connects over Amazon Sidewalk, not Wi-Fi.",
@@ -50,7 +50,7 @@
    "name": "TREATLIFE Smart Ceiling Fan Control and Dimmer Switch Combo 2-Pack, 2.4 GHz Wi-Fi, Neutral Required, Alexa, Google Home",
    "brand": "Treatlife",
    "model": "Fan + dimmer combo (2-pack)",
-   "price": 65.35,
+   "price": 75.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1430,
@@ -78,7 +78,7 @@
    ],
    "cons": [
     "Not for 3-way circuits",
-    "$65.35",
+    "$75.99",
     "2.4 GHz only"
    ],
    "specs": {
@@ -358,7 +358,7 @@
    "name": "GHome Smart Dimmer and 4-Speed Ceiling Fan Control Switch Combo, 2.4 GHz Wi-Fi, Alexa and Google Assistant",
    "brand": "GHome",
    "model": "Fan + dimmer combo",
-   "price": 29.99,
+   "price": 28.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 71,
@@ -379,7 +379,7 @@
    "pros": [
     "Fan and light in one",
     "4 speeds",
-    "$29.99"
+    "$28.99"
    ],
    "cons": [
     "Only 71 reviews",
@@ -459,7 +459,7 @@
    "name": "Leviton Decora Smart Fan Speed Controller, Wi-Fi 2nd Gen, D24SF-1RW, White",
    "brand": "Leviton",
    "model": "Decora Smart D24SF (Wi-Fi 2nd Gen)",
-   "price": 34.39,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 161,
@@ -485,7 +485,7 @@
    "cons": [
     "Fan only",
     "4.3 stars",
-    "$34.39"
+    "$49.99"
    ],
    "specs": {
     "speeds": "4 (low to max)",
@@ -509,7 +509,7 @@
    "name": "Amazon Basics Smart Ceiling Fan Control Switch, 4-Speed, Single Pole, 2.4 GHz Wi-Fi, Works with Alexa",
    "brand": "Amazon Basics",
    "model": "Smart fan control",
-   "price": 30.95,
+   "price": 37.79,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 141,
@@ -527,7 +527,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap fan speed switch for Alexa-only homes.",
    "pros": [
-    "$30.95",
+    "$37.79",
     "4 speeds with LED indicators",
     "Sold by Amazon"
    ],
@@ -569,6 +569,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

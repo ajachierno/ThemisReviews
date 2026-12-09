@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,29 +38,29 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 143.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $143.99."
+   "price": 119.99,
+   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $119.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
-   "price": 47.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $47.99 each): 3.8 stars from 1,094 reviews, $47.99."
+   "price": 49.99,
+   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,094 reviews, $49.99."
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
-   "price": 62.99,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $62.99."
+   "price": 59.49,
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $59.49."
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 43.63,
-   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $43.63."
+   "price": 42.9,
+   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $42.90."
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -71,7 +71,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 143.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1752,
@@ -103,7 +103,7 @@
     "1,752 reviews"
    ],
    "cons": [
-    "$143.99",
+    "$119.99",
     "Zigbee for Aqara devices only",
     "4.1 stars"
    ],
@@ -129,7 +129,7 @@
    "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
    "brand": "Aqara",
    "model": "Hub M200",
-   "price": 62.99,
+   "price": 59.49,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 434,
@@ -187,7 +187,7 @@
    "name": "Amazon eero 6+ mesh wifi router - Supports internet plans up to a Gigabit, Coverage up to 1,500 sq. ft., Connect 75+ devices, 1-pack",
    "brand": "eero",
    "model": "6+",
-   "price": 99.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 10661,
@@ -286,7 +286,7 @@
    "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
    "brand": "Aqara",
    "model": "Hub M100",
-   "price": 47.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 1094,
@@ -312,7 +312,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
    "pros": [
-    "$47.99",
+    "$49.99",
     "Thread border router and Matter bridge",
     "500+ bought in the past month"
    ],
@@ -343,7 +343,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 43.63,
+   "price": 42.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 766,
@@ -369,7 +369,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$43.63",
+    "$42.90",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -394,7 +394,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 39.03,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 848,
@@ -444,15 +444,15 @@
    "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
    "brand": "Google",
    "model": "Nest Hub (2nd Gen) \"global\" bundle",
-   "price": 119.99,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1166,
    "flag": "Reseller import bundle priced above Google's list price",
-   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $119.99.",
+   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
    "reasons": [
     "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-    "$119.99 is $20 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 8 left.",
+    "$299.99 is $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen).",
     "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
    ],
    "works_with": [
@@ -479,6 +479,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

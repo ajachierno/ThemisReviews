@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air quality monitors",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B097YW5Q72",
    "name": "Airthings View Plus (2960)",
-   "price": 329.99,
-   "why": "Highest score on the page (91): 4.0 stars from 2,009 reviews, $329.99."
+   "price": 309.99,
+   "why": "Highest score on the page (91): 4.0 stars from 2,009 reviews, $309.99."
   },
   {
    "label": "Best for Alexa",
    "asin": "B0FFMZL15X",
    "name": "GoveeLife H5140 CO2 monitor",
-   "price": 69.99,
-   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 274 reviews, $69.99."
+   "price": 89.99,
+   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 274 reviews, $89.99."
   }
  ],
  "systems_note": "Airthings and SwitchBot also have official Home Assistant integrations.",
@@ -57,7 +57,7 @@
    "name": "Airthings 2960 View Plus - Battery Powered Radon & Air Quality Monitor (PM, CO2, VOC, Humidity, Temp, Pressure)",
    "brand": "Airthings",
    "model": "View Plus (2960)",
-   "price": 329.99,
+   "price": 309.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 2009,
@@ -84,7 +84,7 @@
     "Free 5-year warranty with registration"
    ],
    "cons": [
-    "$329.99",
+    "$309.99",
     "4.0 stars",
     "Radon readings take days to settle"
    ],
@@ -110,7 +110,7 @@
    "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
    "brand": "GoveeLife",
    "model": "H5140 CO2 monitor",
-   "price": 69.99,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 274,
@@ -139,7 +139,7 @@
    "cons": [
     "No PM2.5 or VOCs",
     "Only 274 reviews",
-    "$69.99"
+    "$89.99"
    ],
    "specs": {
     "measures": "CO2, temperature, humidity",
@@ -317,7 +317,7 @@
    "name": "Amazon Smart Air Quality Monitor, Detects Temperature, Humidity, Carbon Monoxide, PM2.5 and VOCs, Works with Alexa",
    "brand": "Amazon",
    "model": "Smart Air Quality Monitor",
-   "price": 69.99,
+   "price": 51.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 5607,
@@ -338,7 +338,7 @@
     "Alexa routines can run purifiers, fans, and dehumidifiers",
     "Announcements on Echo devices",
     "5,607 reviews, sold by Amazon",
-    "$69.99"
+    "$51.99"
    ],
    "cons": [
     "No CO2 sensor",
@@ -574,6 +574,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

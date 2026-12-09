@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,8 +38,8 @@
    "label": "Best Overall",
    "asin": "B07Y36FWTT",
    "name": "Govee H5075",
-   "price": 12.99,
-   "why": "Highest score on the page (96): 4.5 stars from 48,865 reviews, $12.99."
+   "price": 11.69,
+   "why": "Highest score on the page (96): 4.5 stars from 48,865 reviews, $11.69."
   }
  ],
  "systems_note": "Home Assistant reads Govee, SwitchBot, SensorPush, and Inkbird Bluetooth sensors through official integrations, using a Bluetooth adapter or an ESPHome Bluetooth proxy.",
@@ -50,7 +50,7 @@
    "name": "Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control",
    "brand": "Govee",
    "model": "H5075",
-   "price": 12.99,
+   "price": 11.69,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 48865,
@@ -70,7 +70,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.",
    "pros": [
-    "$12.99",
+    "$11.69",
     "48,865 reviews, 10K+ bought in the past month",
     "3 in. LCD with min/max and comfort indicator",
     "Official Home Assistant support"
@@ -153,7 +153,7 @@
    "name": "Govee Smart Bluetooth Thermometer Hygrometer H5074, Mini Humidity Sensor",
    "brand": "Govee",
    "model": "H5074",
-   "price": 13.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 13391,
@@ -503,7 +503,7 @@
    "name": "Elitech GSP-6 Dual Probe Bluetooth Temperature Humidity Data Logger",
    "brand": "Elitech",
    "model": "GSP-6 dual probe",
-   "price": 38.99,
+   "price": 35.09,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 392,
@@ -562,6 +562,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
-   "price": 46.99,
-   "why": "Highest score on the page (82): 3.6 stars from 1,053 reviews, $46.99."
+   "price": 39.99,
+   "why": "Highest score on the page (82): 3.6 stars from 1,053 reviews, $39.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0GS5F4V6R",
    "name": "THIRDREALITY Smart Night Light-T",
    "price": 19.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $29.99 each): 3.6 stars from 53 reviews, $19.99."
+   "why": "Highest score (71) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 53 reviews, $19.99."
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -57,7 +57,7 @@
    "name": "Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor",
    "brand": "Aqara",
    "model": "Presence Sensor FP300",
-   "price": 46.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 1053,
@@ -89,7 +89,7 @@
    ],
    "cons": [
     "3.6 stars",
-    "$46.99",
+    "$39.99",
     "Some features need an Aqara hub"
    ],
    "specs": {
@@ -281,7 +281,7 @@
    "name": "Smart Motion Sensor, Wireless Home Security System, PIR Motion Detector, Hygrometer, Thermometer,Works with Apple HomeKit-Thread",
    "brand": "Onvis",
    "model": "Smart Motion Sensor",
-   "price": 31.99,
+   "price": 25.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 25,
@@ -301,7 +301,7 @@
    "pros": [
     "Temperature and humidity too",
     "Thread",
-    "$31.99"
+    "$25.99"
    ],
    "cons": [
     "Apple Home only, no Matter claim",
@@ -345,6 +345,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

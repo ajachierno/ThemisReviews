@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,8 +44,8 @@
    "label": "Best Budget Home Key",
    "asin": "B0CZNZGGS7",
    "name": "Aqara Smart Lock U50",
-   "price": 119.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $119.99 each): 4.0 stars from 697 reviews, $119.99."
+   "price": 99.99,
+   "why": "Highest score (75) among the cheapest third of picks (up to $99.99 each): 4.0 stars from 697 reviews, $99.99."
   },
   {
    "label": "Most Advanced",
@@ -231,7 +231,7 @@
    "name": "Aqara Smart Lock U50, Apple Home Key, Keyless Entry Deadbolt, Black",
    "brand": "Aqara",
    "model": "Smart Lock U50",
-   "price": 119.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 697,
@@ -260,7 +260,7 @@
     "Apple Home Key",
     "Matter through a compatible Aqara hub",
     "Works with Zigbee2MQTT",
-    "$119.99"
+    "$99.99"
    ],
    "cons": [
     "No fingerprint reader",
@@ -288,7 +288,7 @@
    "name": "TCL Smart Lock, Palm Vein Keyless Entry Deadbolt with Matter Over Thread",
    "brand": "TCL",
    "model": "Palm vein deadbolt",
-   "price": 170.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 5.0,
    "reviews_count": 11,
@@ -318,7 +318,7 @@
    ],
    "cons": [
     "Only 11 reviews",
-    "$170.99",
+    "$179.99",
     "Sold by the brand"
    ],
    "specs": {
@@ -571,6 +571,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

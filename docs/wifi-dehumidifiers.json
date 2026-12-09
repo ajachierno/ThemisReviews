@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Dehumidifiers",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,22 +45,22 @@
    "label": "Best for Large Basements",
    "asin": "B0GL7QFBJ9",
    "name": "Midea 50 Pint Dehumidifier",
-   "price": 214.99,
-   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 285 reviews, $214.99."
+   "price": 209.99,
+   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 285 reviews, $209.99."
   },
   {
    "label": "Best With a Pump",
    "asin": "B0GWQDR1PK",
    "name": "ALORAIR Smart Wi-Fi 70 Pint Crawlspace",
-   "price": 466.36,
-   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 168 reviews, $466.36."
+   "price": 438.93,
+   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 168 reviews, $438.93."
   },
   {
    "label": "Best Compact",
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
-   "price": 189.31,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $189.31."
+   "price": 187.75,
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $187.75."
   }
  ],
  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
@@ -123,7 +123,7 @@
    "name": "Midea 50 Pint Dehumidifier for Basement, 4,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "50 Pint Dehumidifier",
-   "price": 214.99,
+   "price": 209.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 285,
@@ -151,7 +151,7 @@
    "cons": [
     "Only 285 reviews",
     "No pump",
-    "$214.99"
+    "$209.99"
    ],
    "specs": {
     "capacity": "50 pints/day",
@@ -175,7 +175,7 @@
    "name": "Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "22 Pint Dehumidifier",
-   "price": 189.31,
+   "price": 187.75,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 7256,
@@ -203,7 +203,7 @@
    "cons": [
     "22 pints",
     "No pump",
-    "$189.31"
+    "$187.75"
    ],
    "specs": {
     "capacity": "22 pints/day",
@@ -227,7 +227,7 @@
    "name": "DREO 4500 Sq Ft Smart Dehumidifier, 1.85 Gal Water Tank, Energy Star 2025",
    "brand": "Dreo",
    "model": "Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)",
-   "price": 248.69,
+   "price": 199.95,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 49,
@@ -245,7 +245,7 @@
    "pros": [
     "Energy tracking in the app",
     "Energy Star 2025 certified",
-    "$248.69, sold by Amazon"
+    "$199.95, sold by Amazon"
    ],
    "cons": [
     "Only 49 reviews on this listing",
@@ -373,7 +373,7 @@
    "name": "GoveeLife Dehumidifier for Home 4,500ft², 50 to 137 Pints, 2.0Gal Bucket",
    "brand": "GoveeLife",
    "model": "Dehumidifier (50-137 pints)",
-   "price": 299.99,
+   "price": 269.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1624,
@@ -398,7 +398,7 @@
    ],
    "cons": [
     "4.0 stars",
-    "$299.99",
+    "$269.99",
     "Max pints measured at extreme conditions"
    ],
    "specs": {
@@ -423,7 +423,7 @@
    "name": "ALORAIR Smart Wi-Fi 70 Pints Crawlspace Dehumidifier with Pump Compact Unit",
    "brand": "ALORAIR",
    "model": "Smart Wi-Fi 70 Pint Crawlspace",
-   "price": 466.36,
+   "price": 438.93,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 168,
@@ -446,7 +446,7 @@
     "70 pints"
    ],
    "cons": [
-    "$466.36",
+    "$438.93",
     "Only 168 reviews",
     "4.0 stars"
    ],
@@ -579,6 +579,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

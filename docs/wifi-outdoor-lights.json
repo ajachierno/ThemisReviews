@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-05",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,15 +45,15 @@
    "label": "Best Budget",
    "asin": "B0F1XGYD3W",
    "name": "Linkind HP5 Permanent Outdoor Lights (100 ft)",
-   "price": 117.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $117.99 each): 4.2 stars from 273 reviews, $117.99."
+   "price": 116.99,
+   "why": "Highest score (87) among the cheapest third of picks (up to $116.99 each): 4.2 stars from 273 reviews, $116.99."
   },
   {
    "label": "Best Premium",
-   "asin": "B0FKGH55C7",
-   "name": "ASAHOM S107B Permanent Outdoor Lights (100 ft)",
-   "price": 139.99,
-   "why": "Highest score (90) among the priciest third of picks: 4.6 stars from 531 reviews, $139.99."
+   "asin": "B0CZY49ZTL",
+   "name": "Enbrighten Eternity Permanent Outdoor Lights (100 ft)",
+   "price": 249.99,
+   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 201 reviews, $249.99."
   }
  ],
  "systems_note": "Govee lights also work with Home Assistant's official Govee Light Local integration.",
@@ -127,9 +127,7 @@
    "rating": 4.6,
    "reviews_count": 531,
    "score": 90,
-   "awards": [
-    "Best Premium"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -179,7 +177,9 @@
    "rating": 4.4,
    "reviews_count": 201,
    "score": 88,
-   "awards": [],
+   "awards": [
+    "Best Premium"
+   ],
    "works_with": [],
    "works_with_note": "Enbrighten app",
    "works_without": {
@@ -221,7 +221,7 @@
    "name": "eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",
    "brand": "eufy",
    "model": "Permanent Outdoor Lights E22 (100 ft)",
-   "price": 139.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1103,
@@ -245,7 +245,7 @@
     "2K+ bought in the past month"
    ],
    "cons": [
-    "$139.99",
+    "$129.99",
     "IP65 lights",
     "No Matter"
    ],
@@ -271,7 +271,7 @@
    "name": "Linkind Permanent Outdoor Lights HP5S,100ft RGBTW Outdoor Christmas Light",
    "brand": "Linkind",
    "model": "HP5 Permanent Outdoor Lights (100 ft)",
-   "price": 117.99,
+   "price": 116.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 273,
@@ -294,7 +294,7 @@
    "pros": [
     "Tunable white",
     "IP67 lights",
-    "$117.99"
+    "$116.99"
    ],
    "cons": [
     "Only 273 reviews",
@@ -430,7 +430,7 @@
    "name": "Govee Smart Outdoor String Lights 2, 144ft RGBIC Patio Lights with 45 Bulbs",
    "brand": "Govee",
    "model": "Smart Outdoor String Lights 2 (144 ft)",
-   "price": 119.99,
+   "price": 189.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1964,
@@ -457,7 +457,7 @@
    "cons": [
     "4.0 stars",
     "Adapter must stay indoors or in a covered box",
-    "$119.99"
+    "$189.99"
    ],
    "specs": {
     "type": "String lights, 45 bulbs",
@@ -592,6 +592,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Premium: Enbrighten Eternity Permanent Outdoor Lights (100 ft).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

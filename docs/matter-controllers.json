@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 143.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,752 reviews, $143.99."
+   "price": 119.99,
+   "why": "Highest score on the page (88): 4.1 stars from 1,752 reviews, $119.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
-   "price": 47.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $89.99 each): 3.8 stars from 1,094 reviews, $47.99."
+   "price": 49.99,
+   "why": "Highest score (85) among the cheapest third of picks (up to $89.99 each): 3.8 stars from 1,094 reviews, $49.99."
   },
   {
    "label": "Best Local Hub",
@@ -64,7 +64,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 143.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1752,
@@ -97,7 +97,7 @@
    ],
    "cons": [
     "Zigbee works with Aqara devices only, per the listing",
-    "$143.99",
+    "$119.99",
     "4.1 stars"
    ],
    "specs": {
@@ -176,7 +176,7 @@
    "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
    "brand": "Aqara",
    "model": "Hub M100",
-   "price": 47.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 1094,
@@ -202,7 +202,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.",
    "pros": [
-    "$47.99",
+    "$49.99",
     "Thread border router",
     "Local automations for Zigbee and Matter devices",
     "500+ bought in the past month"
@@ -638,6 +638,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

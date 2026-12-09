@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Leak sensors",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -42,10 +42,10 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0GK19F6Z2",
-   "name": "THIRDREALITY WL2",
-   "price": 17.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $17.99 each): 4.1 stars from 49 reviews, $17.99."
+   "asin": "B072DYHPY7",
+   "name": "Centralite Water Sensor",
+   "price": 14.95,
+   "why": "Highest score (71) among the cheapest third of picks (up to $16.14 each): 3.8 stars from 150 reviews, $14.95."
   },
   {
    "label": "Best with Alarm",
@@ -58,8 +58,8 @@
    "label": "Best for SmartThings",
    "asin": "B0DFVY6HS9",
    "name": "SONOFF SNZB-05P",
-   "price": 22.75,
-   "why": "Highest score (87) among picks that work with SmartThings: 4.5 stars from 459 reviews, $22.75."
+   "price": 16.49,
+   "why": "Highest score (87) among picks that work with SmartThings: 4.5 stars from 459 reviews, $16.49."
   }
  ],
  "systems_note": null,
@@ -124,7 +124,7 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor for Alarm System and Smart Home Automation, Wireless Mini Flood Detector for Kitchen Bathroom Basement 1Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P",
-   "price": 22.75,
+   "price": 16.49,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 459,
@@ -179,7 +179,7 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor with Detection Cable, 1-Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P with cable",
-   "price": 27.72,
+   "price": 22.9,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 241,
@@ -203,7 +203,7 @@
    "pros": [
     "Sensing cable covers more floor",
     "5-year battery",
-    "$27.72"
+    "$22.90"
    ],
    "cons": [
     "No built-in siren",
@@ -291,9 +291,7 @@
    "rating": 4.1,
    "reviews_count": 49,
    "score": 79,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -345,7 +343,9 @@
    "rating": 3.8,
    "reviews_count": 150,
    "score": 71,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -392,7 +392,7 @@
    "name": "Aqara Water Leak Sensor 1 Pack, Zigbee Water Leak Detector for Alarm System",
    "brand": "Aqara",
    "model": "Water Leak Sensor",
-   "price": 17.99,
+   "price": 16.14,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3694,
@@ -535,6 +535,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: Centralite Water Sensor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

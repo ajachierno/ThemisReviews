@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M",
-   "price": 26.05,
-   "why": "Highest score on the page (86): 4.5 stars from 1,170 reviews, $26.05."
+   "price": 23.99,
+   "why": "Highest score on the page (86): 4.5 stars from 1,170 reviews, $23.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0GTZWZTMK",
-   "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
-   "price": 25.99,
-   "why": "Highest score (78) among the cheapest third of picks (up to $25.99 each): 4.7 stars from 62 reviews, $25.99."
+   "asin": "B07X52W1J8",
+   "name": "Minoston Matter outdoor plug (heavy duty)",
+   "price": 19.99,
+   "why": "Highest score (75) among the cheapest third of picks (up to $23.99 each): 4.3 stars from 3,846 reviews, $19.99."
   },
   {
    "label": "Best for Holiday Lights",
@@ -64,7 +64,7 @@
    "name": "Tapo Matter Outdoor Smart Plug, 2 Individual Outlets, P400M",
    "brand": "Tapo",
    "model": "P400M",
-   "price": 26.05,
+   "price": 23.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1170,
@@ -183,9 +183,7 @@
    "rating": 4.7,
    "reviews_count": 62,
    "score": 78,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -240,7 +238,9 @@
    "rating": 4.3,
    "reviews_count": 3846,
    "score": 75,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -454,7 +454,7 @@
    "name": "Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack",
    "brand": "Legrand",
    "model": "Radiant Wi-Fi Matter Dual Outdoor Plug",
-   "price": 26.17,
+   "price": 26.68,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 74,
@@ -480,7 +480,7 @@
    "pros": [
     "Two outlets",
     "Sold by Amazon",
-    "$26.17"
+    "$26.68"
    ],
    "cons": [
     "3.7 stars",
@@ -575,6 +575,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: Minoston Matter outdoor plug (heavy duty).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

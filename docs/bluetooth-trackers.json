@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Trackers",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,15 +45,15 @@
    "label": "Best for Samsung",
    "asin": "B0CCBXRYRC",
    "name": "Samsung Galaxy SmartTag2",
-   "price": 23.99,
-   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,569 reviews, $23.99."
+   "price": 25.0,
+   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,569 reviews, $25.00."
   },
   {
    "label": "Best for Mixed Households",
    "asin": "B0FLKG9NWT",
    "name": "Chipolo LOOP",
-   "price": 39.0,
-   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 740 reviews, $39.00."
+   "price": 33.15,
+   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 740 reviews, $33.15."
   }
  ],
  "systems_note": "Trackers report to phone networks (Apple Find My, Google Find Hub, SmartThings Find, or Tile), not to smart home hubs. Samsung's SmartTag2 is the exception: it can also trigger SmartThings devices.",
@@ -64,7 +64,7 @@
    "name": "Samsung Galaxy SmartTag2 Bluetooth Tracker, for Android 11 or Later, 1 Pack, Black",
    "brand": "Samsung",
    "model": "Galaxy SmartTag2",
-   "price": 23.99,
+   "price": 25.0,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 12569,
@@ -92,7 +92,7 @@
    "cons": [
     "Galaxy phones only",
     "CR2032 battery not included, per the listing",
-    "$23.99"
+    "$25.00"
    ],
    "specs": {
     "network": "SmartThings Find",
@@ -117,7 +117,7 @@
    "name": "Chipolo LOOP - Rechargeable Bluetooth Tracker for Key and Item Locator",
    "brand": "Chipolo",
    "model": "LOOP",
-   "price": 39.0,
+   "price": 33.15,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 740,
@@ -140,7 +140,7 @@
     "Very loud 125 dB ring"
    ],
    "cons": [
-    "$39.00",
+    "$33.15",
     "4.3 stars from 740 reviews",
     "One network at a time"
    ],
@@ -315,7 +315,7 @@
    "name": "Chipolo POP Tracking Tag – Bluetooth key finder, luggage tracker",
    "brand": "Chipolo",
    "model": "POP",
-   "price": 29.0,
+   "price": 24.65,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1481,
@@ -472,6 +472,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

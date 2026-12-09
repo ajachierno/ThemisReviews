@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -53,7 +53,7 @@
    "asin": "B0F8RC3YRF",
    "name": "Level Bolt",
    "price": 199.0,
-   "why": "Highest score of the picks that fit this award (66): 3.6 stars from 89 reviews, $199.00."
+   "why": "Highest score of the picks that fit this award (66): 3.6 stars from 95 reviews, $199.00."
   }
  ],
  "systems_note": "Only listings that name Thread are included; Aqara's U100 and U50 reach Matter through an Aqara hub instead. All of these need a Thread border router for Matter.",
@@ -230,7 +230,7 @@
    "name": "ULTRALOQ Bolt Mission UWB Smart Lock,Matter Over Thread,Approach to Unlock",
    "brand": "ULTRALOQ",
    "model": "Bolt Mission (UWB)",
-   "price": 299.99,
+   "price": 254.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1371,
@@ -259,7 +259,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$299.99",
+    "$254.99",
     "Only 1,371 reviews",
     "4.2 stars"
    ],
@@ -503,7 +503,7 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 89,
+   "reviews_count": 95,
    "score": 66,
    "awards": [
     "Best Retrofit"
@@ -523,7 +523,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Replaces only the bolt, so nothing changes on the outside of your door.",
    "pros": [
     "Keeps your keys and hardware",
@@ -625,6 +625,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

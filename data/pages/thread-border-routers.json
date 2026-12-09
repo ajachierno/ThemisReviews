@@ -62,7 +62,7 @@
         "type": "overall"
       },
       "asin": "B0CWLHSKYC",
-      "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $143.99."
+      "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $119.99."
     },
     {
       "label": "Best Budget",
@@ -71,7 +71,7 @@
         "type": "budget"
       },
       "asin": "B0DWK8318H",
-      "why": "Highest score (85) among the cheapest third of picks (up to $47.99 each): 3.8 stars from 1,094 reviews, $47.99."
+      "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,094 reviews, $49.99."
     },
     {
       "label": "Best Standalone Hub",
@@ -81,7 +81,7 @@
         "key": "standalone"
       },
       "asin": "B0FLXXF4YW",
-      "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $62.99."
+      "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $59.49."
     },
     {
       "label": "Best for Home Assistant",
@@ -91,7 +91,7 @@
         "key": "home-assistant"
       },
       "asin": "B0FMJH4DPN",
-      "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $43.63."
+      "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $42.90."
     }
   ],
   "products": [
@@ -128,7 +128,7 @@
       ],
       "name": "Amazon eero 6+ mesh wifi router - Supports internet plans up to a Gigabit, Coverage up to 1,500 sq. ft., Connect 75+ devices, 1-pack",
       "image": "https://m.media-amazon.com/images/I/618yXFXNHsL._AC_SL1500_.jpg",
-      "price": 99.99,
+      "price": 139.99,
       "rating": 4.4,
       "reviews_count": 10661,
       "bought": "4K+ bought in past month"
@@ -160,7 +160,7 @@
       },
       "verdict": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
       "pros": [
-        "$47.99",
+        "$49.99",
         "Thread border router and Matter bridge",
         "500+ bought in the past month"
       ],
@@ -171,7 +171,7 @@
       ],
       "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
       "image": "https://m.media-amazon.com/images/I/51iz6liRfQL._AC_SL1500_.jpg",
-      "price": 47.99,
+      "price": 49.99,
       "rating": 3.8,
       "reviews_count": 1094,
       "bought": "500+ bought in past month"
@@ -209,13 +209,13 @@
         "1,752 reviews"
       ],
       "cons": [
-        "$143.99",
+        "$119.99",
         "Zigbee for Aqara devices only",
         "4.1 stars"
       ],
       "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
       "image": "https://m.media-amazon.com/images/I/61sFQ557qNL._AC_SL1500_.jpg",
-      "price": 143.99,
+      "price": 119.99,
       "rating": 4.1,
       "reviews_count": 1752,
       "bought": "1K+ bought in past month"
@@ -296,7 +296,7 @@
       ],
       "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
       "image": "https://m.media-amazon.com/images/I/61kJxmiPr3L._SL1500_.jpg",
-      "price": 62.99,
+      "price": 59.49,
       "rating": 4.0,
       "reviews_count": 434,
       "bought": "1K+ bought in past month"
@@ -333,7 +333,7 @@
       ],
       "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
       "image": "https://m.media-amazon.com/images/I/41cndlAw3bL._AC_SL1500_.jpg",
-      "price": 39.03,
+      "price": 35.9,
       "rating": 4.6,
       "reviews_count": 848,
       "bought": "2K+ bought in past month"
@@ -365,12 +365,12 @@
       ],
       "cons": [
         "4.3 stars",
-        "$43.63",
+        "$42.90",
         "Thread or Zigbee, not both at once"
       ],
       "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
       "image": "https://m.media-amazon.com/images/I/51U8HrjXTDL._AC_SL1500_.jpg",
-      "price": 43.63,
+      "price": 42.9,
       "rating": 4.3,
       "reviews_count": 766,
       "bought": "1K+ bought in past month"
@@ -385,15 +385,15 @@
         "google-home"
       ],
       "flag": "Reseller import bundle priced above Google's list price",
-      "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $119.99.",
+      "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
       "reasons": [
         "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-        "$119.99 is $20 more than Google's $99.99 list price for the Nest Hub (2nd Gen), and the reseller shows only 8 left.",
+        "$299.99 is $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen).",
         "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
       ],
       "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
       "image": "https://m.media-amazon.com/images/I/51tx4G8JuXL._AC_SL1000_.jpg",
-      "price": 119.99,
+      "price": 299.99,
       "rating": 4.2,
       "reviews_count": 1166,
       "bought": "100+ bought in past month"

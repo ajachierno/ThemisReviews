@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Power stations",
- "data_captured": "2026-12-05",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,15 +38,15 @@
    "label": "Best Overall",
    "asin": "B0FQVC4RF5",
    "name": "EcoFlow DELTA 3 Classic",
-   "price": 479.0,
-   "why": "Highest score on the page (97): 4.7 stars from 1,446 reviews, $479.00."
+   "price": 529.0,
+   "why": "Highest score on the page (97): 4.7 stars from 1,446 reviews, $529.00."
   },
   {
    "label": "Best Budget",
-   "asin": "B0HD6GN86Q",
-   "name": "BLUETTI Elite 100 mini",
-   "price": 429.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $489.00 each): 4.5 stars from 1,877 reviews, $429.99."
+   "asin": "B0C1SMJTDT",
+   "name": "BLUETTI AC180",
+   "price": 499.0,
+   "why": "Highest score (89) among the cheapest third of picks (up to $499.00 each): 4.5 stars from 2,687 reviews, $499.00."
   },
   {
    "label": "Best for Home Backup",
@@ -64,7 +64,7 @@
    "name": "EF ECOFLOW Portable Power Station Delta 3 Classic, 1024Wh 1800W AC",
    "brand": "EcoFlow",
    "model": "DELTA 3 Classic",
-   "price": 479.0,
+   "price": 529.0,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1446,
@@ -87,7 +87,7 @@
     "Charging schedules"
    ],
    "cons": [
-    "$479.00",
+    "$529.00",
     "EcoFlow app",
     "1,446 reviews"
    ],
@@ -162,7 +162,7 @@
    "name": "Anker SOLIX C1000 Gen 2 Solar Powered Generator with 200W Solar Panel",
    "brand": "Anker SOLIX",
    "model": "C1000 Gen 2 with 200 W Solar Panel",
-   "price": 1079.99,
+   "price": 1059.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1845,
@@ -261,7 +261,9 @@
    "rating": 4.5,
    "reviews_count": 2687,
    "score": 89,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "BLUETTI app",
    "works_without": {
@@ -308,9 +310,7 @@
    "rating": 4.5,
    "reviews_count": 1877,
    "score": 89,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "BLUETTI app",
    "works_without": {
@@ -457,6 +457,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "New Best Budget: BLUETTI AC180.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [
