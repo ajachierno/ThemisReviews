@@ -59,7 +59,11 @@ type Snapshot = {
   drop_window: { from: string; to: string }
 }
 
+// react_home.py ships Amazon image ids only. 300 px covers the largest thumbnail (170 px) on a 2x screen.
+const img = (v: string) => (v && !v.includes('/') ? `https://m.media-amazon.com/images/I/${v}._AC_SL300_.jpg` : v)
 export const data = raw as unknown as Snapshot
+for (const pg of data.pages) for (const x of [...pg.top, ...pg.all]) x.image = img(x.image)
+for (const d of data.drops) d.image = img(d.image)
 export const SITE = 'https://themisreviews.com/'
 
 export const SYSTEMS = [

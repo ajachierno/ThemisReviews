@@ -204,6 +204,11 @@ footer a{color:var(--gold-ink)}
 .diff-head{margin-bottom:6px}
 .fam-all{border-color:var(--gold)}
 .table-filter{margin:0 0 6px}
+.fit-bar{margin:12px 0;padding:10px 14px;border-radius:10px;background:var(--card);box-shadow:var(--shadow);font-size:.92rem;border-left:4px solid var(--gold)}
+.fit-bar[hidden]{display:none}
+.fit-clear{margin-left:6px;font:inherit;font-weight:700;background:none;border:0;padding:4px 2px;color:inherit;text-decoration:underline;cursor:pointer}
+.nofit{opacity:.45;filter:grayscale(.6)}
+.card.nofit .rank::after{content:" · doesn't fit";font-size:.75em;font-weight:600}
 .or-divider{text-align:center;margin:20px 0 6px;font-family:Cinzel,Georgia,serif;font-size:2.1rem;font-weight:700;line-height:1.15;letter-spacing:.01em}
 @media (max-width:720px){.or-divider{font-size:1.6rem}}
 .or-note{text-align:center;color:var(--muted);margin:0 auto 4px;max-width:640px}

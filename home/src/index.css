@@ -512,3 +512,17 @@ main { padding-bottom: 72px; }
 
 /* Targets of the review pages' back-links (./#z-wave, ./#compare) */
 #compare { display: block; height: 0; }
+
+/* Phones: a tighter gifts card so the picker starts higher on small screens */
+@media (max-width: 759px) {
+  .gifts-compact { padding: 10px 12px; }
+  .gifts-compact .sec-h { margin: 0 0 8px; }
+  .gifts-compact .sec-h h2 { font-size: 16px; }
+  .gifts-compact .gift-row .chip { padding: 8px 14px; min-height: 40px; }
+  .gifts-compact .anywhere { margin-top: 6px; }
+}
+@media (max-width: 759px) {
+  .hero-side { gap: 10px; }
+  .gifts-compact .gift-row .chip.budget, .gifts-compact .gift-row .chip { font-size: 14px; min-height: 36px; padding: 0 14px; }
+  .gifts-compact .anywhere .more-btn { min-height: 32px; }
+}

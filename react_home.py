@@ -57,18 +57,36 @@ def snapshot():
         j = _load(OUT / f"{p['slug']}.json")
         prods = j.get("products", [])
         changes = j.get("changes") or []
-        keep = ("asin", "brand", "model", "name", "price", "rating", "reviews_count", "score", "awards",
-                "works_with", "works_without", "bought_last_month", "verdict", "image")
+        # Only the fields the home page reads: the full titles and verdicts stay on the ranking pages.
+        keep = ("asin", "brand", "model", "price", "rating", "reviews_count", "score", "awards",
+                "works_with", "works_without", "bought_last_month", "image")
         pages.append({
             "slug": j["slug"], "title": j["title"], "url": j.get("page_url"), "protocol": j["protocol"]["name"],
             "type": j["product_type"], "updated": j.get("updated"), "data_captured": j.get("data_captured"),
             "count": len(prods), "weights": (j.get("scoring") or {}).get("weights"),
             "top": [{k: x.get(k) for k in keep} for x in prods[:3]],
-            "all": [{k: x.get(k) for k in ("asin", "brand", "model", "price", "rating", "reviews_count", "score",
-                                           "awards", "works_with", "works_without", "image")} for x in prods],
+            "all": [{k: x.get(k) for k in ("asin", "brand", "model", "price", "score",
+                                           "works_with", "works_without", "image")} for x in prods],
             "change": changes[0] if changes else None,
         })
     return {"captured": max(p["data_captured"] or "" for p in pages), "protocols": idx["protocols"], "pages": pages}
+
+
+AMZ_IMG = re.compile(r"^https://m\.media-amazon\.com/images/I/([^./]+)\._[^/]*\.jpg$")
+
+
+def _short_images(snap):
+    """Amazon image URLs become their image id; data.ts rebuilds them at the size the page shows."""
+    def fix(x):
+        m = AMZ_IMG.match(x.get("image") or "")
+        if m:
+            x["image"] = m.group(1)
+    for pg in snap["pages"]:
+        for x in pg["top"] + pg["all"]:
+            fix(x)
+    for d in snap.get("drops", []):
+        fix(d)
+    return snap
 
 
 def add_drops(snap):
@@ -122,7 +140,7 @@ def live_params(site, b):
         for _proto, sub in members:
             families[_load(OUT / f"{sub['slug']}.json")["product_type"]] = slug
     without = {}
-    for f in [OUT / f"{p['slug']}.html" for p in _load(OUT / "index.json")["pages"]] + [OUT / f"{s}.html" for s in set(families.values())]:
+    for f in [OUT / f"{p['slug']}.html" for p in _load(OUT / "index.json")["pages"]] + [OUT / f"{s}.html" for s in sorted(set(families.values()))]:
         if f.exists():
             without[f.stem] = sorted(set(re.findall(r'name="[tf]-wo" value="([a-z]+)"', f.read_text(encoding="utf-8"))))
     return {"families": families, "protocols": PROTO_PARAM, "without": without}
@@ -151,14 +169,27 @@ def site_live(site, b):
         else:
             hol.append({"from": h["link_from"], "until": h["link_until"], "theme": b.holiday_theme(h), "note": h.get("logo_note", "")})
     hol.sort(key=lambda w: w["from"])
-    return {"built": b.NOW.strftime("%Y-%m-%dT%H:%M"), "updated": site["updated"],
+    return {"built": b.NOW.strftime("%Y-%m-%d"), "updated": site["updated"],
             "request_endpoint": site.get("request_endpoint", ""), "strip": strip, "hol": hol,
             "hol_colors": {k: list(v) for k, v in b.HOLIDAY_LOGO.items()},
             "best_of": {"slug": b.best_of.SLUG, "reveal": b.best_of.REVEAL_DATE}}
 
 
 def home_text():
-    """Text sections of the classic home page build.py just wrote (docs/index-classic.html)."""
+    """Text sections of the classic home page build.py just wrote (docs/index-classic.html).
+    Read in plain Python (home_extract.py); a browser read through Playwright is only the fallback."""
+    import home_extract
+    try:
+        data = home_extract.extract((OUT / "index-classic.html").read_text(encoding="utf-8"))
+        if data.get("systems") and all(data.get("protocols") or [None]) and data.get("glance"):
+            return data
+        print("  home page: the Python reader missed a section of index-classic.html; trying a browser read")
+    except Exception as ex:
+        print(f"  home page: the Python reader failed ({ex}); trying a browser read")
+    return home_text_browser()
+
+
+def home_text_browser():
     from playwright.sync_api import sync_playwright
     js = (HOME / "extract_home.js").read_text(encoding="utf-8")
     js = js[js.index("() =>"):]
@@ -232,6 +263,30 @@ def compile_app():
     return (WORK / "dist" / "index.html").read_text(encoding="utf-8")
 
 
+ASSETS = "home-assets"
+
+
+def publish_assets():
+    """Copy the hashed scripts and CSS into docs/home-assets/. Returns the file names this build uses."""
+    src = WORK / "dist" / ASSETS
+    dest = OUT / ASSETS
+    dest.mkdir(exist_ok=True)
+    names = set()
+    for f in src.iterdir():
+        shutil.copy2(f, dest / f.name)
+        names.add(f.name)
+    if not names:
+        raise RuntimeError("the build produced no files in dist/" + ASSETS)
+    return names
+
+
+def prune_assets(keep):
+    """Drop asset files no page refers to any more (only after the new index.html is written)."""
+    for f in (OUT / ASSETS).iterdir():
+        if f.name not in keep:
+            f.unlink()
+
+
 def finish(html, site):
     cf = (site.get("cloudflare_beacon_token") or "").strip()
     if cf:
@@ -255,12 +310,17 @@ def build(site, b, classic_html):
     try:
         snap = snapshot()
         n = add_drops(snap)
-        _write("themis.json", snap)
+        _write("themis.json", _short_images(snap))
         _write("home.json", home_text())
         _write("live-params.json", live_params(site, b))
         _write("site-live.json", site_live(site, b))
         html = finish(compile_app(), site)
+        used = publish_assets()
+        missing = [n for n in used if n.endswith((".js", ".css")) and n not in html and not any(n in (WORK / "dist" / ASSETS / m).read_text(encoding="utf-8", errors="replace") for m in used if m.endswith(".js"))]
+        if missing:
+            raise RuntimeError(f"built page does not reference {missing}")
         index.write_text(html, encoding="utf-8")
+        prune_assets(used)
         print(f"Built home page (React): {len(snap['pages'])} rankings, {len(snap['drops'])} of {n} price drops shown, "
               f"prices to {snap['captured']}")
         return True

@@ -879,7 +879,7 @@ def spec_value(p, field):
 
 def render_award(a, p, site):
     return f"""
-    <a class="hero-card {esc(a['kind'])}" {data_attrs(p, award=a['label'])} href="{amazon_url(site, p['asin'])}" target="_blank" rel="sponsored nofollow noopener">
+    <a class="hero-card {esc(a['kind'])}" {data_attrs(p, award=a['label'], systems=" ".join(p.get('systems', [])), ok=p.get('_ok'))} href="{amazon_url(site, p['asin'])}" target="_blank" rel="sponsored nofollow noopener">
       <span class="hero-tag">{esc(a['label'])}</span>
       <img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy">
       <div class="hero-body">
@@ -922,7 +922,7 @@ def render_card(p, site, spec_fields):
     cons = "".join(f"<li>{esc(x)}</li>" for x in p["cons"])
     bought = f'<div class="tiny muted">{esc(p["bought"])}</div>' if p.get("bought") else ""
     return f"""
-    <article class="card{' awarded' if p['awards'] else ''}" id="{esc(p['asin'])}" {data_attrs(p, award=(p['awards'][0]['label'] if p['awards'] else None), systems=" ".join(p.get('systems', [])))}>
+    <article class="card{' awarded' if p['awards'] else ''}" id="{esc(p['asin'])}" {data_attrs(p, award=(p['awards'][0]['label'] if p['awards'] else None), systems=" ".join(p.get('systems', [])), ok=p.get('_ok'))}>
       <div class="rank">#{p['rank']}</div>
       <div class="card-head">
         <div class="card-img"><img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy"></div>
@@ -1022,10 +1022,34 @@ TABLE_FILTER_JS = """document.addEventListener('DOMContentLoaded',function(){
     var parts=[]; if(s) parts.push('work with '+sel.options[sel.selectedIndex].text);
     if(wo.length) parts.push('work without '+wo.map(function(b){return 'a '+b.parentNode.textContent.trim().toLowerCase();}).join(' or '));
     count.textContent = parts.length ? shown+' of '+total+' '+noun+' '+parts.join(' and ') : '';
+    fitMark(s, s ? sel.options[sel.selectedIndex].text : '', wo, parts, noun);
+    var u=new URL(location.href); if(s) u.searchParams.set('system',s); else u.searchParams.delete('system');
+    if(wo.length) u.searchParams.set('without',wo.map(function(b){return b.value;}).join(',')); else u.searchParams.delete('without');
+    if(u.href!==location.href) history.replaceState(null,'',u.href);
+  }
+  // The picks and the full ranking follow the same filter as the table: cards that don't fit are dimmed
+  // (never hidden, so the ranking stays whole) and a bar at the top says what is applied.
+  function fitMark(s, sname, wo, parts, noun){
+    var bar=document.getElementById('fit-bar'); if(!bar) return;
+    var on=!!s||wo.length>0, fit=0, n=0;
+    [].slice.call(document.querySelectorAll('#picks .hero-card, #ranked .card')).forEach(function(c){
+      var ok=(!s||(' '+(c.dataset.systems||'')+' ').indexOf(' '+s+' ')>=0)&&woOK(c,wo);
+      c.classList.toggle('nofit',on&&!ok);
+      if(c.classList.contains('card')){n++; if(ok) fit++;}
+    });
+    bar.textContent=''; bar.hidden=!on&&!missing; if(bar.hidden) return;
+    if(!on){ var names=JSON.parse(bar.dataset.names||'{}'), m=document.createElement('span');
+      m.textContent='None of these '+noun+' list '+(names[missing]||missing)+' support, so all of them are shown.'; bar.appendChild(m); missing=''; return; }
+    var t=document.createElement('span');
+    t.textContent='Showing '+noun+' that '+parts.join(' and ')+': '+(fit===n?'all '+n+' fit. ':fit===0?'none of the '+n+' fit, so all are dimmed. ':fit+' of '+n+' fit; the rest are dimmed. ');
+    var b=document.createElement('button'); b.type='button'; b.className='fit-clear'; b.textContent='Show all';
+    b.addEventListener('click',function(){ if(sel) sel.value=''; boxes.forEach(function(x){x.checked=false;}); apply(); });
+    bar.appendChild(t); bar.appendChild(b);
   }
   if(sel) sel.addEventListener('change',apply);
   boxes.forEach(function(b){b.addEventListener('change',apply);});
-  var q=new URLSearchParams(location.search); if(sel&&q.get('system')){ sel.value=q.get('system'); }
+  var q=new URLSearchParams(location.search), missing='';
+  if(sel&&q.get('system')){ sel.value=q.get('system'); if(sel.value!==q.get('system')){ sel.value=''; missing=q.get('system'); } }
   woInit(boxes);
   apply();
 });"""
@@ -1078,7 +1102,7 @@ def render_system_filter(ranked, avoid, noun):
     if not systems and not without:
         return ""
     opts = "".join(f'<option value="{esc(s)}">{esc(SYSTEM_NAMES[s])}</option>' for s in systems)
-    plural = noun if noun.endswith("s") else noun + "s"
+    plural = noun if noun.endswith("s") else noun + ("es" if noun.endswith(("ch", "sh", "x", "z")) else "s")
     sys_sel = f'<label>Works with <select id="t-sys"><option value="">Any system</option>{opts}</select></label>' if systems else ""
     return f"""<div class="fam-filters table-filter">
       {sys_sel}
@@ -1108,6 +1132,7 @@ def build_category(site, proto, sub):
     body = f"""
   {render_quicknav(site["protocols"], compact=True, current=(proto["slug"], sub["slug"]))}
   <nav class="crumbs"><a href="./">Home</a> &rsaquo; <a href="./#{esc(proto['slug'])}">{esc(proto['name'])}</a> &rsaquo; {esc(sub['title'])}</nav>
+  <div class="fit-bar" id="fit-bar" role="status" data-names="{esc(json.dumps(SYSTEM_NAMES))}" hidden></div>
   <section class="lead">
     <h1>{esc(cat['title'])}</h1>
     <p class="sub">{esc(cat['subtitle'])}</p>
@@ -2716,6 +2741,11 @@ footer a{color:var(--gold-ink)}
 .diff-head{margin-bottom:6px}
 .fam-all{border-color:var(--gold)}
 .table-filter{margin:0 0 6px}
+.fit-bar{margin:12px 0;padding:10px 14px;border-radius:10px;background:var(--card);box-shadow:var(--shadow);font-size:.92rem;border-left:4px solid var(--gold)}
+.fit-bar[hidden]{display:none}
+.fit-clear{margin-left:6px;font:inherit;font-weight:700;background:none;border:0;padding:4px 2px;color:inherit;text-decoration:underline;cursor:pointer}
+.nofit{opacity:.45;filter:grayscale(.6)}
+.card.nofit .rank::after{content:" · doesn't fit";font-size:.75em;font-weight:600}
 .or-divider{text-align:center;margin:20px 0 6px;font-family:Cinzel,Georgia,serif;font-size:2.1rem;font-weight:700;line-height:1.15;letter-spacing:.01em}
 @media (max-width:720px){.or-divider{font-size:1.6rem}}
 .or-note{text-align:center;color:var(--muted);margin:0 auto 4px;max-width:640px}

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { data, SYSTEMS, PROTOCOL_ORDER, SHORT, HUB_NAME, worksWith, rankUrl, familyUrl, unsupportedAvoid, type Page, type Product } from './data'
 import { systems } from './home'
 
@@ -91,6 +91,16 @@ export function RouterCard({ system, setSystem, notSure, setNotSure, type, setTy
   // "Not sure yet" visitors go to the all-protocol table first instead of being asked to pick a protocol ranking
   const famFirst = notSure && system === 'any' && !proto && !!famHref && total > 0
   const go = (page: Page) => rankUrl(page.slug, system, linkAvoid(system, page.protocol, avoid))
+  // On a phone the result of a pick lands below the fold; bring it up so the tap visibly does something.
+  const live = useRef<HTMLDivElement>(null)
+  const mounted = useRef(false)
+  useEffect(() => {
+    if (!mounted.current) { mounted.current = true; return }
+    const el = live.current
+    if (!type || !el || window.innerWidth >= 760) return
+    const r = el.getBoundingClientRect()
+    if (r.bottom > window.innerHeight - 16) window.scrollBy({ top: r.top - window.innerHeight * 0.4, behavior: 'smooth' })
+  }, [type, choose])
 
   return (
     <div className="router">
@@ -146,7 +156,7 @@ export function RouterCard({ system, setSystem, notSure, setNotSure, type, setTy
         </div>
       )}
 
-      <div aria-live="polite">
+      <div aria-live="polite" ref={live}>
         {type && total === 0 ? (
           <div className="empty-route">
             <p><b>No ranked {lc} fit all of that.</b></p>
