@@ -12,3 +12,9 @@ marketing/
 # local scratch written by research/audit.py and the fast price pass; never committed
 research/audit-out.json
 research/fast-pending.txt
+
+# Home page app (React): dependencies and build output are local only
+home/node_modules/
+home/dist/
+home/dist-ssr/
+home/src/data/

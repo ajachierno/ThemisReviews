@@ -26,8 +26,8 @@ async def run(view, opts, b):
     pg.on("pageerror", lambda e: errs.append(str(e)))
     v = f"[{view}]"
 
-    # Home quick nav, protocol mode
-    await pg.goto(BASE + "index.html")
+    # Classic home (docs/index-classic.html, the fallback page): quick nav, protocol mode
+    await pg.goto(BASE + "index-classic.html")
     await pg.select_option("#qn-protocol", "z-wave")
     ok(await pg.is_enabled("#qn-review"), f"{v} home: picking a protocol enables the review select")
     opts_ = await pg.eval_on_selector_all("#qn-review option", "os => os.map(o => o.value).filter(Boolean)")
@@ -39,7 +39,7 @@ async def run(view, opts, b):
     ok(opts_[0].split("/")[-1].replace(".html", "") in pg.url, f"{v} home: Go lands on {pg.url.split('/')[-1]}")
 
     # Home quick nav, product type mode
-    await pg.goto(BASE + "index.html")
+    await pg.goto(BASE + "index-classic.html")
     await pg.click("input[name=qn-mode][value=type]")
     ok(await pg.is_visible("#qn-type"), f"{v} home: product-type select visible after toggle")
     ok(not await pg.is_visible("#qn-protocol"), f"{v} home: protocol select hidden in product-type mode")
@@ -52,7 +52,7 @@ async def run(view, opts, b):
     ok(pg.url.endswith(".html") and "index" not in pg.url, f"{v} home: type Go lands on {pg.url.split('/')[-1]}")
 
     # Home: Black Friday link shows only inside its seasonal.json window, gift guides visible
-    await pg.goto(BASE + "index.html")
+    await pg.goto(BASE + "index-classic.html")
     bf = await pg.eval_on_selector_all("a[href*=black-friday]", "as => as.filter(a => a.offsetParent !== null).length")
     _bf = json.load(open(ROOT / "data" / "seasonal.json", encoding="utf-8"))["black_friday"]
     _today = datetime.date.today().isoformat()
@@ -151,7 +151,7 @@ async def run(view, opts, b):
     ok(0 < aft < tot, f"{v} wifi-doorbells: no-subscription filter {tot} -> {aft} rows")
     await pg.goto(BASE + "smart-light-switches.html?without=neutral")
     ok(await pg.is_checked("input[name=f-wo][value=neutral]"), f"{v} smart-light-switches: ?without= preselects")
-    await pg.goto(BASE + "index.html")
+    await pg.goto(BASE + "index-classic.html")
     ok(await pg.is_disabled("#pk-go"), f"{v} picker: button waits for a device type")
     await pg.select_option("#pk-sys", "apple-home"); await pg.select_option("#pk-fam", "smart-light-switches")
     await pg.check("input[name=pk-wo][value=neutral]"); await pg.click("#pk-go"); await pg.wait_for_timeout(800)
@@ -164,12 +164,73 @@ async def run(view, opts, b):
     await ctx.close()
 
 
+async def home(view, opts, b):
+    """The public home page (React, built by react_home.py)."""
+    ctx = await b.new_context(**opts)
+    await ctx.route(re.compile(r"fonts\.(googleapis|gstatic)\.com|cloudflareinsights"), lambda r: r.abort())
+    pg = await ctx.new_page()
+    errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)))
+    v = f"[{view}] home"
+    path = lambda href: href.split("themisreviews.com/")[-1].split("?")[0].split("#")[0]
+    exists = lambda href: (ROOT / "docs" / path(href)).exists()
+    await pg.goto(BASE + "index.html"); await pg.wait_for_timeout(500)
+    ok("themis-home: react" in (await pg.content())[:400] or await pg.locator(".router").count() == 1, f"{v}: React home served")
+    r = pg.locator(".router")
+    await r.locator(".sys-opts:not(.proto-opts) button", has_text="Hubitat").click()
+    await pg.select_option("#type-sel", "Motion sensors")
+    await r.locator("button.btn.wide").click()
+    hrefs = await r.locator(".chooser a").evaluate_all("as => as.map(a => a.href)")
+    ok(len(hrefs) >= 3 and all("system=hubitat" in h and exists(h) for h in hrefs), f"{v}: Hubitat motion sensors -> {len(hrefs)} rankings, all exist with ?system=hubitat")
+    fam = await r.locator(".router-family").get_attribute("href")
+    ok(fam and exists(fam), f"{v}: compare-all link -> {path(fam or '')}")
+    await r.locator(".sys-opts:not(.proto-opts) button", has_text="Apple Home").click()
+    await pg.select_option("#type-sel", "Light switches")
+    if await r.locator(".more-btn").get_attribute("aria-expanded") == "false":
+        await r.locator(".more-btn").click()
+    await r.locator(".avoid button", has_text="No neutral wire").click()
+    if await r.locator("button.btn.wide").count():
+        await r.locator("button.btn.wide").click()
+    links = await r.locator(".chooser a, a.btn.wide").evaluate_all("as => as.map(a => a.href)")
+    ok(links and all("system=apple-home" in h and exists(h) for h in links), f"{v}: Apple Home + no neutral -> {len(links)} links")
+    await r.locator(".sys-opts:not(.proto-opts) button", has_text="Not sure yet").click()
+    nsure = await r.locator("a.btn.wide").get_attribute("href")
+    ok(nsure and exists(nsure), f"{v}: Not sure yet -> {path(nsure or '')}")
+    # holiday links: each holiday page shows only inside its seasonal.json window
+    sea = json.load(open(ROOT / "data" / "seasonal.json", encoding="utf-8"))
+    today = datetime.date.today().isoformat()
+    hols = [h for h in sea.get("holidays", []) + [sea.get("black_friday") or {}] if h.get("enabled") and h.get("slug")]
+    chips = await pg.locator("#gifts .gift-row a").evaluate_all("as => as.map(a => a.href)")
+    for h in hols:
+        want = bool(h.get("link_from") and h["link_from"] <= today < h["link_until"])
+        got = any(h["slug"] in c for c in chips)
+        ok(want == got, f"{v}: {h['slug']} link {'shown' if got else 'hidden'} ({h.get('link_from')} to {h.get('link_until')})")
+    ok(all(exists(c) for c in chips) and len(chips) >= 3, f"{v}: {len(chips)} gift and holiday links, all exist")
+    bo = await pg.locator("a.bestof").count()
+    ok((bo > 0) == (today >= "2027-01-01"), f"{v}: Best of 2026 link {'shown' if bo else 'hidden'} (public from 2027-01-01)")
+    # search palette
+    await pg.locator(".router-search").click(); await pg.keyboard.type("zooz"); await pg.wait_for_timeout(200)
+    hits = await pg.locator(".palette a").evaluate_all("as => as.map(a => a.href)")
+    ok(len(hits) >= 3 and exists(hits[0]), f"{v}: search 'zooz' -> {len(hits)} results")
+    await pg.keyboard.press("Escape")
+    # request form validates without sending (no email -> message, nothing posted)
+    posted = []
+    await pg.route(re.compile(r"workers\.dev"), lambda rt: (posted.append(1), rt.abort()))
+    await pg.locator(".req-card button").click()
+    await pg.locator(".req-modal textarea").fill("Test request")
+    await pg.locator(".req-modal button.btn:not(.ghost)").click(); await pg.wait_for_timeout(200)
+    ok("email" in (await pg.locator(".req-msg").inner_text()).lower() and not posted, f"{v}: request form asks for an email and sends nothing")
+    ok(not errs, f"{v}: no page errors {errs[:2]}")
+    await ctx.close()
+
+
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(headless=True, channel="chrome")
         for view, opts in VIEWS.items():
             try:
                 await run(view, opts, b)
+                await home(view, opts, b)
             except Exception as e:
                 results.append(f"FAIL [{view}] crashed: {str(e)[:300]}")
         await b.close()

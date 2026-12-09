@@ -7,6 +7,7 @@ import csv
 import datetime
 import html
 import json
+import sys
 import hashlib
 import math
 import re
@@ -24,6 +25,7 @@ import price_tracker  # noqa: E402  price-tracker hub, monthly reports and data 
 import listing_age  # noqa: E402  review counts weighted by how long a listing has been on Amazon (same folder)
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
 import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
+import react_home  # noqa: E402  the home page (React app in home/), rebuilt from this build's data
 import awards  # noqa: E402  score + data-driven award picks (same folder); merge.py uses the same module
 from awards import PACK_RE, KIT_RE, pack_size, unit_price  # noqa: E402,F401
 
@@ -804,11 +806,14 @@ def build_home(site):
     # noindex on purpose, and Google no longer shows a sitelinks search box, so the markup did nothing.
     website = {"@context": "https://schema.org", "@type": "WebSite", "name": site["brand"],
                "url": f"{base}/" if base else "", "description": site["description"]}
-    (OUT / "index.html").write_text(
-        page(site, f"{site['brand']}: smart home protocols compared", body, is_home=True,
-             canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
-             download=ALL_CSV if base else None),
-        encoding="utf-8")
+    # The public home (docs/index.html) is the React page react_home.py builds at the end of main().
+    # This classic page stays as docs/index-classic.html (noindex, canonical to the home): the
+    # React page reads its text sections from it, and it is the fallback if the React build fails.
+    args = dict(canonical=f"{base}/" if base else "", structured_data=jsonld(org, website),
+                download=ALL_CSV if base else None)
+    title = f"{site['brand']}: smart home protocols compared"
+    (OUT / "index-classic.html").write_text(page(site, title, body, is_home=True, noindex=True, **args), encoding="utf-8")
+    return page(site, title, body, is_home=True, **args)
 
 
 # --------------------------------------------------------------------------- category pages
@@ -2297,8 +2302,8 @@ def main():
     captures = [load(f"pages/{sub['slug']}.json")["data_captured"]
                 for proto in site["protocols"] for sub in proto["subs"] if sub.get("ready")]
     site["updated"] = max([site["updated"], *captures])
-    build_home(site)
-    print(f"Built home page with {len(site['protocols'])} protocols")
+    classic_home = build_home(site)
+    print(f"Built classic home page (index-classic.html) with {len(site['protocols'])} protocols")
     urls = [(f"{base_url(site)}/", site["updated"])]
     for proto in site["protocols"]:
         for sub in proto["subs"]:
@@ -2329,6 +2334,8 @@ def main():
         write_agent_index(site, other)
     print(f"search index: {n_search} entries")
     print(f"{n_cat} category pages + {len(fam)} product-type pages + {len(seas)} seasonal pages -> {OUT}")
+    # Last, because it reads the JSON twins, index.json, the price history and the classic home written above.
+    react_home.build(site, sys.modules[__name__], classic_home)
     warn_long_names()
 
 
