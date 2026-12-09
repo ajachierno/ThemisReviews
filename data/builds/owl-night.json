@@ -1,0 +1,62 @@
+{
+ "slug": "owl-night",
+ "title": "Olive's Fake Midnight",
+ "platform": "SmartThings",
+ "checked": "2026-12-08",
+ "hook": "Olive the barn owl works nights, and the sun comes up anyway. We spent $493.95 on smart home gear (plus the hub) to fake midnight at 7 a.m.",
+ "extra": "Props not included: one paper pinwheel, one string, one pulley, one cardboard box, one owl.",
+ "total": 493.95,
+ "devices": [
+  {
+   "label": "Aqara Presence Sensor FP300",
+   "role": "trigger",
+   "price": 39.99,
+   "asin": "B0FG2MD3YP",
+   "review": "matter-presence-sensors"
+  },
+  {
+   "label": "Linkind Matter Ceiling Fan",
+   "role": "action",
+   "price": 159.99,
+   "asin": "B0GR3WJL89",
+   "review": "matter-ceiling-fans"
+  },
+  {
+   "label": "Aeotec MultiSensor 7",
+   "role": "trigger",
+   "price": 69.99,
+   "asin": "B08XHZP7NV",
+   "review": "z-wave-multisensors"
+  },
+  {
+   "label": "SwitchBot Curtain Openers",
+   "role": "payoff",
+   "price": 199.99,
+   "asin": "B0FKH3PQT1",
+   "review": "wifi-curtain-openers"
+  },
+  {
+   "label": "Aqara T2 Bulb",
+   "role": "payoff",
+   "price": 23.99,
+   "asin": "B0DN63SFWL",
+   "review": "thread-bulbs"
+  }
+ ],
+ "needs": [
+  "a SmartThings hub with Z-Wave and a Thread border router: the Aeotec Smart Home Hub V3 (the 'With Z-Wave' style) was $159.99 on Amazon on 2026-12-08. The newer Aeotec Smart Home Hub 2 has no Z-Wave, so it can't run the MultiSensor 7",
+  "the FP300, the T2 bulb and the Linkind fan added to SmartThings over Matter (the Aqara pair over Thread, the fan over Wi-Fi)",
+  "the SwitchBot curtain openers added through the included Hub Mini (Matter bridge) or the SwitchBot cloud link in SmartThings"
+ ],
+ "rules": [
+  "SmartThings Routine: if the Aqara FP300 detects presence, set the Linkind fan to high.",
+  "SmartThings Routine: if the Aeotec MultiSensor 7's illuminance is above 1,000 lux, close both SwitchBot curtain openers and set the Aqara T2 bulb to a dim blue."
+ ],
+ "caveats": [
+  "Out of the box the MultiSensor 7 only reports light once an hour. For a quick reaction, power it over USB and turn on its lux threshold reports (parameters 40, 43 and 45 with Aeotec's SmartThings driver), or lower its report interval.",
+  "The FP300 sees warm, moving bodies with PIR and radar. Aqara says medium or large pets can trigger it, so an owl should, but test it before you count on it.",
+  "Add the FP300 and the T2 bulb in Thread (Matter) mode. Aqara's Zigbee mode needs an Aqara hub.",
+  "No owls were woken. Olive is a cartoon: please don't run fans or radar at real wildlife."
+ ],
+ "video": "https://www.youtube.com/shorts/68_J4gGF22c"
+}
