@@ -39,21 +39,21 @@
    "asin": "B0DT48R3BR",
    "name": "Dreo HM717S Smart Humidifier 8L",
    "price": 99.92,
-   "why": "Highest score on the page (96): 4.5 stars from 1,029 reviews, $99.92."
+   "why": "Highest score on the page (96): 4.5 stars from 1,041 reviews, $99.92."
   },
   {
    "label": "Best Budget",
    "asin": "B0GR99R7XD",
    "name": "Levoit Smart Humidifier 6.2L",
    "price": 67.98,
-   "why": "Highest score (82) among the cheapest third of picks (up to $67.98 each): 4.4 stars from 45,455 reviews, $67.98."
+   "why": "Highest score (82) among the cheapest third of picks (up to $67.98 each): 4.4 stars from 45,523 reviews, $67.98."
   },
   {
    "label": "Best for Large Rooms",
    "asin": "B0DHRD584W",
    "name": "GoveeLife Smart Humidifier 6L",
    "price": 99.99,
-   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 602 reviews, $99.99."
+   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 611 reviews, $99.99."
   }
  ],
  "systems_note": "Levoit (VeSync) humidifiers work with Home Assistant's official VeSync integration; their listings here don't name Alexa or Google.",
@@ -67,7 +67,7 @@
    "price": 99.92,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1029,
+   "reviews_count": 1041,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -91,7 +91,7 @@
    ],
    "cons": [
     "$99.92",
-    "Only 1,029 reviews",
+    "Only 1,041 reviews",
     "Large footprint"
    ],
    "specs": {
@@ -119,7 +119,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 602,
+   "reviews_count": 611,
    "score": 95,
    "awards": [
     "Best for Large Rooms"
@@ -134,7 +134,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "Warm or cool mist, auto humidity, and voice control in one.",
    "pros": [
     "4.4 stars",
@@ -142,7 +142,7 @@
     "Alexa and Google"
    ],
    "cons": [
-    "Only 602 reviews",
+    "Only 611 reviews",
     "$99.99",
     "Govee Home app"
    ],
@@ -171,7 +171,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 45455,
+   "reviews_count": 45523,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -183,12 +183,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "Levoit's warm-and-cool large-room model.",
    "pros": [
     "Warm and cool mist",
     "Auto humidity",
-    "45,455 reviews"
+    "45,523 reviews"
    ],
    "cons": [
     "$109.00",
@@ -220,7 +220,7 @@
    "price": 79.91,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4523,
+   "reviews_count": 4547,
    "score": 87,
    "awards": [],
    "works_with": [],
@@ -230,12 +230,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "Warm or cool mist for a large room, with auto humidity.",
    "pros": [
     "Warm and cool mist",
     "Auto humidity",
-    "4,523 reviews"
+    "4,547 reviews"
    ],
    "cons": [
     "Voice control isn't in the bullets",
@@ -266,9 +266,9 @@
    "model": "747S Smart Humidifier 11L",
    "price": 99.95,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 188,
-   "score": 84,
+   "rating": 4.5,
+   "reviews_count": 258,
+   "score": 83,
    "awards": [],
    "works_with": [],
    "works_with_note": "Dreo app",
@@ -277,15 +277,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The biggest tank here, for open-plan spaces.",
    "pros": [
     "11 L, 100-hour runtime",
     "21 dB",
-    "3K+ bought in the past month"
+    "4K+ bought in the past month"
    ],
    "cons": [
-    "Only 188 reviews",
+    "Only 258 reviews",
     "Voice control isn't in the bullets",
     "$99.95"
    ],
@@ -314,7 +314,7 @@
    "price": 67.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 45455,
+   "reviews_count": 45523,
    "score": 82,
    "awards": [
     "Best Budget"
@@ -358,55 +358,6 @@
   },
   {
    "rank": 7,
-   "asin": "B0GR9DHR8W",
-   "name": "Levoit Evaporative Humidifiers for Bedroom, 19dB, Superior Studio Smart",
-   "brand": "Levoit",
-   "model": "Superior Studio Evaporative",
-   "price": 118.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 4503,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "VeSync app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "7K+ bought in past month",
-   "verdict": "Evaporative humidifying with no white dust, at a whisper-quiet 19 dB.",
-   "pros": [
-    "Evaporative, no white dust",
-    "19 dB",
-    "7K+ bought in the past month"
-   ],
-   "cons": [
-    "$118.99",
-    "Wick filters to replace",
-    "Only 4,503 reviews"
-   ],
-   "specs": {
-    "tank": "Not stated in bullets",
-    "coverage": "Up to 600 sq. ft.",
-    "mist": "Evaporative",
-    "auto": "Yes"
-   },
-   "features": {
-    "auto": true,
-    "voice": false,
-    "warm": false,
-    "big": true
-   },
-   "image": "https://m.media-amazon.com/images/I/813qus9DBCL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GR9DHR8W?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-humidifiers.html#B0GR9DHR8W"
-  },
-  {
-   "rank": 8,
    "asin": "B0BT93MJ4G",
    "name": "GoveeLife Smart Humidifiers for Bedroom, 3L Top Fill Cool Mist Humidifier",
    "brand": "GoveeLife",
@@ -414,7 +365,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3664,
+   "reviews_count": 3686,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -427,12 +378,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "A cheap top-fill humidifier with auto humidity and voice control.",
    "pros": [
     "$39.99",
     "Auto humidity",
-    "6K+ bought in the past month"
+    "8K+ bought in the past month"
    ],
    "cons": [
     "4.2 stars",
@@ -456,6 +407,56 @@
    "page_url": "https://themisreviews.com/wifi-humidifiers.html#B0BT93MJ4G"
   },
   {
+   "rank": 8,
+   "asin": "B0CCVX6FSD",
+   "name": "DREO Smart Humidifiers for Bedroom, 4L Cool Mist Humidifier",
+   "brand": "Dreo",
+   "model": "Smart Humidifier 4L",
+   "price": 49.98,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 12688,
+   "score": 76,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "Dreo app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "20K+ bought in past month",
+   "verdict": "The bedroom humidifier to get: quiet, simple, and works with Alexa and Google.",
+   "pros": [
+    "12,688 reviews",
+    "Alexa and Google",
+    "20K+ bought in the past month"
+   ],
+   "cons": [
+    "Cool mist only",
+    "Auto mode isn't in the bullets",
+    "4 L"
+   ],
+   "specs": {
+    "tank": "4 L",
+    "coverage": "Bedroom",
+    "mist": "Cool",
+    "auto": "Not stated in bullets"
+   },
+   "features": {
+    "auto": false,
+    "voice": true,
+    "warm": false,
+    "big": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61MGUnaZydL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CCVX6FSD?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-humidifiers.html#B0CCVX6FSD"
+  },
+  {
    "rank": 9,
    "asin": "B0C2GKJ9RT",
    "name": "Levoit 3L Dual 200S Smart Humidifiers for Bedroom, Top Fill, Quiet, Blue",
@@ -464,7 +465,7 @@
    "price": 49.11,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 64793,
+   "reviews_count": 1592,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -479,7 +480,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "The most-reviewed smart humidifier, with an auto mode.",
    "pros": [
-    "64,793 reviews",
+    "1,592 reviews",
     "Auto mode",
     "Quiet"
    ],
@@ -506,53 +507,52 @@
   },
   {
    "rank": 10,
-   "asin": "B0CCVX6FSD",
-   "name": "DREO Smart Humidifiers for Bedroom, 4L Cool Mist Humidifier",
-   "brand": "Dreo",
-   "model": "Smart Humidifier 4L",
-   "price": 49.98,
+   "asin": "B0GR9DHR8W",
+   "name": "Levoit Evaporative Humidifiers for Bedroom, 19dB, Superior Studio Smart",
+   "brand": "Levoit",
+   "model": "Superior Studio Evaporative",
+   "price": 118.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 12557,
-   "score": 76,
+   "rating": 3.6,
+   "reviews_count": 110,
+   "score": 75,
    "awards": [],
    "works_with": [
-    "Amazon Alexa",
-    "Google Home"
+    "Home Assistant"
    ],
-   "works_with_note": "Dreo app",
+   "works_with_note": "VeSync app",
    "works_without": {
     "neutral_wire": false,
     "hub": true,
     "subscription": true
    },
    "bought_last_month": "10K+ bought in past month",
-   "verdict": "The bedroom humidifier to get: quiet, simple, and works with Alexa and Google.",
+   "verdict": "Evaporative humidifying with no white dust, at a whisper-quiet 19 dB.",
    "pros": [
-    "12,557 reviews",
-    "Alexa and Google",
+    "Evaporative, no white dust",
+    "19 dB",
     "10K+ bought in the past month"
    ],
    "cons": [
-    "Cool mist only",
-    "Auto mode isn't in the bullets",
-    "4 L"
+    "$118.99",
+    "Wick filters to replace",
+    "Only 110 reviews"
    ],
    "specs": {
-    "tank": "4 L",
-    "coverage": "Bedroom",
-    "mist": "Cool",
-    "auto": "Not stated in bullets"
+    "tank": "Not stated in bullets",
+    "coverage": "Up to 600 sq. ft.",
+    "mist": "Evaporative",
+    "auto": "Yes"
    },
    "features": {
-    "auto": false,
-    "voice": true,
+    "auto": true,
+    "voice": false,
     "warm": false,
-    "big": false
+    "big": true
    },
-   "image": "https://m.media-amazon.com/images/I/61MGUnaZydL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CCVX6FSD?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-humidifiers.html#B0CCVX6FSD"
+   "image": "https://m.media-amazon.com/images/I/813qus9DBCL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GR9DHR8W?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-humidifiers.html#B0GR9DHR8W"
   }
  ],
  "avoid": [],

@@ -38,29 +38,29 @@
    "label": "Best Overall",
    "asin": "B07CZ864Y9",
    "name": "Rachio Rachio 3 (8-zone)",
-   "price": 178.9,
-   "why": "Highest score on the page (90): 4.5 stars from 8,480 reviews, $178.90."
+   "price": 177.0,
+   "why": "Highest score on the page (90): 4.5 stars from 8,482 reviews, $177.00."
   },
   {
    "label": "Best Budget",
    "asin": "B0F883P8N1",
    "name": "HiOazo 4-zone Wi-Fi controller",
    "price": 39.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $61.27 each): 4.3 stars from 474 reviews, $39.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $61.27 each): 4.3 stars from 486 reviews, $39.99."
   },
   {
    "label": "Best Outdoor",
    "asin": "B01D15HOTU",
    "name": "Orbit B-hyve 12-zone indoor/outdoor",
-   "price": 99.0,
-   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,919 reviews, $99.00."
+   "price": 114.29,
+   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,921 reviews, $114.29."
   },
   {
    "label": "Best for Big Yards",
    "asin": "B07CZ5K355",
    "name": "Rachio Rachio 3 (16-zone)",
    "price": 199.0,
-   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,127 reviews, $199.00."
+   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,128 reviews, $199.00."
   }
  ],
  "systems_note": "Rachio and Rain Bird also have official Home Assistant integrations.",
@@ -71,10 +71,10 @@
    "name": "Rachio 3 Smart Sprinkler In-Ground WiFi Irrigation Controller, 8-Zone",
    "brand": "Rachio",
    "model": "Rachio 3 (8-zone)",
-   "price": 178.9,
+   "price": 177.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 8480,
+   "reviews_count": 8482,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -90,18 +90,18 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "The smart sprinkler controller most people should buy: easy app, accurate weather skips, and wide support.",
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.",
    "pros": [
     "Weather Intelligence skips for rain, wind, and freeze",
-    "8,480 reviews at 4.5 stars",
-    "1K+ bought in the past month",
+    "8,482 reviews at 4.5 stars",
+    "2K+ bought in the past month",
     "Official Home Assistant integration"
    ],
    "cons": [
     "Sold by a reseller at capture time",
     "Indoor only without an enclosure",
-    "$178.90"
+    "$177.00"
    ],
    "specs": {
     "zones": "8",
@@ -128,7 +128,7 @@
    "price": 199.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3127,
+   "reviews_count": 3128,
    "score": 90,
    "awards": [
     "Best for Big Yards"
@@ -144,7 +144,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The 16-zone Rachio for large yards with drip lines and many beds.",
    "pros": [
     "16 zones",
@@ -178,11 +178,11 @@
    "name": "Rain Bird ARC6 Irrigation Controller, Smart WiFi, Indoor, 6-Station",
    "brand": "Rain Bird",
    "model": "ARC6",
-   "price": 84.7,
+   "price": 83.0,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 472,
-   "score": 81,
+   "rating": 4.1,
+   "reviews_count": 476,
+   "score": 82,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -201,7 +201,7 @@
     "Official Home Assistant integration"
    ],
    "cons": [
-    "4.0 stars",
+    "4.1 stars",
     "6 zones",
     "Indoor only"
    ],
@@ -227,10 +227,10 @@
    "name": "Orbit B-hyve Smart Indoor/Outdoor Sprinkler Controller 57950, 12-Zone, App Controlled, Weatherproof",
    "brand": "Orbit",
    "model": "B-hyve 12-zone indoor/outdoor",
-   "price": 99.0,
+   "price": 114.29,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6919,
+   "reviews_count": 6921,
    "score": 80,
    "awards": [
     "Best Outdoor"
@@ -247,7 +247,7 @@
    "pros": [
     "Weatherproof case for outdoor mounting",
     "12 zones",
-    "6,919 reviews, sold by Amazon"
+    "6,921 reviews, sold by Amazon"
    ],
    "cons": [
     "Weather features aren't detailed in the bullets",
@@ -279,7 +279,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 474,
+   "reviews_count": 486,
    "score": 77,
    "awards": [
     "Best Budget"
@@ -325,10 +325,10 @@
    "name": "Orbit B-hyve Smart Sprinkler Controller, 6-Zone - 57946",
    "brand": "Orbit",
    "model": "B-hyve 6-zone indoor/outdoor",
-   "price": 101.75,
+   "price": 111.42,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 9462,
+   "reviews_count": 9463,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -342,8 +342,8 @@
    "verdict": "The 6-zone weatherproof B-hyve for average yards.",
    "pros": [
     "Indoor or outdoor",
-    "9,462 reviews at 4.5 stars",
-    "$101.75"
+    "9,463 reviews at 4.5 stars",
+    "$111.42"
    ],
    "cons": [
     "Sold by a reseller with 1 left at capture time",
@@ -368,6 +368,53 @@
   },
   {
    "rank": 7,
+   "asin": "B0F2HV721R",
+   "name": "Indoor Smart Sprinkler Controller, Wi-Fi, 6 Zones and 16 Plans, App Control, Auto Skip for Rain, Freeze and Wind",
+   "brand": "HiOazo",
+   "model": "6-zone indoor Wi-Fi controller",
+   "price": 42.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 126,
+   "score": 76,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "HiOazo app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "The 6-zone HiOazo, with a 5-year warranty.",
+   "pros": [
+    "$42.99",
+    "Weather skips",
+    "5-year care, per the listing"
+   ],
+   "cons": [
+    "Only 126 reviews",
+    "Lesser-known brand",
+    "Indoor only"
+   ],
+   "specs": {
+    "zones": "6",
+    "mount": "Indoor",
+    "weather": "Rain, frost, wind",
+    "app": "HiOazo app, 16 plans"
+   },
+   "features": {
+    "weather": true,
+    "outdoor": false,
+    "zones": false,
+    "smart_home": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61xOZXxsh1L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F2HV721R?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-sprinkler-controllers.html#B0F2HV721R"
+  },
+  {
+   "rank": 8,
    "asin": "B07DJ628XH",
    "name": "Orbit B-hyve Indoor Smart Sprinkler Controller, 8-Zone - 57925",
    "brand": "Orbit",
@@ -385,7 +432,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "An 8-zone indoor B-hyve with Wi-Fi and Bluetooth setup.",
    "pros": [
     "8 zones for $89.99",
@@ -414,53 +461,6 @@
    "page_url": "https://themisreviews.com/wifi-sprinkler-controllers.html#B07DJ628XH"
   },
   {
-   "rank": 8,
-   "asin": "B0F2HV721R",
-   "name": "Indoor Smart Sprinkler Controller, Wi-Fi, 6 Zones and 16 Plans, App Control, Auto Skip for Rain, Freeze and Wind",
-   "brand": "HiOazo",
-   "model": "6-zone indoor Wi-Fi controller",
-   "price": 42.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 122,
-   "score": 75,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "HiOazo app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "The 6-zone HiOazo, with a 5-year warranty.",
-   "pros": [
-    "$42.99",
-    "Weather skips",
-    "5-year care, per the listing"
-   ],
-   "cons": [
-    "Only 122 reviews",
-    "Lesser-known brand",
-    "Indoor only"
-   ],
-   "specs": {
-    "zones": "6",
-    "mount": "Indoor",
-    "weather": "Rain, frost, wind",
-    "app": "HiOazo app, 16 plans"
-   },
-   "features": {
-    "weather": true,
-    "outdoor": false,
-    "zones": false,
-    "smart_home": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61xOZXxsh1L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F2HV721R?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-sprinkler-controllers.html#B0F2HV721R"
-  },
-  {
    "rank": 9,
    "asin": "B07DJ2QTW9",
    "name": "Orbit 57915 B-hyve 4-Zone Indoor Smart Sprinkler Controller",
@@ -469,7 +469,7 @@
    "price": 61.27,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 3764,
+   "reviews_count": 3766,
    "score": 70,
    "awards": [],
    "works_with": [],
@@ -479,11 +479,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The cheapest name-brand smart controller, for 4-zone systems.",
    "pros": [
     "$61.27",
-    "4.5 stars from 3,764 reviews",
+    "4.5 stars from 3,766 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -527,7 +527,8 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "All picks kept. Prices and ratings re-checked. The Rain Bird ARC6 is sold by Amazon again, at $83.00."
    ]
   },
   {

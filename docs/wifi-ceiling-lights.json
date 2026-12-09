@@ -39,14 +39,14 @@
    "asin": "B0F2165SNY",
    "name": "Govee RGBIC Recessed Light 4-inch",
    "price": 114.99,
-   "why": "Highest score on the page (96): 4.5 stars from 407 reviews, $114.99."
+   "why": "Highest score on the page (96): 4.5 stars from 417 reviews, $114.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0B1V6G21S",
-   "name": "Govee Smart Recessed Lighting 6-inch",
-   "price": 89.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $22.50 each): 4.6 stars from 1,252 reviews, $89.99."
+   "asin": "B0GT7N35QM",
+   "name": "Philips Smart Retrofit Downlight 5/6-inch (WiZ)",
+   "price": 99.99,
+   "why": "Highest score (84) among the cheapest third of picks (up to $25.00 each): 4.5 stars from 39 reviews, $99.99."
   }
  ],
  "systems_note": "HALO and Philips lights use WiZ, which has an official Home Assistant integration.",
@@ -60,7 +60,7 @@
    "price": 114.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 407,
+   "reviews_count": 417,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -90,7 +90,7 @@
    "cons": [
     "$114.99",
     "2.4 GHz Wi-Fi only",
-    "Only 407 reviews"
+    "Only 417 reviews"
    ],
    "specs": {
     "size": "4 in",
@@ -117,7 +117,7 @@
    "price": 39.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 133,
+   "reviews_count": 142,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -132,7 +132,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A slim wafer that mounts below the ceiling with no housing, rated for damp and wet spots.",
    "pros": [
     "Apple HomeKit",
@@ -141,7 +141,7 @@
    ],
    "cons": [
     "Sold singly",
-    "Only 133 reviews",
+    "Only 142 reviews",
     "WiZ app"
    ],
    "specs": {
@@ -163,17 +163,15 @@
   {
    "rank": 3,
    "asin": "B0B1V6G21S",
-   "name": "Govee Smart Recessed Lighting 6 Inch, LED Downlight 1100 Lumen, 4 Pack",
+   "name": "Govee 6 Inch Smart Recessed Lighting, LED Downlight 1100 Lumen, 4 Pack",
    "brand": "Govee",
    "model": "Smart Recessed Lighting 6-inch",
-   "price": 89.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1252,
+   "reviews_count": 1256,
    "score": 84,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -193,7 +191,7 @@
    ],
    "cons": [
     "No Matter",
-    "$89.99",
+    "$109.99",
     "Govee app for scenes"
    ],
    "specs": {
@@ -215,13 +213,13 @@
   {
    "rank": 4,
    "asin": "B0C4FBK4RY",
-   "name": "Govee Smart Recessed Lighting 4 Inch, LED Downlight 800 Lumen, 4 Pack",
+   "name": "Govee 4 Inch Smart Recessed Lighting, LED Downlight 800 Lumen, 4 Pack",
    "brand": "Govee",
    "model": "Smart Recessed Lighting 4-inch",
-   "price": 84.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1252,
+   "reviews_count": 1256,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -239,7 +237,7 @@
    "pros": [
     "4.6 stars",
     "4-pack",
-    "$84.99"
+    "$139.99"
    ],
    "cons": [
     "800 lm",
@@ -273,7 +271,9 @@
    "rating": 4.5,
    "reviews_count": 39,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -285,7 +285,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Philips WiZ retrofits that connect straight to your router.",
    "pros": [
     "4-pack",
@@ -315,56 +315,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0CJJRRJ7X",
-   "name": "Govee Smart Retrofit Recessed Lighting 6 Inch, Wi-Fi + Bluetooth RGBWW Can Lights, 1000 Lumens, 4 Pack",
-   "brand": "Govee",
-   "model": "Smart Retrofit Recessed Lighting 6-inch",
-   "price": 109.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 371,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "Govee Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Slips into existing 6-inch cans with an E26 adapter, no rewiring.",
-   "pros": [
-    "Fits existing cans",
-    "1,000 lm",
-    "4-pack"
-   ],
-   "cons": [
-    "$109.99",
-    "No Matter",
-    "Only 371 reviews"
-   ],
-   "specs": {
-    "size": "6 in retrofit (E26 adapter)",
-    "pack": "4-pack",
-    "brightness": "1,000 lm",
-    "color": "RGBWW"
-   },
-   "features": {
-    "color": true,
-    "ha": false,
-    "google": true,
-    "matter": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71IgkogLpZL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CJJRRJ7X?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ceiling-lights.html#B0CJJRRJ7X"
-  },
-  {
-   "rank": 7,
    "asin": "B0GJSNPY6G",
    "name": "Lumary Smart Recessed Lighting 6 Inch, RGBWW Canless Slim Wafer Lights 13W",
    "brand": "Lumary",
@@ -372,7 +322,7 @@
    "price": 104.39,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 103,
+   "reviews_count": 109,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -385,7 +335,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Slim canless wafers with music sync and group control.",
    "pros": [
     "Music sync",
@@ -393,7 +343,7 @@
     "Group control"
    ],
    "cons": [
-    "Only 103 reviews",
+    "Only 109 reviews",
     "Pack size isn't in the title",
     "$104.39"
    ],
@@ -414,12 +364,62 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-lights.html#B0GJSNPY6G"
   },
   {
+   "rank": 7,
+   "asin": "B0CJJRRJ7X",
+   "name": "Govee Smart Retrofit Recessed Lighting 6 Inch, Wi-Fi + Bluetooth RGBWW Can Lights, 1000 Lumens, 4 Pack",
+   "brand": "Govee",
+   "model": "Smart Retrofit Recessed Lighting 6-inch",
+   "price": 159.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 374,
+   "score": 81,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "Govee Home app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Slips into existing 6-inch cans with an E26 adapter, no rewiring.",
+   "pros": [
+    "Fits existing cans",
+    "1,000 lm",
+    "4-pack"
+   ],
+   "cons": [
+    "$159.99",
+    "No Matter",
+    "Only 374 reviews"
+   ],
+   "specs": {
+    "size": "6 in retrofit (E26 adapter)",
+    "pack": "4-pack",
+    "brightness": "1,000 lm",
+    "color": "RGBWW"
+   },
+   "features": {
+    "color": true,
+    "ha": false,
+    "google": true,
+    "matter": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71IgkogLpZL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CJJRRJ7X?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-ceiling-lights.html#B0CJJRRJ7X"
+  },
+  {
    "rank": 8,
    "asin": "B0BF5KVM11",
    "name": "HALO RL LED Recessed Lighting 5/6 in Smart WiFi RGBWW Canless ceiling Light",
    "brand": "HALO",
    "model": "RL 5/6-inch (WiZ)",
-   "price": 22.97,
+   "price": 23.7,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 199,
@@ -437,7 +437,7 @@
    "bought_last_month": null,
    "verdict": "A cheap retrofit light with WiZ SpaceSense, which can switch it on when someone walks in.",
    "pros": [
-    "$22.97",
+    "$23.70",
     "SpaceSense motion detection",
     "Sold by Amazon"
    ],
@@ -471,7 +471,7 @@
    "price": 49.97,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1319,
+   "reviews_count": 1318,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -489,7 +489,7 @@
    "pros": [
     "About $17 per light",
     "Sold by Amazon",
-    "1,319 reviews"
+    "1,318 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -518,10 +518,10 @@
    "name": "Amazon Basics Smart Recessed 5/6 Inch Downlight, Color Changing, Works with Alexa only, 2.4GHz WiFi, 1 Pack",
    "brand": "Amazon Basics",
    "model": "Smart Recessed Downlight 5/6-inch",
-   "price": 15.99,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 127,
+   "reviews_count": 132,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -534,9 +534,9 @@
     "subscription": true
    },
    "bought_last_month": null,
-   "verdict": "An $15.99 Alexa-only downlight that sets up straight from the Alexa app.",
+   "verdict": "An $14.99 Alexa-only downlight that sets up straight from the Alexa app.",
    "pros": [
-    "$15.99",
+    "$14.99",
     "Sets up in the Alexa app",
     "Sold by Amazon"
    ],
@@ -581,7 +581,8 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Budget: Philips Smart Retrofit Downlight 5/6-inch (WiZ)."
    ]
   },
   {

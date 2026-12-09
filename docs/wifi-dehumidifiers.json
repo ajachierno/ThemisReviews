@@ -38,29 +38,29 @@
    "label": "Best Overall",
    "asin": "B0GL7R3RJV",
    "name": "Midea 50 Pint Dehumidifier with Pump",
-   "price": 294.99,
-   "why": "Highest score on the page (93): 4.2 stars from 184 reviews, $294.99."
+   "price": 229.99,
+   "why": "Highest score on the page (93): 4.2 stars from 187 reviews, $229.99."
   },
   {
    "label": "Best for Large Basements",
    "asin": "B0GL7QFBJ9",
    "name": "Midea 50 Pint Dehumidifier",
    "price": 209.99,
-   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 285 reviews, $209.99."
+   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 292 reviews, $209.99."
   },
   {
    "label": "Best With a Pump",
    "asin": "B0GWQDR1PK",
    "name": "ALORAIR Smart Wi-Fi 70 Pint Crawlspace",
    "price": 438.93,
-   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 168 reviews, $438.93."
+   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 134 reviews, $438.93."
   },
   {
    "label": "Best Compact",
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
-   "price": 187.75,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,256 reviews, $187.75."
+   "price": 174.99,
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,270 reviews, $174.99."
   }
  ],
  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
@@ -71,10 +71,10 @@
    "name": "Midea 50 Pint Dehumidifier with Pump, 4,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "50 Pint Dehumidifier with Pump",
-   "price": 294.99,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 184,
+   "reviews_count": 187,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -89,7 +89,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The same Midea with a pump, for basements without a floor drain.",
    "pros": [
     "Built-in pump",
@@ -98,8 +98,8 @@
    ],
    "cons": [
     "4.2 stars",
-    "Only 184 reviews",
-    "$294.99"
+    "Only 187 reviews",
+    "$229.99"
    ],
    "specs": {
     "capacity": "50 pints/day",
@@ -126,7 +126,7 @@
    "price": 209.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 285,
+   "reviews_count": 292,
    "score": 88,
    "awards": [
     "Best for Large Basements"
@@ -149,7 +149,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 285 reviews",
+    "Only 292 reviews",
     "No pump",
     "$209.99"
    ],
@@ -175,10 +175,10 @@
    "name": "Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
    "brand": "Midea",
    "model": "22 Pint Dehumidifier",
-   "price": 187.75,
+   "price": 174.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7256,
+   "reviews_count": 7270,
    "score": 82,
    "awards": [
     "Best Compact"
@@ -193,17 +193,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "An all-round smart dehumidifier for a bedroom or small basement.",
    "pros": [
-    "7,256 reviews",
+    "7,270 reviews",
     "Alexa and Google",
     "Energy Star"
    ],
    "cons": [
     "22 pints",
     "No pump",
-    "$187.75"
+    "$174.99"
    ],
    "specs": {
     "capacity": "22 pints/day",
@@ -230,8 +230,8 @@
    "price": 199.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 49,
-   "score": 80,
+   "reviews_count": 72,
+   "score": 82,
    "awards": [],
    "works_with": [],
    "works_with_note": "Dreo app",
@@ -240,7 +240,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Dreo's current listing of its Energy Star dehumidifier, with real-time energy tracking and a 41 dB low setting in the app.",
    "pros": [
     "Energy tracking in the app",
@@ -248,7 +248,7 @@
     "$199.95, sold by Amazon"
    ],
    "cons": [
-    "Only 49 reviews on this listing",
+    "Only 72 reviews on this listing",
     "Voice control isn't in the bullets",
     "No pump"
    ],
@@ -270,14 +270,113 @@
   },
   {
    "rank": 5,
+   "asin": "B0GWQDR1PK",
+   "name": "ALORAIR Smart Wi-Fi 70 Pints Crawlspace Dehumidifier with Pump Compact Unit",
+   "brand": "ALORAIR",
+   "model": "Smart Wi-Fi 70 Pint Crawlspace",
+   "price": 438.93,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 134,
+   "score": 81,
+   "awards": [
+    "Best With a Pump"
+   ],
+   "works_with": [],
+   "works_with_note": "ALORAIR app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "A low-profile crawlspace dehumidifier with a pump and remote monitoring.",
+   "pros": [
+    "Built for crawlspaces",
+    "Built-in pump",
+    "70 pints"
+   ],
+   "cons": [
+    "$438.93",
+    "Only 134 reviews",
+    "4.3 stars"
+   ],
+   "specs": {
+    "capacity": "70 pints/day",
+    "coverage": "Crawlspace or basement",
+    "drain": "Built-in pump",
+    "app": "Wi-Fi app"
+   },
+   "features": {
+    "big": true,
+    "pump": true,
+    "voice": false,
+    "energy_star": false
+   },
+   "image": "https://m.media-amazon.com/images/I/713QRGEcygL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0GWQDR1PK"
+  },
+  {
+   "rank": 6,
+   "asin": "B08ZMY8BC8",
+   "name": "Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
+   "brand": "Midea",
+   "model": "Cube 20 Pint",
+   "price": 209.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 2613,
+   "score": 79,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "SmartHome app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "3K+ bought in past month",
+   "verdict": "A compact cube that tucks its bucket underneath.",
+   "pros": [
+    "Compact",
+    "Alexa and Google",
+    "2,613 reviews"
+   ],
+   "cons": [
+    "4.1 stars",
+    "20 pints",
+    "$209.99"
+   ],
+   "specs": {
+    "capacity": "20 pints/day",
+    "coverage": "Up to 1,500 sq. ft.",
+    "drain": "Stacked bucket or hose",
+    "app": "Midea SmartHome"
+   },
+   "features": {
+    "big": false,
+    "pump": false,
+    "voice": true,
+    "energy_star": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61pkRwPkWkL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8"
+  },
+  {
+   "rank": 7,
    "asin": "B0DFZHBSZX",
    "name": "Frigidaire 22-Pint Portable Dehumidifier with Wi-Fi, Energy Star, Custom Humidity Control, Auto Shut Off",
    "brand": "Frigidaire",
    "model": "22-Pint Wi-Fi Dehumidifier",
    "price": 198.0,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 170,
+   "rating": 4.1,
+   "reviews_count": 171,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -297,7 +396,7 @@
     "Alexa"
    ],
    "cons": [
-    "Only 170 reviews",
+    "Only 171 reviews",
     "$198.00",
     "22 pints"
    ],
@@ -318,57 +417,7 @@
    "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0DFZHBSZX"
   },
   {
-   "rank": 6,
-   "asin": "B08ZMY8BC8",
-   "name": "Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star",
-   "brand": "Midea",
-   "model": "Cube 20 Pint",
-   "price": 174.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 2596,
-   "score": 78,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "SmartHome app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A compact cube that tucks its bucket underneath.",
-   "pros": [
-    "Compact",
-    "Alexa and Google",
-    "2,596 reviews"
-   ],
-   "cons": [
-    "4.0 stars",
-    "20 pints",
-    "$174.99"
-   ],
-   "specs": {
-    "capacity": "20 pints/day",
-    "coverage": "Up to 1,500 sq. ft.",
-    "drain": "Stacked bucket or hose",
-    "app": "Midea SmartHome"
-   },
-   "features": {
-    "big": false,
-    "pump": false,
-    "voice": true,
-    "energy_star": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61pkRwPkWkL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8"
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0BR7RHQB9",
    "name": "GoveeLife Dehumidifier for Home 4,500ft², 50 to 137 Pints, 2.0Gal Bucket",
    "brand": "GoveeLife",
@@ -376,7 +425,7 @@
    "price": 269.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1624,
+   "reviews_count": 1632,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -389,12 +438,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A big-capacity unit with app, voice, and touch control.",
    "pros": [
     "Alexa and Google",
     "2-gallon bucket",
-    "1,624 reviews"
+    "1,632 reviews"
    ],
    "cons": [
     "4.0 stars",
@@ -418,55 +467,6 @@
    "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0BR7RHQB9"
   },
   {
-   "rank": 8,
-   "asin": "B0GWQDR1PK",
-   "name": "ALORAIR Smart Wi-Fi 70 Pints Crawlspace Dehumidifier with Pump Compact Unit",
-   "brand": "ALORAIR",
-   "model": "Smart Wi-Fi 70 Pint Crawlspace",
-   "price": 438.93,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 168,
-   "score": 78,
-   "awards": [
-    "Best With a Pump"
-   ],
-   "works_with": [],
-   "works_with_note": "ALORAIR app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A low-profile crawlspace dehumidifier with a pump and remote monitoring.",
-   "pros": [
-    "Built for crawlspaces",
-    "Built-in pump",
-    "70 pints"
-   ],
-   "cons": [
-    "$438.93",
-    "Only 168 reviews",
-    "4.0 stars"
-   ],
-   "specs": {
-    "capacity": "70 pints/day",
-    "coverage": "Crawlspace or basement",
-    "drain": "Built-in pump",
-    "app": "Wi-Fi app"
-   },
-   "features": {
-    "big": true,
-    "pump": true,
-    "voice": false,
-    "energy_star": false
-   },
-   "image": "https://m.media-amazon.com/images/I/713QRGEcygL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0GWQDR1PK"
-  },
-  {
    "rank": 9,
    "asin": "B073VBWKJZ",
    "name": "hOmeLabs Dehumidifier 7,000 Sq Ft 50 Pint (MAX 120 Pint at 95°F, 90% RH)",
@@ -485,7 +485,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The most-reviewed large dehumidifier, now with Wi-Fi.",
    "pros": [
     "25,682 reviews",
@@ -522,7 +522,7 @@
    "price": 289.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 56,
+   "reviews_count": 59,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -542,7 +542,7 @@
     "50 pints"
    ],
    "cons": [
-    "Only 56 reviews",
+    "Only 59 reviews",
     "$289.00",
     "Voice assistants aren't named in the bullets"
    ],

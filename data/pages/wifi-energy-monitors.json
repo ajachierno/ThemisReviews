@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0D6VZQBPF",
-      "why": "Highest score on the page (91): 4.4 stars from 237 reviews, $139.99."
+      "why": "Highest score on the page (91): 4.4 stars from 239 reviews, $139.99."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0C7B1LKDW",
-      "why": "Highest score (79) among the cheapest third of picks (up to $149.89 each): 4.5 stars from 242 reviews, $99.99."
+      "why": "Highest score (79) among the cheapest third of picks (up to $149.89 each): 4.5 stars from 247 reviews, $99.99."
     },
     {
       "label": "Best for Home Assistant",
@@ -78,8 +78,8 @@
         "type": "system",
         "key": "home-assistant"
       },
-      "asin": "B0DJNV3GPR",
-      "why": "Highest score (88) among picks that work with Home Assistant: 4.1 stars from 352 reviews, $199.99."
+      "asin": "B0FQ9ZNKBL",
+      "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $169.99."
     }
   ],
   "products": [
@@ -117,7 +117,7 @@
       "image": "https://m.media-amazon.com/images/I/51+b2R+UWsL._SL1000_.jpg",
       "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 905,
+      "reviews_count": 922,
       "bought": "1K+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -155,7 +155,7 @@
       "price": 149.99,
       "rating": 4.6,
       "reviews_count": 338,
-      "bought": "400+ bought in past month"
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0C7B1LKDW",
@@ -190,7 +190,7 @@
       "image": "https://m.media-amazon.com/images/I/51WSkqqndKL._SL1000_.jpg",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 242,
+      "reviews_count": 247,
       "bought": "400+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -226,11 +226,11 @@
         "$199.99"
       ],
       "name": "Refoss Smart Home Energy Monitor with Open API, Home Assistant, No Cloud",
-      "image": "https://m.media-amazon.com/images/I/71BkferqpzL._SL1500_.jpg",
+      "image": "https://m.media-amazon.com/images/I/71BkferqpzL._AC_SL1500_.jpg",
       "price": 199.99,
       "rating": 4.1,
-      "reviews_count": 352,
-      "bought": "400+ bought in past month",
+      "reviews_count": 198,
+      "bought": "500+ bought in past month",
       "first_available": "2024-10-31"
     },
     {
@@ -260,16 +260,16 @@
         "Local API and MQTT"
       ],
       "cons": [
-        "Only 82 reviews",
-        "4.2 stars",
+        "Only 85 reviews",
+        "4.3 stars",
         "$169.99"
       ],
       "name": "Refoss Smart Home Energy Monitor with 16 60A Circuit Sensor, Local Control",
       "image": "https://m.media-amazon.com/images/I/71q-KusQCzL._AC_SL1500_.jpg",
       "price": 169.99,
-      "rating": 4.2,
-      "reviews_count": 82,
-      "bought": "300+ bought in past month",
+      "rating": 4.3,
+      "reviews_count": 85,
+      "bought": "400+ bought in past month",
       "first_available": "2025-12-11"
     },
     {
@@ -299,7 +299,7 @@
         "Usage-spike alerts"
       ],
       "cons": [
-        "Only 189 reviews",
+        "Only 197 reviews",
         "Circuit sensors aren't detailed",
         "$159.99"
       ],
@@ -307,7 +307,7 @@
       "image": "https://m.media-amazon.com/images/I/71K3rwKlrqL._AC_SL1500_.jpg",
       "price": 159.99,
       "rating": 4.4,
-      "reviews_count": 189,
+      "reviews_count": 197,
       "bought": "50+ bought in past month",
       "first_available": "2025-11-24"
     },
@@ -346,8 +346,8 @@
       "image": "https://m.media-amazon.com/images/I/71xlIJjC+pL._SL1500_.jpg",
       "price": 139.99,
       "rating": 4.4,
-      "reviews_count": 237,
-      "bought": "300+ bought in past month"
+      "reviews_count": 239,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0CD2SZX35",
@@ -374,15 +374,15 @@
         "Net metering"
       ],
       "cons": [
-        "3.6 stars",
+        "3.7 stars",
         "No circuit sensors",
         "Cloud dashboard"
       ],
       "name": "Smart Home Energy Monitor 200A 2.4GHz WiFi/Ethernet Net Metering",
       "image": "https://m.media-amazon.com/images/I/71U0Mbd6iML._AC_SL1500_.jpg",
       "price": 149.89,
-      "rating": 3.6,
-      "reviews_count": 127,
+      "rating": 3.7,
+      "reviews_count": 130,
       "bought": "50+ bought in past month",
       "first_available": "2023-07-28"
     },
@@ -418,11 +418,12 @@
         "Cloud only"
       ],
       "name": "Emporia Energy Monitor Bundle with 16 Circuit Sensors and 4 Smart Plugs, Solar Net Metering, Alexa",
-      "image": "https://m.media-amazon.com/images/I/41WoccIgVKL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+      "image": "https://m.media-amazon.com/images/I/51U36QxAZaL._AC_SL1000_.jpg",
       "price": 225.58,
       "rating": 4.7,
       "reviews_count": 9,
-      "bought": null
+      "bought": null,
+      "first_available": "2023-10-26"
     }
   ],
   "avoid": [],

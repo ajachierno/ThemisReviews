@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-05",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,80 +36,23 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0FKGZTR9S",
-   "name": "SwitchBot Blind Tilt 3-pack + Hub Mini Matter",
-   "price": 179.99,
-   "why": "Highest score on the page (81): 4.6 stars from 79 reviews, $179.99."
-  },
-  {
-   "label": "Best Complete Shades",
    "asin": "B0DJNKYKJG",
    "name": "MUSCLEAREA Blackout shades with Matter motor",
    "price": 107.99,
-   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 37 reviews, $107.99."
+   "why": "Highest score on the page (81): 4.6 stars from 37 reviews, $107.99."
+  },
+  {
+   "label": "Best Complete Shades",
+   "asin": "B0G2B2WZ7L",
+   "name": "SmartWings Motorized Roller Shades (Matter motor option)",
+   "price": 169.99,
+   "why": "Highest score of the picks that fit this award (68): 5.0 stars from 1 reviews, $169.99."
   }
  ],
  "systems_note": "Thread shades need a Thread border router (HomePod mini, Apple TV, recent Nest Hub, or some Echo models).",
  "products": [
   {
    "rank": 1,
-   "asin": "B0FKGZTR9S",
-   "name": "SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri",
-   "brand": "SwitchBot",
-   "model": "Blind Tilt 3-pack + Hub Mini Matter",
-   "price": 179.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 79,
-   "score": 81,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "SwitchBot app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "Three tilt motors and the Matter hub they need, in one box.",
-   "pros": [
-    "Matter hub included",
-    "Solar charging",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Tilt only, doesn't raise blinds",
-    "$179.99",
-    "Only 79 reviews"
-   ],
-   "specs": {
-    "type": "Tilt motors for horizontal blinds",
-    "radio": "Bluetooth, Matter through the included Hub Mini",
-    "power": "Solar + battery",
-    "extras": "Hub Mini also an IR remote"
-   },
-   "features": {
-    "complete": false,
-    "thread": false,
-    "rechargeable": true,
-    "no_extra": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61o3X+52WUL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-blinds.html#B0FKGZTR9S"
-  },
-  {
-   "rank": 2,
    "asin": "B0DJNKYKJG",
    "name": "Motorized Blinds,Smart Blackout Shades with Matter Motor",
    "brand": "MUSCLEAREA",
@@ -120,7 +63,7 @@
    "reviews_count": 37,
    "score": 81,
    "awards": [
-    "Best Complete Shades"
+    "Best Overall"
    ],
    "works_with": [
     "Home Assistant",
@@ -164,6 +107,61 @@
    "image": "https://m.media-amazon.com/images/I/81jK5a+Nu0L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-blinds.html#B0DJNKYKJG"
+  },
+  {
+   "rank": 2,
+   "asin": "B0FKGZTR9S",
+   "name": "SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri",
+   "brand": "SwitchBot",
+   "model": "Blind Tilt 3-pack + Hub Mini Matter",
+   "price": 179.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 81,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "SwitchBot app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "Three tilt motors and the Matter hub they need, in one box.",
+   "pros": [
+    "Matter hub included",
+    "Solar charging",
+    "4.5 stars"
+   ],
+   "cons": [
+    "Tilt only, doesn't raise blinds",
+    "$179.99",
+    "Only 81 reviews"
+   ],
+   "specs": {
+    "type": "Tilt motors for horizontal blinds",
+    "radio": "Bluetooth, Matter through the included Hub Mini",
+    "power": "Solar + battery",
+    "extras": "Hub Mini also an IR remote"
+   },
+   "features": {
+    "complete": false,
+    "thread": false,
+    "rechargeable": true,
+    "no_extra": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61o3X+52WUL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-blinds.html#B0FKGZTR9S"
   },
   {
    "rank": 3,
@@ -286,7 +284,9 @@
    "rating": 5.0,
    "reviews_count": 1,
    "score": 68,
-   "awards": [],
+   "awards": [
+    "Best Complete Shades"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -332,61 +332,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0CQ1V35ZD",
-   "name": "Yoolax Smart Blinds, Works with Matter, Alexa, Apple Home, Google Assistant",
-   "brand": "Yoolax",
-   "model": "Smart Blinds (Matter)",
-   "price": 239.0,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 25,
-   "score": 67,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Complete made-to-measure shades with a Matter motor.",
-   "pros": [
-    "Custom sizes",
-    "Names Home Assistant",
-    "Remote included"
-   ],
-   "cons": [
-    "$239",
-    "Only 25 reviews",
-    "Power source isn't in the bullets"
-   ],
-   "specs": {
-    "type": "Complete roller shade",
-    "radio": "Matter",
-    "power": "Not stated in bullets",
-    "extras": "Remote included"
-   },
-   "features": {
-    "complete": true,
-    "thread": false,
-    "rechargeable": false,
-    "no_extra": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71yD41ixfmL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CQ1V35ZD?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-blinds.html#B0CQ1V35ZD"
-  },
-  {
-   "rank": 7,
    "asin": "B0GSR94QV1",
    "name": "Matter Roller Shade Motor for 1.5-inch Shade Tube, USB-C Rechargeable, HomeKit, Alexa, Google Home (Motor Only)",
    "brand": "TeFei",
@@ -439,6 +384,61 @@
    "image": "https://m.media-amazon.com/images/I/51dgyU54BrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GSR94QV1?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-blinds.html#B0GSR94QV1"
+  },
+  {
+   "rank": 7,
+   "asin": "B0CQ1V35ZD",
+   "name": "Yoolax Smart Blinds, Works with Matter, Alexa, Apple Home, Google Assistant",
+   "brand": "Yoolax",
+   "model": "Smart Blinds (Matter)",
+   "price": 239.0,
+   "currency": "USD",
+   "rating": 3.6,
+   "reviews_count": 26,
+   "score": 64,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Complete made-to-measure shades with a Matter motor.",
+   "pros": [
+    "Custom sizes",
+    "Names Home Assistant",
+    "Remote included"
+   ],
+   "cons": [
+    "$239",
+    "Only 26 reviews",
+    "Power source isn't in the bullets"
+   ],
+   "specs": {
+    "type": "Complete roller shade",
+    "radio": "Matter",
+    "power": "Not stated in bullets",
+    "extras": "Remote included"
+   },
+   "features": {
+    "complete": true,
+    "thread": false,
+    "rechargeable": false,
+    "no_extra": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71yD41ixfmL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CQ1V35ZD?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-blinds.html#B0CQ1V35ZD"
   }
  ],
  "avoid": [],
@@ -457,6 +457,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

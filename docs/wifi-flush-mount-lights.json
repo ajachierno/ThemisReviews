@@ -39,21 +39,21 @@
    "asin": "B0CRV5F1VB",
    "name": "Govee Smart Ceiling Light 12-inch",
    "price": 49.98,
-   "why": "Highest score on the page (96): 4.5 stars from 2,071 reviews, $49.98."
+   "why": "Highest score on the page (96): 4.5 stars from 2,102 reviews, $49.98."
   },
   {
    "label": "Best Budget",
-   "asin": "B0H1J192F3",
-   "name": "SwitchBot RGBICWW Ceiling Light 12-inch",
-   "price": 29.99,
-   "why": "Highest score (92) among the cheapest third of picks (up to $42.99 each): 4.1 stars from 650 reviews, $29.99."
+   "asin": "B0DD7KV38V",
+   "name": "BLNAN 13-inch Smart RGB Flush Mount",
+   "price": 38.89,
+   "why": "Highest score (83) among the cheapest third of picks (up to $49.98 each): 4.4 stars from 270 reviews, $38.89."
   },
   {
    "label": "Best Premium",
    "asin": "B0F1N5HPVH",
    "name": "Govee Smart Ceiling Light 15-inch",
    "price": 99.99,
-   "why": "Highest score (96) among the priciest third of picks: 4.6 stars from 595 reviews, $99.99."
+   "why": "Highest score (96) among the priciest third of picks: 4.6 stars from 609 reviews, $99.99."
   }
  ],
  "systems_note": null,
@@ -67,7 +67,7 @@
    "price": 49.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2071,
+   "reviews_count": 2102,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -87,10 +87,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A bright, cheap ceiling light with a color halo and Matter.",
    "pros": [
-    "4.5 stars from 2,071 reviews",
+    "4.5 stars from 2,102 reviews",
     "Matter and SmartThings",
     "$49.98"
    ],
@@ -124,7 +124,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 595,
+   "reviews_count": 609,
    "score": 96,
    "awards": [
     "Best Premium"
@@ -154,7 +154,7 @@
    "cons": [
     "$99.99",
     "Not compatible with wall dimmers",
-    "Only 595 reviews"
+    "Only 609 reviews"
    ],
    "specs": {
     "size": "15 in",
@@ -181,7 +181,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 595,
+   "reviews_count": 609,
    "score": 96,
    "awards": [],
    "works_with": [
@@ -199,7 +199,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A big living room light with a separate task light and ambient glow.",
    "pros": [
     "4,800 lm",
@@ -236,8 +236,8 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 94,
-   "score": 95,
+   "reviews_count": 100,
+   "score": 96,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -254,7 +254,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The brightest and most accurate light here, with pixel-level effects.",
    "pros": [
     "5,000 lm",
@@ -263,7 +263,7 @@
    ],
    "cons": [
     "$199.99",
-    "Only 94 reviews",
+    "Only 100 reviews",
     "Effects need the Govee app"
    ],
    "specs": {
@@ -288,14 +288,12 @@
    "name": "SwitchBot RGBICWW Ceiling Light 12 Inch, Matter Flush Mount, 2000 lm, 2700-6500K, Apple Home and Alexa",
    "brand": "SwitchBot",
    "model": "RGBICWW Ceiling Light 12-inch",
-   "price": 29.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 650,
+   "reviews_count": 671,
    "score": 92,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -316,7 +314,7 @@
    "pros": [
     "Matter certified",
     "Works with Home Assistant",
-    "$29.99"
+    "$49.99"
    ],
    "cons": [
     "4.1 stars",
@@ -341,6 +339,61 @@
   },
   {
    "rank": 6,
+   "asin": "B0H6N18HKY",
+   "name": "LIFX 13in Smart Ceiling Light, RGB, 2000lm, Matter, Apple Home, Black Trim",
+   "brand": "LIFX",
+   "model": "13-inch Smart Ceiling Light",
+   "price": 79.97,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 32,
+   "score": 89,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "LIFX app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "LIFX quality in a ceiling fixture: 56 color zones and the widest white range here.",
+   "pros": [
+    "56 color zones",
+    "1,500K–9,000K white",
+    "HomeKit certified and Matter"
+   ],
+   "cons": [
+    "Only 32 reviews",
+    "$79.97",
+    "2,000 lm"
+   ],
+   "specs": {
+    "size": "13 in",
+    "brightness": "2,000 lm",
+    "color": "RGBW, 1,500K–9,000K, 56 zones",
+    "extras": "90 CRI, HomeKit certified"
+   },
+   "features": {
+    "bright": true,
+    "matter": true,
+    "white": true,
+    "ic": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61cmNc39a1L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H6N18HKY?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-flush-mount-lights.html#B0H6N18HKY"
+  },
+  {
+   "rank": 7,
    "asin": "B0DD7KV38V",
    "name": "BLNAN Smart RGB LED Flush Mount Ceiling Light with Remote, 13 Inch 24W, Works with Alexa and Google Home",
    "brand": "BLNAN",
@@ -348,9 +401,11 @@
    "price": 38.89,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 267,
+   "reviews_count": 270,
    "score": 83,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -371,7 +426,7 @@
    "cons": [
     "Needs Bluetooth and Wi-Fi for setup",
     "Smart Life app",
-    "Only 267 reviews"
+    "Only 270 reviews"
    ],
    "specs": {
     "size": "13 in, 0.62 in thick",
@@ -390,70 +445,15 @@
    "page_url": "https://themisreviews.com/wifi-flush-mount-lights.html#B0DD7KV38V"
   },
   {
-   "rank": 7,
-   "asin": "B0H6N18HKY",
-   "name": "LIFX 15in Smart Ceiling Light, RGB, 2500lm, Matter, Apple Home, Black Trim",
-   "brand": "LIFX",
-   "model": "13-inch Smart Ceiling Light",
-   "price": 79.97,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 26,
-   "score": 83,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "LIFX app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "LIFX quality in a ceiling fixture: 56 color zones and the widest white range here.",
-   "pros": [
-    "56 color zones",
-    "1,500K–9,000K white",
-    "HomeKit certified and Matter"
-   ],
-   "cons": [
-    "Only 26 reviews",
-    "$79.97",
-    "2,000 lm"
-   ],
-   "specs": {
-    "size": "13 in",
-    "brightness": "2,000 lm",
-    "color": "RGBW, 1,500K–9,000K, 56 zones",
-    "extras": "90 CRI, HomeKit certified"
-   },
-   "features": {
-    "bright": true,
-    "matter": true,
-    "white": true,
-    "ic": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61VqqtB1zyL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H6N18HKY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-flush-mount-lights.html#B0H6N18HKY"
-  },
-  {
    "rank": 8,
    "asin": "B0C7VPW49D",
    "name": "MELEGAN 12 Inch Smart RGB LED Flush Mount Ceiling Light (2 Pcs)",
    "brand": "MELEGAN",
    "model": "12-inch Smart RGB Flush Mount (2-pack)",
-   "price": 45.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 395,
+   "reviews_count": 396,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -469,7 +469,7 @@
    "bought_last_month": null,
    "verdict": "Two smart ceiling lights for the price of one Govee.",
    "pros": [
-    "2-pack for $45.99",
+    "2-pack for $49.99",
     "Alexa and Google",
     "Music sync"
    ],
@@ -503,7 +503,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3825,
+   "reviews_count": 3826,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -518,7 +518,7 @@
    "bought_last_month": null,
    "verdict": "A popular budget fixture with a separate color night light.",
    "pros": [
-    "3,825 reviews",
+    "3,826 reviews",
     "$42.99",
     "Color night light"
    ],
@@ -613,7 +613,8 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Budget: BLNAN 13-inch Smart RGB Flush Mount."
    ]
   },
   {

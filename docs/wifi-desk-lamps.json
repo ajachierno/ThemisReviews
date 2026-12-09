@@ -39,21 +39,21 @@
    "asin": "B0GLM9BBQT",
    "name": "Govee Cordless Table Lamp Classic",
    "price": 79.99,
-   "why": "Highest score on the page (87): 4.2 stars from 217 reviews, $79.99."
+   "why": "Highest score on the page (87): 4.2 stars from 227 reviews, $79.99."
   },
   {
    "label": "Best Budget",
    "asin": "B099MV5XMX",
    "name": "Hifree Smart Table Lamp",
-   "price": 23.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $39.99 each): 4.3 stars from 1,518 reviews, $23.99."
+   "price": 26.99,
+   "why": "Highest score (76) among the cheapest third of picks (up to $34.99 each): 4.3 stars from 1,527 reviews, $26.99."
   },
   {
    "label": "Best Cordless",
    "asin": "B0F3D8RB4H",
    "name": "Govee Table Lamp 2 Pro x Sound by JBL",
    "price": 119.99,
-   "why": "Highest score of the picks that fit this award (76): 3.9 stars from 586 reviews, $119.99."
+   "why": "Highest score of the picks that fit this award (77): 4.0 stars from 590 reviews, $119.99."
   }
  ],
  "systems_note": null,
@@ -61,13 +61,13 @@
   {
    "rank": 1,
    "asin": "B0GLM9BBQT",
-   "name": "Govee Smart Cordless Table Lamp Classic (No Adapter) , RGBIC Desk Lamp",
+   "name": "Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp",
    "brand": "Govee",
    "model": "Cordless Table Lamp Classic",
    "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 217,
+   "reviews_count": 227,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -87,17 +87,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Carry it to the patio or dinner table; it charges over USB-C.",
    "pros": [
     "Cordless, 5 to 30 hours per charge",
     "Matter and SmartThings",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "Power adapter not included",
     "Dims itself on battery",
-    "Only 217 reviews"
+    "Only 227 reviews"
    ],
    "specs": {
     "style": "Cordless table lamp",
@@ -125,7 +125,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2706,
+   "reviews_count": 2739,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -146,7 +146,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The best-selling smart table lamp, with real white light and Matter.",
    "pros": [
-    "4.7 stars from 2,706 reviews",
+    "4.7 stars from 2,739 reviews",
     "10K+ bought in the past month",
     "Matter, so it works in Apple Home"
    ],
@@ -174,14 +174,71 @@
   },
   {
    "rank": 3,
+   "asin": "B0F3D8RB4H",
+   "name": "Govee Table Lamp 2 Pro x Sound by JBL, Cordless Table Lamp with Speaker",
+   "brand": "Govee",
+   "model": "Table Lamp 2 Pro x Sound by JBL",
+   "price": 119.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 590,
+   "score": 77,
+   "awards": [
+    "Best Cordless"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Govee Home app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A party lamp with a built-in speaker and fast music sync.",
+   "pros": [
+    "Built-in JBL-tuned speaker",
+    "Pair two for stereo",
+    "Cordless"
+   ],
+   "cons": [
+    "4.0 stars",
+    "$119.99",
+    "Needs a firmware update before touch controls work properly"
+   ],
+   "specs": {
+    "style": "Cordless table lamp with speaker",
+    "brightness": "Not stated in bullets",
+    "color": "RGBIC, 210 LEDs",
+    "extras": "JBL-tuned speaker, 5,200 mAh battery"
+   },
+   "features": {
+    "matter": true,
+    "white": false,
+    "cordless": true,
+    "bright": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71lINT5EVbL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-desk-lamps.html#B0F3D8RB4H"
+  },
+  {
+   "rank": 4,
    "asin": "B099MV5XMX",
    "name": "Smart Table Lamp, Dimmable Desk Lamp with App/Voice Control, LED RGB Color Changing Touch Lamp, Night Lamp for Bedroom Compatible with Alexa",
    "brand": "Hifree",
    "model": "Smart Table Lamp",
-   "price": 23.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1518,
+   "reviews_count": 1527,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -199,7 +256,7 @@
    "bought_last_month": null,
    "verdict": "A simple night lamp for a kid's room, controlled by touch, voice, or app.",
    "pros": [
-    "$23.99",
+    "$26.99",
     "1,515 reviews",
     "Touch, voice, and app control"
    ],
@@ -225,7 +282,7 @@
    "page_url": "https://themisreviews.com/wifi-desk-lamps.html#B099MV5XMX"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0936C6SBW",
    "name": "Bedroom Table Lamp with Smart RGB LED Bulb, 2 USB Ports, Dimmable, Works with Alexa, Music Sync, 2.4 GHz Wi-Fi",
    "brand": "Peteme",
@@ -233,7 +290,7 @@
    "price": 28.49,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 650,
+   "reviews_count": 651,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -245,12 +302,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A regular-looking bedside lamp with a smart bulb and USB charging in the base.",
    "pros": [
     "2 USB ports",
     "$28.49",
-    "650 reviews"
+    "651 reviews"
    ],
    "cons": [
     "Alexa only",
@@ -274,63 +331,6 @@
    "page_url": "https://themisreviews.com/wifi-desk-lamps.html#B0936C6SBW"
   },
   {
-   "rank": 5,
-   "asin": "B0F3D8RB4H",
-   "name": "Govee Table Lamp 2 Pro x Sound by JBL, Cordless Table Lamp with Speaker",
-   "brand": "Govee",
-   "model": "Table Lamp 2 Pro x Sound by JBL",
-   "price": 119.99,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 586,
-   "score": 76,
-   "awards": [
-    "Best Cordless"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Govee Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "A party lamp with a built-in speaker and fast music sync.",
-   "pros": [
-    "Built-in JBL-tuned speaker",
-    "Pair two for stereo",
-    "Cordless"
-   ],
-   "cons": [
-    "3.9 stars",
-    "$119.99",
-    "Needs a firmware update before touch controls work properly"
-   ],
-   "specs": {
-    "style": "Cordless table lamp with speaker",
-    "brightness": "Not stated in bullets",
-    "color": "RGBIC, 210 LEDs",
-    "extras": "JBL-tuned speaker, 5,200 mAh battery"
-   },
-   "features": {
-    "matter": true,
-    "white": false,
-    "cordless": true,
-    "bright": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71lINT5EVbL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-desk-lamps.html#B0F3D8RB4H"
-  },
-  {
    "rank": 6,
    "asin": "B09G6S3QX1",
    "name": "WiZ Connected Hero v2 Smart Portable Table Lamp, WiFi Enabled, 16 Million Colors, Compatible with Alexa and Google Home Assistant, No Hub Required",
@@ -339,7 +339,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 76,
+   "reviews_count": 77,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -361,7 +361,7 @@
     "No hub needed"
    ],
    "cons": [
-    "Only 76 reviews",
+    "Only 77 reviews",
     "Siri through Shortcuts only",
     "$44.99"
    ],
@@ -390,7 +390,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1780,
+   "reviews_count": 1783,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -438,10 +438,10 @@
    "name": "Lepro TB1 AI Smart Table Lamp, RGB+IC Addressable Color Changing Desk Lamp",
    "brand": "Lepro",
    "model": "TB1 AI Smart Table Lamp",
-   "price": 75.99,
+   "price": 34.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 470,
+   "reviews_count": 476,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -464,7 +464,7 @@
    "cons": [
     "Decor light, not task light",
     "No remote",
-    "$75.99"
+    "$34.99"
    ],
    "specs": {
     "style": "Sculptural desk lamp",
@@ -488,10 +488,10 @@
    "name": "Lepro TB2 AI Smart Table Lamp, RGB+IC Modern Treble Clef Spiral Desk Light",
    "brand": "Lepro",
    "model": "TB2 AI Smart Table Lamp",
-   "price": 55.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 99,
+   "reviews_count": 103,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -512,7 +512,7 @@
     "AI lighting scenes"
    ],
    "cons": [
-    "Only 99 reviews",
+    "Only 103 reviews",
     "4.3 stars",
     "Decor light only"
    ],
@@ -552,7 +552,8 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "All picks kept. Prices and ratings re-checked. The Lepro TB1 dropped from $75.99 to $34.99."
    ]
   },
   {

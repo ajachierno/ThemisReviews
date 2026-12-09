@@ -38,28 +38,28 @@
    "asin": "B0D7XPXCSL",
    "name": "Tapo C211 (2-pack)",
    "price": 44.99,
-   "why": "Highest score on the page (96): 4.5 stars from 23,831 reviews, $44.99."
+   "why": "Highest score on the page (96): 4.5 stars from 24,007 reviews, $44.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0BXMSS8Z7",
    "name": "Kasa EC71",
    "price": 20.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $22.50 each): 4.4 stars from 34,523 reviews, $20.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $24.99 each): 4.4 stars from 34,580 reviews, $20.99."
   },
   {
    "label": "Best for Alexa",
    "asin": "B0DJVGZQW7",
    "name": "eufy Indoor Cam E30 (4K)",
    "price": 59.99,
-   "why": "Highest score (95) among picks that work with Amazon Alexa: 4.4 stars from 2,620 reviews, $59.99."
+   "why": "Highest score (95) among picks that work with Amazon Alexa: 4.4 stars from 2,654 reviews, $59.99."
   },
   {
    "label": "Best No Subscription",
-   "asin": "B0F5KGHSHF",
-   "name": "Tapo C260 (4K)",
-   "price": 54.99,
-   "why": "Highest score of the picks that fit this award (96): 4.6 stars from 777 reviews, $54.99."
+   "asin": "B07X81M2D2",
+   "name": "Reolink E1 (4MP)",
+   "price": 35.99,
+   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 18,970 reviews, $35.99."
   }
  ],
  "systems_note": "Ring, Blink, and Reolink cameras also have official Home Assistant integrations.",
@@ -73,7 +73,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 23831,
+   "reviews_count": 24007,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -88,12 +88,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.",
    "pros": [
     "2K with pan and tilt",
     "microSD recording, no subscription needed",
-    "23,831 reviews, 3K+ bought in the past month",
+    "24,007 reviews, 4K+ bought in the past month",
     "Sold by Amazon"
    ],
    "cons": [
@@ -118,54 +118,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0F5KGHSHF",
-   "name": "Tapo 4K Indoor Pan/Tilt Wired Security Camera, Baby Monitor, C260",
-   "brand": "Tapo",
-   "model": "C260 (4K)",
-   "price": 54.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 777,
-   "score": 96,
-   "awards": [
-    "Best No Subscription"
-   ],
-   "works_with": [],
-   "works_with_note": "Tapo app (no assistants listed)",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "Tapo's 4K pan-and-tilt camera, rated 4.6 stars.",
-   "pros": [
-    "4K with pan and tilt",
-    "microSD recording",
-    "4.6 stars, sold by Amazon"
-   ],
-   "cons": [
-    "The listing doesn't name voice assistants",
-    "Only 777 reviews",
-    "$54.99"
-   ],
-   "specs": {
-    "resolution": "4K",
-    "storage": "microSD or cloud",
-    "power": "Wired",
-    "pack": "1 camera"
-   },
-   "features": {
-    "pan_tilt": true,
-    "local_storage": true,
-    "high_res": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61aCVNHsfCL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F5KGHSHF?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0F5KGHSHF"
-  },
-  {
-   "rank": 3,
    "asin": "B0DJVGZQW7",
    "name": "eufy Security 4K Indoor Camera E30, No Subscription, Work as Pet Camera",
    "brand": "eufy",
@@ -173,7 +125,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2620,
+   "reviews_count": 2654,
    "score": 95,
    "awards": [
     "Best for Alexa"
@@ -189,13 +141,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "4K with pan, local storage, no subscription, and Apple HomeKit support.",
    "pros": [
     "4K resolution",
     "No subscription required",
     "Works with Apple HomeKit, Alexa, and Google",
-    "6K+ bought in the past month"
+    "8K+ bought in the past month"
    ],
    "cons": [
     "$59.99",
@@ -218,56 +170,7 @@
    "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0DJVGZQW7"
   },
   {
-   "rank": 4,
-   "asin": "B0CCHQ38D2",
-   "name": "Aqara 2K Indoor Security Camera E1, HomeKit Secure Video Indoor Camera",
-   "brand": "Aqara",
-   "model": "Camera E1",
-   "price": 48.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1862,
-   "score": 94,
-   "awards": [],
-   "works_with": [
-    "Apple Home",
-    "Amazon Alexa"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "A 2K pan-and-tilt camera built for Apple's HomeKit Secure Video.",
-   "pros": [
-    "HomeKit Secure Video support",
-    "Pan, tilt, and privacy mode",
-    "Local microSD storage"
-   ],
-   "cons": [
-    "Sold by a reseller at capture time",
-    "4.3 stars",
-    "HomeKit Secure Video needs iCloud+"
-   ],
-   "specs": {
-    "resolution": "2K",
-    "storage": "microSD or HomeKit Secure Video",
-    "power": "Wired",
-    "pack": "1 camera"
-   },
-   "features": {
-    "pan_tilt": true,
-    "local_storage": true,
-    "high_res": true
-   },
-   "image": "https://m.media-amazon.com/images/I/6134T2Cs0hL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CCHQ38D2?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0CCHQ38D2"
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "asin": "B07X81M2D2",
    "name": "REOLINK 4MP 2K Indoor Camera E1, Plug-in WiFi 6 Security Camera",
    "brand": "Reolink",
@@ -275,9 +178,11 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 18935,
+   "reviews_count": 18970,
    "score": 93,
-   "awards": [],
+   "awards": [
+    "Best No Subscription"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -316,7 +221,56 @@
    "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B07X81M2D2"
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "asin": "B0CCHQ38D2",
+   "name": "Aqara 2K Indoor Security Camera E1, HomeKit Secure Video Indoor Camera",
+   "brand": "Aqara",
+   "model": "Camera E1",
+   "price": 48.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 1885,
+   "score": 93,
+   "awards": [],
+   "works_with": [
+    "Apple Home",
+    "Amazon Alexa"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "A 2K pan-and-tilt camera built for Apple's HomeKit Secure Video.",
+   "pros": [
+    "HomeKit Secure Video support",
+    "Pan, tilt, and privacy mode",
+    "Local microSD storage"
+   ],
+   "cons": [
+    "Sold by a reseller at capture time",
+    "4.2 stars",
+    "HomeKit Secure Video needs iCloud+"
+   ],
+   "specs": {
+    "resolution": "2K",
+    "storage": "microSD or HomeKit Secure Video",
+    "power": "Wired",
+    "pack": "1 camera"
+   },
+   "features": {
+    "pan_tilt": true,
+    "local_storage": true,
+    "high_res": true
+   },
+   "image": "https://m.media-amazon.com/images/I/6134T2Cs0hL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CCHQ38D2?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0CCHQ38D2"
+  },
+  {
+   "rank": 5,
    "asin": "B0BXMSS8Z7",
    "name": "Kasa 1080p Indoor Pan/Tilt Wired Security Camera, Baby & Pet Monitor, EC71",
    "brand": "Kasa",
@@ -324,7 +278,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 34523,
+   "reviews_count": 34580,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -339,12 +293,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.",
    "pros": [
     "Pan and tilt",
     "microSD recording",
-    "34,523 reviews"
+    "34,580 reviews"
    ],
    "cons": [
     "1080p",
@@ -367,7 +321,7 @@
    "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0BXMSS8Z7"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0B28H2DFZ",
    "name": "aosu 2K Indoor Camera,Baby Monitor for Home Security with 2.4GHz WiFi only",
    "brand": "aosu",
@@ -375,7 +329,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 11897,
+   "reviews_count": 5955,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -392,7 +346,7 @@
    "pros": [
     "2K with tilt",
     "$29.99",
-    "11,897 reviews"
+    "5,955 reviews"
    ],
    "cons": [
     "2.4 GHz Wi-Fi only",
@@ -415,15 +369,15 @@
    "page_url": "https://themisreviews.com/wifi-indoor-cameras.html#B0B28H2DFZ"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0866S3D82",
    "name": "Tapo 1080P Indoor Security Camera, Baby Monitor, Dog Camera, Wired, C100",
    "brand": "Tapo",
    "model": "C100",
-   "price": 21.99,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 29636,
+   "reviews_count": 29807,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -439,9 +393,9 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "One of the cheapest good indoor cameras, with local recording.",
    "pros": [
-    "$21.99",
+    "$24.99",
     "microSD recording",
-    "29,636 reviews, 10K+ bought in the past month"
+    "29,807 reviews, 10K+ bought in the past month"
    ],
    "cons": [
     "1080p",
@@ -470,12 +424,12 @@
    "name": "2025 Upgraded 4K Mini Indoor Wi-Fi Security Camera, Night Vision, 100-Day Battery",
    "brand": "Funstorm",
    "model": "B11 \"4K\" mini cam",
-   "price": 25.48,
+   "price": 26.98,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3627,
+   "reviews_count": 3493,
    "flag": "4K and 100-day battery claims, unnamed app, cloud is a trial",
-   "verdict": "It promises 4K and 100 days on a battery for $25.48, but never names its app and offers only a cloud storage trial.",
+   "verdict": "It promises 4K and 100 days on a battery for $26.98, but never names its app and offers only a cloud storage trial.",
    "reasons": [
     "The listing never names the app you'd install to view the camera.",
     "The \"free cloud storage\" is described as a trial.",
@@ -507,7 +461,9 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Tapo C260 (4K).",
+    "New Best No Subscription: Reolink E1 (4MP)."
    ]
   },
   {

@@ -14,7 +14,7 @@
  },
  "product_type": "Air quality monitors",
  "data_captured": "2026-12-09",
- "updated": "2026-12-01",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,14 +38,14 @@
    "asin": "B0G2WDPB29",
    "name": "SONOFF AirGuard CO2 SAWF-08P",
    "price": 49.9,
-   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 204 reviews, $49.90."
+   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 217 reviews, $49.90."
   },
   {
    "label": "Best for Particles",
    "asin": "B0G2W4FVQF",
    "name": "SONOFF SAWF-07P",
    "price": 39.9,
-   "why": "Highest score of the picks that fit this award (79): 3.8 stars from 213 reviews, $39.90."
+   "why": "Highest score of the picks that fit this award (79): 3.8 stars from 219 reviews, $39.90."
   }
  ],
  "systems_note": "Only listings that name Matter support are included. Many monitors mention \"particulate matter,\" which isn't the same thing.",
@@ -59,7 +59,7 @@
    "price": 49.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 204,
+   "reviews_count": 217,
    "score": 86,
    "awards": [
     "Best for CO2"
@@ -79,7 +79,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A real NDIR CO2 meter that shows up in Apple Home, Google Home, and Home Assistant.",
    "pros": [
     "NDIR CO2 sensor",
@@ -115,7 +115,7 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 213,
+   "reviews_count": 219,
    "score": 79,
    "awards": [
     "Best for Particles"
@@ -183,6 +183,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

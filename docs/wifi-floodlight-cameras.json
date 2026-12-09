@@ -38,22 +38,22 @@
    "label": "Best Overall",
    "asin": "B0F7XHV4DZ",
    "name": "Reolink Elite Floodlight Wi-Fi 4K",
-   "price": 199.99,
-   "why": "Highest score on the page (92): 4.1 stars from 540 reviews, $199.99."
+   "price": 269.99,
+   "why": "Highest score on the page (93): 4.2 stars from 551 reviews, $269.99."
   },
   {
    "label": "Best Budget",
    "asin": "B0C9W1K5Y8",
    "name": "Wyze Floodlight Camera v2",
    "price": 74.95,
-   "why": "Highest score (89) among the cheapest third of picks (up to $97.99 each): 4.2 stars from 3,091 reviews, $74.95."
+   "why": "Highest score (89) among the cheapest third of picks (up to $97.99 each): 4.2 stars from 3,117 reviews, $74.95."
   },
   {
    "label": "Best High-Resolution",
    "asin": "B0B9TTCVS8",
    "name": "Wyze Floodlight Camera Pro",
    "price": 109.98,
-   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,970 reviews, $109.98."
+   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,985 reviews, $109.98."
   }
  ],
  "systems_note": "Ring, Blink, Reolink, and Tapo cameras have official Home Assistant integrations.",
@@ -64,11 +64,11 @@
    "name": "REOLINK 4K 8MP 180° Panoramic Floodlight Camera, Adjustable 3000 Lumens",
    "brand": "Reolink",
    "model": "Elite Floodlight Wi-Fi 4K",
-   "price": 199.99,
+   "price": 269.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 540,
-   "score": 92,
+   "rating": 4.2,
+   "reviews_count": 551,
+   "score": 93,
    "awards": [
     "Best Overall"
    ],
@@ -89,8 +89,8 @@
     "Wi-Fi 6"
    ],
    "cons": [
-    "$199.99",
-    "4.1 stars",
+    "$269.99",
+    "4.2 stars",
     "microSD sold separately"
    ],
    "specs": {
@@ -118,7 +118,7 @@
    "price": 74.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3091,
+   "reviews_count": 3117,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -167,7 +167,7 @@
    "price": 109.98,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1970,
+   "reviews_count": 1985,
    "score": 89,
    "awards": [
     "Best High-Resolution"
@@ -179,7 +179,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Wyze's Pro adds 2.5K video and three aimable light panels.",
    "pros": [
     "2.5K",
@@ -216,7 +216,7 @@
    "price": 97.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 687,
+   "reviews_count": 715,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -228,7 +228,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "No wiring at all: a solar pan-tilt camera with a modest floodlight.",
    "pros": [
     "Solar powered",
@@ -238,7 +238,7 @@
    "cons": [
     "800 lumens",
     "$97.99",
-    "Only 687 reviews"
+    "Only 715 reviews"
    ],
    "specs": {
     "video": "2K, 360° pan-tilt",
@@ -264,9 +264,9 @@
    "model": "Solar Floodlight Camera",
    "price": 199.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 490,
-   "score": 80,
+   "rating": 3.8,
+   "reviews_count": 512,
+   "score": 79,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -287,7 +287,7 @@
    "cons": [
     "1,000 lumens",
     "$199.99",
-    "3.9 stars"
+    "3.8 stars"
    ],
    "specs": {
     "video": "2K 4MP",
@@ -314,7 +314,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 686,
+   "reviews_count": 831,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -337,7 +337,7 @@
    "cons": [
     "Recordings need a Ring subscription",
     "Light output isn't in the bullets",
-    "Only 686 reviews"
+    "Only 831 reviews"
    ],
    "specs": {
     "video": "2K, up to 6x Enhanced Zoom",
@@ -357,53 +357,6 @@
   },
   {
    "rank": 7,
-   "asin": "B0DB6LX5SW",
-   "name": "Arlo Wired Floodlight Security Camera 2K HDR - 1-Cam",
-   "brand": "Arlo",
-   "model": "Wired Floodlight 2K HDR",
-   "price": 99.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 515,
-   "score": 77,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Arlo app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": false
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "2K HDR with aimable lights; live view is free but recordings need an Arlo plan.",
-   "pros": [
-    "2K HDR",
-    "Articulating lights",
-    "$99.99"
-   ],
-   "cons": [
-    "Recordings need a subscription after the trial",
-    "4.5 stars",
-    "Only 515 reviews"
-   ],
-   "specs": {
-    "video": "2K HDR, auto zoom",
-    "light": "2,000 lumens, articulating",
-    "storage": "Cloud (paid after trial)",
-    "power": "Hardwired"
-   },
-   "features": {
-    "free_recording": false,
-    "bright": false,
-    "high_res": true,
-    "wide": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51292OsJT-L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DB6LX5SW?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0DB6LX5SW"
-  },
-  {
-   "rank": 8,
    "asin": "B0DDTRM7DJ",
    "name": "eufy Security Floodlight Camera E30, 2K, AI Detection & Tracking, Outdoor",
    "brand": "eufy",
@@ -411,7 +364,7 @@
    "price": 113.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1077,
+   "reviews_count": 1086,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -450,6 +403,53 @@
    "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0DDTRM7DJ"
   },
   {
+   "rank": 8,
+   "asin": "B0DB6LX5SW",
+   "name": "Arlo Wired Floodlight Security Camera 2K HDR - 1-Cam",
+   "brand": "Arlo",
+   "model": "Wired Floodlight 2K HDR",
+   "price": 99.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 545,
+   "score": 76,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Arlo app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": false
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "2K HDR with aimable lights; live view is free but recordings need an Arlo plan.",
+   "pros": [
+    "2K HDR",
+    "Articulating lights",
+    "$99.99"
+   ],
+   "cons": [
+    "Recordings need a subscription after the trial",
+    "4.4 stars",
+    "Only 545 reviews"
+   ],
+   "specs": {
+    "video": "2K HDR, auto zoom",
+    "light": "2,000 lumens, articulating",
+    "storage": "Cloud (paid after trial)",
+    "power": "Hardwired"
+   },
+   "features": {
+    "free_recording": false,
+    "bright": false,
+    "high_res": true,
+    "wide": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51292OsJT-L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DB6LX5SW?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0DB6LX5SW"
+  },
+  {
    "rank": 9,
    "asin": "B08F6GPQQ7",
    "name": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White",
@@ -458,7 +458,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 44735,
+   "reviews_count": 44836,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The most-reviewed floodlight camera, deeply tied into Alexa.",
    "pros": [
-    "4.7 stars from 44,735 reviews",
+    "4.7 stars from 44,836 reviews",
     "10K+ bought in the past month",
     "Sold by Amazon"
    ],

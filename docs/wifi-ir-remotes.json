@@ -14,7 +14,7 @@
  },
  "product_type": "IR blasters and remotes",
  "data_captured": "2026-12-09",
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,21 +39,21 @@
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 49.99,
-   "why": "Highest score on the page (84): 4.0 stars from 3,389 reviews, $49.99."
+   "why": "Highest score on the page (84): 4.0 stars from 3,395 reviews, $49.99."
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0FNXCFN6J",
    "name": "Tapo H110 IR & IoT Hub",
    "price": 26.99,
-   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 211 reviews, $26.99."
+   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 223 reviews, $26.99."
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0872PPSGM",
    "name": "BroadLink RM4 mini with sensor cable",
    "price": 29.99,
-   "why": "Highest score of the picks that fit this award (80): 4.2 stars from 3,602 reviews, $29.99."
+   "why": "Highest score of the picks that fit this award (80): 4.2 stars from 3,612 reviews, $29.99."
   }
  ],
  "systems_note": "BroadLink blasters have an official Home Assistant integration that runs locally. Smart Life (Tuya) blasters work with Home Assistant's Tuya integration.",
@@ -67,7 +67,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 3389,
+   "reviews_count": 3395,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -83,12 +83,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Adds RF, so it can also run RF ceiling fans, shades, and outlets.",
    "pros": [
     "IR and 433 MHz RF",
     "Sensor cable included",
-    "3,389 reviews"
+    "3,395 reviews"
    ],
    "cons": [
     "No rolling-code RF (garage doors)",
@@ -119,7 +119,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 211,
+   "reviews_count": 223,
    "score": 82,
    "awards": [
     "Best for Apple Home"
@@ -139,16 +139,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A Matter IR hub with a built-in chime that also runs Tapo sensors.",
    "pros": [
     "Matter certified",
     "Built-in chime and alarm",
-    "300+ bought in the past month"
+    "500+ bought in the past month"
    ],
    "cons": [
     "4.2 stars",
-    "Only 211 reviews",
+    "Only 223 reviews",
     "2.4 GHz Wi-Fi"
    ],
    "specs": {
@@ -175,7 +175,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3602,
+   "reviews_count": 3612,
    "score": 80,
    "awards": [
     "Best for Home Assistant"
@@ -191,11 +191,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The RM4 mini plus a sensor cable, handy for running an AC by room temperature.",
    "pros": [
     "Temperature and humidity cable",
-    "3,602 reviews",
+    "3,612 reviews",
     "Local Home Assistant integration"
    ],
    "cons": [
@@ -227,7 +227,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3283,
+   "reviews_count": 3292,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -245,7 +245,7 @@
    "verdict": "The Home Assistant favorite: cheap, local, and learns any IR remote.",
    "pros": [
     "Local Home Assistant integration",
-    "3,283 reviews",
+    "3,292 reviews",
     "$25.99 from BroadLink"
    ],
    "cons": [
@@ -277,7 +277,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 311,
+   "reviews_count": 320,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -300,7 +300,7 @@
    ],
    "cons": [
     "Sold by a reseller",
-    "Only 311 reviews",
+    "Only 320 reviews",
     "IR only"
    ],
    "specs": {
@@ -327,7 +327,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1507,
+   "reviews_count": 1511,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -341,12 +341,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The older BroadLink, still fine for basic TV and AC control.",
    "pros": [
     "$19.99",
     "Local Home Assistant integration",
-    "1,507 reviews"
+    "1,511 reviews"
    ],
    "cons": [
     "4.0 stars",
@@ -377,7 +377,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1251,
+   "reviews_count": 1255,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -395,7 +395,7 @@
    "verdict": "A $19.99 Tuya blaster for one room's TV and AC.",
    "pros": [
     "$19.99",
-    "4.3 stars from 1,251 reviews",
+    "4.3 stars from 1,255 reviews",
     "Adapter included"
    ],
    "cons": [
@@ -427,7 +427,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 55920,
+   "reviews_count": 55956,
    "score": 68,
    "awards": [],
    "works_with": [
@@ -441,10 +441,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The most-reviewed IR blaster, and it brings SwitchBot curtains and bots online too.",
    "pros": [
-    "55,920 reviews",
+    "55,956 reviews",
     "Learns a remote in 5 seconds",
     "Bridges SwitchBot Bluetooth devices"
    ],
@@ -470,64 +470,14 @@
   },
   {
    "rank": 9,
-   "asin": "B08N1HJYKJ",
-   "name": "Wi-Fi Smart IR Universal Remote Blaster for AC, TV and More, No Hub Required, Alexa and Google Home",
-   "brand": "Xinji",
-   "model": "Wi-Fi Smart IR remote",
-   "price": 15.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 238,
-   "score": 68,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "Smart Life",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Another basic Smart Life blaster.",
-   "pros": [
-    "$15.99",
-    "Works in the Smart Life app",
-    "4.2 stars"
-   ],
-   "cons": [
-    "Only 238 reviews",
-    "Unknown brand",
-    "IR only"
-   ],
-   "specs": {
-    "signals": "IR",
-    "extras": "None listed",
-    "app": "Tuya / Smart Life"
-   },
-   "features": {
-    "matter": false,
-    "rf": false,
-    "local_ha": false,
-    "sensor": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61AMMMKS01L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ir-remotes.html#B08N1HJYKJ"
-  },
-  {
-   "rank": 10,
    "asin": "B07ZP5NQWF",
-   "name": "Smart Home Hub-WiFi Remote Control IR Blaster for All in One IR Blaster Remote, TV DVD AC STB etc IR Remote, Compatible with Alexa, Google Home, IFTTT",
+   "name": "WiFi Smart IR Blaster Hub Works with Alexa Google Assistant",
    "brand": "Frankever",
    "model": "Wi-Fi IR blaster",
    "price": 14.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 689,
+   "reviews_count": 690,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -546,7 +496,7 @@
    "pros": [
     "$14.99",
     "Siri Shortcuts",
-    "689 reviews"
+    "690 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -567,6 +517,56 @@
    "image": "https://m.media-amazon.com/images/I/61mNKLuqrqL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07ZP5NQWF?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-ir-remotes.html#B07ZP5NQWF"
+  },
+  {
+   "rank": 10,
+   "asin": "B08N1HJYKJ",
+   "name": "Wi-Fi Smart IR Universal Remote Blaster for AC, TV and More, No Hub Required, Alexa and Google Home",
+   "brand": "Xinji",
+   "model": "Wi-Fi Smart IR remote",
+   "price": 15.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 243,
+   "score": 67,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": "Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Another basic Smart Life blaster.",
+   "pros": [
+    "$15.99",
+    "Works in the Smart Life app",
+    "4.1 stars"
+   ],
+   "cons": [
+    "Only 243 reviews",
+    "Unknown brand",
+    "IR only"
+   ],
+   "specs": {
+    "signals": "IR",
+    "extras": "None listed",
+    "app": "Tuya / Smart Life"
+   },
+   "features": {
+    "matter": false,
+    "rf": false,
+    "local_ha": false,
+    "sensor": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61AMMMKS01L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-ir-remotes.html#B08N1HJYKJ"
   }
  ],
  "avoid": [],
@@ -585,6 +585,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

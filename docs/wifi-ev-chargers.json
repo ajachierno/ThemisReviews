@@ -39,14 +39,14 @@
    "asin": "B0FP886BVQ",
    "name": "IYILO 48 A hardwired",
    "price": 339.97,
-   "why": "Highest score on the page (90): 4.4 stars from 180 reviews, $339.97."
+   "why": "Highest score on the page (91): 4.6 stars from 238 reviews, $339.97."
   },
   {
    "label": "Best Budget",
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
-   "price": 169.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,384 reviews, $169.99."
+   "price": 189.99,
+   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,389 reviews, $189.99."
   }
  ],
  "systems_note": "Smart EV chargers run in their own apps; none of these listings name Alexa, Google, or Apple Home. Smart Life chargers work with Home Assistant's Tuya integration. All use J1772, so Tesla and other NACS cars need an adapter unless noted.",
@@ -59,9 +59,9 @@
    "model": "48 A hardwired",
    "price": 339.97,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 180,
-   "score": 90,
+   "rating": 4.6,
+   "reviews_count": 238,
+   "score": 91,
    "awards": [
     "Best Overall"
    ],
@@ -72,7 +72,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "48 A with power sharing, so two chargers can run on one breaker.",
    "pros": [
     "Power sharing and dynamic load balancing",
@@ -80,7 +80,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 180 reviews",
+    "Only 238 reviews",
     "Sold as EVRA Energy",
     "Needs an electrician"
    ],
@@ -95,7 +95,7 @@
     "schedule": true,
     "load_mgmt": true
    },
-   "image": "https://m.media-amazon.com/images/I/71MWo09Qv3L._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/811bHpk3N3L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-ev-chargers.html#B0FP886BVQ"
   },
@@ -107,9 +107,9 @@
    "model": "48 A hardwired",
    "price": 449.0,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 516,
-   "score": 87,
+   "rating": 4.7,
+   "reviews_count": 523,
+   "score": 86,
    "awards": [],
    "works_with": [],
    "works_with_note": "Emporia app",
@@ -121,7 +121,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A 48 A hardwired charger with a 25 ft cable, UL listed and ENERGY STAR certified, with real-time energy data and scheduled charging in the Emporia app.",
    "pros": [
-    "4.8 stars from 516 reviews",
+    "4.7 stars from 523 reviews",
     "UL listed and ENERGY STAR certified",
     "Real-time energy data and charge scheduling"
    ],
@@ -153,9 +153,9 @@
    "model": "48 A hardwired (NACS)",
    "price": 479.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 150,
-   "score": 84,
+   "rating": 4.8,
+   "reviews_count": 153,
+   "score": 85,
    "awards": [],
    "works_with": [],
    "works_with_note": "Emporia app",
@@ -169,7 +169,7 @@
    "pros": [
     "NACS connector, no adapter for Tesla",
     "UL listed and ENERGY STAR certified",
-    "4.7 stars from 150 reviews"
+    "4.8 stars from 153 reviews"
    ],
    "cons": [
     "Needs an electrician",
@@ -198,10 +198,10 @@
    "name": "Level 2 EV Charger, 32 A, Wi-Fi App, 25 ft Cable, NEMA 14-50P Plug, J1772, ETL Certified",
    "brand": "AIMILER",
    "model": "32 A Wi-Fi charger",
-   "price": 169.99,
+   "price": 189.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1384,
+   "reviews_count": 1389,
    "score": 83,
    "awards": [
     "Best Budget"
@@ -216,7 +216,7 @@
    "bought_last_month": null,
    "verdict": "A cheap plug-in charger with app scheduling and a touch screen.",
    "pros": [
-    "$169.99",
+    "$189.99",
     "4.6 stars from 1,364 reviews",
     "NEMA Type 4 rated"
    ],
@@ -242,6 +242,52 @@
   },
   {
    "rank": 5,
+   "asin": "B0FP4LH8KM",
+   "name": "Level 2 EV Charger, 40Amp/9.6KW/240V, NEMA 14-50P, Wi-Fi(2.4 GHz)",
+   "brand": "IYILO",
+   "model": "40 A NEMA 14-50",
+   "price": 429.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 238,
+   "score": 83,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "IYILO app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "IYILO's plug-in model with time-of-use rates in the app.",
+   "pros": [
+    "Time-of-use rates",
+    "Connector overheat protection",
+    "$429.99"
+   ],
+   "cons": [
+    "4.6 stars",
+    "Only 238 reviews",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "power": "40 A / 9.6 kW",
+    "install": "NEMA 14-50 plug",
+    "app": "IYILO"
+   },
+   "features": {
+    "high_amp": false,
+    "plug_in": true,
+    "schedule": true,
+    "load_mgmt": false
+   },
+   "image": "https://m.media-amazon.com/images/I/811NkUL6m5L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FP4LH8KM?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-ev-chargers.html#B0FP4LH8KM"
+  },
+  {
+   "rank": 6,
    "asin": "B0C6YMS4KH",
    "name": "ChargePoint HomeFlex Level 2 EV Fast Charger, J1772, Smart, Hardwired, 50A",
    "brand": "ChargePoint",
@@ -249,7 +295,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2343,
+   "reviews_count": 2346,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -287,7 +333,7 @@
    "page_url": "https://themisreviews.com/wifi-ev-chargers.html#B0C6YMS4KH"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0H5CKVDWK",
    "name": "Upgraded 48 Amp Level 2 EV Charger, Hardwired, 11.5kW J1772 Home Charging",
    "brand": "Grasside",
@@ -295,7 +341,7 @@
    "price": 309.96,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 47,
+   "reviews_count": 50,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -305,7 +351,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "48 A with fine-grained current control.",
    "pros": [
     "Adjust in 1 A steps",
@@ -313,7 +359,7 @@
     "$309.96"
    ],
    "cons": [
-    "Only 47 reviews",
+    "Only 50 reviews",
     "Only 13 left at capture time",
     "Lesser-known brand"
    ],
@@ -331,52 +377,6 @@
    "image": "https://m.media-amazon.com/images/I/71+lJF0Q1kL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H5CKVDWK?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-ev-chargers.html#B0H5CKVDWK"
-  },
-  {
-   "rank": 7,
-   "asin": "B0FP4LH8KM",
-   "name": "Level 2 EV Charger, 40Amp/9.6KW/240V, NEMA 14-50P, Wi-Fi(2.4 GHz)",
-   "brand": "IYILO",
-   "model": "40 A NEMA 14-50",
-   "price": 429.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 180,
-   "score": 81,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "IYILO app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "IYILO's plug-in model with time-of-use rates in the app.",
-   "pros": [
-    "Time-of-use rates",
-    "Connector overheat protection",
-    "$429.99"
-   ],
-   "cons": [
-    "4.4 stars",
-    "Only 180 reviews",
-    "2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "power": "40 A / 9.6 kW",
-    "install": "NEMA 14-50 plug",
-    "app": "IYILO"
-   },
-   "features": {
-    "high_amp": false,
-    "plug_in": true,
-    "schedule": true,
-    "load_mgmt": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71imBjmmaaL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FP4LH8KM?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ev-chargers.html#B0FP4LH8KM"
   },
   {
    "rank": 8,
@@ -435,7 +435,7 @@
    "price": 289.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 97,
+   "reviews_count": 98,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -445,7 +445,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A 40 A portable charger that plugs into a NEMA 14-50 outlet, with scheduling and a kWh limit in the Lectron app and a carrying case.",
    "pros": [
     "40 A from a plug, no electrician if the outlet exists",
@@ -454,7 +454,7 @@
    ],
    "cons": [
     "16 ft cord is shorter than the 25 ft on most picks",
-    "4.5 stars from 97 reviews",
+    "4.5 stars from 98 reviews",
     "$289.99"
    ],
    "specs": {
@@ -475,7 +475,7 @@
   {
    "rank": 10,
    "asin": "B0BW9DCRSG",
-   "name": "Autel 50A Level 2 EV Charger, 240V Hardwired , 25ft Cable",
+   "name": "Autel 50A Level 2 EV Charger, 240V Hardwired, 25ft Cable",
    "brand": "Autel",
    "model": "50 A hardwired",
    "price": 499.0,

@@ -39,10 +39,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Outdoor", "kind": "special", "rule": {"type": "feature", "key": "outdoor"}},
-    {"label": "Best for Big Yards", "kind": "premium", "rule": {"type": "feature", "key": "zones"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Outdoor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "outdoor"
+      }
+    },
+    {
+      "label": "Best for Big Yards",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "zones"
+      }
+    }
   ],
   "products": [
     {
@@ -67,17 +93,17 @@
         "zones": true,
         "smart_home": true
       },
-      "verdict": "The smart sprinkler controller most people should buy: easy app, accurate weather skips, and wide support.",
+      "verdict": "An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.",
       "pros": [
         "Weather Intelligence skips for rain, wind, and freeze",
-        "8,480 reviews at 4.5 stars",
-        "1K+ bought in the past month",
+        "8,482 reviews at 4.5 stars",
+        "2K+ bought in the past month",
         "Official Home Assistant integration"
       ],
       "cons": [
         "Sold by a reseller at capture time",
         "Indoor only without an enclosure",
-        "$178.90"
+        "$177.00"
       ]
     },
     {
@@ -138,7 +164,7 @@
       "pros": [
         "Weatherproof case for outdoor mounting",
         "12 zones",
-        "6,919 reviews, sold by Amazon"
+        "6,921 reviews, sold by Amazon"
       ],
       "cons": [
         "Weather features aren't detailed in the bullets",
@@ -167,8 +193,8 @@
       "verdict": "The 6-zone weatherproof B-hyve for average yards.",
       "pros": [
         "Indoor or outdoor",
-        "9,462 reviews at 4.5 stars",
-        "$101.75"
+        "9,463 reviews at 4.5 stars",
+        "$111.42"
       ],
       "cons": [
         "Sold by a reseller with 1 left at capture time",
@@ -227,7 +253,7 @@
       "verdict": "The cheapest name-brand smart controller, for 4-zone systems.",
       "pros": [
         "$61.27",
-        "4.5 stars from 3,764 reviews",
+        "4.5 stars from 3,766 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -263,7 +289,7 @@
         "Official Home Assistant integration"
       ],
       "cons": [
-        "4.0 stars",
+        "4.1 stars",
         "6 zones",
         "Indoor only"
       ]
@@ -325,7 +351,7 @@
         "5-year care, per the listing"
       ],
       "cons": [
-        "Only 122 reviews",
+        "Only 126 reviews",
         "Lesser-known brand",
         "Indoor only"
       ]
