@@ -88,7 +88,7 @@
         "Matter, Alexa, and Google",
         "32.8 ft of soft neon",
         "64 preset effects",
-        "4.6 stars from 1,358 reviews"
+        "4.6 stars from 1,365 reviews"
       ],
       "cons": [
         "$105.99",
@@ -126,11 +126,11 @@
         "840 LEDs per meter, no hotspots",
         "Wide white range",
         "Slim enough for under cabinets",
-        "4.6 stars, 2K+ bought in the past month"
+        "4.5 stars, 3K+ bought in the past month"
       ],
       "cons": [
         "$134.99",
-        "Only 79 reviews",
+        "Only 99 reviews",
         "New model"
       ]
     },
@@ -167,7 +167,7 @@
       ],
       "cons": [
         "6.56 ft",
-        "Only 650 reviews",
+        "Only 659 reviews",
         "Exposed LEDs, no diffuser"
       ]
     },
@@ -203,7 +203,7 @@
         "Sold by LIFX"
       ],
       "cons": [
-        "Only 53 reviews",
+        "Only 59 reviews",
         "4.0 stars",
         "One color at a time"
       ]
@@ -243,7 +243,43 @@
       "cons": [
         "Length isn't in the bullets",
         "One color at a time",
-        "Only 709 reviews"
+        "Only 710 reviews"
+      ]
+    },
+    {
+      "asin": "B0FQ5GXB6H",
+      "brand": "SwitchBot",
+      "model": "LED Strip Light 16.4 ft (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "SwitchBot app",
+      "specs": {
+        "length": "16.4 ft (5 m)",
+        "color": "RGBICWW, 2700-6500K",
+        "extras": "Music sync mic, up to 1,200 lm white"
+      },
+      "features": {
+        "multicolor": true,
+        "white": true,
+        "long": true,
+        "diffused": false
+      },
+      "verdict": "A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.",
+      "pros": [
+        "Certified for Matter over Wi-Fi",
+        "Real white LEDs, 2700K to 6500K",
+        "$33.99"
+      ],
+      "cons": [
+        "Only 327 reviews",
+        "Matter control needs a hub such as an Apple TV or Nest"
       ]
     }
   ],

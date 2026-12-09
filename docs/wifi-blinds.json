@@ -14,7 +14,7 @@
  },
  "product_type": "Blinds and shades",
  "data_captured": "2026-12-09",
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B0BNHQJ95L",
    "name": "SwitchBot Blind Tilt 3-pack + Hub Mini",
    "price": 164.99,
-   "why": "Highest score on the page (85): 4.4 stars from 834 reviews, $164.99."
+   "why": "Highest score on the page (85): 4.4 stars from 837 reviews, $164.99."
   },
   {
    "label": "Best Budget Motor",
@@ -59,7 +59,7 @@
    "price": 164.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 834,
+   "reviews_count": 837,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -76,12 +76,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "The easiest way to automate the horizontal blinds you already own.",
    "pros": [
     "Hub included",
     "Solar charging",
-    "834 reviews"
+    "837 reviews"
    ],
    "cons": [
     "Tilt only, doesn't raise blinds",
@@ -104,67 +104,14 @@
   },
   {
    "rank": 2,
-   "asin": "B0H49FSJR5",
-   "name": "M1 Pro Matter Smart Motorized Curtain Track Ceiling & Wall Mounted 66\"-114\"",
-   "brand": "Remac",
-   "model": "M1 Pro curtain track",
-   "price": 286.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 36,
-   "score": 84,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "The Pro version mounts on the ceiling or wall for patio doors and wide windows.",
-   "pros": [
-    "Ceiling or wall mount",
-    "4.7 stars",
-    "No cutting needed"
-   ],
-   "cons": [
-    "Only 36 reviews",
-    "$286.99",
-    "2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "type": "Ceiling or wall curtain track",
-    "power": "Wired",
-    "hub": "None (Matter over Wi-Fi)"
-   },
-   "features": {
-    "no_hub": true,
-    "apple": true,
-    "retrofit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/91e45w5bLZL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-blinds.html#B0H49FSJR5"
-  },
-  {
-   "rank": 3,
    "asin": "B0FX9BVZNW",
    "name": "Remac M1 Motorized Smart Electric Curtain Track with Remote 66\"-114\"",
    "brand": "Remac",
    "model": "M1 curtain track (66-114\")",
    "price": 116.77,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 63,
+   "rating": 4.2,
+   "reviews_count": 72,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -192,7 +139,7 @@
    ],
    "cons": [
     "$116.77",
-    "Only 63 reviews",
+    "Only 72 reviews",
     "Replaces your curtain rod"
    ],
    "specs": {
@@ -208,6 +155,59 @@
    "image": "https://m.media-amazon.com/images/I/71MaIsOOGHL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-blinds.html#B0FX9BVZNW"
+  },
+  {
+   "rank": 3,
+   "asin": "B0H49FSJR5",
+   "name": "M1 Pro Matter Smart Motorized Curtain Track Ceiling & Wall Mounted 66\"-114\"",
+   "brand": "Remac",
+   "model": "M1 Pro curtain track",
+   "price": 286.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 40,
+   "score": 83,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "The Pro version mounts on the ceiling or wall for patio doors and wide windows.",
+   "pros": [
+    "Ceiling or wall mount",
+    "4.5 stars",
+    "No cutting needed"
+   ],
+   "cons": [
+    "Only 40 reviews",
+    "$286.99",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "type": "Ceiling or wall curtain track",
+    "power": "Wired",
+    "hub": "None (Matter over Wi-Fi)"
+   },
+   "features": {
+    "no_hub": true,
+    "apple": true,
+    "retrofit": false
+   },
+   "image": "https://m.media-amazon.com/images/I/91e45w5bLZL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-blinds.html#B0H49FSJR5"
   },
   {
    "rank": 4,
@@ -326,6 +326,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

@@ -36,41 +36,92 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0FK2HPNCB",
-   "name": "eufy E25",
-   "price": 569.96,
-   "why": "Highest score on the page (95): 4.4 stars from 59,689 reviews, $569.96."
+   "asin": "B0FSJPFDPV",
+   "name": "dreame L40 Ultra Gen 2",
+   "price": 719.98,
+   "why": "Highest score on the page (94): 4.3 stars from 1,141 reviews, $719.98."
   },
   {
    "label": "Best Mopping",
-   "asin": "B0FSJPFDPV",
-   "name": "dreame L40 Ultra Gen 2",
-   "price": 749.99,
-   "why": "Highest score (94) among picks marked Yes for Mops: 4.3 stars from 1,083 reviews, $749.99."
+   "asin": "B0FK2HPNCB",
+   "name": "eufy E25",
+   "price": 569.96,
+   "why": "Highest score (89) among picks marked Yes for Mops: 3.8 stars from 1,019 reviews, $569.96."
   },
   {
    "label": "Best Budget",
    "asin": "B0G5Y3LN8M",
    "name": "dreame D20 Air Plus",
    "price": 269.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $269.99 each): 4.1 stars from 400 reviews, $269.99."
+   "why": "Highest score (87) among the cheapest third of picks (up to $269.99 each): 4.2 stars from 488 reviews, $269.99."
   }
  ],
  "systems_note": "Roborock, iRobot Roomba, and Shark also have official Home Assistant integrations.",
  "products": [
   {
    "rank": 1,
+   "asin": "B0FSJPFDPV",
+   "name": "DREAME L40 Ultra Gen 2 Robot Vacuum and Mop with 25,000Pa Suction",
+   "brand": "dreame",
+   "model": "L40 Ultra Gen 2",
+   "price": 719.98,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 1141,
+   "score": 94,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "Dreame app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "The strongest suction here, with a brush and mop that extend into corners.",
+   "pros": [
+    "25,000 Pa suction",
+    "Brush and mop extend into corners",
+    "2K+ bought in the past month"
+   ],
+   "cons": [
+    "Only 1,141 reviews",
+    "$719.98",
+    "2.4 GHz Wi-Fi only"
+   ],
+   "specs": {
+    "suction": "25,000 Pa",
+    "dock": "All-in-one self-cleaning dock",
+    "voice": "Alexa, Google, Siri"
+   },
+   "features": {
+    "self_empty": true,
+    "mop": true,
+    "voice": true,
+    "strong": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61hMADKz9DL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0FSJPFDPV"
+  },
+  {
+   "rank": 2,
    "asin": "B0FK2HPNCB",
    "name": "eufy E25 Robot Vacuum and Mop for Pet Hair, 20,000 Pa, HydroJet Roller Mop",
    "brand": "eufy",
    "model": "E25",
    "price": 569.96,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 59689,
-   "score": 95,
+   "rating": 3.8,
+   "reviews_count": 1019,
+   "score": 89,
    "awards": [
-    "Best Overall"
+    "Best Mopping"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -82,7 +133,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.",
    "pros": [
     "Roller mop rinses itself as it cleans",
@@ -111,57 +162,6 @@
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0FK2HPNCB"
   },
   {
-   "rank": 2,
-   "asin": "B0FSJPFDPV",
-   "name": "DREAME L40 Ultra Gen 2 Robot Vacuum and Mop with 25,000Pa Suction",
-   "brand": "dreame",
-   "model": "L40 Ultra Gen 2",
-   "price": 749.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1083,
-   "score": 94,
-   "awards": [
-    "Best Mopping"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "Dreame app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "The strongest suction here, with a brush and mop that extend into corners.",
-   "pros": [
-    "25,000 Pa suction",
-    "Brush and mop extend into corners",
-    "2K+ bought in the past month"
-   ],
-   "cons": [
-    "Only 1,083 reviews",
-    "$749.99",
-    "2.4 GHz Wi-Fi only"
-   ],
-   "specs": {
-    "suction": "25,000 Pa",
-    "dock": "All-in-one self-cleaning dock",
-    "voice": "Alexa, Google, Siri"
-   },
-   "features": {
-    "self_empty": true,
-    "mop": true,
-    "voice": true,
-    "strong": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61hMADKz9DL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0FSJPFDPV"
-  },
-  {
    "rank": 3,
    "asin": "B0GQSGPQZ9",
    "name": "DREAME D30 Ultra CE Robot Vacuum and Mop, 25,000Pa Powerful Suction",
@@ -169,9 +169,9 @@
    "model": "D30 Ultra CE",
    "price": 459.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 238,
-   "score": 87,
+   "rating": 4.4,
+   "reviews_count": 360,
+   "score": 88,
    "awards": [],
    "works_with": [],
    "works_with_note": "Dreamehome app",
@@ -180,16 +180,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A full self-maintaining dock and 25,000 Pa suction for $459.99, sold by Amazon.",
    "pros": [
     "25,000 Pa suction",
     "Dock empties dust and washes mop pads",
     "Up to 100 days per dust bag",
-    "1K+ bought in the past month, sold by Amazon"
+    "3K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
-    "Only 238 reviews",
+    "Only 360 reviews",
     "2.4 GHz Wi-Fi only",
     "Voice assistants aren't named in the bullets"
    ],
@@ -210,115 +210,15 @@
   },
   {
    "rank": 4,
-   "asin": "B0DWXF15GF",
-   "name": "roborock Q10 S5+ Robot Vacuum and Mop, 10,000Pa Suction",
-   "brand": "roborock",
-   "model": "Q10 S5+",
-   "price": 549.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 21623,
-   "score": 86,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "Roborock app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "3K+ bought in past month",
-   "verdict": "A self-emptying Roborock with mopping and Alexa and Google voice control.",
-   "pros": [
-    "Self-emptying",
-    "Alexa and Google",
-    "21,623 reviews, 3K+ bought in the past month"
-   ],
-   "cons": [
-    "4.0 stars",
-    "No mop washing",
-    "$549.99"
-   ],
-   "specs": {
-    "suction": "10,000 Pa",
-    "dock": "Self-empty",
-    "voice": "Alexa, Google"
-   },
-   "features": {
-    "self_empty": true,
-    "mop": true,
-    "voice": true,
-    "strong": false
-   },
-   "image": "https://m.media-amazon.com/images/I/612vfUAJhfL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DWXF15GF?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0DWXF15GF"
-  },
-  {
-   "rank": 5,
-   "asin": "B0H7QWPWGH",
-   "name": "Lefant M210 OMNI Robot Vacuum and Mop, 20,000Pa Suction",
-   "brand": "Lefant",
-   "model": "M210 OMNI",
-   "price": 499.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 985,
-   "score": 86,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "Lefant app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A roller-mop robot with a washing and drying base for about $220.",
-   "pros": [
-    "$499.99",
-    "Roller mop sprays fresh water as it cleans",
-    "Base washes and dries the roller",
-    "85 mm tall, fits under low furniture"
-   ],
-   "cons": [
-    "Base doesn't empty the dustbin",
-    "ToF navigation, not LiDAR",
-    "985 reviews"
-   ],
-   "specs": {
-    "suction": "20,000 Pa",
-    "dock": "Refills, washes and dries roller mop",
-    "voice": "Alexa, Google"
-   },
-   "features": {
-    "self_empty": false,
-    "mop": true,
-    "voice": true,
-    "strong": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71x72MrrUEL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0H7QWPWGH"
-  },
-  {
-   "rank": 6,
    "asin": "B0G5Y3LN8M",
    "name": "DREAME D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction",
    "brand": "dreame",
    "model": "D20 Air Plus",
    "price": 269.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 400,
-   "score": 86,
+   "rating": 4.2,
+   "reviews_count": 488,
+   "score": 87,
    "awards": [
     "Best Budget"
    ],
@@ -329,12 +229,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.",
    "pros": [
     "20,000 Pa suction",
     "Up to 120 days per dust bag",
-    "4.1 stars from 400 reviews",
+    "4.2 stars from 488 reviews",
     "$269.99"
    ],
    "cons": [
@@ -358,16 +258,16 @@
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0G5Y3LN8M"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "asin": "B0GGRSMXKN",
    "name": "roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction",
    "brand": "roborock",
    "model": "Qrevo S Pro",
    "price": 499.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 2161,
-   "score": 85,
+   "rating": 4.1,
+   "reviews_count": 2329,
+   "score": 86,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -378,16 +278,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "20K+ bought in past month",
+   "bought_last_month": "30K+ bought in past month",
    "verdict": "A popular all-in-one Roborock with strong suction and anti-tangle brushes for pet homes.",
    "pros": [
     "18,500 Pa suction",
     "Zero-tangle brushes for pet hair",
-    "20K+ bought in the past month",
+    "30K+ bought in the past month",
     "Official Home Assistant integration"
    ],
    "cons": [
-    "4.0 stars",
+    "4.1 stars",
     "Voice assistants aren't named in the bullets",
     "$499.99"
    ],
@@ -407,16 +307,66 @@
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0GGRSMXKN"
   },
   {
-   "rank": 8,
+   "rank": 6,
+   "asin": "B0H7QWPWGH",
+   "name": "Lefant M210 OMNI Robot Vacuum and Mop, 20,000Pa Suction",
+   "brand": "Lefant",
+   "model": "M210 OMNI",
+   "price": 499.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 13831,
+   "score": 84,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "Lefant app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "7K+ bought in past month",
+   "verdict": "A roller-mop robot with a washing and drying base for about $220.",
+   "pros": [
+    "$499.99",
+    "Roller mop sprays fresh water as it cleans",
+    "Base washes and dries the roller",
+    "85 mm tall, fits under low furniture"
+   ],
+   "cons": [
+    "Base doesn't empty the dustbin",
+    "ToF navigation, not LiDAR",
+    "13,831 reviews"
+   ],
+   "specs": {
+    "suction": "20,000 Pa",
+    "dock": "Refills, washes and dries roller mop",
+    "voice": "Alexa, Google"
+   },
+   "features": {
+    "self_empty": false,
+    "mop": true,
+    "voice": true,
+    "strong": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71x72MrrUEL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0H7QWPWGH"
+  },
+  {
+   "rank": 7,
    "asin": "B0FBRK76L8",
    "name": "SwitchBot K11+ Robot Vacuum & Mop with Matter, 6000Pa, 90-Day Self-Emptying, LDS Navigation",
    "brand": "SwitchBot",
    "model": "K11+ (Matter)",
    "price": 239.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 336,
-   "score": 85,
+   "rating": 3.8,
+   "reviews_count": 345,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -433,7 +383,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A small Matter robot vacuum with a dock smaller than a sheet of paper.",
    "pros": [
     "Matter support",
@@ -441,7 +391,7 @@
     "3.6 in. tall for under furniture"
    ],
    "cons": [
-    "3.9 stars from 335 reviews",
+    "3.8 stars from 335 reviews",
     "6,000 Pa",
     "Basic mopping"
    ],
@@ -461,7 +411,7 @@
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0FBRK76L8"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B09T4YZGQR",
    "name": "Shark AI Ultra AV2511AE Robot Vacuum with Bagless XL Self-Empty Base, LiDAR Mapping, Wi-Fi, Black/Silver",
    "brand": "Shark",
@@ -469,7 +419,7 @@
    "price": 269.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 34899,
+   "reviews_count": 34992,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -483,12 +433,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "A bagless self-emptying Shark with LiDAR mapping that cleans in a grid pattern, sold by Amazon.",
    "pros": [
     "Bagless base holds up to 60 days of debris",
     "LiDAR mapping and Matrix Clean grid pattern",
-    "2K+ bought in the past month, sold by Amazon",
+    "7K+ bought in the past month, sold by Amazon",
     "Official Home Assistant integration"
    ],
    "cons": [
@@ -512,16 +462,16 @@
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B09T4YZGQR"
   },
   {
-   "rank": 10,
-   "asin": "B0F334DN9J",
-   "name": "Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",
-   "brand": "Roborock",
-   "model": "Q7 L5",
-   "price": 199.99,
+   "rank": 9,
+   "asin": "B0DWXF15GF",
+   "name": "roborock Q10 S5+ Robot Vacuum and Mop, 10,000Pa Suction",
+   "brand": "roborock",
+   "model": "Q10 S5+",
+   "price": 549.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 18383,
-   "score": 78,
+   "rating": 3.2,
+   "reviews_count": 701,
+   "score": 79,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -534,13 +484,63 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
+   "verdict": "A self-emptying Roborock with mopping and Alexa and Google voice control.",
+   "pros": [
+    "Self-emptying",
+    "Alexa and Google",
+    "701 reviews, 7K+ bought in the past month"
+   ],
+   "cons": [
+    "3.2 stars",
+    "No mop washing",
+    "$549.99"
+   ],
+   "specs": {
+    "suction": "10,000 Pa",
+    "dock": "Self-empty",
+    "voice": "Alexa, Google"
+   },
+   "features": {
+    "self_empty": true,
+    "mop": true,
+    "voice": true,
+    "strong": false
+   },
+   "image": "https://m.media-amazon.com/images/I/612vfUAJhfL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DWXF15GF?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0DWXF15GF"
+  },
+  {
+   "rank": 10,
+   "asin": "B0F334DN9J",
+   "name": "roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",
+   "brand": "Roborock",
+   "model": "Q7 L5",
+   "price": 199.99,
+   "currency": "USD",
+   "rating": 3.7,
+   "reviews_count": 1083,
+   "score": 76,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": "Roborock app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "A low-cost Roborock with LiDAR mapping, a basic mop, and Alexa and Google control.",
    "pros": [
     "$199.99",
     "LiDAR mapping with multi-floor maps",
     "Anti-tangle main and side brushes",
-    "8K+ bought in the past month"
+    "10K+ bought in the past month"
    ],
    "cons": [
     "No self-empty dock",
@@ -583,7 +583,9 @@
    "date": "2026-12-09",
    "notes": [
     "New Best Budget: dreame D20 Air Plus.",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Overall: dreame L40 Ultra Gen 2.",
+    "New Best Mopping: eufy E25."
    ]
   },
   {

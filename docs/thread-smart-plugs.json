@@ -37,21 +37,21 @@
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter)",
    "price": 35.82,
-   "why": "Highest score on the page (82): 4.1 stars from 770 reviews, $35.82."
+   "why": "Highest score on the page (82): 4.1 stars from 783 reviews, $35.82."
   },
   {
    "label": "Best Budget",
    "asin": "B0H7X7T22R",
    "name": "Onvis Thread plug with energy monitoring",
    "price": 19.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $19.99 each): 4.1 stars from 44 reviews, $19.99."
+   "why": "Highest score (79) among the cheapest third of picks (up to $19.99 each): 4.2 stars from 49 reviews, $19.99."
   },
   {
    "label": "Best Outdoor",
    "asin": "B0HC79KN8J",
    "name": "Onvis Outdoor Thread plug",
    "price": 35.99,
-   "why": "Highest score of the picks that fit this award (78): 4.3 stars from 11 reviews, $35.99."
+   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 18 reviews, $35.99."
   }
  ],
  "systems_note": null,
@@ -65,7 +65,7 @@
    "price": 35.82,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 770,
+   "reviews_count": 783,
    "score": 82,
    "awards": [
     "Best Overall"
@@ -85,13 +85,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.",
    "pros": [
     "Power metering",
     "No cloud, no account, local control",
     "Works with Apple, Google, Amazon, and SmartThings hubs",
-    "1K+ bought in the past month, sold by Amazon"
+    "2K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
     "4.1 stars",
@@ -122,7 +122,7 @@
    "price": 69.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 770,
+   "reviews_count": 783,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -169,71 +169,15 @@
   },
   {
    "rank": 3,
-   "asin": "B0HC79KN8J",
-   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
-   "brand": "Onvis",
-   "model": "Outdoor Thread plug",
-   "price": 35.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 11,
-   "score": 78,
-   "awards": [
-    "Best Outdoor"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
-   "pros": [
-    "IP65 weather resistance",
-    "Energy monitoring",
-    "Extends Thread coverage outdoors"
-   ],
-   "cons": [
-    "Only 11 reviews",
-    "Load rating isn't in the bullets",
-    "Needs a Thread router in range"
-   ],
-   "specs": {
-    "location": "Outdoor (IP65)",
-    "load": "Not listed",
-    "pack": "1 plug",
-    "app": "Onvis",
-    "extras": "Weather-resistant"
-   },
-   "features": {
-    "energy": true,
-    "outdoor": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J"
-  },
-  {
-   "rank": 4,
    "asin": "B0H7X7T22R",
    "name": "Matter Over Thread Smart Plug with Energy Monitoring, App & Voice Control",
    "brand": "Onvis",
    "model": "Thread plug with energy monitoring",
    "price": 19.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 44,
-   "score": 77,
+   "rating": 4.2,
+   "reviews_count": 49,
+   "score": 79,
    "awards": [
     "Best Budget"
    ],
@@ -252,7 +196,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.",
    "pros": [
     "Real-time and historical energy data",
@@ -260,7 +204,7 @@
     "$19.99"
    ],
    "cons": [
-    "Only 44 reviews",
+    "Only 49 reviews",
     "Needs a Thread border router",
     "Sold by the brand, not Amazon"
    ],
@@ -278,6 +222,62 @@
    "image": "https://m.media-amazon.com/images/I/61tEdBM5H8L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0H7X7T22R"
+  },
+  {
+   "rank": 4,
+   "asin": "B0HC79KN8J",
+   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
+   "brand": "Onvis",
+   "model": "Outdoor Thread plug",
+   "price": 35.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 18,
+   "score": 79,
+   "awards": [
+    "Best Outdoor"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
+   "pros": [
+    "IP65 weather resistance",
+    "Energy monitoring",
+    "Extends Thread coverage outdoors"
+   ],
+   "cons": [
+    "Only 18 reviews",
+    "Load rating isn't in the bullets",
+    "Needs a Thread router in range"
+   ],
+   "specs": {
+    "location": "Outdoor (IP65)",
+    "load": "Not listed",
+    "pack": "1 plug",
+    "app": "Onvis",
+    "extras": "Weather-resistant"
+   },
+   "features": {
+    "energy": true,
+    "outdoor": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J"
   },
   {
    "rank": 5,
@@ -306,7 +306,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "An Onvis outlet that reports live voltage, current, and wattage. Very new.",
    "pros": [
     "Live voltage, current, and wattage",
@@ -342,7 +342,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 51,
+   "reviews_count": 52,
    "score": 56,
    "awards": [],
    "works_with": [

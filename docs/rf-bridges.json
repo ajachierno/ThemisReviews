@@ -39,14 +39,14 @@
    "asin": "B0BMKB3L47",
    "name": "RTL-SDR Blog V3 + dipole antenna kit",
    "price": 47.95,
-   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,503 reviews, $47.95."
+   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,510 reviews, $47.95."
   },
   {
    "label": "Best Budget SDR",
    "asin": "B0BMKZCKTF",
    "name": "RTL-SDR Blog V3 (dongle only)",
    "price": 37.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,146 reviews, $37.95."
+   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,148 reviews, $37.95."
   },
   {
    "label": "Best RF Bridge",
@@ -60,7 +60,7 @@
    "asin": "B01GDN1T4S",
    "name": "Nooelec NESDR SMArt v5 bundle",
    "price": 59.95,
-   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,029 reviews, $59.95."
+   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,039 reviews, $59.95."
   }
  ],
  "systems_note": "SDR receivers feed Home Assistant through rtl_433, a community add-on rather than an official integration. Broadlink and Tuya hubs have official Home Assistant integrations.",
@@ -74,7 +74,7 @@
    "price": 47.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6503,
+   "reviews_count": 6510,
    "score": 81,
    "awards": [
     "Best SDR Receiver"
@@ -91,7 +91,7 @@
    "pros": [
     "1 PPM TCXO for stable tuning",
     "Dipole antenna kit included",
-    "6,503 reviews"
+    "6,510 reviews"
    ],
    "cons": [
     "Receive only",
@@ -177,7 +177,7 @@
    "price": 47.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 355,
+   "reviews_count": 357,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -195,7 +195,7 @@
     "Telescopic antenna included"
    ],
    "cons": [
-    "Only 355 reviews",
+    "Only 357 reviews",
     "MCX antenna connector",
     "$47.95"
    ],
@@ -224,7 +224,7 @@
    "price": 59.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4029,
+   "reviews_count": 4039,
    "score": 79,
    "awards": [
     "Best Premium SDR"
@@ -241,7 +241,7 @@
    "pros": [
     "Bundle with antennas",
     "0.5 PPM TCXO",
-    "4,029 reviews, 1K+ bought in the past month"
+    "4,039 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "$59.95",
@@ -273,7 +273,7 @@
    "price": 37.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3146,
+   "reviews_count": 3148,
    "score": 78,
    "awards": [
     "Best Budget SDR"
@@ -321,9 +321,9 @@
    "model": "NESDR SMArt v5",
    "price": 49.95,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 2903,
-   "score": 77,
+   "rating": 4.4,
+   "reviews_count": 2906,
+   "score": 76,
    "awards": [],
    "works_with": [],
    "works_with_note": "rtl_433 (DIY)",
@@ -337,7 +337,7 @@
    "pros": [
     "0.5 PPM TCXO",
     "Lower noise than a V3, per Nooelec",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "No antenna in this version",
@@ -416,7 +416,7 @@
    "price": 49.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 401,
+   "reviews_count": 403,
    "score": 73,
    "awards": [],
    "works_with": [],
@@ -434,7 +434,7 @@
     "Slim enough to sit next to other USB devices"
    ],
    "cons": [
-    "Only 401 reviews",
+    "Only 403 reviews",
     "No antenna",
     "Receive only"
    ],
@@ -462,9 +462,9 @@
    "model": "Tuya IR/RF hub",
    "price": 39.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 19,
-   "score": 64,
+   "rating": 3.8,
+   "reviews_count": 20,
+   "score": 65,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -485,8 +485,8 @@
     "USB-C"
    ],
    "cons": [
-    "Only 19 reviews",
-    "3.7 stars",
+    "Only 20 reviews",
+    "3.8 stars",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -514,15 +514,15 @@
    "model": "Wi-Fi IR/RF blaster",
    "price": 29.0,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 27,
+   "rating": 3.3,
+   "reviews_count": 28,
    "flag": "Promises garage doors without the rolling-code caveat",
    "verdict": "It lists garage doors as a use, but never mentions that rolling-code garage remotes can't be copied, which the other RF hubs here state plainly.",
    "reasons": [
     "Garage doors are named in the title and bullets, with no mention of rolling codes.",
     "BroadLink and Toyanc both say rolling-code devices aren't supported, and most garage remotes made in the last 25 years use rolling codes.",
     "RF devices don't support voice control, per its own last bullet.",
-    "3.2 stars, the lowest of the RF hubs here."
+    "3.3 stars, the lowest of the RF hubs here."
    ],
    "works_with": [
     "Amazon Alexa",

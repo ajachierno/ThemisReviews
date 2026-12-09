@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0921T7L2V",
    "name": "Zooz ZEN77 800LR",
    "price": 46.95,
-   "why": "Highest score on the page (93): 4.3 stars from 169 reviews, $46.95."
+   "why": "Highest score on the page (94): 4.4 stars from 171 reviews, $46.95."
   },
   {
    "label": "Best Budget",
@@ -59,9 +59,9 @@
    "model": "ZEN77 800LR",
    "price": 46.95,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 169,
-   "score": 93,
+   "rating": 4.4,
+   "reviews_count": 171,
+   "score": 94,
    "awards": [
     "Best Overall"
    ],
@@ -224,7 +224,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 26,
+   "reviews_count": 27,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -239,7 +239,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Enbrighten's Long Range dimmer, easy to wire and selling well at 200+ a month.",
    "pros": [
     "Up to 1,300 ft range as Z-Wave Long Range",
@@ -277,9 +277,9 @@
    "model": "ZW6HD-1RW",
    "price": 37.22,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 109,
-   "score": 69,
+   "rating": 4.3,
+   "reviews_count": 111,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -293,18 +293,18 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A dependable name-brand 800 Series dimmer with settings to tame LED flicker. Sold and shipped by Amazon.",
    "pros": [
     "800 Series with S2, SmartStart, and over-the-air updates",
     "Fade rates and preset light levels",
     "Settings to fine-tune LED dimming",
-    "200+ bought in the past month, sold by Amazon"
+    "500+ bought in the past month, sold by Amazon"
    ],
    "cons": [
     "3-way needs a Leviton companion dimmer or switch",
     "Long Range isn't mentioned in the listing",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "series": "800 Series",
@@ -437,11 +437,11 @@
    "name": "Leviton Decora Smart 600W Dimmer with Z-Wave Technology, Ivory, 1-Pack, DZ6HD-2RW, White/Light Almond",
    "brand": "Leviton",
    "model": "DZ6HD-2RW",
-   "price": 39.99,
+   "price": 37.22,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 9,
-   "score": 54,
+   "rating": 4.6,
+   "reviews_count": 10,
+   "score": 55,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -465,7 +465,7 @@
    ],
    "cons": [
     "Older Z-Wave Plus chip",
-    "Only 9 reviews",
+    "Only 10 reviews",
     "Remotes are sold separately"
    ],
    "specs": {
@@ -491,7 +491,7 @@
    "name": "Square D X-Series Z-Wave Plus 3-Way Rocker Smart Dimmer, 15 A, Matte White (SQR22102WHZ)",
    "brand": "Square D",
    "model": "X Series SQR22102WHZ",
-   "price": 21.63,
+   "price": 21.72,
    "currency": "USD",
    "rating": 2.8,
    "reviews_count": 8,
@@ -601,6 +601,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

@@ -39,14 +39,14 @@
    "asin": "B097YW5Q72",
    "name": "Airthings View Plus (2960)",
    "price": 309.99,
-   "why": "Highest score on the page (91): 4.0 stars from 2,009 reviews, $309.99."
+   "why": "Highest score on the page (91): 4.0 stars from 2,017 reviews, $309.99."
   },
   {
    "label": "Best for Alexa",
    "asin": "B0FFMZL15X",
    "name": "GoveeLife H5140 CO2 monitor",
    "price": 89.99,
-   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 274 reviews, $89.99."
+   "why": "Highest score (82) among picks that work with Amazon Alexa: 4.3 stars from 284 reviews, $89.99."
   }
  ],
  "systems_note": "Airthings and SwitchBot also have official Home Assistant integrations.",
@@ -60,7 +60,7 @@
    "price": 309.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 2009,
+   "reviews_count": 2017,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -75,7 +75,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "The monitor to get if radon is a concern, with nearly every other reading too.",
    "pros": [
     "Digital radon detector",
@@ -106,59 +106,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0FFMZL15X",
-   "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
-   "brand": "GoveeLife",
-   "model": "H5140 CO2 monitor",
-   "price": 89.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 274,
-   "score": 83,
-   "awards": [
-    "Best for Alexa"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "GoveeLife app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "900+ bought in past month",
-   "verdict": "A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.",
-   "pros": [
-    "NDIR CO2 sensor",
-    "Display with alarm",
-    "Alexa and Google",
-    "4.4 stars, 900+ bought in the past month"
-   ],
-   "cons": [
-    "No PM2.5 or VOCs",
-    "Only 274 reviews",
-    "$89.99"
-   ],
-   "specs": {
-    "measures": "CO2, temperature, humidity",
-    "co2": "NDIR",
-    "power": "Not stated in bullets",
-    "app": "App alerts, display alarm"
-   },
-   "features": {
-    "ndir_co2": true,
-    "pm25": false,
-    "smart_home": true,
-    "radon": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61U3nJdW8BL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0FFMZL15X"
-  },
-  {
-   "rank": 3,
    "asin": "B0DLN46519",
    "name": "SwitchBot CO2 Detector, Air Quality Monitor Indoor, CO2 Monitor for CO2/TEMP/Humidity, Portable Carbon Dioxide Detector for Home/Car/Office/Greenhouse",
    "brand": "SwitchBot",
@@ -166,7 +113,7 @@
    "price": 59.48,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1736,
+   "reviews_count": 1774,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -178,7 +125,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A portable NDIR CO2 meter with a screen, for bedrooms and offices.",
    "pros": [
     "NDIR CO2 sensor",
@@ -208,6 +155,59 @@
    "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0DLN46519"
   },
   {
+   "rank": 3,
+   "asin": "B0FFMZL15X",
+   "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
+   "brand": "GoveeLife",
+   "model": "H5140 CO2 monitor",
+   "price": 89.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 284,
+   "score": 82,
+   "awards": [
+    "Best for Alexa"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "GoveeLife app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.",
+   "pros": [
+    "NDIR CO2 sensor",
+    "Display with alarm",
+    "Alexa and Google",
+    "4.3 stars, 1K+ bought in the past month"
+   ],
+   "cons": [
+    "No PM2.5 or VOCs",
+    "Only 284 reviews",
+    "$89.99"
+   ],
+   "specs": {
+    "measures": "CO2, temperature, humidity",
+    "co2": "NDIR",
+    "power": "Not stated in bullets",
+    "app": "App alerts, display alarm"
+   },
+   "features": {
+    "ndir_co2": true,
+    "pm25": false,
+    "smart_home": true,
+    "radon": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61U3nJdW8BL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0FFMZL15X"
+  },
+  {
    "rank": 4,
    "asin": "B0G2WDPB29",
    "name": "SONOFF AirGuard CO2 SAWF-08P Smart Air Quality Monitor, CO2, Temperature, Humidity, Matter, 2.4 GHz Wi-Fi",
@@ -216,7 +216,7 @@
    "price": 49.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 204,
+   "reviews_count": 217,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -234,7 +234,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A Matter CO2 monitor that plugs into every major smart home platform.",
    "pros": [
     "Matter over Wi-Fi",
@@ -243,7 +243,7 @@
     "$49.90"
    ],
    "cons": [
-    "Only 204 reviews",
+    "Only 217 reviews",
     "No PM2.5",
     "2.4 GHz Wi-Fi only"
    ],
@@ -272,7 +272,7 @@
    "price": 107.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 529,
+   "reviews_count": 538,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -282,13 +282,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "700+ bought in past month",
    "verdict": "An 8-in-1 monitor with NDIR CO2, laser particle sensing, and formaldehyde.",
    "pros": [
     "NDIR CO2 and laser PM sensors",
     "Formaldehyde",
     "90-day history with export",
-    "600+ bought in the past month"
+    "700+ bought in the past month"
    ],
    "cons": [
     "4.1 stars",
@@ -320,7 +320,7 @@
    "price": 51.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5607,
+   "reviews_count": 5613,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -332,12 +332,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The easiest pick for Alexa homes, with alerts on Echo speakers and routines that run purifiers and fans.",
    "pros": [
     "Alexa routines can run purifiers, fans, and dehumidifiers",
     "Announcements on Echo devices",
-    "5,607 reviews, sold by Amazon",
+    "5,613 reviews, sold by Amazon",
     "$51.99"
    ],
    "cons": [
@@ -370,7 +370,7 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 213,
+   "reviews_count": 219,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -398,7 +398,7 @@
    "cons": [
     "3.8 stars",
     "No CO2",
-    "Only 213 reviews"
+    "Only 219 reviews"
    ],
    "specs": {
     "measures": "PM2.5, PM10, temperature, humidity",
@@ -425,7 +425,7 @@
    "price": 39.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1059,
+   "reviews_count": 1062,
    "score": 75,
    "awards": [],
    "works_with": [],
@@ -472,7 +472,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 170,
+   "reviews_count": 177,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -482,7 +482,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A battery-powered 6-in-1 monitor with an E-Ink display and an alarm you can mute.",
    "pros": [
     "Up to 60 days on battery",
@@ -529,7 +529,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "AprilAire's 5-in-1 monitor, with tips that explain each alert.",
    "pros": [
     "CO2, VOCs, and PM2.5",

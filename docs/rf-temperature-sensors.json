@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-09",
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,14 +39,14 @@
    "asin": "B09R1TP7HF",
    "name": "Geevon Indoor/outdoor thermometer (3 sensors)",
    "price": 25.64,
-   "why": "Highest score on the page (89): 4.3 stars from 2,831 reviews, $25.64."
+   "why": "Highest score on the page (89): 4.3 stars from 2,858 reviews, $25.64."
   },
   {
    "label": "Best Multi-Room Kit",
    "asin": "B0DQPT4BP1",
    "name": "TempPro TempAir 500 FT (3 sensors)",
    "price": 33.99,
-   "why": "Highest score of the picks that fit this award (87): 4.0 stars from 98 reviews, $33.99."
+   "why": "Highest score of the picks that fit this award (88): 4.1 stars from 104 reviews, $33.99."
   }
  ],
  "systems_note": "These sensors talk to their own displays and don't connect to smart home platforms. Home Assistant users can read many of them with a USB SDR receiver and rtl_433, but that isn't supported by the makers.",
@@ -60,7 +60,7 @@
    "price": 25.64,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2831,
+   "reviews_count": 2858,
    "score": 89,
    "awards": [
     "Best Overall"
@@ -78,7 +78,7 @@
     "3 sensors included",
     "433 MHz stated in the listing",
     "Max/min and alarm functions",
-    "2,831 reviews"
+    "2,858 reviews"
    ],
    "cons": [
     "200 ft. range",
@@ -110,9 +110,9 @@
    "model": "TempAir 500 FT (3 sensors)",
    "price": 33.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 98,
-   "score": 87,
+   "rating": 4.1,
+   "reviews_count": 104,
+   "score": 88,
    "awards": [
     "Best Multi-Room Kit"
    ],
@@ -131,7 +131,7 @@
     "Out-of-range alerts on the display"
    ],
    "cons": [
-    "Only 98 reviews",
+    "Only 104 reviews",
     "$33.99",
     "Frequency isn't stated"
    ],
@@ -161,7 +161,7 @@
    "price": 18.98,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 36300,
+   "reviews_count": 36335,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -171,11 +171,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "9K+ bought in past month",
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "The most popular indoor-outdoor thermometer, with a long 500 ft. range.",
    "pros": [
     "500 ft. range",
-    "36,300 reviews, 9K+ bought in the past month",
+    "36,335 reviews, 10K+ bought in the past month",
     "Min/max records and trend arrows",
     "$18.98"
    ],
@@ -210,7 +210,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2346,
+   "reviews_count": 2379,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -258,7 +258,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12138,
+   "reviews_count": 12155,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -271,7 +271,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "The replacement sensor for most AcuRite weather stations, with an A-B-C channel switch.",
    "pros": [
-    "4.6 stars from 12,138 reviews",
+    "4.6 stars from 12,155 reviews",
     "A-B-C channel switch",
     "Sold by Amazon"
    ],
@@ -314,6 +314,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

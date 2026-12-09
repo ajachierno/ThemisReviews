@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-09",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -46,14 +46,14 @@
    "asin": "B0F42GMH45",
    "name": "TeFei Matter blinds motor kit (Home Assistant)",
    "price": 112.68,
-   "why": "Highest score (64) among the cheapest third of picks (up to $112.68 each): 4.1 stars from 7 reviews, $112.68."
+   "why": "Highest score (66) among the cheapest third of picks (up to $112.68 each): 4.2 stars from 8 reviews, $112.68."
   },
   {
    "label": "Best Complete Shade",
    "asin": "B09M9PZJWT",
    "name": "SmartWings Motorized roller shade (70% blackout)",
    "price": 169.99,
-   "why": "Highest score of the picks that fit this award (79): 4.3 stars from 26 reviews, $169.99."
+   "why": "Highest score of the picks that fit this award (79): 4.3 stars from 27 reviews, $169.99."
   }
  ],
  "systems_note": "Matter-over-Thread shades work with every Matter platform once you have a Thread border router.",
@@ -67,7 +67,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 26,
+   "reviews_count": 27,
    "score": 79,
    "awards": [
     "Best Complete Shade"
@@ -97,7 +97,7 @@
    "cons": [
     "Choose the Matter motor at checkout",
     "Ships in 8 to 9 days",
-    "4.3 stars from 26 reviews"
+    "4.3 stars from 27 reviews"
    ],
    "specs": {
     "type": "Complete custom shade",
@@ -282,7 +282,7 @@
     "complete": false,
     "long_charge": true
    },
-   "image": "https://m.media-amazon.com/images/I/618gCKxjoWL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61yY1R609CL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FG2C8W67?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-blinds.html#B0FG2C8W67"
   },
@@ -350,9 +350,9 @@
    "model": "Matter blinds motor kit (Home Assistant)",
    "price": 112.68,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 7,
-   "score": 64,
+   "rating": 4.2,
+   "reviews_count": 8,
+   "score": 66,
    "awards": [
     "Best Budget Kit"
    ],
@@ -379,8 +379,8 @@
     "Names Home Assistant"
    ],
    "cons": [
-    "Only 7 reviews",
-    "4.1 stars",
+    "Only 8 reviews",
+    "4.2 stars",
     "1.5 in. tubes only"
    ],
    "specs": {
@@ -452,7 +452,7 @@
     "complete": false,
     "long_charge": false
    },
-   "image": "https://m.media-amazon.com/images/I/519mzVnMRjL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/51dgyU54BrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GSR94QV1?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-blinds.html#B0GSR94QV1"
   },
@@ -464,9 +464,9 @@
    "model": "Matter over Thread shade motor",
    "price": 96.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 2,
-   "score": 43,
+   "rating": 4.3,
+   "reviews_count": 3,
+   "score": 48,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -491,7 +491,7 @@
     "$96.99"
    ],
    "cons": [
-    "Only 2 reviews",
+    "Only 3 reviews",
     "800 mAh battery",
     "No remote listed"
    ],
@@ -558,6 +558,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

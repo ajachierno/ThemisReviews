@@ -39,21 +39,21 @@
    "asin": "B0H6MDZC4R",
    "name": "Govee COB Strip Lights 2 32.8 ft",
    "price": 134.99,
-   "why": "Highest score on the page (95): 4.6 stars from 79 reviews, $134.99."
+   "why": "Highest score on the page (95): 4.5 stars from 99 reviews, $134.99."
   },
   {
    "label": "Best Budget",
-   "asin": "B0DB69D1YJ",
-   "name": "Cync GE Cync strip (Matter)",
-   "price": 11.71,
-   "why": "Highest score (77) among the cheapest third of picks (up to $59.98 each): 4.4 stars from 710 reviews, $11.71."
+   "asin": "B0FQ5GXB6H",
+   "name": "SwitchBot LED Strip Light 16.4 ft (Matter)",
+   "price": 33.99,
+   "why": "Highest score (90) among the cheapest third of picks (up to $33.99 each): 4.4 stars from 327 reviews, $33.99."
   },
   {
    "label": "Best Premium",
    "asin": "B0DL9G5F5R",
    "name": "Govee RGBIC Neon 32.8 ft (Matter)",
    "price": 105.99,
-   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,358 reviews, $105.99."
+   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,365 reviews, $105.99."
   }
  ],
  "systems_note": "Matter strips work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey. Several popular strips (Tapo L930, PAUTIX, Tatazone) aren't here because their listings don't mention Matter.",
@@ -66,8 +66,8 @@
    "model": "COB Strip Lights 2 32.8 ft",
    "price": 134.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 79,
+   "rating": 4.5,
+   "reviews_count": 99,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -87,17 +87,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.",
    "pros": [
     "840 LEDs per meter, no hotspots",
     "Wide white range",
     "Slim enough for under cabinets",
-    "4.6 stars, 2K+ bought in the past month"
+    "4.5 stars, 3K+ bought in the past month"
    ],
    "cons": [
     "$134.99",
-    "Only 79 reviews",
+    "Only 99 reviews",
     "New model"
    ],
    "specs": {
@@ -117,6 +117,61 @@
   },
   {
    "rank": 2,
+   "asin": "B0FQ5GXB6H",
+   "name": "SwitchBot LED Strip Light 5M Work with Alexa, 72 LEDs/m, Matter LED Lights Compatible with Apple Home, Google Home, 16 Million Colors, Music Sync, DIY Color Changing RGB Lights for Bedroom, Party, TV",
+   "brand": "SwitchBot",
+   "model": "LED Strip Light 16.4 ft (Matter)",
+   "price": 33.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 327,
+   "score": 90,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "SwitchBot app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.",
+   "pros": [
+    "Certified for Matter over Wi-Fi",
+    "Real white LEDs, 2700K to 6500K",
+    "$33.99"
+   ],
+   "cons": [
+    "Only 327 reviews",
+    "Matter control needs a hub such as an Apple TV or Nest"
+   ],
+   "specs": {
+    "length": "16.4 ft (5 m)",
+    "color": "RGBICWW, 2700-6500K",
+    "extras": "Music sync mic, up to 1,200 lm white"
+   },
+   "features": {
+    "multicolor": true,
+    "white": true,
+    "long": true,
+    "diffused": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71bSaHELiiL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-light-strips.html#B0FQ5GXB6H"
+  },
+  {
+   "rank": 3,
    "asin": "B0DL9G5F5R",
    "name": "Govee RGBIC Neon Lights 32.8ft Works with Matter, Alexa, Google Assistant",
    "brand": "Govee",
@@ -124,7 +179,7 @@
    "price": 105.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1358,
+   "reviews_count": 1365,
    "score": 89,
    "awards": [
     "Best Premium"
@@ -150,7 +205,7 @@
     "Matter, Alexa, and Google",
     "32.8 ft of soft neon",
     "64 preset effects",
-    "4.6 stars from 1,358 reviews"
+    "4.6 stars from 1,365 reviews"
    ],
    "cons": [
     "$105.99",
@@ -173,7 +228,7 @@
    "page_url": "https://themisreviews.com/matter-light-strips.html#B0DL9G5F5R"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B0D7MHL8YB",
    "name": "Govee RGBWWIC LED Strip Light 2 Pro 6.56ft, Smart Control, APP, WiFi",
    "brand": "Govee",
@@ -181,7 +236,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 650,
+   "reviews_count": 659,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -199,7 +254,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The short version of Govee's best strip, for desks and TV backlights.",
    "pros": [
     "Real white LEDs",
@@ -208,7 +263,7 @@
    ],
    "cons": [
     "6.56 ft",
-    "Only 650 reviews",
+    "Only 659 reviews",
     "Exposed LEDs, no diffuser"
    ],
    "specs": {
@@ -227,7 +282,7 @@
    "page_url": "https://themisreviews.com/matter-light-strips.html#B0D7MHL8YB"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0DB69D1YJ",
    "name": "Cync GE Smart LED Strip Light, Color Changing, Matter Compatible, Alexa and Google Home, 16 Feet",
    "brand": "Cync",
@@ -237,9 +292,7 @@
    "rating": 4.4,
    "reviews_count": 710,
    "score": 77,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -265,7 +318,7 @@
    "cons": [
     "Length isn't in the bullets",
     "One color at a time",
-    "Only 709 reviews"
+    "Only 710 reviews"
    ],
    "specs": {
     "length": "Not stated in bullets",
@@ -283,16 +336,16 @@
    "page_url": "https://themisreviews.com/matter-light-strips.html#B0DB69D1YJ"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0GFH6QWCT",
-   "name": "LIFX Smart LED Light Strip - RGB + Tunable White, Matter, Alexa - 20ft",
+   "name": "LIFX Everyday Lightstrip, RGB Tunable White, Matter, 20 ft",
    "brand": "LIFX",
    "model": "Lightstrip 20 ft",
-   "price": 59.98,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 53,
-   "score": 75,
+   "reviews_count": 59,
+   "score": 76,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -309,7 +362,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A bright, cuttable LIFX strip on Matter with no hub required.",
    "pros": [
     "1,000 lumens",
@@ -317,7 +370,7 @@
     "Sold by LIFX"
    ],
    "cons": [
-    "Only 53 reviews",
+    "Only 59 reviews",
     "4.0 stars",
     "One color at a time"
    ],
@@ -356,8 +409,10 @@
   {
    "date": "2026-12-09",
    "notes": [
-    "New Best Budget: Cync GE Cync strip (Matter).",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added SwitchBot LED Strip Light 16.4 ft (Matter).",
+    "New Best Budget: SwitchBot LED Strip Light 16.4 ft (Matter).",
+    "Added the SwitchBot LED Strip Light (16.4 ft), certified for Matter over Wi-Fi, at $33.99 with 4.4 stars from 327 reviews; it now holds Best Budget. The LIFX Lightstrip 20 ft dropped from $59.98 to $39.98."
    ]
   },
   {

@@ -38,21 +38,21 @@
    "asin": "B0C7VMZ9FG",
    "name": "Cielo Breez Max",
    "price": 114.1,
-   "why": "Highest score on the page (96): 4.6 stars from 1,104 reviews, $114.10."
+   "why": "Highest score on the page (96): 4.6 stars from 1,118 reviews, $114.10."
   },
   {
    "label": "Best Budget",
    "asin": "B0BMTRCNG3",
    "name": "Cielo Breez Lite",
    "price": 61.2,
-   "why": "Highest score (88) among the cheapest third of picks (up to $73.34 each): 4.5 stars from 738 reviews, $61.20."
+   "why": "Highest score (88) among the cheapest third of picks (up to $61.20 each): 4.5 stars from 742 reviews, $61.20."
   },
   {
    "label": "Best for Apple Home",
    "asin": "B07MTGD3D9",
    "name": "Sensibo Sky",
    "price": 89.0,
-   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,060 reviews, $89.00."
+   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,069 reviews, $89.00."
   }
  ],
  "systems_note": "Sensibo has an official Home Assistant integration. Cielo names Home Assistant on the Breez Max listing. Smart Life (Tuya) controllers work with Home Assistant's Tuya integration.",
@@ -66,7 +66,7 @@
    "price": 114.1,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1104,
+   "reviews_count": 1118,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -118,7 +118,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 6060,
+   "reviews_count": 6069,
    "score": 93,
    "awards": [
     "Best for Apple Home"
@@ -135,11 +135,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The most-reviewed AC controller, with HomeKit support.",
    "pros": [
     "HomeKit, Alexa, and Google",
-    "6,060 reviews",
+    "6,069 reviews",
     "Official Home Assistant integration"
    ],
    "cons": [
@@ -170,7 +170,7 @@
    "price": 61.2,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 738,
+   "reviews_count": 742,
    "score": 88,
    "awards": [
     "Best Budget"
@@ -194,7 +194,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "Only 738 reviews",
+    "Only 742 reviews",
     "No display",
     "Sold by a reseller"
    ],
@@ -221,7 +221,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1378,
+   "reviews_count": 1382,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -233,11 +233,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Sensibo's newer model balances real-feel temperature with indoor and outdoor data.",
    "pros": [
     "Climate zone tech",
-    "1,378 reviews",
+    "1,382 reviews",
     "Home Assistant integration"
    ],
    "cons": [
@@ -268,7 +268,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 81,
+   "reviews_count": 84,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -291,7 +291,7 @@
    ],
    "cons": [
     "3.7 stars",
-    "Only 81 reviews",
+    "Only 84 reviews",
     "Tuya app"
    ],
    "specs": {
@@ -317,7 +317,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1865,
+   "reviews_count": 1870,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -334,7 +334,7 @@
    "verdict": "A simple Cielo for Alexa and Google homes.",
    "pros": [
     "$99.99",
-    "4.4 stars from 1,865 reviews",
+    "4.4 stars from 1,870 reviews",
     "Alexa and Google"
    ],
    "cons": [
@@ -362,7 +362,7 @@
    "name": "MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System",
    "brand": "MrCool",
    "model": "SmartHVAC Wi-Fi kit",
-   "price": 73.34,
+   "price": 56.35,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 65,
@@ -380,7 +380,7 @@
    "pros": [
     "Made for MrCool units",
     "4.5 stars",
-    "$73.34"
+    "$56.35"
    ],
    "cons": [
     "MrCool systems only",

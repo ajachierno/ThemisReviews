@@ -14,7 +14,7 @@
  },
  "product_type": "Blinds and shades",
  "data_captured": "2026-12-09",
- "updated": "2026-12-01",
+ "updated": "2026-12-09",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -105,7 +105,7 @@
    "price": 148.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 179,
+   "reviews_count": 183,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -149,6 +149,57 @@
   },
   {
    "rank": 3,
+   "asin": "B0BMLFZ4CP",
+   "name": "SwitchBot Blind Tilt Motorized Blind Opener, Bluetooth, Solar Powered, Add Hub Mini for Alexa and Google Home",
+   "brand": "SwitchBot",
+   "model": "Blind Tilt",
+   "price": 59.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1478,
+   "score": 77,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Apple Home",
+    "SmartThings",
+    "Home Assistant"
+   ],
+   "works_with_note": "SwitchBot app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "900+ bought in past month",
+   "verdict": "Tilts existing horizontal blinds to within 2 degrees, and closes them when the sun hits.",
+   "pros": [
+    "Solar charging",
+    "Built-in light sensor",
+    "1,478 reviews"
+   ],
+   "cons": [
+    "Tilt only",
+    "Only some blind types fit",
+    "Hub needed for voice"
+   ],
+   "specs": {
+    "type": "Tilt motor for horizontal blinds",
+    "power": "Solar + 2000 mAh battery",
+    "hub": "Optional SwitchBot hub"
+   },
+   "features": {
+    "hub_included": false,
+    "solar": true,
+    "multi": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61kpRtr6bbL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-blinds.html#B0BMLFZ4CP"
+  },
+  {
+   "rank": 4,
    "asin": "B0FB38TSRV",
    "name": "SwitchBot 2025 Automatic Curtain Opener 2-Pack with Remote, Bluetooth, Add Hub for Alexa, Google, HomeKit",
    "brand": "SwitchBot",
@@ -177,7 +228,7 @@
    "pros": [
     "Remote included",
     "2-pack",
-    "253 reviews"
+    "262 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -197,57 +248,6 @@
    "image": "https://m.media-amazon.com/images/I/51x5mzdGG6L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/bluetooth-blinds.html#B0FB38TSRV"
-  },
-  {
-   "rank": 4,
-   "asin": "B0BMLFZ4CP",
-   "name": "SwitchBot Blind Tilt Motorized Blind Opener, Bluetooth, Solar Powered, Add Hub Mini for Alexa and Google Home",
-   "brand": "SwitchBot",
-   "model": "Blind Tilt",
-   "price": 59.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1474,
-   "score": 76,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Apple Home",
-    "SmartThings",
-    "Home Assistant"
-   ],
-   "works_with_note": "SwitchBot app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "700+ bought in past month",
-   "verdict": "Tilts existing horizontal blinds to within 2 degrees, and closes them when the sun hits.",
-   "pros": [
-    "Solar charging",
-    "Built-in light sensor",
-    "1,474 reviews"
-   ],
-   "cons": [
-    "Tilt only",
-    "Only some blind types fit",
-    "Hub needed for voice"
-   ],
-   "specs": {
-    "type": "Tilt motor for horizontal blinds",
-    "power": "Solar + 2000 mAh battery",
-    "hub": "Optional SwitchBot hub"
-   },
-   "features": {
-    "hub_included": false,
-    "solar": true,
-    "multi": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61kpRtr6bbL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-blinds.html#B0BMLFZ4CP"
   },
   {
    "rank": 5,
@@ -309,7 +309,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 528,
+   "reviews_count": 534,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -411,7 +411,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1639,
+   "reviews_count": 1643,
    "score": 66,
    "awards": [],
    "works_with": [
@@ -427,10 +427,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The most-reviewed curtain opener, for standard curtain rods.",
    "pros": [
-    "1,639 reviews",
+    "1,643 reviews",
     "$79.99",
     "Over twice the previous model's thrust"
    ],
@@ -462,7 +462,7 @@
    "price": 99.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 38,
+   "reviews_count": 39,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -485,7 +485,7 @@
    ],
    "cons": [
     "Only 2 left at capture time",
-    "Only 38 reviews",
+    "Only 39 reviews",
     "Hub needed for voice"
    ],
    "specs": {
@@ -519,6 +519,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [
