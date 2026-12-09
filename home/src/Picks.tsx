@@ -30,19 +30,22 @@ export function PicksByType({ system, avoid, type, setType, proto, setProto }: {
   const sysLabel = SYSTEMS.find((s) => s.id === system)?.label ?? ''
   const pages = useMemo(() => data.pages.filter((p) => p.type === shown && (!proto || p.protocol === proto)).sort((a, b) => a.protocol.localeCompare(b.protocol)), [shown, proto])
   const protos = [...new Set(data.pages.filter((p) => p.type === shown).map((p) => p.protocol))].sort()
+  const pickType = (t: string) => { if (!t) return; setType(t); if (proto && !data.pages.some((p) => p.protocol === proto && p.type === t)) setProto('') }
 
   return (
     <section id="picks" aria-labelledby="picks-h">
       <div className="sec-h"><h2 id="picks-h">Top picks by device type</h2></div>
       <Note id="picks">
-        <div className="tabs-row" role="tablist" aria-label="Device type">
-          {POPULAR_TYPES.filter((t) => ALL_TYPES.includes(t)).map((t) => (
-            <button key={t} role="tab" aria-selected={shown === t} className={shown === t ? 'chip on' : 'chip'} onClick={() => { setType(t); if (proto && !data.pages.some((p) => p.protocol === proto && p.type === t)) setProto('') }}>{t}</button>
-          ))}
-          <select aria-label="More device types" value={POPULAR_TYPES.includes(shown) ? '' : shown} onChange={(e) => { if (e.target.value) { setType(e.target.value); if (proto && !data.pages.some((p) => p.protocol === proto && p.type === e.target.value)) setProto('') } }}>
-            <option value="">More types…</option>
-            {ALL_TYPES.filter((t) => !POPULAR_TYPES.includes(t)).map((t) => <option key={t}>{t}</option>)}
+        <div className="picks-pick">
+          <select aria-label="Device type" value={shown} onChange={(e) => pickType(e.target.value)}>
+            {ALL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
           </select>
+          <p className="chips-label" id="picks-common">Common categories</p>
+          <div className="type-chips" role="tablist" aria-labelledby="picks-common">
+            {POPULAR_TYPES.filter((t) => ALL_TYPES.includes(t)).map((t) => (
+              <button key={t} role="tab" aria-selected={shown === t} className={shown === t ? 'chip sm on' : 'chip sm'} onClick={() => pickType(t)}>{t}</button>
+            ))}
+          </div>
         </div>
       </Note>
       {protos.length > 1 && (

@@ -529,3 +529,11 @@ main { padding-bottom: 72px; }
 
 /* The "I use" router spans both hero columns. */
 .hero-router { grid-column: 1 / -1; min-width: 0; }
+
+/* Top picks: full device list first, common categories under it. */
+.picks-pick { display: grid; gap: var(--s3); margin-bottom: var(--s4); max-width: 720px; }
+.picks-pick select { width: 100%; }
+@media (max-width: 759px) {
+  .picks-pick .type-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--s4)); padding: 0 var(--s4); }
+  .picks-pick .type-chips::-webkit-scrollbar { display: none; }
+}
