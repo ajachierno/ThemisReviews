@@ -4,8 +4,11 @@ import asyncio, json, os, re, sys
 from pathlib import Path
 from playwright.async_api import async_playwright
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import docserver  # noqa: E402
+
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-BASE = "http://127.0.0.1:8765/"
+BASE = None  # set by main() to the local docs server (serves docs/ itself on a free port)
 VIEWS = {"desktop": dict(viewport={"width": 1366, "height": 900}),
          "phone": dict(viewport={"width": 412, "height": 915}, is_mobile=True, has_touch=True, device_scale_factor=2.6)}
 
@@ -43,13 +46,21 @@ async def check(ctx, name, view, results):
     page.on("console", lambda m: m.type == "error" and errs.append(m.text[:200]))
     page.on("requestfailed", lambda r: fails.append(r.url[:150] + " " + (r.failure or "")))
     page.on("response", lambda r: r.status >= 400 and fails.append(f"{r.status} {r.url[:150]}"))
-    try:
-        await page.goto(BASE + name, wait_until="load", timeout=60000)
-        await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-        await page.wait_for_timeout(600)
-        info = await page.evaluate(CHECK_JS)
-    except Exception as e:
-        info = {"fatal": str(e)[:200]}
+    for attempt in (1, 2, 3):
+        try:
+            await page.goto(BASE + name, wait_until="load", timeout=60000)
+            await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            await page.wait_for_timeout(600)
+            info = await page.evaluate(CHECK_JS)
+        except Exception as e:
+            info = {"fatal": str(e)[:200]}
+        # Windows briefly out of socket buffers after heavy crawling (the page or any file it
+        # loads fails with ERR_NO_BUFFER_SPACE): not a site problem, so wait and load it again.
+        if attempt < 3 and any("ERR_NO_BUFFER_SPACE" in s for s in [info.get("fatal", "")] + errs + fails):
+            errs.clear(); fails.clear()
+            await asyncio.sleep(5)
+            continue
+        break
     skip = ("googleapis", "gstatic", "cloudflareinsights")
     info["errs"] = [e for e in errs if not any(k in e for k in skip)]
     info["fails"] = [f for f in fails if not any(k in f for k in skip)]
@@ -58,6 +69,12 @@ async def check(ctx, name, view, results):
 
 
 async def main():
+    global BASE
+    with docserver.serve() as BASE:
+        return await _main()
+
+
+async def _main():
     pages = sorted(p.name for p in DOCS.glob("*.html"))
     results = {}
     async with async_playwright() as p:
@@ -104,5 +121,8 @@ async def main():
     print(f"{len(pages)} pages x {len(VIEWS)} views")
     print("\n".join(problems) or "no problems")
     json.dump({f"{k[0]}|{k[1]}": v for k, v in results.items()}, open(Path(__file__).parent / "audit-out.json", "w"), indent=1)
+    return 1 if problems else 0
 
-asyncio.run(main())
+
+if __name__ == "__main__":
+    sys.exit(asyncio.run(main()))

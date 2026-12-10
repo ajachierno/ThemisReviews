@@ -1,9 +1,13 @@
-"""Click-through tests of the site's interactive bits at phone and desktop sizes."""
-import asyncio, re, json, datetime
+"""Click-through tests of the site's interactive bits at phone and desktop sizes.
+Serves docs/ itself on a free port; exits 1 when any test fails."""
+import asyncio, re, json, datetime, sys
 from pathlib import Path
 from playwright.async_api import async_playwright
 
-BASE = "http://127.0.0.1:8765/"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import docserver  # noqa: E402
+
+BASE = None  # set by main() to the local docs server
 ROOT = Path(__file__).resolve().parent.parent
 VIEWS = {"desktop": dict(viewport={"width": 1366, "height": 900}),
          "phone": dict(viewport={"width": 412, "height": 915}, is_mobile=True, has_touch=True, device_scale_factor=2.6)}
@@ -225,6 +229,14 @@ async def home(view, opts, b):
 
 
 async def main():
+    global BASE
+    with docserver.serve() as BASE:
+        await _main()
+    fails = sum(r.startswith("FAIL") for r in results)
+    return 1 if fails else 0
+
+
+async def _main():
     async with async_playwright() as p:
         b = await p.chromium.launch(headless=True, channel="chrome")
         for view, opts in VIEWS.items():
@@ -237,4 +249,5 @@ async def main():
     print("\n".join(results))
     print(sum(r.startswith("FAIL") for r in results), "failures")
 
-asyncio.run(main())
+if __name__ == "__main__":
+    sys.exit(asyncio.run(main()))
