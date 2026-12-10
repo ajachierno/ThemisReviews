@@ -435,6 +435,41 @@ def short_desc(text, limit=160):
     return cut[:cut.rfind(" ")].rstrip(",;:") + "…"
 
 
+TITLE_MAX = 60  # Google cuts search-result titles at roughly 600 px, about 60 characters
+
+
+def seo_title(title, brand):
+    """The <title> tag: the page title as written when it fits, else a shorter form. Steps, stopping
+    as soon as it fits: drop the site-name suffix; tighten stock wording; keep only the part before a
+    colon; use '&' for 'and'. The site name comes back whenever there is room for it. og:title and
+    the h1 keep the full wording."""
+    if len(title) <= TITLE_MAX:
+        return title
+    suffix = ""
+    m = re.search(r"\s+[|–—-]\s+" + re.escape(brand) + r"$", title)
+    if m:
+        suffix, title = title[m.start():], title[:m.start()]
+
+    def done(t):
+        return t + suffix if len(t + suffix) <= TITLE_MAX else t
+
+    steps = [
+        lambda t: t,
+        lambda t: re.sub(r"^The (\d+ )?Best ", r"\1Best ", t),
+        lambda t: t.replace(" Compared Across Every Protocol", " by Protocol"),
+        lambda t: re.sub(r", [^,:()]+$", "", t),  # trailing tag-on clause: ", re-checked weekly"
+        lambda t: t.split(": ")[0] if ": " in t and len(t.split(": ")[0]) >= 20 else t,
+        lambda t: t.replace(" and ", " & "),
+        lambda t: t[:1] + t[1:].replace(" Smart ", " "),
+    ]
+    t = title
+    for step in steps:
+        t = step(t)
+        if len(done(t)) <= TITLE_MAX:
+            return done(t)
+    return done(t)
+
+
 def page(site, title, body, is_home=False, description=None, canonical="",
          structured_data="", updated=None, noindex=False, image=None, alternate=None, download=None):
     desc = short_desc(description or site["description"])
@@ -482,7 +517,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
+<title>{esc(seo_title(title, site['brand']))}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{robots}">{canonical_tag}{alt_tag}
 <meta name="theme-color" content="#0b0a17">{pin_tag}
@@ -1863,12 +1898,15 @@ def family_display(title):
     small = {"and", "or", "of"}
     keep = {"CO"}
     out = [w if w in keep else (w.lower() if w.lower() in small and i else w[0].upper() + w[1:]) for i, w in enumerate(words)]
+    out = ["-".join(p[:1].upper() + p[1:] for p in w.split("-")) if "-" in w else w for w in out]  # In-Wall
     t = " ".join(out)
-    return t if t.lower().startswith("smart") else f"Smart {t}"
+    return t if "smart" in t.lower().split() else f"Smart {t}"
 
 
 def family_slug(title):
-    return re.sub(r"[^a-z0-9]+", "-", family_display(title).lower()).strip("-")
+    # Slugs are live URLs: keep the original rule (always prefixed unless it starts with "smart").
+    t = title.strip()
+    return re.sub(r"[^a-z0-9]+", "-", (t if t.lower().startswith("smart") else f"smart {t}").lower()).strip("-")
 
 
 def family_index(site):
