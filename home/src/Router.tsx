@@ -183,7 +183,7 @@ export function RouterCard({ system, setSystem, notSure, setNotSure, type, setTy
       </div>
       {type && rankings.length > 1 && !choose && total > 0 && !famFirst && <p className="router-sub">{rankings.length} rankings across {[...new Set(rankings.map((r) => r.page.protocol))].join(', ')}. You'll pick one next.</p>}
       {type && total > 0 && famHref && !famFirst && <a className="link router-family" href={famHref}>Or compare all {famAll} ranked {lc} in one table{proto ? `, filtered to ${SHORT[proto] ?? proto}` : ''} →</a>}
-      {type && <p className="router-sub">Top picks for this choice are in <a href="#picks" className="link">Top picks by device type</a> below.</p>}
+      {type && <p className="router-sub">Top picks for this choice are in <a href="#picks" className="link">Quick view of top rated items</a> below.</p>}
       <button className="link router-search" onClick={onSearch}>Or search by brand or model</button>
     </div>
   )

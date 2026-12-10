@@ -34,7 +34,7 @@ export function PicksByType({ system, avoid, type, setType, proto, setProto }: {
 
   return (
     <section id="picks" aria-labelledby="picks-h">
-      <div className="sec-h"><h2 id="picks-h">Top picks by device type</h2></div>
+      <div className="sec-h"><h2 id="picks-h">Quick view of top rated items</h2></div>
       <Note id="picks">
         <div className="picks-pick">
           <select aria-label="Device type" value={shown} onChange={(e) => pickType(e.target.value)}>
