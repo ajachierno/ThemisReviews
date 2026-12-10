@@ -39,21 +39,24 @@
    "asin": "B0DSKG73XB",
    "name": "Frizzlife LP365",
    "price": 279.98,
-   "why": "Highest score on the page (89): 4.5 stars from 398 reviews, $279.98."
+   "why": "Highest score on the page (89): 4.5 stars from 398 reviews, $279.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best with Shutoff",
    "asin": "B081HT5LD6",
    "name": "Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
    "price": 608.0,
-   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,356 reviews, $608.00."
+   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,356 reviews, $608.00.",
+   "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0HHH9DYGP",
    "name": "GreenVation Water Flow Monitor and Valve (3/4 in)",
    "price": 119.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $159.99 each): 4.8 stars from 20 reviews, $119.99."
+   "why": "Highest score (73) among the cheapest third of picks (up to $159.99 each): 4.8 stars from 20 reviews, $119.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0HHH9DYGP?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Every monitor here connects over Wi-Fi to its maker's app. YoLink's FlowSmart uses LoRa through a hub, so it isn't included here.",
@@ -430,5 +433,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

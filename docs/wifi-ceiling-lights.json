@@ -39,14 +39,16 @@
    "asin": "B0F2165SNY",
    "name": "Govee RGBIC Recessed Light 4-inch",
    "price": 114.99,
-   "why": "Highest score on the page (96): 4.5 stars from 417 reviews, $114.99."
+   "why": "Highest score on the page (96): 4.5 stars from 417 reviews, $114.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GT7N35QM",
    "name": "Philips Smart Retrofit Downlight 5/6-inch (WiZ)",
    "price": 99.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $25.00 each): 4.5 stars from 39 reviews, $99.99."
+   "why": "Highest score (84) among the cheapest third of picks (up to $25.00 each): 4.5 stars from 39 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "HALO and Philips lights use WiZ, which has an official Home Assistant integration.",
@@ -648,5 +650,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

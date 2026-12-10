@@ -38,21 +38,24 @@
    "asin": "B0C3TSTG69",
    "name": "Govee 1000 lm A19 (4-pack)",
    "price": 36.99,
-   "why": "Highest score on the page (96): 4.6 stars from 6,007 reviews, $36.99."
+   "why": "Highest score on the page (96): 4.6 stars from 6,007 reviews, $36.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0C3TSTG69?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Popular",
    "asin": "B09B7QNYHR",
    "name": "Govee A19 smart bulb",
    "price": 18.99,
-   "why": "Most Amazon reviews on the page: 4.6 stars from 27,852 reviews, $18.99."
+   "why": "Most Amazon reviews on the page: 4.6 stars from 27,852 reviews, $18.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09B7QNYHR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Bulb",
    "asin": "B0CF25ZC4N",
    "name": "Lightinginside 100 W eq. (2-pack)",
    "price": 19.97,
-   "why": "Highest score of the picks that fit this award (94): 4.3 stars from 554 reviews, $19.97."
+   "why": "Highest score of the picks that fit this award (94): 4.3 stars from 554 reviews, $19.97.",
+   "amazon_url": "https://www.amazon.com/dp/B0CF25ZC4N?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -683,5 +686,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

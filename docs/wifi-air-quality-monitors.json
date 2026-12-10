@@ -39,14 +39,16 @@
    "asin": "B097YW5Q72",
    "name": "Airthings View Plus (2960)",
    "price": 309.99,
-   "why": "Highest score on the page (91): 4.0 stars from 2,017 reviews, $309.99."
+   "why": "Highest score on the page (91): 4.0 stars from 2,017 reviews, $309.99.",
+   "amazon_url": "https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Alexa",
    "asin": "B0FFMZL15X",
    "name": "GoveeLife H5140 CO2 monitor",
    "price": 89.99,
-   "why": "Highest score (82) among picks that work with Amazon Alexa: 4.3 stars from 284 reviews, $89.99."
+   "why": "Highest score (82) among picks that work with Amazon Alexa: 4.3 stars from 284 reviews, $89.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Airthings and SwitchBot also have official Home Assistant integrations.",
@@ -666,5 +668,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

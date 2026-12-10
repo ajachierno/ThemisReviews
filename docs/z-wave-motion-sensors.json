@@ -38,14 +38,16 @@
    "asin": "B07FHL7J11",
    "name": "Zooz ZSE18 800LR",
    "price": 37.95,
-   "why": "Highest score (83) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 272 reviews, $37.95."
+   "why": "Highest score (83) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 272 reviews, $37.95.",
+   "amazon_url": "https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Sensor",
    "asin": "B09GDL6BGY",
    "name": "Zooz ZSE11 Q Sensor 800LR",
    "price": 46.95,
-   "why": "Highest score of the picks that fit this award (85): 3.6 stars from 127 reviews, $46.95."
+   "why": "Highest score of the picks that fit this award (85): 3.6 stars from 127 reviews, $46.95.",
+   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -598,5 +600,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

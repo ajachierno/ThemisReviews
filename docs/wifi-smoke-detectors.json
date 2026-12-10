@@ -39,14 +39,16 @@
    "asin": "B0FP3MM8W4",
    "name": "Kidde Smart Smoke + CO with Ring (RGCUDR)",
    "price": 69.97,
-   "why": "Highest score on the page (89): 4.3 stars from 569 reviews, $69.97."
+   "why": "Highest score on the page (89): 4.3 stars from 569 reviews, $69.97.",
+   "amazon_url": "https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0F7N5YS7T",
    "name": "Kidde Smart Smoke with Ring, hardwired (RGSAR)",
    "price": 54.97,
-   "why": "Highest score (80) among the cheapest third of picks (up to $54.97 each): 4.2 stars from 258 reviews, $54.97."
+   "why": "Highest score (80) among the cheapest third of picks (up to $54.97 each): 4.2 stars from 258 reviews, $54.97.",
+   "amazon_url": "https://www.amazon.com/dp/B0F7N5YS7T?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -627,5 +629,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

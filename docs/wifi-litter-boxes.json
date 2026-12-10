@@ -39,28 +39,32 @@
    "asin": "B0DFYF2D7D",
    "name": "PETKIT PuraMax 2",
    "price": 299.98,
-   "why": "Highest score on the page (88): 4.2 stars from 2,752 reviews, $299.98."
+   "why": "Highest score on the page (88): 4.2 stars from 2,752 reviews, $299.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GKDQ4VGT",
    "name": "UPFAS Automatic Cat Litter Box (app, weight monitoring)",
    "price": 149.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 645 reviews, $149.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 645 reviews, $149.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GKDQ4VGT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Big Cats",
    "asin": "B0D1QWZDKT",
    "name": "Meowant Self-Cleaning Litter Box (75 L open top)",
    "price": 215.99,
-   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 1,409 reviews, $215.99."
+   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 1,409 reviews, $215.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Connectivity",
    "asin": "B0GD73F98D",
    "name": "CATLINK Open-X",
    "price": 169.0,
-   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 304 reviews, $169.00."
+   "why": "Highest score of the picks that fit this award (86): 4.0 stars from 304 reviews, $169.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Litter boxes run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant.",
@@ -613,5 +617,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

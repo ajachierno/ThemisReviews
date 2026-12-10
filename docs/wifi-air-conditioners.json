@@ -39,14 +39,16 @@
    "asin": "B0CVVQWGH2",
    "name": "Midea 8,000 BTU Smart Inverter with Heat",
    "price": 319.0,
-   "why": "Highest score on the page (91): 4.0 stars from 884 reviews, $319.00."
+   "why": "Highest score on the page (91): 4.0 stars from 884 reviews, $319.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0CVVQWGH2?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0G34M7C1M",
    "name": "Midea U Smart Inverter 6,000 BTU",
    "price": 289.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $289.99 each): 4.5 stars from 327 reviews, $289.99."
+   "why": "Highest score (89) among the cheapest third of picks (up to $289.99 each): 4.5 stars from 327 reviews, $289.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "These ACs connect to their makers' apps; Alexa and Google support is listed per model.",
@@ -444,5 +446,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

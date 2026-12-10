@@ -38,14 +38,16 @@
    "asin": "B0DYC9235W",
    "name": "meross MS600",
    "price": 25.99,
-   "why": "Highest score on the page (82): 3.8 stars from 200 reviews, $25.99."
+   "why": "Highest score on the page (82): 3.8 stars from 200 reviews, $25.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Presence Sensor",
    "asin": "B0F9YVNJ1C",
    "name": "GL Technologies LWR01",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (75): 3.1 stars from 147 reviews, $39.99."
+   "why": "Highest score of the picks that fit this award (75): 3.1 stars from 147 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -306,5 +308,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

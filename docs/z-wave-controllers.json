@@ -39,21 +39,24 @@
    "asin": "B0FL858V4Q",
    "name": "Home Assistant Connect ZWA-2",
    "price": 79.0,
-   "why": "Highest score (85) among picks with at least 4.0 stars and 30 reviews: 4.7 stars from 283 reviews, $79.00."
+   "why": "Highest score (85) among picks with at least 4.0 stars and 30 reviews: 4.7 stars from 283 reviews, $79.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FL858V4Q?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0G8JKPMV7",
    "name": "SONOFF Dongle Plus PZG23",
    "price": 39.9,
-   "why": "Highest score (84) among picks that work with Home Assistant: 4.6 stars from 198 reviews, $39.90."
+   "why": "Highest score (84) among picks that work with Home Assistant: 4.6 stars from 198 reviews, $39.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0G8JKPMV7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Radio",
    "asin": "B0CR4G1G8M",
    "name": "Hubitat Elevation C-8 Pro",
    "price": 229.95,
-   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 415 reviews, $229.95."
+   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 415 reviews, $229.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "For USB sticks, the icons show the hub software they work with. For full hubs, they show the hub itself plus the voice assistants it connects to.",
@@ -552,5 +555,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

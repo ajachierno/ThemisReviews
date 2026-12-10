@@ -39,28 +39,32 @@
    "asin": "B07CZ864Y9",
    "name": "Rachio Rachio 3 (8-zone)",
    "price": 177.0,
-   "why": "Highest score on the page (90): 4.5 stars from 8,482 reviews, $177.00."
+   "why": "Highest score on the page (90): 4.5 stars from 8,482 reviews, $177.00.",
+   "amazon_url": "https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0F883P8N1",
    "name": "HiOazo 4-zone Wi-Fi controller",
    "price": 39.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $61.27 each): 4.3 stars from 486 reviews, $39.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $61.27 each): 4.3 stars from 486 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Outdoor",
    "asin": "B01D15HOTU",
    "name": "Orbit B-hyve 12-zone indoor/outdoor",
    "price": 114.29,
-   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,921 reviews, $114.29."
+   "why": "Highest score of the picks that fit this award (80): 4.4 stars from 6,921 reviews, $114.29.",
+   "amazon_url": "https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Big Yards",
    "asin": "B07CZ5K355",
    "name": "Rachio Rachio 3 (16-zone)",
    "price": 199.0,
-   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,128 reviews, $199.00."
+   "why": "Highest score (90) among picks marked Yes for Zones: 4.5 stars from 3,128 reviews, $199.00.",
+   "amazon_url": "https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Rachio and Rain Bird also have official Home Assistant integrations.",
@@ -628,5 +632,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

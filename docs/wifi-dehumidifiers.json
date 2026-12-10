@@ -39,28 +39,32 @@
    "asin": "B0GL7R3RJV",
    "name": "Midea 50 Pint Dehumidifier with Pump",
    "price": 229.99,
-   "why": "Highest score on the page (93): 4.2 stars from 187 reviews, $229.99."
+   "why": "Highest score on the page (93): 4.2 stars from 187 reviews, $229.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Large Basements",
    "asin": "B0GL7QFBJ9",
    "name": "Midea 50 Pint Dehumidifier",
    "price": 209.99,
-   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 292 reviews, $209.99."
+   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 292 reviews, $209.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With a Pump",
    "asin": "B0GWQDR1PK",
    "name": "ALORAIR Smart Wi-Fi 70 Pint Crawlspace",
    "price": 438.93,
-   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 134 reviews, $438.93."
+   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 134 reviews, $438.93.",
+   "amazon_url": "https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Compact",
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
    "price": 174.99,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,270 reviews, $174.99."
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,270 reviews, $174.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
@@ -676,5 +680,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

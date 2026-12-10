@@ -39,14 +39,16 @@
    "asin": "B0GSVTQK33",
    "name": "Beatbot Sora 10",
    "price": 499.0,
-   "why": "Highest score on the page (96): 4.5 stars from 146 reviews, $499.00."
+   "why": "Highest score on the page (96): 4.5 stars from 146 reviews, $499.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Easy Retrieval",
    "asin": "B0F9HHLK4J",
    "name": "Polaris Freedom SC",
    "price": 799.0,
-   "why": "Highest score of the picks that fit this award (76): 3.7 stars from 50 reviews, $799.00."
+   "why": "Highest score of the picks that fit this award (76): 3.7 stars from 50 reviews, $799.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0F9HHLK4J?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Only listings that name Wi-Fi are included. Aiper, WYBOT, and others have apps but don't say how they connect, and many use Bluetooth only near the pool.",
@@ -257,5 +259,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

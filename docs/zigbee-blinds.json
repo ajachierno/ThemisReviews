@@ -38,21 +38,24 @@
    "asin": "B0FF4YL1MW",
    "name": "JaeJaes Smart roller shades 23\" x 72\"",
    "price": 200.99,
-   "why": "Highest score on the page (91): 4.2 stars from 96 reviews, $200.99."
+   "why": "Highest score on the page (91): 4.2 stars from 96 reviews, $200.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Custom Shades",
    "asin": "B07F817HJT",
    "name": "Yoolax Motorized blackout shades (custom size)",
    "price": 119.0,
-   "why": "Highest score of the picks that fit this award (87): 4.4 stars from 1,225 reviews, $119.00."
+   "why": "Highest score of the picks that fit this award (87): 4.4 stars from 1,225 reviews, $119.00.",
+   "amazon_url": "https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B09STSWQCB",
    "name": "THIRDREALITY ZigBee Smart Blind (honeycomb)",
    "price": 158.99,
-   "why": "Highest score (80) among the priciest third of picks: 4.0 stars from 108 reviews, $158.99."
+   "why": "Highest score (80) among the priciest third of picks: 4.0 stars from 108 reviews, $158.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tuya Zigbee motors need a Tuya / Smart Life Zigbee gateway and work with Home Assistant through the Tuya integration or Zigbee2MQTT. Graywind and Yoolax sell several motor types on one listing; pick the Zigbee option.",
@@ -641,5 +644,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

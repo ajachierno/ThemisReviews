@@ -39,14 +39,16 @@
    "asin": "B0BZSY26WP",
    "name": "Eve Door & Window (Matter)",
    "price": 43.95,
-   "why": "Highest score (73) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 155 reviews, $43.95."
+   "why": "Highest score (73) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 155 reviews, $43.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0G6ZH853W",
    "name": "Aqara Multi-State Sensor P100",
    "price": 28.49,
-   "why": "Highest score (77) among the cheapest third of picks (up to $28.49 each): 3.1 stars from 149 reviews, $28.49."
+   "why": "Highest score (77) among the cheapest third of picks (up to $28.49 each): 3.1 stars from 149 reviews, $28.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Every sensor here runs on Thread and joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -374,5 +376,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

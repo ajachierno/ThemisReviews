@@ -39,21 +39,24 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 79.99,
-   "why": "Highest score on the page (81): 4.3 stars from 10,413 reviews, $79.99."
+   "why": "Highest score on the page (81): 4.3 stars from 10,413 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Hands-Free",
    "asin": "B0FRS6T6HL",
    "name": "Aqara UWB Smart Lock U400",
    "price": 219.99,
-   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 512 reviews, $219.99."
+   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 512 reviews, $219.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Retrofit",
    "asin": "B0F8RC3YRF",
    "name": "Level Bolt",
    "price": 199.0,
-   "why": "Highest score of the picks that fit this award (66): 3.6 stars from 102 reviews, $199.00."
+   "why": "Highest score of the picks that fit this award (66): 3.6 stars from 102 reviews, $199.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Only listings that name Thread are included; Aqara's U100 and U50 reach Matter through an Aqara hub instead. All of these need a Thread border router for Matter.",
@@ -710,5 +713,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,7 +39,8 @@
    "asin": "B07Y36FWTT",
    "name": "Govee H5075",
    "price": 11.69,
-   "why": "Highest score on the page (96): 4.5 stars from 48,865 reviews, $11.69."
+   "why": "Highest score on the page (96): 4.5 stars from 48,865 reviews, $11.69.",
+   "amazon_url": "https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Home Assistant reads Govee, SwitchBot, SensorPush, and Inkbird Bluetooth sensors through official integrations, using a Bluetooth adapter or an ESPHome Bluetooth proxy.",
@@ -629,5 +630,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

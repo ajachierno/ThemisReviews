@@ -39,28 +39,32 @@
    "asin": "B08HQ2N235",
    "name": "meross Outdoor Smart Plug (2 sockets)",
    "price": 23.39,
-   "why": "Highest score on the page (89): 4.3 stars from 3,966 reviews, $23.39."
+   "why": "Highest score on the page (89): 4.3 stars from 3,966 reviews, $23.39.",
+   "amazon_url": "https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B08NXY7WWX",
    "name": "Wyze Plug Outdoor",
    "price": 19.63,
-   "why": "Highest score (88) among the cheapest third of picks (up to $21.99 each): 4.5 stars from 3,699 reviews, $19.63."
+   "why": "Highest score (88) among the cheapest third of picks (up to $21.99 each): 4.5 stars from 3,699 reviews, $19.63.",
+   "amazon_url": "https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0CDYPNS5K",
    "name": "Leviton Decora Smart Outdoor Plug D215O",
    "price": 59.99,
-   "why": "Highest score (89) among picks that work with Apple Home: 4.5 stars from 190 reviews, $59.99."
+   "why": "Highest score (89) among picks that work with Apple Home: 4.5 stars from 190 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CDYPNS5K?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Holiday Lights",
    "asin": "B094YHJJVG",
    "name": "Amazon Basics Outdoor Smart Plug",
    "price": 23.99,
-   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 3,817 reviews, $23.99."
+   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 3,817 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Kasa plugs have an official TP-Link integration in Home Assistant; Smart Life (Tuya) plugs work with its Tuya integration.",
@@ -701,5 +705,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

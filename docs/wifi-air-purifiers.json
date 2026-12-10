@@ -38,14 +38,16 @@
    "asin": "B0DG5QLWP6",
    "name": "SwitchBot Air Purifier",
    "price": 89.99,
-   "why": "Highest score on the page (96): 4.5 stars from 751 reviews, $89.99."
+   "why": "Highest score on the page (96): 4.5 stars from 751 reviews, $89.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B08FJ678YK",
    "name": "Levoit Core 200S-P",
    "price": 69.97,
-   "why": "Highest score (80) among the cheapest third of picks (up to $69.97 each): 4.7 stars from 34,135 reviews, $69.97."
+   "why": "Highest score (80) among the cheapest third of picks (up to $69.97 each): 4.7 stars from 34,135 reviews, $69.97.",
+   "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
@@ -581,5 +583,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

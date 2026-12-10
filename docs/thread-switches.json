@@ -38,28 +38,32 @@
    "asin": "B0F3JD2SK3",
    "name": "THIRDREALITY MT1",
    "price": 34.99,
-   "why": "Highest score on the page (78): 3.9 stars from 64 reviews, $34.99."
+   "why": "Highest score on the page (78): 3.9 stars from 64 reviews, $34.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DCK65T2Y",
    "name": "Eve Light Switch (Matter)",
    "price": 49.95,
-   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.9 stars from 86 reviews, $49.95."
+   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.9 stars from 86 reviews, $49.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for No-Neutral Boxes",
    "asin": "B0DN1H69ZP",
    "name": "Aqara H2 switch (1 channel)",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (76): 3.8 stars from 76 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (76): 3.8 stars from 76 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Thread Dimmer",
    "asin": "B0F2N68K3C",
    "name": "Aqara H2 dimmer",
    "price": 49.99,
-   "why": "Highest score (75) among picks marked Yes for Dimming: 3.8 stars from 65 reviews, $49.99."
+   "why": "Highest score (75) among picks marked Yes for Dimming: 3.8 stars from 65 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -496,5 +500,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

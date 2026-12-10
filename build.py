@@ -317,7 +317,8 @@ def write_page_json(site, proto, sub, cat, ranked, canonical):
     json_url = f"{base}/{sub['slug']}.json"
     by_asin = {p["asin"]: p for p in ranked}
     awards = [{"label": a["label"], "asin": a["asin"], "name": f"{by_asin[a['asin']]['brand']} {by_asin[a['asin']]['model']}",
-               "price": by_asin[a["asin"]].get("price"), "why": a.get("why")} for a in cat.get("awards", [])
+               "price": by_asin[a["asin"]].get("price"), "why": a.get("why"),
+               "amazon_url": amazon_url(site, a["asin"])} for a in cat.get("awards", [])
               if a["asin"] in by_asin]
     data = {
         "site": site["brand"], "page_url": canonical, "json_url": json_url,
@@ -345,6 +346,7 @@ def write_page_json(site, proto, sub, cat, ranked, canonical):
         "changes": cat.get("changes", []),
         "affiliate_disclosure": f"Amazon links carry {site['brand']}'s Associates tag; a purchase may earn "
                                 "a commission at no extra cost to the buyer.",
+        "how_to_link": LINK_NOTE,
     }
     (OUT / f"{sub['slug']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
                                              encoding="utf-8")
@@ -352,6 +354,11 @@ def write_page_json(site, proto, sub, cat, ranked, canonical):
                         "protocol": proto["name"], "product_type": data["product_type"],
                         "data_captured": cat["data_captured"], "updated": data["updated"],
                         "products": len(ranked), "awards": awards})
+
+
+# Told to agents in every JSON file and in llms.txt: which link to hand a reader.
+LINK_NOTE = ("To send a reader to buy a product, use its amazon_url exactly as given; it carries our "
+             "Amazon Associates tag. To send them to the review, use page_url.")
 
 
 def write_robots(base):
@@ -376,11 +383,12 @@ def write_agent_index(site, other_pages):
              "data_source": "Amazon product listings; each page carries its own data_captured date.",
              "page_json": "Every review page has a JSON twin at the same path with .json in place of .html.",
              "protocols": [{"slug": p["slug"], "name": p["name"], "summary": p.get("summary")} for p in site["protocols"]],
-             "page_count": len(rows), "pages": rows, "other_pages": other_pages}
+             "how_to_link": LINK_NOTE, "page_count": len(rows), "pages": rows, "other_pages": other_pages}
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def award(a):
-        return f"{a['label']} {a['name']}" + (f" ({money(a['price'])})" if isinstance(a.get("price"), (int, float)) else "")
+        name = f"[{a['name']}]({a['amazon_url']})" if a.get("amazon_url") else a["name"]
+        return f"{a['label']} {name}" + (f" ({money(a['price'])})" if isinstance(a.get("price"), (int, float)) else "")
     lines = [f"# {site['brand']}", "",
              f"> {site['description']} Every price, star rating and review count comes from the product's "
              "live Amazon listing on the date shown for that page; nothing is estimated. Each review page "
@@ -390,7 +398,9 @@ def write_agent_index(site, other_pages):
              "of `.html` (ranked products with ASIN, price, rating, review count, score, systems it works "
              f"with, specs, pros, cons and the capture date). The site index is {base}/index.json. Each page "
              'links its twin with `<link rel="alternate" type="application/json">`. Links to Amazon carry our '
-             "Associates tag; a purchase may earn us a commission at no extra cost to the buyer.", ""]
+             "Associates tag; a purchase may earn us a commission at no extra cost to the buyer.", "",
+             "Linking: each award pick below links to its Amazon listing, and the review page link comes first. "
+             + LINK_NOTE, ""]
     for proto in site["protocols"]:
         mine = [r for r in rows if r["protocol"] == proto["name"]]
         if not mine:

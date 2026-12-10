@@ -39,28 +39,32 @@
    "asin": "B08JYSXXSK",
    "name": "meross MSG200 (external antenna)",
    "price": 69.99,
-   "why": "Highest score on the page (87): 4.1 stars from 690 reviews, $69.99."
+   "why": "Highest score on the page (87): 4.1 stars from 690 reviews, $69.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B07TZJYSR7",
    "name": "eKyro Smart Garage Door Opener",
    "price": 34.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 3,981 reviews, $34.99."
+   "why": "Highest score (79) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 3,981 reviews, $34.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0FMXX1W7D",
    "name": "meross MSG150HK",
    "price": 69.99,
-   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 224 reviews, $69.99."
+   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 224 reviews, $69.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Matter Pick",
    "asin": "B0FX4G3ML2",
    "name": "THIRDREALITY Smart Garage Door Opener (Matter)",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (84): 3.8 stars from 100 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (84): 3.8 stars from 100 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tuya and Smart Life controllers also work with Home Assistant's official Tuya integration. Genie Aladdin Connect has an official Home Assistant integration too.",
@@ -722,5 +726,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

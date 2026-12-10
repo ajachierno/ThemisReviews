@@ -37,14 +37,16 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Light Bulb T2 (Color)",
    "price": 23.99,
-   "why": "Highest score on the page (79): 4.1 stars from 243 reviews, $23.99."
+   "why": "Highest score on the page (79): 4.1 stars from 243 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best White Bulb",
    "asin": "B0DN1542G5",
    "name": "Aqara LED Light Bulb T2 (Tunable White)",
    "price": 16.99,
-   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 123 reviews, $16.99."
+   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 123 reviews, $16.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Thread bulbs are rare: most Matter bulbs on Amazon, including Nanoleaf's current Essentials listings, don't name Thread. These Aqara bulbs join Matter directly over Thread.",
@@ -235,5 +237,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

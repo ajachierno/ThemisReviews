@@ -39,21 +39,24 @@
    "asin": "B0GQTF4X6H",
    "name": "Govee Lantern Floor Lamp",
    "price": 129.99,
-   "why": "Highest score on the page (94): 4.7 stars from 487 reviews, $129.99."
+   "why": "Highest score on the page (94): 4.7 stars from 487 reviews, $129.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0D41XL87F",
    "name": "Govee RGBIC Smart Table Lamp 2",
    "price": 79.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.7 stars from 2,706 reviews, $79.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $79.99 each): 4.7 stars from 2,706 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Lamp",
    "asin": "B0CTH2QF23",
    "name": "Govee Floor Lamp 2",
    "price": 129.99,
-   "why": "Highest score of the picks that fit this award (92): 4.5 stars from 2,622 reviews, $129.99."
+   "why": "Highest score of the picks that fit this award (92): 4.5 stars from 2,622 reviews, $129.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -730,5 +733,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

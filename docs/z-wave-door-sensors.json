@@ -38,28 +38,32 @@
    "asin": "B09JKKLRLW",
    "name": "Zooz ZSE41 800LR",
    "price": 39.75,
-   "why": "Highest score on the page (77): 4.1 stars from 186 reviews, $39.75."
+   "why": "Highest score on the page (77): 4.1 stars from 186 reviews, $39.75.",
+   "amazon_url": "https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Ring Alarm",
    "asin": "B07ZB2QLC2",
    "name": "Ring Alarm Contact Sensor (2nd gen)",
    "price": 10.99,
-   "why": "Highest score (72) among Ring picks: 4.7 stars from 29,688 reviews, $10.99."
+   "why": "Highest score (72) among Ring picks: 4.7 stars from 29,688 reviews, $10.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Sensor",
    "asin": "B0GR6BB2YT",
    "name": "Aeotec Door Window Sensor 8",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (73): 4.1 stars from 17 reviews, $39.99."
+   "why": "Highest score of the picks that fit this award (73): 4.1 stars from 17 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Hidden",
    "asin": "B082PT71MM",
    "name": "Aeotec Recessed Door Sensor 7",
    "price": 37.99,
-   "why": "Highest score of the picks that fit this award (69): 3.8 stars from 354 reviews, $37.99."
+   "why": "Highest score of the picks that fit this award (69): 3.8 stars from 354 reviews, $37.99.",
+   "amazon_url": "https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring's sensor is made for the Ring Alarm base station; Ring doesn't support other Z-Wave hubs.",
@@ -504,5 +508,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

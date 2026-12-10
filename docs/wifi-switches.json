@@ -38,21 +38,24 @@
    "asin": "B07724HNTX",
    "name": "Kasa HS210 kit",
    "price": 30.79,
-   "why": "Highest score on the page (96): 4.6 stars from 19,987 reviews, $30.79."
+   "why": "Highest score on the page (96): 4.6 stars from 19,987 reviews, $30.79.",
+   "amazon_url": "https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DHYLF7PQ",
    "name": "Tapo S500 (4-pack)",
    "price": 42.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $14.99 each): 4.6 stars from 896 reviews, $42.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $14.99 each): 4.6 stars from 896 reviews, $42.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for 3-Way",
    "asin": "B0D2X8HCQD",
    "name": "MOES Smart toggle switch",
    "price": 24.99,
-   "why": "Highest score of the picks that fit this award (78): 3.8 stars from 78 reviews, $24.99."
+   "why": "Highest score of the picks that fit this award (78): 3.8 stars from 78 reviews, $24.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -739,5 +742,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,28 +39,32 @@
    "asin": "B09J6MXJKT",
    "name": "Mopeka Pro Check",
    "price": 65.99,
-   "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $65.99."
+   "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $65.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FBSQV5HR",
    "name": "Senso4s Wireless Propane Tank Gauge",
    "price": 69.0,
-   "why": "Highest score (59) among the cheapest third of picks (up to $69.00 each): 3.7 stars from 30 reviews, $69.00."
+   "why": "Highest score (59) among the cheapest third of picks (up to $69.00 each): 3.7 stars from 30 reviews, $69.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FBSQV5HR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Tanks",
    "asin": "B0BKLFQ3CL",
    "name": "Mopeka PRO+ Long-Range",
    "price": 199.99,
-   "why": "Highest score of the picks that fit this award (77): 4.0 stars from 16 reviews, $199.99."
+   "why": "Highest score of the picks that fit this award (77): 4.0 stars from 16 reviews, $199.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BKLFQ3CL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Anywhere Alerts",
    "asin": "B0FCPN9JLW",
    "name": "Mopeka PRO+ Cellular and Bluetooth",
    "price": 199.99,
-   "why": "Highest score (77) among picks marked Yes for Range: 4.0 stars from 16 reviews, $199.99."
+   "why": "Highest score (77) among picks marked Yes for Range: 4.0 stars from 16 reviews, $199.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FCPN9JLW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "These sensors connect to your phone over Bluetooth. Mopeka's Wi-Fi bridge, sold separately, sends their readings to the app from anywhere.",
@@ -386,5 +390,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

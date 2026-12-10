@@ -39,21 +39,24 @@
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
    "price": 61.52,
-   "why": "Highest score on the page (85): 4.6 stars from 327 reviews, $61.52."
+   "why": "Highest score on the page (85): 4.6 stars from 327 reviews, $61.52.",
+   "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CC8KRB2N",
    "name": "Kasa KS225",
    "price": 22.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $22.99 each): 4.6 stars from 1,078 reviews, $22.99."
+   "why": "Highest score (71) among the cheapest third of picks (up to $22.99 each): 4.6 stars from 1,078 reviews, $22.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best No-Neutral",
    "asin": "B0F2N68K3C",
    "name": "Aqara H2 dimmer",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (75): 3.8 stars from 65 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (75): 3.8 stars from 65 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -784,5 +787,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,21 +39,24 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score on the page (91): 4.6 stars from 976 reviews, $38.99."
+   "why": "Highest score on the page (91): 4.6 stars from 976 reviews, $38.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0DNQ9DKBV",
    "name": "SwitchBot Relay Switch 1PM",
    "price": 14.99,
-   "why": "Highest score of the picks that fit this award (86): 4.5 stars from 277 reviews, $14.99."
+   "why": "Highest score of the picks that fit this award (86): 4.5 stars from 277 reviews, $14.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Dry Contact",
    "asin": "B0H8YW595V",
    "name": "Shelly 1 Gen4",
    "price": 27.99,
-   "why": "Highest score of the picks that fit this award (77): 4.4 stars from 43 reviews, $27.99."
+   "why": "Highest score of the picks that fit this award (77): 4.4 stars from 43 reviews, $27.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Matter relays work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey.",
@@ -529,5 +532,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

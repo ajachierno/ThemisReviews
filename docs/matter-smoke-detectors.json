@@ -38,21 +38,24 @@
    "asin": "B0GV4CWB6D",
    "name": "Heiman S1-TM",
    "price": 43.59,
-   "why": "Highest score on the page (69): 4.1 stars from 30 reviews, $43.59."
+   "why": "Highest score on the page (69): 4.1 stars from 30 reviews, $43.59.",
+   "amazon_url": "https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FVSVNJBY",
    "name": "Heiman Matter smoke detector",
    "price": 37.99,
-   "why": "Highest score (61) among the cheapest third of picks (up to $37.99 each): 3.6 stars from 92 reviews, $37.99."
+   "why": "Highest score (61) among the cheapest third of picks (up to $37.99 each): 3.6 stars from 92 reviews, $37.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best CO Alarm",
    "asin": "B0G135MZJY",
    "name": "Heiman C1-M CO alarm",
    "price": 45.59,
-   "why": "Highest score of the picks that fit this award (69): 3.7 stars from 28 reviews, $45.59."
+   "why": "Highest score of the picks that fit this award (69): 3.7 stars from 28 reviews, $45.59.",
+   "amazon_url": "https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "All three need a Thread border router; the listings name Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.",
@@ -294,5 +297,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

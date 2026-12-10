@@ -39,21 +39,24 @@
    "asin": "B0BXFBH6JR",
    "name": "Aeotec Range Extender Zi",
    "price": 29.49,
-   "why": "Highest score on the page (90): 4.5 stars from 184 reviews, $29.49."
+   "why": "Highest score on the page (90): 4.5 stars from 184 reviews, $29.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee Smart Plug (power monitoring)",
    "price": 12.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $14.99 each): 4.4 stars from 278 reviews, $12.99."
+   "why": "Highest score (87) among the cheapest third of picks (up to $14.99 each): 4.4 stars from 278 reviews, $12.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Use",
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3",
    "price": 14.99,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 81 reviews, $14.99."
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 81 reviews, $14.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Any mains-powered Zigbee device repeats the mesh; these are sold partly for that. The LinkTap extender only works with LinkTap's own gateway.",
@@ -390,5 +393,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

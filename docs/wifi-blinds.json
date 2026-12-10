@@ -38,14 +38,16 @@
    "asin": "B0BNHQJ95L",
    "name": "SwitchBot Blind Tilt 3-pack + Hub Mini",
    "price": 164.99,
-   "why": "Highest score on the page (85): 4.4 stars from 837 reviews, $164.99."
+   "why": "Highest score on the page (85): 4.4 stars from 837 reviews, $164.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget Motor",
    "asin": "B0H6ZQ6WVN",
    "name": "Aura SmartShade beaded-chain motor",
    "price": 99.0,
-   "why": "Highest score (76) among the cheapest third of picks (up to $99.00 each): 3.8 stars from 33 reviews, $99.00."
+   "why": "Highest score (76) among the cheapest third of picks (up to $99.00 each): 3.8 stars from 33 reviews, $99.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "SwitchBot Blind Tilt is Bluetooth; the included Hub Mini puts it on Wi-Fi. Smart Life (Tuya) devices work with Home Assistant's Tuya integration.",
@@ -388,5 +390,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

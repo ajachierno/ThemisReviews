@@ -39,21 +39,24 @@
    "asin": "B0CQX4JFV2",
    "name": "Minoston Mini Z-Wave 800 plug (repeater)",
    "price": 28.99,
-   "why": "Highest score on the page (88): 4.5 stars from 513 reviews, $28.99."
+   "why": "Highest score on the page (88): 4.5 stars from 513 reviews, $28.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Long Range Plug",
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR Smart Plug",
    "price": 35.95,
-   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 80 reviews, $35.95."
+   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 80 reviews, $35.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Ring Alarm",
    "asin": "B07ZB2VP4K",
    "name": "Ring Alarm Range Extender (2nd Gen)",
    "price": 14.99,
-   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,217 reviews, $14.99."
+   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,217 reviews, $14.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Every plug-in Z-Wave device repeats the mesh; the plugs here are sold partly as range extenders. The Ring extender only works inside a Ring Alarm system.",
@@ -388,5 +391,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

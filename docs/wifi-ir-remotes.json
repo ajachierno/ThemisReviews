@@ -39,21 +39,24 @@
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 49.99,
-   "why": "Highest score on the page (84): 4.0 stars from 3,395 reviews, $49.99."
+   "why": "Highest score on the page (84): 4.0 stars from 3,395 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0FNXCFN6J",
    "name": "Tapo H110 IR & IoT Hub",
    "price": 26.99,
-   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 223 reviews, $26.99."
+   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 223 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0872PPSGM",
    "name": "BroadLink RM4 mini with sensor cable",
    "price": 29.99,
-   "why": "Highest score of the picks that fit this award (80): 4.2 stars from 3,612 reviews, $29.99."
+   "why": "Highest score of the picks that fit this award (80): 4.2 stars from 3,612 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "BroadLink blasters have an official Home Assistant integration that runs locally. Smart Life (Tuya) blasters work with Home Assistant's Tuya integration.",
@@ -665,5 +668,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

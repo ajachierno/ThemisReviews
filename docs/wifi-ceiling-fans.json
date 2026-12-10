@@ -39,14 +39,16 @@
    "asin": "B0F1MVQ4HT",
    "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
    "price": 127.99,
-   "why": "Highest score on the page (95): 4.4 stars from 208 reviews, $127.99."
+   "why": "Highest score on the page (95): 4.4 stars from 208 reviews, $127.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0GR3WJL89",
    "name": "Linkind Matter Smart Ceiling Fan 52 in.",
    "price": 139.99,
-   "why": "Highest score (92) among picks that work with Apple Home: 4.7 stars from 37 reviews, $139.99."
+   "why": "Highest score (92) among picks that work with Apple Home: 4.7 stars from 37 reviews, $139.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -675,5 +677,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,14 +39,16 @@
    "asin": "B0FP886BVQ",
    "name": "IYILO 48 A hardwired",
    "price": 339.97,
-   "why": "Highest score on the page (91): 4.6 stars from 238 reviews, $339.97."
+   "why": "Highest score on the page (91): 4.6 stars from 238 reviews, $339.97.",
+   "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
    "price": 189.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,389 reviews, $189.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,389 reviews, $189.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Smart EV chargers run in their own apps; none of these listings name Alexa, Google, or Apple Home. Smart Life chargers work with Home Assistant's Tuya integration. All use J1772, so Tesla and other NACS cars need an adapter unless noted.",
@@ -633,5 +635,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

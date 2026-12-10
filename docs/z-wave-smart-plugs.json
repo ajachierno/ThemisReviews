@@ -39,28 +39,32 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR",
    "price": 35.95,
-   "why": "Highest score on the page (86): 4.8 stars from 80 reviews, $35.95."
+   "why": "Highest score on the page (86): 4.8 stars from 80 reviews, $35.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CGHR5NV1",
    "name": "Minoston Mini plug (800 Series LR)",
    "price": 27.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.6 stars from 119 reviews, $27.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.6 stars from 119 reviews, $27.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Outdoor",
    "asin": "B081DWCYP3",
    "name": "Minoston MP22Z outdoor plug (800 Series LR)",
    "price": 31.99,
-   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 884 reviews, $31.99."
+   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 884 reviews, $31.99.",
+   "amazon_url": "https://www.amazon.com/dp/B081DWCYP3?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Dual Outlet",
    "asin": "B0BHC73DLB",
    "name": "Zooz ZEN14 outdoor double",
    "price": 39.95,
-   "why": "Highest score of the picks that fit this award (81): 4.2 stars from 106 reviews, $39.95."
+   "why": "Highest score of the picks that fit this award (81): 4.2 stars from 106 reviews, $39.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -691,5 +695,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

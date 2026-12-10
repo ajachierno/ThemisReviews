@@ -38,21 +38,24 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 79.99,
-   "why": "Highest score on the page (85): 4.3 stars from 10,413 reviews, $79.99."
+   "why": "Highest score on the page (85): 4.3 stars from 10,413 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget Home Key",
    "asin": "B0CZNZGGS7",
    "name": "Aqara Smart Lock U50",
    "price": 99.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $99.99 each): 4.0 stars from 697 reviews, $99.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $99.99 each): 4.0 stars from 697 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Advanced",
    "asin": "B0FP7PBL1F",
    "name": "Kwikset Halo Select Plus",
    "price": 309.0,
-   "why": "Most of this page's scored features: 3.6 stars from 123 reviews, $309.00."
+   "why": "Most of this page's scored features: 3.6 stars from 123 reviews, $309.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -638,5 +641,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,21 +39,24 @@
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 24.9,
-   "why": "Highest score on the page (86): 4.0 stars from 265 reviews, $24.90."
+   "why": "Highest score on the page (86): 4.0 stars from 265 reviews, $24.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Battery-Powered",
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,053 reviews, $39.99."
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,053 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B0D5QPH3T6",
    "name": "Aqara FP1E",
    "price": 39.99,
-   "why": "Highest score (66) among Aqara picks: 4.0 stars from 516 reviews, $39.99."
+   "why": "Highest score (66) among Aqara picks: 4.0 stars from 516 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -677,5 +680,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

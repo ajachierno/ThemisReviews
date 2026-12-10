@@ -39,21 +39,24 @@
    "asin": "B0D6VZQBPF",
    "name": "Fusion Energy Monitor with 16 x 50 A sensors",
    "price": 139.99,
-   "why": "Highest score on the page (91): 4.4 stars from 239 reviews, $139.99."
+   "why": "Highest score on the page (91): 4.4 stars from 239 reviews, $139.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0C7B1LKDW",
    "name": "Emporia Vue 3 (whole-home only)",
    "price": 99.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $149.89 each): 4.5 stars from 247 reviews, $99.99."
+   "why": "Highest score (79) among the cheapest third of picks (up to $149.89 each): 4.5 stars from 247 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0FQ9ZNKBL",
    "name": "Refoss Monitor with 16 x 60 A sensors",
    "price": 169.99,
-   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $169.99."
+   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $169.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Refoss monitors have a native Home Assistant integration with local control. Emporia works through its own app; Home Assistant support for it is community-made.",
@@ -597,5 +600,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

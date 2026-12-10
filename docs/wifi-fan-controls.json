@@ -39,7 +39,8 @@
    "asin": "B086PSPP4X",
    "name": "Treatlife Fan + dimmer combo (2-pack)",
    "price": 75.99,
-   "why": "Highest score on the page (90): 4.4 stars from 1,431 reviews, $75.99."
+   "why": "Highest score on the page (90): 4.4 stars from 1,431 reviews, $75.99.",
+   "amazon_url": "https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "TP-Link Kasa and Tuya/Smart Life fan controls also have official Home Assistant integrations. Ring's Smart Fan Control isn't here because it connects over Amazon Sidewalk, not Wi-Fi.",
@@ -648,5 +649,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

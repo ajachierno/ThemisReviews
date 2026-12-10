@@ -39,28 +39,32 @@
    "asin": "B0DC8ZMR1P",
    "name": "Amazon Echo Show 8 (newest)",
    "price": 99.99,
-   "why": "Highest score on the page (93): 4.2 stars from 9,681 reviews, $99.99."
+   "why": "Highest score on the page (93): 4.2 stars from 9,681 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B09B2SBHQK",
    "name": "Amazon Echo Show 5 (newest)",
    "price": 64.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 74,742 reviews, $64.99."
+   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 74,742 reviews, $64.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Kitchens",
    "asin": "B0DC91H3JK",
    "name": "Amazon Echo Show 11 (newest)",
    "price": 154.99,
-   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 9,681 reviews, $154.99."
+   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 9,681 reviews, $154.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Control Panel",
    "asin": "B0BCR7M9KX",
    "name": "Amazon Echo Hub",
    "price": 129.99,
-   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,861 reviews, $129.99."
+   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,861 reviews, $129.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Echo displays run Alexa. Google doesn't sell Nest displays on Amazon, so every Nest Hub listing is a reseller or an import; we found none worth recommending.",
@@ -558,5 +562,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

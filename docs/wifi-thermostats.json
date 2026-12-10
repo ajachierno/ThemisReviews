@@ -38,21 +38,24 @@
    "asin": "B09XXS48P8",
    "name": "ecobee Smart Thermostat Premium",
    "price": 257.0,
-   "why": "Highest score on the page (94): 4.3 stars from 4,258 reviews, $257.00."
+   "why": "Highest score on the page (94): 4.3 stars from 4,258 reviews, $257.00.",
+   "amazon_url": "https://www.amazon.com/dp/B09XXS48P8?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B01NB1OB0I",
    "name": "Sensi ST55",
    "price": 100.0,
-   "why": "Highest score (70) among the cheapest third of picks (up to $100.00 each): 4.4 stars from 23,235 reviews, $100.00."
+   "why": "Highest score (70) among the cheapest third of picks (up to $100.00 each): 4.4 stars from 23,235 reviews, $100.00.",
+   "amazon_url": "https://www.amazon.com/dp/B01NB1OB0I?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Features",
    "asin": "B09XXTQPXC",
    "name": "ecobee Smart Thermostat Enhanced",
    "price": 184.97,
-   "why": "Most of this page's scored features: 4.4 stars from 3,831 reviews, $184.97."
+   "why": "Most of this page's scored features: 4.4 stars from 3,831 reviews, $184.97.",
+   "amazon_url": "https://www.amazon.com/dp/B09XXTQPXC?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "ecobee and Honeywell Home thermostats also have official Home Assistant integrations.",
@@ -674,5 +677,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

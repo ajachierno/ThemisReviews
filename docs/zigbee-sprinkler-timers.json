@@ -39,21 +39,24 @@
    "asin": "B0H3L2JVZP",
    "name": "SONOFF Hydro ONE (SWV-ZFU)",
    "price": 36.9,
-   "why": "Highest score on the page (80): 3.9 stars from 49 reviews, $36.90."
+   "why": "Highest score on the page (80): 3.9 stars from 49 reviews, $36.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0H3L2JVZP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0H3LB7234",
    "name": "SONOFF Hydro ONE Lite (SWV-ZNU)",
    "price": 24.9,
-   "why": "Highest score (70) among the cheapest third of picks (up to $24.90 each): 3.8 stars from 36 reviews, $24.90."
+   "why": "Highest score (70) among the cheapest third of picks (up to $24.90 each): 3.8 stars from 36 reviews, $24.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0H3LB7234?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Two-Zone",
    "asin": "B0H4VC5XRQ",
    "name": "SONOFF Hydro DUO (SWV-ZF2U)",
    "price": 46.5,
-   "why": "Highest score of the picks that fit this award (74): 3.5 stars from 21 reviews, $46.50."
+   "why": "Highest score of the picks that fit this award (74): 3.5 stars from 21 reviews, $46.50.",
+   "amazon_url": "https://www.amazon.com/dp/B0H4VC5XRQ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "These timers need a Zigbee hub: SONOFF's own gateways for the eWeLink app, a Tuya Zigbee gateway for Smart Life, or Home Assistant (ZHA or Zigbee2MQTT).",
@@ -365,5 +368,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

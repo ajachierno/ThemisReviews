@@ -39,28 +39,32 @@
    "asin": "B08W8GLPD5",
    "name": "Philips Hue Dimmer Switch V2",
    "price": 27.98,
-   "why": "Highest score on the page (97): 4.7 stars from 4,260 reviews, $27.98."
+   "why": "Highest score on the page (97): 4.7 stars from 4,260 reviews, $27.98.",
+   "amazon_url": "https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0G2LNPCP7",
    "name": "SONOFF Fusion SNZB-01M",
    "price": 19.9,
-   "why": "Highest score (92) among the cheapest third of picks (up to $19.99 each): 4.1 stars from 449 reviews, $19.90."
+   "why": "Highest score (92) among the cheapest third of picks (up to $19.99 each): 4.1 stars from 449 reviews, $19.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0B6LDPZ5M",
    "name": "Philips Hue Tap Dial Switch",
    "price": 70.39,
-   "why": "Highest score (97) among picks that work with Home Assistant: 4.7 stars from 981 reviews, $70.39."
+   "why": "Highest score (97) among picks that work with Home Assistant: 4.7 stars from 981 reviews, $70.39.",
+   "amazon_url": "https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B0FCZRXH8Z",
    "name": "Philips Hue Smart Button",
    "price": 32.99,
-   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,260 reviews, $32.99."
+   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,260 reviews, $32.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -680,5 +684,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

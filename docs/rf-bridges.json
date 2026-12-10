@@ -39,28 +39,32 @@
    "asin": "B0BMKB3L47",
    "name": "RTL-SDR Blog V3 + dipole antenna kit",
    "price": 47.95,
-   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,510 reviews, $47.95."
+   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,510 reviews, $47.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget SDR",
    "asin": "B0BMKZCKTF",
    "name": "RTL-SDR Blog V3 (dongle only)",
    "price": 37.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,148 reviews, $37.95."
+   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,148 reviews, $37.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best RF Bridge",
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 3,389 reviews, $49.99."
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 3,389 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium SDR",
    "asin": "B01GDN1T4S",
    "name": "Nooelec NESDR SMArt v5 bundle",
    "price": 59.95,
-   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,039 reviews, $59.95."
+   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,039 reviews, $59.95.",
+   "amazon_url": "https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "SDR receivers feed Home Assistant through rtl_433, a community add-on rather than an official integration. Broadlink and Tuya hubs have official Home Assistant integrations.",
@@ -621,5 +625,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

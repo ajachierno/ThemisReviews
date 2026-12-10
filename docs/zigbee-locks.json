@@ -38,14 +38,16 @@
    "asin": "B0BZSD2L1W",
    "name": "Aqara Smart Lock U100",
    "price": 124.99,
-   "why": "Highest score on the page (84): 4.1 stars from 2,619 reviews, $124.99."
+   "why": "Highest score on the page (84): 4.1 stars from 2,619 reviews, $124.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Retrofit",
    "asin": "B09HYYZH6R",
    "name": "Kwikset Convert (Zigbee 3.0)",
    "price": 95.0,
-   "why": "Highest score of the picks that fit this award (63): 3.7 stars from 53 reviews, $95.00."
+   "why": "Highest score of the picks that fit this award (63): 3.7 stars from 53 reviews, $95.00.",
+   "amazon_url": "https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -342,5 +344,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

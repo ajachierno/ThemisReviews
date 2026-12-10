@@ -39,28 +39,32 @@
    "asin": "B0HDS4CTKS",
    "name": "RAINPOINT 2-zone with flow meter (HWG023 gateway)",
    "price": 95.99,
-   "why": "Highest score on the page (97): 4.9 stars from 67 reviews, $95.99."
+   "why": "Highest score on the page (97): 4.9 stars from 67 reviews, $95.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0H11D2TS9",
    "name": "GoveeLife H5901 with gateway",
    "price": 49.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $49.99 each): 4.2 stars from 145 reviews, $49.99."
+   "why": "Highest score (80) among the cheapest third of picks (up to $49.99 each): 4.2 stars from 145 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Water Tracking",
    "asin": "B09PNND4ZQ",
    "name": "RAINPOINT 2-zone Wi-Fi timer with hub",
    "price": 89.99,
-   "why": "Highest score of the picks that fit this award (89): 4.3 stars from 956 reviews, $89.99."
+   "why": "Highest score of the picks that fit this award (89): 4.3 stars from 956 reviews, $89.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Zone",
    "asin": "B0B1QWVQPY",
    "name": "Orbit B-hyve XD 4-port",
    "price": 72.75,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,923 reviews, $72.75."
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,923 reviews, $72.75.",
+   "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Smart Life / Tuya timers also have an official Home Assistant integration. Most timers here talk to a plug-in gateway over Bluetooth or their own radio; the gateway connects to Wi-Fi.",
@@ -723,5 +727,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

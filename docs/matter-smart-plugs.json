@@ -38,21 +38,24 @@
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M outdoor",
    "price": 23.99,
-   "why": "Highest score on the page (83): 4.5 stars from 1,170 reviews, $23.99."
+   "why": "Highest score on the page (83): 4.5 stars from 1,170 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Energy Monitoring",
    "asin": "B0DKGBP38V",
    "name": "Tapo P110M (2-pack)",
    "price": 21.99,
-   "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 780 reviews, $21.99."
+   "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 780 reviews, $21.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Outdoor",
    "asin": "B07X52W1J8",
    "name": "Minoston Matter outdoor plug",
    "price": 19.99,
-   "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,846 reviews, $19.99."
+   "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,846 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -703,5 +706,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -38,14 +38,16 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 39.99,
-   "why": "Highest score on the page (80): 3.6 stars from 1,053 reviews, $39.99."
+   "why": "Highest score on the page (80): 3.6 stars from 1,053 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Rated",
    "asin": "B0G8HN5THR",
    "name": "meross MS605",
    "price": 51.99,
-   "why": "Highest star rating on the page: 3.8 stars from 31 reviews, $51.99."
+   "why": "Highest star rating on the page: 3.8 stars from 31 reviews, $51.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -255,5 +257,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -38,14 +38,16 @@
    "asin": "B0B7S1HMPC",
    "name": "Reolink Video Doorbell PoE V2",
    "price": 119.99,
-   "why": "Highest score on the page (95): 4.4 stars from 1,597 reviews, $119.99."
+   "why": "Highest score on the page (95): 4.4 stars from 1,597 reviews, $119.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CZLFJKYB",
    "name": "BOIFUN Wireless video doorbell",
    "price": 44.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $44.99 each): 4.3 stars from 3,979 reviews, $44.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $44.99 each): 4.3 stars from 3,979 reviews, $44.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -685,5 +687,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -37,21 +37,24 @@
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
    "price": 12.99,
-   "why": "Highest score on the page (95): 4.4 stars from 278 reviews, $12.99."
+   "why": "Highest score on the page (95): 4.4 stars from 278 reviews, $12.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DXQF3NQ7",
    "name": "NOUS Zigbee smart plug (energy)",
    "price": 11.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $12.99 each): 4.5 stars from 43 reviews, $11.99."
+   "why": "Highest score (87) among the cheapest third of picks (up to $12.99 each): 4.5 stars from 43 reviews, $11.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Hue Homes",
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug (2-pack)",
    "price": 74.99,
-   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,412 reviews, $74.99."
+   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,412 reviews, $74.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -636,5 +639,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

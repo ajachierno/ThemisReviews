@@ -39,14 +39,16 @@
    "asin": "B0CV8RXT5W",
    "name": "Zooz ZEN37 800LR",
    "price": 46.95,
-   "why": "Highest score on the page (83): 4.3 stars from 77 reviews, $46.95."
+   "why": "Highest score on the page (83): 4.3 stars from 77 reviews, $46.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0CV8RXT5W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Battery Remote",
    "asin": "B08TMWLY74",
    "name": "Zooz ZEN34 800LR",
    "price": 37.95,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 414 reviews, $37.95."
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 414 reviews, $37.95.",
+   "amazon_url": "https://www.amazon.com/dp/B08TMWLY74?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Scene control needs a hub that supports multi-tap Central Scene events; the icons show the platforms each listing names.",
@@ -277,5 +279,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

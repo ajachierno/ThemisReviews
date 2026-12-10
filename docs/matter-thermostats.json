@@ -38,21 +38,24 @@
    "asin": "B0G25F5XC1",
    "name": "Aqara Smart Thermostat W200",
    "price": 119.99,
-   "why": "Highest score on the page (85): 4.2 stars from 292 reviews, $119.99."
+   "why": "Highest score on the page (85): 4.2 stars from 292 reviews, $119.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FCY3Z1S5",
    "name": "meross Matter baseboard thermostat",
    "price": 65.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $66.99 each): 4.2 stars from 130 reviews, $65.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $66.99 each): 4.2 stars from 130 reviews, $65.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Capable",
    "asin": "B0D5BGST5N",
    "name": "Google Nest Learning Thermostat (4th gen)",
    "price": 229.99,
-   "why": "Most of this page's scored features: 4.4 stars from 2,756 reviews, $229.99."
+   "why": "Most of this page's scored features: 4.4 stars from 2,756 reviews, $229.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -564,5 +567,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

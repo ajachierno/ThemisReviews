@@ -39,14 +39,16 @@
    "asin": "B0GSXQFW4C",
    "name": "Govee 20-inch RGBIC Fandelier",
    "price": 189.99,
-   "why": "Highest score on the page (87): 4.3 stars from 167 reviews, $189.99."
+   "why": "Highest score on the page (87): 4.3 stars from 167 reviews, $189.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GR3WJL89",
    "name": "Linkind Matter 52-inch Smart Ceiling Fan",
    "price": 139.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.7 stars from 37 reviews, $139.99."
+   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.7 stars from 37 reviews, $139.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Only listings that name Matter are included. Several other smart fans use the phrase \"no matter where you are\", which is not Matter support.",
@@ -269,5 +271,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,21 +39,24 @@
    "asin": "B0D8T53CQ5",
    "name": "ELEGOO ESP-32 dev boards (3-pack)",
    "price": 16.99,
-   "why": "Highest score on the page (84): 4.7 stars from 582 reviews, $16.99."
+   "why": "Highest score on the page (84): 4.7 stars from 582 reviews, $16.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B08D5ZD528",
    "name": "Aitrip ESP-WROOM-32 board",
    "price": 16.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,294 reviews, $16.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,294 reviews, $16.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Ethernet (PoE)",
    "asin": "B0DKXFB7PW",
    "name": "UeeKKoo ESP32-S3 PoE Ethernet board",
    "price": 30.71,
-   "why": "Highest score of the picks that fit this award (74): 4.6 stars from 51 reviews, $30.71."
+   "why": "Highest score of the picks that fit this award (74): 4.6 stars from 51 reviews, $30.71.",
+   "amazon_url": "https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Bluetooth proxies run ESPHome and work only with Home Assistant.",
@@ -681,5 +684,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

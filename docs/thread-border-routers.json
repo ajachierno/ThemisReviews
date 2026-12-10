@@ -39,28 +39,32 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 119.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $119.99."
+   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $119.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,094 reviews, $49.99."
+   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,094 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 59.49,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $59.49."
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $59.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
    "price": 42.9,
-   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $42.90."
+   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 766 reviews, $42.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "The icons show which platform each border router serves. Sticks need Home Assistant's OpenThread Border Router add-on.",
@@ -591,5 +595,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

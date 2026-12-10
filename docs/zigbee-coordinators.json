@@ -39,21 +39,24 @@
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
    "price": 42.9,
-   "why": "Highest score on the page (86): 4.3 stars from 766 reviews, $42.90."
+   "why": "Highest score on the page (86): 4.3 stars from 766 reviews, $42.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Zigbee + Thread",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
    "price": 35.9,
-   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 848 reviews, $35.90."
+   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 848 reviews, $35.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best No-Computer Hub",
    "asin": "B016H0QZ7I",
    "name": "Philips Hue Bridge",
    "price": 55.0,
-   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,449 reviews, $55.00."
+   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,449 reviews, $55.00.",
+   "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "For USB and network coordinators, the icons show the hub software they work with. For full hubs, they show the platforms the hub connects to.",
@@ -604,5 +607,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

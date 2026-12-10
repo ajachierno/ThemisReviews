@@ -39,21 +39,24 @@
    "asin": "B0FQVC4RF5",
    "name": "EcoFlow DELTA 3 Classic",
    "price": 529.0,
-   "why": "Highest score on the page (97): 4.7 stars from 1,446 reviews, $529.00."
+   "why": "Highest score on the page (97): 4.7 stars from 1,446 reviews, $529.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0C1SMJTDT",
    "name": "BLUETTI AC180",
    "price": 499.0,
-   "why": "Highest score (89) among the cheapest third of picks (up to $499.00 each): 4.5 stars from 2,687 reviews, $499.00."
+   "why": "Highest score (89) among the cheapest third of picks (up to $499.00 each): 4.5 stars from 2,687 reviews, $499.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Backup",
    "asin": "B0F42CSQWG",
    "name": "BLUETTI Elite 100 V2",
    "price": 549.0,
-   "why": "Highest score (96) among picks marked Yes for UPS switchover: 4.5 stars from 1,877 reviews, $549.00."
+   "why": "Highest score (96) among picks marked Yes for UPS switchover: 4.5 stars from 1,877 reviews, $549.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "All of these connect to their maker's app for monitoring and settings. None of the listings name Alexa, Google, or Home Assistant.",
@@ -546,5 +549,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

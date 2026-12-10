@@ -39,21 +39,24 @@
    "asin": "B0F7XHV4DZ",
    "name": "Reolink Elite Floodlight Wi-Fi 4K",
    "price": 269.99,
-   "why": "Highest score on the page (93): 4.2 stars from 551 reviews, $269.99."
+   "why": "Highest score on the page (93): 4.2 stars from 551 reviews, $269.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0C9W1K5Y8",
    "name": "Wyze Floodlight Camera v2",
    "price": 74.95,
-   "why": "Highest score (89) among the cheapest third of picks (up to $97.99 each): 4.2 stars from 3,117 reviews, $74.95."
+   "why": "Highest score (89) among the cheapest third of picks (up to $97.99 each): 4.2 stars from 3,117 reviews, $74.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best High-Resolution",
    "asin": "B0B9TTCVS8",
    "name": "Wyze Floodlight Camera Pro",
    "price": 109.98,
-   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,985 reviews, $109.98."
+   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,985 reviews, $109.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring, Blink, Reolink, and Tapo cameras have official Home Assistant integrations.",
@@ -612,5 +615,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

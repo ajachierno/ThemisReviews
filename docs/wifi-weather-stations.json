@@ -39,14 +39,16 @@
    "asin": "B01N5TEHLI",
    "name": "Ambient Weather WS-2902",
    "price": 169.99,
-   "why": "Highest score on the page (95): 4.4 stars from 13,199 reviews, $169.99."
+   "why": "Highest score on the page (95): 4.4 stars from 13,199 reviews, $169.99.",
+   "amazon_url": "https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
    "price": 127.49,
-   "why": "Highest score (88) among the cheapest third of picks (up to $129.97 each): 4.2 stars from 576 reviews, $127.49."
+   "why": "Highest score (88) among the cheapest third of picks (up to $129.97 each): 4.2 stars from 576 reviews, $127.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ambient Weather and Tempest stations have official Home Assistant integrations.",
@@ -605,5 +607,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

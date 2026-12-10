@@ -39,21 +39,24 @@
    "asin": "B082KGF6FX",
    "name": "Reolink RLK16-800B8 (16-channel, 8 x 4K)",
    "price": 1069.99,
-   "why": "Highest score on the page (95): 4.4 stars from 1,593 reviews, $1,069.99."
+   "why": "Highest score on the page (95): 4.4 stars from 1,593 reviews, $1,069.99.",
+   "amazon_url": "https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CF9Y9WMK",
    "name": "Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)",
    "price": 349.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $299.96 each): 4.2 stars from 554 reviews, $349.99."
+   "why": "Highest score (87) among the cheapest third of picks (up to $299.96 each): 4.2 stars from 554 reviews, $349.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best 4K",
    "asin": "B07W4WBKKJ",
    "name": "Reolink RLK8-800B6 (8-channel, 6 x 4K)",
    "price": 755.99,
-   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 918 reviews, $755.99."
+   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 918 reviews, $755.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Reolink systems have an official Home Assistant integration. Most NVR systems also expose RTSP streams for other software.",
@@ -623,5 +626,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

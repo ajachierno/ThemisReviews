@@ -39,21 +39,24 @@
    "asin": "B0H5BR6R7Z",
    "name": "Blemil 5.5\" smart monitor",
    "price": 99.99,
-   "why": "Highest score on the page (91): 4.6 stars from 147 reviews, $99.99."
+   "why": "Highest score on the page (91): 4.6 stars from 147 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Smart Features",
    "asin": "B0H5BVB9CY",
    "name": "ARENTI C3 kit (PTZ)",
    "price": 79.99,
-   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 50 reviews, $79.99."
+   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 50 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H5BVB9CY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget (App Only)",
    "asin": "B09Y8TLP25",
    "name": "Tapo C210",
    "price": 30.89,
-   "why": "Highest score (88) among the cheapest third of picks (up to $62.99 each): 4.5 stars from 23,851 reviews, $30.89."
+   "why": "Highest score (88) among the cheapest third of picks (up to $62.99 each): 4.5 stars from 23,851 reviews, $30.89.",
+   "amazon_url": "https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Baby monitors mostly live in their own apps. Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -601,5 +604,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

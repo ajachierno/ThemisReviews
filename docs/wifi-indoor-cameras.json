@@ -38,28 +38,32 @@
    "asin": "B0D7XPXCSL",
    "name": "Tapo C211 (2-pack)",
    "price": 44.99,
-   "why": "Highest score on the page (96): 4.5 stars from 24,007 reviews, $44.99."
+   "why": "Highest score on the page (96): 4.5 stars from 24,007 reviews, $44.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0BXMSS8Z7",
    "name": "Kasa EC71",
    "price": 20.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $24.99 each): 4.4 stars from 34,580 reviews, $20.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $24.99 each): 4.4 stars from 34,580 reviews, $20.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Alexa",
    "asin": "B0DJVGZQW7",
    "name": "eufy Indoor Cam E30 (4K)",
    "price": 59.99,
-   "why": "Highest score (95) among picks that work with Amazon Alexa: 4.4 stars from 2,654 reviews, $59.99."
+   "why": "Highest score (95) among picks that work with Amazon Alexa: 4.4 stars from 2,654 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DJVGZQW7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best No Subscription",
    "asin": "B07X81M2D2",
    "name": "Reolink E1 (4MP)",
    "price": 35.99,
-   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 18,970 reviews, $35.99."
+   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 18,970 reviews, $35.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring, Blink, and Reolink cameras also have official Home Assistant integrations.",
@@ -537,5 +541,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,14 +39,16 @@
    "asin": "B0FKH3PQT1",
    "name": "SwitchBot Curtain Opener 2-pack with Hub Mini",
    "price": 199.99,
-   "why": "Highest score on the page (89): 4.3 stars from 58 reviews, $199.99."
+   "why": "Highest score on the page (89): 4.3 stars from 58 reviews, $199.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FB38TSRV",
    "name": "SwitchBot Curtain Opener 2-pack with Remote",
    "price": 152.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $76.50 each): 4.1 stars from 262 reviews, $152.99."
+   "why": "Highest score (84) among the cheapest third of picks (up to $76.50 each): 4.1 stars from 262 reviews, $152.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "SwitchBot robots run on Bluetooth and connect to Wi-Fi, voice assistants, and Matter through a SwitchBot hub.",
@@ -300,5 +302,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

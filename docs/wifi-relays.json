@@ -39,28 +39,32 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score on the page (90): 4.6 stars from 976 reviews, $38.99."
+   "why": "Highest score on the page (90): 4.6 stars from 976 reviews, $38.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DGXMZ9GD",
    "name": "SONOFF MINI-D (Matter)",
    "price": 14.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,196 reviews, $14.90."
+   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,196 reviews, $14.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0F9LJYSQS",
    "name": "Shelly 1PM Mini Gen4 (2-pack)",
    "price": 54.86,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 498 reviews, $54.86."
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 498 reviews, $54.86.",
+   "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Low-Voltage DIY",
    "asin": "B0D8YPW46Y",
    "name": "Shelly 1 Gen3",
    "price": 22.99,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,484 reviews, $22.99."
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,484 reviews, $22.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Shelly relays also have an official Home Assistant integration that runs locally. Tuya/Smart Life relays work with Home Assistant's Tuya integration.",
@@ -644,5 +648,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

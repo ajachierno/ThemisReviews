@@ -39,28 +39,32 @@
    "asin": "B07SKCGMY7",
    "name": "Genie StealthDrive Connect 7155-TKV",
    "price": 339.99,
-   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $339.99."
+   "why": "Highest score on the page (90): 4.4 stars from 5,111 reviews, $339.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FQYM9DQS",
    "name": "Chamberlain Belt Drive myQ Opener 1/2 HP",
    "price": 219.0,
-   "why": "Highest score (83) among the cheapest third of picks (up to $229.72 each): 4.4 stars from 235 reviews, $219.00."
+   "why": "Highest score (83) among the cheapest third of picks (up to $229.72 each): 4.4 stars from 235 reviews, $219.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best with Camera",
    "asin": "B0FQYSF58M",
    "name": "Chamberlain Belt Drive myQ Opener 3/4 HP with camera",
    "price": 252.79,
-   "why": "Highest score (87) among picks marked Yes for Camera: 4.3 stars from 307 reviews, $252.79."
+   "why": "Highest score (87) among picks marked Yes for Camera: 4.3 stars from 307 reviews, $252.79.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B0C7K97GX2",
    "name": "Chamberlain Wall Mount myQ Opener",
    "price": 527.4,
-   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 658 reviews, $527.40."
+   "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 658 reviews, $527.40.",
+   "amazon_url": "https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Chamberlain, LiftMaster, and Craftsman openers use the myQ app. Genie openers use Aladdin Connect, which also has an official Home Assistant integration.",
@@ -654,5 +658,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

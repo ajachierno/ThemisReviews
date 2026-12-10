@@ -38,21 +38,24 @@
    "asin": "B0CHSK6M21",
    "name": "Tapo MagCam C425",
    "price": 54.99,
-   "why": "Highest score on the page (93): 4.2 stars from 3,948 reviews, $54.99."
+   "why": "Highest score on the page (93): 4.2 stars from 3,948 reviews, $54.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Popular",
    "asin": "B0BWSPP9HH",
    "name": "Wyze Cam Pan v3",
    "price": 52.98,
-   "why": "Most Amazon reviews on the page: 4.3 stars from 33,937 reviews, $52.98."
+   "why": "Most Amazon reviews on the page: 4.3 stars from 33,937 reviews, $52.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Image",
    "asin": "B0FP2FKZ5Z",
    "name": "eufy SoloCam E42",
    "price": 119.96,
-   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 1,541 reviews, $119.96."
+   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 1,541 reviews, $119.96.",
+   "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring and Reolink cameras also have official Home Assistant integrations.",
@@ -655,5 +658,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

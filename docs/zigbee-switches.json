@@ -38,14 +38,16 @@
    "asin": "B08X3JJD3Z",
    "name": "MOES Zigbee touch switch (no neutral)",
    "price": 29.99,
-   "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 67 reviews, $29.99."
+   "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 67 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0F6T5JCZL",
    "name": "Martin Jerry RP-ZB-S01",
    "price": 24.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $24.99 each): 3.6 stars from 95 reviews, $24.99."
+   "why": "Highest score (77) among the cheapest third of picks (up to $24.99 each): 3.6 stars from 95 reviews, $24.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Brand-hub switches (Aqara, MOES, SONOFF) are shown with the systems their listings name.",
@@ -666,5 +668,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

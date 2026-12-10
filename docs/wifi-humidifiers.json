@@ -39,21 +39,24 @@
    "asin": "B0DT48R3BR",
    "name": "Dreo HM717S Smart Humidifier 8L",
    "price": 99.92,
-   "why": "Highest score on the page (96): 4.5 stars from 1,041 reviews, $99.92."
+   "why": "Highest score on the page (96): 4.5 stars from 1,041 reviews, $99.92.",
+   "amazon_url": "https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GR99R7XD",
    "name": "Levoit Smart Humidifier 6.2L",
    "price": 67.98,
-   "why": "Highest score (82) among the cheapest third of picks (up to $67.98 each): 4.4 stars from 45,523 reviews, $67.98."
+   "why": "Highest score (82) among the cheapest third of picks (up to $67.98 each): 4.4 stars from 45,523 reviews, $67.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0GR99R7XD?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Large Rooms",
    "asin": "B0DHRD584W",
    "name": "GoveeLife Smart Humidifier 6L",
    "price": 99.99,
-   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 611 reviews, $99.99."
+   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 611 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DHRD584W?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Levoit (VeSync) humidifiers work with Home Assistant's official VeSync integration; their listings here don't name Alexa or Google.",
@@ -668,5 +671,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,21 +39,24 @@
    "asin": "B0F5LNYTR7",
    "name": "Tapo P316M Smart Power Strip",
    "price": 59.99,
-   "why": "Highest score on the page (96): 4.5 stars from 372 reviews, $59.99."
+   "why": "Highest score on the page (96): 4.5 stars from 372 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B083JKSSR5",
    "name": "Kasa KP303 Smart Power Strip",
    "price": 34.69,
-   "why": "Highest score (78) among the cheapest third of picks (up to $34.99 each): 4.6 stars from 25,016 reviews, $34.69."
+   "why": "Highest score (78) among the cheapest third of picks (up to $34.99 each): 4.6 stars from 25,016 reviews, $34.69.",
+   "amazon_url": "https://www.amazon.com/dp/B083JKSSR5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0CYGSFFFW",
    "name": "Tapo P306 Outlet Extender",
    "price": 39.99,
-   "why": "Highest score (84) among picks that work with Apple Home: 4.5 stars from 668 reviews, $39.99."
+   "why": "Highest score (84) among picks that work with Apple Home: 4.5 stars from 668 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Kasa and Tapo strips have an official TP-Link integration in Home Assistant; Smart Life (Tuya) strips work with its Tuya integration.",
@@ -606,5 +609,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

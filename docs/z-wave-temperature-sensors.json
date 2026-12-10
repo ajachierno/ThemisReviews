@@ -39,21 +39,24 @@
    "asin": "B0B3G9Z4LJ",
    "name": "Zooz ZSE44 800LR",
    "price": 44.95,
-   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 136 reviews, $44.95."
+   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 136 reviews, $44.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GR6BB2YT",
    "name": "Aeotec Door Window Sensor 8",
    "price": 39.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $39.99 each): 4.1 stars from 17 reviews, $39.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $39.99 each): 4.1 stars from 17 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multisensor",
    "asin": "B09GDL6BGY",
    "name": "Zooz Q Sensor ZSE11 800LR",
    "price": 46.95,
-   "why": "Highest score of the picks that fit this award (85): 3.6 stars from 127 reviews, $46.95."
+   "why": "Highest score of the picks that fit this award (85): 3.6 stars from 127 reviews, $46.95.",
+   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -569,5 +572,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

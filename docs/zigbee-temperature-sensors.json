@@ -39,14 +39,16 @@
    "asin": "B0G56QWSSZ",
    "name": "SONOFF SNZB-02DR2 AirGuard TH",
    "price": 14.9,
-   "why": "Highest score on the page (95): 4.4 stars from 842 reviews, $14.90."
+   "why": "Highest score on the page (95): 4.4 stars from 842 reviews, $14.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FCG88WW6",
    "name": "SONOFF SNZB-02WD",
    "price": 19.9,
-   "why": "Highest score (90) among the cheapest third of picks (up to $19.90 each): 4.4 stars from 653 reviews, $19.90."
+   "why": "Highest score (90) among the cheapest third of picks (up to $19.90 each): 4.4 stars from 653 reviews, $19.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -732,5 +734,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

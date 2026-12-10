@@ -39,14 +39,16 @@
    "asin": "B0921F1KVY",
    "name": "Zooz ZEN76 800LR",
    "price": 43.95,
-   "why": "Highest score on the page (95): 4.4 stars from 214 reviews, $43.95."
+   "why": "Highest score on the page (95): 4.4 stars from 214 reviews, $43.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FX3CTLW2",
    "name": "UltraPro 800 Series LR paddle",
    "price": 24.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 98 reviews, $24.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 98 reviews, $24.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -745,5 +747,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

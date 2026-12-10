@@ -39,21 +39,24 @@
    "asin": "B0F82HR8QZ",
    "name": "UGREEN FineTrack (4-pack)",
    "price": 20.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $5.25 each): 4.4 stars from 6,357 reviews, $20.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $5.25 each): 4.4 stars from 6,357 reviews, $20.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Samsung",
    "asin": "B0CCBXRYRC",
    "name": "Samsung Galaxy SmartTag2",
    "price": 25.0,
-   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,569 reviews, $25.00."
+   "why": "Highest score (90) among picks that work with SmartThings: 4.4 stars from 12,569 reviews, $25.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Mixed Households",
    "asin": "B0FLKG9NWT",
    "name": "Chipolo LOOP",
    "price": 33.15,
-   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 740 reviews, $33.15."
+   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 740 reviews, $33.15.",
+   "amazon_url": "https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Trackers report to phone networks (Apple Find My, Google Find Hub, SmartThings Find, or Tile), not to smart home hubs. Samsung's SmartTag2 is the exception: it can also trigger SmartThings devices.",
@@ -582,5 +585,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

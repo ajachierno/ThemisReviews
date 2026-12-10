@@ -38,21 +38,24 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Bulb T2",
    "price": 23.99,
-   "why": "Highest score on the page (86): 4.1 stars from 243 reviews, $23.99."
+   "why": "Highest score on the page (86): 4.1 stars from 243 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0FGK5D33V",
    "name": "Nanoleaf Essentials A19 (2-pack)",
    "price": 21.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $10.99 each): 4.2 stars from 1,606 reviews, $21.99."
+   "why": "Highest score (80) among the cheapest third of picks (up to $10.99 each): 4.2 stars from 1,606 reviews, $21.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Bulb",
    "asin": "B0CW1RBHGS",
    "name": "Linkind Matter 1600 lm",
    "price": 22.0,
-   "why": "Highest score of the picks that fit this award (83): 4.6 stars from 172 reviews, $22.00."
+   "why": "Highest score of the picks that fit this award (83): 4.6 stars from 172 reviews, $22.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -724,5 +727,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

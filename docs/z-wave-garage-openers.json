@@ -39,14 +39,16 @@
    "asin": "B0846DZJD8",
    "name": "Zooz ZEN16 MultiRelay 800LR",
    "price": 42.95,
-   "why": "Highest score on the page (83): 4.6 stars from 508 reviews, $42.95."
+   "why": "Highest score on the page (83): 4.6 stars from 508 reviews, $42.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best All-in-One",
    "asin": "B0FXYWJ47K",
    "name": "GoControl GD00Z-7 Smart Garage Door Controller",
    "price": 65.0,
-   "why": "Highest score of the picks that fit this award (60): 4.5 stars from 2 reviews, $65.00."
+   "why": "Highest score of the picks that fit this award (60): 4.5 stars from 2 reviews, $65.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FXYWJ47K?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Zooz relays need a separate tilt or contact sensor to report whether the door is open.",
@@ -335,5 +337,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

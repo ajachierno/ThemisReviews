@@ -38,14 +38,16 @@
    "asin": "B0CYP7KNR6",
    "name": "Aqara Curtain Motor E1 (Rod)",
    "price": 99.99,
-   "why": "Highest score on the page (68): 4.2 stars from 35 reviews, $99.99."
+   "why": "Highest score on the page (68): 4.2 stars from 35 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CYP7KNR6?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Zigbee2MQTT",
    "asin": "B0DS6XY9H4",
    "name": "DILANG Zigbee Curtain Robot",
    "price": 52.99,
-   "why": "Highest score of the picks that fit this award (56): 3.0 stars from 11 reviews, $52.99."
+   "why": "Highest score of the picks that fit this award (56): 3.0 stars from 11 reviews, $52.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Aqara's E1 motors need an Aqara hub, which brings them to Apple Home, Google Home, and Alexa.",
@@ -201,5 +203,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

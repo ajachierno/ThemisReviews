@@ -39,14 +39,16 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 39.99,
-   "why": "Highest score on the page (82): 3.6 stars from 1,053 reviews, $39.99."
+   "why": "Highest score on the page (82): 3.6 stars from 1,053 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GS5F4V6R",
    "name": "THIRDREALITY Smart Night Light-T",
    "price": 19.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 53 reviews, $19.99."
+   "why": "Highest score (71) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 53 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -449,5 +451,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

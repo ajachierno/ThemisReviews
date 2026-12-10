@@ -39,21 +39,24 @@
    "asin": "B0GTV1R5JY",
    "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
    "price": 66.99,
-   "why": "Highest score on the page (96): 4.6 stars from 195 reviews, $66.99."
+   "why": "Highest score on the page (96): 4.6 stars from 195 reviews, $66.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0G7VC5D3F",
    "name": "X-Sense Temperature and humidity monitor kit",
    "price": 38.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $38.99 each): 4.4 stars from 574 reviews, $38.99."
+   "why": "Highest score (88) among the cheapest third of picks (up to $38.99 each): 4.4 stars from 574 reviews, $38.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Sensor Kit",
    "asin": "B0CZ8ZSP67",
    "name": "MOCREO Freezer alarm kit (H5Lite hub)",
    "price": 59.99,
-   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 2,155 reviews, $59.99."
+   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 2,155 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Govee's Bluetooth sensors, YoLink, SwitchBot, and Tuya/Smart Life devices also have official Home Assistant integrations.",
@@ -663,5 +666,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

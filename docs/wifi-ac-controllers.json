@@ -38,21 +38,24 @@
    "asin": "B0C7VMZ9FG",
    "name": "Cielo Breez Max",
    "price": 114.1,
-   "why": "Highest score on the page (96): 4.6 stars from 1,118 reviews, $114.10."
+   "why": "Highest score on the page (96): 4.6 stars from 1,118 reviews, $114.10.",
+   "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0BMTRCNG3",
    "name": "Cielo Breez Lite",
    "price": 61.2,
-   "why": "Highest score (88) among the cheapest third of picks (up to $61.20 each): 4.5 stars from 742 reviews, $61.20."
+   "why": "Highest score (88) among the cheapest third of picks (up to $61.20 each): 4.5 stars from 742 reviews, $61.20.",
+   "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B07MTGD3D9",
    "name": "Sensibo Sky",
    "price": 89.0,
-   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,069 reviews, $89.00."
+   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,069 reviews, $89.00.",
+   "amazon_url": "https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Sensibo has an official Home Assistant integration. Cielo names Home Assistant on the Breez Max listing. Smart Life (Tuya) controllers work with Home Assistant's Tuya integration.",
@@ -510,5 +513,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

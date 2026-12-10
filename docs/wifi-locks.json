@@ -38,28 +38,32 @@
    "asin": "B0FD3WMV2T",
    "name": "Wyze Lock Bolt v2",
    "price": 79.0,
-   "why": "Highest score on the page (88): 4.6 stars from 1,646 reviews, $79.00."
+   "why": "Highest score on the page (88): 4.6 stars from 1,646 reviews, $79.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0F6N86ZTM",
    "name": "Veise VE012W",
    "price": 53.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $79.97 each): 4.3 stars from 890 reviews, $53.99."
+   "why": "Highest score (85) among the cheapest third of picks (up to $79.97 each): 4.3 stars from 890 reviews, $53.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Fingerprint",
    "asin": "B0DKQQ6Z7Q",
    "name": "Tapo DL110",
    "price": 109.93,
-   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 887 reviews, $109.93."
+   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 887 reviews, $109.93.",
+   "amazon_url": "https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for iPhone",
    "asin": "B09RS1Z1ZN",
    "name": "Schlage Encode Plus",
    "price": 285.21,
-   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 933 reviews, $285.21."
+   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 933 reviews, $285.21.",
+   "amazon_url": "https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -666,5 +670,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

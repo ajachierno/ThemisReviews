@@ -38,28 +38,32 @@
    "asin": "B0D6SX8VLQ",
    "name": "Amazon Echo Dot Max",
    "price": 49.99,
-   "why": "Highest score on the page (86): 4.3 stars from 6,165 reviews, $49.99."
+   "why": "Highest score on the page (86): 4.3 stars from 6,165 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Smart Home Hub",
    "asin": "B0DMQ1QMVV",
    "name": "Amazon Echo Studio (newest)",
    "price": 154.99,
-   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,568 reviews, $154.99."
+   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,568 reviews, $154.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Bedrooms",
    "asin": "B0BFCBKXWL",
    "name": "Amazon Echo Spot (newest)",
    "price": 44.99,
-   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 47,638 reviews, $44.99."
+   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 47,638 reviews, $44.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Sound",
    "asin": "B0BW34LCB8",
    "name": "Sonos Era 100",
    "price": 179.0,
-   "why": "Highest score of the picks that fit this award (78): 4.4 stars from 2,872 reviews, $179.00."
+   "why": "Highest score of the picks that fit this award (78): 4.4 stars from 2,872 reviews, $179.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Echo speakers run Alexa; the Echo Dot Max, Echo Studio and newest Echo Dot have a smart home hub built in. Nest speakers run Google Assistant. Sonos Era 100 has Alexa built in.",
@@ -608,5 +612,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

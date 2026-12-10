@@ -39,28 +39,32 @@
    "asin": "B0GTY42R3Z",
    "name": "HoneyGuaridan S303D feeder for 2 cats",
    "price": 54.99,
-   "why": "Highest score on the page (85): 4.3 stars from 7,579 reviews, $54.99."
+   "why": "Highest score on the page (85): 4.3 stars from 7,579 reviews, $54.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GSR1GTHW",
    "name": "MUBBI Feeder with camera (7 L)",
    "price": 56.69,
-   "why": "Highest score (85) among the cheapest third of picks (up to $56.69 each): 4.4 stars from 547 reviews, $56.69."
+   "why": "Highest score (85) among the cheapest third of picks (up to $56.69 each): 4.4 stars from 547 reviews, $56.69.",
+   "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Two Pets",
    "asin": "B0CFFKBW58",
    "name": "PETKIT YumShare Dual-Hopper with camera",
    "price": 123.49,
-   "why": "Highest score of the picks that fit this award (84): 4.5 stars from 445 reviews, $123.49."
+   "why": "Highest score of the picks that fit this award (84): 4.5 stars from 445 reviews, $123.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Popular",
    "asin": "B0B5ZJY9MT",
    "name": "PETLIBRO Feeder with 1080p camera",
    "price": 104.49,
-   "why": "Most Amazon reviews on the page: 4.1 stars from 12,033 reviews, $104.49."
+   "why": "Most Amazon reviews on the page: 4.1 stars from 12,033 reviews, $104.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Pet feeders run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant.",
@@ -650,5 +654,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

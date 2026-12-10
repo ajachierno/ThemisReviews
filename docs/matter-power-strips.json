@@ -39,14 +39,16 @@
    "asin": "B0F5LNYTR7",
    "name": "Tapo P316M",
    "price": 59.99,
-   "why": "Highest score on the page (90): 4.5 stars from 372 reviews, $59.99."
+   "why": "Highest score on the page (90): 4.5 stars from 372 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Charging",
    "asin": "B0DYD7FKKB",
    "name": "UseeLink Matter Smart Power Strip",
    "price": 35.99,
-   "why": "Highest score of the picks that fit this award (64): 3.8 stars from 68 reviews, $35.99."
+   "why": "Highest score of the picks that fit this award (64): 3.8 stars from 68 reviews, $35.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -311,5 +313,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

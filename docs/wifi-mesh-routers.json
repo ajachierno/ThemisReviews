@@ -38,21 +38,24 @@
    "asin": "B0D9555PBN",
    "name": "eero 7 (2-pack)",
    "price": 284.99,
-   "why": "Highest score on the page (86): 4.4 stars from 2,313 reviews, $284.99."
+   "why": "Highest score on the page (86): 4.4 stars from 2,313 reviews, $284.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Wi-Fi 7",
    "asin": "B0DKVDZXSN",
    "name": "TP-Link Deco 7 BE5000",
    "price": 249.98,
-   "why": "Highest score of the picks that fit this award (85): 4.3 stars from 2,386 reviews, $249.98."
+   "why": "Highest score of the picks that fit this award (85): 4.3 stars from 2,386 reviews, $249.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best High-End",
    "asin": "B0CN8QLS4K",
    "name": "TP-Link Deco 7 Pro BE10000 (3-pack)",
    "price": 396.49,
-   "why": "Highest score (84) among the priciest third of picks: 4.2 stars from 1,366 reviews, $396.49."
+   "why": "Highest score (84) among the priciest third of picks: 4.2 stars from 1,366 reviews, $396.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Mesh routers don't join a smart home platform the way sensors do. eero 6 and 6+ double as Zigbee (and on the 6+, Thread) hubs for Alexa.",
@@ -590,5 +593,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

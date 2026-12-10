@@ -540,8 +540,9 @@ main { padding-bottom: 72px; }
 
 /* ---------- phones and touch (2026-12-09) ---------- */
 /* Sections below the protocol cards skip layout and paint until they are near the screen.
-   Only sections after #protocols, so links that land on a protocol card never shift. */
-#systems, #trust, .request, .foot { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+   Only sections after #protocols, so links that land on a protocol card never shift. Never a section
+   holding a pop-up (the request form): containment traps position:fixed children inside the section. */
+#systems, #trust, .foot { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 @media (max-width: 759px) {
   /* get "I want to add" onto the first screen */
   .hero { padding-top: 10px; }

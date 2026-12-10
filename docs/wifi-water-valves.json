@@ -39,21 +39,24 @@
    "asin": "B0DTP7J9Z7",
    "name": "YoLink X3 + EVO valve kit (4 sensors + hub)",
    "price": 296.99,
-   "why": "Highest score on the page (91): 4.7 stars from 568 reviews, $296.99."
+   "why": "Highest score on the page (91): 4.7 stars from 568 reviews, $296.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0F2MYNQS2",
    "name": "YoLink X3 1 in. stainless valve kit",
    "price": 259.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $259.99 each): 4.7 stars from 102 reviews, $259.99."
+   "why": "Highest score (83) among the cheapest third of picks (up to $259.99 each): 4.7 stars from 102 reviews, $259.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Flow Monitor",
    "asin": "B0GJRQMPGM",
    "name": "Frizzlife LPG365 with 3 leak sensors",
    "price": 399.99,
-   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 44 reviews, $399.99."
+   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 44 reviews, $399.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "YoLink, Moen Flo, and Tuya/Smart Life devices also have official Home Assistant integrations. YoLink kits use their own LoRa radio to a hub that connects to Wi-Fi.",
@@ -693,5 +696,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

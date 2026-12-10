@@ -39,14 +39,16 @@
    "asin": "B0C9DP249C",
    "name": "THIRDREALITY Smart Vibration Sensor",
    "price": 19.99,
-   "why": "Highest score on the page (86): 4.1 stars from 648 reviews, $19.99."
+   "why": "Highest score on the page (86): 4.1 stars from 648 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B07PJT939B",
    "name": "Aqara Vibration Sensor",
    "price": 16.99,
-   "why": "Highest score (70) among Aqara picks: 3.8 stars from 1,932 reviews, $16.99."
+   "why": "Highest score (70) among Aqara picks: 3.8 stars from 1,932 reviews, $16.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Aqara sensors need an Aqara hub, which adds Apple Home, Google, and Alexa.",
@@ -447,5 +449,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

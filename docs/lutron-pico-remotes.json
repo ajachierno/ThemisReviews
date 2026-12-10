@@ -38,21 +38,24 @@
    "asin": "B00JR202JQ",
    "name": "Lutron Pico wall-mounting kit",
    "price": 39.95,
-   "why": "Highest score on the page (99): 4.9 stars from 418 reviews, $39.95."
+   "why": "Highest score on the page (99): 4.9 stars from 418 reviews, $39.95.",
+   "amazon_url": "https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Wall Kit",
    "asin": "B07HM6L48C",
    "name": "Lutron Caseta 3-way dimmer kit",
    "price": 74.95,
-   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,072 reviews, $74.95."
+   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,072 reviews, $74.95.",
+   "amazon_url": "https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Starter Kit",
    "asin": "B00JJY1QG0",
    "name": "Lutron Caseta lamp dimmer kit",
    "price": 54.95,
-   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 1,829 reviews, $54.95."
+   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 1,829 reviews, $54.95.",
+   "amazon_url": "https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Picos pair directly to Caseta devices with no hub. Through the Caseta Smart Hub, their button presses also reach Home Assistant and Apple Home; Hubitat needs the Smart Hub Pro.",
@@ -646,5 +649,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

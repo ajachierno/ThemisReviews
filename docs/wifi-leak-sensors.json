@@ -38,21 +38,24 @@
    "asin": "B0BDF94TMV",
    "name": "X-Sense SWS54 kit",
    "price": 49.99,
-   "why": "Highest score on the page (88): 4.5 stars from 2,330 reviews, $49.99."
+   "why": "Highest score on the page (88): 4.5 stars from 2,330 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Kit",
    "asin": "B0DFCMJH5L",
    "name": "X-Sense SWS0A41 ultra-slim kit",
    "price": 52.99,
-   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,330 reviews, $52.99."
+   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,330 reviews, $52.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Direct Wi-Fi Sensor",
    "asin": "B0CRRMD559",
    "name": "SwitchBot Wi-Fi water leak detector",
    "price": 19.99,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 2,021 reviews, $19.99."
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 2,021 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tuya-based sensors work with Home Assistant through its official Tuya integration; YoLink has an official Home Assistant integration.",
@@ -607,5 +610,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

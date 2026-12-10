@@ -38,28 +38,32 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Bulb T2",
    "price": 23.99,
-   "why": "Highest score on the page (92): 4.1 stars from 243 reviews, $23.99."
+   "why": "Highest score on the page (92): 4.1 stars from 243 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DHFSDV46",
    "name": "THIRDREALITY Smart Color Bulb ZL1 (4-pack)",
    "price": 29.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $7.50 each): 4.3 stars from 670 reviews, $29.99."
+   "why": "Highest score (86) among the cheapest third of picks (up to $7.50 each): 4.3 stars from 670 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Hue Homes",
    "asin": "B0FMGP1P6W",
    "name": "Philips Hue Essential A19 (4-pack)",
    "price": 59.85,
-   "why": "Highest score (78) among Philips Hue picks: 4.4 stars from 1,177 reviews, $59.85."
+   "why": "Highest score (78) among Philips Hue picks: 4.4 stars from 1,177 reviews, $59.85.",
+   "amazon_url": "https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Bulb",
    "asin": "B0FH59TRX1",
    "name": "innr White & Color (2-pack)",
    "price": 29.99,
-   "why": "Highest score of the picks that fit this award (84): 4.0 stars from 39 reviews, $29.99."
+   "why": "Highest score of the picks that fit this award (84): 4.0 stars from 39 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FH59TRX1?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -663,5 +667,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

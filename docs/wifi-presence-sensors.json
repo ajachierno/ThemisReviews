@@ -38,14 +38,16 @@
    "asin": "B0FX7FXQGB",
    "name": "AKAMATIS Presence Sensor v2.2",
    "price": 22.99,
-   "why": "Highest score on the page (84): 4.4 stars from 60 reviews, $22.99."
+   "why": "Highest score on the page (84): 4.4 stars from 60 reviews, $22.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0H2QYVWZ7",
    "name": "Akamatis Litos v3",
    "price": 26.99,
-   "why": "Highest score (83) among picks that work with Home Assistant: 4.4 stars from 46 reviews, $26.99."
+   "why": "Highest score (83) among picks that work with Home Assistant: 4.4 stars from 46 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "The Akamatis sensors run ESPHome and work only with Home Assistant. SwitchBot's sensor is Bluetooth and reaches Wi-Fi through a SwitchBot hub. GoveeLife's listing says it doesn't support Home Assistant.",
@@ -446,5 +448,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

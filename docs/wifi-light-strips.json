@@ -39,28 +39,32 @@
    "asin": "B0D7MKV1CK",
    "name": "Govee Strip Light 2 Pro (RGBWWIC)",
    "price": 99.99,
-   "why": "Highest score on the page (90): 4.4 stars from 650 reviews, $99.99."
+   "why": "Highest score on the page (90): 4.4 stars from 650 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0DB69D1YJ",
    "name": "Cync GE Cync strip (Matter)",
    "price": 11.71,
-   "why": "Highest score (82) among the cheapest third of picks (up to $18.99 each): 4.4 stars from 710 reviews, $11.71."
+   "why": "Highest score (82) among the cheapest third of picks (up to $18.99 each): 4.4 stars from 710 reviews, $11.71.",
+   "amazon_url": "https://www.amazon.com/dp/B0DB69D1YJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0B2KY8X4M",
    "name": "Tapo L930-5 RGBWIC",
    "price": 35.99,
-   "why": "Highest score (84) among picks that work with Apple Home: 3.8 stars from 403 reviews, $35.99."
+   "why": "Highest score (84) among picks that work with Apple Home: 3.8 stars from 403 reviews, $35.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B09VBZC2CX",
    "name": "Govee RGBIC 100 ft (2 x 50 ft)",
    "price": 46.99,
-   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 7,650 reviews, $46.99."
+   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 7,650 reviews, $46.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "TP-Link (Kasa, Tapo) and Tuya/Smart Life strips also have official Home Assistant integrations. Two popular Govee RGBIC strips are left off because their listings say they don't support Wi-Fi.",
@@ -688,5 +692,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

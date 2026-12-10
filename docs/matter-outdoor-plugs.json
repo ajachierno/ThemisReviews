@@ -39,21 +39,24 @@
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M",
    "price": 23.99,
-   "why": "Highest score on the page (86): 4.5 stars from 1,170 reviews, $23.99."
+   "why": "Highest score on the page (86): 4.5 stars from 1,170 reviews, $23.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B07X52W1J8",
    "name": "Minoston Matter outdoor plug (heavy duty)",
    "price": 19.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $23.99 each): 4.3 stars from 3,846 reviews, $19.99."
+   "why": "Highest score (75) among the cheapest third of picks (up to $23.99 each): 4.3 stars from 3,846 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Holiday Lights",
    "asin": "B0GTZWZTMK",
    "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
    "price": 25.99,
-   "why": "Highest score of the picks that fit this award (79): 4.7 stars from 64 reviews, $25.99."
+   "why": "Highest score of the picks that fit this award (79): 4.7 stars from 64 reviews, $25.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -627,5 +630,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

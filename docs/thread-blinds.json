@@ -39,21 +39,24 @@
    "asin": "B0D54KR9W7",
    "name": "Eve MotionBlinds Upgrade Kit",
    "price": 219.95,
-   "why": "Highest score (71) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 47 reviews, $219.95."
+   "why": "Highest score (71) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 47 reviews, $219.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget Kit",
    "asin": "B0F42GMH45",
    "name": "TeFei Matter blinds motor kit (Home Assistant)",
    "price": 112.68,
-   "why": "Highest score (66) among the cheapest third of picks (up to $112.68 each): 4.2 stars from 8 reviews, $112.68."
+   "why": "Highest score (66) among the cheapest third of picks (up to $112.68 each): 4.2 stars from 8 reviews, $112.68.",
+   "amazon_url": "https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Complete Shade",
    "asin": "B09M9PZJWT",
    "name": "SmartWings Motorized roller shade (70% blackout)",
    "price": 169.99,
-   "why": "Highest score of the picks that fit this award (79): 4.3 stars from 27 reviews, $169.99."
+   "why": "Highest score of the picks that fit this award (79): 4.3 stars from 27 reviews, $169.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09M9PZJWT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Matter-over-Thread shades work with every Matter platform once you have a Thread border router.",
@@ -621,5 +624,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

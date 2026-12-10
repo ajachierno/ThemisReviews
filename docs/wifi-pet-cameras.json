@@ -39,28 +39,32 @@
    "asin": "B09GDQZLD1",
    "name": "Furbo 360° Dog Camera (no-fee version)",
    "price": 184.0,
-   "why": "Highest score on the page (90): 4.4 stars from 9,492 reviews, $184.00."
+   "why": "Highest score on the page (90): 4.4 stars from 9,492 reviews, $184.00.",
+   "amazon_url": "https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B09Y8TLP25",
    "name": "Tapo C210",
    "price": 30.89,
-   "why": "Highest score (88) among the cheapest third of picks (up to $69.98 each): 4.5 stars from 23,851 reviews, $30.89."
+   "why": "Highest score (88) among the cheapest third of picks (up to $69.98 each): 4.5 stars from 23,851 reviews, $30.89.",
+   "amazon_url": "https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Treat Cam",
    "asin": "B0DZ6NMTY9",
    "name": "TKENPRO 2K treat camera with auto tracking",
    "price": 79.99,
-   "why": "Highest score (86) among picks marked Yes for Treat toss: 4.3 stars from 1,034 reviews, $79.99."
+   "why": "Highest score (86) among picks marked Yes for Treat toss: 4.3 stars from 1,034 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Auto-Tracking",
    "asin": "B0GGGPRRSF",
    "name": "TKENPRO 5MP treat camera",
    "price": 79.99,
-   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 1,034 reviews, $79.99."
+   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 1,034 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -578,5 +582,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

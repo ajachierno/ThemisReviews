@@ -38,14 +38,16 @@
    "asin": "B0FPG9SGLJ",
    "name": "Shelly Flood Gen4",
    "price": 39.99,
-   "why": "Highest score on the page (85): 4.2 stars from 352 reviews, $39.99."
+   "why": "Highest score on the page (85): 4.2 stars from 352 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0H3QG45XL",
    "name": "Shelly Flood S Gen4",
    "price": 27.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $27.99 each): 4.3 stars from 69 reviews, $27.99."
+   "why": "Highest score (74) among the cheapest third of picks (up to $27.99 each): 4.3 stars from 69 reviews, $27.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -287,5 +289,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

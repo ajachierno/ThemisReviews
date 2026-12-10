@@ -39,28 +39,32 @@
    "asin": "B091GS6J5W",
    "name": "Mic Technology 4-channel 12 V dry contact relay",
    "price": 23.9,
-   "why": "Highest score on the page (88): 4.4 stars from 214 reviews, $23.90."
+   "why": "Highest score on the page (88): 4.4 stars from 214 reviews, $23.90.",
+   "amazon_url": "https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0GXZWRZXX",
    "name": "SONOFF MINI-ZBD dry contact",
    "price": 14.9,
-   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 268 reviews, $14.90."
+   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 268 reviews, $14.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 976 reviews, $38.99."
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 976 reviews, $38.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Channel",
    "asin": "B0D5XCFPTR",
    "name": "Aqara Dual Relay Module T2",
    "price": 34.99,
-   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 120 reviews, $34.99."
+   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 120 reviews, $34.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Shelly Gen4 relays speak Zigbee, Wi-Fi, and Matter, so they also appear on our Wi-Fi and Matter relay pages.",
@@ -639,5 +643,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

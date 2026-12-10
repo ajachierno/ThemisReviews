@@ -39,14 +39,16 @@
    "asin": "B09R1TP7HF",
    "name": "Geevon Indoor/outdoor thermometer (3 sensors)",
    "price": 25.64,
-   "why": "Highest score on the page (89): 4.3 stars from 2,858 reviews, $25.64."
+   "why": "Highest score on the page (89): 4.3 stars from 2,858 reviews, $25.64.",
+   "amazon_url": "https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Room Kit",
    "asin": "B0DQPT4BP1",
    "name": "TempPro TempAir 500 FT (3 sensors)",
    "price": 33.99,
-   "why": "Highest score of the picks that fit this award (88): 4.1 stars from 104 reviews, $33.99."
+   "why": "Highest score of the picks that fit this award (88): 4.1 stars from 104 reviews, $33.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "These sensors talk to their own displays and don't connect to smart home platforms. Home Assistant users can read many of them with a USB SDR receiver and rtl_433, but that isn't supported by the makers.",
@@ -383,5 +385,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }

@@ -39,21 +39,24 @@
    "asin": "B0GNTQR5S1",
    "name": "Philips Hue Flux 16 ft",
    "price": 109.99,
-   "why": "Highest score on the page (95): 4.4 stars from 98 reviews, $109.99."
+   "why": "Highest score on the page (95): 4.4 stars from 98 reviews, $109.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0D326FYQ4",
    "name": "Philips Hue Solo Lightstrip 16 ft",
    "price": 69.79,
-   "why": "Highest score (82) among the cheapest third of picks (up to $69.79 each): 4.3 stars from 1,240 reviews, $69.79."
+   "why": "Highest score (82) among the cheapest third of picks (up to $69.79 each): 4.3 stars from 1,240 reviews, $69.79.",
+   "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B0FQLNRJCG",
    "name": "Philips Hue OmniGlow 9.8 ft",
    "price": 127.47,
-   "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 186 reviews, $127.47."
+   "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 186 reviews, $127.47.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Hue strips connect through the Hue Bridge (Zigbee), which shares them with every Matter platform; most also pair over Bluetooth without a bridge. The controllers drive any standard LED strip you supply.",
@@ -729,5 +732,6 @@
    ]
   }
  ],
- "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer."
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
 }
