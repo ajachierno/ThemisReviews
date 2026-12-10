@@ -334,6 +334,41 @@ def finish(html, site):
     return html.replace("<!doctype html>", "<!doctype html>\n" + MARK, 1).replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + MARK, 1)
 
 
+_LD = re.compile(r'<script type="application/ld\+json">.*?</script>', re.S)
+_HEAD_META = ("description", "og:title", "og:description", "og:url", "og:image", "og:type", "og:site_name",
+              "twitter:card", "twitter:title", "twitter:description", "twitter:image")
+
+
+def sync_head(html, classic):
+    """Structured data, title and share/description meta from build.py's own home page (so edits to
+    data/site.json, e.g. same_as or the description, reach the React home on the next build)."""
+    head_c = classic.split("</head>", 1)[0]
+    blocks = _LD.findall(head_c)
+    if not blocks:
+        raise RuntimeError("index-classic.html has no JSON-LD to copy")
+    head, rest = html.split("</head>", 1)
+    if not _LD.search(head):
+        raise RuntimeError("built page has no JSON-LD block to replace")
+    first = True
+
+    def swap(_m):
+        nonlocal first
+        out = "\n".join(blocks) if first else ""
+        first = False
+        return out
+    head = _LD.sub(swap, head)
+    t = re.search(r"<title>.*?</title>", head_c, re.S)
+    if t:
+        head = re.sub(r"<title>.*?</title>", lambda _m: t.group(0), head, count=1, flags=re.S)
+    for key in _HEAD_META:
+        attr = "property" if key.startswith("og:") else "name"
+        pat = rf'<meta {attr}="{re.escape(key)}" content="[^"]*"\s*/?>'
+        c = re.search(pat, head_c)
+        if c and re.search(pat, head):
+            head = re.sub(pat, lambda _m: c.group(0), head, count=1)
+    return head + "</head>" + rest
+
+
 def build(site, b, classic_html):
     """Write docs/index.html from the React app. Returns True when the new page was written."""
     index = OUT / "index.html"
@@ -350,7 +385,7 @@ def build(site, b, classic_html):
         _write("home.json", home_text())
         _write("live-params.json", live_params(site, b))
         _write("site-live.json", site_live(site, b))
-        html = finish(compile_app(), site)
+        html = sync_head(finish(compile_app(), site), classic_html)
         used = publish_assets()
         missing = [n for n in used if n.endswith((".js", ".css")) and n not in html and not any(n in (WORK / "dist" / ASSETS / m).read_text(encoding="utf-8", errors="replace") for m in used if m.endswith(".js"))]
         if missing:
