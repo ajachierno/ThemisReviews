@@ -61,7 +61,31 @@ type Snapshot = {
 
 // react_home.py ships Amazon image ids only. 300 px covers the largest thumbnail (170 px) on a 2x screen.
 const img = (v: string) => (v && !v.includes('/') ? `https://m.media-amazon.com/images/I/${v}._AC_SL300_.jpg` : v)
-export const data = raw as unknown as Snapshot
+// react_home.py packs products as short arrays with bit masks (see _pack there). Unpack to the shapes above.
+type PackedRow = [string, string, string, number, number, number, number, string]
+type PackedTop = [number, number, number, string[] | null, string | null]
+type Packed = Omit<Snapshot, 'pages'> & {
+  pack: { systems: string[]; without: string[] }
+  pages: (Omit<Page, 'top' | 'all'> & { top: PackedTop[]; all: PackedRow[] })[]
+}
+function unpack(src: Packed): Snapshot {
+  const { systems, without } = src.pack
+  const bits = <T extends string>(m: number, names: T[]) => names.filter((_, i) => m & (1 << i))
+  return {
+    ...src,
+    pages: src.pages.map((pg) => {
+      const all: Product[] = pg.all.map(([asin, brand, model, price, score, ww, wo, image]) => ({
+        asin, brand, model, name: '', price, score, image, verdict: '',
+        rating: 0, reviews_count: 0, awards: null, bought_last_month: null,
+        works_with: ww < 0 ? null : bits(ww, systems),
+        works_without: wo < 0 ? null : Object.fromEntries(without.map((k, i) => [k, !!(wo & (1 << i))])),
+      }))
+      const top = pg.top.map(([i, rating, reviews_count, awards, bought_last_month]) => ({ ...all[i], rating, reviews_count, awards, bought_last_month }))
+      return { ...pg, top, all }
+    }),
+  }
+}
+export const data = unpack(raw as unknown as Packed)
 for (const pg of data.pages) for (const x of [...pg.top, ...pg.all]) x.image = img(x.image)
 for (const d of data.drops) d.image = img(d.image)
 export const SITE = 'https://themisreviews.com/'

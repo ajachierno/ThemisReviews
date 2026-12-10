@@ -89,6 +89,42 @@ def _short_images(snap):
     return snap
 
 
+PACK_SYSTEMS = ["Home Assistant", "Apple Home", "Google Home", "Amazon Alexa", "SmartThings",
+                "Hubitat Elevation", "Homey Pro"]
+PACK_WITHOUT = ["neutral_wire", "hub", "subscription"]
+
+
+def _pack(snap):
+    """Shrink the home page data for phones. Each product becomes a short array instead of an object
+    with repeated keys, the systems and "works without" flags become bit masks, and the top picks
+    point at their row in "all" instead of repeating it. data.ts unpacks it into the same shape."""
+    def mask(names, order):
+        if names is None:
+            return -1
+        return sum(1 << i for i, n in enumerate(order) if n in names)
+
+    for pg in snap["pages"]:
+        if any(s not in PACK_SYSTEMS for x in pg["all"] for s in (x.get("works_with") or [])):
+            raise RuntimeError(f"{pg['slug']}: works_with has a system missing from PACK_SYSTEMS")
+        pos = {x["asin"]: i for i, x in enumerate(pg["all"])}
+        rows = []
+        for x in pg["all"]:
+            wo = x.get("works_without")
+            rows.append([x["asin"], x["brand"], x["model"], x["price"], x["score"],
+                         mask(x.get("works_with"), PACK_SYSTEMS),
+                         -1 if wo is None else mask([k for k, v in wo.items() if v], PACK_WITHOUT),
+                         x["image"]])
+        top = []
+        for t in pg["top"]:
+            if t["asin"] not in pos:
+                raise RuntimeError(f"{pg['slug']}: top pick {t['asin']} is not in all")
+            top.append([pos[t["asin"]], t.get("rating"), t.get("reviews_count"), t.get("awards"),
+                        t.get("bought_last_month")])
+        pg["all"], pg["top"] = rows, top
+    snap["pack"] = {"systems": PACK_SYSTEMS, "without": PACK_WITHOUT}
+    return snap
+
+
 def add_drops(snap):
     """Price drops against the USUAL price: the price charged on the most checks in the last 30 days
     (ties go to the lower price), never a midpoint that was never charged (FTC 16 CFR 233.1). The usual
@@ -310,7 +346,7 @@ def build(site, b, classic_html):
     try:
         snap = snapshot()
         n = add_drops(snap)
-        _write("themis.json", _short_images(snap))
+        _write("themis.json", _pack(_short_images(snap)))
         _write("home.json", home_text())
         _write("live-params.json", live_params(site, b))
         _write("site-live.json", site_live(site, b))

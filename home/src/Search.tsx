@@ -6,7 +6,9 @@ type Hit = { kind: 'page' | 'product'; title: string; sub: string; href: string;
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '')
 
-const index: (Hit & { key: string })[] = [
+// Built on first use, not on page load: most visitors never open search, and phones pay for every loop.
+let built: (Hit & { key: string })[] | null = null
+const getIndex = (): (Hit & { key: string })[] => (built ??= [
   ...data.pages.map((p) => ({
     kind: 'page' as const,
     title: p.title,
@@ -24,7 +26,7 @@ const index: (Hit & { key: string })[] = [
       key: norm(`${t.brand} ${t.model} ${p.type} ${p.protocol}`),
     })),
   ),
-]
+])
 
 export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean; onClose: () => void; system?: string }) {
   const withSys = (h: string) => { if (system === 'any' || !SYS_PARAM[system]) return h; const [base, hash] = h.split('#'); return `${base}?system=${SYS_PARAM[system]}${hash ? '#' + hash : ''}` }
@@ -33,10 +35,11 @@ export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean
   const input = useRef<HTMLInputElement>(null)
 
   const hits = useMemo(() => {
+    if (!open) return []
     const words = q.toLowerCase().split(/\s+/).map(norm).filter(Boolean)
-    if (!words.length) return index.filter((h) => h.kind === 'page').slice(0, 8)
-    return index.filter((h) => words.every((w) => h.key.includes(w))).slice(0, 12)
-  }, [q])
+    if (!words.length) return getIndex().filter((h) => h.kind === 'page').slice(0, 8)
+    return getIndex().filter((h) => words.every((w) => h.key.includes(w))).slice(0, 12)
+  }, [q, open])
 
   useEffect(() => {
     if (open) {
@@ -84,7 +87,7 @@ export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean
             </li>
           ))}
         </ul>
-        <div className="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span>{q.trim() ? <a className="link" href={`${SITE}search.html?q=${encodeURIComponent(q.trim())}`}>All results on the search page →</a> : `${data.pages.length} rankings, ${index.length - data.pages.length} products`}</span></div>
+        <div className="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span>{q.trim() ? <a className="link" href={`${SITE}search.html?q=${encodeURIComponent(q.trim())}`}>All results on the search page →</a> : `${data.pages.length} rankings, ${getIndex().length - data.pages.length} products`}</span></div>
       </div>
     </div>
   )

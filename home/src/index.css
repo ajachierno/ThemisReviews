@@ -68,7 +68,7 @@ kbd { font: 600 11px/1 var(--font); padding: 4px 6px; border-radius: 6px; border
 .sys-sub { color: var(--muted); font-size: 14.5px; margin-top: 2px; }
 .sys-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--s4); }
 .chip { min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 14px; font-weight: 600; color: var(--ink-2); white-space: nowrap; transition: background .15s, border-color .15s; }
-.chip:hover { border-color: var(--violet); }
+@media (hover: hover) { .chip:hover { border-color: var(--violet); } } /* mouse only: on touch screens the hover look stuck after a tap */
 .chip.on { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 14px; background: var(--gold); color: var(--on-gold); font-weight: 800; font-size: 15px; }
 .btn:hover { filter: brightness(1.06); }
@@ -96,7 +96,7 @@ section { margin-top: var(--s7); }
 .hscroll li { scroll-snap-align: start; }
 @media (min-width: 980px) { .hscroll { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } .hscroll li:nth-child(n+9) { display: none; } }
 .drop { display: block; height: 100%; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); overflow: hidden; transition: transform .15s, border-color .15s; }
-.drop:hover, .pick:hover { transform: translateY(-2px); border-color: var(--violet); }
+@media (hover: hover) { .drop:hover, .pick:hover { transform: translateY(-2px); border-color: var(--violet); } }
 .drop-img { position: relative; display: block; height: 150px; background: #fff; padding: 12px; }
 .drop-img img, .pick-img img { width: 100%; height: 100%; object-fit: contain; }
 .off { position: absolute; top: 10px; left: 10px; background: var(--green); color: var(--on-green); font-weight: 900; font-size: 13px; padding: 3px 8px; border-radius: 8px; }
@@ -236,7 +236,7 @@ select:disabled { opacity: .5; }
 
 .guide-grid { display: grid; gap: var(--s3); grid-template-columns: repeat(4, 1fr); }
 .guide { position: relative; display: flex; flex-direction: column; gap: 4px; padding: var(--s4); min-height: 120px; border-radius: var(--r); border: 1px solid var(--line); background: linear-gradient(160deg, var(--surface-2), var(--surface)); }
-.guide:hover { border-color: var(--gold); }
+@media (hover: hover) { .guide:hover { border-color: var(--gold); } }
 .guide small { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
 .guide b { font-size: 18px; }
 .guide em { font-style: normal; font-size: 13px; color: var(--muted); }
@@ -371,7 +371,7 @@ main { padding-bottom: 72px; }
 .type-block header small { color: var(--muted); font-size: 13px; }
 .tiers { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-bottom: var(--s3); }
 .tier { display: flex; flex-direction: column; gap: 3px; padding: var(--s3); border-radius: 12px; background: var(--surface-2); border: 1px solid transparent; }
-.tier:hover { border-color: var(--violet); }
+@media (hover: hover) { .tier:hover { border-color: var(--violet); } }
 .tier-award { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
 .tier-img { display: grid; place-items: center; height: 120px; background: #fff; border-radius: 10px; margin: 4px 0; }
 .tier-img img { max-height: 108px; max-width: 90%; object-fit: contain; }
@@ -536,4 +536,27 @@ main { padding-bottom: 72px; }
 @media (max-width: 759px) {
   .picks-pick .type-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--s4)); padding: 0 var(--s4); }
   .picks-pick .type-chips::-webkit-scrollbar { display: none; }
+}
+
+/* ---------- phones and touch (2026-12-09) ---------- */
+/* Sections below the protocol cards skip layout and paint until they are near the screen.
+   Only sections after #protocols, so links that land on a protocol card never shift. */
+#systems, #trust, .request, .foot { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+@media (max-width: 759px) {
+  /* get "I want to add" onto the first screen */
+  .hero { padding-top: 10px; }
+  .hero-in { gap: 10px; }
+  .proof-line { font-size: 12.5px; margin-top: 4px; }
+  .gifts-compact { padding: 10px 12px; }
+  .gifts-compact .sec-h { margin: 0 0 6px; }
+  .gifts-compact .sec-h h2 { font-size: 15px; }
+  .gifts-compact .gift-row .chip { min-height: 34px; padding: 0 12px; font-size: 13.5px; }
+  .gifts-compact .anywhere { margin-top: 4px; }
+  .gifts-compact .anywhere .more-btn { min-height: 32px; font-size: 13.5px; }
+  .router .sys-opts:not(.proto-opts) { margin-top: 0; }
+  .router { gap: 6px; }
+}
+/* touch screens: chips outside the hero get a full-size tap area */
+@media (pointer: coarse) {
+  .picks-pick .chip.sm, .proto-sel select, .gift-budget .chip { min-height: 42px; }
 }
