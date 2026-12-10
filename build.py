@@ -1037,18 +1037,29 @@ TABLE_FILTER_JS = """document.addEventListener('DOMContentLoaded',function(){
       c.classList.toggle('nofit',on&&!ok);
       if(c.classList.contains('card')){n++; if(ok) fit++;}
     });
-    bar.textContent=''; bar.hidden=!on&&!missing; if(bar.hidden) return;
+    bar.textContent=''; bar.hidden=!on&&!missing&&!fixedNote; if(bar.hidden) return;
+    if(fixedNote){ var fx=document.createElement('span'); fx.className='fit-fixed'; fx.textContent=fixedNote+' '; bar.appendChild(fx); }
+    if(!on&&!missing) return;
     if(!on){ var names=JSON.parse(bar.dataset.names||'{}'), m=document.createElement('span');
       m.textContent='None of these '+noun+' list '+(names[missing]||missing)+' support, so all of them are shown.'; bar.appendChild(m); missing=''; return; }
     var t=document.createElement('span');
     t.textContent='Showing '+noun+' that '+parts.join(' and ')+': '+(fit===n?'all '+n+' fit. ':fit===0?'none of the '+n+' fit, so all are dimmed. ':fit+' of '+n+' fit; the rest are dimmed. ');
     var b=document.createElement('button'); b.type='button'; b.className='fit-clear'; b.textContent='Show all';
-    b.addEventListener('click',function(){ if(sel) sel.value=''; boxes.forEach(function(x){x.checked=false;}); apply(); });
+    b.addEventListener('click',function(){ if(sel) sel.value=''; boxes.forEach(function(x){x.checked=false;}); fixedNote=''; apply(); });
     bar.appendChild(t); bar.appendChild(b);
   }
   if(sel) sel.addEventListener('change',apply);
   boxes.forEach(function(b){b.addEventListener('change',apply);});
-  var q=new URLSearchParams(location.search), missing='';
+  var q=new URLSearchParams(location.search), missing='', fixedNote='';
+  // A "without" filter asked for in the link that this page has no box for: every product here passes it,
+  // or none does. Say which instead of dropping it silently.
+  (function(){ var bar=document.getElementById('fit-bar'), fixed=JSON.parse((bar&&bar.dataset.woFixed)||'{}'), w=(q.get('without')||'').split(',');
+    var what={neutral:'a neutral wire',hub:'a hub',sub:'a subscription'}, all=[], none=[];
+    w.forEach(function(k){ if(!what[k]||boxes.some(function(b){return b.value===k;})) return; if(fixed[k]==='all') all.push(what[k]); if(fixed[k]==='none') none.push(what[k]); });
+    var n=count.dataset.noun, t=[];
+    if(all.length) t.push('All of these '+n+' work without '+all.join(' or ')+'.');
+    if(none.length) t.push('Every one of these '+n+' needs '+none.join(' and ')+", so that filter can't narrow this list.");
+    fixedNote=t.join(' '); })();
   if(sel&&q.get('system')){ sel.value=q.get('system'); if(sel.value!==q.get('system')){ sel.value=''; missing=q.get('system'); } }
   woInit(boxes);
   apply();
@@ -1094,6 +1105,20 @@ WO_JS = """function woOK(r,boxes){var ok=' '+(r.dataset.ok||'')+' ';return boxes
 function woInit(boxes){var w=new URLSearchParams(location.search).get('without');if(w){w=w.split(',');boxes.forEach(function(b){b.checked=w.indexOf(b.value)>=0;});}}"""
 
 
+def wo_fixed(ranked):
+    """Requirements that don't split this page: "all" when every pick works without it, "none" when none does.
+    The page has no checkbox for these; the fit bar explains them when a link asks for one."""
+    oks = [set((p.get("_ok") or "").split()) for p in ranked]
+    out = {}
+    for key, _, _ in WITHOUT:
+        have = sum(1 for o in oks if key in o)
+        if oks and have == len(oks):
+            out[key] = "all"
+        elif oks and have == 0:
+            out[key] = "none"
+    return out
+
+
 def render_system_filter(ranked, avoid, noun):
     """'Works with' dropdown for the side-by-side table; lists only systems this page's products support."""
     present = {s for p in list(ranked) + list(avoid) for s in p.get("systems", [])}
@@ -1132,7 +1157,7 @@ def build_category(site, proto, sub):
     body = f"""
   {render_quicknav(site["protocols"], compact=True, current=(proto["slug"], sub["slug"]))}
   <nav class="crumbs"><a href="./">Home</a> &rsaquo; <a href="./#{esc(proto['slug'])}">{esc(proto['name'])}</a> &rsaquo; {esc(sub['title'])}</nav>
-  <div class="fit-bar" id="fit-bar" role="status" data-names="{esc(json.dumps(SYSTEM_NAMES))}" hidden></div>
+  <div class="fit-bar" id="fit-bar" role="status" data-names="{esc(json.dumps(SYSTEM_NAMES))}" data-wo-fixed="{esc(json.dumps(wo_fixed(ranked)))}" hidden></div>
   <section class="lead">
     <h1>{esc(cat['title'])}</h1>
     <p class="sub">{esc(cat['subtitle'])}</p>

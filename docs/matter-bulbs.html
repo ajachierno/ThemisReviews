@@ -79,7 +79,7 @@
 })();</script>
   </nav>
   <nav class="crumbs"><a href="./">Home</a> &rsaquo; <a href="./#matter">Matter</a> &rsaquo; Matter bulbs</nav>
-  <div class="fit-bar" id="fit-bar" role="status" data-names="{&quot;home-assistant&quot;: &quot;Home Assistant&quot;, &quot;apple-home&quot;: &quot;Apple Home&quot;, &quot;google-home&quot;: &quot;Google Home&quot;, &quot;alexa&quot;: &quot;Amazon Alexa&quot;, &quot;smartthings&quot;: &quot;SmartThings&quot;, &quot;hubitat&quot;: &quot;Hubitat Elevation&quot;, &quot;homey&quot;: &quot;Homey Pro&quot;}" hidden></div>
+  <div class="fit-bar" id="fit-bar" role="status" data-names="{&quot;home-assistant&quot;: &quot;Home Assistant&quot;, &quot;apple-home&quot;: &quot;Apple Home&quot;, &quot;google-home&quot;: &quot;Google Home&quot;, &quot;alexa&quot;: &quot;Amazon Alexa&quot;, &quot;smartthings&quot;: &quot;SmartThings&quot;, &quot;hubitat&quot;: &quot;Hubitat Elevation&quot;, &quot;homey&quot;: &quot;Homey Pro&quot;}" data-wo-fixed="{&quot;neutral&quot;: &quot;none&quot;, &quot;sub&quot;: &quot;all&quot;}" hidden></div>
   <section class="lead">
     <h1>The 10 Best Matter Smart Bulbs</h1>
     <p class="sub">Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.</p>
@@ -164,18 +164,29 @@ function woInit(boxes){var w=new URLSearchParams(location.search).get('without')
       c.classList.toggle('nofit',on&&!ok);
       if(c.classList.contains('card')){n++; if(ok) fit++;}
     });
-    bar.textContent=''; bar.hidden=!on&&!missing; if(bar.hidden) return;
+    bar.textContent=''; bar.hidden=!on&&!missing&&!fixedNote; if(bar.hidden) return;
+    if(fixedNote){ var fx=document.createElement('span'); fx.className='fit-fixed'; fx.textContent=fixedNote+' '; bar.appendChild(fx); }
+    if(!on&&!missing) return;
     if(!on){ var names=JSON.parse(bar.dataset.names||'{}'), m=document.createElement('span');
       m.textContent='None of these '+noun+' list '+(names[missing]||missing)+' support, so all of them are shown.'; bar.appendChild(m); missing=''; return; }
     var t=document.createElement('span');
     t.textContent='Showing '+noun+' that '+parts.join(' and ')+': '+(fit===n?'all '+n+' fit. ':fit===0?'none of the '+n+' fit, so all are dimmed. ':fit+' of '+n+' fit; the rest are dimmed. ');
     var b=document.createElement('button'); b.type='button'; b.className='fit-clear'; b.textContent='Show all';
-    b.addEventListener('click',function(){ if(sel) sel.value=''; boxes.forEach(function(x){x.checked=false;}); apply(); });
+    b.addEventListener('click',function(){ if(sel) sel.value=''; boxes.forEach(function(x){x.checked=false;}); fixedNote=''; apply(); });
     bar.appendChild(t); bar.appendChild(b);
   }
   if(sel) sel.addEventListener('change',apply);
   boxes.forEach(function(b){b.addEventListener('change',apply);});
-  var q=new URLSearchParams(location.search), missing='';
+  var q=new URLSearchParams(location.search), missing='', fixedNote='';
+  // A "without" filter asked for in the link that this page has no box for: every product here passes it,
+  // or none does. Say which instead of dropping it silently.
+  (function(){ var bar=document.getElementById('fit-bar'), fixed=JSON.parse((bar&&bar.dataset.woFixed)||'{}'), w=(q.get('without')||'').split(',');
+    var what={neutral:'a neutral wire',hub:'a hub',sub:'a subscription'}, all=[], none=[];
+    w.forEach(function(k){ if(!what[k]||boxes.some(function(b){return b.value===k;})) return; if(fixed[k]==='all') all.push(what[k]); if(fixed[k]==='none') none.push(what[k]); });
+    var n=count.dataset.noun, t=[];
+    if(all.length) t.push('All of these '+n+' work without '+all.join(' or ')+'.');
+    if(none.length) t.push('Every one of these '+n+' needs '+none.join(' and ')+", so that filter can't narrow this list.");
+    fixedNote=t.join(' '); })();
   if(sel&&q.get('system')){ sel.value=q.get('system'); if(sel.value!==q.get('system')){ sel.value=''; missing=q.get('system'); } }
   woInit(boxes);
   apply();
