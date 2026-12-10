@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Tank monitors",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,17 +38,17 @@
    "label": "Best Overall",
    "asin": "B09J6MXJKT",
    "name": "Mopeka Pro Check",
-   "price": 65.99,
-   "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $65.99.",
+   "price": 59.39,
+   "why": "Highest score on the page (80): 4.3 stars from 2,868 reviews, $59.39.",
    "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0FBSQV5HR",
-   "name": "Senso4s Wireless Propane Tank Gauge",
-   "price": 69.0,
-   "why": "Highest score (59) among the cheapest third of picks (up to $69.00 each): 3.7 stars from 30 reviews, $69.00.",
-   "amazon_url": "https://www.amazon.com/dp/B0FBSQV5HR?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0C7HJ9J14",
+   "name": "Mopeka Pro Check Universal",
+   "price": 65.69,
+   "why": "Highest score (80) among the cheapest third of picks (up to $65.69 each): 4.3 stars from 1,031 reviews, $65.69.",
+   "amazon_url": "https://www.amazon.com/dp/B0C7HJ9J14?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Tanks",
@@ -75,7 +75,7 @@
    "name": "Mopeka Pro Check Bluetooth Propane Tank Sensor, Magnetic, 250 Gallon Max",
    "brand": "Mopeka",
    "model": "Pro Check",
-   "price": 65.99,
+   "price": 59.39,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2868,
@@ -100,7 +100,7 @@
    "cons": [
     "Bluetooth range only without the bridge",
     "Steel tanks",
-    "$65.99"
+    "$59.39"
    ],
    "specs": {
     "type": "Magnetic ultrasonic sensor",
@@ -124,12 +124,14 @@
    "name": "Mopeka Pro Check Universal Bluetooth Sensor for Steel Tanks, 250-Gallon",
    "brand": "Mopeka",
    "model": "Pro Check Universal",
-   "price": 72.99,
+   "price": 65.69,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1031,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Mopeka Tank Check app",
    "works_without": {
@@ -147,7 +149,7 @@
    "cons": [
     "North America only",
     "Steel tanks only",
-    "$72.99"
+    "$65.69"
    ],
    "specs": {
     "type": "Magnetic ultrasonic sensor",
@@ -274,9 +276,7 @@
    "rating": 3.7,
    "reviews_count": 30,
    "score": 59,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Senso4s app",
    "works_without": {
@@ -329,6 +329,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "New Best Budget: Mopeka Pro Check Universal.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Thermostats",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -45,16 +45,16 @@
    "label": "Best Budget",
    "asin": "B01NB1OB0I",
    "name": "Sensi ST55",
-   "price": 100.0,
-   "why": "Highest score (70) among the cheapest third of picks (up to $100.00 each): 4.4 stars from 23,235 reviews, $100.00.",
+   "price": 99.99,
+   "why": "Highest score (70) among the cheapest third of picks (up to $99.99 each): 4.4 stars from 23,235 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B01NB1OB0I?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Features",
    "asin": "B09XXTQPXC",
    "name": "ecobee Smart Thermostat Enhanced",
-   "price": 184.97,
-   "why": "Most of this page's scored features: 4.4 stars from 3,831 reviews, $184.97.",
+   "price": 189.98,
+   "why": "Most of this page's scored features: 4.4 stars from 3,831 reviews, $189.98.",
    "amazon_url": "https://www.amazon.com/dp/B09XXTQPXC?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -118,7 +118,7 @@
    "name": "ecobee Smart Thermostat Enhanced, Programmable Wifi Thermostat",
    "brand": "ecobee",
    "model": "Smart Thermostat Enhanced",
-   "price": 184.97,
+   "price": 189.98,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3831,
@@ -148,7 +148,7 @@
    ],
    "cons": [
     "Sensors sold separately",
-    "$184.97",
+    "$189.98",
     "Check C-wire needs before buying",
     "Sold by a third-party seller at capture time"
    ],
@@ -173,7 +173,7 @@
    "name": "ecobee Smart Thermostat Essential - WiFi Thermostat, Energy Star Certified",
    "brand": "ecobee",
    "model": "Smart Thermostat Essential",
-   "price": 139.99,
+   "price": 139.0,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 2029,
@@ -192,7 +192,7 @@
     "subscription": true
    },
    "bought_last_month": "10K+ bought in past month",
-   "verdict": "ecobee's entry model, with Apple Home and sensor support for $139.99.",
+   "verdict": "ecobee's entry model, with Apple Home and sensor support for $139.00.",
    "pros": [
     "Apple Home, Alexa, and Google",
     "10K+ bought in the past month",
@@ -273,7 +273,7 @@
    "name": "Sensi Smart Thermostat, Wi-Fi, DIY, Alexa, Energy Star Certified, ST55",
    "brand": "Sensi",
    "model": "ST55",
-   "price": 100.0,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 23235,
@@ -576,6 +576,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

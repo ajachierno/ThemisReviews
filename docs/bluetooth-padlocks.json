@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Padlocks",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -44,18 +44,18 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0D8DNHRM8",
-   "name": "Pothunder Heavy Duty Smart Padlock",
+   "asin": "B0CCXR9ZVN",
+   "name": "eLinkSmart Fingerprint Padlock with Key Backup",
    "price": 53.19,
-   "why": "Highest score (87) among the cheapest third of picks (up to $53.19 each): 4.2 stars from 276 reviews, $53.19.",
-   "amazon_url": "https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1"
+   "why": "Highest score (87) among the cheapest third of picks (up to $53.19 each): 4.2 stars from 294 reviews, $53.19.",
+   "amazon_url": "https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Sharing Access",
    "asin": "B0BYYR57GQ",
    "name": "igloohome Smart Padlock 2 (SP2)",
-   "price": 184.99,
-   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 317 reviews, $184.99.",
+   "price": 147.99,
+   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 317 reviews, $147.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -116,12 +116,14 @@
    "name": "Fingerprint Padlock with Key Backup, Heavy Duty, Weatherproof, Bluetooth App",
    "brand": "eLinkSmart",
    "model": "Fingerprint Padlock with Key Backup",
-   "price": 69.99,
+   "price": 53.19,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 294,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "eLinkSmart app",
    "works_without": {
@@ -137,7 +139,7 @@
     "Rechargeable"
    ],
    "cons": [
-    "$69.99",
+    "$53.19",
     "4.2 stars",
     "No remote access listed"
    ],
@@ -168,9 +170,7 @@
    "rating": 4.2,
    "reviews_count": 276,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -400,7 +400,7 @@
    "name": "igloohome Smart Padlock 2 (SP2), Bluetooth App Access Sharing, Waterproof, Rechargeable",
    "brand": "igloohome",
    "model": "Smart Padlock 2 (SP2)",
-   "price": 184.99,
+   "price": 147.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 317,
@@ -423,7 +423,7 @@
     "317 reviews"
    ],
    "cons": [
-    "$184.99",
+    "$147.99",
     "4.0 stars",
     "Some remote features need an igloohome bridge"
    ],
@@ -554,6 +554,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "New Best Budget: eLinkSmart Fingerprint Padlock with Key Backup.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

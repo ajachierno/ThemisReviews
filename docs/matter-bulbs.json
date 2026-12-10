@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -43,11 +43,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0FGK5D33V",
-   "name": "Nanoleaf Essentials A19 (2-pack)",
-   "price": 21.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $10.99 each): 4.2 stars from 1,606 reviews, $21.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0CFG9SHPQ",
+   "name": "Tapo L535E (2-pack)",
+   "price": 18.99,
+   "why": "Highest score (81) among the cheapest third of picks (up to $9.49 each): 4.3 stars from 1,710 reviews, $18.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Bulb",
@@ -180,12 +180,14 @@
    "name": "Tapo Multicolor Dimmable Smart Light Bulbs, L535E(2-Pack), A19 E26, 1100LM",
    "brand": "Tapo",
    "model": "L535E (2-pack)",
-   "price": 22.99,
+   "price": 18.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1710,
    "score": 81,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -241,9 +243,7 @@
    "rating": 4.2,
    "reviews_count": 1606,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -458,7 +458,7 @@
    "name": "Linkind Matter Smart Light Bulbs, Work with Apple Home, Alexa, Siri, Google",
    "brand": "Linkind",
    "model": "Matter A19",
-   "price": 24.99,
+   "price": 13.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1098,
@@ -482,7 +482,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A well-rated single Matter bulb that works with Apple Home, Alexa, and Google.",
    "pros": [
-    "$24.99",
+    "$13.99",
     "4.5 stars from 1,098 reviews",
     "500+ bought in the past month"
    ],
@@ -633,6 +633,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "New Best Budget: Tapo L535E (2-pack).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [
