@@ -271,11 +271,13 @@ export function Trust() {
             <p>Every ranking publishes its weights. Z-Wave light switches:</p>
             {zw?.weights && (
               <div className="bar" role="img" aria-label={`Rating ${Math.round(zw.weights.rating * 100)}%, review volume ${Math.round(zw.weights.reviews * 100)}%, features ${Math.round(zw.weights.features * 100)}%`}>
-                <span style={{ width: `${zw.weights.rating * 100}%` }} className="w1">Rating {Math.round(zw.weights.rating * 100)}%</span>
-                <span style={{ width: `${zw.weights.reviews * 100}%` }} className="w2">Reviews {Math.round(zw.weights.reviews * 100)}%</span>
-                <span style={{ width: `${zw.weights.features * 100}%` }} className="w3">Features {Math.round(zw.weights.features * 100)}%</span>
+                <span style={{ width: `${zw.weights.rating * 100}%` }} className="w1">{Math.round(zw.weights.rating * 100)}%</span>
+                <span style={{ width: `${zw.weights.reviews * 100}%` }} className="w2">{Math.round(zw.weights.reviews * 100)}%</span>
+                <span style={{ width: `${zw.weights.features * 100}%` }} className="w3">{Math.round(zw.weights.features * 100)}%</span>
               </div>
             )}
+            {/* Names sit under the bar: inside it they were cut off ("Revie...") in the narrow desktop card. */}
+            {zw?.weights && <p className="bar-key" aria-hidden="true"><span><i className="w1" />Rating</span><span><i className="w2" />Review count</span><span><i className="w3" />Features</span></p>}
             <a className="link" href={`${SITE}how-we-rank.html`}>Read the full method →</a>
           </div>
           <div className="trust">
