@@ -88,7 +88,7 @@
         "Wired or battery",
         "Chime included",
         "microSD storage, no subscription required",
-        "4.3 stars, sold by Amazon"
+        "4.4 stars, sold by Amazon"
       ],
       "cons": [
         "$89.99",
@@ -247,7 +247,7 @@
       "pros": [
         "Wired or battery",
         "Apple Home, Alexa, and Google",
-        "$49.99, 6K+ bought last month"
+        "$49.99, 9K+ bought last month"
       ],
       "cons": [
         "4.1 stars",
@@ -349,34 +349,36 @@
       ]
     },
     {
-      "asin": "B0DCJB43TH",
-      "brand": "Wyze",
-      "model": "Duo Cam Doorbell",
+      "asin": "B09H2T18WD",
+      "brand": "aosu",
+      "model": "5MP Video Doorbell (battery or wired)",
       "systems": [
         "alexa",
         "google-home"
       ],
       "specs": {
-        "resolution": "2K, two cameras",
-        "power": "Removable battery or wired",
-        "storage": "microSD (not included), optional Cam Plus cloud",
-        "extras": "Wi-Fi chime included; second camera aimed at the doorstep"
+        "resolution": "5MP, 166° view",
+        "power": "Battery or wired",
+        "storage": "8 GB in the included aosuBase Mini (about 60 days of events)",
+        "chime": false,
+        "extras": "Radar, PIR and AI person detection"
       },
       "features": {
         "local_storage": true,
         "high_res": true,
-        "chime": true
+        "chime": false
       },
-      "verdict": "A two-camera doorbell: one lens watches visitors and a second looks down at packages on the step.",
+      "verdict": "A 5MP doorbell that runs on battery or doorbell wiring and records to a base station, with no subscription needed.",
       "pros": [
-        "Wi-Fi chime included",
-        "Free local recording to a microSD card",
-        "Runs on its removable battery or on doorbell wiring"
+        "4.4 stars from 10,638 reviews",
+        "Local storage with no subscription",
+        "Battery or wired power",
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "microSD card sold separately",
-        "Cloud history needs a Cam Plus subscription",
-        "$117.36"
+        "$119.98",
+        "No chime listed in the bullets",
+        "Alexa and Google only, no Apple Home"
       ]
     }
   ],

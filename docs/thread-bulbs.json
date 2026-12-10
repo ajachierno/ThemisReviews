@@ -14,7 +14,7 @@
  },
  "product_type": "Smart bulbs",
  "data_captured": "2026-12-10",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,7 +37,7 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Light Bulb T2 (Color)",
    "price": 23.99,
-   "why": "Highest score on the page (79): 4.1 stars from 243 reviews, $23.99.",
+   "why": "Highest score on the page (79): 4.1 stars from 246 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -45,7 +45,7 @@
    "asin": "B0DN1542G5",
    "name": "Aqara LED Light Bulb T2 (Tunable White)",
    "price": 16.99,
-   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 123 reviews, $16.99.",
+   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 127 reviews, $16.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -60,7 +60,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 243,
+   "reviews_count": 246,
    "score": 79,
    "awards": [
     "Best Overall"
@@ -115,7 +115,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 123,
+   "reviews_count": 127,
    "score": 72,
    "awards": [
     "Best White Bulb"
@@ -135,7 +135,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A bright white Thread bulb for lamps and fixtures that don't need color.",
    "pros": [
     "1,100 lm",
@@ -182,6 +182,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

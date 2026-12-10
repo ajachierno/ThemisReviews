@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Water shutoff valves",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,11 +36,11 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0DTP7J9Z7",
-   "name": "YoLink X3 + EVO valve kit (4 sensors + hub)",
-   "price": 296.99,
-   "why": "Highest score on the page (91): 4.7 stars from 568 reviews, $296.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0BRXL12FH",
+   "name": "YoLink Controller + Bulldog kit (3 sensors + hub)",
+   "price": 319.0,
+   "why": "Highest score on the page (87): 4.4 stars from 169 reviews, $319.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
@@ -54,8 +54,8 @@
    "label": "Best Flow Monitor",
    "asin": "B0GJRQMPGM",
    "name": "Frizzlife LPG365 with 3 leak sensors",
-   "price": 399.99,
-   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 44 reviews, $399.99.",
+   "price": 529.99,
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 48 reviews, $529.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -63,15 +63,15 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B0DTP7J9Z7",
-   "name": "YoLink Water Shutoff Kit: X3 Controller + EVO + 4-Pack Sensors + Hub",
+   "asin": "B0BRXL12FH",
+   "name": "YoLink Water Shutoff Kit: Controller + Bulldog + 3-Pack Sensors + Hub",
    "brand": "YoLink",
-   "model": "X3 + EVO valve kit (4 sensors + hub)",
-   "price": 296.99,
+   "model": "Controller + Bulldog kit (3 sensors + hub)",
+   "price": 319.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 568,
-   "score": 91,
+   "rating": 4.4,
+   "reviews_count": 169,
+   "score": 87,
    "awards": [
     "Best Overall"
    ],
@@ -84,63 +84,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "The most complete DIY kit: leak sensors that shut the water off by themselves, even without internet or power.",
-   "pros": [
-    "4 leak sensors, valve robot, and hub included",
-    "Sensors close the valve with no internet or power",
-    "LoRa range up to 2,034 ft.",
-    "4.7 stars from 568 reviews"
-   ],
-   "cons": [
-    "$296.99",
-    "Needs the YoLink hub for app alerts",
-    "Valve robot fits quarter-turn valves"
-   ],
-   "specs": {
-    "type": "Valve robot kit",
-    "detects": "4 leak sensors",
-    "install": "DIY, on existing valve",
-    "connection": "LoRa to hub"
-   },
-   "features": {
-    "auto_shutoff": true,
-    "sensors_included": true,
-    "flow_monitor": false,
-    "diy": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61GFHFyljlL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-water-valves.html#B0DTP7J9Z7"
-  },
-  {
-   "rank": 2,
-   "asin": "B0BRXL12FH",
-   "name": "YoLink Water Shutoff Kit: Controller + Bulldog + 3-Pack Sensors + Hub",
-   "brand": "YoLink",
-   "model": "Controller + Bulldog kit (3 sensors + hub)",
-   "price": 319.0,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 269,
-   "score": 89,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "YoLink app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.",
    "pros": [
     "Bulldog robot for stubborn valves",
     "SMS, app, and email alerts",
     "Works without internet once paired",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "$319.00",
@@ -164,16 +114,66 @@
    "page_url": "https://themisreviews.com/wifi-water-valves.html#B0BRXL12FH"
   },
   {
+   "rank": 2,
+   "asin": "B0DTP7J9Z7",
+   "name": "YoLink Water Shutoff Kit: X3 Controller + EVO + 4-Pack Sensors + Hub",
+   "brand": "YoLink",
+   "model": "X3 + EVO valve kit (4 sensors + hub)",
+   "price": 296.99,
+   "currency": "USD",
+   "rating": 4.9,
+   "reviews_count": 56,
+   "score": 86,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": "YoLink app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "The most complete DIY kit: leak sensors that shut the water off by themselves, even without internet or power.",
+   "pros": [
+    "4 leak sensors, valve robot, and hub included",
+    "Sensors close the valve with no internet or power",
+    "LoRa range up to 2,034 ft.",
+    "4.9 stars from 56 reviews"
+   ],
+   "cons": [
+    "$296.99",
+    "Needs the YoLink hub for app alerts",
+    "Valve robot fits quarter-turn valves"
+   ],
+   "specs": {
+    "type": "Valve robot kit",
+    "detects": "4 leak sensors",
+    "install": "DIY, on existing valve",
+    "connection": "LoRa to hub"
+   },
+   "features": {
+    "auto_shutoff": true,
+    "sensors_included": true,
+    "flow_monitor": false,
+    "diy": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61GFHFyljlL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-water-valves.html#B0DTP7J9Z7"
+  },
+  {
    "rank": 3,
    "asin": "B0GJRQMPGM",
    "name": "Frizzlife LPG365 Smart Water Auto Shutoff Valve with 3 Leak Sensors, Ultrasonic Micro Leak Detection, Flow and Temp Monitor, Fits 3/4\" and 1\"",
    "brand": "Frizzlife",
    "model": "LPG365 with 3 leak sensors",
-   "price": 399.99,
+   "price": 529.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 44,
-   "score": 85,
+   "reviews_count": 48,
+   "score": 86,
    "awards": [
     "Best Flow Monitor"
    ],
@@ -192,8 +192,8 @@
     "4.4 stars"
    ],
    "cons": [
-    "Only 44 reviews",
-    "$399.99",
+    "Only 48 reviews",
+    "$529.99",
     "Plumber install"
    ],
    "specs": {
@@ -208,7 +208,7 @@
     "flow_monitor": true,
     "diy": false
    },
-   "image": "https://m.media-amazon.com/images/I/71ALh2lF19L._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71L7BVo00JL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-water-valves.html#B0GJRQMPGM"
   },
@@ -221,7 +221,7 @@
    "price": 279.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 398,
+   "reviews_count": 413,
    "score": 84,
    "awards": [],
    "works_with": [],
@@ -318,10 +318,10 @@
    "name": "Moen Flo Shutoff, 3/4\" Automatic Water Leak Detector & Shutoff, 900-001",
    "brand": "Moen",
    "model": "Flo Smart Shutoff (900-001)",
-   "price": 559.0,
+   "price": 545.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 2355,
+   "reviews_count": 2363,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -334,15 +334,15 @@
     "subscription": true
    },
    "bought_last_month": "500+ bought in past month",
-   "verdict": "The best-known whole-home shutoff, with a daily leak test, but this listing is a reseller at $559.00.",
+   "verdict": "The best-known whole-home shutoff, with a daily leak test, but this listing is a reseller at $545.00.",
    "pros": [
     "Daily MicroLeak test",
     "Learns your household water use",
-    "2,355 reviews"
+    "2,363 reviews"
    ],
    "cons": [
     "Sold by a reseller, only 12 left at capture time",
-    "$559.00",
+    "$545.00",
     "Plumber install"
    ],
    "specs": {
@@ -369,9 +369,9 @@
    "model": "0.75 in. brass valve + controller",
    "price": 129.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 110,
-   "score": 75,
+   "rating": 4.6,
+   "reviews_count": 88,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -392,7 +392,7 @@
    "cons": [
     "No sensors or hub included",
     "Has to be plumbed in",
-    "Only 110 reviews"
+    "Only 88 reviews"
    ],
    "specs": {
     "type": "Motorized valve",
@@ -418,9 +418,9 @@
    "model": "Ai Smart Water Valve (3/4 in.)",
    "price": 329.99,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 20,
-   "score": 74,
+   "rating": 4.6,
+   "reviews_count": 23,
+   "score": 73,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -436,10 +436,10 @@
    "pros": [
     "Learns household use, then auto-shuts off",
     "Freeze and burst-pipe alerts",
-    "4.8 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 20 reviews",
+    "Only 23 reviews",
     "$329.99",
     "Plumber install"
    ],
@@ -467,9 +467,9 @@
    "model": "Wi-Fi valve actuator",
    "price": 36.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 296,
-   "score": 71,
+   "rating": 3.9,
+   "reviews_count": 299,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -492,7 +492,7 @@
    "cons": [
     "Alignment over the valve is critical, per the listing",
     "No leak sensor included",
-    "4.0 stars"
+    "3.9 stars"
    ],
    "specs": {
     "type": "Valve robot",
@@ -519,8 +519,8 @@
    "price": 215.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3,
-   "score": 64,
+   "reviews_count": 4,
+   "score": 66,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -545,7 +545,7 @@
     "Fits valves up to 1.5 in."
    ],
    "cons": [
-    "Only 3 reviews",
+    "Only 4 reviews",
     "$215",
     "One sensor in the box"
    ],
@@ -566,34 +566,7 @@
    "page_url": "https://themisreviews.com/wifi-water-valves.html#B0GYGCDL8H"
   }
  ],
- "avoid": [
-  {
-   "asin": "B09L5PB6B7",
-   "name": "Smart Wi-Fi Water Valve, App Remote Control, Works with Alexa and Google Assistant, for Kitchen, Gas Shutoff or Irrigation",
-   "brand": "UseeLink",
-   "model": "Wi-Fi valve robot",
-   "price": 36.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 178,
-   "flag": "Marketed for gas valves with no gas certification listed",
-   "verdict": "The title sells it as a \"Kitchen Gas Shutoff Valve,\" but the listing names no gas safety certification.",
-   "reasons": [
-    "\"Kitchen Gas Shutoff Valve\" is in the title, and no UL, CSA, or other gas-appliance certification appears in the listing.",
-    "The bullets tell you to confirm your valve type and size yourself before buying.",
-    "4.0 stars, the lowest of the valve robots here."
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "bought_last_month": "50+ bought in past month",
-   "image": "https://m.media-amazon.com/images/I/51ue68NadxL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09L5PB6B7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-water-valves.html#avoid-B09L5PB6B7"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "Do I need a plumber?",
@@ -609,6 +582,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "New Best Overall: YoLink Controller + Bulldog kit (3 sensors + hub).",
+    "Removed UseeLink Wi-Fi valve robot from the avoid list.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Flow Monitor", "kind": "special", "rule": {"type": "feature", "key": "flow_monitor"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Flow Monitor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "flow_monitor"
+      }
+    }
   ],
   "products": [
     {
@@ -69,7 +88,7 @@
         "4 leak sensors, valve robot, and hub included",
         "Sensors close the valve with no internet or power",
         "LoRa range up to 2,034 ft.",
-        "4.7 stars from 568 reviews"
+        "4.9 stars from 56 reviews"
       ],
       "cons": [
         "$296.99",
@@ -135,7 +154,7 @@
         "Bulldog robot for stubborn valves",
         "SMS, app, and email alerts",
         "Works without internet once paired",
-        "4.5 stars"
+        "4.4 stars"
       ],
       "cons": [
         "$319.00",
@@ -172,7 +191,7 @@
       "cons": [
         "No sensors or hub included",
         "Has to be plumbed in",
-        "Only 110 reviews"
+        "Only 88 reviews"
       ]
     },
     {
@@ -233,8 +252,8 @@
         "4.4 stars"
       ],
       "cons": [
-        "Only 44 reviews",
-        "$399.99",
+        "Only 48 reviews",
+        "$529.99",
         "Plumber install"
       ]
     },
@@ -258,15 +277,15 @@
         "flow_monitor": true,
         "diy": false
       },
-      "verdict": "The best-known whole-home shutoff, with a daily leak test, but this listing is a reseller at $559.00.",
+      "verdict": "The best-known whole-home shutoff, with a daily leak test, but this listing is a reseller at $545.00.",
       "pros": [
         "Daily MicroLeak test",
         "Learns your household water use",
-        "2,355 reviews"
+        "2,363 reviews"
       ],
       "cons": [
         "Sold by a reseller, only 12 left at capture time",
-        "$559.00",
+        "$545.00",
         "Plumber install"
       ]
     },
@@ -303,7 +322,7 @@
         "Fits valves up to 1.5 in."
       ],
       "cons": [
-        "Only 3 reviews",
+        "Only 4 reviews",
         "$215",
         "One sensor in the box"
       ]
@@ -340,7 +359,7 @@
       "cons": [
         "Alignment over the valve is critical, per the listing",
         "No leak sensor included",
-        "4.0 stars"
+        "3.9 stars"
       ]
     },
     {
@@ -367,34 +386,14 @@
       "pros": [
         "Learns household use, then auto-shuts off",
         "Freeze and burst-pipe alerts",
-        "4.8 stars"
+        "4.6 stars"
       ],
       "cons": [
-        "Only 20 reviews",
+        "Only 23 reviews",
         "$329.99",
         "Plumber install"
       ]
     }
   ],
-  "avoid": [
-    {
-      "name": "Smart Wi-Fi Water Valve, App Remote Control, Works with Alexa and Google Assistant, for Kitchen, Gas Shutoff or Irrigation",
-      "asin": "B09L5PB6B7",
-      "brand": "UseeLink",
-      "model": "Wi-Fi valve robot",
-      "systems": [
-        "alexa",
-        "google-home",
-        "home-assistant"
-      ],
-      "systems_label": "Smart Life app",
-      "flag": "Marketed for gas valves with no gas certification listed",
-      "verdict": "The title sells it as a \"Kitchen Gas Shutoff Valve,\" but the listing names no gas safety certification.",
-      "reasons": [
-        "\"Kitchen Gas Shutoff Valve\" is in the title, and no UL, CSA, or other gas-appliance certification appears in the listing.",
-        "The bullets tell you to confirm your valve type and size yourself before buying.",
-        "4.0 stars, the lowest of the valve robots here."
-      ]
-    }
-  ]
+  "avoid": []
 }

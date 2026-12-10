@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0DZJ1W814",
-      "why": "Highest score on the page (90): 4.6 stars from 976 reviews, $38.99."
+      "why": "Highest score on the page (90): 4.6 stars from 1,005 reviews, $38.99."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0DGXMZ9GD",
-      "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,196 reviews, $14.90."
+      "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,225 reviews, $14.90."
     },
     {
       "label": "Best With Power Metering",
@@ -79,7 +79,7 @@
         "key": "power_meter"
       },
       "asin": "B0F9LJYSQS",
-      "why": "Highest score of the picks that fit this award (84): 4.6 stars from 498 reviews, $54.86."
+      "why": "Highest score of the picks that fit this award (84): 4.6 stars from 508 reviews, $54.86."
     },
     {
       "label": "Best for Low-Voltage DIY",
@@ -89,7 +89,7 @@
         "key": "dry_contact"
       },
       "asin": "B0D8YPW46Y",
-      "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,484 reviews, $22.99."
+      "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,535 reviews, $17.99."
     }
   ],
   "products": [
@@ -132,10 +132,10 @@
       ],
       "name": "Shelly 1 Gen3 Relay Switch, WiFi Matter, Dry Contacts, No hub Required",
       "image": "https://m.media-amazon.com/images/I/81tVH2RktPL._SL1500_.jpg",
-      "price": 22.99,
+      "price": 17.99,
       "rating": 4.6,
-      "reviews_count": 1484,
-      "bought": "100+ bought in past month"
+      "reviews_count": 1535,
+      "bought": null
     },
     {
       "asin": "B0H8YW595V",
@@ -166,7 +166,7 @@
       "pros": [
         "UL certified",
         "Wi-Fi, Zigbee, or Matter",
-        "1K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "Only 36 reviews on this listing",
@@ -177,8 +177,8 @@
       "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
       "price": 27.99,
       "rating": 4.4,
-      "reviews_count": 43,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 54,
+      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B0DZJ1W814",
@@ -220,7 +220,7 @@
       "image": "https://m.media-amazon.com/images/I/81zHxzmkBdL._SL1500_.jpg",
       "price": 38.99,
       "rating": 4.6,
-      "reviews_count": 976,
+      "reviews_count": 1005,
       "bought": "100+ bought in past month"
     },
     {
@@ -263,7 +263,7 @@
       "image": "https://m.media-amazon.com/images/I/816YHVCt63L._SL1500_.jpg",
       "price": 54.86,
       "rating": 4.6,
-      "reviews_count": 498,
+      "reviews_count": 508,
       "bought": "300+ bought in past month"
     },
     {
@@ -292,7 +292,7 @@
       "pros": [
         "$19.99",
         "Names Alexa, Google, SmartThings, and Home Assistant",
-        "500+ bought in the past month"
+        "600+ bought in the past month"
       ],
       "cons": [
         "Low-voltage systems only",
@@ -303,8 +303,8 @@
       "image": "https://m.media-amazon.com/images/I/91aXpGiLLLL._SL1500_.jpg",
       "price": 19.99,
       "rating": 4.3,
-      "reviews_count": 694,
-      "bought": "500+ bought in past month"
+      "reviews_count": 702,
+      "bought": "600+ bought in past month"
     },
     {
       "asin": "B09M6HTDVS",
@@ -332,18 +332,18 @@
       "pros": [
         "4 channels",
         "Momentary time adjustable from 2 seconds to 1 minute",
-        "4.4 stars"
+        "4.5 stars"
       ],
       "cons": [
         "DC power only",
         "Smart Life app",
-        "Only 360 reviews"
+        "Only 362 reviews"
       ],
       "name": "4-Channel Wi-Fi RF Bluetooth Dry Contact Relay Switch Module, Tuya, Alexa and Google (5 V AC/DC 7-32 V)",
       "image": "https://m.media-amazon.com/images/I/51hQmIX0Y6L._SL1000_.jpg",
       "price": 21.9,
-      "rating": 4.4,
-      "reviews_count": 360,
+      "rating": 4.5,
+      "reviews_count": 362,
       "bought": "50+ bought in past month"
     },
     {
@@ -415,7 +415,7 @@
         "Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant",
         "Normally open and normally closed outputs",
         "Takes AC or DC input",
-        "4.7 stars from 1,196 reviews"
+        "4.7 stars from 1,225 reviews"
       ],
       "cons": [
         "Outputs aren't for AC loads; DC motors and valves up to 8 W only",
@@ -425,7 +425,7 @@
       "image": "https://m.media-amazon.com/images/I/61lSfid+jsL._SL1500_.jpg",
       "price": 14.9,
       "rating": 4.7,
-      "reviews_count": 1196,
+      "reviews_count": 1225,
       "bought": "200+ bought in past month"
     },
     {
@@ -454,7 +454,7 @@
         "About $10 per relay",
         "Detach relay mode keeps smart bulbs powered",
         "Takes momentary, latching, and SPDT wall switches",
-        "4.6 stars from 2,870 reviews"
+        "4.6 stars from 2,933 reviews"
       ],
       "cons": [
         "No Matter; eWeLink app with Alexa and Google",
@@ -465,7 +465,7 @@
       "image": "https://m.media-amazon.com/images/I/61gSvW48WzL._SL1500_.jpg",
       "price": 39.99,
       "rating": 4.6,
-      "reviews_count": 2870,
+      "reviews_count": 2933,
       "bought": "100+ bought in past month"
     }
   ],

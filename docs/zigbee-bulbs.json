@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,7 +38,7 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Bulb T2",
    "price": 23.99,
-   "why": "Highest score on the page (92): 4.1 stars from 243 reviews, $23.99.",
+   "why": "Highest score on the page (92): 4.1 stars from 246 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -46,7 +46,7 @@
    "asin": "B0DHFSDV46",
    "name": "THIRDREALITY Smart Color Bulb ZL1 (4-pack)",
    "price": 29.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $7.50 each): 4.3 stars from 670 reviews, $29.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $7.50 each): 4.3 stars from 685 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -54,7 +54,7 @@
    "asin": "B0FMGP1P6W",
    "name": "Philips Hue Essential A19 (4-pack)",
    "price": 59.85,
-   "why": "Highest score (78) among Philips Hue picks: 4.4 stars from 1,177 reviews, $59.85.",
+   "why": "Highest score (79) among Philips Hue picks: 4.5 stars from 1,224 reviews, $59.85.",
    "amazon_url": "https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -77,7 +77,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 243,
+   "reviews_count": 246,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -135,7 +135,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 670,
+   "reviews_count": 685,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -151,7 +151,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Cheap color that works with nearly any Zigbee hub and strengthens your mesh.",
    "pros": [
     "$11.99 for full color",
@@ -189,7 +189,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 670,
+   "reviews_count": 685,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -244,7 +244,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 102,
+   "reviews_count": 103,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -291,7 +291,7 @@
   {
    "rank": 5,
    "asin": "B0FH59TRX1",
-   "name": "Innr Smart Light Bulb, White & Color, for Hue* and Zigbee hubs, 2-pack",
+   "name": "innr Smart Light Bulb, White & Color, for Hue* and Zigbee hubs, 2-Pack",
    "brand": "innr",
    "model": "White & Color (2-pack)",
    "price": 29.99,
@@ -351,9 +351,9 @@
    "model": "Essential A19 (4-pack)",
    "price": 59.85,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1177,
-   "score": 78,
+   "rating": 4.5,
+   "reviews_count": 1224,
+   "score": 79,
    "awards": [
     "Best for Hue Homes"
    ],
@@ -370,12 +370,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "Hue's more affordable color line, four bulbs for about $10.50 each.",
    "pros": [
     "Hue app and scene library",
     "About $17.50 per color bulb",
-    "4K+ bought in the past month, sold by Amazon"
+    "10K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
     "Full features need the Hue Bridge",
@@ -407,7 +407,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3867,
+   "reviews_count": 3865,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -429,7 +429,7 @@
    "pros": [
     "Works with Echo hubs, SmartThings, and Hubitat",
     "Google voice control through a hub",
-    "3,867 reviews"
+    "3,865 reviews"
    ],
    "cons": [
     "Sold by a reseller, not Sengled",
@@ -458,10 +458,10 @@
    "name": "Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack",
    "brand": "Sengled",
    "model": "Zigbee bulb (multi-pack)",
-   "price": 24.87,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3867,
+   "reviews_count": 3865,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -478,7 +478,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": null,
    "verdict": "The same Sengled white bulb in a larger pack.",
    "pros": [
     "Works with Echo hubs and SmartThings",
@@ -577,6 +577,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

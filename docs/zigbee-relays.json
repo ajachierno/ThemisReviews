@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-01",
- "updated": "2026-12-01",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B091GS6J5W",
    "name": "Mic Technology 4-channel 12 V dry contact relay",
    "price": 23.9,
-   "why": "Highest score on the page (88): 4.4 stars from 214 reviews, $23.90.",
+   "why": "Highest score on the page (88): 4.4 stars from 215 reviews, $23.90.",
    "amazon_url": "https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0GXZWRZXX",
    "name": "SONOFF MINI-ZBD dry contact",
    "price": 14.9,
-   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 268 reviews, $14.90.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 298 reviews, $14.90.",
    "amazon_url": "https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 976 reviews, $38.99.",
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,005 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -78,7 +78,7 @@
    "price": 23.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 214,
+   "reviews_count": 215,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -131,7 +131,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 976,
+   "reviews_count": 1005,
    "score": 85,
    "awards": [
     "Best With Power Metering"
@@ -156,7 +156,7 @@
    "pros": [
     "Power metering per channel",
     "Zigbee, Wi-Fi, or Matter",
-    "4.6 stars from 976 reviews"
+    "4.6 stars from 1,005 reviews"
    ],
    "cons": [
     "$38.99",
@@ -187,9 +187,9 @@
    "model": "1-channel dry contact relay",
    "price": 16.9,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 487,
-   "score": 82,
+   "rating": 4.4,
+   "reviews_count": 490,
+   "score": 81,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -207,7 +207,7 @@
    "pros": [
     "$16.90",
     "Names Zigbee2MQTT and Home Assistant",
-    "487 reviews"
+    "490 reviews"
    ],
    "cons": [
     "Low-voltage only",
@@ -292,7 +292,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 268,
+   "reviews_count": 298,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -311,7 +311,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.",
    "pros": [
     "$14.90",
@@ -322,7 +322,7 @@
    "cons": [
     "Motor loads limited to 8 W",
     "4.4 stars",
-    "Only 268 reviews"
+    "Only 298 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -349,7 +349,7 @@
    "price": 29.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1018,
+   "reviews_count": 1047,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -366,12 +366,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The no-neutral option: two Zigbee relays that fit behind old switches with no neutral wire in the box.",
    "pros": [
     "No neutral wire needed",
     "Two relays for $29.90",
-    "1,018 reviews, 300+ bought last month"
+    "1,047 reviews, 400+ bought last month"
    ],
    "cons": [
     "Zigbee end device, so it doesn't repeat signal",
@@ -396,14 +396,69 @@
   },
   {
    "rank": 7,
+   "asin": "B0H8YW595V",
+   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
+   "brand": "Shelly",
+   "model": "1 Gen4",
+   "price": 27.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 54,
+   "score": 72,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.",
+   "pros": [
+    "Dry contacts",
+    "Names Alexa, Google, SmartThings, and Home Assistant",
+    "Sold by Shelly USA, 2K+ bought last month"
+   ],
+   "cons": [
+    "No power metering",
+    "Only 54 reviews on this UL listing",
+    "Neutral requirement isn't stated"
+   ],
+   "specs": {
+    "channels": "1",
+    "rating": "15 A dry contact",
+    "extras": "Wi-Fi + Zigbee + Matter",
+    "neutral": "Not stated in bullets"
+   },
+   "features": {
+    "no_neutral": false,
+    "dry_contact": true,
+    "power_meter": false,
+    "multi_channel": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-relays.html#B0H8YW595V"
+  },
+  {
+   "rank": 8,
    "asin": "B0DFLR468J",
    "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
    "brand": "SONOFF",
    "model": "ZBMINIR2 (4-pack)",
-   "price": 45.9,
+   "price": 12.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1660,
+   "reviews_count": 1712,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -420,13 +475,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "The best value way to make several existing switches smart: four relays for $45.90.",
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "The best value way to make several existing switches smart: four relays for $12.90.",
    "pros": [
     "4 relays in the pack",
     "Works with rocker or push-button switches",
     "Tiny enough for crowded boxes",
-    "4.6 stars from 1,660 reviews"
+    "4.6 stars from 1,712 reviews"
    ],
    "cons": [
     "Needs a neutral wire (one bullet says otherwise, but the title says required)",
@@ -445,12 +500,12 @@
     "power_meter": false,
     "multi_channel": false
    },
-   "image": "https://m.media-amazon.com/images/I/61746cD+reL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/51RRv7oiogL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0DFLR468J"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B0HCZD5HS4",
    "name": "SONOFF MINI ONE MINI-ZB1GS Zigbee Smart Switch 16A Relay",
    "brand": "SONOFF",
@@ -458,7 +513,7 @@
    "price": 17.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 108,
+   "reviews_count": 115,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -482,7 +537,7 @@
     "4.6 stars"
    ],
    "cons": [
-    "Only 108 reviews",
+    "Only 115 reviews",
     "Neutral requirement isn't stated",
     "Needs a Zigbee hub"
    ],
@@ -501,61 +556,6 @@
    "image": "https://m.media-amazon.com/images/I/61BCQxo8xJL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0HCZD5HS4?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0HCZD5HS4"
-  },
-  {
-   "rank": 9,
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-   "brand": "Shelly",
-   "model": "1 Gen4",
-   "price": 27.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 43,
-   "score": 71,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.",
-   "pros": [
-    "Dry contacts",
-    "Names Alexa, Google, SmartThings, and Home Assistant",
-    "Sold by Shelly USA, 1K+ bought last month"
-   ],
-   "cons": [
-    "No power metering",
-    "Only 43 reviews on this UL listing",
-    "Neutral requirement isn't stated"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "15 A dry contact",
-    "extras": "Wi-Fi + Zigbee + Matter",
-    "neutral": "Not stated in bullets"
-   },
-   "features": {
-    "no_neutral": false,
-    "dry_contact": true,
-    "power_meter": false,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-relays.html#B0H8YW595V"
   }
  ],
  "avoid": [],
@@ -574,6 +574,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

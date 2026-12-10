@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -37,8 +37,8 @@
    "label": "Best Overall",
    "asin": "B0CNRRT45G",
    "name": "GoveeLife Human Presence Sensor",
-   "price": 24.99,
-   "why": "Highest score on the page (84): 4.0 stars from 269 reviews, $24.99.",
+   "price": 39.99,
+   "why": "Highest score on the page (84): 4.0 stars from 271 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -46,7 +46,7 @@
    "asin": "B0CLY75LMK",
    "name": "Jiestar Wi-Fi motion sensor",
    "price": 13.99,
-   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,005 reviews, $13.99.",
+   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,020 reviews, $13.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -62,7 +62,7 @@
    "asin": "B0CQR8TDZV",
    "name": "Jiestar Wi-Fi motion sensor (4-pack)",
    "price": 39.99,
-   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,005 reviews, $39.99.",
+   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,020 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -74,10 +74,10 @@
    "name": "GoveeLife Human Presence Sensor, mmWave Radar & PIR Wired Motion Sensor",
    "brand": "GoveeLife",
    "model": "Human Presence Sensor",
-   "price": 24.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 269,
+   "reviews_count": 271,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -92,7 +92,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.",
    "pros": [
     "Detects people sitting still",
@@ -102,7 +102,7 @@
    "cons": [
     "Wired power",
     "4.0 stars",
-    "$24.99"
+    "$39.99"
    ],
    "specs": {
     "type": "Presence (mmWave + PIR)",
@@ -129,7 +129,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 349,
+   "reviews_count": 351,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -203,7 +203,7 @@
    ],
    "cons": [
     "Works only with Home Assistant",
-    "Only 46 reviews",
+    "Only 47 reviews",
     "Needs an existing Home Assistant setup"
    ],
    "specs": {
@@ -231,7 +231,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1005,
+   "reviews_count": 1020,
    "score": 70,
    "awards": [
     "Best Budget"
@@ -251,7 +251,7 @@
    "pros": [
     "Mini size with rotating bracket",
     "Alexa routines",
-    "1,005 reviews"
+    "1,020 reviews"
    ],
    "cons": [
     "3.6 stars",
@@ -283,7 +283,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1005,
+   "reviews_count": 1020,
    "score": 70,
    "awards": [
     "Best for Home Assistant"
@@ -335,7 +335,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 454,
+   "reviews_count": 457,
    "score": 67,
    "awards": [],
    "works_with": [],
@@ -348,7 +348,7 @@
    "bought_last_month": "700+ bought in past month",
    "verdict": "A cheap motion trigger for Govee lights. It needs another Govee Wi-Fi product as a gateway and doesn't work with voice assistants.",
    "pros": [
-    "$14.99, 4.1 stars from 454 reviews",
+    "$14.99, 4.1 stars from 457 reviews",
     "Controls Govee lights directly",
     "Adjustable trigger interval"
    ],
@@ -431,9 +431,9 @@
    "model": "Smart PIR motion sensor",
    "price": 19.7,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 134,
-   "score": 66,
+   "rating": 3.3,
+   "reviews_count": 135,
+   "score": 65,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -453,7 +453,7 @@
     "Low-battery alerts"
    ],
    "cons": [
-    "3.4 stars",
+    "3.3 stars",
     "$19.70, more than similar sensors",
     "Cloud-based app"
    ],
@@ -490,6 +490,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

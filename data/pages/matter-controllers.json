@@ -62,7 +62,7 @@
         "type": "overall"
       },
       "asin": "B0CWLHSKYC",
-      "why": "Highest score on the page (88): 4.1 stars from 1,752 reviews, $119.99."
+      "why": "Highest score on the page (88): 4.1 stars from 1,771 reviews, $119.99."
     },
     {
       "label": "Best Budget",
@@ -70,8 +70,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0DWK8318H",
-      "why": "Highest score (85) among the cheapest third of picks (up to $89.99 each): 3.8 stars from 1,094 reviews, $49.99."
+      "asin": "B0FLXXF4YW",
+      "why": "Highest score (88) among the cheapest third of picks (up to $59.90 each): 4.1 stars from 450 reviews, $59.49."
     },
     {
       "label": "Best Local Hub",
@@ -80,8 +80,8 @@
         "type": "feature",
         "key": "local"
       },
-      "asin": "B0G52DX5M3",
-      "why": "Highest score of the picks that fit this award (86): 4.0 stars from 76 reviews, $449.00."
+      "asin": "B0DWK8318H",
+      "why": "Highest score of the picks that fit this award (86): 3.9 stars from 1,104 reviews, $49.99."
     }
   ],
   "products": [
@@ -126,7 +126,7 @@
       "image": "https://m.media-amazon.com/images/I/61sFQ557qNL._AC_SL1500_.jpg",
       "price": 119.99,
       "rating": 4.1,
-      "reviews_count": 1752,
+      "reviews_count": 1771,
       "bought": "1K+ bought in past month"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
       "image": "https://m.media-amazon.com/images/I/51iz6liRfQL._AC_SL1500_.jpg",
       "price": 49.99,
-      "rating": 3.8,
-      "reviews_count": 1094,
+      "rating": 3.9,
+      "reviews_count": 1104,
       "bought": "500+ bought in past month"
     },
     {
@@ -252,9 +252,9 @@
       "bought": "400+ bought in past month"
     },
     {
-      "asin": "B0FQJKH248",
-      "brand": "SwitchBot",
-      "model": "Hub 3",
+      "asin": "B0FLXXF4YW",
+      "brand": "Aqara",
+      "model": "Hub M200",
       "systems": [
         "home-assistant",
         "apple-home",
@@ -265,35 +265,36 @@
         "homey"
       ],
       "specs": {
-        "thread_br": false,
-        "radios": "IR, Bluetooth, 2.4 GHz Wi-Fi",
-        "role": "Bridge",
-        "extras": "Screen, dial, temperature and humidity sensor"
+        "thread_br": true,
+        "radios": "Aqara Zigbee, IR, dual-band Wi-Fi, Ethernet (PoE)",
+        "role": "Controller, Thread border router and bridge",
+        "extras": "IR blaster, built-in speaker, USB-C backup power"
       },
       "features": {
-        "thread_br": false,
+        "thread_br": true,
         "extra_radios": true,
-        "local": false,
-        "screen": true
+        "local": true,
+        "screen": false
       },
-      "verdict": "A SwitchBot hub with a screen and a dial that bridges SwitchBot and IR devices into Matter.",
+      "verdict": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
       "pros": [
-        "Screen and physical dial",
-        "Controls 100,000+ IR appliances",
-        "Built-in temperature and humidity sensor"
+        "$59.49",
+        "Thread border router plus Zigbee and IR",
+        "Wi-Fi at 2.4 and 5 GHz, or PoE Ethernet",
+        "Local automations for Zigbee and Matter devices",
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "3.8 stars",
-        "Matter bridging is for SwitchBot devices",
-        "2.4 GHz Wi-Fi only"
+        "Aqara Zigbee devices only, not third-party",
+        "4.1 stars",
+        "No screen"
       ],
-      "name": "SwitchBot Hub 3 (3rd Gen) with Screen and Dial, IR Remote Hub, Matter Bridge, 2.4 GHz Wi-Fi",
-      "image": "https://m.media-amazon.com/images/I/61JeJs6OvIL._AC_SL1500_.jpg",
-      "price": 99.99,
-      "rating": 3.8,
-      "reviews_count": 23,
-      "bought": "100+ bought in past month",
-      "first_available": "2025-05-21"
+      "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
+      "image": "https://m.media-amazon.com/images/I/61kJxmiPr3L._SL1500_.jpg",
+      "price": 59.49,
+      "rating": 4.1,
+      "reviews_count": 450,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0FNXCFN6J",
@@ -508,7 +509,7 @@
       "systems": [],
       "systems_label": "Smart Life app",
       "flag": "Contradicts itself on Zigbee support",
-      "verdict": "At $109.99 it costs more than the SwitchBot Hub 3, and its listing can't decide whether it supports third-party Zigbee devices.",
+      "verdict": "At $109.99 it costs nearly twice as much as the Aqara Hub M200, and its listing can't decide whether it supports third-party Zigbee devices.",
       "reasons": [
         "One bullet says it supports Tuya Zigbee devices only, \"not third-party Zigbee devices.\" Another says it supports \"three-party standard zigbee.\"",
         "It claims CSA certification but gives no certificate or product ID.",

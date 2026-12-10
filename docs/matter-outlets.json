@@ -38,7 +38,7 @@
    "asin": "B0CT62FC6W",
    "name": "Eve Energy Outlet",
    "price": 54.95,
-   "why": "Highest score on the page (91): 4.1 stars from 179 reviews, $54.95.",
+   "why": "Highest score on the page (91): 4.1 stars from 181 reviews, $54.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -53,7 +53,7 @@
    "price": 54.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 179,
+   "reviews_count": 181,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -73,7 +73,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A Thread outlet with a power meter that extends your Thread network.",
    "pros": [
     "Thread",
@@ -108,7 +108,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 445,
+   "reviews_count": 453,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -154,59 +154,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0G63TQFV7",
-   "name": "InvisOutlet Aura In-Wall Matter Smart Outlet with RGB Night Light, 15A Dual Receptacles, No Hub",
-   "brand": "InvisOutlet",
-   "model": "Aura",
-   "price": 35.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 25,
-   "score": 66,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A Matter outlet with an RGB glow you can use as a night light or an alert.",
-   "pros": [
-    "RGB light for notifications",
-    "Names Home Assistant and MQTT",
-    "4.2 stars"
-   ],
-   "cons": [
-    "Only 25 reviews",
-    "Neutral required",
-    "$35.99"
-   ],
-   "specs": {
-    "controlled": "2",
-    "extras": "RGB night light for alerts",
-    "radio": "Wi-Fi (Matter)"
-   },
-   "features": {
-    "energy": false,
-    "thread": false,
-    "independent": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51pyhkOOlDL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G63TQFV7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-outlets.html#B0G63TQFV7"
-  },
-  {
-   "rank": 4,
    "asin": "B0CLVR6GSH",
    "name": "Legrand Radiant Wi-Fi Matter 15 Amp Smart Outlet, White 1 Pack",
    "brand": "Legrand",
@@ -232,7 +179,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A Legrand outlet with one smart socket, for Radiant-trim homes.",
    "pros": [
     "Legrand Radiant styling",
@@ -259,16 +206,16 @@
    "page_url": "https://themisreviews.com/matter-outlets.html#B0CLVR6GSH"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0CPLKGMQ3",
    "name": "Matter Smart in-Wall Outlet, Apple&Google Home, Alexa, 2.4Ghz 15A, 4Pack",
    "brand": "JUNLIT",
    "model": "Matter in-wall outlet (4-pack)",
    "price": 49.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 20,
-   "score": 53,
+   "rating": 4.1,
+   "reviews_count": 21,
+   "score": 54,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -293,8 +240,8 @@
     "Matter"
    ],
    "cons": [
-    "Only 20 reviews",
-    "4.0 stars",
+    "Only 21 reviews",
+    "4.1 stars",
     "Unknown brand"
    ],
    "specs": {
@@ -331,7 +278,8 @@
   {
    "date": "2026-12-10",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped InvisOutlet Aura."
    ]
   },
   {

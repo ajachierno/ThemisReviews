@@ -208,10 +208,9 @@
       ]
     },
     {
-      "asin": "B0FQJKH248",
-      "name": "SwitchBot Hub 3 (3rd Gen) with Screen and Dial, IR Remote Hub, Matter Bridge, 2.4 GHz Wi-Fi",
-      "brand": "SwitchBot",
-      "model": "Hub 3",
+      "asin": "B0FLXXF4YW",
+      "brand": "Aqara",
+      "model": "Hub M200",
       "systems": [
         "home-assistant",
         "apple-home",
@@ -222,27 +221,29 @@
         "homey"
       ],
       "specs": {
-        "thread_br": false,
-        "radios": "IR, Bluetooth, 2.4 GHz Wi-Fi",
-        "role": "Bridge",
-        "extras": "Screen, dial, temperature and humidity sensor"
+        "thread_br": true,
+        "radios": "Aqara Zigbee, IR, dual-band Wi-Fi, Ethernet (PoE)",
+        "role": "Controller, Thread border router and bridge",
+        "extras": "IR blaster, built-in speaker, USB-C backup power"
       },
       "features": {
-        "thread_br": false,
+        "thread_br": true,
         "extra_radios": true,
-        "local": false,
-        "screen": true
+        "local": true,
+        "screen": false
       },
-      "verdict": "A SwitchBot hub with a screen and a dial that bridges SwitchBot and IR devices into Matter.",
+      "verdict": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
       "pros": [
-        "Screen and physical dial",
-        "Controls 100,000+ IR appliances",
-        "Built-in temperature and humidity sensor"
+        "$59.49",
+        "Thread border router plus Zigbee and IR",
+        "Wi-Fi at 2.4 and 5 GHz, or PoE Ethernet",
+        "Local automations for Zigbee and Matter devices",
+        "1K+ bought in the past month"
       ],
       "cons": [
-        "3.8 stars",
-        "Matter bridging is for SwitchBot devices",
-        "2.4 GHz Wi-Fi only"
+        "Aqara Zigbee devices only, not third-party",
+        "4.1 stars",
+        "No screen"
       ]
     },
     {
@@ -429,7 +430,7 @@
       "systems": [],
       "systems_label": "Smart Life app",
       "flag": "Contradicts itself on Zigbee support",
-      "verdict": "At $109.99 it costs more than the SwitchBot Hub 3, and its listing can't decide whether it supports third-party Zigbee devices.",
+      "verdict": "At $109.99 it costs nearly twice as much as the Aqara Hub M200, and its listing can't decide whether it supports third-party Zigbee devices.",
       "reasons": [
         "One bullet says it supports Tuya Zigbee devices only, \"not third-party Zigbee devices.\" Another says it supports \"three-party standard zigbee.\"",
         "It claims CSA certification but gives no certificate or product ID.",

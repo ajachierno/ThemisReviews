@@ -1416,8 +1416,14 @@
  },
  "matter-ceiling-fans": {
   "captured": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -1514,7 +1520,12 @@
    {
     "date": "2026-12-10",
     "notes": [
-     "Prices, ratings, and review counts refreshed from Amazon."
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "Added Aqara Hub M200.",
+     "Dropped SwitchBot Hub 3.",
+     "New Best Budget: Aqara Hub M200.",
+     "New Best Local Hub: Aqara Hub M100.",
+     "Replaced the SwitchBot Hub 3 (3.8 stars from 23 reviews) with the Aqara Hub M200 ($59.49, 4.1 stars from 450 reviews), which adds a Thread border router, Zigbee, IR and PoE. Other picks kept; prices and ratings re-checked."
     ]
    },
    {
@@ -1615,7 +1626,7 @@
     ]
    }
   ],
-  "audited": null
+  "audited": "2026-12-10"
  },
  "matter-dimmers": {
   "captured": "2026-12-10",
@@ -2054,9 +2065,16 @@
   "audited": null
  },
  "matter-light-strips": {
-  "captured": "2026-12-09",
-  "updated": "2026-12-09",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Dropped Cync GE Cync strip (Matter).",
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -2412,7 +2430,8 @@
    {
     "date": "2026-12-10",
     "notes": [
-     "Prices, ratings, and review counts refreshed from Amazon."
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "Dropped InvisOutlet Aura."
     ]
    },
    {
@@ -2658,9 +2677,15 @@
   "audited": null
  },
  "matter-relays": {
-  "captured": "2026-12-01",
-  "updated": "2026-12-01",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-01",
     "notes": [
@@ -3821,9 +3846,15 @@
   "audited": null
  },
  "thread-border-routers": {
-  "captured": "2026-12-09",
-  "updated": "2026-12-09",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -3940,8 +3971,14 @@
  },
  "thread-bulbs": {
   "captured": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -5368,8 +5405,14 @@
  },
  "wifi-ceiling-fans": {
   "captured": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -5972,8 +6015,18 @@
  },
  "wifi-doorbells": {
   "captured": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Added aosu 5MP Video Doorbell (battery or wired).",
+     "Dropped Wyze Duo Cam Doorbell.",
+     "New Best Overall: Tapo D225.",
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "Replaced the Wyze Duo Cam Doorbell with the aosu 5MP doorbell ($119.98, 4.4 stars from 10,638 reviews), which records to an included base station with no subscription. Other picks kept; prices and ratings re-checked."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -6075,7 +6128,7 @@
     ]
    }
   ],
-  "audited": "2026-12-02"
+  "audited": "2026-12-10"
  },
  "wifi-energy-monitors": {
   "captured": "2026-12-10",
@@ -7408,7 +7461,9 @@
    {
     "date": "2026-12-10",
     "notes": [
-     "Prices, ratings, and review counts refreshed from Amazon."
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "Dropped Cync GE Cync strip (Matter).",
+     "New Best Budget: DAYBETTER 100 ft Wi-Fi strip."
     ]
    },
    {
@@ -7501,7 +7556,9 @@
    {
     "date": "2026-12-10",
     "notes": [
-     "Prices, ratings, and review counts refreshed from Amazon."
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "Dropped Mintakawa Automatic Cat Litter Box, UPFAS Automatic Cat Litter Box (app, weight monitoring).",
+     "New Best Budget: CATLINK Open-X."
     ]
    },
    {
@@ -7706,9 +7763,15 @@
   "audited": "2026-12-01"
  },
  "wifi-mailbox-sensors": {
-  "captured": "2026-12-01",
-  "updated": "2026-12-01",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-01",
     "notes": [
@@ -7861,9 +7924,15 @@
   "audited": "2026-11-15"
  },
  "wifi-motion-sensors": {
-  "captured": "2026-12-09",
-  "updated": "2026-12-09",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -8109,9 +8178,9 @@
    {
     "date": "2026-12-10",
     "notes": [
-     "New Best Budget: BN-LINK Outdoor Smart Plug (3 outlets).",
      "New Best for Holiday Lights: Wyze Plug Outdoor.",
-     "Prices, ratings, and review counts refreshed from Amazon."
+     "Prices, ratings, and review counts refreshed from Amazon.",
+     "New Best Budget: Amazon Basics Outdoor Smart Plug."
     ]
    },
    {
@@ -9077,9 +9146,15 @@
   "audited": "2026-11-05"
  },
  "wifi-relays": {
-  "captured": "2026-12-04",
-  "updated": "2026-12-01",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-01",
     "notes": [
@@ -10622,8 +10697,14 @@
  },
  "wifi-water-monitors": {
   "captured": "2026-12-10",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -10692,9 +10773,17 @@
   "audited": "2026-11-30"
  },
  "wifi-water-valves": {
-  "captured": "2026-12-09",
-  "updated": "2026-12-09",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "New Best Overall: YoLink Controller + Bulldog kit (3 sensors + hub).",
+     "Removed UseeLink Wi-Fi valve robot from the avoid list.",
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -12355,9 +12444,15 @@
   "audited": null
  },
  "zigbee-bulbs": {
-  "captured": "2026-12-09",
-  "updated": "2026-12-09",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-09",
     "notes": [
@@ -13241,9 +13336,15 @@
   "audited": null
  },
  "zigbee-relays": {
-  "captured": "2026-12-01",
-  "updated": "2026-12-01",
+  "captured": "2026-12-10",
+  "updated": "2026-12-10",
   "entries": [
+   {
+    "date": "2026-12-10",
+    "notes": [
+     "Prices, ratings, and review counts refreshed from Amazon."
+    ]
+   },
    {
     "date": "2026-12-01",
     "notes": [

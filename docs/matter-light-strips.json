@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0H6MDZC4R",
    "name": "Govee COB Strip Lights 2 32.8 ft",
    "price": 134.99,
-   "why": "Highest score on the page (95): 4.5 stars from 99 reviews, $134.99.",
+   "why": "Highest score on the page (96): 4.5 stars from 101 reviews, $134.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0FQ5GXB6H",
    "name": "SwitchBot LED Strip Light 16.4 ft (Matter)",
    "price": 33.99,
-   "why": "Highest score (90) among the cheapest third of picks (up to $33.99 each): 4.4 stars from 327 reviews, $33.99.",
+   "why": "Highest score (90) among the cheapest third of picks (up to $39.98 each): 4.4 stars from 329 reviews, $33.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0DL9G5F5R",
    "name": "Govee RGBIC Neon 32.8 ft (Matter)",
    "price": 105.99,
-   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,365 reviews, $105.99.",
+   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,366 reviews, $105.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,8 +70,8 @@
    "price": 134.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 99,
-   "score": 95,
+   "reviews_count": 101,
+   "score": 96,
    "awards": [
     "Best Overall"
    ],
@@ -100,7 +100,7 @@
    ],
    "cons": [
     "$134.99",
-    "Only 99 reviews",
+    "Only 101 reviews",
     "New model"
    ],
    "specs": {
@@ -127,7 +127,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 327,
+   "reviews_count": 329,
    "score": 90,
    "awards": [
     "Best Budget"
@@ -155,7 +155,7 @@
     "$33.99"
    ],
    "cons": [
-    "Only 327 reviews",
+    "Only 329 reviews",
     "Matter control needs a hub such as an Apple TV or Nest"
    ],
    "specs": {
@@ -182,7 +182,7 @@
    "price": 105.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1365,
+   "reviews_count": 1366,
    "score": 89,
    "awards": [
     "Best Premium"
@@ -208,7 +208,7 @@
     "Matter, Alexa, and Google",
     "32.8 ft of soft neon",
     "64 preset effects",
-    "4.6 stars from 1,365 reviews"
+    "4.6 stars from 1,366 reviews"
    ],
    "cons": [
     "$105.99",
@@ -239,7 +239,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 659,
+   "reviews_count": 662,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -266,7 +266,7 @@
    ],
    "cons": [
     "6.56 ft",
-    "Only 659 reviews",
+    "Only 662 reviews",
     "Exposed LEDs, no diffuser"
    ],
    "specs": {
@@ -286,69 +286,15 @@
   },
   {
    "rank": 5,
-   "asin": "B0DB69D1YJ",
-   "name": "Cync GE Smart LED Strip Light, Color Changing, Matter Compatible, Alexa and Google Home, 16 Feet",
-   "brand": "Cync",
-   "model": "GE Cync strip (Matter)",
-   "price": 11.71,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 710,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Cync app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "The cheapest way into a Matter light strip.",
-   "pros": [
-    "$11.71",
-    "Tunable white",
-    "1K+ bought in the past month"
-   ],
-   "cons": [
-    "Length isn't in the bullets",
-    "One color at a time",
-    "Only 710 reviews"
-   ],
-   "specs": {
-    "length": "Not stated in bullets",
-    "color": "RGB + 2000-7000K white",
-    "extras": "Sleep/wake cycle"
-   },
-   "features": {
-    "multicolor": false,
-    "white": true,
-    "long": false,
-    "diffused": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61BasyDUFDL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DB69D1YJ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-light-strips.html#B0DB69D1YJ"
-  },
-  {
-   "rank": 6,
    "asin": "B0GFH6QWCT",
    "name": "LIFX Everyday Lightstrip, RGB Tunable White, Matter, 20 ft",
    "brand": "LIFX",
    "model": "Lightstrip 20 ft",
    "price": 39.98,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 59,
-   "score": 76,
+   "rating": 3.9,
+   "reviews_count": 60,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -373,8 +319,8 @@
     "Sold by LIFX"
    ],
    "cons": [
-    "Only 59 reviews",
-    "4.0 stars",
+    "Only 60 reviews",
+    "3.9 stars",
     "One color at a time"
    ],
    "specs": {
@@ -409,6 +355,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Dropped Cync GE Cync strip (Matter).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

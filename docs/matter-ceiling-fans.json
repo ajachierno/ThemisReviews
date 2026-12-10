@@ -14,7 +14,7 @@
  },
  "product_type": "Ceiling fans",
  "data_captured": "2026-12-10",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0GSXQFW4C",
    "name": "Govee 20-inch RGBIC Fandelier",
    "price": 189.99,
-   "why": "Highest score on the page (87): 4.3 stars from 167 reviews, $189.99.",
+   "why": "Highest score on the page (87): 4.3 stars from 174 reviews, $189.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0GR3WJL89",
    "name": "Linkind Matter 52-inch Smart Ceiling Fan",
    "price": 139.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.7 stars from 37 reviews, $139.99.",
+   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.7 stars from 38 reviews, $139.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -62,7 +62,7 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 167,
+   "reviews_count": 174,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -119,7 +119,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 37,
+   "reviews_count": 38,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -139,7 +139,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The cheapest Matter-certified fan, with a DC motor and a reverse mode.",
    "pros": [
     "Matter certified",
@@ -148,7 +148,7 @@
    ],
    "cons": [
     "Doesn't work with wall dimmers or fan controllers",
-    "Only 37 reviews",
+    "Only 38 reviews",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -184,6 +184,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

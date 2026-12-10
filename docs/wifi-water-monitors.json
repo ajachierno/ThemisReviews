@@ -14,7 +14,7 @@
  },
  "product_type": "Water monitors",
  "data_captured": "2026-12-10",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0DSKG73XB",
    "name": "Frizzlife LP365",
    "price": 279.98,
-   "why": "Highest score on the page (89): 4.5 stars from 398 reviews, $279.98.",
+   "why": "Highest score on the page (89): 4.5 stars from 413 reviews, $279.98.",
    "amazon_url": "https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B081HT5LD6",
    "name": "Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
    "price": 608.0,
-   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,356 reviews, $608.00.",
+   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,363 reviews, $608.00.",
    "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0HHH9DYGP",
    "name": "GreenVation Water Flow Monitor and Valve (3/4 in)",
    "price": 119.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $159.99 each): 4.8 stars from 20 reviews, $119.99.",
+   "why": "Highest score (72) among the cheapest third of picks (up to $159.99 each): 4.6 stars from 23 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0HHH9DYGP?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 279.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 398,
+   "reviews_count": 413,
    "score": 89,
    "awards": [
     "Best Overall"
@@ -119,7 +119,7 @@
    "price": 608.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 2356,
+   "reviews_count": 2363,
    "score": 84,
    "awards": [
     "Best with Shutoff"
@@ -136,7 +136,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The best-known whole-home shutoff, sized for 1-inch pipes.",
    "pros": [
-    "2,356 reviews",
+    "2,363 reviews",
     "App, phone, and email alerts",
     "Sold by Amazon"
    ],
@@ -180,7 +180,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Know exactly where your water goes, without a plumber.",
    "pros": [
     "No plumbing at all",
@@ -216,9 +216,9 @@
    "model": "Water Flow Monitor and Valve (3/4 in)",
    "price": 119.99,
    "currency": "USD",
-   "rating": 4.8,
-   "reviews_count": 20,
-   "score": 73,
+   "rating": 4.6,
+   "reviews_count": 23,
+   "score": 72,
    "awards": [
     "Best Budget"
    ],
@@ -234,10 +234,10 @@
    "pros": [
     "$119.99",
     "Manual shutoff button",
-    "4.8 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 20 reviews",
+    "Only 23 reviews",
     "0.1 gal accuracy",
     "App control off during outages"
    ],
@@ -312,9 +312,9 @@
    "model": "Mini Smart Water Meter Bundle",
    "price": 258.76,
    "currency": "USD",
-   "rating": 3.0,
-   "reviews_count": 12,
-   "score": 53,
+   "rating": 3.8,
+   "reviews_count": 21,
+   "score": 63,
    "awards": [],
    "works_with": [],
    "works_with_note": "Bluebot app",
@@ -331,8 +331,8 @@
     "Text alerts"
    ],
    "cons": [
-    "3.0 stars",
-    "Only 12 reviews",
+    "3.8 stars",
+    "Only 21 reviews",
     "$258.76"
    ],
    "specs": {
@@ -368,6 +368,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -29,8 +29,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best on Thread", "kind": "special", "rule": {"type": "feature", "key": "thread"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best on Thread",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "thread"
+      }
+    }
   ],
   "products": [
     {
@@ -104,42 +117,6 @@
       ]
     },
     {
-      "asin": "B0G63TQFV7",
-      "name": "InvisOutlet Aura In-Wall Matter Smart Outlet with RGB Night Light, 15A Dual Receptacles, No Hub",
-      "brand": "InvisOutlet",
-      "model": "Aura",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "controlled": "2",
-        "extras": "RGB night light for alerts",
-        "radio": "Wi-Fi (Matter)"
-      },
-      "features": {
-        "energy": false,
-        "thread": false,
-        "independent": true
-      },
-      "verdict": "A Matter outlet with an RGB glow you can use as a night light or an alert.",
-      "pros": [
-        "RGB light for notifications",
-        "Names Home Assistant and MQTT",
-        "4.2 stars"
-      ],
-      "cons": [
-        "Only 25 reviews",
-        "Neutral required",
-        "$35.99"
-      ]
-    },
-    {
       "asin": "B0CLVR6GSH",
       "brand": "Legrand",
       "model": "Radiant Wi-Fi Matter outlet",
@@ -204,8 +181,8 @@
         "Matter"
       ],
       "cons": [
-        "Only 20 reviews",
-        "4.0 stars",
+        "Only 21 reviews",
+        "4.1 stars",
         "Unknown brand"
       ]
     }

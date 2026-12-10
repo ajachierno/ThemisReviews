@@ -38,8 +38,8 @@
    "label": "Best Overall",
    "asin": "B0DWGXFS8H",
    "name": "Kwikset HomeConnect 620",
-   "price": 96.89,
-   "why": "Highest score on the page (74): 4.1 stars from 383 reviews, $96.89.",
+   "price": 114.0,
+   "why": "Highest score on the page (74): 4.1 stars from 388 reviews, $114.00.",
    "amazon_url": "https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0GT9NHTNB",
    "name": "ULTRALOQ Bolt Z-Wave",
    "price": 149.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $193.33 each): 4.3 stars from 63 reviews, $149.99.",
+   "why": "Highest score (74) among the cheapest third of picks (up to $174.99 each): 4.3 stars from 64 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0DTBJJ8KR",
    "name": "Kwikset HomeConnect 918",
    "price": 213.0,
-   "why": "Highest score (74) among picks marked Yes for Long Range: 4.0 stars from 88 reviews, $213.00.",
+   "why": "Highest score (74) among picks marked Yes for Long Range: 4.0 stars from 90 reviews, $213.00.",
    "amazon_url": "https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -63,7 +63,7 @@
    "asin": "B0D97134GL",
    "name": "Yale Z-Wave fingerprint deadbolt",
    "price": 229.99,
-   "why": "Highest score of the picks that fit this award (66): 3.4 stars from 55 reviews, $229.99.",
+   "why": "Highest score of the picks that fit this award (66): 3.4 stars from 57 reviews, $229.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -75,10 +75,10 @@
    "name": "Kwikset HomeConnect 620 Z-Wave Long Range Keypad Smart Lock, Ring Alarm Compatible, Satin Nickel",
    "brand": "Kwikset",
    "model": "HomeConnect 620",
-   "price": 96.89,
+   "price": 114.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 383,
+   "reviews_count": 388,
    "score": 74,
    "awards": [
     "Best Overall"
@@ -131,7 +131,7 @@
    "price": 213.0,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 88,
+   "reviews_count": 90,
    "score": 74,
    "awards": [
     "Best Long Range"
@@ -157,7 +157,7 @@
    ],
    "cons": [
     "$213.00",
-    "Only 88 reviews",
+    "Only 90 reviews",
     "Needs a Z-Wave hub"
    ],
    "specs": {
@@ -185,7 +185,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 63,
+   "reviews_count": 64,
    "score": 74,
    "awards": [
     "Best Budget"
@@ -210,7 +210,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 63 reviews",
+    "Only 64 reviews",
     "Sold by the brand",
     "$149.99"
    ],
@@ -288,10 +288,10 @@
    "name": "Schlage Connect Smart Deadbolt Lock with Camelot Trim, Satin Nickel",
    "brand": "Schlage",
    "model": "Connect (Camelot trim)",
-   "price": 197.0,
+   "price": 174.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 5474,
+   "reviews_count": 5477,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -309,13 +309,13 @@
    "bought_last_month": null,
    "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
    "pros": [
-    "5,474 reviews",
+    "5,477 reviews",
     "Snap 'n Stay holds the deadbolt in place while you install",
     "Works with Ring Alarm and SmartThings",
     "Sold by Amazon"
    ],
    "cons": [
-    "$197.00",
+    "$174.99",
     "No Long Range",
     "Only 4 left in stock at capture time"
    ],
@@ -449,7 +449,7 @@
    "price": 229.99,
    "currency": "USD",
    "rating": 3.4,
-   "reviews_count": 55,
+   "reviews_count": 57,
    "score": 66,
    "awards": [
     "Best Fingerprint"
@@ -466,7 +466,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.",
    "pros": [
     "Fingerprint unlock",
@@ -476,7 +476,7 @@
    "cons": [
     "3.4 stars",
     "$229.99",
-    "Only 55 reviews"
+    "Only 57 reviews"
    ],
    "specs": {
     "series": "Z-Wave",

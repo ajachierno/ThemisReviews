@@ -14,7 +14,7 @@
  },
  "product_type": "Ceiling fans",
  "data_captured": "2026-12-10",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0F1MVQ4HT",
    "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
    "price": 127.99,
-   "why": "Highest score on the page (95): 4.4 stars from 208 reviews, $127.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 210 reviews, $127.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0GR3WJL89",
    "name": "Linkind Matter Smart Ceiling Fan 52 in.",
    "price": 139.99,
-   "why": "Highest score (92) among picks that work with Apple Home: 4.7 stars from 37 reviews, $139.99.",
+   "why": "Highest score (92) among picks that work with Apple Home: 4.7 stars from 38 reviews, $139.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -62,7 +62,7 @@
    "price": 127.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 208,
+   "reviews_count": 210,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -91,7 +91,7 @@
    ],
    "cons": [
     "4.4 stars",
-    "Only 208 reviews",
+    "Only 210 reviews",
     "$127.99"
    ],
    "specs": {
@@ -119,7 +119,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 37,
+   "reviews_count": 38,
    "score": 92,
    "awards": [
     "Best for Apple Home"
@@ -139,7 +139,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A highly rated Matter fan, though new to the market.",
    "pros": [
     "Matter",
@@ -147,7 +147,7 @@
     "Remote included"
    ],
    "cons": [
-    "Only 37 reviews",
+    "Only 38 reviews",
     "$139.99",
     "Mount style isn't in the bullets"
    ],
@@ -169,55 +169,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0FK9P8FKZ",
-   "name": "Sofucor 52 Inch Smart Ceiling Fans with Lights, Low Profile Flush Mount",
-   "brand": "Sofucor",
-   "model": "Smart Ceiling Fan 52 in. (low profile)",
-   "price": 132.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1974,
-   "score": 89,
-   "awards": [],
-   "works_with": [
-    "Google Home"
-   ],
-   "works_with_note": "Companion app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A popular flush-mount fan for low ceilings.",
-   "pros": [
-    "1,974 reviews",
-    "Reversible DC motor",
-    "$132.99"
-   ],
-   "cons": [
-    "Alexa isn't named in the bullets",
-    "Lesser-known brand",
-    "No Matter"
-   ],
-   "specs": {
-    "size": "52 in.",
-    "mount": "Flush mount",
-    "light": "LED",
-    "motor": "DC, reversible"
-   },
-   "features": {
-    "dc": true,
-    "voice": true,
-    "matter": false,
-    "reverse": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61QjAHnfgKL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FK9P8FKZ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0FK9P8FKZ"
-  },
-  {
-   "rank": 4,
    "asin": "B0D65VQMZR",
    "name": "DREO Smart RGBIC Ceiling Fan with Lights, Low Profile, 52 Inch, Dimmable, Alexa/App, 25dB Quiet, Black",
    "brand": "Dreo",
@@ -225,7 +176,7 @@
    "price": 219.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 672,
+   "reviews_count": 691,
    "score": 89,
    "awards": [],
    "works_with": [
@@ -237,7 +188,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Dreo's low-profile model with a color light ring.",
    "pros": [
     "RGBIC light",
@@ -266,7 +217,7 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0D65VQMZR"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0CN38CD5J",
    "name": "Sofucor 52 Inch Smart Ceiling Fan with Light, 5 ABS Blades",
    "brand": "Sofucor",
@@ -274,7 +225,7 @@
    "price": 135.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1648,
+   "reviews_count": 1667,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -292,7 +243,7 @@
    "pros": [
     "Alexa and Google",
     "Reversible",
-    "1,648 reviews"
+    "1,667 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -316,6 +267,55 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0CN38CD5J"
   },
   {
+   "rank": 5,
+   "asin": "B0FK9P8FKZ",
+   "name": "Sofucor 52 Inch Smart Ceiling Fans with Lights, Low Profile Flush Mount",
+   "brand": "Sofucor",
+   "model": "Smart Ceiling Fan 52 in. (low profile)",
+   "price": 132.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1057,
+   "score": 88,
+   "awards": [],
+   "works_with": [
+    "Google Home"
+   ],
+   "works_with_note": "Companion app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A popular flush-mount fan for low ceilings.",
+   "pros": [
+    "1,057 reviews",
+    "Reversible DC motor",
+    "$132.99"
+   ],
+   "cons": [
+    "Alexa isn't named in the bullets",
+    "Lesser-known brand",
+    "No Matter"
+   ],
+   "specs": {
+    "size": "52 in.",
+    "mount": "Flush mount",
+    "light": "LED",
+    "motor": "DC, reversible"
+   },
+   "features": {
+    "dc": true,
+    "voice": true,
+    "matter": false,
+    "reverse": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61QjAHnfgKL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FK9P8FKZ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-ceiling-fans.html#B0FK9P8FKZ"
+  },
+  {
    "rank": 6,
    "asin": "B0FC262LBH",
    "name": "ZMISHIBO 52 Inch Smart Ceiling Fan with RGB Light, Wi-Fi, Alexa/App/Remote Control",
@@ -323,8 +323,8 @@
    "model": "52 in. Smart Ceiling Fan with RGB Light",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 185,
+   "rating": 4.2,
+   "reviews_count": 191,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -345,7 +345,7 @@
     "Reversible 6-speed DC motor"
    ],
    "cons": [
-    "Only 185 reviews",
+    "Only 191 reviews",
     "The listing doesn't name its app",
     "Sold by the brand, not Amazon"
    ],
@@ -373,9 +373,9 @@
    "model": "Ceiling Fan 44 in. (flush mount)",
    "price": 169.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 579,
-   "score": 84,
+   "rating": 4.7,
+   "reviews_count": 598,
+   "score": 85,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -391,7 +391,7 @@
    "verdict": "A smaller flush-mount Dreo for bedrooms and offices.",
    "pros": [
     "44 in. for smaller rooms",
-    "4.6 stars",
+    "4.7 stars",
     "Alexa and Google"
    ],
    "cons": [
@@ -424,7 +424,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1157,
+   "reviews_count": 1168,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
    "price": 143.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1084,
+   "reviews_count": 1088,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -491,7 +491,7 @@
    "verdict": "A wood-blade flush mount with Alexa and Google.",
    "pros": [
     "Wood finish",
-    "1,084 reviews",
+    "1,088 reviews",
     "Alexa and Google"
    ],
    "cons": [
@@ -524,7 +524,7 @@
    "price": 98.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 466,
+   "reviews_count": 478,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -547,7 +547,7 @@
    "cons": [
     "42 in.",
     "Motor type isn't in the bullets",
-    "Only 466 reviews"
+    "Only 478 reviews"
    ],
    "specs": {
     "size": "42 in.",
@@ -582,6 +582,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -95,7 +95,7 @@ SMOKE_GUIDE = [
 ]
 
 PAGES = {
-    "wifi-litter-boxes": _p("litter-boxes", "Litter boxes", "litter box", "The 10 Best Smart Self-Cleaning Litter Boxes",
+    "wifi-litter-boxes": _p("litter-boxes", "Litter boxes", "litter box", "The Best Smart Self-Cleaning Litter Boxes",
         "App-connected self-cleaning litter boxes that track every visit, ranked from live Amazon data.",
         "We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored them on rating, review volume, and features: cat safety sensors, waste drawer size, health tracking, and odor control.",
         10000, LITTER_GUIDE),

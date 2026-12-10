@@ -149,7 +149,7 @@ MOWER_GUIDE = [
 ]
 
 PAGES = {
-    "wifi-light-strips": _p("light-strips", "Light strips", "strip", "The 10 Best Smart LED Light Strips",
+    "wifi-light-strips": _p("light-strips", "Light strips", "strip", "The Best Smart LED Light Strips",
         "Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.",
         "We pulled the best-selling Wi-Fi LED light strips on Amazon and scored them on rating, review volume, and features: multicolor RGBIC effects, voice assistant support, and length.",
         40000, STRIP_GUIDE),

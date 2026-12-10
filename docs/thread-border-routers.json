@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-10",
+ "updated": "2026-12-10",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 119.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,752 reviews, $119.99.",
+   "why": "Highest score on the page (92): 4.1 stars from 1,771 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,094 reviews, $49.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $49.99 each): 3.9 stars from 1,104 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 59.49,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 434 reviews, $59.49.",
+   "why": "Highest score of the picks that fit this award (92): 4.1 stars from 450 reviews, $59.49.",
    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -78,7 +78,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1752,
+   "reviews_count": 1771,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -104,7 +104,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,752 reviews"
+    "1,771 reviews"
    ],
    "cons": [
     "$119.99",
@@ -135,9 +135,9 @@
    "model": "Hub M200",
    "price": 59.49,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 434,
-   "score": 91,
+   "rating": 4.1,
+   "reviews_count": 450,
+   "score": 92,
    "awards": [
     "Best Standalone Hub"
    ],
@@ -167,7 +167,7 @@
    "cons": [
     "Up to 40 Thread devices, fewer than the M3's 127",
     "Zigbee for Aqara devices only",
-    "4.0 stars from 434 reviews"
+    "4.0 stars from 450 reviews"
    ],
    "specs": {
     "type": "Hub",
@@ -188,13 +188,13 @@
   {
    "rank": 3,
    "asin": "B08ZK39NSL",
-   "name": "Amazon eero 6+ mesh wifi router - Supports internet plans up to a Gigabit, Coverage up to 1,500 sq. ft., Connect 75+ devices, 1-pack",
+   "name": "Amazon eero 6+ mesh wifi router - Supports internet plans up to a gigabit, Coverage up to 1,500 sq. ft., Connects 75+ devices, 1-pack",
    "brand": "eero",
    "model": "6+",
    "price": 139.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10661,
+   "reviews_count": 10670,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -206,12 +206,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": null,
    "verdict": "If you need a new router anyway, this one adds Thread and Zigbee without another box.",
    "pros": [
     "Thread and Zigbee hub built in, per the listing",
     "Gigabit Wi-Fi 6",
-    "4.4 stars from 10,661 reviews",
+    "4.4 stars from 10,670 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -231,7 +231,7 @@
     "extra_radios": true,
     "network": true
    },
-   "image": "https://m.media-amazon.com/images/I/618yXFXNHsL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61Ey16G8E9L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B08ZK39NSL?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-border-routers.html#B08ZK39NSL"
   },
@@ -292,9 +292,9 @@
    "model": "Hub M100",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 1094,
-   "score": 85,
+   "rating": 3.9,
+   "reviews_count": 1104,
+   "score": 86,
    "awards": [
     "Best Budget"
    ],
@@ -321,7 +321,7 @@
     "500+ bought in the past month"
    ],
    "cons": [
-    "3.8 stars",
+    "3.9 stars",
     "Zigbee for Aqara devices only",
     "2.4 GHz Wi-Fi only"
    ],
@@ -462,7 +462,7 @@
    "works_with": [
     "Google Home"
    ],
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": null,
    "image": "https://m.media-amazon.com/images/I/51tx4G8JuXL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-border-routers.html#avoid-B0CLBN88HN"
@@ -483,6 +483,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-10",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [
