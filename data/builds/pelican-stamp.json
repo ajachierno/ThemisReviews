@@ -1,0 +1,49 @@
+{
+ "slug": "pelican-stamp",
+ "title": "Barge Inc. Gives Everything Five Stars",
+ "platform": "Home Assistant",
+ "checked": "2026-12-10",
+ "hook": "Barry runs reviews at Barge Inc., a company we made up, and gives everything five stars without reading a single listing. We spent $153.37 on smart home gear (plus a Thread border router) so Home Assistant could roll out a real review instead. He stamped it five stars anyway.",
+ "extra": "Props not included: one rubber stamp, one prank spring snake in a box, one desk fan, one wash tub, one toy sailboat, one pull cord, one paper scroll, one pelican.",
+ "total": 153.37,
+ "devices": [
+  {
+   "label": "Aqara Door Sensor P2",
+   "role": "trigger",
+   "price": 23.99,
+   "asin": "B0BTL8B72D",
+   "review": "matter-door-sensors"
+  },
+  {
+   "label": "Tapo P400M Outdoor Plug",
+   "role": "action",
+   "price": 23.39,
+   "asin": "B0CVN3CNCD",
+   "review": "matter-outdoor-plugs"
+  },
+  {
+   "label": "Govee Neon Rope",
+   "role": "payoff",
+   "price": 105.99,
+   "asin": "B0DL9G5F5R",
+   "review": "matter-light-strips"
+  }
+ ],
+ "needs": [
+  "Home Assistant OS with the Matter Server app (Home Assistant's only supported way to run Matter)",
+  "a Thread border router for the Aqara P2, which is Matter over Thread: a Home Assistant Connect ZBT-2 with Thread firmware and the OpenThread Border Router app ($49 list price at home-assistant.io; out of stock on Amazon on 2026-12-10), or an Apple or Google Thread border router you already own",
+  "the Tapo P400M and the Govee neon rope added to Home Assistant over Matter (2.4 GHz Wi-Fi)"
+ ],
+ "rules": [
+  "Home Assistant automation: when the Aqara door sensor turns on (opened), turn on the Tapo P400M outlet the fan is plugged into.",
+  "Home Assistant automation: when that Tapo outlet turns on, wait 5 seconds, then turn on the Govee neon rope with rgb_color [0, 255, 0] (green)."
+ ],
+ "caveats": [
+  "The Aqara P2 reads closed while its magnet is within 22 mm of the sensor, and Aqara's listing gives about a 1-second response.",
+  "The P400M has two outlets and Home Assistant shows each as its own switch. Use the one the fan is plugged into.",
+  "The Govee neon rope (model H61D6) is indoor only and not water resistant, which is why Barry's office is inside the cabin. Keep it away from the wash tub.",
+  "Barge Inc. and Barry are made up. Themis Reviews doesn't hand-test products either: rankings come from Amazon listing data (price, star rating, review count, specs) and each device's platform support. How we rank: https://themisreviews.com/how-we-rank.html",
+  "No pelicans were rushed. Barry is a cartoon."
+ ],
+ "video": "https://www.youtube.com/shorts/PqPPHELdi-A"
+}
