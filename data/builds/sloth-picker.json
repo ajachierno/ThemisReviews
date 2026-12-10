@@ -1,0 +1,49 @@
+{
+ "slug": "sloth-picker",
+ "title": "Ferdinand Picks a Lock",
+ "platform": "Apple Home",
+ "checked": "2026-12-09",
+ "hook": "Ferdinand the sloth wants a smart lock, and comparing them would take him about a month. We spent $169.89 on smart home gear (plus an Apple home hub) so a flower could pick for him on the new Themis Reviews home page.",
+ "extra": "Props not included: one toy conveyor, one orange, one seesaw, one tea cozy, one solar dancing flower, one tablet, one desk lamp, one sloth.",
+ "total": 169.89,
+ "devices": [
+  {
+   "label": "Caseta Lamp Dimmer Kit",
+   "role": "trigger",
+   "price": 54.95,
+   "asin": "B00JJY1QG0",
+   "review": "lutron-plug-in-dimmers"
+  },
+  {
+   "label": "Caseta Smart Hub",
+   "role": "action",
+   "price": 89.95,
+   "asin": "B00XPW67ZM",
+   "review": "lutron-bridges"
+  },
+  {
+   "label": "Tapo P125M Plug",
+   "role": "payoff",
+   "price": 24.99,
+   "asin": "B0BNWGZ545",
+   "review": "matter-smart-plugs"
+  }
+ ],
+ "needs": [
+  "an Apple home hub (HomePod mini or Apple TV 4K) to run Apple Home automations (the HomePod mini was $149 at apple.com on 2026-12-09)",
+  "the lamp dimmer and its Pico set up in the Lutron app with the Caseta Smart Hub, then the hub added to the Home app, which brings the lamp dimmer into Apple Home",
+  "the Tapo P125M added to the Home app over Matter (2.4 GHz Wi-Fi)"
+ ],
+ "rules": [
+  "The Pico from the kit is paired straight to the Caseta lamp dimmer, so pressing On turns the lamp on over Lutron's own radio. No hub or Apple Home is involved in that step.",
+  "Apple Home automation: when the Caseta lamp dimmer turns on (an accessory is controlled), turn on the Tapo P125M plug that powers the conveyor."
+ ],
+ "caveats": [
+  "Apple Home can't use a Pico button press as an automation trigger. That's why the Pico turns on the dimmer first, and Apple Home reacts to the dimmer.",
+  "Lutron says the level a dimmer reports is meant for status, not for fast triggers, so expect a short delay before the plug reacts. Test it before you count on it.",
+  "The Caseta plug-in lamp dimmer handles up to 150 W of dimmable LED or 300 W of incandescent or halogen.",
+  "The \"Sixteen locks\" on the tablet is what the live home page showed for Apple Home and smart locks on 2026-12-09. The count changes as rankings update.",
+  "No sloths were rushed. Ferdinand is a cartoon."
+ ],
+ "video": "https://www.youtube.com/shorts/sNp70Qvkxs4"
+}
