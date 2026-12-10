@@ -570,6 +570,7 @@ main { padding-bottom: 72px; }
   .gifts-compact .deal .st { font-size: 10.5px; }
   .gifts-compact .deal b { font-size: 13px; }
   .gifts-compact .deal small { font-size: 11.5px; }
-  /* sales that already ended take a phone screen for nothing; desktop still lists them */
-  .gifts-compact .deal-row li:has(> .deal.past) { display: none; }
+  /* phones list only sales that are live right now; upcoming and ended ones stay on desktop */
+  .gifts-compact .deal-row li:not(:has(> .deal.live)) { display: none; }
+  .gifts-compact .deal-row:not(:has(.deal.live)) { display: none; }
 }
