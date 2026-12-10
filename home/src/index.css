@@ -574,3 +574,7 @@ main { padding-bottom: 72px; }
   .gifts-compact .deal-row li:not(:has(> .deal.live)) { display: none; }
   .gifts-compact .deal-row:not(:has(.deal.live)) { display: none; }
 }
+/* short phones (iPhone SE and similar): the picker comes before the gifts box so "I want to add" is on the first screen */
+@media (max-width: 759px) and (max-height: 620px) {
+  .hero-side { order: 1; }
+}
