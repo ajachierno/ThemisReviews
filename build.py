@@ -4,6 +4,7 @@ Reads data/site.json and writes the static site into docs/ for GitHub Pages.
 Zero dependencies. Run:  python build.py
 """
 import csv
+import struct
 import datetime
 import html
 import json
@@ -2342,6 +2343,19 @@ def build_builds(site, today):
     return urls + [(f"{base}/build.html", today)]
 
 
+def write_favicon_ico(png_path, out_path):
+    """Root /favicon.ico for clients that ask for it by name (crawlers, feed readers, bookmarks):
+    the square PNG icon wrapped in an ICO container, which every current browser reads."""
+    png = png_path.read_bytes()
+    if png[:8] != b"\x89PNG\r\n\x1a\n":
+        return
+    w, h = int.from_bytes(png[16:20], "big"), int.from_bytes(png[20:24], "big")
+    ico = (struct.pack("<HHH", 0, 1, 1)
+           + struct.pack("<BBBBHHII", w % 256, h % 256, 0, 0, 1, 32, len(png), 22) + png)
+    if not out_path.exists() or out_path.read_bytes() != ico:
+        out_path.write_bytes(ico)
+
+
 def main():
     site = load("site.json")
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -2349,6 +2363,7 @@ def main():
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"] + "\n", encoding="utf-8")
+    write_favicon_ico(ASSETS / "favicon.png", OUT / "favicon.ico")
     # IndexNow ownership key (Bing, Yandex, Seznam, Naver); pinged by .github/workflows/indexnow.yml
     if site.get("indexnow_key"):
         (OUT / f"{site['indexnow_key']}.txt").write_text(site["indexnow_key"], encoding="utf-8")
