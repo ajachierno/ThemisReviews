@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react'
 import {
-  data, SYSTEMS, pageBySlug, money, fmtDate, SITE, siteLive, localDate, holNow, priceRange, AMAZON_PRICE_NOTE, ASSOCIATE, rankUrl,
+  data, SYSTEMS, pageBySlug, money, fmtDate, SITE, siteLive, localDate, holNow, priceRange, AMAZON_PRICE_NOTE, rankUrl,
 } from './data'
 import { NotesCtx, Note, PRINCIPLES } from './notes'
 import { SearchPalette } from './Search'
@@ -44,7 +44,6 @@ function Drops({ system, avoid }: { system: string; avoid: string[] }) {
       <Note id="drops">
         <p className="sec-sub">Price on {fmtDate(data.drop_window.to)} vs its usual price: the price Amazon charged on the most of our checks from {fmtDate(data.drop_window.from)}. Only products in the top half of their ranking, at most two per brand{system !== 'any' ? `, filtered to ${sysLabel}` : ''}.</p>
       </Note>
-      <p className="disclose">{ASSOCIATE} It doesn't change our rankings, which come from the published formula.</p>
       {drops.length === 0 ? (
         <p className="empty-state">None of this week's drops fit your filters.</p>
       ) : (

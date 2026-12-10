@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { data, SYSTEMS, money, fmtDate, rankUrl, compatLine, noNeedChips, AMAZON_PRICE_NOTE, ASSOCIATE, type Product } from './data'
+import { data, SYSTEMS, money, fmtDate, rankUrl, compatLine, noNeedChips, AMAZON_PRICE_NOTE, type Product } from './data'
 import { POPULAR_TYPES, ALL_TYPES, fits, isDirect, linkAvoid } from './Router'
 import { Note } from './notes'
 
@@ -56,7 +56,6 @@ export function PicksByType({ system, avoid, type, setType, proto, setProto }: {
           </select>
         </label>
       )}
-      <p className="disclose">{ASSOCIATE} It doesn't change our rankings, which come from the published formula.</p>
       <div className="type-blocks">
         {pages.map((page) => {
           const tiers = page.top
