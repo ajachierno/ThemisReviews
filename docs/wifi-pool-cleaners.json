@@ -14,7 +14,7 @@
  },
  "product_type": "Pool cleaners",
  "data_captured": "2026-12-11",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0GSVTQK33",
    "name": "Beatbot Sora 10",
    "price": 499.0,
-   "why": "Highest score on the page (96): 4.5 stars from 146 reviews, $499.00.",
+   "why": "Highest score on the page (95): 4.4 stars from 615 reviews, $499.00.",
    "amazon_url": "https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0F9HHLK4J",
    "name": "Polaris Freedom SC",
    "price": 799.0,
-   "why": "Highest score of the picks that fit this award (76): 3.7 stars from 50 reviews, $799.00.",
+   "why": "Highest score of the picks that fit this award (77): 3.8 stars from 51 reviews, $799.00.",
    "amazon_url": "https://www.amazon.com/dp/B0F9HHLK4J?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -61,9 +61,9 @@
    "model": "Sora 10",
    "price": 499.0,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 146,
-   "score": 96,
+   "rating": 4.4,
+   "reviews_count": 615,
+   "score": 95,
    "awards": [
     "Best Overall"
    ],
@@ -79,11 +79,10 @@
    "pros": [
     "Up to 300 minutes",
     "Parks at the waterline",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "$499.00",
-    "Only 146 reviews",
     "App over Wi-Fi or Bluetooth"
    ],
    "specs": {
@@ -110,9 +109,9 @@
    "model": "Freedom SC",
    "price": 799.0,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 50,
-   "score": 76,
+   "rating": 3.8,
+   "reviews_count": 51,
+   "score": 77,
    "awards": [
     "Best Easy Retrieval"
    ],
@@ -131,9 +130,9 @@
     "Charges outdoors"
    ],
    "cons": [
-    "3.7 stars",
+    "3.8 stars",
     "$799",
-    "Only 50 reviews"
+    "Only 51 reviews"
    ],
    "specs": {
     "power": "Cordless",
@@ -159,9 +158,9 @@
    "model": "Nautilus EON 100",
    "price": 599.0,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 76,
-   "score": 74,
+   "rating": 3.4,
+   "reviews_count": 78,
+   "score": 73,
    "awards": [],
    "works_with": [],
    "works_with_note": "MaytronicsOne app",
@@ -178,9 +177,9 @@
     "Wi-Fi app control"
    ],
    "cons": [
-    "3.5 stars",
+    "3.4 stars",
     "$599.00",
-    "Only 76 reviews"
+    "Only 78 reviews"
    ],
    "specs": {
     "power": "Cordless",
@@ -215,6 +214,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Smart Power Strips",
+  "title": "The Best Smart Power Strips",
   "subtitle": "Wi-Fi power strips with individually controlled outlets, ranked.",
   "intro": "We pulled the smart power strips on Amazon and scored them on rating, review volume, and features: outlet count, independent control, USB ports, surge protection, and energy monitoring.",
   "reviews_ceiling": 20000,
@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0F5LNYTR7",
-      "why": "Highest score on the page (96): 4.5 stars from 372 reviews, $44.99."
+      "why": "Highest score on the page (96): 4.5 stars from 388 reviews, $44.99."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0CYGSFFFW",
-      "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 668 reviews, $34.99."
+      "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 679 reviews, $34.99."
     }
   ],
   "products": [
@@ -97,7 +97,7 @@
       "verdict": "The best-known smart power strip: six outlets you control one at a time.",
       "pros": [
         "6 independent outlets",
-        "4.6 stars from 25,016 reviews",
+        "4.6 stars from 25,046 reviews",
         "Home Assistant integration"
       ],
       "cons": [
@@ -109,8 +109,8 @@
       "image": "https://m.media-amazon.com/images/I/61PI8akrKOL._AC_SL1500_.jpg",
       "price": 42.99,
       "rating": 4.6,
-      "reviews_count": 25016,
-      "bought": "5K+ bought in past month"
+      "reviews_count": 25046,
+      "bought": "7K+ bought in past month"
     },
     {
       "asin": "B0F5LNYTR7",
@@ -141,58 +141,19 @@
       "pros": [
         "Matter: Apple Home, Google, Alexa, SmartThings",
         "Energy monitoring per outlet",
-        "2K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "USB ports aren't switchable",
-        "Only 372 reviews",
+        "Only 388 reviews",
         "4.5 stars"
       ],
       "name": "Tapo Smart Wi-Fi Power Strip, Matter, P316M, Energy Monitoring",
       "image": "https://m.media-amazon.com/images/I/611LrgoYkvL._SL1500_.jpg",
       "price": 44.99,
       "rating": 4.5,
-      "reviews_count": 372,
-      "bought": "2K+ bought in past month"
-    },
-    {
-      "asin": "B083JKSSR5",
-      "brand": "Kasa",
-      "model": "KP303 Smart Power Strip",
-      "systems": [
-        "alexa",
-        "google-home",
-        "home-assistant"
-      ],
-      "specs": {
-        "outlets": "3 smart",
-        "usb": "2 ports",
-        "surge": "ETL-certified",
-        "extras": "Not stated in bullets"
-      },
-      "features": {
-        "many": false,
-        "surge": true,
-        "big_platforms": false,
-        "energy": false
-      },
-      "verdict": "A compact three-outlet strip for a nightstand or TV stand.",
-      "pros": [
-        "$34.69",
-        "25,016 reviews",
-        "Surge protection"
-      ],
-      "cons": [
-        "3 outlets",
-        "No Apple Home",
-        "No energy monitoring"
-      ],
-      "name": "Kasa KP303 Smart Plug Power Strip, Surge Protector, 3 Smart Outlets and 2 USB Ports, Alexa and Google Home",
-      "image": "https://m.media-amazon.com/images/I/61yUqv7M9VL._AC_SL1500_.jpg",
-      "price": 34.69,
-      "rating": 4.6,
-      "reviews_count": 25016,
-      "bought": "5K+ bought in past month"
+      "reviews_count": 388,
+      "bought": "3K+ bought in past month"
     },
     {
       "asin": "B0CYGSFFFW",
@@ -225,13 +186,13 @@
       "cons": [
         "Surge protection isn't in the bullets",
         "$34.99",
-        "Only 668 reviews"
+        "Only 679 reviews"
       ],
       "name": "Tapo Smart Plug Outlet Extender, P306, 3 Individual Smart Outlets",
       "image": "https://m.media-amazon.com/images/I/61dqJe+2c8L._SL1254_.jpg",
       "price": 34.99,
       "rating": 4.5,
-      "reviews_count": 668,
+      "reviews_count": 679,
       "bought": "1K+ bought in past month"
     },
     {
@@ -265,10 +226,10 @@
         "Surge protection isn't in the bullets"
       ],
       "name": "Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only",
-      "image": "https://m.media-amazon.com/images/I/61239SvkPoL._AC_SL1500_.jpg",
+      "image": "https://m.media-amazon.com/images/I/61omiaaLXQL._AC_SL1500_.jpg",
       "price": 39.99,
       "rating": 4.3,
-      "reviews_count": 712,
+      "reviews_count": 724,
       "bought": "2K+ bought in past month"
     },
     {
@@ -300,14 +261,14 @@
       ],
       "cons": [
         "Geeni app",
-        "Only 548 reviews",
+        "Only 554 reviews",
         "No Apple Home"
       ],
       "name": "Geeni Surge Ultra Smart 8-Outlet Surge Protector, No Hub, 6 ft. Cord, Black",
       "image": "https://m.media-amazon.com/images/I/71GkElZxN3L._AC_SL1500_.jpg",
       "price": 39.99,
       "rating": 4.4,
-      "reviews_count": 548,
+      "reviews_count": 554,
       "bought": null
     },
     {
@@ -347,7 +308,7 @@
       "image": "https://m.media-amazon.com/images/I/61JkKJQEUUL._AC_SL1500_.jpg",
       "price": 34.99,
       "rating": 4.3,
-      "reviews_count": 385,
+      "reviews_count": 388,
       "bought": null
     },
     {
@@ -385,7 +346,7 @@
       "image": "https://m.media-amazon.com/images/I/61QqHRzAVjL._AC_SL1500_.jpg",
       "price": 35.99,
       "rating": 4.0,
-      "reviews_count": 633,
+      "reviews_count": 635,
       "bought": null
     },
     {
@@ -412,7 +373,7 @@
       "verdict": "A cheaper wall-plug extender with smart USB ports.",
       "pros": [
         "$28.99",
-        "1,731 reviews",
+        "1,753 reviews",
         "Smart USB ports"
       ],
       "cons": [
@@ -424,8 +385,8 @@
       "image": "https://m.media-amazon.com/images/I/51iqEWtr35L._AC_SL1500_.jpg",
       "price": 28.99,
       "rating": 4.4,
-      "reviews_count": 1731,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 1753,
+      "bought": "2K+ bought in past month"
     }
   ],
   "avoid": [],

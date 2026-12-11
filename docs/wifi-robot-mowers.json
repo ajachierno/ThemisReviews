@@ -36,92 +36,36 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0H761SNFG",
-   "name": "Dreame A3 AWD 1000",
-   "price": 1599.99,
-   "why": "Highest score on the page (85): 4.7 stars from 39 reviews, $1,599.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0H761SNFG?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0G1SCJ18P",
+   "name": "HOOKII Neomow X SE",
+   "price": 1099.0,
+   "why": "Highest score on the page (74): 4.6 stars from 10 reviews, $1,099.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Hills",
    "asin": "B0GS1933S1",
    "name": "Roborock RockMow X115H",
    "price": 2057.02,
-   "why": "Highest score of the picks that fit this award (75): 4.0 stars from 67 reviews, $2,057.02.",
+   "why": "Highest score of the picks that fit this award (69): 4.5 stars from 20 reviews, $2,057.02.",
    "amazon_url": "https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best for Big Yards",
-   "asin": "B0G1SCJ18P",
-   "name": "HOOKII Neomow X SE",
-   "price": 1099.0,
-   "why": "Highest score of the picks that fit this award (77): 4.7 stars from 16 reviews, $1,099.00.",
-   "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Robot mowers run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant. All are wire-free.",
  "products": [
   {
    "rank": 1,
-   "asin": "B0H761SNFG",
-   "name": "DREAME A3 AWD 1000 Wire-Free LiDAR Robot Lawn Mower with Cleaning Set and Blade Set, 0.25 Acre",
-   "brand": "Dreame",
-   "model": "A3 AWD 1000",
-   "price": 1599.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 39,
-   "score": 85,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [],
-   "works_with_note": "Dreame app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "AWD and LiDAR with a cleaning set and spare blades in the box.",
-   "pros": [
-    "AWD",
-    "LiDAR plus dual vision",
-    "Cleaning and blade sets included"
-   ],
-   "cons": [
-    "$1,599.99",
-    "Only 39 reviews",
-    "0.25 acre for the price"
-   ],
-   "specs": {
-    "area": "0.25 acre",
-    "nav": "360° 3D LiDAR + AI vision",
-    "drive": "AWD"
-   },
-   "features": {
-    "big_yard": false,
-    "lidar": true,
-    "awd": true,
-    "rating": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71aP4xq7L+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H761SNFG?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0H761SNFG"
-  },
-  {
-   "rank": 2,
    "asin": "B0G1SCJ18P",
-   "name": "Neomow X SE 360° 3D LiDAR Navigation Robot Lawn Mower For 0.75 Acre",
+   "name": "Neomow X SE 360° 3D LiDAR Navigation Robot Lawn Mower for 0.75 Acre",
    "brand": "HOOKII",
    "model": "Neomow X SE",
    "price": 1099.0,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 16,
-   "score": 77,
+   "rating": 4.6,
+   "reviews_count": 10,
+   "score": 74,
    "awards": [
-    "Best for Big Yards"
+    "Best Overall"
    ],
    "works_with": [],
    "works_with_note": "Neomow app",
@@ -135,10 +79,10 @@
    "pros": [
     "0.75 acre",
     "3D LiDAR, no RTK station",
-    "4.7 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 16 reviews",
+    "Only 10 reviews",
     "Only 10 left at capture time",
     "New brand"
    ],
@@ -153,21 +97,21 @@
     "awd": false,
     "rating": true
    },
-   "image": "https://m.media-amazon.com/images/I/71F26CLu1kL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71Xzf1V9fzL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0G1SCJ18P"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0GS1933S1",
    "name": "roborock RockMow X115H Wire-Free 4WD Robot Lawn Mower, RTK and Quad-Vision Navigation, 80% Slope, 0.37 Acre",
    "brand": "Roborock",
    "model": "RockMow X115H",
    "price": 2057.02,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 67,
-   "score": 75,
+   "rating": 4.5,
+   "reviews_count": 20,
+   "score": 69,
    "awards": [
     "Best for Hills"
    ],
@@ -183,11 +127,11 @@
    "pros": [
     "4WD",
     "Four cameras",
-    "4.0 stars"
+    "4.5 stars"
    ],
    "cons": [
-    "$2,063.52",
-    "Only 67 reviews",
+    "$2,057.02",
+    "Only 20 reviews",
     "0.37 acre"
    ],
    "specs": {
@@ -206,16 +150,16 @@
    "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0GS1933S1"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0GQMG6ZJ3",
    "name": "ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre",
    "brand": "ECOVACS",
    "model": "Goat O1000 RTK",
    "price": 630.0,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 216,
-   "score": 66,
+   "rating": 3.8,
+   "reviews_count": 82,
+   "score": 63,
    "awards": [],
    "works_with": [],
    "works_with_note": "ECOVACS app",
@@ -232,7 +176,7 @@
     "RTK navigation"
    ],
    "cons": [
-    "4.0 stars",
+    "3.8 stars",
     "Ships in 2+ days",
     "1/4 acre"
    ],
@@ -271,7 +215,9 @@
   {
    "date": "2026-12-11",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Dreame A3 AWD 1000.",
+    "New Best Overall: HOOKII Neomow X SE."
    ]
   },
   {

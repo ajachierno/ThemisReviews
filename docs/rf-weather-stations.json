@@ -14,7 +14,7 @@
  },
  "product_type": "Weather stations",
  "data_captured": "2026-12-11",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
    "price": 127.49,
-   "why": "Highest score on the page (88): 4.2 stars from 576 reviews, $127.49.",
+   "why": "Highest score on the page (88): 4.2 stars from 578 reviews, $127.49.",
    "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0CWL7ST6S",
    "name": "DreamSky Atomic clock weather station",
    "price": 39.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $58.47 each): 4.4 stars from 3,114 reviews, $39.99.",
+   "why": "Highest score (80) among the cheapest third of picks (up to $58.47 each): 4.4 stars from 3,154 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0H7RPJ912",
    "name": "Sainlogic Wi-Fi weather station (newer)",
    "price": 169.99,
-   "why": "Highest score of the picks that fit this award (82): 4.5 stars from 57 reviews, $169.99.",
+   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 66 reviews, $169.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H7RPJ912?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 127.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 576,
+   "reviews_count": 578,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -86,7 +86,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.",
    "pros": [
     "All-in-one sensor array",
@@ -125,7 +125,7 @@
    "price": 153.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7157,
+   "reviews_count": 7168,
    "score": 83,
    "awards": [],
    "works_with": [],
@@ -135,12 +135,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "The most popular full weather station: wind, rain, and a personalized forecast on a color screen.",
    "pros": [
     "Wind speed, direction, and rainfall",
     "Color display with dimmer",
-    "7,157 reviews, sold by Amazon"
+    "7,168 reviews, sold by Amazon"
    ],
    "cons": [
     "No Wi-Fi",
@@ -173,8 +173,8 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 57,
-   "score": 82,
+   "reviews_count": 66,
+   "score": 83,
    "awards": [
     "Best Smart Home Station"
    ],
@@ -185,7 +185,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A Sainlogic Wi-Fi station with a leveled rain gauge and Bluetooth setup.",
    "pros": [
     "Rain gauge with bubble level",
@@ -193,7 +193,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "Only 57 reviews",
+    "Only 66 reviews",
     "Only 20 left at capture time",
     "Wind sensing isn't mentioned"
    ],
@@ -223,7 +223,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3114,
+   "reviews_count": 3154,
    "score": 80,
    "awards": [
     "Best Budget"
@@ -235,7 +235,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A $39.99 color station with WWVB atomic time, alerts, and up to 3 sensors.",
    "pros": [
     "$39.99",
@@ -274,7 +274,7 @@
    "price": 32.29,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 28817,
+   "reviews_count": 28904,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -284,10 +284,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
    "pros": [
-    "28,817 reviews, 8K+ bought in the past month",
+    "28,904 reviews, 10K+ bought in the past month",
     "Supports 3 sensors",
     "Always-on display with included adapter"
    ],
@@ -322,7 +322,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1706,
+   "reviews_count": 1715,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -370,8 +370,8 @@
    "price": 84.43,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 83,
-   "score": 76,
+   "reviews_count": 84,
+   "score": 77,
    "awards": [],
    "works_with": [],
    "works_with_note": "La Crosse View app",
@@ -388,7 +388,7 @@
     "Expandable with more sensors and displays"
    ],
    "cons": [
-    "3.9 stars from 83 reviews",
+    "3.9 stars from 84 reviews",
     "No wind or rain",
     "$84.43"
    ],
@@ -418,7 +418,7 @@
    "price": 58.47,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6585,
+   "reviews_count": 6595,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -428,11 +428,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A cheap color station with a 12-hour forecast and moon phase.",
    "pros": [
     "$58.47",
-    "6,585 reviews, sold by Amazon",
+    "6,595 reviews, sold by Amazon",
     "433 MHz stated"
    ],
    "cons": [
@@ -474,6 +474,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

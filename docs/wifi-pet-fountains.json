@@ -14,7 +14,7 @@
  },
  "product_type": "Pet fountains",
  "data_captured": "2026-12-11",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0FDKVJNXB",
    "name": "PETLIBRO Dockstream 2 Cordless (3 L)",
    "price": 76.49,
-   "why": "Highest score on the page (88): 4.2 stars from 4,687 reviews, $76.49.",
+   "why": "Highest score on the page (88): 4.2 stars from 4,709 reviews, $76.49.",
    "amazon_url": "https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0G52BXW5H",
    "name": "Vacqueen Smart Dog Water Fountain (10 L)",
    "price": 61.35,
-   "why": "Highest score (85) among the cheapest third of picks (up to $61.35 each): 3.9 stars from 259 reviews, $61.35.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $61.35 each): 3.9 stars from 174 reviews, $61.35.",
    "amazon_url": "https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0FHQC19RV",
    "name": "PETKIT Eversweet Max 2 Cordless (3 L)",
    "price": 79.89,
-   "why": "Highest score of the picks that fit this award (87): 4.1 stars from 183 reviews, $79.89.",
+   "why": "Highest score of the picks that fit this award (87): 4.1 stars from 186 reviews, $79.89.",
    "amazon_url": "https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -63,7 +63,7 @@
    "asin": "B0GWJ2QWXF",
    "name": "PETKIT Eversweet Ultra (5 L, AI camera)",
    "price": 210.99,
-   "why": "Highest score (86) among the priciest third of picks: 4.1 stars from 159 reviews, $210.99.",
+   "why": "Highest score (87) among the priciest third of picks: 4.2 stars from 173 reviews, $210.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -78,7 +78,7 @@
    "price": 76.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4687,
+   "reviews_count": 4709,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -95,7 +95,7 @@
    "pros": [
     "Up to a month per charge",
     "5 GHz Wi-Fi",
-    "4,687 reviews"
+    "4,709 reviews"
    ],
    "cons": [
     "$76.49",
@@ -127,7 +127,7 @@
    "price": 79.89,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 183,
+   "reviews_count": 186,
    "score": 87,
    "awards": [
     "Best Cordless"
@@ -139,7 +139,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "A cordless fountain whose parts are dishwasher safe, except the battery pack.",
    "pros": [
     "Dishwasher-safe parts",
@@ -148,7 +148,7 @@
    ],
    "cons": [
     "4.1 stars",
-    "Only 183 reviews",
+    "Only 186 reviews",
     "$79.89"
    ],
    "specs": {
@@ -175,9 +175,9 @@
    "model": "Eversweet Ultra (5 L, AI camera)",
    "price": 210.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 159,
-   "score": 86,
+   "rating": 4.2,
+   "reviews_count": 173,
+   "score": 87,
    "awards": [
     "Best Premium"
    ],
@@ -197,8 +197,8 @@
    ],
    "cons": [
     "$210.99",
-    "Only 159 reviews",
-    "4.1 stars"
+    "Only 173 reviews",
+    "4.2 stars"
    ],
    "specs": {
     "capacity": "5 L clean, 1.8 L waste tank",
@@ -225,7 +225,7 @@
    "price": 61.35,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 259,
+   "reviews_count": 174,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -274,7 +274,7 @@
    "price": 67.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 18742,
+   "reviews_count": 19369,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -284,7 +284,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "The plug-in Dockstream 2, with a scale that measures how much your cat drinks.",
    "pros": [
     "Water intake measured by weight",
@@ -292,7 +292,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "4.3 stars from 18,742 reviews",
+    "4.3 stars from 19,369 reviews",
     "Filters to replace",
     "Plug-in only",
     "$67.99"
@@ -322,7 +322,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 248,
+   "reviews_count": 254,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -341,7 +341,7 @@
    ],
    "cons": [
     "Small dogs only at 3 L",
-    "Only 248 reviews",
+    "Only 254 reviews",
     "$79.99"
    ],
    "specs": {
@@ -369,8 +369,8 @@
    "price": 55.97,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 92,
-   "score": 74,
+   "reviews_count": 104,
+   "score": 75,
    "awards": [],
    "works_with": [],
    "works_with_note": "PETLIBRO app",
@@ -379,7 +379,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "Hydration goals and filter reminders in the app for about $70.",
    "pros": [
     "$55.97",
@@ -387,7 +387,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "Only 92 reviews",
+    "Only 104 reviews",
     "2.5 L",
     "Filters to replace"
    ],
@@ -416,8 +416,8 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 19,
-   "score": 62,
+   "reviews_count": 42,
+   "score": 70,
    "awards": [],
    "works_with": [],
    "works_with_note": "PETGUGU app",
@@ -435,7 +435,7 @@
    ],
    "cons": [
     "Sold by a third-party seller",
-    "$44.99 with only 19 reviews",
+    "$44.99 with only 42 reviews",
     "2.4 GHz Wi-Fi only"
    ],
    "specs": {
@@ -471,6 +471,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

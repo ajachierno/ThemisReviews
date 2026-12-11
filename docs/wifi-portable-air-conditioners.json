@@ -14,7 +14,7 @@
  },
  "product_type": "Air conditioners",
  "data_captured": "2026-12-11",
- "updated": "2026-12-03",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0HCYKKLLG",
    "name": "GrowthWing 14,000 BTU Smart WiFi Portable AC",
    "price": 499.99,
-   "why": "Highest score on the page (90): 4.6 stars from 93 reviews, $499.99.",
+   "why": "Highest score on the page (90): 4.6 stars from 94 reviews, $499.99.",
    "amazon_url": "https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B01DLPUWGW",
    "name": "BLACK+DECKER BPACT12WT 12,000 BTU",
    "price": 399.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $399.99 each): 4.1 stars from 7,504 reviews, $399.99.",
+   "why": "Highest score (79) among the cheapest third of picks (up to $399.99 each): 4.1 stars from 7,509 reviews, $399.99.",
    "amazon_url": "https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0GMGR4BJV",
    "name": "Temprium 14,000 BTU Smart Portable AC",
    "price": 409.99,
-   "why": "Highest score of the picks that fit this award (87): 4.2 stars from 380 reviews, $409.99.",
+   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 384 reviews, $409.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 499.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 93,
+   "reviews_count": 94,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -91,7 +91,7 @@
    ],
    "cons": [
     "Voice assistants aren't named",
-    "Only 93 reviews",
+    "Only 94 reviews",
     "$499.99"
    ],
    "specs": {
@@ -118,8 +118,8 @@
    "model": "14,000 BTU Smart Portable AC",
    "price": 409.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 380,
+   "rating": 4.3,
+   "reviews_count": 384,
    "score": 87,
    "awards": [
     "Best for Big Rooms"
@@ -139,12 +139,12 @@
    "pros": [
     "41 dB silent mode",
     "Alexa and Google",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "cons": [
     "$409.99",
     "Room size isn't in the bullets",
-    "Only 380 reviews"
+    "Only 384 reviews"
    ],
    "specs": {
     "btu": "14,000 BTU",
@@ -171,7 +171,7 @@
    "price": 399.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 7504,
+   "reviews_count": 7509,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -189,7 +189,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "The mid-size BLACK+DECKER for bedrooms and offices.",
    "pros": [
-    "7,504 reviews",
+    "7,509 reviews",
     "Sold by Amazon",
     "Alexa and Google"
    ],
@@ -223,7 +223,7 @@
    "price": 469.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 9195,
+   "reviews_count": 9201,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -239,7 +239,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A popular big portable AC whose remote acts as the thermostat.",
    "pros": [
-    "9,195 reviews",
+    "9,201 reviews",
     "Sold by Amazon",
     "Follow Me remote"
    ],
@@ -273,7 +273,7 @@
    "price": 499.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 6095,
+   "reviews_count": 6097,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -290,7 +290,7 @@
    "verdict": "Cools in summer and heats in winter.",
    "pros": [
     "Heat mode",
-    "6,095 reviews",
+    "6,097 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -322,9 +322,9 @@
    "model": "8,000 BTU Portable AC with WiFi",
    "price": 299.9,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 13434,
-   "score": 67,
+   "rating": 3.6,
+   "reviews_count": 23,
+   "score": 50,
    "awards": [],
    "works_with": [],
    "works_with_note": "SereneLife app",
@@ -337,13 +337,12 @@
    "verdict": "The cheapest Wi-Fi portable AC here, for a small bedroom.",
    "pros": [
     "$299.90",
-    "13,434 reviews",
     "Sold by Amazon"
    ],
    "cons": [
     "8,000 BTU",
     "Voice assistants aren't named",
-    "4.1 stars"
+    "3.6 stars"
    ],
    "specs": {
     "btu": "8,000 BTU",
@@ -378,6 +377,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

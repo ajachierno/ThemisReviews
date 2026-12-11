@@ -52,7 +52,7 @@ PAGES = {
         "Cheap Zigbee outlets that double as mesh repeaters, ranked from live Amazon data.",
         "We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring, open Zigbee 3.0 pairing, and signal repeating. Plugs are the easiest way to strengthen a Zigbee mesh.",
         6000, PLUG_GUIDE),
-    "wifi-smart-plugs": _p("smart-plugs", "Smart plugs", "plug", "The 10 Best Wi-Fi Smart Plugs",
+    "wifi-smart-plugs": _p("smart-plugs", "Smart plugs", "plug", "The Best Wi-Fi Smart Plugs",
         "No-hub smart plugs that connect straight to your router.",
         "We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating, review volume, and features: energy monitoring, outdoor ratings, and Apple Home support. Wi-Fi plugs with Matter are on our Matter page.",
         100000, PLUG_GUIDE),

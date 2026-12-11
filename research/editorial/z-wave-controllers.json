@@ -49,78 +49,31 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Home Assistant", "kind": "special", "rule": {"type": "system", "key": "home-assistant"}},
-    {"label": "Best Multi-Radio", "kind": "premium", "rule": {"type": "feature", "key": "multi_radio"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "special",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    },
+    {
+      "label": "Best Multi-Radio",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "multi_radio"
+      }
+    }
   ],
   "products": [
-    {
-      "asin": "B0G8JKPMV7",
-      "name": "SONOFF Z-Wave 800 Dongle Plus (Dongle-PZG23), USB Stick for Home Assistant and openHAB, S2 Security",
-      "brand": "SONOFF",
-      "model": "Dongle Plus PZG23",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "series": "800 Series",
-        "long_range": true,
-        "radios": "Z-Wave only",
-        "needs": "Computer running hub software"
-      },
-      "features": {
-        "long_range": true,
-        "standalone": false,
-        "multi_radio": false,
-        "antenna": true
-      },
-      "verdict": "An 800 Series Long Range stick with an adjustable antenna and an extension cable in the box.",
-      "pros": [
-        "External 2 dBi antenna",
-        "USB extension cable included",
-        "800 Series with Long Range",
-        "4.6 stars"
-      ],
-      "cons": [
-        "Only 198 reviews",
-        "Names Home Assistant and openHAB only",
-        "Needs a computer running hub software"
-      ]
-    },
-    {
-      "asin": "B0FL858V4Q",
-      "brand": "Home Assistant",
-      "model": "Connect ZWA-2",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB antenna base",
-        "series": "800 Series",
-        "long_range": true,
-        "radios": "Z-Wave only",
-        "needs": "Home Assistant"
-      },
-      "features": {
-        "long_range": true,
-        "standalone": false,
-        "multi_radio": false,
-        "antenna": true
-      },
-      "verdict": "The official Home Assistant Z-Wave adapter, with a tuned antenna and a setup wizard.",
-      "pros": [
-        "Built by the Home Assistant and Z-Wave JS team",
-        "Tuned antenna base for range",
-        "Couple-of-clicks migration from other adapters",
-        "1K+ bought in the past month"
-      ],
-      "cons": [
-        "$79, about double most sticks",
-        "Home Assistant only",
-        "Sold by Nabu Casa, stock wasn't shown at capture time"
-      ]
-    },
     {
       "asin": "B0DV9RFSR9",
       "name": "Aeotec Z-Stick 10 Pro, Zigbee 3.0 and Z-Wave 800 Series Long Range USB Adapter for Home Assistant",
@@ -147,7 +100,7 @@
         "Z-Wave 800 and Zigbee 3.0 in one stick",
         "Slim enough not to block nearby ports",
         "Works with Z-Wave JS and Zigbee2MQTT",
-        "4.4 stars"
+        "4.5 stars"
       ],
       "cons": [
         "$59.99",
@@ -182,7 +135,7 @@
         "Works with HomeSeer or Home Assistant"
       ],
       "cons": [
-        "Only 99 reviews",
+        "Only 100 reviews",
         "4.4 stars",
         "Not a standalone hub"
       ]
@@ -221,39 +174,6 @@
       ]
     },
     {
-      "asin": "B0H5QKDKN2",
-      "brand": "SONOFF",
-      "model": "PoE Dongle Max (Dongle-MZG23)",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "Network dongle",
-        "series": "800 Series",
-        "long_range": true,
-        "radios": "Z-Wave only",
-        "needs": "Hub software on your network"
-      },
-      "features": {
-        "long_range": true,
-        "standalone": false,
-        "multi_radio": false,
-        "antenna": true
-      },
-      "verdict": "A Z-Wave radio on your network instead of a USB port, so you can mount it in the middle of the house.",
-      "pros": [
-        "Ethernet with PoE, Wi-Fi, or USB",
-        "Two adjustable antennas",
-        "Built-in web console",
-        "Aluminum case"
-      ],
-      "cons": [
-        "Only 45 reviews",
-        "Names Home Assistant, openHAB, and Z-Wave JS only",
-        "Network setup is more work than a USB stick"
-      ]
-    },
-    {
       "asin": "B0CR4G1G8M",
       "brand": "Hubitat",
       "model": "Elevation C-8 Pro",
@@ -284,7 +204,7 @@
         "Works with Alexa, Google Home, and Apple Home"
       ],
       "cons": [
-        "3.9 stars",
+        "3.8 stars",
         "$229.95",
         "Steeper learning curve than SmartThings"
       ]

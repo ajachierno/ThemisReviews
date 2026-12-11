@@ -227,7 +227,7 @@ PAGES = {
         "Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.",
         "We pulled the outdoor smart plugs on Amazon whose listings name Matter support and scored them on rating, review volume, and features.",
         5000, OUTDOOR_PLUG_GUIDE),
-    "wifi-power-strips": _p("power-strips", "Smart power strips", "strip", "The 10 Best Smart Power Strips",
+    "wifi-power-strips": _p("power-strips", "Smart power strips", "strip", "The Best Smart Power Strips",
         "Wi-Fi power strips with individually controlled outlets, ranked.",
         "We pulled the smart power strips on Amazon and scored them on rating, review volume, and features: outlet count, independent control, USB ports, surge protection, and energy monitoring.",
         20000, STRIP_GUIDE),

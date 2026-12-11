@@ -38,7 +38,7 @@
    "asin": "B07724HNTX",
    "name": "Kasa HS210 kit",
    "price": 25.99,
-   "why": "Highest score on the page (96): 4.6 stars from 19,987 reviews, $25.99.",
+   "why": "Highest score on the page (96): 4.6 stars from 20,005 reviews, $25.99.",
    "amazon_url": "https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -46,7 +46,7 @@
    "asin": "B0DHYLF7PQ",
    "name": "Tapo S500 (4-pack)",
    "price": 42.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $15.80 each): 4.6 stars from 896 reviews, $42.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $15.80 each): 4.6 stars from 904 reviews, $42.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -54,7 +54,7 @@
    "asin": "B0D2X8HCQD",
    "name": "MOES Smart toggle switch",
    "price": 24.99,
-   "why": "Highest score of the picks that fit this award (78): 3.8 stars from 78 reviews, $24.99.",
+   "why": "Highest score of the picks that fit this award (77): 3.7 stars from 79 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -69,7 +69,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 19987,
+   "reviews_count": 20005,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -85,11 +85,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.",
    "pros": [
     "Complete 3-way kit in one box",
-    "19,987 reviews at 4.6 stars",
+    "20,005 reviews at 4.6 stars",
     "Also works as a single-pole switch",
     "Alexa and Google with no hub"
    ],
@@ -124,7 +124,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 43313,
+   "reviews_count": 43356,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -177,7 +177,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 896,
+   "reviews_count": 904,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -197,7 +197,7 @@
    "verdict": "TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.",
    "pros": [
     "Four switches for about $11 each",
-    "4.6 stars from 896 reviews",
+    "4.6 stars from 904 reviews",
     "UL certified with a 2-year warranty",
     "Away mode and schedules"
    ],
@@ -229,10 +229,10 @@
    "name": "GHome Smart Light Switch, Single Pole, Neutral Wire Required, SW5(1Pack)",
    "brand": "GHome",
    "model": "SW5",
-   "price": 14.99,
+   "price": 13.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1002,
+   "reviews_count": 1010,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -337,7 +337,7 @@
    "price": 18.04,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 4267,
+   "reviews_count": 4268,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -354,7 +354,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "A popular, well-rated budget switch that runs on the Smart Life app.",
    "pros": [
-    "4.5 stars from 4,267 reviews",
+    "4.5 stars from 4,268 reviews",
     "Alexa and Google with no hub",
     "Schedules and countdown timers"
    ],
@@ -382,15 +382,67 @@
   },
   {
    "rank": 7,
+   "asin": "B078ZNJNSK",
+   "name": "Nexete Smart WiFi Light Switch, Wall Switch Compatible with Alexa, Google Home and IFTTT, No Hub Required (1-Pack)",
+   "brand": "Nexete",
+   "model": "Smart Wi-Fi switch",
+   "price": 15.97,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 258,
+   "score": 77,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A basic Tuya-based switch that also works with IFTTT. Nothing special, but it's well rated.",
+   "pros": [
+    "4.3 stars from 258 reviews",
+    "Works with Alexa, Google, and IFTTT",
+    "Can control lights or fans"
+   ],
+   "cons": [
+    "Single-pole only",
+    "No safety certification named in the listing",
+    "Needs a neutral wire"
+   ],
+   "specs": {
+    "neutral": "Required",
+    "three_way_text": "No (single pole)",
+    "app": "Smart Life or Tuya",
+    "voice": "Alexa, Google",
+    "style": "Paddle",
+    "pack": "1 switch"
+   },
+   "features": {
+    "three_way": false,
+    "alexa_and_google": true,
+    "safety_listed": false
+   },
+   "image": "https://m.media-amazon.com/images/I/41lEez693TL._AC_SL1024_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B078ZNJNSK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-switches.html#B078ZNJNSK"
+  },
+  {
+   "rank": 8,
    "asin": "B0D2X8HCQD",
    "name": "MOES Smart Toggle Switch, Single Pole & 3-Way, WiFi, Neutral Wire Required",
    "brand": "MOES",
    "model": "Smart toggle switch",
    "price": 24.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 78,
-   "score": 78,
+   "rating": 3.7,
+   "reviews_count": 79,
+   "score": 77,
    "awards": [
     "Best for 3-Way"
    ],
@@ -433,58 +485,6 @@
    "image": "https://m.media-amazon.com/images/I/61zl0BVnX5L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-switches.html#B0D2X8HCQD"
-  },
-  {
-   "rank": 8,
-   "asin": "B078ZNJNSK",
-   "name": "Nexete Smart WiFi Light Switch, Wall Switch Compatible with Alexa, Google Home and IFTTT, No Hub Required (1-Pack)",
-   "brand": "Nexete",
-   "model": "Smart Wi-Fi switch",
-   "price": 15.97,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 257,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "A basic Tuya-based switch that also works with IFTTT. Nothing special, but it's well rated.",
-   "pros": [
-    "4.3 stars from 257 reviews",
-    "Works with Alexa, Google, and IFTTT",
-    "Can control lights or fans"
-   ],
-   "cons": [
-    "Single-pole only",
-    "No safety certification named in the listing",
-    "Needs a neutral wire"
-   ],
-   "specs": {
-    "neutral": "Required",
-    "three_way_text": "No (single pole)",
-    "app": "Smart Life or Tuya",
-    "voice": "Alexa, Google",
-    "style": "Paddle",
-    "pack": "1 switch"
-   },
-   "features": {
-    "three_way": false,
-    "alexa_and_google": true,
-    "safety_listed": false
-   },
-   "image": "https://m.media-amazon.com/images/I/41lEez693TL._AC_SL1024_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B078ZNJNSK?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-switches.html#B078ZNJNSK"
   },
   {
    "rank": 9,
@@ -547,7 +547,7 @@
    "price": 15.8,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4236,
+   "reviews_count": 4248,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -559,12 +559,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A low-cost switch for an Alexa-only home. It's set up and controlled entirely through the Alexa app.",
    "pros": [
     "$15.80",
     "Sets up in the Alexa app with no extra app",
-    "4.4 stars from 4,236 reviews, sold by Amazon",
+    "4.4 stars from 4,248 reviews, sold by Amazon",
     "Schedules through Alexa routines"
    ],
    "cons": [
@@ -585,7 +585,7 @@
     "alexa_and_google": false,
     "safety_listed": false
    },
-   "image": "https://m.media-amazon.com/images/I/61fl6gfucJL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/618hX8ZtV-L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B095X911T8?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-switches.html#B095X911T8"
   }
@@ -596,10 +596,10 @@
    "name": "10A Wireless Smart Switch, Wi-Fi Light Switch Compatible with Alexa & Google Home & SmartThings, FCC Certified, No Hub Required Support DIY Module(2 Pack)",
    "brand": "Bkiyougo",
    "model": "10A wireless smart switch (2-pack)",
-   "price": 12.99,
+   "price": 12.34,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 191,
+   "reviews_count": 195,
    "flag": "A bare relay module sold as a light switch, with contradictory ratings",
    "verdict": "It's listed as a Wi-Fi light switch, but it's a bare relay module meant to be wired into a circuit, and its own ratings don't agree with each other.",
    "reasons": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-02",
- "updated": "2026-12-02",
+ "data_captured": "2026-12-11",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -36,26 +36,26 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0FL858V4Q",
-   "name": "Home Assistant Connect ZWA-2",
-   "price": 79.0,
-   "why": "Highest score (85) among picks with at least 4.0 stars and 30 reviews: 4.7 stars from 283 reviews, $79.00.",
-   "amazon_url": "https://www.amazon.com/dp/B0FL858V4Q?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DV9RFSR9",
+   "name": "Aeotec Z-Stick 10 Pro",
+   "price": 59.99,
+   "why": "Highest score (84) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 188 reviews, $59.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0G8JKPMV7",
-   "name": "SONOFF Dongle Plus PZG23",
-   "price": 39.9,
-   "why": "Highest score (84) among picks that work with Home Assistant: 4.6 stars from 198 reviews, $39.90.",
-   "amazon_url": "https://www.amazon.com/dp/B0G8JKPMV7?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0D29Y1L5H",
+   "name": "HomeSeer SmartStick G8",
+   "price": 39.95,
+   "why": "Highest score (74) among picks that work with Home Assistant: 4.4 stars from 100 reviews, $39.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Radio",
    "asin": "B0CR4G1G8M",
    "name": "Hubitat Elevation C-8 Pro",
    "price": 229.95,
-   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 415 reviews, $229.95.",
+   "why": "Highest score of the picks that fit this award (85): 3.8 stars from 421 reviews, $229.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -69,9 +69,9 @@
    "model": "Elevation C-8 Pro",
    "price": 229.95,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 415,
-   "score": 86,
+   "rating": 3.8,
+   "reviews_count": 421,
+   "score": 85,
    "awards": [
     "Best Multi-Radio"
    ],
@@ -96,7 +96,7 @@
     "Works with Alexa, Google Home, and Apple Home"
    ],
    "cons": [
-    "3.9 stars",
+    "3.8 stars",
     "$229.95",
     "Steeper learning curve than SmartThings"
    ],
@@ -113,128 +113,24 @@
     "multi_radio": true,
     "antenna": false
    },
-   "image": "https://m.media-amazon.com/images/I/517X7B15XnL._SX342_SY445_QL70_FMwebp_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71n49QtttSL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/z-wave-controllers.html#B0CR4G1G8M"
   },
   {
    "rank": 2,
-   "asin": "B0FL858V4Q",
-   "name": "Home Assistant Connect ZWA-2 | Connect Z-Wave Devices to Home Assistant | Official Home Assistant Hardware",
-   "brand": "Home Assistant",
-   "model": "Connect ZWA-2",
-   "price": 79.0,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 283,
-   "score": 85,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "The official Home Assistant Z-Wave adapter, with a tuned antenna and a setup wizard.",
-   "pros": [
-    "Built by the Home Assistant and Z-Wave JS team",
-    "Tuned antenna base for range",
-    "Couple-of-clicks migration from other adapters",
-    "1K+ bought in the past month"
-   ],
-   "cons": [
-    "$79, about double most sticks",
-    "Home Assistant only",
-    "Sold by Nabu Casa, stock wasn't shown at capture time"
-   ],
-   "specs": {
-    "type": "USB antenna base",
-    "series": "800 Series",
-    "long_range": true,
-    "radios": "Z-Wave only",
-    "needs": "Home Assistant"
-   },
-   "features": {
-    "long_range": true,
-    "standalone": false,
-    "multi_radio": false,
-    "antenna": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41XQziRKfyL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FL858V4Q?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-controllers.html#B0FL858V4Q"
-  },
-  {
-   "rank": 3,
-   "asin": "B0G8JKPMV7",
-   "name": "SONOFF Z-Wave 800 Dongle Plus (Dongle-PZG23), USB Stick for Home Assistant and openHAB, S2 Security",
-   "brand": "SONOFF",
-   "model": "Dongle Plus PZG23",
-   "price": 39.9,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 198,
-   "score": 84,
-   "awards": [
-    "Best for Home Assistant"
-   ],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "An 800 Series Long Range stick with an adjustable antenna and an extension cable in the box.",
-   "pros": [
-    "External 2 dBi antenna",
-    "USB extension cable included",
-    "800 Series with Long Range",
-    "4.6 stars"
-   ],
-   "cons": [
-    "Only 198 reviews",
-    "Names Home Assistant and openHAB only",
-    "Needs a computer running hub software"
-   ],
-   "specs": {
-    "type": "USB stick",
-    "series": "800 Series",
-    "long_range": true,
-    "radios": "Z-Wave only",
-    "needs": "Computer running hub software"
-   },
-   "features": {
-    "long_range": true,
-    "standalone": false,
-    "multi_radio": false,
-    "antenna": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61oquCTd1oL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G8JKPMV7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-controllers.html#B0G8JKPMV7"
-  },
-  {
-   "rank": 4,
    "asin": "B0DV9RFSR9",
    "name": "Aeotec Z-Stick 10 Pro, Zigbee 3.0 and Z-Wave 800 Series Long Range USB Adapter for Home Assistant",
    "brand": "Aeotec",
    "model": "Z-Stick 10 Pro",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 187,
-   "score": 83,
-   "awards": [],
+   "rating": 4.5,
+   "reviews_count": 188,
+   "score": 84,
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -250,7 +146,7 @@
     "Z-Wave 800 and Zigbee 3.0 in one stick",
     "Slim enough not to block nearby ports",
     "Works with Z-Wave JS and Zigbee2MQTT",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
     "$59.99",
@@ -275,58 +171,7 @@
    "page_url": "https://themisreviews.com/z-wave-controllers.html#B0DV9RFSR9"
   },
   {
-   "rank": 5,
-   "asin": "B0H5QKDKN2",
-   "name": "SONOFF Z-Wave 800 PoE Dongle Max (Dongle-MZG23)",
-   "brand": "SONOFF",
-   "model": "PoE Dongle Max (Dongle-MZG23)",
-   "price": 44.9,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 45,
-   "score": 78,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "A Z-Wave radio on your network instead of a USB port, so you can mount it in the middle of the house.",
-   "pros": [
-    "Ethernet with PoE, Wi-Fi, or USB",
-    "Two adjustable antennas",
-    "Built-in web console",
-    "Aluminum case"
-   ],
-   "cons": [
-    "Only 45 reviews",
-    "Names Home Assistant, openHAB, and Z-Wave JS only",
-    "Network setup is more work than a USB stick"
-   ],
-   "specs": {
-    "type": "Network dongle",
-    "series": "800 Series",
-    "long_range": true,
-    "radios": "Z-Wave only",
-    "needs": "Hub software on your network"
-   },
-   "features": {
-    "long_range": true,
-    "standalone": false,
-    "multi_radio": false,
-    "antenna": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61G3ixi7miL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H5QKDKN2?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-controllers.html#B0H5QKDKN2"
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "asin": "B0G52DX5M3",
    "name": "Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter and Thread",
    "brand": "Homey",
@@ -379,7 +224,7 @@
    "page_url": "https://themisreviews.com/z-wave-controllers.html#B0G52DX5M3"
   },
   {
-   "rank": 7,
+   "rank": 4,
    "asin": "B0D29Y1L5H",
    "name": "Z-Wave USB Interface/Radio/Dongle (SmartStick G8), 800 Series Mesh & Long Range Z-Wave Technology, Compatible with HomeSeer, Home Assistant, OpenHAB",
    "brand": "HomeSeer",
@@ -387,9 +232,11 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 99,
+   "reviews_count": 100,
    "score": 74,
-   "awards": [],
+   "awards": [
+    "Best for Home Assistant"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -407,7 +254,7 @@
     "Works with HomeSeer or Home Assistant"
    ],
    "cons": [
-    "Only 99 reviews",
+    "Only 100 reviews",
     "4.4 stars",
     "Not a standalone hub"
    ],
@@ -429,7 +276,7 @@
    "page_url": "https://themisreviews.com/z-wave-controllers.html#B0D29Y1L5H"
   },
   {
-   "rank": 8,
+   "rank": 5,
    "asin": "B094NW5B68",
    "name": "Aeotec Z-Stick 7 Plus, 700 Series Z-Wave USB Controller with SmartStart and S2, Home Assistant Compatible",
    "brand": "Aeotec",
@@ -449,7 +296,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A dependable 700 Series stick that works on a Raspberry Pi, Windows, Mac, or Linux.",
    "pros": [
     "Works with Raspberry Pi, Windows, Mac, and Linux",
@@ -495,6 +342,15 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Dropped SONOFF Dongle Plus PZG23, Home Assistant Connect ZWA-2, SONOFF PoE Dongle Max (Dongle-MZG23).",
+    "New Best Overall: Aeotec Z-Stick 10 Pro.",
+    "New Best for Home Assistant: HomeSeer SmartStick G8.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-02",
    "notes": [

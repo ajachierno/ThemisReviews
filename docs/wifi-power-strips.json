@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/wifi-power-strips.json",
  "csv_url": "https://themisreviews.com/wifi-power-strips.csv",
  "slug": "wifi-power-strips",
- "title": "The 9 Best Smart Power Strips",
+ "title": "The Best Smart Power Strips",
  "subtitle": "Wi-Fi power strips with individually controlled outlets, ranked.",
  "intro": "We pulled the smart power strips on Amazon and scored them on rating, review volume, and features: outlet count, independent control, USB ports, surge protection, and energy monitoring.",
  "protocol": {
@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart power strips",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-11",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,7 +39,7 @@
    "asin": "B0F5LNYTR7",
    "name": "Tapo P316M Smart Power Strip",
    "price": 44.99,
-   "why": "Highest score on the page (96): 4.5 stars from 372 reviews, $44.99.",
+   "why": "Highest score on the page (96): 4.5 stars from 388 reviews, $44.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -47,7 +47,7 @@
    "asin": "B0CYGSFFFW",
    "name": "Tapo P306 Outlet Extender",
    "price": 34.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 668 reviews, $34.99.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 679 reviews, $34.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -62,7 +62,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 372,
+   "reviews_count": 388,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -82,16 +82,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Matter and energy monitoring on every outlet, for less than the Kasa.",
    "pros": [
     "Matter: Apple Home, Google, Alexa, SmartThings",
     "Energy monitoring per outlet",
-    "2K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "USB ports aren't switchable",
-    "Only 372 reviews",
+    "Only 388 reviews",
     "4.5 stars"
    ],
    "specs": {
@@ -119,7 +119,7 @@
    "price": 42.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 25016,
+   "reviews_count": 25046,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -133,11 +133,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "The best-known smart power strip: six outlets you control one at a time.",
    "pros": [
     "6 independent outlets",
-    "4.6 stars from 25,016 reviews",
+    "4.6 stars from 25,046 reviews",
     "Home Assistant integration"
    ],
    "cons": [
@@ -170,7 +170,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 668,
+   "reviews_count": 679,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -197,7 +197,7 @@
    "cons": [
     "Surge protection isn't in the bullets",
     "$34.99",
-    "Only 668 reviews"
+    "Only 679 reviews"
    ],
    "specs": {
     "outlets": "3 smart + 3 always on",
@@ -224,7 +224,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 548,
+   "reviews_count": 554,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -246,7 +246,7 @@
    ],
    "cons": [
     "Geeni app",
-    "Only 548 reviews",
+    "Only 554 reviews",
     "No Apple Home"
    ],
    "specs": {
@@ -267,57 +267,6 @@
   },
   {
    "rank": 5,
-   "asin": "B083JKSSR5",
-   "name": "Kasa KP303 Smart Plug Power Strip, Surge Protector, 3 Smart Outlets and 2 USB Ports, Alexa and Google Home",
-   "brand": "Kasa",
-   "model": "KP303 Smart Power Strip",
-   "price": 34.69,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 25016,
-   "score": 78,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "5K+ bought in past month",
-   "verdict": "A compact three-outlet strip for a nightstand or TV stand.",
-   "pros": [
-    "$34.69",
-    "25,016 reviews",
-    "Surge protection"
-   ],
-   "cons": [
-    "3 outlets",
-    "No Apple Home",
-    "No energy monitoring"
-   ],
-   "specs": {
-    "outlets": "3 smart",
-    "usb": "2 ports",
-    "surge": "ETL-certified",
-    "extras": "Not stated in bullets"
-   },
-   "features": {
-    "many": false,
-    "surge": true,
-    "big_platforms": false,
-    "energy": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61yUqv7M9VL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B083JKSSR5?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-power-strips.html#B083JKSSR5"
-  },
-  {
-   "rank": 6,
    "asin": "B097NJ8Y4N",
    "name": "BN-LINK Smart Plug Power Strip, Surge Protector, 6 Smart Outlets, 4 USB (incl. 20W USB-C), Alexa and Google Home",
    "brand": "BN-LINK",
@@ -325,7 +274,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 633,
+   "reviews_count": 635,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -367,7 +316,7 @@
    "page_url": "https://themisreviews.com/wifi-power-strips.html#B097NJ8Y4N"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0B9WQL3FD",
    "name": "GHome Smart Outlet Extender, 3 Smart Outlets and 3 Smart USB Ports, Works with Alexa and Google Home, 15A",
    "brand": "GHome",
@@ -375,7 +324,7 @@
    "price": 28.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1731,
+   "reviews_count": 1753,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -388,11 +337,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A cheaper wall-plug extender with smart USB ports.",
    "pros": [
     "$28.99",
-    "1,731 reviews",
+    "1,753 reviews",
     "Smart USB ports"
    ],
    "cons": [
@@ -417,7 +366,7 @@
    "page_url": "https://themisreviews.com/wifi-power-strips.html#B0B9WQL3FD"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0C453CLSY",
    "name": "Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only",
    "brand": "Amazon Basics",
@@ -425,7 +374,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 712,
+   "reviews_count": 724,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -461,12 +410,12 @@
     "big_platforms": false,
     "energy": false
    },
-   "image": "https://m.media-amazon.com/images/I/61239SvkPoL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61omiaaLXQL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0C453CLSY?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-power-strips.html#B0C453CLSY"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0DZWLRKGW",
    "name": "Yozisital Smart Power Strip, 6 Smart Outlets and 4 USB Ports, 5 ft Flat Plug Cord, Alexa and Google Home",
    "brand": "Yozisital",
@@ -474,7 +423,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 385,
+   "reviews_count": 388,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -533,6 +482,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Dropped Kasa KP303 Smart Power Strip.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

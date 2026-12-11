@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-11",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -39,15 +39,15 @@
    "asin": "B0GTV1R5JY",
    "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
    "price": 66.99,
-   "why": "Highest score on the page (96): 4.6 stars from 195 reviews, $66.99.",
+   "why": "Highest score on the page (96): 4.6 stars from 210 reviews, $66.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0G7VC5D3F",
    "name": "X-Sense Temperature and humidity monitor kit",
-   "price": 38.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $38.99 each): 4.4 stars from 574 reviews, $38.99.",
+   "price": 49.99,
+   "why": "Highest score (89) among the cheapest third of picks (up to $49.99 each): 4.5 stars from 588 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -55,7 +55,7 @@
    "asin": "B0CZ8ZSP67",
    "name": "MOCREO Freezer alarm kit (H5Lite hub)",
    "price": 59.99,
-   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 2,155 reviews, $59.99.",
+   "why": "Highest score of the picks that fit this award (90): 4.6 stars from 516 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 66.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 195,
+   "reviews_count": 210,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -92,7 +92,7 @@
    ],
    "cons": [
     "$66.99",
-    "Only 195 reviews",
+    "Only 210 reviews",
     "Weather forecast needs the gateway"
    ],
    "specs": {
@@ -120,9 +120,9 @@
    "model": "Freezer alarm kit (H5Lite hub)",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 2155,
-   "score": 89,
+   "rating": 4.6,
+   "reviews_count": 516,
+   "score": 90,
    "awards": [
     "Best Multi-Sensor Kit"
    ],
@@ -133,13 +133,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "800+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.",
    "pros": [
     "Thin probes fit through fridge seals",
     "80 dB alarm plus app and email alerts",
     "Alerts if the hub goes offline",
-    "800+ bought in the past month"
+    "500+ bought in the past month"
    ],
    "cons": [
     "Temperature only",
@@ -169,11 +169,11 @@
    "name": "X-Sense Smart Wi-Fi Thermometer Hygrometer, 3 Sensors & Base Station",
    "brand": "X-Sense",
    "model": "Temperature and humidity monitor kit",
-   "price": 38.99,
+   "price": 49.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 574,
-   "score": 88,
+   "rating": 4.5,
+   "reviews_count": 588,
+   "score": 89,
    "awards": [
     "Best Budget"
    ],
@@ -187,15 +187,15 @@
    "bought_last_month": "200+ bought in past month",
    "verdict": "The best value here: three accurate sensors and a long-range base station for about $36.",
    "pros": [
-    "$38.99 for 3 sensors",
+    "$49.99 for 3 sensors",
     "±0.36°F, ±2% RH",
     "Base links up to 50 X-Sense devices",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
     "Up to 1 year on AAA batteries",
     "Voice assistants aren't named",
-    "Only 574 reviews"
+    "Only 588 reviews"
    ],
    "specs": {
     "connection": "Base station on Wi-Fi",
@@ -223,7 +223,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2008,
+   "reviews_count": 2018,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -273,7 +273,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 796,
+   "reviews_count": 802,
    "score": 87,
    "awards": [],
    "works_with": [],
@@ -321,7 +321,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1036,
+   "reviews_count": 1065,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -373,7 +373,7 @@
    "price": 31.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 7970,
+   "reviews_count": 7981,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -385,12 +385,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "The best-selling Wi-Fi sensor: no gateway, accurate, and cheap.",
    "pros": [
     "Connects straight to Wi-Fi, no gateway",
     "±0.54°F and ±3% RH",
-    "7,970 reviews, 4K+ bought in the past month",
+    "7,981 reviews, 5K+ bought in the past month",
     "Export up to 2 years of data"
    ],
    "cons": [
@@ -424,7 +424,7 @@
    "price": 88.39,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10431,
+   "reviews_count": 10505,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -447,7 +447,7 @@
    "pros": [
     "IP65 for indoors or out",
     "Hub 2 bridges the sensors to Matter",
-    "10,431 reviews"
+    "10,505 reviews"
    ],
    "cons": [
     "$88.39",
@@ -480,7 +480,7 @@
    "price": 149.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3974,
+   "reviews_count": 3976,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -490,13 +490,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "700+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "Built for cabins and vacation homes: unlimited text alerts, no subscription, and it stores data while offline.",
    "pros": [
     "Unlimited text, app, and email alerts",
     "No subscription",
     "Uploads up to a month of data after an outage",
-    "Made in the USA, 3,974 reviews"
+    "Made in the USA, 3,976 reviews"
    ],
    "cons": [
     "$149",
@@ -611,6 +611,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [
