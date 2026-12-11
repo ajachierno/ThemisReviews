@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-10",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-11",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -52,11 +52,11 @@
   },
   {
    "label": "Best Premium",
-   "asin": "B0CZY49ZTL",
-   "name": "Enbrighten Eternity Permanent Outdoor Lights (100 ft)",
-   "price": 249.99,
-   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 201 reviews, $249.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0CZY49ZTL?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0FKGH55C7",
+   "name": "ASAHOM S107B Permanent Outdoor Lights (100 ft)",
+   "price": 139.99,
+   "why": "Highest score (90) among the priciest third of picks: 4.6 stars from 531 reviews, $139.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FKGH55C7?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Govee lights also work with Home Assistant's official Govee Light Local integration.",
@@ -130,7 +130,9 @@
    "rating": 4.6,
    "reviews_count": 531,
    "score": 90,
-   "awards": [],
+   "awards": [
+    "Best Premium"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -180,9 +182,7 @@
    "rating": 4.4,
    "reviews_count": 201,
    "score": 88,
-   "awards": [
-    "Best Premium"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Enbrighten app",
    "works_without": {
@@ -433,7 +433,7 @@
    "name": "Govee Smart Outdoor String Lights 2, 144ft RGBIC Patio Lights with 45 Bulbs",
    "brand": "Govee",
    "model": "Smart Outdoor String Lights 2 (144 ft)",
-   "price": 189.99,
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1964,
@@ -460,7 +460,7 @@
    "cons": [
     "4.0 stars",
     "Adapter must stay indoors or in a covered box",
-    "$189.99"
+    "$129.99"
    ],
    "specs": {
     "type": "String lights, 45 bulbs",
@@ -595,6 +595,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "New Best Premium: ASAHOM S107B Permanent Outdoor Lights (100 ft).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

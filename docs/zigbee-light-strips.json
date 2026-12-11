@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-11",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -349,7 +349,7 @@
    "name": "Philips Hue Outdoor 7-Foot Smart LED Light Strip, White and Color Ambiance, Requires Hue Bridge, Weatherproof",
    "brand": "Philips Hue",
    "model": "Outdoor Lightstrip 7 ft",
-   "price": 78.98,
+   "price": 78.96,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 398,
@@ -517,7 +517,7 @@
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 46,
-   "score": 69,
+   "score": 68,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -657,6 +657,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Pet feeders",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-11",
+ "updated": "2026-12-11",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -38,17 +38,17 @@
    "label": "Best Overall",
    "asin": "B0GTY42R3Z",
    "name": "HoneyGuaridan S303D feeder for 2 cats",
-   "price": 59.99,
-   "why": "Highest score on the page (85): 4.3 stars from 7,579 reviews, $59.99.",
+   "price": 53.99,
+   "why": "Highest score on the page (85): 4.3 stars from 7,579 reviews, $53.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0DCNNN5FC",
-   "name": "Frienhund Feeder with 2K camera (7 L)",
-   "price": 56.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $56.99 each): 4.4 stars from 2,766 reviews, $56.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GSR1GTHW",
+   "name": "MUBBI Feeder with camera (7 L)",
+   "price": 56.69,
+   "why": "Highest score (85) among the cheapest third of picks (up to $56.69 each): 4.4 stars from 547 reviews, $56.69.",
+   "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Two Pets",
@@ -75,7 +75,7 @@
    "name": "HoneyGuaridan S303D Automatic Cat Feeder for 2 Cats, 2.4/5G Wi-Fi, Stainless Steel Bowls, Dual Power",
    "brand": "HoneyGuaridan",
    "model": "S303D feeder for 2 cats",
-   "price": 59.99,
+   "price": 53.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 7579,
@@ -91,7 +91,7 @@
     "subscription": true
    },
    "bought_last_month": "400+ bought in past month",
-   "verdict": "A $59.99 two-bowl feeder that splits every portion evenly between two pets, with 7,579 reviews at 4.3 stars.",
+   "verdict": "A $53.99 two-bowl feeder that splits every portion evenly between two pets, with 7,579 reviews at 4.3 stars.",
    "pros": [
     "Feeds two pets from one hopper",
     "Runs on 3 D batteries if the power goes out",
@@ -128,9 +128,7 @@
    "rating": 4.4,
    "reviews_count": 2766,
    "score": 85,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Frienhund app",
    "works_without": {
@@ -176,7 +174,9 @@
    "rating": 4.4,
    "reviews_count": 547,
    "score": 85,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "MUBBI app",
    "works_without": {
@@ -554,6 +554,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-11",
+   "notes": [
+    "New Best Budget: MUBBI Feeder with camera (7 L).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [
