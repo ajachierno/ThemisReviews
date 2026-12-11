@@ -2355,7 +2355,7 @@ def build_builds(site, today):
     <h2>The {esc(b['platform'])} automations</h2>
     <ol>{"".join(f"<li>{esc(r)}</li>" for r in b['rules'])}</ol>
     {"".join(f"<p>{esc(c)}</p>" for c in b['caveats'])}
-    <p>Real automations take a second or two to fire. The video speeds that up for comedy.</p>
+    <p>{esc(b.get("timing") or "Real automations take a second or two to fire. The video speeds that up for comedy.")}</p>
   </section>"""
         url = f"{base}/{name}.html" if base else ""
         (OUT / f"{name}.html").write_text(

@@ -1,0 +1,59 @@
+{
+ "slug": "octopus-oclock",
+ "title": "Doug Doesn't Need a Watch",
+ "platform": "Alexa",
+ "checked": "2026-12-11",
+ "hook": "Doug the octopus has eight arms and zero wrists, so a watch is out (sorry, Sensible Watches). It takes $369.87 of smart home gear for Alexa to tell him the time instead. Technically, that's a watch under $500.",
+ "extra": "Props not included: one desk with a drawer labelled WRISTS, a stack of watch spec sheets, one octopus.",
+ "total": 369.87,
+ "devices": [
+  {
+   "label": "Eve Door & Window",
+   "role": "trigger",
+   "price": 43.95,
+   "asin": "B0BZSY26WP",
+   "review": "thread-door-sensors"
+  },
+  {
+   "label": "Dreo Tower Fan",
+   "role": "action",
+   "price": 99.94,
+   "asin": "B09N3HKY79",
+   "review": "wifi-fans"
+  },
+  {
+   "label": "Govee Uplighter",
+   "role": "action",
+   "price": 125.99,
+   "asin": "B0F3NZ12GL",
+   "review": "matter-lamps"
+  },
+  {
+   "label": "Echo Show 8",
+   "role": "payoff",
+   "price": 99.99,
+   "asin": "B0DC8ZMR1P",
+   "review": "wifi-smart-displays"
+  }
+ ],
+ "needs": [
+  "no extra hub, because the Echo Show 8 (2025 release) is the Matter controller and Thread border router the Eve sensor needs",
+  "the Eve Door & Window added to Alexa over Matter (Thread), with the sensor on the desk frame and the magnet on the drawer front, lined up using Eve's spacers",
+  "the Dreo tower fan linked through the DREO skill, and the Govee Uplighter added over Matter or the Govee skill"
+ ],
+ "rules": [
+  "Alexa routine, When: the Eve Door & Window opens.",
+  "Action 1: turn on the Dreo tower fan.",
+  "Action 2: wait 4 seconds, then turn on the Govee Uplighter.",
+  "Action 3: wait 3 seconds, then a Custom action \"what time is it\" on the Echo Show 8, which says the time out loud. The Echo Show's home screen shows a clock too."
+ ],
+ "caveats": [
+  "Set the ripple effect as the Govee lamp's mode in the Govee app first. Over Matter, an Alexa routine only turns the lamp on and sets brightness or colour; it doesn't pick the scene.",
+  "The Dreo's air leaves at up to 28 ft/s, enough to lift the top few loose sheets of paper on a desk, not a weighted stack.",
+  "Eve doesn't publish a maximum magnet gap or a response time, so mount the magnet right next to the sensor.",
+  "Sensible Watches (sensiblewatches.com) is a real site, and its owner was in on the joke. We have nothing against watches. Doug just has no wrists.",
+  "No octopuses were harmed. Doug is a cartoon."
+ ],
+ "timing": "The routine's 4 s and 3 s waits play in real time. Alexa reacts to the sensor within moments; Doug's stuck drawer is the slow part.",
+ "video": "https://www.youtube.com/shorts/YffU4OYRWKA"
+}
