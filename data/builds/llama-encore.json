@@ -1,0 +1,60 @@
+{
+ "slug": "llama-encore",
+ "title": "Lorenzo Gets a Standing Ovation",
+ "platform": "Homey",
+ "checked": "2026-12-11",
+ "hook": "Lorenzo the llama just sang a nine-minute power ballad to an empty karaoke lounge. It takes $108.82 of smart home gear (plus a Homey Pro) to get him a standing ovation anyway. It's one doorbell chime. He'll take it.",
+ "extra": "Props not included: one stage monitor, one inflatable tube man with its blower, five cardboard audience cutouts, one plywood riser, one llama.",
+ "total": 108.82,
+ "devices": [
+  {
+   "label": "Hue Dimmer Switch",
+   "role": "trigger",
+   "price": 27.98,
+   "asin": "B08W8GLPD5",
+   "review": "zigbee-buttons"
+  },
+  {
+   "label": "SONOFF MINIR4M",
+   "role": "action",
+   "price": 12.9,
+   "asin": "B0DF1T9V3G",
+   "review": "matter-relays"
+  },
+  {
+   "label": "THIRDREALITY Vibration Sensor",
+   "role": "trigger",
+   "price": 19.99,
+   "asin": "B0C9DP249C",
+   "review": "zigbee-vibration-sensors"
+  },
+  {
+   "label": "Zooz Siren & Chime",
+   "role": "payoff",
+   "price": 47.95,
+   "asin": "B0G21S2TF9",
+   "review": "z-wave-sirens"
+  }
+ ],
+ "needs": [
+  "a Homey Pro, which has the Zigbee, Z-Wave and Matter radios this build uses and runs Flows with no subscription ($449.00 on Amazon on 2026-12-11)",
+  "the community app \"Philips Hue, without the bridge\" from the Homey App Store, which pairs the Dimmer Switch V2 straight to Homey over Zigbee (Philips' own Hue app needs a Hue Bridge)",
+  "the official Third Reality app for the vibration sensor (Zigbee) and the official Zooz app for the ZSE50 (Z-Wave)",
+  "the SONOFF MINIR4M added to Homey over Matter (Wi-Fi), wired by someone qualified inside a closed electrical box, with the tube man's blower plugged into the switched outlet"
+ ],
+ "rules": [
+  "Homey Flow 1: WHEN the Hue Dimmer Switch's On/Off button is pressed, THEN turn on the SONOFF MINIR4M.",
+  "Homey Flow 2: WHEN the THIRDREALITY vibration sensor's generic alarm turns on, THEN the Zooz ZSE50 plays Doorbell1 (one of its 25 built-in sounds)."
+ ],
+ "caveats": [
+  "The Dimmer Switch V2 has one combined On/Off button, so the Flow card is \"Button On/Off (pressed)\".",
+  "Homey shows the vibration sensor as a generic alarm, so its trigger card is \"The generic alarm turned on\". Third Reality doesn't publish a force threshold, only four sensitivity levels. Set it to the highest, stick it right where the last cutout lands, and test it before showtime.",
+  "Switch the vibration sensor's own 110 dB siren off (the switch is inside the battery cover), unless you want a second, much louder ovation.",
+  "Homey Pro's Z-Wave radio is 700 series, so the ZSE50 800LR joins as a regular Z-Wave mesh device, not Long Range.",
+  "Use a small tube man. SONOFF rates the MINIR4M at 10 A resistive and gives no motor rating, only a warning not to switch motors bigger than that. Small tube men run on blowers around 1/15 HP (about 45 W). Full-size blowers are much bigger and don't belong on this relay. Check the label on your blower.",
+  "Keep the blower off the riser, or the vibration sensor will feel the blower instead of the crowd.",
+  "No llamas were booed. Lorenzo is a cartoon."
+ ],
+ "timing": "The pauses between steps are stretched to fit the narration; the real Flows don't wait that long.",
+ "video": "https://www.youtube.com/shorts/6LF-xF-yqd0"
+}
