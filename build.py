@@ -27,6 +27,7 @@ import listing_age  # noqa: E402  review counts weighted by how long a listing h
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
 import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
 import react_home  # noqa: E402  the home page (React app in home/), rebuilt from this build's data
+import system_pages  # noqa: E402  Home Assistant pages, one per qualifying review page
 import agent_extras  # noqa: E402  products.json, .md twins, llms-full, changes feed, OpenAPI (same folder)
 import awards  # noqa: E402  score + data-driven award picks (same folder); merge.py uses the same module
 from awards import PACK_RE, KIT_RE, pack_size, unit_price  # noqa: E402,F401
@@ -1259,6 +1260,7 @@ def build_category(site, proto, sub):
     guide = "".join(f"<details><summary>{esc(g['q'])}</summary><p>{esc(g['a'])}</p></details>"
                     for g in cat["buyers_guide"])
     n = len(ranked)
+    system_link = system_pages.collect(sys.modules[__name__], site, proto, sub, cat, ranked)
     jump = ('<nav class="jump" aria-label="On this page"><a href="#picks" class="jump-all">Top picks</a>'
             '<a href="#compare">Compare</a><a href="#ranked">Full list</a>'
             + ('<a href="#avoid" class="avoid-link">Avoid</a>' if cat["avoid"] else "")
@@ -1273,7 +1275,7 @@ def build_category(site, proto, sub):
     <p class="intro">{esc(cat['intro'])}</p>
     {render_updated(cat.get('updated', cat['data_captured']), cat['data_captured'], cat.get('changes'))}
   </section>
-  {render_quick_answer(quick_answer(site, cat, ranked))}
+  {render_quick_answer(quick_answer(site, cat, ranked))}{system_link}
   {jump}
   <section id="picks">
     <h2>Our picks</h2>
@@ -2487,6 +2489,9 @@ def main():
             if sub.get("ready"):
                 urls.append(build_category(site, proto, sub))
     n_cat = len(urls) - 1
+    sys_urls, sys_agent = system_pages.build_all(sys.modules[__name__], site)
+    urls += sys_urls
+    print(f"{system_pages.SYSTEM_NAME} pages: {len(sys_urls)} (review pages with {system_pages.MIN_PICKS}+ picks that work with it)")
     print(f"CSV downloads: {n_cat} page files + {ALL_CSV} ({write_all_csv()} rows)")
     fam = build_family_pages(site)
     seas = build_seasonal(site)
@@ -2507,7 +2512,8 @@ def main():
                      else f"Price report {u[-12:-5]}", "url": u} for u, _d in tracker]
                  + [{"title": "Price history dataset (CSV)", "url": f"{base_url(site)}/price-history.csv"},
                     {"title": "Every review page's picks, prices, ratings and scores (CSV)",
-                     "url": f"{base_url(site)}/{ALL_CSV}"}])
+                     "url": f"{base_url(site)}/{ALL_CSV}"}]
+                 + sys_agent)
         write_agent_index(site, other)
         st = agent_extras.build(OUT, site["brand"], base_url(site), site["affiliate_tag"], LINK_NOTE, site["description"],
                                 site.get("mcp_endpoint"))
@@ -3133,6 +3139,7 @@ QUICK_ANSWER_CSS = """
 .quick-answer p{margin:0 0 8px;max-width:75ch}
 .quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
 .quick-answer a{color:var(--gold-ink)}
+.system-link{margin:-6px 0 18px;font-size:.95rem} .system-link a{color:var(--gold-ink);font-weight:600}
 """
 CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS
 CSS_VERSION = hashlib.md5(CSS.encode('utf-8')).hexdigest()[:8]

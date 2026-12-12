@@ -500,3 +500,4 @@ header.hol-festive{--hol-bg:linear-gradient(135deg,#7b1e3a,#c0392b);--hol-bd:#f1
 .quick-answer p{margin:0 0 8px;max-width:75ch}
 .quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
 .quick-answer a{color:var(--gold-ink)}
+.system-link{margin:-6px 0 18px;font-size:.95rem} .system-link a{color:var(--gold-ink);font-weight:600}
