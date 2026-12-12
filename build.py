@@ -27,6 +27,7 @@ import listing_age  # noqa: E402  review counts weighted by how long a listing h
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
 import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
 import react_home  # noqa: E402  the home page (React app in home/), rebuilt from this build's data
+import agent_extras  # noqa: E402  products.json, .md twins, llms-full, changes feed, OpenAPI (same folder)
 import awards  # noqa: E402  score + data-driven award picks (same folder); merge.py uses the same module
 from awards import PACK_RE, KIT_RE, pack_size, unit_price  # noqa: E402,F401
 
@@ -376,6 +377,9 @@ def write_robots(base):
         "Content-Signal: search=yes, ai-input=yes, ai-train=yes\n\n"
         "# AI assistants and answer engines are welcome. Machine-readable copies of the\n"
         f"# reviews: {base}/llms.txt (index) and <page>.json beside every <page>.html.\n\n"
+        "# Markdown twins duplicate the HTML pages, so search engines skip them; AI agents may read them.\n"
+        "User-agent: Googlebot\nAllow: /\nDisallow: /*.md$\n\n"
+        "User-agent: Bingbot\nAllow: /\nDisallow: /*.md$\n\n"
         f"{groups}Sitemap: {base}/sitemap.xml\n", encoding="utf-8")
 
 
@@ -390,6 +394,9 @@ def write_agent_index(site, other_pages):
              "data_source": "Amazon product listings; each page carries its own data_captured date.",
              "page_json": "Every review page has a JSON twin at the same path with .json in place of .html.",
              "protocols": [{"slug": p["slug"], "name": p["name"], "summary": p.get("summary")} for p in site["protocols"]],
+             "products_json": f"{base}/products.json", "changes_json": f"{base}/changes.json",
+             "feed": f"{base}/feed.xml", "llms_full_txt": f"{base}/llms-full.txt", "openapi": f"{base}/openapi.json",
+             "page_markdown": "Every review page also has a markdown twin with .md in place of .html.",
              "how_to_link": LINK_NOTE, "page_count": len(rows), "pages": rows, "other_pages": other_pages}
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -422,6 +429,10 @@ def write_agent_index(site, other_pages):
               f"- [About]({base}/about.html)",
               f"- [Search]({base}/search.html)",
               f"- [Site index, JSON]({base}/index.json)",
+              f"- [Every product, one row per ASIN (JSON)]({base}/products.json): which pages rank or flag each product, with its tagged amazon_url",
+              f"- [Full text of every page (markdown)]({base}/llms-full.txt); each page also has a `.md` twin beside its `.html`",
+              f"- [What changed (JSON)]({base}/changes.json) and [Atom feed]({base}/feed.xml): dated change notes from every page",
+              f"- [OpenAPI description]({base}/openapi.json) of these files; catalog at {base}/.well-known/api-catalog",
               f"- [Sitemap]({base}/sitemap.xml)"]
     if other_pages:
         lines += ["", "## Optional", ""] + [f"- [{p['title']}]({p['url']})" for p in other_pages]
@@ -492,6 +503,11 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     canonical_tag = f'\n<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
     alt_tag = (f'\n<link rel="alternate" type="application/json" href="{esc(alternate)}" '
                f'title="{esc(site["brand"])} data for this page">' if alternate else "")
+    if alternate and alternate.endswith(".json"):  # markdown twin written by agent_extras
+        alt_tag += (f'\n<link rel="alternate" type="text/markdown" href="{esc(alternate[:-5])}.md" '
+                    f'title="{esc(site["brand"])} page as markdown">')
+    alt_tag += (f'\n<link rel="alternate" type="application/atom+xml" href="/feed.xml" '
+                f'title="{esc(site["brand"])}: what changed">')
     dl = csv_button(download, is_home) if download else ""
     tag_state = ("" if site["affiliate_tag"] else
                  '<div class="notice">Preview build. Affiliate links are untagged until '
@@ -2451,6 +2467,9 @@ def main():
                     {"title": "Every review page's picks, prices, ratings and scores (CSV)",
                      "url": f"{base_url(site)}/{ALL_CSV}"}])
         write_agent_index(site, other)
+        st = agent_extras.build(OUT, site["brand"], base_url(site), site["affiliate_tag"], LINK_NOTE, site["description"])
+        print(f"Agent files: products.json ({st['products']} products), {st['markdown']} .md twins, llms-full.txt, "
+              f"changes.json + feed.xml ({st['changes']} notes), openapi.json; {st['amazon_links']} Amazon links, all tagged")
     print(f"search index: {n_search} entries")
     print(f"{n_cat} category pages + {len(fam)} product-type pages + {len(seas)} seasonal pages -> {OUT}")
     # Last, because it reads the JSON twins, index.json, the price history and the classic home written above.

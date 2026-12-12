@@ -1,0 +1,188 @@
+# The Best Zigbee Repeaters
+
+Zigbee repeaters that strengthen a weak mesh, ranked.
+
+Data captured 2026-12-11 from Amazon listings; protocol: Zigbee; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/zigbee-repeaters.html  
+Data (JSON): https://themisreviews.com/zigbee-repeaters.json  
+Data (CSV): https://themisreviews.com/zigbee-repeaters.csv
+
+We pulled the Zigbee repeaters and range extenders on Amazon and scored them on rating, review volume, and features: Zigbee 3.0 support, hub compatibility, and size.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1) | $29.49 | 4.5 | 184 | 90 | Best Overall |
+| 2 | [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 278 | 87 | Best Budget |
+| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 81 | 86 | Best Multi-Use |
+| 4 | [THIRDREALITY Multi-Function Night Light](https://www.amazon.com/dp/B0C9LNXYLL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 258 | 82 |  |
+| 5 | [LinkTap Zigbee Extender](https://www.amazon.com/dp/B0DSC6QCDB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 65 | 72 |  |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Aeotec Range Extender Zi (Best Overall)
+
+Aeotec Range Extender Zi - Zigbee Network Extender - Improves Range and Stability of Zigbee Network
+
+Price $29.49, 4.5 stars from 184 Amazon reviews, score 90. 400+ bought in past month.
+
+The simplest fix for Zigbee dead spots.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Purpose-built repeater
+- 4.5 stars
+- 400+ bought in the past month
+
+Cons:
+
+- Does nothing else
+- $29.49
+- Only 184 reviews
+
+Specs: type: Dedicated repeater; extra: Leaves the other outlet free; hub: SmartThings, Home Assistant, other Zigbee hubs
+
+Buy on Amazon: https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-repeaters.html#B0BXFBH6JR
+
+### 2. THIRDREALITY Zigbee Smart Plug (power monitoring) (Best Budget)
+
+THIRDREALITY Zigbee Smart Plug with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
+
+Price $12.99, 4.4 stars from 278 Amazon reviews, score 87. 600+ bought in past month.
+
+Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- $12.99
+- Power monitoring
+- Doesn't block the second outlet
+
+Cons:
+
+- Only 278 reviews
+- 4.4 stars
+- Not a dedicated repeater
+
+Specs: type: Smart plug that repeats; extra: Power monitoring, 15 A; hub: Any Zigbee 3.0 hub, incl. Echo
+
+Buy on Amazon: https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-repeaters.html#B0BPY2KRHH
+
+### 3. THIRDREALITY Smart Plug Gen3 (Best Multi-Use)
+
+THIRDREALITY Smart Plug Gen3 with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
+
+Price $14.99, 4.4 stars from 81 Amazon reviews, score 86. 1K+ bought in past month.
+
+The newer plug, with an enhanced radio for repeating.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Enhanced repeater radio
+- ±1% power monitoring
+- 1K+ bought in the past month
+
+Cons:
+
+- Only 77 reviews
+- 4.4 stars
+- $14.99
+
+Specs: type: Smart plug that repeats; extra: ±1% power monitoring; hub: Any Zigbee 3.0 hub, incl. Echo
+
+Buy on Amazon: https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-repeaters.html#B0G4VZB6NC
+
+### 4. THIRDREALITY Multi-Function Night Light
+
+THIRDREALITY Multi-Function Night Light, Zigbee Repeater with Motion Sensor and RGB Light
+
+Price $29.99, 4.3 stars from 258 Amazon reviews, score 82. 500+ bought in past month.
+
+Three devices in one plug: night light, motion sensor, and repeater.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Motion and light sensors
+- Adjustable color light
+- 4.3 stars
+
+Cons:
+
+- $29.99
+- Only 258 reviews
+- Hub required
+
+Specs: type: Night light that repeats; extra: Motion sensor, light sensor, RGB light; hub: Zigbee hub
+
+Buy on Amazon: https://www.amazon.com/dp/B0C9LNXYLL?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-repeaters.html#B0C9LNXYLL
+
+### 5. LinkTap Zigbee Extender
+
+LinkTap Zigbee Extender, Not Compatible with Third-Party Systems
+
+Price $39.99, 4.5 stars from 65 Amazon reviews, score 72.
+
+Only for LinkTap watering systems: it won't work with other Zigbee hubs.
+
+Pros:
+
+- Extends LinkTap range across large gardens
+- 4.5 stars
+- Self-healing mesh
+
+Cons:
+
+- Not compatible with third-party Zigbee devices
+- $39.99
+- Only 65 reviews
+
+Specs: type: Dedicated repeater; extra: For LinkTap irrigation; hub: LinkTap gateway only
+
+Buy on Amazon: https://www.amazon.com/dp/B0DSC6QCDB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-repeaters.html#B0DSC6QCDB
+
+## Buyer's guide
+
+### Do I need a range extender?
+
+If devices far from your hub drop off or respond slowly, yes. Every plug-in Z-Wave or Zigbee device already repeats, but a dedicated extender is cheap and can sit exactly where the mesh is weak.
+
+### Where should it go?
+
+Halfway between the hub and the devices that drop out, on an outlet that's always powered.
+
+### Does it work with any hub?
+
+Z-Wave extenders work with any Z-Wave controller in your region. Zigbee repeaters work with most Zigbee hubs, but some only repeat for their own brand's devices.
+
+## What changed
+
+- 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-27: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-25: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-15: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-10: New Best Multi-Use: THIRDREALITY Smart Plug Gen3.
+- 2026-11-07: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-31: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-10: Published with 5 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.

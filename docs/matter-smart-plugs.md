@@ -1,0 +1,331 @@
+# The Best Matter Smart Plugs
+
+Plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.
+
+Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/matter-smart-plugs.html  
+Data (JSON): https://themisreviews.com/matter-smart-plugs.json  
+Data (CSV): https://themisreviews.com/matter-smart-plugs.csv
+
+We pulled the Matter smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring and outdoor ratings. These run Matter over Wi-Fi; Thread plugs have their own page.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1170 | 83 | Best Overall |
+| 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.4 | 780 | 82 | Best Energy Monitoring |
+| 3 | [meross Matter plug with energy monitoring](https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 195 | 82 |  |
+| 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.3 | 2355 | 81 |  |
+| 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3846 | 75 | Best Outdoor |
+| 6 | [Tapo P125M](https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.5 | 3146 | 70 |  |
+| 7 | [Linkind Matter smart plug](https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 3103 | 70 |  |
+| 8 | [GE Cync Indoor smart plug](https://www.amazon.com/dp/B0DLYLR52Q?tag=themisreviews-20&linkCode=ll1) | $9.96 | 4.4 | 456 | 70 |  |
+| 9 | [SONOFF S41s (4-pack)](https://www.amazon.com/dp/B0FSZS357P?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 114 | 68 |  |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Tapo P400M outdoor (Best Overall)
+
+Tapo Matter Outdoor Smart Plug, 2 Individual Outlets, P400M
+
+Price $23.39, 4.5 stars from 1170 Amazon reviews, score 83. 10K+ bought in past month.
+
+The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Two independently controlled outlets
+- IP65 weather resistance
+- 4.5 stars, 10K+ bought in the past month
+
+Cons:
+
+- No energy monitoring
+- Needs Wi-Fi coverage outside
+- Load rating isn't in the bullets
+
+Specs: location: Outdoor (IP65); outlets: 2, independent; load: Not listed; pack: 1 plug, 2 outlets; app: Tapo
+
+Buy on Amazon: https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0CVN3CNCD
+
+### 2. Tapo P110M (2-pack) (Best Energy Monitoring)
+
+Tapo Smart Plug, Matter Compatible, Energy Monitoring, P110M(2-Pack), 15A
+
+Price $21.99, 4.4 stars from 780 Amazon reviews, score 82. 2K+ bought in past month.
+
+Tapo's energy-monitoring Matter plug, two for $21.99.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Detailed energy statistics
+- About $11 per plug
+- 2K+ bought in the past month
+
+Cons:
+
+- Only sold in multipacks here
+- 4.4 stars
+- 2.4 GHz Wi-Fi only
+
+Specs: location: Indoor; outlets: 1; load: 15 A; pack: 2 plugs; app: Tapo
+
+Buy on Amazon: https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0DKGBP38V
+
+### 3. meross Matter plug with energy monitoring
+
+meross Matter Smart Plug, Energy Monitoring, Standby Killer, FFS Easy Setup
+
+Price $39.99, 4.4 stars from 195 Amazon reviews, score 82. 500+ bought in past month.
+
+A Matter plug with a power meter and a standby-killer feature that cuts idle power draw.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Real-time and historical energy data
+- Standby killer turns off idle devices
+- Sold by Amazon
+
+Cons:
+
+- $39.99, and the listing doesn't say how many plugs are included
+- Load rating isn't in the bullets
+- 195 reviews
+
+Specs: location: Indoor; outlets: 1; load: Not listed; pack: Not stated in listing; app: meross
+
+Buy on Amazon: https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0CJFHQZ7Y
+
+### 4. Kasa KP125M (2-pack)
+
+Kasa Matter Smart Plug with Energy Monitoring, KP125MP2, 15A/1800W Max
+
+Price $24.99, 4.3 stars from 2355 Amazon reviews, score 81. 4K+ bought in past month.
+
+Kasa's Matter plug with energy monitoring, for people already using the Kasa app.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Energy monitoring
+- 2,355 reviews
+- Local control over Matter
+
+Cons:
+
+- Costs more per plug than the Tapo P110M
+- 4.3 stars
+- Only sold in multipacks here
+
+Specs: location: Indoor; outlets: 1; load: 15 A / 1,800 W; pack: 2 plugs; app: Kasa
+
+Buy on Amazon: https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0BYGRLRS1
+
+### 5. Minoston Matter outdoor plug (Best Outdoor)
+
+Matter Outdoor Smart Plug MP22M, IP65 Waterproof, Works with Alexa, Apple Home, SmartThings and Google Home, 15A, Black
+
+Price $19.99, 4.3 stars from 3846 Amazon reviews, score 75. 1K+ bought in past month.
+
+A cheaper single-outlet outdoor Matter plug with 3,846 reviews.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- IP65 weatherproof
+- 3,846 reviews
+- $19.99
+
+Cons:
+
+- One outlet
+- Sold by a third-party seller
+- No energy monitoring
+
+Specs: location: Outdoor (IP65); outlets: 1; load: Heavy duty (not specified); pack: 1 plug; app: Smart Life or Minoston
+
+Buy on Amazon: https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B07X52W1J8
+
+### 6. Tapo P125M
+
+Tapo Matter Compatible Smart Plug P125M, 15A/1800W Max
+
+Price $24.99, 4.5 stars from 3146 Amazon reviews, score 70. 3K+ bought in past month.
+
+Cheap, well reviewed, 15 A, and it keeps working on your network when the internet is down.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- $24.99 with 3,146 reviews
+- 15 A / 1,800 W
+- Local control over Matter
+- 3K+ bought in the past month, sold by Amazon
+
+Cons:
+
+- No energy monitoring
+- 2.4 GHz Wi-Fi only
+- Bigger than some minis
+
+Specs: location: Indoor; outlets: 1; load: 15 A / 1,800 W; pack: 1 plug; app: Tapo
+
+Buy on Amazon: https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0BNWGZ545
+
+### 7. Linkind Matter smart plug
+
+Linkind Matter Smart Plug, Works with Apple Home, Alexa, Google Home and SmartThings, 15A/1800W, 2.4 GHz Wi-Fi, 1 Pack
+
+Price $13.99, 4.4 stars from 3103 Amazon reviews, score 70. 1K+ bought in past month.
+
+A cheap, highly rated Matter plug.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- $13.99 with 4.4 stars
+- 15 A / 1,800 W
+- 1K+ bought in the past month
+
+Cons:
+
+- 3,103 reviews
+- No energy monitoring
+- Sold by the brand, not Amazon
+
+Specs: location: Indoor; outlets: 1; load: 15 A / 1,800 W; pack: 1 plug; app: AiDot
+
+Buy on Amazon: https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0C36Z4L6S
+
+### 8. GE Cync Indoor smart plug
+
+GE Cync Smart Plug, WiFi Outlet, Matter Compatible, Works Alexa & Google
+
+Price $9.96, 4.4 stars from 456 Amazon reviews, score 70. 2K+ bought in past month.
+
+A Cync plug that joins any platform through Matter. Handy if you already have Cync lights.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Works with Alexa, Google, and SmartThings through Matter
+- 2K+ bought in the past month
+- Sold by Amazon
+
+Cons:
+
+- 4.4 stars
+- No energy monitoring
+- Load rating isn't listed
+
+Specs: location: Indoor; outlets: 1; load: Not listed; pack: 1 plug; app: Cync
+
+Buy on Amazon: https://www.amazon.com/dp/B0DLYLR52Q?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0DLYLR52Q
+
+### 9. SONOFF S41s (4-pack)
+
+SONOFF Matter Smart Plug S41s 4-Pack, 15A 1800W Wi-Fi, ETL Certified, Works with Alexa, Google Home, Apple HomeKit and SmartThings
+
+Price $29.99, 4.2 stars from 114 Amazon reviews, score 68.
+
+Four ETL-certified 15 A Matter plugs for about $6 each.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- About $6 per plug
+- ETL certified, 15 A / 1,800 W
+- 4.2 stars
+
+Cons:
+
+- Only 114 reviews
+- No energy monitoring
+- Sold by the brand, not Amazon
+
+Specs: location: Indoor; outlets: 1; load: 15 A / 1,800 W; pack: 4 plugs; app: eWeLink
+
+Buy on Amazon: https://www.amazon.com/dp/B0FSZS357P?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smart-plugs.html#B0FSZS357P
+
+## Listing to avoid
+
+### JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack)
+
+Matter Smart Plug , WiFi Outlet App Remote Control & Voice Control, 2 Pack
+
+Why we flag it: No amp rating, unclear brand, vague safety claims
+
+The listing never says how much power the plug can handle, and it's unclear who actually makes it.
+
+- No amp or watt rating appears anywhere in the listing.
+- The seller is EHomeSmart, the spec table says the brand is JAJAHBOZI, and the app is AiDot.
+- It says it's "certified with fire-resistant material" without naming a certification such as ETL or UL.
+- It claims to manage your power load precisely, but lists no energy monitoring.
+
+Amazon listing: https://www.amazon.com/dp/B0HB9F2J9W?tag=themisreviews-20&linkCode=ll1
+
+## Buyer's guide
+
+### What can I plug into a smart plug?
+
+Lamps, fans, coffee makers, holiday lights, and anything else that turns on with a physical switch left in the on position. Check the plug's amp rating (most are 15 A) before plugging in anything that draws a lot of power.
+
+### Is energy monitoring worth paying for?
+
+If you want to know what a fridge, dehumidifier, or entertainment center costs to run, yes. Energy-monitoring plugs also let you trigger automations, like an alert when the washer finishes.
+
+### Will a smart plug block the second outlet?
+
+Bulky plugs often cover the other socket. Mini designs leave it free, so check the shape before you buy several.
+
+### Are smart plugs safe for heaters and air conditioners?
+
+Only if the plug's rating covers the appliance's draw and the maker allows it. Many plugs are rated 15 A, but heaters run near that limit for hours. Check the appliance's manual; some say not to use any timer or smart plug.
+
+## What changed
+
+- 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-27: Dropped Amazon Basics Matter smart plug. Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-25: Prices, ratings, and review counts refreshed from Amazon. New Best Energy Monitoring: Tapo P110M (2-pack).
+- 2026-11-10: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Tapo P400M outdoor. New Best Energy Monitoring: Kasa KP125M (2-pack). New Best Outdoor: Minoston Matter outdoor plug. All 10 picks kept. The Tapo P125M dropped from $11.99 to $7.99 and is now the lowest-priced single plug here, so the Best Budget label came off the Amazon Basics plug, which rose from $8.98 to $10.39. The Tapo P110M 2-pack fell from $21.99 to $14.99, the Kasa KP125M 2-pack from $24.99 to $18.99, and the GE Cync plug rose from $9.98 to $14.98.
+- 2026-11-05: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-31: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-21: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-04: Published with 10 picks and 1 to avoid.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.

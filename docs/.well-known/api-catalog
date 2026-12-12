@@ -1,0 +1,37 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://themisreviews.com/",
+   "service-desc": [
+    {
+     "href": "https://themisreviews.com/openapi.json",
+     "type": "application/vnd.oai.openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://themisreviews.com/llms.txt",
+     "type": "text/plain"
+    }
+   ],
+   "item": [
+    {
+     "href": "https://themisreviews.com/index.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://themisreviews.com/products.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://themisreviews.com/changes.json",
+     "type": "application/json"
+    },
+    {
+     "href": "https://themisreviews.com/feed.xml",
+     "type": "application/atom+xml"
+    }
+   ]
+  }
+ ]
+}

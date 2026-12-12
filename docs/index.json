@@ -49,6 +49,12 @@
    "summary": "Simple one-way radio found in cheap sensors, weather stations, and remotes."
   }
  ],
+ "products_json": "https://themisreviews.com/products.json",
+ "changes_json": "https://themisreviews.com/changes.json",
+ "feed": "https://themisreviews.com/feed.xml",
+ "llms_full_txt": "https://themisreviews.com/llms-full.txt",
+ "openapi": "https://themisreviews.com/openapi.json",
+ "page_markdown": "Every review page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
  "page_count": 162,
  "pages": [

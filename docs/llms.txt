@@ -198,6 +198,10 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [About](https://themisreviews.com/about.html)
 - [Search](https://themisreviews.com/search.html)
 - [Site index, JSON](https://themisreviews.com/index.json)
+- [Every product, one row per ASIN (JSON)](https://themisreviews.com/products.json): which pages rank or flag each product, with its tagged amazon_url
+- [Full text of every page (markdown)](https://themisreviews.com/llms-full.txt); each page also has a `.md` twin beside its `.html`
+- [What changed (JSON)](https://themisreviews.com/changes.json) and [Atom feed](https://themisreviews.com/feed.xml): dated change notes from every page
+- [OpenAPI description](https://themisreviews.com/openapi.json) of these files; catalog at https://themisreviews.com/.well-known/api-catalog
 - [Sitemap](https://themisreviews.com/sitemap.xml)
 
 ## Optional

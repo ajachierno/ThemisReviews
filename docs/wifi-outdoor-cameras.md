@@ -1,0 +1,330 @@
+# The 10 Best Outdoor Wi-Fi Security Cameras
+
+Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
+
+Data captured 2026-12-09 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
+Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
+Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
+
+We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: local storage, solar or battery power, and resolution.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.2 | 3948 | 93 | Best Overall |
+| 2 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $119.96 | 4.2 | 1541 | 93 | Best Image |
+| 3 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 6956 | 92 |  |
+| 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $67.95 | 4.3 | 6675 | 86 |  |
+| 5 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 330 | 86 |  |
+| 6 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.2 | 1984 | 85 |  |
+| 7 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.2 | 7061 | 84 |  |
+| 8 | [Tapo C500](https://www.amazon.com/dp/B0BW2CYQZJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 7322 | 79 |  |
+| 9 | [Ring Outdoor Cam 2K](https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 1419 | 78 |  |
+| 10 | [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) | $52.98 | 4.3 | 33937 | 77 | Most Popular |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Tapo MagCam C425 (Best Overall)
+
+Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425
+
+Price $54.99, 4.2 stars from 3948 Amazon reviews, score 93. 3K+ bought in past month.
+
+A magnetic, battery-powered 2K camera that sticks anywhere.
+
+Works with: Amazon Alexa, Google Home
+
+Pros:
+
+- Magnetic mount, battery powered
+- 2K, IP66
+- Alexa and Google
+- Sold by Amazon
+
+Cons:
+
+- $54.99
+- 4.2 stars
+- Battery needs recharging without the solar panel
+
+Specs: resolution: 2K; power: Battery (solar optional); storage: Local or cloud; extras: IP66, magnetic mount; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0CHSK6M21
+
+### 2. eufy SoloCam E42 (Best Image)
+
+eufy Security SoloCam E42, 4K Solar Security Camera, AI Facial Recognition
+
+Price $119.96, 4.2 stars from 1541 Amazon reviews, score 93. 3K+ bought in past month.
+
+4K solar camera with on-device facial recognition and local storage.
+
+Pros:
+
+- 4K with solar
+- AI facial recognition
+- Local storage, 3K+ bought in the past month
+
+Cons:
+
+- $119.96
+- The listing doesn't name voice assistants
+- 4.2 stars
+
+Specs: resolution: 4K; power: Solar + battery; storage: Local (microSD or HomeBase); extras: AI facial recognition; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0FP2FKZ5Z
+
+### 3. eufy SoloCam S340
+
+eufy Security SoloCam S340, 3K Dual-Lens Solar Security Camera
+
+Price $139.99, 4.1 stars from 6956 Amazon reviews, score 92. 9K+ bought in past month.
+
+A solar dual-lens camera that pans and zooms, with free local storage.
+
+Pros:
+
+- Built-in solar panel
+- 3K dual lens with telephoto
+- Free local storage
+- 9K+ bought in the past month
+
+Cons:
+
+- $139.99
+- The listing doesn't name voice assistants
+- 4.1 stars
+
+Specs: resolution: 3K dual-lens; power: Solar + battery; storage: Local, free; extras: Pan, telephoto lens; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0CCYP6KFM
+
+### 4. DEKCO 2K pan-tilt dome (2-pack)
+
+DEKCO 2K Outdoor WiFi Security Camera, Plug-in Pan-Tilt Dome, 2-Cam-Kit
+
+Price $67.95, 4.3 stars from 6675 Amazon reviews, score 86. 500+ bought in past month.
+
+Two plug-in 2K pan-and-tilt domes for under $80.
+
+Pros:
+
+- Two cameras
+- 2K pan and tilt
+- IP66, SD card recording
+
+Cons:
+
+- Needs outlets
+- 4.3 stars
+- Voice assistants aren't named
+
+Specs: resolution: 2K; power: Plug-in; storage: SD card or cloud; extras: Pan and tilt, IP66; pack: 2 cameras
+
+Buy on Amazon: https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B09QPJDF78
+
+### 5. Reolink Lumus Pro 4K
+
+REOLINK Lumus Pro 4K Outdoor Security Camera, Plug-in Power WiFi Camera
+
+Price $84.99, 4.3 stars from 330 Amazon reviews, score 86. 1K+ bought in past month.
+
+Sharp 4K with local recording and no subscription, from a brand Home Assistant users like.
+
+Works with: Home Assistant
+
+Pros:
+
+- 4K
+- Free local microSD recording
+- Official Home Assistant integration
+- 1K+ bought in the past month
+
+Cons:
+
+- Needs an outlet
+- $84.99
+- Voice assistants aren't named in the bullets
+
+Specs: resolution: 4K; power: Plug-in; storage: microSD, free; extras: Spotlight; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0DCZGNQXB
+
+### 6. Aqara Camera G100
+
+Aqara 2K Indoor/Outdoor Security Camera G100, HomeKit Secure Video, White
+
+Price $33.99, 4.2 stars from 1984 Amazon reviews, score 85. 3K+ bought in past month.
+
+A cheap 2K indoor/outdoor camera with HomeKit Secure Video and RTSP.
+
+Works with: Apple Home, Amazon Alexa, Google Home, Home Assistant
+
+Pros:
+
+- HomeKit Secure Video
+- RTSP stream and Home Assistant support
+- IP65
+- $33.99
+
+Cons:
+
+- 4.2 stars
+- Wired only
+- HomeKit Secure Video needs iCloud+
+
+Specs: resolution: 2K; power: Wired; storage: microSD or HomeKit Secure Video; extras: IP65, RTSP; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0F6CKH9BB
+
+### 7. SEHMUA Solar 2K 360°
+
+SEHMUA Solar Wireless Outdoor Security Camera, 2K 360° View, Battery Powered, Wi-Fi
+
+Price $35.99, 4.2 stars from 7061 Amazon reviews, score 84. 1K+ bought in past month.
+
+A cheap solar pan camera for driveways and yards.
+
+Pros:
+
+- Solar powered
+- 360° view
+- $35.99
+
+Cons:
+
+- Storage options aren't in the bullets
+- 4.2 stars
+- Sold by a reseller
+
+Specs: resolution: 2K; power: Solar + battery; storage: Not listed; extras: 360° view, IP65; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0BY8KN5CG
+
+### 8. Tapo C500
+
+TP-Link Tapo 1080P Outdoor Wired Pan/Tilt Security Camera, C500
+
+Price $39.99, 4.5 stars from 7322 Amazon reviews, score 79. 3K+ bought in past month.
+
+The best value outdoor camera: wired, pan and tilt, local recording, and Alexa and Google.
+
+Works with: Amazon Alexa, Google Home
+
+Pros:
+
+- 360° pan and tilt
+- microSD recording
+- 4.5 stars, 3K+ bought in the past month
+- Sold by Amazon
+
+Cons:
+
+- 1080p
+- Needs an outdoor outlet
+- Smart features may need Tapo Care
+
+Specs: resolution: 1080p; power: Wired; storage: microSD or cloud; extras: Pan and tilt; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0BW2CYQZJ?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0BW2CYQZJ
+
+### 9. Ring Outdoor Cam 2K
+
+Ring Outdoor Cam 2K (newest model), Wide-angle Retinal 2K video, White
+
+Price $49.99, 4.4 stars from 1419 Amazon reviews, score 78. 10K+ bought in past month.
+
+Ring's outdoor camera, now sold as the 2K model, and the natural fit for Ring and Alexa homes.
+
+Works with: Amazon Alexa, Home Assistant
+
+Pros:
+
+- 1,419 reviews at 4.4 stars
+- 2K video with up to 6x zoom
+- Built-in siren you trigger from the Ring app
+- Live View and two-way talk in the Ring app
+
+Cons:
+
+- Recording history needs a Ring Protect subscription
+- No local storage
+- The listing doesn't say whether it runs on battery or wired power
+
+Specs: resolution: 2K; power: Not stated in bullets; storage: Cloud (Ring subscription); extras: Weather resistant, siren, 6x zoom; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0C5QRZ47P
+
+### 10. Wyze Cam Pan v3 (Most Popular)
+
+WYZE Cam Pan v3, Indoor/Outdoor Security Camera with 360° Pan/Tilt/Zoom
+
+Price $52.98, 4.3 stars from 33937 Amazon reviews, score 77. 10K+ bought in past month.
+
+An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
+
+Pros:
+
+- 360° pan, tilt, and zoom
+- IP65 for indoor or outdoor use
+- 33,937 reviews
+
+Cons:
+
+- Some features need a Wyze subscription
+- 1080p
+- $52.98 at capture time
+
+Specs: resolution: 1080p; power: Wired; storage: microSD or cloud; extras: 360° pan/tilt/zoom, IP65; pack: 1 camera
+
+Buy on Amazon: https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0BWSPP9HH
+
+## Buyer's guide
+
+### Do I need a subscription?
+
+Many cameras store clips in the cloud only with a monthly plan. Others record to a microSD card or a base station for free. Check what the free tier includes before you buy several.
+
+### Battery or wired?
+
+Battery cameras go anywhere but sleep between events, so they can miss the first second of motion and need recharging. Wired cameras record continuously and react faster but need an outlet nearby.
+
+### 2.4 GHz or 5 GHz Wi-Fi?
+
+Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones support 5 GHz for faster streaming close to the router.
+
+## What changed
+
+- 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-28: Prices, ratings, and review counts refreshed from Amazon. The Ring Outdoor Cam listing now sells the newer 2K model, so its specs, pros and cons now come from the new listing: 2K video, up to 6x zoom and a built-in siren. The listing no longer states battery or wired power, so we no longer count it as wire-free. All picks kept. Prices and ratings re-checked; the Ring is $48.99 (was $49.99).
+- 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-11-25: Prices, ratings, and review counts refreshed from Amazon. New Most Popular: Wyze Cam Pan v3.
+- 2026-11-10: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Tapo MagCam C425. New Best Image: eufy SoloCam E42.
+- 2026-11-03: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-27: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-10-04: Published with 10 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
