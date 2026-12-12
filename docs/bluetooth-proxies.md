@@ -2,7 +2,7 @@
 
 ESP32 boards that extend Home Assistant's Bluetooth range, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-proxies.html  
 Data (JSON): https://themisreviews.com/bluetooth-proxies.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-proxies.csv
 
 ## Quick answer
 
-Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $17.99, rated 4.7 stars from 582 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $17.99, rated 4.7 stars from 582 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1), $17.99, 4.7 stars (582 reviews). Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.
 - Best Budget: [Aitrip ESP-WROOM-32 board](https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1), $16.99, 4.4 stars (1,294 reviews). The most-reviewed generic ESP32 board here.

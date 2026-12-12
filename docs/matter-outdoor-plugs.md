@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,170 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,846 reviews). A cheap single-outlet Matter plug with thousands of reviews.

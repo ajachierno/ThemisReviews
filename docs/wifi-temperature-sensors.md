@@ -2,7 +2,7 @@
 
 Sensors and kits that send alerts to your phone, no smart home hub needed.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-temperature-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 210 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 210 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1), $66.99, 4.6 stars (210 reviews). Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
-- Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $49.99, 4.5 stars (588 reviews). The best value here: three accurate sensors and a long-range base station for about $36.
+- Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (588 reviews). The best value here: three accurate sensors and a long-range base station for about $36.
 - Best Multi-Sensor Kit: [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1), $59.99, 4.6 stars (516 reviews). A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
 - Skip: Thermote Wireless remote temperature sensor. At $138 it's one of the priciest sensors we found, and its five bullets are a few words each with no specs.
 
@@ -25,7 +25,7 @@ We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scor
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.6 | 210 | 96 | Best Overall |
 | 2 | [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 516 | 90 | Best Multi-Sensor Kit |
-| 3 | [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.5 | 588 | 89 | Best Budget |
+| 3 | [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 588 | 89 | Best Budget |
 | 4 | [Govee H5103 (E-Ink)](https://www.amazon.com/dp/B0B5KF2J34?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.3 | 2018 | 87 |  |
 | 5 | [GoveeLife 2.0 Gateway + 3 mini sensors](https://www.amazon.com/dp/B0DQ88P15G?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 802 | 87 |  |
 | 6 | [YoLink Freezer thermometer kit (3 + hub)](https://www.amazon.com/dp/B0F245PNYH?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.7 | 1065 | 85 |  |
@@ -92,13 +92,13 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0CZ8ZSP67
 
 X-Sense Smart Wi-Fi Thermometer Hygrometer, 3 Sensors & Base Station
 
-Price $49.99, 4.5 stars from 588 Amazon reviews, score 89. 200+ bought in past month.
+Price $38.99, 4.5 stars from 588 Amazon reviews, score 89. 200+ bought in past month.
 
 The best value here: three accurate sensors and a long-range base station for about $36.
 
 Pros:
 
-- $49.99 for 3 sensors
+- $38.99 for 3 sensors
 - ±0.36°F, ±2% RH
 - Base links up to 50 X-Sense devices
 - 4.5 stars
@@ -334,6 +334,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-11",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 188 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 188 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -61,7 +61,7 @@
     "label": "Best Multi-Radio",
     "asin": "B0CR4G1G8M",
     "name": "Hubitat Elevation C-8 Pro",
-    "price": 229.95,
+    "price": 219.95,
     "rating": 3.8,
     "reviews_count": 421,
     "reason": "A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.",
@@ -91,8 +91,8 @@
    "label": "Best Multi-Radio",
    "asin": "B0CR4G1G8M",
    "name": "Hubitat Elevation C-8 Pro",
-   "price": 229.95,
-   "why": "Highest score of the picks that fit this award (85): 3.8 stars from 421 reviews, $229.95.",
+   "price": 219.95,
+   "why": "Highest score of the picks that fit this award (85): 3.8 stars from 421 reviews, $219.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -104,7 +104,7 @@
    "name": "Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter",
    "brand": "Hubitat",
    "model": "Elevation C-8 Pro",
-   "price": 229.95,
+   "price": 219.95,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 421,
@@ -134,7 +134,7 @@
    ],
    "cons": [
     "3.8 stars",
-    "$229.95",
+    "$219.95",
     "Steeper learning curve than SmartThings"
    ],
    "specs": {
@@ -379,6 +379,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

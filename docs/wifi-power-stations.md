@@ -2,7 +2,7 @@
 
 Battery power stations with app control for outages, camping, and backup, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-stations.html  
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $529.00, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $529.00, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $529.00, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 - Best Budget: [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1), $499.00, 4.5 stars (1,958 reviews). A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.

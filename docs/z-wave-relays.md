@@ -2,7 +2,7 @@
 
 Hidden Z-Wave relays for lights, fans, garage doors, and fireplaces, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Z-Wave; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-relays.html  
 Data (JSON): https://themisreviews.com/z-wave-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-relays.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). The Swiss Army knife of Z-Wave relays: three dry contacts for garage doors, sprinklers, and fireplaces.
 - Best With Power Metering: [Shelly Wave 2PM US LR](https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1), $45.99, 4.5 stars (17 reviews). Two channels with power metering and UL certification, for appliances and lights.

@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Aeotec SmartThings Multipurpose Sensor at $37.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
+- Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $37.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 - Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (372 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 - Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $15.29, 4.4 stars (6,155 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
 - Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (66 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
@@ -24,7 +24,7 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Overall |
+| 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.5 | 369 | 89 | Best Overall |
 | 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 66 | 88 | Best Multi-Sensor |
 | 3 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 372 | 85 | Best Budget |
 | 4 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.2 | 104 | 85 |  |
@@ -41,7 +41,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aeotec SmartThings Multipurpose Sensor - Zigbee - Door/Window & Temperature Sensor, Perfect with Aeotec Smart Home Hub
 
-Price $38.99, 4.5 stars from 369 Amazon reviews, score 89. 100+ bought in past month.
+Price $37.99, 4.5 stars from 369 Amazon reviews, score 89. 100+ bought in past month.
 
 The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 
@@ -55,7 +55,7 @@ Pros:
 
 Cons:
 
-- $38.99 for one sensor
+- $37.99 for one sensor
 - Built for SmartThings first; other hubs may not expose every reading
 - Sold by the brand, not Amazon
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

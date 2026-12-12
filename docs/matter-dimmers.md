@@ -2,7 +2,7 @@
 
 Dimmers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-dimmers.html  
 Data (JSON): https://themisreviews.com/matter-dimmers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.08, rated 4.6 stars from 331 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Leviton D26HD-1RW (2nd gen) at $55.32, rated 4.6 stars from 331 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $56.08, 4.6 stars (331 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
+- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $55.32, 4.6 stars (331 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 - Best Budget: [Tapo S505D](https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1), $17.99, 4.6 stars (853 reviews). One of the cheapest well-reviewed Matter dimmers, with fade on and off.
 - Best No-Neutral: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (65 reviews). The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.
 - Skip: Legrand Radiant Wi-Fi Matter dimmer (listing). The title says smart dimmer light switch, but the bullets describe a smart outlet. With the listing contradicting itself, you can't be sure what will arrive.
@@ -23,7 +23,7 @@ We pulled the Matter dimmers selling on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $56.08 | 4.6 | 331 | 85 | Best Overall |
+| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $55.32 | 4.6 | 331 | 85 | Best Overall |
 | 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $40.49 | 4.4 | 464 | 83 |  |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 65 | 75 | Best No-Neutral |
 | 4 | [Tapo S505D](https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 853 | 71 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW
 
-Price $56.08, 4.6 stars from 331 Amazon reviews, score 85. 200+ bought in past month.
+Price $55.32, 4.6 stars from 331 Amazon reviews, score 85. 200+ bought in past month.
 
 The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 
@@ -361,6 +361,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Tapo S505D.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

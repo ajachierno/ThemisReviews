@@ -2,7 +2,7 @@
 
 Z-Wave fan speed switches and fan-and-light combos, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Z-Wave; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-fan-controls.html  
 Data (JSON): https://themisreviews.com/z-wave-fan-controls.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-fan-controls.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN30 800LR double switch at $44.95, rated 4.3 stars from 334 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Zooz ZEN30 800LR double switch at $44.95, rated 4.3 stars from 334 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Zooz ZEN30 800LR double switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1), $44.95, 4.3 stars (334 reviews). The best pick for a fan-and-light combo when you only need the fan on or off.
 - Best Speed Control: [Enbrighten Z-Wave fan control (3-speed)](https://www.amazon.com/dp/B07WSG4FN4?tag=themisreviews-20&linkCode=ll1), $35.98, 4.3 stars (120 reviews). A dedicated fan speed switch that can run two fans from one wall box.

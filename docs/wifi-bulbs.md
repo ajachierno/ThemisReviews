@@ -2,7 +2,7 @@
 
 No-hub smart bulbs that connect straight to your router.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-bulbs.html  
 Data (JSON): https://themisreviews.com/wifi-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Govee 1000 lm A19 (4-pack) at $36.99, rated 4.6 stars from 6,007 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Govee 1000 lm A19 (4-pack) at $36.99, rated 4.6 stars from 6,007 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Govee 1000 lm A19 (4-pack)](https://www.amazon.com/dp/B0C3TSTG69?tag=themisreviews-20&linkCode=ll1), $36.99, 4.6 stars (6,007 reviews). Brighter Govee bulbs in a four-pack, with Bluetooth for control when Wi-Fi drops.
 - Most Popular: [Govee A19 smart bulb](https://www.amazon.com/dp/B09B7QNYHR?tag=themisreviews-20&linkCode=ll1), $18.99, 4.6 stars (27,852 reviews). The most-reviewed Wi-Fi bulb here, with 54 preset scenes in the Govee app.

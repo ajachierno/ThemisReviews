@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the UGREEN FineTrack (4-pack) at $20.99, rated 4.4 stars from 6,357 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the UGREEN FineTrack (4-pack) at $20.99, rated 4.4 stars from 6,357 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Budget: [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (6,357 reviews). Four Find My tags with longer battery life than an AirTag, for $20.99.
 - Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $21.95, 4.4 stars (12,569 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.

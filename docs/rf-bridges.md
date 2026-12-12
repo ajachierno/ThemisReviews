@@ -2,7 +2,7 @@
 
 Devices that bring 433 MHz remotes and sensors into a smart home.
 
-Data captured 2026-12-09 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-bridges.html  
 Data (JSON): https://themisreviews.com/rf-bridges.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-bridges.csv
 
 ## Quick answer
 
-Our top pick is the RTL-SDR Blog V3 + dipole antenna kit at $47.95, rated 4.4 stars from 6,510 Amazon reviews (prices checked Dec 9, 2026).
+Our top pick is the RTL-SDR Blog V3 + dipole antenna kit at $47.95, rated 4.4 stars from 6,510 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best SDR Receiver: [RTL-SDR Blog V3 + dipole antenna kit](https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1), $47.95, 4.4 stars (6,510 reviews). The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.
 - Best Budget SDR: [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1), $37.95, 4.6 stars (3,148 reviews). The V3 dongle by itself, for when you already have an antenna.
-- Best RF Bridge: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,389 reviews). The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.
+- Best RF Bridge: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,395 reviews). The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.
 - Best Premium SDR: [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1), $59.95, 4.2 stars (4,039 reviews). The v5 with antennas and accessories in the box.
 - Skip: Tuya Wi-Fi IR/RF blaster. It lists garage doors as a use, but never mentions that rolling-code garage remotes can't be copied, which the other RF hubs here state plainly.
 
@@ -25,7 +25,7 @@ We pulled the RF bridges, IR/RF hubs, and SDR receivers selling on Amazon and sc
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [RTL-SDR Blog V3 + dipole antenna kit](https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.4 | 6510 | 81 | Best SDR Receiver |
-| 2 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.0 | 3389 | 80 | Best RF Bridge |
+| 2 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.0 | 3395 | 80 | Best RF Bridge |
 | 3 | [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.3 | 357 | 80 |  |
 | 4 | [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 4039 | 79 | Best Premium SDR |
 | 5 | [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.6 | 3148 | 78 | Best Budget SDR |
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/rf-bridges.html#B0BMKB3L47
 
 Broadlink Rm4 Pro Universal Remote with Sensor Cable,RF/IR Smart Remote
 
-Price $49.99, 4.0 stars from 3389 Amazon reviews, score 80. 300+ bought in past month.
+Price $49.99, 4.0 stars from 3395 Amazon reviews, score 80. 200+ bought in past month.
 
 The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.
 
@@ -299,6 +299,7 @@ The Wi-Fi IR/RF hubs are app-based and fairly easy. SDR sticks and custom firmwa
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-30: Prices, ratings, and review counts refreshed from Amazon.

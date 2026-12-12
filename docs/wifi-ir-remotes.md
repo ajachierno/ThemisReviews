@@ -2,7 +2,7 @@
 
 Wi-Fi IR blasters that bring TVs, ACs, and fans into your smart home, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ir-remotes.html  
 Data (JSON): https://themisreviews.com/wifi-ir-remotes.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-ir-remotes.csv
 
 ## Quick answer
 
-Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,395 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
-- Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $26.99, 4.2 stars (223 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
+- Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (223 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
 - Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (3,612 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
 
 We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored them on rating, review volume, and features: RF support, temperature sensors, and Matter.
@@ -23,7 +23,7 @@ We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.0 | 3395 | 84 | Best Overall |
-| 2 | [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 223 | 82 | Best for Apple Home |
+| 2 | [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 223 | 82 | Best for Apple Home |
 | 3 | [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 3612 | 80 | Best for Home Assistant |
 | 4 | [BroadLink RM4 mini](https://www.amazon.com/dp/B07ZSF46BX?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 3292 | 74 |  |
 | 5 | [BroadLink RM4C mini](https://www.amazon.com/dp/B0CNCKFZK9?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.2 | 320 | 74 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0872P4HX7
 
 Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote
 
-Price $26.99, 4.2 stars from 223 Amazon reviews, score 82. 500+ bought in past month.
+Price $29.99, 4.2 stars from 223 Amazon reviews, score 82. 500+ bought in past month.
 
 A Matter IR hub with a built-in chime that also runs Tapo sensors.
 
@@ -321,6 +321,7 @@ IR covers most TVs and AC units. Some ceiling fans, shades, and outlets use radi
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.

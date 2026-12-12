@@ -2,7 +2,7 @@
 
 Stick-on RF switches and receivers that add a light switch without running wires.
 
-Data captured 2026-12-11 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-light-switches.html  
 Data (JSON): https://themisreviews.com/rf-light-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-light-switches.csv
 
 ## Quick answer
 
-Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,434 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,434 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $19.99, 4.6 stars (1,434 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
 - Best Budget: [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1), $11.99, 4.8 stars (224 reviews). An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.

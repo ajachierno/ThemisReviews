@@ -2,7 +2,7 @@
 
 Padlocks you open with your phone or a fingerprint, ranked.
 
-Data captured 2026-12-10 from Amazon listings; protocol: Bluetooth; product type: Padlocks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Bluetooth; product type: Padlocks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-padlocks.html  
 Data (JSON): https://themisreviews.com/bluetooth-padlocks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/bluetooth-padlocks.csv
 
 ## Quick answer
 
-Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 10, 2026).
+Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1), $38.99, 4.2 stars (578 reviews). A small fingerprint padlock for lockers and bags.
-- Best Budget: [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1), $53.19, 4.2 stars (294 reviews). A smart padlock with three ways in, built for outdoors.
+- Best Budget: [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1), $53.19, 4.2 stars (276 reviews). Every unlock method in one gate lock.
 - Best for Sharing Access: [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1), $147.99, 4.0 stars (317 reviews). Share time-limited codes with contractors or guests from anywhere.
 
 We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, review volume, and features: fingerprint unlock, weatherproofing, backup access, and battery life.
@@ -23,8 +23,8 @@ We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, revi
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.2 | 578 | 87 | Best Overall |
-| 2 | [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1) | $53.19 | 4.2 | 294 | 87 | Best Budget |
-| 3 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $53.19 | 4.2 | 276 | 87 |  |
+| 2 | [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 294 | 87 |  |
+| 3 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $53.19 | 4.2 | 276 | 87 | Best Budget |
 | 4 | [Dhiedas Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.1 | 694 | 86 |  |
 | 5 | [Anweller Heavy Duty Fingerprint Padlock](https://www.amazon.com/dp/B0G1YLTMSR?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 63 | 84 |  |
 | 6 | [eLinkSmart Heavy Duty Smart Padlock (keypad)](https://www.amazon.com/dp/B0CXSH6LHD?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 413 | 79 |  |
@@ -60,11 +60,11 @@ Specs: unlock: Fingerprint, app; backup: Key; weather: Weatherproof; power: USB 
 Buy on Amazon: https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-padlocks.html#B0D228BZJM
 
-### 2. eLinkSmart Fingerprint Padlock with Key Backup (Best Budget)
+### 2. eLinkSmart Fingerprint Padlock with Key Backup
 
 Fingerprint Padlock with Key Backup, Heavy Duty, Weatherproof, Bluetooth App
 
-Price $53.19, 4.2 stars from 294 Amazon reviews, score 87. 100+ bought in past month.
+Price $69.99, 4.2 stars from 294 Amazon reviews, score 87. 100+ bought in past month.
 
 A smart padlock with three ways in, built for outdoors.
 
@@ -76,7 +76,7 @@ Pros:
 
 Cons:
 
-- $53.19
+- $69.99
 - 4.2 stars
 - No remote access listed
 
@@ -85,7 +85,7 @@ Specs: unlock: Fingerprint, app; backup: Key; weather: Weatherproof; power: USB 
 Buy on Amazon: https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-padlocks.html#B0CCXR9ZVN
 
-### 3. Pothunder Heavy Duty Smart Padlock
+### 3. Pothunder Heavy Duty Smart Padlock (Best Budget)
 
 Heavy Duty Smart Padlock with Key, Code and RFID, Weatherproof, Biometric
 
@@ -301,6 +301,7 @@ Most warn you well before and charge over USB. Many also have a key or jump-star
 
 ## What changed
 
+- 2026-12-12: New Best Budget: Pothunder Heavy Duty Smart Padlock. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: New Best Budget: eLinkSmart Fingerprint Padlock with Key Backup. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: New Best Budget: Pothunder Heavy Duty Smart Padlock. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: New Best Budget: Dhiedas Fingerprint Gym Locker Lock. Prices, ratings, and review counts refreshed from Amazon.

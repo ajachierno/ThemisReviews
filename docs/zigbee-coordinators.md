@@ -2,7 +2,7 @@
 
 Zigbee USB coordinators and standalone hubs, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-coordinators.html  
 Data (JSON): https://themisreviews.com/zigbee-coordinators.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-coordinators.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.60, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.60, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $39.60, 4.3 stars (766 reviews). A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
-- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $33.45, 4.6 stars (848 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
+- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $33.62, 4.6 stars (848 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
 - Best No-Computer Hub: [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1), $55.00, 4.5 stars (11,449 reviews). The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
 - Skip: Tuya Smart Multi-Mode Gateway. The listing contradicts itself: it says there's "no fear of disconnecting from the Ethernet" on a Wi-Fi gateway with no Ethernet port listed, and it sends device data to the cloud.
 
@@ -24,7 +24,7 @@ We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $39.60 | 4.3 | 766 | 86 | Best Overall |
-| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $33.45 | 4.6 | 848 | 84 | Best Zigbee + Thread |
+| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $33.62 | 4.6 | 848 | 84 | Best Zigbee + Thread |
 | 3 | [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1) | $55.00 | 4.5 | 11449 | 83 | Best No-Computer Hub |
 | 4 | [SMLIGHT SLZB-07](https://www.amazon.com/dp/B0D737SJ5G?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 146 | 80 |  |
 | 5 | [SONOFF ZBDongle-E](https://www.amazon.com/dp/B0B6P22YJC?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.7 | 3880 | 79 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0FMJH4DPN
 
 SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)
 
-Price $33.45, 4.6 stars from 848 Amazon reviews, score 84. 2K+ bought in past month.
+Price $33.62, 4.6 stars from 848 Amazon reviews, score 84. 2K+ bought in past month.
 
 SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
 
@@ -81,7 +81,7 @@ Pros:
 
 Cons:
 
-- $33.45
+- $33.62
 - Runs Zigbee or Thread, one at a time
 - Needs a computer running hub software
 
@@ -287,6 +287,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

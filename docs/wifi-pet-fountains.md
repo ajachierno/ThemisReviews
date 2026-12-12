@@ -2,7 +2,7 @@
 
 Wi-Fi pet fountains with low-water and filter alerts, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-fountains.html  
 Data (JSON): https://themisreviews.com/wifi-pet-fountains.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-pet-fountains.csv
 
 ## Quick answer
 
-Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,709 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,709 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (4,709 reviews). The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
 - Best Budget: [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1), $61.35, 3.9 stars (174 reviews). A 10 L fountain for big dogs or multi-pet homes.
@@ -28,9 +28,9 @@ We pulled the smart pet water fountains on Amazon and scored them on rating, rev
 | 3 | [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1) | $210.99 | 4.2 | 173 | 87 | Best Premium |
 | 4 | [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1) | $61.35 | 3.9 | 174 | 85 | Best Budget |
 | 5 | [PETLIBRO Dockstream 2 (3 L, plug-in)](https://www.amazon.com/dp/B0FDKQGRCK?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.3 | 19369 | 82 |  |
-| 6 | [PETLIBRO Dog Water Fountain (3 L)](https://www.amazon.com/dp/B0GQ9MV5R4?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.0 | 254 | 80 |  |
+| 6 | [PETLIBRO Dog Water Fountain (3 L)](https://www.amazon.com/dp/B0GQ9MV5R4?tag=themisreviews-20&linkCode=ll1) | $71.99 | 4.0 | 254 | 80 |  |
 | 7 | [PETLIBRO Dockstream (2.5 L)](https://www.amazon.com/dp/B0GX5JWR3P?tag=themisreviews-20&linkCode=ll1) | $55.97 | 4.0 | 104 | 75 |  |
-| 8 | [PETGUGU AI Cat Water Fountain](https://www.amazon.com/dp/B0GXZ1RX3G?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.0 | 42 | 70 |  |
+| 8 | [PETGUGU AI Cat Water Fountain](https://www.amazon.com/dp/B0GXZ1RX3G?tag=themisreviews-20&linkCode=ll1) | $56.98 | 4.0 | 42 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -164,7 +164,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0FDKQGRCK
 
 PETLIBRO Quiet Dog Water Fountain, 3L, Stainless Steel Tray, App Monitoring
 
-Price $79.99, 4.0 stars from 254 Amazon reviews, score 80. 300+ bought in past month.
+Price $71.99, 4.0 stars from 254 Amazon reviews, score 80. 300+ bought in past month.
 
 PETLIBRO's tracking fountain with a wider tray for small dogs.
 
@@ -178,7 +178,7 @@ Cons:
 
 - Small dogs only at 3 L
 - Only 254 reviews
-- $79.99
+- $71.99
 
 Specs: capacity: 3 L; power: Plug-in, pump-free design; filter: Multi-layer filter; tracking: Daily intake and habits
 
@@ -214,7 +214,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0GX5JWR3P
 
 PETGUGU AI Cat Water Fountain with App Monitoring, Wireless Pump, 8-Layer Filtration, 2.4G Wi-Fi
 
-Price $44.99, 4.0 stars from 42 Amazon reviews, score 70.
+Price $56.98, 4.0 stars from 42 Amazon reviews, score 70.
 
 A tracking fountain with an 8-layer filter and a wireless pump.
 
@@ -227,7 +227,7 @@ Pros:
 Cons:
 
 - Sold by a third-party seller
-- $44.99 with only 42 reviews
+- $56.98 with only 42 reviews
 - 2.4 GHz Wi-Fi only
 
 Specs: capacity: 2 L; power: Plug-in, wireless pump; filter: 8-layer filter; tracking: Daily intake and trends
@@ -251,6 +251,7 @@ Usually every two to four weeks, depending on how many pets drink from it. The a
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

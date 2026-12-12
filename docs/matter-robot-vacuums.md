@@ -2,7 +2,7 @@
 
 Robot vacuums that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-robot-vacuums.html  
 Data (JSON): https://themisreviews.com/matter-robot-vacuums.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 63 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 63 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (63 reviews). The K11+ with twice the suction, for pet hair in small apartments.
 - Best High-Suction: [ECOVACS DEEBOT T50 MAX PRO OMNI](https://www.amazon.com/dp/B0DR8W5H74?tag=themisreviews-20&linkCode=ll1), $349.00, 3.6 stars (189 reviews). The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.

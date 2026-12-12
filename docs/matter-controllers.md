@@ -2,7 +2,7 @@
 
 Hubs that run Matter devices, many with a Thread border router built in.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-controllers.html  
 Data (JSON): https://themisreviews.com/matter-controllers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,771 reviews). The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
 - Best Budget: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $59.49, 4.1 stars (450 reviews). An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.
@@ -27,10 +27,10 @@ We pulled the Matter hubs and controllers selling on Amazon and scored them on r
 | 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $59.49 | 4.1 | 450 | 88 | Best Budget |
 | 3 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 1104 | 86 | Best Local Hub |
 | 4 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 76 | 86 |  |
-| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1861 | 84 |  |
+| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1872 | 84 |  |
 | 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 102 | 81 |  |
-| 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $229.95 | 3.9 | 415 | 78 |  |
-| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 223 | 74 |  |
+| 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $219.95 | 3.8 | 421 | 77 |  |
+| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 223 | 74 |  |
 | 9 | [Aeotec Smart Home Hub 2 (V4)](https://www.amazon.com/dp/B0G3YCFLJT?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.8 | 52 | 73 |  |
 | 10 | [Zemismart M1 Pro](https://www.amazon.com/dp/B0GRFML6M1?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 9 | 73 |  |
 
@@ -152,7 +152,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0G52DX5M3
 
 Amazon Echo Hub (newest model), 8", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices
 
-Price $129.99, 3.9 stars from 1861 Amazon reviews, score 84.
+Price $129.99, 3.9 stars from 1872 Amazon reviews, score 84.
 
 A wall-mounted Alexa control panel with Zigbee, Thread, and Matter built in.
 
@@ -207,7 +207,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0H7BQVT8F
 
 Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter
 
-Price $229.95, 3.9 stars from 415 Amazon reviews, score 78. 400+ bought in past month.
+Price $219.95, 3.8 stars from 421 Amazon reviews, score 77. 400+ bought in past month.
 
 A local-first hub that runs Matter, Z-Wave, and Zigbee with no cloud and no subscription.
 
@@ -221,8 +221,8 @@ Pros:
 
 Cons:
 
-- 3.9 stars
-- $229.95
+- 3.8 stars
+- $219.95
 - A Thread border router isn't listed
 
 Specs: thread br: False; radios: Z-Wave 800 LR, Zigbee, Bluetooth; role: Controller; extras: No subscription
@@ -234,15 +234,15 @@ Review: https://themisreviews.com/matter-controllers.html#B0CR4G1G8M
 
 Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote
 
-Price $26.99, 4.2 stars from 223 Amazon reviews, score 74. 500+ bought in past month.
+Price $29.99, 4.2 stars from 223 Amazon reviews, score 74. 500+ bought in past month.
 
-A $26.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.
+A $29.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- $26.99, sold by Amazon
+- $29.99, sold by Amazon
 - IR control for 8,000+ brands
 - Built-in 93 dB alarm for Tapo sensors
 - 500+ bought in the past month
@@ -346,6 +346,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon. Added Aqara Hub M200. Dropped SwitchBot Hub 3. New Best Budget: Aqara Hub M200. New Best Local Hub: Aqara Hub M100. Replaced the SwitchBot Hub 3 (3.8 stars from 23 reviews) with the Aqara Hub M200 ($59.49, 4.1 stars from 450 reviews), which adds a Thread border router, Zigbee, IR and PoE. Other picks kept; prices and ratings re-checked.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

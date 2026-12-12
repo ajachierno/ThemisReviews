@@ -2,7 +2,7 @@
 
 Caseta switches and dimmers on Lutron's Clear Connect RF, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Lutron Clear Connect; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Lutron Clear Connect; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-caseta-dimmers.html  
 Data (JSON): https://themisreviews.com/lutron-caseta-dimmers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/lutron-caseta-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,072 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,072 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,072 reviews). The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.
 - Best Budget: [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1), $69.20, 4.8 stars (1,058 reviews). The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.
@@ -26,7 +26,7 @@ We pulled the Lutron Caseta switches, dimmers, and kits selling on Amazon and sc
 | 1 | [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.7 | 3072 | 92 | Best Overall |
 | 2 | [Lutron Caseta 3-way Diva dimmer kit](https://www.amazon.com/dp/B0CJ6DFMT7?tag=themisreviews-20&linkCode=ll1) | $84.95 | 4.7 | 177 | 92 |  |
 | 3 | [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1) | $69.20 | 4.8 | 1058 | 86 | Best Budget |
-| 4 | [Lutron Caseta smart dimmer](https://www.amazon.com/dp/B00KLAXFQA?tag=themisreviews-20&linkCode=ll1) | $64.95 | 4.7 | 5681 | 85 |  |
+| 4 | [Lutron Caseta smart dimmer](https://www.amazon.com/dp/B00KLAXFQA?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.7 | 5681 | 85 |  |
 | 5 | [Lutron Caseta Diva smart dimmer](https://www.amazon.com/dp/B0BSHKS26L?tag=themisreviews-20&linkCode=ll1) | $74.20 | 4.7 | 708 | 85 |  |
 | 6 | [Lutron Caseta 3-way switch kit](https://www.amazon.com/dp/B08FRN8FK5?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.7 | 1471 | 80 | Best On/Off Switch |
 | 7 | [Lutron Claro 3-way switch kit](https://www.amazon.com/dp/B0CJGL5QKX?tag=themisreviews-20&linkCode=ll1) | $79.95 | 4.6 | 150 | 77 |  |
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/lutron-caseta-dimmers.html#B07SJJBTYY
 
 Lutron Caseta Smart Dimmer Switch (Smart Hub Required), No Neutral Required
 
-Price $64.95, 4.7 stars from 5681 Amazon reviews, score 85. 2K+ bought in past month.
+Price $59.99, 4.7 stars from 5681 Amazon reviews, score 85. 2K+ bought in past month.
 
 The Caseta dimmer on its own, with the most reviews of any Caseta dimmer here, and it works without a neutral.
 
@@ -333,6 +333,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices and ratings re-checked. The Caseta smart dimmer is sold by Amazon again, at $64.95 (was $59.99).
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

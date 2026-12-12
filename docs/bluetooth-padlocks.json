@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Padlocks",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-10",
-  "lead": "Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 10, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CCXR9ZVN",
-    "name": "eLinkSmart Fingerprint Padlock with Key Backup",
+    "asin": "B0D8DNHRM8",
+    "name": "Pothunder Heavy Duty Smart Padlock",
     "price": 53.19,
     "rating": 4.2,
-    "reviews_count": 294,
-    "reason": "A smart padlock with three ways in, built for outdoors.",
-    "amazon_url": "https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 276,
+    "reason": "Every unlock method in one gate lock.",
+    "amazon_url": "https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Sharing Access",
@@ -81,11 +81,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CCXR9ZVN",
-   "name": "eLinkSmart Fingerprint Padlock with Key Backup",
+   "asin": "B0D8DNHRM8",
+   "name": "Pothunder Heavy Duty Smart Padlock",
    "price": 53.19,
-   "why": "Highest score (87) among the cheapest third of picks (up to $53.19 each): 4.2 stars from 294 reviews, $53.19.",
-   "amazon_url": "https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1"
+   "why": "Highest score (87) among the cheapest third of picks (up to $53.19 each): 4.2 stars from 276 reviews, $53.19.",
+   "amazon_url": "https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Sharing Access",
@@ -153,14 +153,12 @@
    "name": "Fingerprint Padlock with Key Backup, Heavy Duty, Weatherproof, Bluetooth App",
    "brand": "eLinkSmart",
    "model": "Fingerprint Padlock with Key Backup",
-   "price": 53.19,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 294,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "eLinkSmart app",
    "works_without": {
@@ -176,7 +174,7 @@
     "Rechargeable"
    ],
    "cons": [
-    "$53.19",
+    "$69.99",
     "4.2 stars",
     "No remote access listed"
    ],
@@ -207,7 +205,9 @@
    "rating": 4.2,
    "reviews_count": 276,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "Companion app",
    "works_without": {
@@ -591,6 +591,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "New Best Budget: Pothunder Heavy Duty Smart Padlock.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [
