@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-door-sensors.html
 Data (JSON): https://themisreviews.com/matter-door-sensors.json  
 Data (CSV): https://themisreviews.com/matter-door-sensors.csv
 
+## Quick answer
+
+Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.5 stars from 381 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)](https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1), $49.99, 4.5 stars (381 reviews). Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.
+- Best Budget: [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1), $23.99, 3.7 stars (1,167 reviews). Aqara's native Matter sensor, the most-reviewed one here, with mixed ratings.
+- Skip: arre Contact sensor (Matter). The listing is a list of logos: no battery type, no battery life, no size, and no mounting details.
+
 Matter door and window sensors run over Thread, so every one here needs a Thread border router. There are only a few on Amazon so far. We scored them on rating, review volume, and features.
 
 ## Ranking

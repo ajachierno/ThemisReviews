@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 238 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FP886BVQ",
+    "name": "IYILO 48 A hardwired",
+    "price": 339.97,
+    "rating": 4.6,
+    "reviews_count": 238,
+    "reason": "48 A with power sharing, so two chargers can run on one breaker.",
+    "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CG8D445Q",
+    "name": "AIMILER 32 A Wi-Fi charger",
+    "price": 189.99,
+    "rating": 4.6,
+    "reviews_count": 1389,
+    "reason": "A cheap plug-in charger with app scheduling and a touch screen.",
+    "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

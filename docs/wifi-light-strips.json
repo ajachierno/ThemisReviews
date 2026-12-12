@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $99.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D7MKV1CK",
+    "name": "Govee Strip Light 2 Pro (RGBWWIC)",
+    "price": 99.99,
+    "rating": 4.4,
+    "reviews_count": 662,
+    "reason": "The best-looking strip here: real white LEDs plus multicolor effects, on Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CFQRCSQ1",
+    "name": "DAYBETTER 100 ft Wi-Fi strip",
+    "price": 16.19,
+    "rating": 4.4,
+    "reviews_count": 8490,
+    "reason": "A long, cheap Wi-Fi strip with a remote and voice control.",
+    "amazon_url": "https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B0B2KY8X4M",
+    "name": "Tapo L930-5 RGBWIC",
+    "price": 27.99,
+    "rating": 3.8,
+    "reviews_count": 412,
+    "reason": "The strip for iPhone homes: bright white, 50 color zones, and Apple HomeKit support.",
+    "amazon_url": "https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B09VBZC2CX",
+    "name": "Govee RGBIC 100 ft (2 x 50 ft)",
+    "price": 46.99,
+    "rating": 4.4,
+    "reviews_count": 7721,
+    "reason": "Multicolor RGBIC effects across 100 ft, split into two reels for two rooms or a big ceiling.",
+    "amazon_url": "https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

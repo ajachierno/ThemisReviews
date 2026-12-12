@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.60, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FMJH4DPN",
+    "name": "SONOFF Dongle Max (Dongle-M)",
+    "price": 39.6,
+    "rating": 4.3,
+    "reviews_count": 766,
+    "reason": "A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.",
+    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Zigbee + Thread",
+    "asin": "B0FMJD288B",
+    "name": "SONOFF Dongle Plus MG24",
+    "price": 33.45,
+    "rating": 4.6,
+    "reviews_count": 848,
+    "reason": "SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.",
+    "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best No-Computer Hub",
+    "asin": "B016H0QZ7I",
+    "name": "Philips Hue Bridge",
+    "price": 55.0,
+    "rating": 4.5,
+    "reviews_count": 11449,
+    "reason": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
+    "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DJNKTCFY",
+    "name": "Tuya Smart Multi-Mode Gateway",
+    "reason": "The listing contradicts itself: it says there's \"no fear of disconnecting from the Ethernet\" on a Wi-Fi gateway with no Ethernet port listed, and it sends device data to the cloud.",
+    "amazon_url": "https://www.amazon.com/dp/B0DJNKTCFY?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

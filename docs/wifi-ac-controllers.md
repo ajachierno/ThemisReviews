@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-ac-controllers.html
 Data (JSON): https://themisreviews.com/wifi-ac-controllers.json  
 Data (CSV): https://themisreviews.com/wifi-ac-controllers.csv
 
+## Quick answer
+
+Our top pick is the Cielo Breez Max at $114.10, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $114.10, 4.6 stars (1,118 reviews). The most connected AC controller, and it can group units into zones.
+- Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $57.80, 4.5 stars (742 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.
+- Best for Apple Home: [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1), $89.00, 4.2 stars (6,069 reviews). The most-reviewed AC controller, with HomeKit support.
+
 We pulled the smart AC controllers on Amazon and scored them on rating, review volume, and features: temperature sensing, geofencing, and smart home support.
 
 ## Ranking

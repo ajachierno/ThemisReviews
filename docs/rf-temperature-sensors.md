@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/rf-temperature-sensors.html
 Data (JSON): https://themisreviews.com/rf-temperature-sensors.json  
 Data (CSV): https://themisreviews.com/rf-temperature-sensors.csv
 
+## Quick answer
+
+Our top pick is the Geevon Indoor/outdoor thermometer (3 sensors) at $25.64, rated 4.3 stars from 2,858 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $25.64, 4.3 stars (2,858 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
+- Best Multi-Room Kit: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $33.99, 4.1 stars (104 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
+
 We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored them on rating, review volume, and features. These are standalone sensors and displays; the guide below explains how hobbyists read them in Home Assistant.
 
 ## Ranking

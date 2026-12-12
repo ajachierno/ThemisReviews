@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/zigbee-door-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
+## Quick answer
+
+Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
+- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (372 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+- Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $15.29, 4.4 stars (6,155 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
+- Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (66 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
+- Skip: Visonic / Xfinity MCT-350 (XHS2). It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.
+
 We pulled the Zigbee door and window sensors selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing and size. Zigbee is the cheapest way to cover every door and window.
 
 ## Ranking

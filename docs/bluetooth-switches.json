@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-05",
+  "lead": "Our top pick is the Avatar Controls Wi-Fi switch with Bluetooth remote at $22.99, rated 4.1 stars from 136 Amazon reviews (prices checked Dec 5, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DX7762RF",
+    "name": "Avatar Controls Wi-Fi switch with Bluetooth remote",
+    "price": 22.99,
+    "rating": 4.1,
+    "reviews_count": 136,
+    "reason": "A Wi-Fi switch with a Bluetooth fallback, so you can still control it from your phone when Wi-Fi is down.",
+    "amazon_url": "https://www.amazon.com/dp/B0DX7762RF?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Local-Only",
+    "asin": "B0FBDR3HCC",
+    "name": "HAUZA BLE 2-button touch switch",
+    "price": 20.99,
+    "rating": 4.1,
+    "reviews_count": 10,
+    "reason": "The only true Bluetooth wall switch we found. It controls two circuits locally and adds remote and voice features with Hauza's hub.",
+    "amazon_url": "https://www.amazon.com/dp/B0FBDR3HCC?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Zooz ZEN30 800LR double switch at $44.95, rated 4.3 stars from 334 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0846CJTRN",
+    "name": "Zooz ZEN30 800LR double switch",
+    "price": 44.95,
+    "rating": 4.3,
+    "reviews_count": 334,
+    "reason": "The best pick for a fan-and-light combo when you only need the fan on or off.",
+    "amazon_url": "https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Speed Control",
+    "asin": "B07WSG4FN4",
+    "name": "Enbrighten Z-Wave fan control (3-speed)",
+    "price": 35.98,
+    "rating": 4.3,
+    "reviews_count": 120,
+    "reason": "A dedicated fan speed switch that can run two fans from one wall box.",
+    "amazon_url": "https://www.amazon.com/dp/B07WSG4FN4?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

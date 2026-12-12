@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-05",
+  "lead": "Our top pick is the Shelly Flood Gen4 at $39.99, rated 4.2 stars from 352 Amazon reviews (prices checked Dec 5, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FPG9SGLJ",
+    "name": "Shelly Flood Gen4",
+    "price": 39.99,
+    "rating": 4.2,
+    "reviews_count": 352,
+    "reason": "The most flexible leak sensor here: it speaks Wi-Fi, Bluetooth, Zigbee, and Matter, and comes with a sensing cable.",
+    "amazon_url": "https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0H3QG45XL",
+    "name": "Shelly Flood S Gen4",
+    "price": 27.99,
+    "rating": 4.3,
+    "reviews_count": 69,
+    "reason": "A slim, cheaper Shelly sensor that slides under washers and dishwashers.",
+    "amazon_url": "https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

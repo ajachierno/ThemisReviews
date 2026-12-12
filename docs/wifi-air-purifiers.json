@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SwitchBot Air Purifier at $89.99, rated 4.5 stars from 751 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DG5QLWP6",
+    "name": "SwitchBot Air Purifier",
+    "price": 89.99,
+    "rating": 4.5,
+    "reviews_count": 751,
+    "reason": "A Matter purifier that works natively with Apple Home, Alexa, and Google.",
+    "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08FJ678YK",
+    "name": "Levoit Core 200S-P",
+    "price": 69.97,
+    "rating": 4.7,
+    "reviews_count": 34135,
+    "reason": "A small, quiet bedroom purifier with app and voice control.",
+    "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

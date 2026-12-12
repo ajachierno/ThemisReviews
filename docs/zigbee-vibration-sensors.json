@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the THIRDREALITY Smart Vibration Sensor at $19.99, rated 4.1 stars from 648 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C9DP249C",
+    "name": "THIRDREALITY Smart Vibration Sensor",
+    "price": 19.99,
+    "rating": 4.1,
+    "reviews_count": 648,
+    "reason": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
+    "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Aqara Homes",
+    "asin": "B07PJT939B",
+    "name": "Aqara Vibration Sensor",
+    "price": 16.99,
+    "rating": 3.8,
+    "reviews_count": 1932,
+    "reason": "The most capable sensor here, for homes with an Aqara hub.",
+    "amazon_url": "https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

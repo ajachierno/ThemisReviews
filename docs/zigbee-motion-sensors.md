@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-motion-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-motion-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-motion-sensors.csv
 
+## Quick answer
+
+Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 265 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (265 reviews). A 24 GHz mmWave presence sensor with zones and a light sensor, sensitive enough to pick up breathing.
+- Best Presence Sensor: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,053 reviews). A wireless presence sensor that combines PIR and mmWave, on Zigbee or Matter over Thread. Popular, with mixed ratings.
+- Most Capable: [SONOFF SNZB-06P](https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1), $17.90, 4.0 stars (535 reviews). Cheap presence detection. It sees people sitting still, so lights don't switch off on you mid-book.
+
 We pulled the Zigbee motion and presence sensors selling on Amazon and scored them on rating, review volume, and features: presence detection, light sensing, and open Zigbee 3.0 pairing.
 
 ## Ranking

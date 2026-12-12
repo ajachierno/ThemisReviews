@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/matter-smart-plugs.html
 Data (JSON): https://themisreviews.com/matter-smart-plugs.json  
 Data (CSV): https://themisreviews.com/matter-smart-plugs.csv
 
+## Quick answer
+
+Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,170 reviews). The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
+- Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $21.99, 4.4 stars (780 reviews). Tapo's energy-monitoring Matter plug, two for $21.99.
+- Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,846 reviews). A cheaper single-outlet outdoor Matter plug with 3,846 reviews.
+- Skip: JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack). The listing never says how much power the plug can handle, and it's unclear who actually makes it.
+
 We pulled the Matter smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring and outdoor ratings. These run Matter over Wi-Fi; Thread plugs have their own page.
 
 ## Ranking

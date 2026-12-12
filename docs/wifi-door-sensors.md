@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-door-sensors.html
 Data (JSON): https://themisreviews.com/wifi-door-sensors.json  
 Data (CSV): https://themisreviews.com/wifi-door-sensors.csv
 
+## Quick answer
+
+Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 312 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Xinji Wi-Fi + Bluetooth door sensor](https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1), $11.99, 4.0 stars (312 reviews). The same idea with Bluetooth added for easier pairing, and a history log of every open and close.
+- Built-in Alarm: [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1), $25.99, 4.5 stars (1,085 reviews). The best-reviewed Wi-Fi door alarm here: a sensor that sounds on its own and sends Tuya app alerts, with three alarm or chime modes.
+
 We pulled the Wi-Fi door and window sensors selling on Amazon and scored them on rating, review volume, and features. Wi-Fi sensors need no hub, but they use more battery, and almost all of them run on the cloud-based Smart Life (Tuya) app.
 
 ## Ranking

@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Rachio Rachio 3 (8-zone) at $167.00, rated 4.5 stars from 8,482 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07CZ864Y9",
+    "name": "Rachio Rachio 3 (8-zone)",
+    "price": 167.0,
+    "rating": 4.5,
+    "reviews_count": 8482,
+    "reason": "An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.",
+    "amazon_url": "https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F883P8N1",
+    "name": "HiOazo 4-zone Wi-Fi controller",
+    "price": 39.99,
+    "rating": 4.3,
+    "reviews_count": 486,
+    "reason": "A $39.99 controller with weather skips and soak cycles for small yards.",
+    "amazon_url": "https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Outdoor",
+    "asin": "B01D15HOTU",
+    "name": "Orbit B-hyve 12-zone indoor/outdoor",
+    "price": 96.99,
+    "rating": 4.4,
+    "reviews_count": 6921,
+    "reason": "A weatherproof B-hyve that can hang outside where your old controller was.",
+    "amazon_url": "https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Big Yards",
+    "asin": "B07CZ5K355",
+    "name": "Rachio Rachio 3 (16-zone)",
+    "price": 199.0,
+    "rating": 4.5,
+    "reviews_count": 3128,
+    "reason": "The 16-zone Rachio for large yards with drip lines and many beds.",
+    "amazon_url": "https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

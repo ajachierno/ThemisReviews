@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 184 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BXFBH6JR",
+    "name": "Aeotec Range Extender Zi",
+    "price": 29.49,
+    "rating": 4.5,
+    "reviews_count": 184,
+    "reason": "The simplest fix for Zigbee dead spots.",
+    "amazon_url": "https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BPY2KRHH",
+    "name": "THIRDREALITY Zigbee Smart Plug (power monitoring)",
+    "price": 12.99,
+    "rating": 4.4,
+    "reviews_count": 278,
+    "reason": "Repeat the mesh and switch a lamp, with energy tracking, for $12.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Use",
+    "asin": "B0G4VZB6NC",
+    "name": "THIRDREALITY Smart Plug Gen3",
+    "price": 14.99,
+    "rating": 4.4,
+    "reviews_count": 81,
+    "reason": "The newer plug, with an enhanced radio for repeating.",
+    "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

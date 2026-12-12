@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the PETKIT PuraMax 2 at $299.98, rated 4.2 stars from 2,787 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DFYF2D7D",
+    "name": "PETKIT PuraMax 2",
+    "price": 299.98,
+    "rating": 4.2,
+    "reviews_count": 2787,
+    "reason": "The best-known smart litter box, with odor control and health tracking.",
+    "amazon_url": "https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GD73F98D",
+    "name": "CATLINK Open-X",
+    "price": 169.0,
+    "rating": 4.0,
+    "reviews_count": 314,
+    "reason": "An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.",
+    "amazon_url": "https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Big Cats",
+    "asin": "B0D1QWZDKT",
+    "name": "Meowant Self-Cleaning Litter Box (75 L open top)",
+    "price": 239.99,
+    "rating": 4.0,
+    "reviews_count": 1415,
+    "reason": "An extra-large open-top box for cats that won't use a covered one.",
+    "amazon_url": "https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,948 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CHSK6M21",
+    "name": "Tapo MagCam C425",
+    "price": 54.99,
+    "rating": 4.2,
+    "reviews_count": 3948,
+    "reason": "A magnetic, battery-powered 2K camera that sticks anywhere.",
+    "amazon_url": "https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Most Popular",
+    "asin": "B0BWSPP9HH",
+    "name": "Wyze Cam Pan v3",
+    "price": 52.98,
+    "rating": 4.3,
+    "reviews_count": 33937,
+    "reason": "An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.",
+    "amazon_url": "https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Image",
+    "asin": "B0FP2FKZ5Z",
+    "name": "eufy SoloCam E42",
+    "price": 119.96,
+    "rating": 4.2,
+    "reviews_count": 1541,
+    "reason": "4K solar camera with on-device facial recognition and local storage.",
+    "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

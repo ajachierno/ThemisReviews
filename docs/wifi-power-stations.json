@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the EcoFlow DELTA 3 Classic at $529.00, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FQVC4RF5",
+    "name": "EcoFlow DELTA 3 Classic",
+    "price": 529.0,
+    "rating": 4.7,
+    "reviews_count": 1482,
+    "reason": "EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C1SMJTDT",
+    "name": "BLUETTI AC180",
+    "price": 499.0,
+    "rating": 4.5,
+    "reviews_count": 1958,
+    "reason": "A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.",
+    "amazon_url": "https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Backup",
+    "asin": "B0FQV6LMVX",
+    "name": "EcoFlow DELTA 3 Max",
+    "price": 899.0,
+    "rating": 4.6,
+    "reviews_count": 716,
+    "reason": "Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-smoke-detectors.html
 Data (JSON): https://themisreviews.com/wifi-smoke-detectors.json  
 Data (CSV): https://themisreviews.com/wifi-smoke-detectors.csv
 
+## Quick answer
+
+Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 569 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1), $69.97, 4.3 stars (569 reviews). Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.
+- Best Budget: [Kidde Smart Smoke with Ring, hardwired (RGSAR)](https://www.amazon.com/dp/B0F7N5YS7T?tag=themisreviews-20&linkCode=ll1), $54.97, 4.2 stars (258 reviews). The smoke-only hardwired Ring model, with Alexa notifications.
+- Skip: Google Google Nest Protect (discontinued). The Nest Protect was a great alarm, but Google stopped making it in 2025, and Amazon now has only third-party offers for it.
+
 We pulled the smart smoke and CO alarms selling on Amazon and scored them on rating, review volume, and features: CO detection, interconnection, and hardwired or 10-year battery power. Some kits use their own radio to a Wi-Fi base station; the table shows which.
 
 ## Ranking

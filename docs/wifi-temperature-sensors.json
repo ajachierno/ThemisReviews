@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 210 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GTV1R5JY",
+    "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
+    "price": 66.99,
+    "rating": 4.6,
+    "reviews_count": 210,
+    "reason": "Three big-screen sensors with weather and a 1,640 ft. range through the gateway.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0G7VC5D3F",
+    "name": "X-Sense Temperature and humidity monitor kit",
+    "price": 49.99,
+    "rating": 4.5,
+    "reviews_count": 588,
+    "reason": "The best value here: three accurate sensors and a long-range base station for about $36.",
+    "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Sensor Kit",
+    "asin": "B0CZ8ZSP67",
+    "name": "MOCREO Freezer alarm kit (H5Lite hub)",
+    "price": 59.99,
+    "rating": 4.6,
+    "reviews_count": 516,
+    "reason": "A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.",
+    "amazon_url": "https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0971SJGW1",
+    "name": "Thermote Wireless remote temperature sensor",
+    "reason": "At $138 it's one of the priciest sensors we found, and its five bullets are a few words each with no specs.",
+    "amazon_url": "https://www.amazon.com/dp/B0971SJGW1?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

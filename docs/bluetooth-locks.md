@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/bluetooth-locks.html
 Data (JSON): https://themisreviews.com/bluetooth-locks.json  
 Data (CSV): https://themisreviews.com/bluetooth-locks.csv
 
+## Quick answer
+
+Our top pick is the Sifely Fingerprint lock with handle at $66.29, rated 4.4 stars from 4,395 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1), $66.29, 4.4 stars (4,395 reviews). A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
+- Skip: Yale Digital Keypad Deadbolt. It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.
+
 We pulled the Bluetooth smart locks selling on Amazon and scored them on rating, review volume, and features: fingerprint readers, keypads, and handles. Bluetooth locks work when you're nearby; remote access needs a separate Wi-Fi gateway.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-dimmers.html
 Data (JSON): https://themisreviews.com/wifi-dimmers.json  
 Data (CSV): https://themisreviews.com/wifi-dimmers.csv
 
+## Quick answer
+
+Our top pick is the Leviton DN6HD-1RW at $44.98, rated 4.2 stars from 64 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Leviton DN6HD-1RW](https://www.amazon.com/dp/B0C9W2G2V9?tag=themisreviews-20&linkCode=ll1), $44.98, 4.2 stars (64 reviews). One of the few Wi-Fi-controlled dimmers that installs without a neutral. It needs Leviton's MLWSB bridge.
+- Best for 3-Way: [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (2,696 reviews). Kasa's 3-way dimmer kit for stairs and hallways, with 1% to 100% dimming.
+- Skip: MOES Smart dual dimmer. Two dimmers in one gang sounds handy, but the listing caps LED loads at 75 W, about half what a normal smart dimmer handles.
+
 We pulled the best-selling Wi-Fi dimmers on Amazon and scored them on rating, review volume, and features: 3-way support, no-neutral options, and adjustable dimming. Wi-Fi dimmers with Matter are on our Matter dimmers page, so this list covers the app-based ones.
 
 ## Ranking

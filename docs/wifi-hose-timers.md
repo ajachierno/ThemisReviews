@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/wifi-hose-timers.html
 Data (JSON): https://themisreviews.com/wifi-hose-timers.json  
 Data (CSV): https://themisreviews.com/wifi-hose-timers.csv
 
+## Quick answer
+
+Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 67 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1), $95.99, 4.9 stars (67 reviews). Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
+- Best Budget: [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (145 reviews). A weather-smart hose timer with brass fittings and long gateway range.
+- Best Water Tracking: [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (956 reviews). A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
+- Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $75.63, 4.0 stars (1,923 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
+- Skip: OlsenXF "2 Zone" Wi-Fi timer. The title says 2 zones, but the listing also calls it "this 3 zone sprinkler timer," so you can't be sure what arrives.
+
 We pulled the smart hose and faucet timers selling on Amazon and scored them on rating, review volume, and features: Wi-Fi gateways, multiple zones, and brass fittings.
 
 ## Ranking

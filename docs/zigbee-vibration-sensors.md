@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/zigbee-vibration-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-vibration-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-vibration-sensors.csv
 
+## Quick answer
+
+Our top pick is the THIRDREALITY Smart Vibration Sensor at $19.99, rated 4.1 stars from 648 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $19.99, 4.1 stars (648 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
+- Best for Aqara Homes: [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1), $16.99, 3.8 stars (1,932 reviews). The most capable sensor here, for homes with an Aqara hub.
+
 We pulled the Zigbee vibration sensors on Amazon and scored them on rating, review volume, and features: tilt and drop detection, adjustable sensitivity, and battery life.
 
 ## Ranking

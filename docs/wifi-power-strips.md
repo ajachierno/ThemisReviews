@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-power-strips.html
 Data (JSON): https://themisreviews.com/wifi-power-strips.json  
 Data (CSV): https://themisreviews.com/wifi-power-strips.csv
 
+## Quick answer
+
+Our top pick is the Tapo P316M Smart Power Strip at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo P316M Smart Power Strip](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (388 reviews). Matter and energy monitoring on every outlet, for less than the Kasa.
+- Best Budget: [Tapo P306 Outlet Extender](https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (679 reviews). A wall-plug extender with smart outlets and smart USB ports, and HomeKit.
+
 We pulled the smart power strips on Amazon and scored them on rating, review volume, and features: outlet count, independent control, USB ports, surge protection, and energy monitoring.
 
 ## Ranking

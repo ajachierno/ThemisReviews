@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-floodlight-cameras.html
 Data (JSON): https://themisreviews.com/wifi-floodlight-cameras.json  
 Data (CSV): https://themisreviews.com/wifi-floodlight-cameras.csv
 
+## Quick answer
+
+Our top pick is the Reolink Elite Floodlight Wi-Fi 4K at $269.99, rated 4.2 stars from 551 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Reolink Elite Floodlight Wi-Fi 4K](https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (551 reviews). The most capable here: 4K across 180 degrees and no monthly fees.
+- Best Budget: [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1), $74.95, 4.2 stars (3,117 reviews). Bright, sharp, and records around the clock to a microSD card for free.
+- Best High-Resolution: [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1), $109.98, 4.2 stars (1,985 reviews). Wyze's Pro adds 2.5K video and three aimable light panels.
+
 We pulled the floodlight cameras on Amazon and scored them on rating, review volume, and features: video resolution, light brightness, local storage, and whether recordings need a subscription.
 
 ## Ranking

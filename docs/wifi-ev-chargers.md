@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-ev-chargers.html
 Data (JSON): https://themisreviews.com/wifi-ev-chargers.json  
 Data (CSV): https://themisreviews.com/wifi-ev-chargers.csv
 
+## Quick answer
+
+Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 238 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $339.97, 4.6 stars (238 reviews). 48 A with power sharing, so two chargers can run on one breaker.
+- Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $189.99, 4.6 stars (1,389 reviews). A cheap plug-in charger with app scheduling and a touch screen.
+
 We pulled the Level 2 home EV chargers on Amazon and scored them on rating, review volume, and features: amperage, safety certification, and Wi-Fi app control.
 
 ## Ranking

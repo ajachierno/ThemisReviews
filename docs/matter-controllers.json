@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CWLHSKYC",
+    "name": "Aqara Hub M3",
+    "price": 119.99,
+    "rating": 4.1,
+    "reviews_count": 1771,
+    "reason": "The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.",
+    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FLXXF4YW",
+    "name": "Aqara Hub M200",
+    "price": 59.49,
+    "rating": 4.1,
+    "reviews_count": 450,
+    "reason": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
+    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Local Hub",
+    "asin": "B0DWK8318H",
+    "name": "Aqara Hub M100",
+    "price": 49.99,
+    "rating": 3.9,
+    "reviews_count": 1104,
+    "reason": "A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GGXPDWMZ",
+    "name": "Tuya Hub M Gateway",
+    "reason": "At $109.99 it costs nearly twice as much as the Aqara Hub M200, and its listing can't decide whether it supports third-party Zigbee devices.",
+    "amazon_url": "https://www.amazon.com/dp/B0GGXPDWMZ?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

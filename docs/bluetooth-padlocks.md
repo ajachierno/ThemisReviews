@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/bluetooth-padlocks.html
 Data (JSON): https://themisreviews.com/bluetooth-padlocks.json  
 Data (CSV): https://themisreviews.com/bluetooth-padlocks.csv
 
+## Quick answer
+
+Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1), $38.99, 4.2 stars (578 reviews). A small fingerprint padlock for lockers and bags.
+- Best Budget: [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1), $53.19, 4.2 stars (294 reviews). A smart padlock with three ways in, built for outdoors.
+- Best for Sharing Access: [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1), $147.99, 4.0 stars (317 reviews). Share time-limited codes with contractors or guests from anywhere.
+
 We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, review volume, and features: fingerprint unlock, weatherproofing, backup access, and battery life.
 
 ## Ranking

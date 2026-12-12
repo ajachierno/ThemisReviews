@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 187 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GL7R3RJV",
+    "name": "Midea 50 Pint Dehumidifier with Pump",
+    "price": 229.99,
+    "rating": 4.2,
+    "reviews_count": 187,
+    "reason": "The same Midea with a pump, for basements without a floor drain.",
+    "amazon_url": "https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Large Basements",
+    "asin": "B0GL7QFBJ9",
+    "name": "Midea 50 Pint Dehumidifier",
+    "price": 209.99,
+    "rating": 4.4,
+    "reviews_count": 292,
+    "reason": "Midea's large-basement model with voice control.",
+    "amazon_url": "https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With a Pump",
+    "asin": "B0GWQDR1PK",
+    "name": "ALORAIR Smart Wi-Fi 70 Pint Crawlspace",
+    "price": 422.47,
+    "rating": 4.3,
+    "reviews_count": 134,
+    "reason": "A low-profile crawlspace dehumidifier with a pump and remote monitoring.",
+    "amazon_url": "https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Compact",
+    "asin": "B07NRDBBH5",
+    "name": "Midea 22 Pint Dehumidifier",
+    "price": 188.07,
+    "rating": 4.4,
+    "reviews_count": 7270,
+    "reason": "An all-round smart dehumidifier for a bedroom or small basement.",
+    "amazon_url": "https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

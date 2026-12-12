@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/lutron-pico-remotes.html
 Data (JSON): https://themisreviews.com/lutron-pico-remotes.json  
 Data (CSV): https://themisreviews.com/lutron-pico-remotes.csv
 
+## Quick answer
+
+Our top pick is the Lutron Pico wall-mounting kit at $38.75, rated 4.9 stars from 418 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Lutron Pico wall-mounting kit](https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1), $38.75, 4.9 stars (418 reviews). Everything to put a Pico on the wall as a wireless 3-way switch.
+- Best Wall Kit: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,072 reviews). A dimmer and Pico together for a 3-way setup without new wiring.
+- Best Starter Kit: [Lutron Caseta lamp dimmer kit](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1), $54.95, 4.7 stars (1,829 reviews). A plug-in lamp dimmer and Pico, so a lamp gets a switch by the door.
+- Skip: Lutron Pico 3-button (higher-priced listing). This listing has the same title and bullets as the $24.95 Pico, but costs $53.29 and never says how many are in the box.
+
 We pulled the Lutron Pico remotes selling on Amazon and scored them on rating, review volume, and what's included, like wall brackets and pedestals.
 
 ## Ranking

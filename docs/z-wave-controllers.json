@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 188 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DV9RFSR9",
+    "name": "Aeotec Z-Stick 10 Pro",
+    "price": 59.99,
+    "rating": 4.5,
+    "reviews_count": 188,
+    "reason": "Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.",
+    "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0D29Y1L5H",
+    "name": "HomeSeer SmartStick G8",
+    "price": 39.95,
+    "rating": 4.4,
+    "reviews_count": 100,
+    "reason": "An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.",
+    "amazon_url": "https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Radio",
+    "asin": "B0CR4G1G8M",
+    "name": "Hubitat Elevation C-8 Pro",
+    "price": 229.95,
+    "rating": 3.8,
+    "reviews_count": 421,
+    "reason": "A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.",
+    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

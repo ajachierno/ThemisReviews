@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/matter-controllers.html
 Data (JSON): https://themisreviews.com/matter-controllers.json  
 Data (CSV): https://themisreviews.com/matter-controllers.csv
 
+## Quick answer
+
+Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,771 reviews). The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
+- Best Budget: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $59.49, 4.1 stars (450 reviews). An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.
+- Best Local Hub: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.9 stars (1,104 reviews). A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.
+- Skip: Tuya Hub M Gateway. At $109.99 it costs nearly twice as much as the Aqara Hub M200, and its listing can't decide whether it supports third-party Zigbee devices.
+
 We pulled the Matter hubs and controllers selling on Amazon and scored them on rating, review volume, and features: a built-in Thread border router, extra radios like Zigbee or IR, and a screen. Smart speakers that double as controllers are covered on our Thread border router page.
 
 ## Ranking

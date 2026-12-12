@@ -32,6 +32,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo S515 at $18.99, rated 4.4 stars from 630 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DKHCF53T",
+    "name": "Tapo S515",
+    "price": 18.99,
+    "rating": 4.4,
+    "reviews_count": 630,
+    "reason": "The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C2B6RSDX",
+    "name": "Tapo S505",
+    "price": 15.99,
+    "rating": 4.6,
+    "reviews_count": 598,
+    "reason": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
+    "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DNSBH62L",
+    "name": "MOES Matter-WiFi 1 gang switch",
+    "reason": "You can't tell from this listing what you're buying. The title says a single 1-gang switch, and the bullets describe a double switch that controls two fixtures.",
+    "amazon_url": "https://www.amazon.com/dp/B0DNSBH62L?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

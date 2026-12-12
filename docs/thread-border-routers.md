@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/thread-border-routers.html
 Data (JSON): https://themisreviews.com/thread-border-routers.json  
 Data (CSV): https://themisreviews.com/thread-border-routers.csv
 
+## Quick answer
+
+Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,771 reviews). A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
+- Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.9 stars (1,104 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
+- Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $59.49, 4.1 stars (450 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
+- Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $39.60, 4.3 stars (766 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
+- Skip: Google Nest Hub (2nd Gen) "global" bundle. The Nest Hub is a solid Thread border router, but this listing is a reseller's "global" bundle at $299.99.
+
 We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.
 
 ## Ranking

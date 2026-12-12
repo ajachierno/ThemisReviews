@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-temperature-sensors.html
 Data (JSON): https://themisreviews.com/matter-temperature-sensors.json  
 Data (CSV): https://themisreviews.com/matter-temperature-sensors.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $88.39, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1), $88.39, 4.2 stars (10,505 reviews). Four weatherproof sensors and the hub that brings them into Matter.
+- Best Outdoor: [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1), $84.34, 3.8 stars (82 reviews). An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
+- Skip: Eve Weather (Matter), reseller listing. This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.
+
 We pulled the temperature and humidity sensors on Amazon whose listings name Matter support and scored them on rating, review volume, and features: display, accuracy, and battery life.
 
 ## Ranking

@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo P210M at $20.99, rated 4.4 stars from 453 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DLLQR3K7",
+    "name": "Tapo P210M",
+    "price": 20.99,
+    "rating": 4.4,
+    "reviews_count": 453,
+    "reason": "Energy monitoring and Matter in an in-wall outlet for $20.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C741MSY2",
+    "name": "TOPELER Smart wall outlet",
+    "price": 13.99,
+    "rating": 4.3,
+    "reviews_count": 286,
+    "reason": "One of the cheapest two-socket smart outlets here, and tamper resistant.",
+    "amazon_url": "https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With Energy Monitoring",
+    "asin": "B0CBBN4K7Y",
+    "name": "ELEGRP Smart in-wall outlet (6-pack)",
+    "price": 79.99,
+    "rating": 4.6,
+    "reviews_count": 40,
+    "reason": "Six energy-monitoring outlets for about $13 each, without Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B0DR3BNNLM",
+    "name": "Leviton Decora D215R (2nd Gen)",
+    "price": 26.19,
+    "rating": 4.6,
+    "reviews_count": 140,
+    "reason": "A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.",
+    "amazon_url": "https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

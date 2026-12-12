@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/lutron-caseta-dimmers.html
 Data (JSON): https://themisreviews.com/lutron-caseta-dimmers.json  
 Data (CSV): https://themisreviews.com/lutron-caseta-dimmers.csv
 
+## Quick answer
+
+Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,072 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,072 reviews). The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.
+- Best Budget: [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1), $69.20, 4.8 stars (1,058 reviews). The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.
+- Best Starter Kit: [Lutron Caseta smart switch starter kit](https://www.amazon.com/dp/B08FRPJFXQ?tag=themisreviews-20&linkCode=ll1), $104.95, 4.5 stars (292 reviews). Everything you need for your first Caseta switch, including the Smart Hub that every other product here requires.
+- Best On/Off Switch: [Lutron Caseta 3-way switch kit](https://www.amazon.com/dp/B08FRN8FK5?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (1,471 reviews). The on/off version of the 3-way kit, popular for porch, patio, and garage lights.
+
 We pulled the Lutron Caseta switches, dimmers, and kits selling on Amazon and scored them on rating, review volume, and features. Caseta switches need a Lutron Smart Bridge for app, voice, and automation control. Without one, a Caseta switch still works at the wall and with a paired Pico remote.
 
 ## Ranking

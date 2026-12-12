@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-water-valves.html
 Data (JSON): https://themisreviews.com/wifi-water-valves.json  
 Data (CSV): https://themisreviews.com/wifi-water-valves.csv
 
+## Quick answer
+
+Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $319.00, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1), $319.00, 4.4 stars (169 reviews). YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
+- Best Budget: [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1), $259.99, 4.7 stars (102 reviews). A replacement 1 in. stainless valve with sensors, for when a valve robot won't fit your old valve.
+- Best Flow Monitor: [Frizzlife LPG365 with 3 leak sensors](https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1), $529.99, 4.4 stars (48 reviews). Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.
+
 We pulled the smart water shutoff valves selling on Amazon and scored them on rating, review volume, and features: leak sensors in the box, flow monitoring, and DIY installation. Some kits use their own long-range radio to a Wi-Fi hub; the table shows which.
 
 ## Ranking

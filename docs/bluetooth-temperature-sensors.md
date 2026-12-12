@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/bluetooth-temperature-sensors.html
 Data (JSON): https://themisreviews.com/bluetooth-temperature-sensors.json  
 Data (CSV): https://themisreviews.com/bluetooth-temperature-sensors.csv
 
+## Quick answer
+
+Our top pick is the Govee H5075 at $11.69, rated 4.5 stars from 48,865 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $11.69, 4.5 stars (48,865 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
+
 We pulled the Bluetooth temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: displays, range, and how easily Home Assistant can read them with a Bluetooth adapter or proxy.
 
 ## Ranking

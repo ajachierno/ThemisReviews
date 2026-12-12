@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-dehumidifiers.html
 Data (JSON): https://themisreviews.com/wifi-dehumidifiers.json  
 Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
+## Quick answer
+
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 187 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $229.99, 4.2 stars (187 reviews). The same Midea with a pump, for basements without a floor drain.
+- Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (292 reviews). Midea's large-basement model with voice control.
+- Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $422.47, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
+- Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $188.07, 4.4 stars (7,270 reviews). An all-round smart dehumidifier for a bedroom or small basement.
+
 We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, continuous drainage, a built-in pump, and full-bucket alerts.
 
 ## Ranking

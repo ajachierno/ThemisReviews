@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-robot-vacuums.html
 Data (JSON): https://themisreviews.com/wifi-robot-vacuums.json  
 Data (CSV): https://themisreviews.com/wifi-robot-vacuums.csv
 
+## Quick answer
+
+Our top pick is the dreame L40 Ultra Gen 2 at $749.99, rated 4.3 stars from 1,141 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [dreame L40 Ultra Gen 2](https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1), $749.99, 4.3 stars (1,141 reviews). The strongest suction here, with a brush and mop that extend into corners.
+- Best Mopping: [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1), $569.96, 3.8 stars (1,019 reviews). eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.
+- Best Budget: [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1), $258.36, 4.2 stars (488 reviews). A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.
+
 We pulled the best-selling robot vacuums on Amazon and scored them on rating, review volume, and features: self-emptying docks, mopping, and mapping. The table shows which ones work with Matter.
 
 ## Ranking

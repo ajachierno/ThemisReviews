@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-smart-lamps.html
 Data (JSON): https://themisreviews.com/wifi-smart-lamps.json  
 Data (CSV): https://themisreviews.com/wifi-smart-lamps.csv
 
+## Quick answer
+
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (487 reviews). A soft glowing lantern that looks good switched off.
+- Best Budget: [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1), $34.99, 4.4 stars (291 reviews). A bright 1,500 lm color corner lamp.
+- Most Popular: [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (12,462 reviews). The best-selling color corner lamp, for mood lighting behind a TV or desk.
+
 We pulled the smart floor lamps on Amazon and scored them on rating, review volume, and features: brightness, RGBIC effects, and Alexa, Google, and Matter support.
 
 ## Ranking

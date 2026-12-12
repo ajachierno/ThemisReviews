@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 413 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DSKG73XB",
+    "name": "Frizzlife LP365",
+    "price": 279.98,
+    "rating": 4.5,
+    "reviews_count": 413,
+    "reason": "Catches the tiniest leaks and closes the main line automatically.",
+    "amazon_url": "https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best with Shutoff",
+    "asin": "B081HT5LD6",
+    "name": "Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
+    "price": 608.0,
+    "rating": 3.9,
+    "reviews_count": 2363,
+    "reason": "The best-known whole-home shutoff, sized for 1-inch pipes.",
+    "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0HHH9DYGP",
+    "name": "GreenVation Water Flow Monitor and Valve (3/4 in)",
+    "price": 119.99,
+    "rating": 4.6,
+    "reviews_count": 23,
+    "reason": "The cheapest monitor here that can also close the water.",
+    "amazon_url": "https://www.amazon.com/dp/B0HHH9DYGP?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

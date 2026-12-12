@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $319.00, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BRXL12FH",
+    "name": "YoLink Controller + Bulldog kit (3 sensors + hub)",
+    "price": 319.0,
+    "rating": 4.4,
+    "reviews_count": 169,
+    "reason": "YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.",
+    "amazon_url": "https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F2MYNQS2",
+    "name": "YoLink X3 1 in. stainless valve kit",
+    "price": 259.99,
+    "rating": 4.7,
+    "reviews_count": 102,
+    "reason": "A replacement 1 in. stainless valve with sensors, for when a valve robot won't fit your old valve.",
+    "amazon_url": "https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Flow Monitor",
+    "asin": "B0GJRQMPGM",
+    "name": "Frizzlife LPG365 with 3 leak sensors",
+    "price": 529.99,
+    "rating": 4.4,
+    "reviews_count": 48,
+    "reason": "Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.",
+    "amazon_url": "https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

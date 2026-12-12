@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-thermostats.html
 Data (JSON): https://themisreviews.com/wifi-thermostats.json  
 Data (CSV): https://themisreviews.com/wifi-thermostats.csv
 
+## Quick answer
+
+Our top pick is the ecobee Smart Thermostat Premium at $259.99, rated 4.3 stars from 4,264 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ecobee Smart Thermostat Premium](https://www.amazon.com/dp/B09XXS48P8?tag=themisreviews-20&linkCode=ll1), $259.99, 4.3 stars (4,264 reviews). ecobee's top model doubles as a smart speaker and includes a room sensor.
+- Best Budget: [Sensi ST55](https://www.amazon.com/dp/B01NB1OB0I?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (23,253 reviews). A straightforward, well-rated thermostat that's easy to install yourself.
+- Most Features: [ecobee Smart Thermostat Enhanced](https://www.amazon.com/dp/B09XXTQPXC?tag=themisreviews-20&linkCode=ll1), $199.99, 4.4 stars (3,845 reviews). A thermostat with room sensor support that works with every major platform.
+
 We pulled the best-selling Wi-Fi smart thermostats on Amazon and scored them on rating, review volume, and features: remote sensors, Apple Home support, and C-wire flexibility. Thermostats with Matter are on our Matter page.
 
 ## Ranking

@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-air-purifiers.html
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
 Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot Air Purifier at $89.99, rated 4.5 stars from 751 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $89.99, 4.5 stars (751 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
+- Best Budget: [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1), $69.97, 4.7 stars (34,135 reviews). A small, quiet bedroom purifier with app and voice control.
+
 We pulled the best-selling smart air purifiers on Amazon and scored them on rating, review volume, and features: room coverage, a built-in air quality sensor, and smart home support.
 
 ## Ranking

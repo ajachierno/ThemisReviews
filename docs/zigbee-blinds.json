@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-03",
+  "lead": "Our top pick is the JaeJaes Smart roller shades 23\" x 72\" at $200.99, rated 4.2 stars from 96 Amazon reviews (prices checked Dec 3, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FF4YL1MW",
+    "name": "JaeJaes Smart roller shades 23\" x 72\"",
+    "price": 200.99,
+    "rating": 4.2,
+    "reviews_count": 96,
+    "reason": "A ready-made roller shade that pairs to an Echo with no extra gateway.",
+    "amazon_url": "https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Custom Shades",
+    "asin": "B07F817HJT",
+    "name": "Yoolax Motorized blackout shades (custom size)",
+    "price": 119.0,
+    "rating": 4.4,
+    "reviews_count": 1225,
+    "reason": "The most-reviewed custom shades here; choose the Zigbee motor at checkout.",
+    "amazon_url": "https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B09STSWQCB",
+    "name": "THIRDREALITY ZigBee Smart Blind (honeycomb)",
+    "price": 158.99,
+    "rating": 4.0,
+    "reviews_count": 108,
+    "reason": "A complete blind, not a kit, that names more Zigbee hubs than anything else here.",
+    "amazon_url": "https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

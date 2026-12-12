@@ -33,6 +33,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0921T7L2V",
+    "name": "Zooz ZEN77 800LR",
+    "price": 46.95,
+    "rating": 4.4,
+    "reviews_count": 171,
+    "reason": "Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.",
+    "amazon_url": "https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0987MJFTL",
+    "name": "Aeotec illumino Wall Dimmer (Gen7)",
+    "price": 36.99,
+    "rating": 3.7,
+    "reviews_count": 26,
+    "reason": "A 700 Series dimmer with S2 security that works in multi-pole circuits using the existing traveler wire.",
+    "amazon_url": "https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01NB1REZZ",
+    "name": "GoControl ZWAVE SMRT 3WY DIMMR",
+    "reason": "The listing tells you almost nothing about what you're buying. Three of its four bullets are filler, and none give a load rating or wiring requirements.",
+    "amazon_url": "https://www.amazon.com/dp/B01NB1REZZ?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

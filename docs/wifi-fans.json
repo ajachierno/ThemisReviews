@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 513 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CKQNHK1H",
+    "name": "Levoit Smart Tower Fan (26 ft/s)",
+    "price": 129.99,
+    "rating": 4.6,
+    "reviews_count": 513,
+    "reason": "The only fan here that also aims air up and down.",
+    "amazon_url": "https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BRKPCJ7P",
+    "name": "DREO Smart Tower Fan (90°)",
+    "price": 79.92,
+    "rating": 4.5,
+    "reviews_count": 29996,
+    "reason": "The cheap way into a smart fan that changes speed with the room temperature.",
+    "amazon_url": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B09M8PMW26",
+    "name": "DREO Pilot Max Tower Fan (120°)",
+    "price": 116.92,
+    "rating": 4.5,
+    "reviews_count": 6922,
+    "reason": "Sweeps 120°, so one fan covers a wide living room.",
+    "amazon_url": "https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

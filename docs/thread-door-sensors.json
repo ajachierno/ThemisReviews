@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Eve Door & Window (Matter) at $43.95, rated 4.1 stars from 155 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BZSY26WP",
+    "name": "Eve Door & Window (Matter)",
+    "price": 43.95,
+    "rating": 4.1,
+    "reviews_count": 155,
+    "reason": "Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0G6ZH853W",
+    "name": "Aqara Multi-State Sensor P100",
+    "price": 28.49,
+    "rating": 3.1,
+    "reviews_count": 149,
+    "reason": "One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.",
+    "amazon_url": "https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

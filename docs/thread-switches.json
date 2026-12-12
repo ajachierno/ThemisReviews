@@ -32,6 +32,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-04",
+  "lead": "Our top pick is the THIRDREALITY MT1 at $34.99, rated 3.9 stars from 64 Amazon reviews (prices checked Dec 4, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F3JD2SK3",
+    "name": "THIRDREALITY MT1",
+    "price": 34.99,
+    "rating": 3.9,
+    "reviews_count": 64,
+    "reason": "A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.",
+    "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DCK65T2Y",
+    "name": "Eve Light Switch (Matter)",
+    "price": 49.95,
+    "rating": 3.9,
+    "reviews_count": 86,
+    "reason": "The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.",
+    "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for No-Neutral Boxes",
+    "asin": "B0DN1H69ZP",
+    "name": "Aqara H2 switch (1 channel)",
+    "price": 49.99,
+    "rating": 3.8,
+    "reviews_count": 76,
+    "reason": "Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.",
+    "amazon_url": "https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Thread Dimmer",
+    "asin": "B0F2N68K3C",
+    "name": "Aqara H2 dimmer",
+    "price": 49.99,
+    "rating": 3.8,
+    "reviews_count": 65,
+    "reason": "A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.",
+    "amazon_url": "https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0BG6GDSWW",
+    "name": "Wemo Smart Light Switch with Thread",
+    "reason": "Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.",
+    "amazon_url": "https://www.amazon.com/dp/B0BG6GDSWW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the FLANUR Smart Space Heater 1500W at $55.99, rated 4.4 stars from 954 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H93JB64R",
+    "name": "FLANUR Smart Space Heater 1500W",
+    "price": 55.99,
+    "rating": 4.4,
+    "reviews_count": 954,
+    "reason": "The best value: thermostat, ETL, and both voice assistants for $55.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DHZ7HYQC",
+    "name": "MORENTO Smart Space Heater",
+    "price": 56.99,
+    "rating": 4.1,
+    "reviews_count": 243,
+    "reason": "A cheap thermostat heater with voice control.",
+    "amazon_url": "https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.4 stars from 215 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B091GS6J5W",
+    "name": "Mic Technology 4-channel 12 V dry contact relay",
+    "price": 23.9,
+    "rating": 4.4,
+    "reviews_count": 215,
+    "reason": "Four dry-contact channels for gates, shutters, and blinds, with three operating modes.",
+    "amazon_url": "https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GXZWRZXX",
+    "name": "SONOFF MINI-ZBD dry contact",
+    "price": 14.9,
+    "rating": 4.4,
+    "reviews_count": 298,
+    "reason": "A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.",
+    "amazon_url": "https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With Power Metering",
+    "asin": "B0DZJ1W814",
+    "name": "Shelly 2PM Gen4",
+    "price": 38.99,
+    "rating": 4.6,
+    "reviews_count": 1005,
+    "reason": "Two metered channels on any of three radios, for lights, shades, or appliances.",
+    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Channel",
+    "asin": "B0D5XCFPTR",
+    "name": "Aqara Dual Relay Module T2",
+    "price": 34.99,
+    "rating": 4.4,
+    "reviews_count": 120,
+    "reason": "A two-channel Aqara relay that can run tubular shade motors with interlock.",
+    "amazon_url": "https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

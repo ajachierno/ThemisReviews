@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/z-wave-smart-plugs.html
 Data (JSON): https://themisreviews.com/z-wave-smart-plugs.json  
 Data (CSV): https://themisreviews.com/z-wave-smart-plugs.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 80 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Zooz ZEN04 800LR](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (80 reviews). The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.
+- Best Budget: [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1), $27.99, 4.6 stars (119 reviews). Minoston's mini plug with Z-Wave Long Range.
+- Best Outdoor: [Minoston MP22Z outdoor plug (800 Series LR)](https://www.amazon.com/dp/B081DWCYP3?tag=themisreviews-20&linkCode=ll1), $31.99, 4.3 stars (884 reviews). A weather-resistant Long Range plug for outdoor lights, pumps, and fountains, with the most reviews of any outdoor plug here.
+- Best Dual Outlet: [Zooz ZEN14 outdoor double](https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1), $39.95, 4.2 stars (106 reviews). Two outdoor outlets controlled separately, in an IP65 housing.
+
 We pulled the Z-Wave smart plugs selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, energy monitoring, and outdoor ratings. Every Z-Wave plug also acts as a repeater for the rest of your network.
 
 ## Ranking

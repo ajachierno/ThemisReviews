@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/bluetooth-trackers.html
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
 Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
+## Quick answer
+
+Our top pick is the UGREEN FineTrack (4-pack) at $20.99, rated 4.4 stars from 6,357 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Budget: [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (6,357 reviews). Four Find My tags with longer battery life than an AirTag, for $20.99.
+- Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $21.95, 4.4 stars (12,569 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
+- Best for Mixed Households: [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1), $33.15, 4.3 stars (740 reviews). A rechargeable tracker that works on either Apple's or Google's network, so it fits any phone.
+
 We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.
 
 ## Ranking

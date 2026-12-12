@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FX7FXQGB",
+    "name": "AKAMATIS Presence Sensor v2.2",
+    "price": 22.99,
+    "rating": 4.4,
+    "reviews_count": 60,
+    "reason": "A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.",
+    "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0H2QYVWZ7",
+    "name": "Akamatis Litos v3",
+    "price": 26.99,
+    "rating": 4.4,
+    "reviews_count": 47,
+    "reason": "Akamatis's newer sensor adds a proper ambient light sensor.",
+    "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/z-wave-outlets.html
 Data (JSON): https://themisreviews.com/z-wave-outlets.json  
 Data (CSV): https://themisreviews.com/z-wave-outlets.csv
 
+## Quick answer
+
+Our top pick is the Enbrighten Z-Wave duplex outlet at $29.47, rated 4.4 stars from 105 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1), $29.47, 4.4 stars (105 reviews). The best-rated Z-Wave outlet, and it strengthens your mesh.
+
 Z-Wave in-wall outlets are a small category. We scored the ones on Amazon on rating, review volume, and features.
 
 ## Ranking

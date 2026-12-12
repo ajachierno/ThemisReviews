@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/zigbee-light-strips.html
 Data (JSON): https://themisreviews.com/zigbee-light-strips.json  
 Data (CSV): https://themisreviews.com/zigbee-light-strips.csv
 
+## Quick answer
+
+Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Philips Hue Flux 16 ft](https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1), $109.99, 4.4 stars (98 reviews). Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.
+- Best Budget: [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1), $69.79, 4.3 stars (1,240 reviews). A 16 ft Hue strip with real white LEDs at a lower price than Flux.
+- Best Premium: [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1), $127.47, 4.5 stars (186 reviews). Hue's premium micro-LED strip, which shows an even line of light with no visible dots.
+- Skip: XXK "LM052" Zigbee controller. It's sold as an LM052 controller, but the bullets describe "our LM053 controller," so you can't be sure what ships.
+
 We pulled the Zigbee light strips and LED strip controllers on Amazon, mostly Philips Hue plus controllers that turn any strip into a Zigbee light, and scored them on rating, review volume, and features.
 
 ## Ranking

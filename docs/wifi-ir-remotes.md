@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-ir-remotes.html
 Data (JSON): https://themisreviews.com/wifi-ir-remotes.json  
 Data (CSV): https://themisreviews.com/wifi-ir-remotes.csv
 
+## Quick answer
+
+Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,395 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
+- Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $26.99, 4.2 stars (223 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
+- Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (3,612 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
+
 We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored them on rating, review volume, and features: RF support, temperature sensors, and Matter.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-fans.html
 Data (JSON): https://themisreviews.com/wifi-fans.json  
 Data (CSV): https://themisreviews.com/wifi-fans.csv
 
+## Quick answer
+
+Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 513 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Levoit Smart Tower Fan (26 ft/s)](https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (513 reviews). The only fan here that also aims air up and down.
+- Best Budget: [DREO Smart Tower Fan (90°)](https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1), $79.92, 4.5 stars (29,996 reviews). The cheap way into a smart fan that changes speed with the room temperature.
+- Best Premium: [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1), $116.92, 4.5 stars (6,922 reviews). Sweeps 120°, so one fan covers a wide living room.
+
 We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.
 
 ## Ranking

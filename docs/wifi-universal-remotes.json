@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $85.49, rated 4.2 stars from 5,377 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CXJC5ZZT",
+    "name": "SwitchBot Universal Remote with Hub Mini (Matter)",
+    "price": 85.49,
+    "rating": 4.2,
+    "reviews_count": 5377,
+    "reason": "A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.",
+    "amazon_url": "https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0FYPR3KLW",
+    "name": "SofaBaton X2",
+    "price": 359.99,
+    "rating": 4.1,
+    "reviews_count": 90,
+    "reason": "A touchscreen home theater remote that doubles as a Home Assistant controller.",
+    "amazon_url": "https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

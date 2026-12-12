@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-lamps.html
 Data (JSON): https://themisreviews.com/matter-lamps.json  
 Data (CSV): https://themisreviews.com/matter-lamps.csv
 
+## Quick answer
+
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (487 reviews). A soft lantern that looks good switched off.
+- Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $63.99, 4.7 stars (2,739 reviews). The best-selling smart table lamp, with real white light and Matter.
+- Best Bright Lamp: [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1), $129.99, 4.5 stars (2,622 reviews). Govee's most-reviewed Matter floor lamp, bright enough to light a room.
+
 We pulled the smart lamps on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

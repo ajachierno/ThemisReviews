@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0872P4HX7",
+    "name": "BroadLink RM4 Pro",
+    "price": 49.99,
+    "rating": 4.0,
+    "reviews_count": 3395,
+    "reason": "Adds RF, so it can also run RF ceiling fans, shades, and outlets.",
+    "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B0FNXCFN6J",
+    "name": "Tapo H110 IR & IoT Hub",
+    "price": 26.99,
+    "rating": 4.2,
+    "reviews_count": 223,
+    "reason": "A Matter IR hub with a built-in chime that also runs Tapo sensors.",
+    "amazon_url": "https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0872PPSGM",
+    "name": "BroadLink RM4 mini with sensor cable",
+    "price": 29.99,
+    "rating": 4.2,
+    "reviews_count": 3612,
+    "reason": "The RM4 mini plus a sensor cable, handy for running an AC by room temperature.",
+    "amazon_url": "https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

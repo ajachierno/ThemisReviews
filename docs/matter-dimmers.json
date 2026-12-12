@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.08, rated 4.6 stars from 331 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BVKYKKRK",
+    "name": "Leviton D26HD-1RW (2nd gen)",
+    "price": 56.08,
+    "rating": 4.6,
+    "reviews_count": 331,
+    "reason": "The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.",
+    "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C2B8SP3W",
+    "name": "Tapo S505D",
+    "price": 17.99,
+    "rating": 4.6,
+    "reviews_count": 853,
+    "reason": "One of the cheapest well-reviewed Matter dimmers, with fade on and off.",
+    "amazon_url": "https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best No-Neutral",
+    "asin": "B0F2N68K3C",
+    "name": "Aqara H2 dimmer",
+    "price": 49.99,
+    "rating": 3.8,
+    "reviews_count": 65,
+    "reason": "The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.",
+    "amazon_url": "https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CLVSF1T5",
+    "name": "Legrand Radiant Wi-Fi Matter dimmer (listing)",
+    "reason": "The title says smart dimmer light switch, but the bullets describe a smart outlet. With the listing contradicting itself, you can't be sure what will arrive.",
+    "amazon_url": "https://www.amazon.com/dp/B0CLVSF1T5?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

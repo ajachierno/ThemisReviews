@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,619 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BZSD2L1W",
+    "name": "Aqara Smart Lock U100",
+    "price": 124.99,
+    "rating": 4.1,
+    "reviews_count": 2619,
+    "reason": "The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.",
+    "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Retrofit",
+    "asin": "B09HYYZH6R",
+    "name": "Kwikset Convert (Zigbee 3.0)",
+    "price": 95.0,
+    "rating": 3.7,
+    "reviews_count": 53,
+    "reason": "Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.",
+    "amazon_url": "https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

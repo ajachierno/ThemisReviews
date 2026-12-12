@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-motion-sensors.html
 Data (JSON): https://themisreviews.com/wifi-motion-sensors.json  
 Data (CSV): https://themisreviews.com/wifi-motion-sensors.csv
 
+## Quick answer
+
+Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 271 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (271 reviews). A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.
+- Best Budget: [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1), $13.99, 3.6 stars (1,020 reviews). A mini Tuya sensor with a rotating bracket and Alexa routines.
+- Best Presence Sensor: [Akamatis Litos v3](https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1), $26.99, 4.4 stars (46 reviews). A small ESP32 presence and light sensor made only for Home Assistant, fully local.
+- Best for Home Assistant: [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,020 reviews). Four Jiestar sensors for about $10 each.
+
 We pulled the Wi-Fi motion and presence sensors selling on Amazon and scored them on rating, review volume, and features. Battery Wi-Fi motion sensors tend to react slower than Zigbee or Z-Wave ones, because they sleep between events to save power.
 
 ## Ranking

@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Govee 20-inch RGBIC Fandelier at $189.99, rated 4.3 stars from 174 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GSXQFW4C",
+    "name": "Govee 20-inch RGBIC Fandelier",
+    "price": 189.99,
+    "rating": 4.3,
+    "reviews_count": 174,
+    "reason": "A compact fan light that oscillates, for bedrooms and offices.",
+    "amazon_url": "https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GR3WJL89",
+    "name": "Linkind Matter 52-inch Smart Ceiling Fan",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews_count": 38,
+    "reason": "The cheapest Matter-certified fan, with a DC motor and a reverse mode.",
+    "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

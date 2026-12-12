@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/matter-outlets.html
 Data (JSON): https://themisreviews.com/matter-outlets.json  
 Data (CSV): https://themisreviews.com/matter-outlets.csv
 
+## Quick answer
+
+Our top pick is the Eve Energy Outlet at $54.95, rated 4.1 stars from 181 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Eve Energy Outlet](https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1), $54.95, 4.1 stars (181 reviews). A Thread outlet with a power meter that extends your Thread network.
+
 Matter in-wall outlets are new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
 ## Ranking

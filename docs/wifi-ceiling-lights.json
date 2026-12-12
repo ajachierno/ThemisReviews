@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.5 stars from 417 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F2165SNY",
+    "name": "Govee RGBIC Recessed Light 4-inch",
+    "price": 149.99,
+    "rating": 4.5,
+    "reviews_count": 417,
+    "reason": "Downlights with a glowing color ring around the edge, and Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GT7N35QM",
+    "name": "Philips Smart Retrofit Downlight 5/6-inch (WiZ)",
+    "price": 79.93,
+    "rating": 4.5,
+    "reviews_count": 39,
+    "reason": "Philips WiZ retrofits that connect straight to your router.",
+    "amazon_url": "https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

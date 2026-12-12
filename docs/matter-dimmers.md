@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/matter-dimmers.html
 Data (JSON): https://themisreviews.com/matter-dimmers.json  
 Data (CSV): https://themisreviews.com/matter-dimmers.csv
 
+## Quick answer
+
+Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.08, rated 4.6 stars from 331 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $56.08, 4.6 stars (331 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
+- Best Budget: [Tapo S505D](https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1), $17.99, 4.6 stars (853 reviews). One of the cheapest well-reviewed Matter dimmers, with fade on and off.
+- Best No-Neutral: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (65 reviews). The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.
+- Skip: Legrand Radiant Wi-Fi Matter dimmer (listing). The title says smart dimmer light switch, but the bullets describe a smart outlet. With the listing contradicting itself, you can't be sure what will arrive.
+
 We pulled the Matter dimmers selling on Amazon and scored them on rating, review volume, and features: 3-way support, no-neutral options, and adjustable dimming. The table shows whether each one runs Matter over Wi-Fi or over Thread.
 
 ## Ranking

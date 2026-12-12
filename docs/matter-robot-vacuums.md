@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/matter-robot-vacuums.html
 Data (JSON): https://themisreviews.com/matter-robot-vacuums.json  
 Data (CSV): https://themisreviews.com/matter-robot-vacuums.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 63 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (63 reviews). The K11+ with twice the suction, for pet hair in small apartments.
+- Best High-Suction: [ECOVACS DEEBOT T50 MAX PRO OMNI](https://www.amazon.com/dp/B0DR8W5H74?tag=themisreviews-20&linkCode=ll1), $349.00, 3.6 stars (189 reviews). The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.
+
 We pulled the robot vacuums on Amazon whose listings name Matter support and scored them on rating, review volume, and features: mopping, self-emptying bases, LiDAR navigation, and suction.
 
 ## Ranking

@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Bistee WiFi Mail Chime at $30.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H25CFN1Y",
+    "name": "Bistee WiFi Mail Chime",
+    "price": 30.99,
+    "rating": 4.3,
+    "reviews_count": 729,
+    "reason": "Three kinds of alerts so nobody misses the mail.",
+    "amazon_url": "https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Long-Range",
+    "asin": "B0CPLQ16K7",
+    "name": "X-Sense Smart Mailbox Alarm",
+    "price": 29.99,
+    "rating": 4.3,
+    "reviews_count": 1587,
+    "reason": "The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.",
+    "amazon_url": "https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

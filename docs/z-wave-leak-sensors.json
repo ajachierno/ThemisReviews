@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-04",
+  "lead": "Our top pick is the Ecolink FLF-ZWAVE5-ECO at $34.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 4, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0716YVPLG",
+    "name": "Ecolink FLF-ZWAVE5-ECO",
+    "price": 34.99,
+    "rating": 4.3,
+    "reviews_count": 381,
+    "reason": "The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.",
+    "amazon_url": "https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08VJ9TWBB",
+    "name": "Aeotec Water Sensor 7 Pro",
+    "price": 29.99,
+    "rating": 4.1,
+    "reviews_count": 118,
+    "reason": "A sensitive leak sensor with temperature and humidity for bathrooms and laundry rooms.",
+    "amazon_url": "https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Long Range",
+    "asin": "B09JKJNFMX",
+    "name": "Zooz ZSE42 800LR",
+    "price": 39.95,
+    "rating": 3.8,
+    "reviews_count": 157,
+    "reason": "A tiny, fully sealed Long Range leak sensor for tight spots under appliances.",
+    "amazon_url": "https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Sensor",
+    "asin": "B0GYZRCWCB",
+    "name": "Aeotec Water Sensor 8",
+    "price": 39.95,
+    "rating": 4.2,
+    "reviews_count": 7,
+    "reason": "A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.",
+    "amazon_url": "https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

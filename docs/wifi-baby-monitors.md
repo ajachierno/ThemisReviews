@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-baby-monitors.html
 Data (JSON): https://themisreviews.com/wifi-baby-monitors.json  
 Data (CSV): https://themisreviews.com/wifi-baby-monitors.csv
 
+## Quick answer
+
+Our top pick is the Blemil 5.5" smart monitor at $99.99, rated 4.6 stars from 152 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1), $99.99, 4.6 stars (152 reviews). The biggest parent screen here, with up to 22 hours of battery.
+- Best Smart Features: [ARENTI C3 kit (PTZ)](https://www.amazon.com/dp/B0H5BVB9CY?tag=themisreviews-20&linkCode=ll1), $79.99, 4.2 stars (54 reviews). A pan-tilt kit that adds Alexa and Google plus feeding reminders.
+- Best Budget (App Only): [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.69, 4.5 stars (23,851 reviews). A $30 security camera that works fine as an app-only baby monitor.
+
 We pulled the smart baby monitors on Amazon and scored them on rating, review volume, and features: a parent display, pan and tilt, and no-subscription use.
 
 ## Ranking

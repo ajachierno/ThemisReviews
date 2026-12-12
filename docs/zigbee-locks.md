@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/zigbee-locks.html
 Data (JSON): https://themisreviews.com/zigbee-locks.json  
 Data (CSV): https://themisreviews.com/zigbee-locks.csv
 
+## Quick answer
+
+Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,619 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1), $124.99, 4.1 stars (2,619 reviews). The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
+- Best Retrofit: [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1), $95.00, 3.7 stars (53 reviews). Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
+
 Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks. We pulled what's selling on Amazon and scored it on rating, review volume, and features.
 
 ## Ranking

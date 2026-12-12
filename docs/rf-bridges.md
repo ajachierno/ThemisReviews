@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/rf-bridges.html
 Data (JSON): https://themisreviews.com/rf-bridges.json  
 Data (CSV): https://themisreviews.com/rf-bridges.csv
 
+## Quick answer
+
+Our top pick is the RTL-SDR Blog V3 + dipole antenna kit at $47.95, rated 4.4 stars from 6,510 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best SDR Receiver: [RTL-SDR Blog V3 + dipole antenna kit](https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1), $47.95, 4.4 stars (6,510 reviews). The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.
+- Best Budget SDR: [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1), $37.95, 4.6 stars (3,148 reviews). The V3 dongle by itself, for when you already have an antenna.
+- Best RF Bridge: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,389 reviews). The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.
+- Best Premium SDR: [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1), $59.95, 4.2 stars (4,039 reviews). The v5 with antennas and accessories in the box.
+- Skip: Tuya Wi-Fi IR/RF blaster. It lists garage doors as a use, but never mentions that rolling-code garage remotes can't be copied, which the other RF hubs here state plainly.
+
 We pulled the RF bridges, IR/RF hubs, and SDR receivers selling on Amazon and scored them on rating, review volume, and features. The table shows which can send commands and which only listen.
 
 ## Ranking

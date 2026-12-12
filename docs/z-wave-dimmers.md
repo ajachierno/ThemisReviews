@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/z-wave-dimmers.html
 Data (JSON): https://themisreviews.com/z-wave-dimmers.json  
 Data (CSV): https://themisreviews.com/z-wave-dimmers.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1), $46.95, 4.4 stars (171 reviews). Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.
+- Best Budget: [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1), $36.99, 3.7 stars (26 reviews). A 700 Series dimmer with S2 security that works in multi-pole circuits using the existing traveler wire.
+- Skip: GoControl ZWAVE SMRT 3WY DIMMR. The listing tells you almost nothing about what you're buying. Three of its four bullets are filler, and none give a load rating or wiring requirements.
+
 We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, and scored them on rating, review volume, and features: 800 Series Long Range radios, 3-way support without add-on switches, and adjustable dimming. On/off switches are on our Z-Wave light switches page.
 
 ## Ranking

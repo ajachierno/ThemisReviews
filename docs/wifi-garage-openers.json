@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08JYSXXSK",
+    "name": "meross MSG200 (external antenna)",
+    "price": 69.99,
+    "rating": 4.1,
+    "reviews_count": 690,
+    "reason": "One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.",
+    "amazon_url": "https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07TZJYSR7",
+    "name": "eKyro Smart Garage Door Opener",
+    "price": 34.99,
+    "rating": 4.5,
+    "reviews_count": 3981,
+    "reason": "A highly rated, cheap controller with voice control and auto-close and no monthly fees.",
+    "amazon_url": "https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B0FMXX1W7D",
+    "name": "meross MSG150HK",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviews_count": 224,
+    "reason": "A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.",
+    "amazon_url": "https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Matter Pick",
+    "asin": "B0FX4G3ML2",
+    "name": "THIRDREALITY Smart Garage Door Opener (Matter)",
+    "price": 49.99,
+    "rating": 3.8,
+    "reviews_count": 100,
+    "reason": "A Matter opener that presses a spare remote instead of wiring to the motor, so brand lock-in doesn't matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

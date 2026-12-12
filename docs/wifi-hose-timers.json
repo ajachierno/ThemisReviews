@@ -33,6 +33,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 67 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0HDS4CTKS",
+    "name": "RAINPOINT 2-zone with flow meter (HWG023 gateway)",
+    "price": 95.99,
+    "rating": 4.9,
+    "reviews_count": 67,
+    "reason": "Two zones with a built-in flow meter, so you see exactly how much water each zone uses.",
+    "amazon_url": "https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0H11D2TS9",
+    "name": "GoveeLife H5901 with gateway",
+    "price": 59.99,
+    "rating": 4.2,
+    "reviews_count": 145,
+    "reason": "A weather-smart hose timer with brass fittings and long gateway range.",
+    "amazon_url": "https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Water Tracking",
+    "asin": "B09PNND4ZQ",
+    "name": "RAINPOINT 2-zone Wi-Fi timer with hub",
+    "price": 89.99,
+    "rating": 4.3,
+    "reviews_count": 956,
+    "reason": "A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.",
+    "amazon_url": "https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Zone",
+    "asin": "B0B1QWVQPY",
+    "name": "Orbit B-hyve XD 4-port",
+    "price": 75.63,
+    "rating": 4.0,
+    "reviews_count": 1923,
+    "reason": "Four outlets from one faucet, with weather-based watering from Orbit.",
+    "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DWSGD1XZ",
+    "name": "OlsenXF \"2 Zone\" Wi-Fi timer",
+    "reason": "The title says 2 zones, but the listing also calls it \"this 3 zone sprinkler timer,\" so you can't be sure what arrives.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWSGD1XZ?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

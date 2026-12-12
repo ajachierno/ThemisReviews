@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-smart-scales.html
 Data (JSON): https://themisreviews.com/wifi-smart-scales.json  
 Data (CSV): https://themisreviews.com/wifi-smart-scales.csv
 
+## Quick answer
+
+Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,480 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,480 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
+- Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,351 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
+- Best Body Composition: [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1), $169.99, 4.5 stars (7,123 reviews). The handle display puts your results at eye level.
+
 We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review volume, and features: automatic Wi-Fi sync, body composition, multiple users, and health app support.
 
 ## Ranking

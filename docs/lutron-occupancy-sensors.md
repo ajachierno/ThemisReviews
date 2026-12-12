@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/lutron-occupancy-sensors.html
 Data (JSON): https://themisreviews.com/lutron-occupancy-sensors.json  
 Data (CSV): https://themisreviews.com/lutron-occupancy-sensors.csv
 
+## Quick answer
+
+Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 965 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (965 reviews). Walk in and the lights come on; leave and they go off.
+- Best for Bedrooms: [Lutron Caseta Vacancy Sensor (manual on, auto off)](https://www.amazon.com/dp/B084CMP3Q6?tag=themisreviews-20&linkCode=ll1), $54.95, 4.1 stars (26 reviews). Only turns lights off, so nobody gets blinded at night.
+
 We pulled Lutron's Caseta occupancy and vacancy sensors on Amazon and scored them on rating, review volume, and features.
 
 ## Ranking

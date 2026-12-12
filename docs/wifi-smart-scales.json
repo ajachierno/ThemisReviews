@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,480 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H6FPSYXM",
+    "name": "Etekcity WiFi 8-Electrode Smart Scale",
+    "price": 139.99,
+    "rating": 4.7,
+    "reviews_count": 137480,
+    "reason": "Etekcity's top scale, with hand electrodes for arm and leg readings.",
+    "amazon_url": "https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09HCJD6H1",
+    "name": "Etekcity Smart Scale (Wi-Fi, color display)",
+    "price": 59.99,
+    "rating": 4.7,
+    "reviews_count": 211351,
+    "reason": "A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Body Composition",
+    "asin": "B0GYP37RZW",
+    "name": "RENPHO Smart Scale with Handle Display",
+    "price": 169.99,
+    "rating": 4.5,
+    "reviews_count": 7123,
+    "reason": "The handle display puts your results at eye level.",
+    "amazon_url": "https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

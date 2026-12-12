@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $44.99, rated 4.0 stars from 85 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F38C31H2",
+    "name": "SwitchBot Smart Garage Door Opener with Remote (Matter)",
+    "price": 44.99,
+    "rating": 4.0,
+    "reviews_count": 85,
+    "reason": "The same controller plus a handheld remote for family members.",
+    "amazon_url": "https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best No-Wiring Install",
+    "asin": "B0FX4G3ML2",
+    "name": "THIRDREALITY Smart Garage Door Opener (Matter)",
+    "price": 49.99,
+    "rating": 3.8,
+    "reviews_count": 100,
+    "reason": "Installs with your existing remote, so there's nothing to wire to the opener.",
+    "amazon_url": "https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

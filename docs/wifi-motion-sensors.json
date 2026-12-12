@@ -32,6 +32,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 271 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CNRRT45G",
+    "name": "GoveeLife Human Presence Sensor",
+    "price": 39.99,
+    "rating": 4.0,
+    "reviews_count": 271,
+    "reason": "A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.",
+    "amazon_url": "https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CLY75LMK",
+    "name": "Jiestar Wi-Fi motion sensor",
+    "price": 13.99,
+    "rating": 3.6,
+    "reviews_count": 1020,
+    "reason": "A mini Tuya sensor with a rotating bracket and Alexa routines.",
+    "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Presence Sensor",
+    "asin": "B0H2QYVWZ7",
+    "name": "Akamatis Litos v3",
+    "price": 26.99,
+    "rating": 4.4,
+    "reviews_count": 46,
+    "reason": "A small ESP32 presence and light sensor made only for Home Assistant, fully local.",
+    "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0CQR8TDZV",
+    "name": "Jiestar Wi-Fi motion sensor (4-pack)",
+    "price": 39.99,
+    "rating": 3.6,
+    "reviews_count": 1020,
+    "reason": "Four Jiestar sensors for about $10 each.",
+    "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

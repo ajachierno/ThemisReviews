@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,330 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BDF94TMV",
+    "name": "X-Sense SWS54 kit",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviews_count": 2330,
+    "reason": "The best-value kit: three sensors and a base, both sounding 120 dB alarms.",
+    "amazon_url": "https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Kit",
+    "asin": "B0DFCMJH5L",
+    "name": "X-Sense SWS0A41 ultra-slim kit",
+    "price": 52.99,
+    "rating": 4.5,
+    "reviews_count": 2330,
+    "reason": "Four slim sensors that fit under low appliances, with a base that sounds the alarm.",
+    "amazon_url": "https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Direct Wi-Fi Sensor",
+    "asin": "B0CRRMD559",
+    "name": "SwitchBot Wi-Fi water leak detector",
+    "price": 19.99,
+    "rating": 4.4,
+    "reviews_count": 2021,
+    "reason": "A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

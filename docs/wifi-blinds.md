@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-blinds.html
 Data (JSON): https://themisreviews.com/wifi-blinds.json  
 Data (CSV): https://themisreviews.com/wifi-blinds.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $164.99, rated 4.4 stars from 837 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $164.99, 4.4 stars (837 reviews). The easiest way to automate the horizontal blinds you already own.
+- Best Budget Motor: [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1), $99.00, 3.8 stars (33 reviews). Motorizes beaded-chain roller and zebra shades without replacing them.
+
 We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them on rating, review volume, and features. Several popular shades use a radio remote plus a Wi-Fi hub; the table shows which.
 
 ## Ranking

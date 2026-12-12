@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/thread-locks.html
 Data (JSON): https://themisreviews.com/thread-locks.json  
 Data (CSV): https://themisreviews.com/thread-locks.csv
 
+## Quick answer
+
+Our top pick is the ULTRALOQ Bolt SE at $99.99, rated 4.3 stars from 10,413 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (10,413 reviews). The best-selling Thread lock, with every unlock method and no separate bridge.
+- Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $219.99, 4.1 stars (512 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
+- Best Retrofit: [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1), $199.00, 3.6 stars (102 reviews). Replaces only the bolt, so nothing changes on the outside of your door.
+
 We pulled the smart locks on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
 ## Ranking

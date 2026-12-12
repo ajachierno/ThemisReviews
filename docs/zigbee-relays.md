@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/zigbee-relays.html
 Data (JSON): https://themisreviews.com/zigbee-relays.json  
 Data (CSV): https://themisreviews.com/zigbee-relays.csv
 
+## Quick answer
+
+Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.4 stars from 215 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1), $23.90, 4.4 stars (215 reviews). Four dry-contact channels for gates, shutters, and blinds, with three operating modes.
+- Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.4 stars (298 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
+- Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,005 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
+- Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $34.99, 4.4 stars (120 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
+
 We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, dry contacts, and no-neutral options.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-sprinkler-timers.html
 Data (JSON): https://themisreviews.com/zigbee-sprinkler-timers.json  
 Data (CSV): https://themisreviews.com/zigbee-sprinkler-timers.csv
 
+## Quick answer
+
+Our top pick is the SONOFF Hydro ONE (SWV-ZFU) at $36.90, rated 3.9 stars from 49 Amazon reviews (prices checked Dec 4, 2026).
+
+- Best Overall: [SONOFF Hydro ONE (SWV-ZFU)](https://www.amazon.com/dp/B0H3L2JVZP?tag=themisreviews-20&linkCode=ll1), $36.90, 3.9 stars (49 reviews). The most complete Zigbee hose timer: flow meter, weather adjustments, and leak and frost alerts.
+- Best Budget: [SONOFF Hydro ONE Lite (SWV-ZNU)](https://www.amazon.com/dp/B0H3LB7234?tag=themisreviews-20&linkCode=ll1), $24.90, 3.8 stars (36 reviews). The Hydro ONE without the flow meter, for $24.90.
+- Best Two-Zone: [SONOFF Hydro DUO (SWV-ZF2U)](https://www.amazon.com/dp/B0H4VC5XRQ?tag=themisreviews-20&linkCode=ll1), $46.50, 3.5 stars (21 reviews). Two zones with six schedules each and a flow meter.
+
 Zigbee hose timers are a small category. We scored the ones on Amazon on rating, review volume, and features: zones, flow metering, and brass inlets.
 
 ## Ranking

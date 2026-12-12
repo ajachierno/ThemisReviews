@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-flush-mount-lights.html
 Data (JSON): https://themisreviews.com/wifi-flush-mount-lights.json  
 Data (CSV): https://themisreviews.com/wifi-flush-mount-lights.csv
 
+## Quick answer
+
+Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Govee Smart Ceiling Light 12-inch](https://www.amazon.com/dp/B0CRV5F1VB?tag=themisreviews-20&linkCode=ll1), $49.98, 4.5 stars (2,102 reviews). A bright, cheap ceiling light with a color halo and Matter.
+- Best Budget: [BLNAN 13-inch Smart RGB Flush Mount](https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1), $38.89, 4.4 stars (270 reviews). An ultra-slim fixture for low or popcorn ceilings.
+- Best Premium: [Govee Smart Ceiling Light 15-inch](https://www.amazon.com/dp/B0F1N5HPVH?tag=themisreviews-20&linkCode=ll1), $99.99, 4.6 stars (609 reviews). Nearly twice the light of the 12-inch, with segmented color across the whole face.
+
 We pulled the smart flush mount ceiling lights on Amazon and scored them on rating, review volume, and features: brightness, color and tunable white, and voice control.
 
 ## Ranking

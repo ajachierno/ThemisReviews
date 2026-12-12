@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/thread-motion-sensors.html
 Data (JSON): https://themisreviews.com/thread-motion-sensors.json  
 Data (CSV): https://themisreviews.com/thread-motion-sensors.csv
 
+## Quick answer
+
+Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,053 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,053 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
+- Best Budget: [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1), $19.99, 3.6 stars (53 reviews). A night light that also works as a motion sensor and Thread repeater.
+
 We pulled the motion sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
 ## Ranking

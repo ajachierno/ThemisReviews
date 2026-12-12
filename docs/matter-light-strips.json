@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 101 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H6MDZC4R",
+    "name": "Govee COB Strip Lights 2 32.8 ft",
+    "price": 134.99,
+    "rating": 4.5,
+    "reviews_count": 101,
+    "reason": "Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.",
+    "amazon_url": "https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FQ5GXB6H",
+    "name": "SwitchBot LED Strip Light 16.4 ft (Matter)",
+    "price": 33.99,
+    "rating": 4.4,
+    "reviews_count": 329,
+    "reason": "A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0DL9G5F5R",
+    "name": "Govee RGBIC Neon 32.8 ft (Matter)",
+    "price": 105.99,
+    "rating": 4.6,
+    "reviews_count": 1366,
+    "reason": "A long Matter strip with smooth neon light and plenty of effects.",
+    "amazon_url": "https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the eero 7 (2-pack) at $284.99, rated 4.4 stars from 2,352 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D9555PBN",
+    "name": "eero 7 (2-pack)",
+    "price": 284.99,
+    "rating": 4.4,
+    "reviews_count": 2352,
+    "reason": "Wi-Fi 7 from eero for multi-gig internet plans.",
+    "amazon_url": "https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Wi-Fi 7",
+    "asin": "B0DKVDZXSN",
+    "name": "TP-Link Deco 7 BE5000",
+    "price": 249.98,
+    "rating": 4.3,
+    "reviews_count": 2426,
+    "reason": "Affordable Wi-Fi 7 with 2.5G Ethernet backhaul.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best High-End",
+    "asin": "B0CN8QLS4K",
+    "name": "TP-Link Deco 7 Pro BE10000 (3-pack)",
+    "price": 396.49,
+    "rating": 4.2,
+    "reviews_count": 1395,
+    "reason": "The most capable mesh here, with a 10G WAN and four 2.5G ports.",
+    "amazon_url": "https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

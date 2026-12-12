@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-presence-sensors.html
 Data (JSON): https://themisreviews.com/wifi-presence-sensors.json  
 Data (CSV): https://themisreviews.com/wifi-presence-sensors.csv
 
+## Quick answer
+
+Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1), $22.99, 4.4 stars (60 reviews). A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.
+- Best for Home Assistant: [Akamatis Litos v3](https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1), $26.99, 4.4 stars (47 reviews). Akamatis's newer sensor adds a proper ambient light sensor.
+
 We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review volume, and features: zones, local Home Assistant support, and extra sensors.
 
 ## Ranking

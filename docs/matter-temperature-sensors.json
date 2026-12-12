@@ -33,6 +33,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $88.39, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CCP6HLN5",
+    "name": "SwitchBot 4 outdoor sensors + Hub 2 (Matter)",
+    "price": 88.39,
+    "rating": 4.2,
+    "reviews_count": 10505,
+    "reason": "Four weatherproof sensors and the hub that brings them into Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Outdoor",
+    "asin": "B0D81BVH6P",
+    "name": "Eve Weather (Matter)",
+    "price": 84.34,
+    "rating": 3.8,
+    "reviews_count": 82,
+    "reason": "An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.",
+    "amazon_url": "https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D817K9TL",
+    "name": "Eve Weather (Matter), reseller listing",
+    "reason": "This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.",
+    "amazon_url": "https://www.amazon.com/dp/B0D817K9TL?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

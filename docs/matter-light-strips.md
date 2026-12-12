@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-light-strips.html
 Data (JSON): https://themisreviews.com/matter-light-strips.json  
 Data (CSV): https://themisreviews.com/matter-light-strips.csv
 
+## Quick answer
+
+Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 101 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1), $134.99, 4.5 stars (101 reviews). Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
+- Best Budget: [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (329 reviews). A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.
+- Best Premium: [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1), $105.99, 4.6 stars (1,366 reviews). A long Matter strip with smooth neon light and plenty of effects.
+
 We pulled the LED light strips on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

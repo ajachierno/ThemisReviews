@@ -33,6 +33,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Genie StealthDrive Connect 7155-TKV at $336.45, rated 4.4 stars from 5,111 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07SKCGMY7",
+    "name": "Genie StealthDrive Connect 7155-TKV",
+    "price": 336.45,
+    "rating": 4.4,
+    "reviews_count": 5111,
+    "reason": "The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.",
+    "amazon_url": "https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FQYM9DQS",
+    "name": "Chamberlain Belt Drive myQ Opener 1/2 HP",
+    "price": 219.0,
+    "rating": 4.4,
+    "reviews_count": 235,
+    "reason": "A quiet myQ opener with battery backup for standard doors.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best with Camera",
+    "asin": "B0FQYSF58M",
+    "name": "Chamberlain Belt Drive myQ Opener 3/4 HP with camera",
+    "price": 255.59,
+    "rating": 4.3,
+    "reviews_count": 307,
+    "reason": "A camera in the opener lets you check the garage from the myQ app.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0C7K97GX2",
+    "name": "Chamberlain Wall Mount myQ Opener",
+    "price": 530.2,
+    "rating": 4.5,
+    "reviews_count": 658,
+    "reason": "Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.",
+    "amazon_url": "https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0G1FWWCPT",
+    "name": "LiftMaster 6690L",
+    "reason": "A $532.50 opener that can't be installed out of the box.",
+    "amazon_url": "https://www.amazon.com/dp/B0G1FWWCPT?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/z-wave-controllers.html
 Data (JSON): https://themisreviews.com/z-wave-controllers.json  
 Data (CSV): https://themisreviews.com/z-wave-controllers.csv
 
+## Quick answer
+
+Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 188 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (188 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
+- Best for Home Assistant: [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1), $39.95, 4.4 stars (100 reviews). An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
+- Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $229.95, 3.8 stars (421 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
+
 We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them on rating, review volume, and features: 800 Series chips with Long Range, all-in-one hubs that need no extra computer, and extra radios. The table shows whether each is a stick or a hub.
 
 ## Ranking

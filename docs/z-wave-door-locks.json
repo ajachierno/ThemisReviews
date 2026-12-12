@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DWGXFS8H",
+    "name": "Kwikset HomeConnect 620",
+    "price": 114.0,
+    "rating": 4.1,
+    "reviews_count": 388,
+    "reason": "The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GT9NHTNB",
+    "name": "ULTRALOQ Bolt Z-Wave",
+    "price": 149.99,
+    "rating": 4.3,
+    "reviews_count": 64,
+    "reason": "A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.",
+    "amazon_url": "https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Long Range",
+    "asin": "B0DTBJJ8KR",
+    "name": "Kwikset HomeConnect 918",
+    "price": 213.0,
+    "rating": 4.0,
+    "reviews_count": 90,
+    "reason": "Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.",
+    "amazon_url": "https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Fingerprint",
+    "asin": "B0D97134GL",
+    "name": "Yale Z-Wave fingerprint deadbolt",
+    "price": 229.99,
+    "rating": 3.4,
+    "reviews_count": 57,
+    "reason": "Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.",
+    "amazon_url": "https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

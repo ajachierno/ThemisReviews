@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo P316M Smart Power Strip at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F5LNYTR7",
+    "name": "Tapo P316M Smart Power Strip",
+    "price": 44.99,
+    "rating": 4.5,
+    "reviews_count": 388,
+    "reason": "Matter and energy monitoring on every outlet, for less than the Kasa.",
+    "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CYGSFFFW",
+    "name": "Tapo P306 Outlet Extender",
+    "price": 34.99,
+    "rating": 4.5,
+    "reviews_count": 679,
+    "reason": "A wall-plug extender with smart outlets and smart USB ports, and HomeKit.",
+    "amazon_url": "https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

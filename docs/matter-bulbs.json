@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DN63SFWL",
+    "name": "Aqara LED Bulb T2",
+    "price": 23.99,
+    "rating": 4.1,
+    "reviews_count": 246,
+    "reason": "The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.",
+    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CFG9SHPQ",
+    "name": "Tapo L535E (2-pack)",
+    "price": 18.99,
+    "rating": 4.3,
+    "reviews_count": 1724,
+    "reason": "A bright Matter bulb that's cheap per bulb, from a brand with a solid app.",
+    "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Bright Bulb",
+    "asin": "B0CW1RBHGS",
+    "name": "Linkind Matter 1600 lm",
+    "price": 22.0,
+    "rating": 4.6,
+    "reviews_count": 179,
+    "reason": "The brightest Matter bulb here, for rooms with one main light.",
+    "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

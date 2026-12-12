@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/wifi-smart-displays.html
 Data (JSON): https://themisreviews.com/wifi-smart-displays.json  
 Data (CSV): https://themisreviews.com/wifi-smart-displays.csv
 
+## Quick answer
+
+Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,150 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (10,150 reviews). The best all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
+- Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (74,742 reviews). A cheap, compact display for nightstands and desks.
+- Best for Kitchens: [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1), $154.99, 4.2 stars (10,150 reviews). The bigger Echo Show with a Full HD screen, for watching shows and cameras.
+- Best Control Panel: [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1), $129.99, 3.9 stars (1,872 reviews). Not a TV, but a wall-mounted smart home control panel for Alexa homes.
+- Skip: Google Nest Hub Max (Japan model). It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for $299.99.
+
 We pulled the smart displays selling on Amazon and scored them on rating, review volume, and features: screen size, a built-in smart home hub, and a camera for video calls.
 
 ## Ranking

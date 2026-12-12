@@ -340,6 +340,7 @@ def write_page_json(site, proto, sub, cat, ranked, canonical):
         "scoring": {"scale": "0-100", "weights": cat["weights"], "feature_weights": cat.get("feature_weights", {}),
                     "reviews_ceiling": listing_age.review_ceiling(cat, 20000),
                     "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.", "method_url": f"{base}/how-we-rank.html"},
+        "quick_answer": quick_answer(site, cat, ranked),
         "awards": awards,
         "systems_note": cat.get("systems_note"),
         "products": [_agent_product(p, site, canonical, sub["slug"]) for p in ranked],
@@ -1043,6 +1044,46 @@ def render_avoid(avoid, site, noun):
   </section>"""
 
 
+def quick_answer(site, cat, ranked):
+    """The page's answer in a few dated lines: each award winner with price, rating and a one-line
+    reason, plus the listing to avoid. Shown at the top of the page and copied into the JSON and
+    markdown twins, so a person or an agent gets the answer without reading the whole page."""
+    by_asin = {p["asin"]: p for p in ranked}
+    picks = []
+    for a in cat.get("awards", []):
+        p = by_asin.get(a["asin"])
+        if not p:
+            continue
+        picks.append({"label": a["label"], "asin": p["asin"], "name": f"{p['brand']} {p['model']}",
+                      "price": p.get("price"), "rating": p.get("rating"), "reviews_count": p.get("reviews_count"),
+                      "reason": p.get("verdict") or a.get("why"), "amazon_url": amazon_url(site, p["asin"])})
+    avoid = [{"asin": a["asin"], "name": f"{a['brand']} {a['model']}", "reason": a.get("verdict"),
+              "amazon_url": amazon_url(site, a["asin"])} for a in cat.get("avoid", [])]
+    lead = ""
+    if picks:
+        top = picks[0]
+        lead = (f"Our top pick is the {top['name']} at {money(top['price'])}, rated {top['rating']} stars "
+                f"from {top['reviews_count']:,} Amazon reviews (prices checked {nice_date(cat['data_captured'])}).")
+    return {"as_of": cat["data_captured"], "lead": lead, "picks": picks, "avoid": avoid}
+
+
+def render_quick_answer(qa):
+    if not qa["picks"]:
+        return ""
+    rows = "".join(
+        f'<li><b>{esc(p["label"])}:</b> <a href="{p["amazon_url"]}" target="_blank" rel="sponsored nofollow noopener">'
+        f'{esc(p["name"])}</a>, {money(p["price"])}, {p["rating"]} stars ({p["reviews_count"]:,} reviews). '
+        f'{esc(p["reason"] or "")}</li>' for p in qa["picks"])
+    rows += "".join(f'<li><b>Skip:</b> <a href="#avoid-{esc(a["asin"])}">{esc(a["name"])}</a>. {esc(a["reason"] or "")}</li>'
+                    for a in qa["avoid"])
+    return f"""
+  <section class="quick-answer" id="quick-answer" aria-label="Quick answer">
+    <h2>Quick answer</h2>
+    <p>{esc(qa['lead'])}</p>
+    <ul>{rows}</ul>
+  </section>"""
+
+
 def render_sibling_links(proto, cat):
     """Links to the other finished review pages for the same protocol (e.g. Z-Wave switches <-> dimmers)."""
     links = [f'<a class="sub-link" href="{esc(s["slug"])}.html">{esc(s["title"])} <span class="arrow">&rarr;</span></a>'
@@ -1232,6 +1273,7 @@ def build_category(site, proto, sub):
     <p class="intro">{esc(cat['intro'])}</p>
     {render_updated(cat.get('updated', cat['data_captured']), cat['data_captured'], cat.get('changes'))}
   </section>
+  {render_quick_answer(quick_answer(site, cat, ranked))}
   {jump}
   <section id="picks">
     <h2>Our picks</h2>
@@ -3084,7 +3126,15 @@ header.hol-head .banner::after{content:"";display:block;height:10px;background:v
 .home-head .site-search{order:2}
 """
 
-CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)")
+QUICK_ANSWER_CSS = """
+/* quick answer block at the top of each ranking page */
+.quick-answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:14px 18px;margin:14px 0 18px}
+.quick-answer h2{margin:0 0 6px;font-size:1.1rem}
+.quick-answer p{margin:0 0 8px;max-width:75ch}
+.quick-answer ul{margin:0;padding-left:18px} .quick-answer li{margin:4px 0;max-width:80ch}
+.quick-answer a{color:var(--gold-ink)}
+"""
+CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS
 CSS_VERSION = hashlib.md5(CSS.encode('utf-8')).hexdigest()[:8]
 
 if __name__ == "__main__":

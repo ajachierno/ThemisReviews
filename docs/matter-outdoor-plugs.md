@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-outdoor-plugs.html
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
 Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
+## Quick answer
+
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,170 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
+- Best Budget: [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,846 reviews). A cheap single-outlet Matter plug with thousands of reviews.
+- Best for Holiday Lights: [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1), $25.99, 4.7 stars (64 reviews). A well-rated two-outlet Matter plug, sold by Amazon.
+
 We pulled the outdoor smart plugs on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

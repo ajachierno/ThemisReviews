@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Reolink Elite Floodlight Wi-Fi 4K at $269.99, rated 4.2 stars from 551 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F7XHV4DZ",
+    "name": "Reolink Elite Floodlight Wi-Fi 4K",
+    "price": 269.99,
+    "rating": 4.2,
+    "reviews_count": 551,
+    "reason": "The most capable here: 4K across 180 degrees and no monthly fees.",
+    "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C9W1K5Y8",
+    "name": "Wyze Floodlight Camera v2",
+    "price": 74.95,
+    "rating": 4.2,
+    "reviews_count": 3117,
+    "reason": "Bright, sharp, and records around the clock to a microSD card for free.",
+    "amazon_url": "https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best High-Resolution",
+    "asin": "B0B9TTCVS8",
+    "name": "Wyze Floodlight Camera Pro",
+    "price": 109.98,
+    "rating": 4.2,
+    "reviews_count": 1985,
+    "reason": "Wyze's Pro adds 2.5K video and three aimable light panels.",
+    "amazon_url": "https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

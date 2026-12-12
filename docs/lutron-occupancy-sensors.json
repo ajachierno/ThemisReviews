@@ -31,6 +31,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 965 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B084CMPWST",
+    "name": "Lutron Caseta Occupancy Sensor (auto on/off)",
+    "price": 54.95,
+    "rating": 4.5,
+    "reviews_count": 965,
+    "reason": "Walk in and the lights come on; leave and they go off.",
+    "amazon_url": "https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Bedrooms",
+    "asin": "B084CMP3Q6",
+    "name": "Lutron Caseta Vacancy Sensor (manual on, auto off)",
+    "price": 54.95,
+    "rating": 4.1,
+    "reviews_count": 26,
+    "reason": "Only turns lights off, so nobody gets blinded at night.",
+    "amazon_url": "https://www.amazon.com/dp/B084CMP3Q6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

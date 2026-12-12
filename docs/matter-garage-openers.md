@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/matter-garage-openers.html
 Data (JSON): https://themisreviews.com/matter-garage-openers.json  
 Data (CSV): https://themisreviews.com/matter-garage-openers.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $44.99, rated 4.0 stars from 85 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot Smart Garage Door Opener with Remote (Matter)](https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1), $44.99, 4.0 stars (85 reviews). The same controller plus a handheld remote for family members.
+- Best No-Wiring Install: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). Installs with your existing remote, so there's nothing to wire to the opener.
+
 We pulled the smart garage door controllers on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B082TX3CV1",
+    "name": "HBN Outdoor Remote Control Outlets",
+    "price": 12.99,
+    "rating": 4.5,
+    "reviews_count": 9810,
+    "reason": "The outdoor pick: weatherproof, 15 A, and handles small motors.",
+    "amazon_url": "https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09X2W2TRT",
+    "name": "DEWENWILS Indoor Remote Outlet 15 A",
+    "price": 8.99,
+    "rating": 4.7,
+    "reviews_count": 3012,
+    "reason": "A 15 A remote outlet for heaters, fans, and bigger loads.",
+    "amazon_url": "https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Whole-Room Kit",
+    "asin": "B01N23GRYD",
+    "name": "BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)",
+    "price": 26.99,
+    "rating": 4.7,
+    "reviews_count": 29957,
+    "reason": "The bigger BN-LINK kit, with a second remote.",
+    "amazon_url": "https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-repeaters.html
 Data (JSON): https://themisreviews.com/zigbee-repeaters.json  
 Data (CSV): https://themisreviews.com/zigbee-repeaters.csv
 
+## Quick answer
+
+Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 184 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1), $29.49, 4.5 stars (184 reviews). The simplest fix for Zigbee dead spots.
+- Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (278 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
+- Best Multi-Use: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $14.99, 4.4 stars (81 reviews). The newer plug, with an enhanced radio for repeating.
+
 We pulled the Zigbee repeaters and range extenders on Amazon and scored them on rating, review volume, and features: Zigbee 3.0 support, hub compatibility, and size.
 
 ## Ranking

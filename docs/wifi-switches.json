@@ -32,6 +32,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Kasa HS210 kit at $25.99, rated 4.6 stars from 20,005 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07724HNTX",
+    "name": "Kasa HS210 kit",
+    "price": 25.99,
+    "rating": 4.6,
+    "reviews_count": 20005,
+    "reason": "The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.",
+    "amazon_url": "https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DHYLF7PQ",
+    "name": "Tapo S500 (4-pack)",
+    "price": 42.99,
+    "rating": 4.6,
+    "reviews_count": 904,
+    "reason": "TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.",
+    "amazon_url": "https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for 3-Way",
+    "asin": "B0D2X8HCQD",
+    "name": "MOES Smart toggle switch",
+    "price": 24.99,
+    "rating": 3.7,
+    "reviews_count": 79,
+    "reason": "One of the few Wi-Fi switches with a real toggle that stays in place, and it handles 3-way.",
+    "amazon_url": "https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CGMWH2XV",
+    "name": "Bkiyougo 10A wireless smart switch (2-pack)",
+    "reason": "It's listed as a Wi-Fi light switch, but it's a bare relay module meant to be wired into a circuit, and its own ratings don't agree with each other.",
+    "amazon_url": "https://www.amazon.com/dp/B0CGMWH2XV?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

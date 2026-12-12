@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SONOFF AirGuard CO2 SAWF-08P at $49.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best for CO2",
+    "asin": "B0G2WDPB29",
+    "name": "SONOFF AirGuard CO2 SAWF-08P",
+    "price": 49.9,
+    "rating": 4.3,
+    "reviews_count": 217,
+    "reason": "A real NDIR CO2 meter that shows up in Apple Home, Google Home, and Home Assistant.",
+    "amazon_url": "https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Particles",
+    "asin": "B0G2W4FVQF",
+    "name": "SONOFF SAWF-07P",
+    "price": 39.9,
+    "rating": 3.8,
+    "reviews_count": 219,
+    "reason": "A particle monitor for smoke and cooking, with Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best for CO2",

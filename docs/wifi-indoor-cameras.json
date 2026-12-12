@@ -32,6 +32,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,007 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D7XPXCSL",
+    "name": "Tapo C211 (2-pack)",
+    "price": 44.99,
+    "rating": 4.5,
+    "reviews_count": 24007,
+    "reason": "The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.",
+    "amazon_url": "https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BXMSS8Z7",
+    "name": "Kasa EC71",
+    "price": 20.99,
+    "rating": 4.4,
+    "reviews_count": 34580,
+    "reason": "A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.",
+    "amazon_url": "https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Alexa",
+    "asin": "B0DJVGZQW7",
+    "name": "eufy Indoor Cam E30 (4K)",
+    "price": 59.99,
+    "rating": 4.4,
+    "reviews_count": 2654,
+    "reason": "4K with pan, local storage, no subscription, and Apple HomeKit support.",
+    "amazon_url": "https://www.amazon.com/dp/B0DJVGZQW7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best No Subscription",
+    "asin": "B07X81M2D2",
+    "name": "Reolink E1 (4MP)",
+    "price": 35.99,
+    "rating": 4.2,
+    "reviews_count": 18970,
+    "reason": "The camera for local-control fans: ONVIF and RTSP streams, local storage, and Home Assistant support.",
+    "amazon_url": "https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CTYB76JF",
+    "name": "Funstorm B11 \"4K\" mini cam",
+    "reason": "It promises 4K and 100 days on a battery for $26.98, but never names its app and offers only a cloud storage trial.",
+    "amazon_url": "https://www.amazon.com/dp/B0CTYB76JF?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

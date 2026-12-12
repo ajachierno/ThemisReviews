@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/wifi-fan-controls.html
 Data (JSON): https://themisreviews.com/wifi-fan-controls.json  
 Data (CSV): https://themisreviews.com/wifi-fan-controls.csv
 
+## Quick answer
+
+Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,431 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1), $61.55, 4.4 stars (1,431 reviews). Two Treatlife combos for two fans.
+
 We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, review volume, and features: separate fan and light control, speeds, and voice assistants.
 
 ## Ranking

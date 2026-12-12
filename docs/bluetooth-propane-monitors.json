@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the Mopeka Pro Check at $59.39, rated 4.3 stars from 2,868 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09J6MXJKT",
+    "name": "Mopeka Pro Check",
+    "price": 59.39,
+    "rating": 4.3,
+    "reviews_count": 2868,
+    "reason": "The standard for grill and RV tanks: it reads the level through the steel.",
+    "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0C7HJ9J14",
+    "name": "Mopeka Pro Check Universal",
+    "price": 65.69,
+    "rating": 4.3,
+    "reviews_count": 1031,
+    "reason": "Mopeka's universal sensor with up to five years of battery.",
+    "amazon_url": "https://www.amazon.com/dp/B0C7HJ9J14?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Tanks",
+    "asin": "B0BKLFQ3CL",
+    "name": "Mopeka PRO+ Long-Range",
+    "price": 199.99,
+    "rating": 4.0,
+    "reviews_count": 16,
+    "reason": "For big home tanks out in the yard.",
+    "amazon_url": "https://www.amazon.com/dp/B0BKLFQ3CL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Anywhere Alerts",
+    "asin": "B0FCPN9JLW",
+    "name": "Mopeka PRO+ Cellular and Bluetooth",
+    "price": 199.99,
+    "rating": 4.0,
+    "reviews_count": 16,
+    "reason": "Checks your home tank from anywhere, with no Wi-Fi needed.",
+    "amazon_url": "https://www.amazon.com/dp/B0FCPN9JLW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

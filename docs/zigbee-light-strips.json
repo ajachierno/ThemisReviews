@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GNTQR5S1",
+    "name": "Philips Hue Flux 16 ft",
+    "price": 109.99,
+    "rating": 4.4,
+    "reviews_count": 98,
+    "reason": "Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.",
+    "amazon_url": "https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D326FYQ4",
+    "name": "Philips Hue Solo Lightstrip 16 ft",
+    "price": 69.79,
+    "rating": 4.3,
+    "reviews_count": 1240,
+    "reason": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
+    "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0FQLNRJCG",
+    "name": "Philips Hue OmniGlow 9.8 ft",
+    "price": 127.47,
+    "rating": 4.5,
+    "reviews_count": 186,
+    "reason": "Hue's premium micro-LED strip, which shows an even line of light with no visible dots.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09PDZN5S7",
+    "name": "XXK \"LM052\" Zigbee controller",
+    "reason": "It's sold as an LM052 controller, but the bullets describe \"our LM053 controller,\" so you can't be sure what ships.",
+    "amazon_url": "https://www.amazon.com/dp/B09PDZN5S7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

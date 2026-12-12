@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,434 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09YHBHP8T",
+    "name": "SURAIELEC Wireless light switch kit",
+    "price": 19.99,
+    "rating": 4.6,
+    "reviews_count": 1434,
+    "reason": "A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.",
+    "amazon_url": "https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B087443H8K",
+    "name": "Thinkbee Add-on wireless switch",
+    "price": 11.99,
+    "rating": 4.8,
+    "reviews_count": 224,
+    "reason": "An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.",
+    "amazon_url": "https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Battery-Free",
+    "asin": "B0CW9XNFPK",
+    "name": "cerhot Self-powered kinetic switch kit",
+    "price": 32.99,
+    "rating": 4.9,
+    "reviews_count": 21,
+    "reason": "The press itself powers the switch, so there's no battery to replace. Good for bathrooms and spots you'll forget about.",
+    "amazon_url": "https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FB3Z54F1",
+    "name": "Sunmerit Wireless dimmer switch kit",
+    "reason": "The listing can't keep its story straight about how this kit connects, and its own spec table rates it far below the loads it advertises.",
+    "amazon_url": "https://www.amazon.com/dp/B0FB3Z54F1?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

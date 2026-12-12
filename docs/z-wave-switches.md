@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/z-wave-switches.html
 Data (JSON): https://themisreviews.com/z-wave-switches.json  
 Data (CSV): https://themisreviews.com/z-wave-switches.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 4, 2026).
+
+- Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (214 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
+- Best Budget: [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1), $24.99, 3.9 stars (98 reviews). The cheapest way into 800 Series Long Range. Flying leads make it easy to connect with wire nuts.
+- Skip: Ecolink STLS2-ZWAVE5. Despite "Smart Switch" in the title, this isn't an in-wall switch. It's a battery-powered motor that clips over your existing toggle and flips it.
+
 We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each listing's specs, and scored them on rating, review volume, and the features that matter on a Z-Wave network: 800 Series Long Range radios, 3-way support without extra hardware, and S2 security. Dimmers get their own page.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-power-stations.html
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
 Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
+## Quick answer
+
+Our top pick is the EcoFlow DELTA 3 Classic at $529.00, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $529.00, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
+- Best Budget: [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1), $499.00, 4.5 stars (1,958 reviews). A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.
+- Best for Home Backup: [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1), $899.00, 4.6 stars (716 reviews). Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
+
 We pulled the portable power stations on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, output, fast charging, and UPS switchover.
 
 ## Ranking

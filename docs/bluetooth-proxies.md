@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/bluetooth-proxies.html
 Data (JSON): https://themisreviews.com/bluetooth-proxies.json  
 Data (CSV): https://themisreviews.com/bluetooth-proxies.csv
 
+## Quick answer
+
+Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $17.99, rated 4.7 stars from 582 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1), $17.99, 4.7 stars (582 reviews). Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.
+- Best Budget: [Aitrip ESP-WROOM-32 board](https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1), $16.99, 4.4 stars (1,294 reviews). The most-reviewed generic ESP32 board here.
+- Best Ethernet (PoE): [UeeKKoo ESP32-S3 PoE Ethernet board](https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1), $30.71, 4.6 stars (51 reviews). An ESP32-S3 with wired Ethernet and a PoE option, so Bluetooth gets the radio to itself.
+
 We pulled the ESP32 boards on Amazon that work as ESPHome Bluetooth proxies and scored them on rating, review volume, and features: a case, Ethernet or PoE, and USB-C.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-desk-lamps.html
 Data (JSON): https://themisreviews.com/wifi-desk-lamps.json  
 Data (CSV): https://themisreviews.com/wifi-desk-lamps.csv
 
+## Quick answer
+
+Our top pick is the Govee Cordless Table Lamp Classic at $79.99, rated 4.2 stars from 227 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1), $79.99, 4.2 stars (227 reviews). Carry it to the patio or dinner table; it charges over USB-C.
+- Best Budget: [Hifree Smart Table Lamp](https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1), $26.99, 4.3 stars (1,527 reviews). A simple night lamp for a kid's room, controlled by touch, voice, or app.
+- Best Cordless: [Govee Table Lamp 2 Pro x Sound by JBL](https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1), $119.99, 4.0 stars (590 reviews). A party lamp with a built-in speaker and fast music sync.
+
 We pulled the smart desk and table lamps on Amazon and scored them on rating, review volume, and features: tunable white, color, brightness, and voice control.
 
 ## Ranking

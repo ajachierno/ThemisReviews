@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B082KGF6FX",
+    "name": "Reolink RLK16-800B8 (16-channel, 8 x 4K)",
+    "price": 1069.99,
+    "rating": 4.4,
+    "reviews_count": 1593,
+    "reason": "A large-property system with room to double the cameras.",
+    "amazon_url": "https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CF9Y9WMK",
+    "name": "Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)",
+    "price": 349.99,
+    "rating": 4.2,
+    "reviews_count": 554,
+    "reason": "Six pan-tilt cameras that follow people, for $349.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best 4K",
+    "asin": "B07W4WBKKJ",
+    "name": "Reolink RLK8-800B6 (8-channel, 6 x 4K)",
+    "price": 755.99,
+    "rating": 4.4,
+    "reviews_count": 918,
+    "reason": "Six 4K cameras for faces and plates at a distance.",
+    "amazon_url": "https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

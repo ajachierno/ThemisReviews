@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-garage-openers.html
 Data (JSON): https://themisreviews.com/wifi-garage-openers.json  
 Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
+## Quick answer
+
+Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (690 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
+- Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (3,981 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
+- Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (224 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
+- Best Matter Pick: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). A Matter opener that presses a spare remote instead of wiring to the motor, so brand lock-in doesn't matter.
+
 We pulled the best-selling smart garage door controllers on Amazon and scored them on rating, review volume, and features: door position sensors, Apple Home support, and Matter. Matter models here use Wi-Fi, so they belong on this page too.
 
 ## Ranking

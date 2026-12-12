@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-water-monitors.html
 Data (JSON): https://themisreviews.com/wifi-water-monitors.json  
 Data (CSV): https://themisreviews.com/wifi-water-monitors.csv
 
+## Quick answer
+
+Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 413 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1), $279.98, 4.5 stars (413 reviews). Catches the tiniest leaks and closes the main line automatically.
+- Best with Shutoff: [Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)](https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1), $608.00, 3.9 stars (2,363 reviews). The best-known whole-home shutoff, sized for 1-inch pipes.
+- Best Budget: [GreenVation Water Flow Monitor and Valve (3/4 in)](https://www.amazon.com/dp/B0HHH9DYGP?tag=themisreviews-20&linkCode=ll1), $119.99, 4.6 stars (23 reviews). The cheapest monitor here that can also close the water.
+
 We pulled the smart water monitors on Amazon and scored them on rating, review volume, and features: leak detection, automatic shutoff, and plumbing-free installation.
 
 ## Ranking

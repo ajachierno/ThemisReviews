@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-switches.html
 Data (JSON): https://themisreviews.com/zigbee-switches.json  
 Data (CSV): https://themisreviews.com/zigbee-switches.csv
 
+## Quick answer
+
+Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (67 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
+- Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.6 stars (95 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
+- Skip: Youngzuth 3way Zigbee switch. The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.
+
 We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.
 
 ## Ranking

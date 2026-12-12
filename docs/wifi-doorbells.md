@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-doorbells.html
 Data (JSON): https://themisreviews.com/wifi-doorbells.json  
 Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
+## Quick answer
+
+Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,410 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $89.99, 4.4 stars (2,410 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
+- Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $44.99, 4.3 stars (3,993 reviews). A no-subscription battery doorbell with 8 GB of local storage.
+- Skip: Orbitell M52. It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.
+
 We pulled the best-selling video doorbells on Amazon and scored them on rating, review volume, and features: local storage, wired or battery power, and resolution.
 
 ## Ranking

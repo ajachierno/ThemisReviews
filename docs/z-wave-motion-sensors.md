@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/z-wave-motion-sensors.html
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
 Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
+- Best Multi-Sensor: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.6 stars (127 reviews). A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.
+
 We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, extra sensors like temperature and light, and pet immunity.
 
 ## Ranking

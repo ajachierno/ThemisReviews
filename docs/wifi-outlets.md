@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-outlets.html
 Data (JSON): https://themisreviews.com/wifi-outlets.json  
 Data (CSV): https://themisreviews.com/wifi-outlets.csv
 
+## Quick answer
+
+Our top pick is the Tapo P210M at $20.99, rated 4.4 stars from 453 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (453 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
+- Best Budget: [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.3 stars (286 reviews). One of the cheapest two-socket smart outlets here, and tamper resistant.
+- Best With Energy Monitoring: [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1), $79.99, 4.6 stars (40 reviews). Six energy-monitoring outlets for about $13 each, without Matter.
+- Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $26.19, 4.6 stars (140 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
+
 We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, review volume, and features: individually controlled sockets, USB ports, and tamper resistance.
 
 ## Ranking

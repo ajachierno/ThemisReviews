@@ -32,6 +32,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,165 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D6SX8VLQ",
+    "name": "Amazon Echo Dot Max",
+    "price": 49.99,
+    "rating": 4.3,
+    "reviews_count": 6165,
+    "reason": "The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.",
+    "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Smart Home Hub",
+    "asin": "B0DMQ1QMVV",
+    "name": "Amazon Echo Studio (newest)",
+    "price": 154.99,
+    "rating": 4.0,
+    "reviews_count": 1568,
+    "reason": "Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.",
+    "amazon_url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Bedrooms",
+    "asin": "B0BFCBKXWL",
+    "name": "Amazon Echo Spot (newest)",
+    "price": 44.99,
+    "rating": 4.5,
+    "reviews_count": 47638,
+    "reason": "An Alexa alarm clock with a small screen for nightstands and desks.",
+    "amazon_url": "https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Sound",
+    "asin": "B0BW34LCB8",
+    "name": "Sonos Era 100",
+    "price": 179.0,
+    "rating": 4.4,
+    "reviews_count": 2872,
+    "reason": "The music-first pick: real stereo sound in a compact speaker, with Alexa built in.",
+    "amazon_url": "https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FBCSKRB6",
+    "name": "Google Home speaker (South Korea model)",
+    "reason": "It's a South Korea model with no US wall plug, sold by a reseller for $139.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0FBCSKRB6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

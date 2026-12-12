@@ -33,6 +33,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.4 stars from 842 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0G56QWSSZ",
+    "name": "SONOFF SNZB-02DR2 AirGuard TH",
+    "price": 14.9,
+    "rating": 4.4,
+    "reviews_count": 842,
+    "reason": "A big, readable display with daily highs and lows, and it can show a second room's sensor too.",
+    "amazon_url": "https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FCG88WW6",
+    "name": "SONOFF SNZB-02WD",
+    "price": 19.9,
+    "rating": 4.4,
+    "reviews_count": 653,
+    "reason": "An IP65 waterproof sensor with a display, for greenhouses, bathrooms, and garages.",
+    "amazon_url": "https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FSKHSLB8",
+    "name": "PersianCat Zigbee temperature and humidity sensor",
+    "reason": "The bullets were copied from a door sensor listing, so you can't tell what this temperature sensor actually does.",
+    "amazon_url": "https://www.amazon.com/dp/B0FSKHSLB8?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

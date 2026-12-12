@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-sprinkler-controllers.html
 Data (JSON): https://themisreviews.com/wifi-sprinkler-controllers.json  
 Data (CSV): https://themisreviews.com/wifi-sprinkler-controllers.csv
 
+## Quick answer
+
+Our top pick is the Rachio Rachio 3 (8-zone) at $167.00, rated 4.5 stars from 8,482 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Rachio Rachio 3 (8-zone)](https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1), $167.00, 4.5 stars (8,482 reviews). An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.
+- Best Budget: [HiOazo 4-zone Wi-Fi controller](https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (486 reviews). A $39.99 controller with weather skips and soak cycles for small yards.
+- Best Outdoor: [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1), $96.99, 4.4 stars (6,921 reviews). A weatherproof B-hyve that can hang outside where your old controller was.
+- Best for Big Yards: [Rachio Rachio 3 (16-zone)](https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1), $199.00, 4.5 stars (3,128 reviews). The 16-zone Rachio for large yards with drip lines and many beds.
+
 We pulled the smart sprinkler controllers selling on Amazon and scored them on rating, review volume, and features: weather-based scheduling, zone count, and outdoor rating.
 
 ## Ranking

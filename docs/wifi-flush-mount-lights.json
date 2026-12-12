@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CRV5F1VB",
+    "name": "Govee Smart Ceiling Light 12-inch",
+    "price": 49.98,
+    "rating": 4.5,
+    "reviews_count": 2102,
+    "reason": "A bright, cheap ceiling light with a color halo and Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRV5F1VB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DD7KV38V",
+    "name": "BLNAN 13-inch Smart RGB Flush Mount",
+    "price": 38.89,
+    "rating": 4.4,
+    "reviews_count": 270,
+    "reason": "An ultra-slim fixture for low or popcorn ceilings.",
+    "amazon_url": "https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0F1N5HPVH",
+    "name": "Govee Smart Ceiling Light 15-inch",
+    "price": 99.99,
+    "rating": 4.6,
+    "reviews_count": 609,
+    "reason": "Nearly twice the light of the 12-inch, with segmented color across the whole face.",
+    "amazon_url": "https://www.amazon.com/dp/B0F1N5HPVH?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

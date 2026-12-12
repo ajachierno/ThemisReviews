@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara Smart Thermostat W200 at $119.99, rated 4.2 stars from 292 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0G25F5XC1",
+    "name": "Aqara Smart Thermostat W200",
+    "price": 119.99,
+    "rating": 4.2,
+    "reviews_count": 292,
+    "reason": "A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.",
+    "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FCY3Z1S5",
+    "name": "meross Matter baseboard thermostat",
+    "price": 65.99,
+    "rating": 4.2,
+    "reviews_count": 130,
+    "reason": "A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.",
+    "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Most Capable",
+    "asin": "B0D5BGST5N",
+    "name": "Google Nest Learning Thermostat (4th gen)",
+    "price": 219.99,
+    "rating": 4.4,
+    "reviews_count": 2756,
+    "reason": "Nest's flagship, with a room sensor in the box and Matter for every platform.",
+    "amazon_url": "https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 66 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0H1QWLZTD",
+    "name": "ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock",
+    "price": 32.99,
+    "rating": 4.0,
+    "reviews_count": 66,
+    "reason": "A sleep trainer with personalized plans and surround color lighting.",
+    "amazon_url": "https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FRRXBZ3W",
+    "name": "ANJANK App Smart Sunrise Alarm Clock",
+    "price": 35.99,
+    "rating": 3.8,
+    "reviews_count": 37,
+    "reason": "Separate weekday and weekend alarms, set from anywhere.",
+    "amazon_url": "https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Voice Control",
+    "asin": "B0H3NSFQ5K",
+    "name": "NEEWER NF03 Sunrise Alarm Clock",
+    "price": 56.99,
+    "rating": 3.7,
+    "reviews_count": 64,
+    "reason": "A wake-up light that doubles as a creative RGB lamp.",
+    "amazon_url": "https://www.amazon.com/dp/B0H3NSFQ5K?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0HKVSB8K1",
+    "name": "Dekala Arches Gradual Sunrise Alarm Clock",
+    "price": 111.45,
+    "rating": 4.5,
+    "reviews_count": 26,
+    "reason": "A bedside hub that charges your phone and plays music too.",
+    "amazon_url": "https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

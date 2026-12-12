@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-security-systems.html
 Data (JSON): https://themisreviews.com/wifi-security-systems.json  
 Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 
+## Quick answer
+
+Our top pick is the SimpliSafe 8-Piece System at $131.99, rated 4.5 stars from 2,709 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $131.99, 4.5 stars (2,709 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
+- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,205 reviews). A cheap starter alarm for apartments, with 4,205 reviews.
+- Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (32 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
+- Skip: ADT Blu Starter Kit. Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.
+
 We pulled the DIY home security kits on Amazon and scored them on rating, review volume, and features: optional professional monitoring, cellular backup, and smart home support.
 
 ## Ranking

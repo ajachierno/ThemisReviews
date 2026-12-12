@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/wifi-smart-speakers.html
 Data (JSON): https://themisreviews.com/wifi-smart-speakers.json  
 Data (CSV): https://themisreviews.com/wifi-smart-speakers.csv
 
+## Quick answer
+
+Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,165 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (6,165 reviews). The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.
+- Best Smart Home Hub: [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1), $154.99, 4.0 stars (1,568 reviews). Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.
+- Best for Bedrooms: [Amazon Echo Spot (newest)](https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (47,638 reviews). An Alexa alarm clock with a small screen for nightstands and desks.
+- Best Sound: [Sonos Era 100](https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1), $179.00, 4.4 stars (2,872 reviews). The music-first pick: real stereo sound in a compact speaker, with Alexa built in.
+- Skip: Google Home speaker (South Korea model). It's a South Korea model with no US wall plug, sold by a reseller for $139.99.
+
 We pulled the best-selling smart speakers on Amazon and scored them on rating, review volume, and features: a built-in smart home hub, sound quality, and which voice assistant it runs.
 
 ## Ranking

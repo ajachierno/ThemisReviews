@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Aqara FP300 at $39.99, rated 3.6 stars from 1,053 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FG2MD3YP",
+    "name": "Aqara FP300",
+    "price": 39.99,
+    "rating": 3.6,
+    "reviews_count": 1053,
+    "reason": "The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.",
+    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Rated",
+    "asin": "B0G8HN5THR",
+    "name": "meross MS605",
+    "price": 51.99,
+    "rating": 3.8,
+    "reviews_count": 31,
+    "reason": "An IP67 battery presence sensor on Matter over Thread, usable outdoors.",
+    "amazon_url": "https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

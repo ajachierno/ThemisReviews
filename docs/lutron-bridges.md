@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/lutron-bridges.html
 Data (JSON): https://themisreviews.com/lutron-bridges.json  
 Data (CSV): https://themisreviews.com/lutron-bridges.csv
 
+## Quick answer
+
+Our top pick is the Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2) at $224.00, rated 4.7 stars from 171 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2)](https://www.amazon.com/dp/B01AVLTHY2?tag=themisreviews-20&linkCode=ll1), $224.00, 4.7 stars (171 reviews). The Pro bridge with a dimmer, Pico, and wallplate, for Hubitat and other systems that need the integration port.
+- Best Hub Only: [Lutron Caseta Smart Hub (L-BDG2)](https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1), $89.95, 4.6 stars (1,975 reviews). Just the hub, for when you already have Caseta switches or want to pick your own.
+- Best Starter Kit: [Lutron Caseta Smart Dimmer Starter Kit](https://www.amazon.com/dp/B07G5V6M6G?tag=themisreviews-20&linkCode=ll1), $115.03, 4.7 stars (2,707 reviews). A simple way to start Caseta: the hub, a dimmer, and a Pico remote for about $25 more than the hub alone.
+
 Lutron sells only a few Caseta bridges, so this list includes the starter kits that bundle a bridge with dimmers or remotes. We scored each on rating, review volume, and what's in the box.
 
 ## Ranking

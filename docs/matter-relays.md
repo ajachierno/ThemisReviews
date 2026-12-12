@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-relays.html
 Data (JSON): https://themisreviews.com/matter-relays.json  
 Data (CSV): https://themisreviews.com/matter-relays.csv
 
+## Quick answer
+
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,005 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,005 reviews). Two metered channels on Matter, with the most reviews of any multi-channel relay here.
+- Best With Power Metering: [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1), $14.99, 4.4 stars (617 reviews). A metered Matter relay that also extends SwitchBot's Bluetooth range.
+- Best Dry Contact: [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1), $27.99, 4.4 stars (54 reviews). A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
+
 We pulled the relays and in-wall modules on Amazon whose listings name Matter and scored them on rating, review volume, and features.
 
 ## Ranking

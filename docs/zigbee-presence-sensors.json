@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 265 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GZVPQQRX",
+    "name": "SONOFF SNZB-06P24",
+    "price": 24.9,
+    "rating": 4.0,
+    "reviews_count": 265,
+    "reason": "Detects breathing-level movement and lets you set up to seven zones.",
+    "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Battery-Powered",
+    "asin": "B0FG2MD3YP",
+    "name": "Aqara FP300",
+    "price": 39.99,
+    "rating": 3.6,
+    "reviews_count": 1053,
+    "reason": "A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.",
+    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Aqara Homes",
+    "asin": "B0D5QPH3T6",
+    "name": "Aqara FP1E",
+    "price": 39.99,
+    "rating": 4.0,
+    "reviews_count": 516,
+    "reason": "Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.",
+    "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,709 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FDKVJNXB",
+    "name": "PETLIBRO Dockstream 2 Cordless (3 L)",
+    "price": 76.49,
+    "rating": 4.2,
+    "reviews_count": 4709,
+    "reason": "The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.",
+    "amazon_url": "https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0G52BXW5H",
+    "name": "Vacqueen Smart Dog Water Fountain (10 L)",
+    "price": 61.35,
+    "rating": 3.9,
+    "reviews_count": 174,
+    "reason": "A 10 L fountain for big dogs or multi-pet homes.",
+    "amazon_url": "https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Cordless",
+    "asin": "B0FHQC19RV",
+    "name": "PETKIT Eversweet Max 2 Cordless (3 L)",
+    "price": 79.89,
+    "rating": 4.1,
+    "reviews_count": 186,
+    "reason": "A cordless fountain whose parts are dishwasher safe, except the battery pack.",
+    "amazon_url": "https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0GWJ2QWXF",
+    "name": "PETKIT Eversweet Ultra (5 L, AI camera)",
+    "price": 210.99,
+    "rating": 4.2,
+    "reviews_count": 173,
+    "reason": "Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.",
+    "amazon_url": "https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

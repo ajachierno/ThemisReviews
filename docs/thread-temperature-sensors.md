@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/thread-temperature-sensors.html
 Data (JSON): https://themisreviews.com/thread-temperature-sensors.json  
 Data (CSV): https://themisreviews.com/thread-temperature-sensors.csv
 
+## Quick answer
+
+Our top pick is the Aqara Climate Sensor W100 at $39.99, rated 3.8 stars from 148 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1), $39.99, 3.8 stars (148 reviews). A wall-mounted display and scene controller that also measures the room.
+- Best Budget: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (29 reviews). A simple, accurate display sensor for any Matter system.
+
 We pulled the temperature and humidity sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
 ## Ranking

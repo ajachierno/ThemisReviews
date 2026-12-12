@@ -32,6 +32,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Wyze Lock Bolt v2 at $79.00, rated 4.5 stars from 1,682 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FD3WMV2T",
+    "name": "Wyze Lock Bolt v2",
+    "price": 79.0,
+    "rating": 4.5,
+    "reviews_count": 1682,
+    "reason": "A fast fingerprint lock with auto-lock and a USB-C emergency port, for $79.",
+    "amazon_url": "https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F6N86ZTM",
+    "name": "Veise VE012W",
+    "price": 53.99,
+    "rating": 4.3,
+    "reviews_count": 903,
+    "reason": "The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.",
+    "amazon_url": "https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Fingerprint",
+    "asin": "B0DKQQ6Z7Q",
+    "name": "Tapo DL110",
+    "price": 109.93,
+    "rating": 4.5,
+    "reviews_count": 897,
+    "reason": "A 4.5-star lock with a fast fingerprint reader and a rechargeable battery.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for iPhone",
+    "asin": "B09RS1Z1ZN",
+    "name": "Schlage Encode Plus",
+    "price": 284.97,
+    "rating": 4.0,
+    "reviews_count": 936,
+    "reason": "The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.",
+    "amazon_url": "https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

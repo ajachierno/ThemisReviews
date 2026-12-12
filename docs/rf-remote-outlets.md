@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/rf-remote-outlets.html
 Data (JSON): https://themisreviews.com/rf-remote-outlets.json  
 Data (CSV): https://themisreviews.com/rf-remote-outlets.csv
 
+## Quick answer
+
+Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (9,810 reviews). The outdoor pick: weatherproof, 15 A, and handles small motors.
+- Best Budget: [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1), $8.99, 4.7 stars (3,012 reviews). A 15 A remote outlet for heaters, fans, and bigger loads.
+- Best Whole-Room Kit: [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1), $26.99, 4.7 stars (29,957 reviews). The bigger BN-LINK kit, with a second remote.
+
 We pulled the remote control outlet kits on Amazon and scored them on rating, review volume, and features: how many outlets and remotes come in the kit, range, and outdoor use.
 
 ## Ranking

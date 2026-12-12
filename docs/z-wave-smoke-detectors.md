@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/z-wave-smoke-detectors.html
 Data (JSON): https://themisreviews.com/z-wave-smoke-detectors.json  
 Data (CSV): https://themisreviews.com/z-wave-smoke-detectors.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZEN55 DC Signal Sensor (800 Series LR) at $44.95, rated 4.9 stars from 62 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.9 stars (62 reviews). Wires into one interconnected alarm so the whole system reports to your hub.
+
 We pulled the Z-Wave smoke and carbon monoxide alarms on Amazon and scored them on rating, review volume, and features.
 
 ## Ranking

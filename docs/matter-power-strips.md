@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/matter-power-strips.html
 Data (JSON): https://themisreviews.com/matter-power-strips.json  
 Data (CSV): https://themisreviews.com/matter-power-strips.csv
 
+## Quick answer
+
+Our top pick is the Tapo P316M at $44.99, rated 4.5 stars from 372 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo P316M](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (372 reviews). The clear pick: six smart outlets that each report their own energy use.
+- Best for Charging: [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1), $35.99, 3.9 stars (71 reviews). A basic four-outlet Matter strip with USB-C.
+
 We pulled the smart power strips on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

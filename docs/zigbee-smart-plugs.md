@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/zigbee-smart-plugs.html
 Data (JSON): https://themisreviews.com/zigbee-smart-plugs.json  
 Data (CSV): https://themisreviews.com/zigbee-smart-plugs.csv
 
+## Quick answer
+
+Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 278 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (278 reviews). The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
+- Best Budget: [NOUS Zigbee smart plug (energy)](https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1), $11.99, 4.5 stars (43 reviews). A cheap ETL-certified plug with energy monitoring that works with Home Assistant and SmartThings.
+- Best for Hue Homes: [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1), $74.99, 4.7 stars (5,412 reviews). The plug for Hue households, with 5,412 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
+- Skip: Sparkleiot Zigbee mini plug (4-pack). The listing tells you to pair these to Google Home as a Zigbee hub, which no Google device can do, and they're rated well below a standard plug.
+
 We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring, open Zigbee 3.0 pairing, and signal repeating. Plugs are the easiest way to strengthen a Zigbee mesh.
 
 ## Ranking

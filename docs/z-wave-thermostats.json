@@ -31,6 +31,23 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-03",
+  "lead": "Our top pick is the Honeywell T6 Pro Z-Wave (TH6320ZW2003) at $142.99, rated 4.2 stars from 724 Amazon reviews (prices checked Dec 3, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07HFL7R44",
+    "name": "Honeywell T6 Pro Z-Wave (TH6320ZW2003)",
+    "price": 142.99,
+    "rating": 4.2,
+    "reviews_count": 724,
+    "reason": "The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.",
+    "amazon_url": "https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

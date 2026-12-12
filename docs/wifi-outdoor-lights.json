@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,623 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DX1WPB9J",
+    "name": "Govee Permanent Outdoor Lights Pro (200 ft)",
+    "price": 399.99,
+    "rating": 4.2,
+    "reviews_count": 2623,
+    "reason": "The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F1XGYD3W",
+    "name": "Linkind HP5 Permanent Outdoor Lights (100 ft)",
+    "price": 116.99,
+    "rating": 4.2,
+    "reviews_count": 419,
+    "reason": "Tunable-white permanent lights for $40 less than Govee's.",
+    "amazon_url": "https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Premium",
+    "asin": "B0FKGH55C7",
+    "name": "ASAHOM S107B Permanent Outdoor Lights (100 ft)",
+    "price": 139.99,
+    "rating": 4.5,
+    "reviews_count": 555,
+    "reason": "RGBCW lights with an external-antenna controller for a garage far from the router.",
+    "amazon_url": "https://www.amazon.com/dp/B0FKGH55C7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

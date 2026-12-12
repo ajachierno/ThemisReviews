@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,072 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07HM6L48C",
+    "name": "Lutron Caseta 3-way dimmer kit",
+    "price": 74.95,
+    "rating": 4.7,
+    "reviews_count": 3072,
+    "reason": "The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.",
+    "amazon_url": "https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07SJJBTYY",
+    "name": "Lutron Caseta smart dimmer with wallplate",
+    "price": 69.2,
+    "rating": 4.8,
+    "reviews_count": 1058,
+    "reason": "The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.",
+    "amazon_url": "https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Starter Kit",
+    "asin": "B08FRPJFXQ",
+    "name": "Lutron Caseta smart switch starter kit",
+    "price": 104.95,
+    "rating": 4.5,
+    "reviews_count": 292,
+    "reason": "Everything you need for your first Caseta switch, including the Smart Hub that every other product here requires.",
+    "amazon_url": "https://www.amazon.com/dp/B08FRPJFXQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best On/Off Switch",
+    "asin": "B08FRN8FK5",
+    "name": "Lutron Caseta 3-way switch kit",
+    "price": 74.95,
+    "rating": 4.7,
+    "reviews_count": 1471,
+    "reason": "The on/off version of the 3-way kit, popular for porch, patio, and garage lights.",
+    "amazon_url": "https://www.amazon.com/dp/B08FRN8FK5?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -32,6 +32,30 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the Sifely Fingerprint lock with handle at $66.29, rated 4.4 stars from 4,395 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08D29XQS7",
+    "name": "Sifely Fingerprint lock with handle",
+    "price": 66.29,
+    "rating": 4.4,
+    "reviews_count": 4395,
+    "reason": "A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.",
+    "amazon_url": "https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D5J58YS8",
+    "name": "Yale Digital Keypad Deadbolt",
+    "reason": "It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.",
+    "amazon_url": "https://www.amazon.com/dp/B0D5J58YS8?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

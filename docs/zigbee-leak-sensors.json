@@ -32,6 +32,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 529 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B095TR9NYR",
+    "name": "Aeotec SmartThings Water Leak Sensor",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviews_count": 529,
+    "reason": "SmartThings' official leak sensor, with temperature monitoring and the best rating here.",
+    "amazon_url": "https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B072DYHPY7",
+    "name": "Centralite Water Sensor",
+    "price": 14.95,
+    "rating": 3.8,
+    "reviews_count": 150,
+    "reason": "A simple leak sensor with pull-tab pairing. Works on any non-conductive floor.",
+    "amazon_url": "https://www.amazon.com/dp/B072DYHPY7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best with Alarm",
+    "asin": "B09GYFN8VL",
+    "name": "THIRDREALITY Zigbee leak sensor",
+    "price": 20.99,
+    "rating": 4.2,
+    "reviews_count": 360,
+    "reason": "A leak sensor with its own 120 dB siren, so you hear it even with the internet down.",
+    "amazon_url": "https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for SmartThings",
+    "asin": "B0DFVY6HS9",
+    "name": "SONOFF SNZB-05P",
+    "price": 16.47,
+    "rating": 4.5,
+    "reviews_count": 459,
+    "reason": "A well-rated Zigbee leak sensor with long battery life, and it catches drips.",
+    "amazon_url": "https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DZ28YCTX",
+    "name": "Tuya (Toyanc) Zigbee leak sensor with alarm",
+    "reason": "The title sells a built-in alarm, but the listing puts it at 55 dB, about as loud as normal conversation.",
+    "amazon_url": "https://www.amazon.com/dp/B0DZ28YCTX?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

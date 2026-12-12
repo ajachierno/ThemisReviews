@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/zigbee-curtain-motors.html
 Data (JSON): https://themisreviews.com/zigbee-curtain-motors.json  
 Data (CSV): https://themisreviews.com/zigbee-curtain-motors.csv
 
+## Quick answer
+
+Our top pick is the Aqara Curtain Motor E1 (Rod) at $99.99, rated 4.2 stars from 35 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Curtain Motor E1 (Rod)](https://www.amazon.com/dp/B0CYP7KNR6?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (35 reviews). The rod version of the E1.
+- Best for Zigbee2MQTT: [DILANG Zigbee Curtain Robot](https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1), $52.99, 3.0 stars (11 reviews). A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.
+
 We pulled the Zigbee curtain motors on Amazon and scored them on rating, review volume, and features.
 
 ## Ranking

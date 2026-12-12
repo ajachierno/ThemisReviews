@@ -32,6 +32,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Cielo Breez Max at $114.10, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C7VMZ9FG",
+    "name": "Cielo Breez Max",
+    "price": 114.1,
+    "rating": 4.6,
+    "reviews_count": 1118,
+    "reason": "The most connected AC controller, and it can group units into zones.",
+    "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0BMTRCNG3",
+    "name": "Cielo Breez Lite",
+    "price": 57.8,
+    "rating": 4.5,
+    "reviews_count": 742,
+    "reason": "Cielo's cheapest controller still gets SmartThings and both voice assistants.",
+    "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B07MTGD3D9",
+    "name": "Sensibo Sky",
+    "price": 89.0,
+    "rating": 4.2,
+    "reviews_count": 6069,
+    "reason": "The most-reviewed AC controller, with HomeKit support.",
+    "amazon_url": "https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

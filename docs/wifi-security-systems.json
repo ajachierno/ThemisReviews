@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the SimpliSafe 8-Piece System at $131.99, rated 4.5 stars from 2,709 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B07C38HT49",
+    "name": "SimpliSafe 8-Piece System",
+    "price": 131.99,
+    "rating": 4.5,
+    "reviews_count": 2709,
+    "reason": "A cheaper whole-home kit that works with Alexa and Google, with no contract.",
+    "amazon_url": "https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08LKXCL65",
+    "name": "tolviviov 8-Piece Door Alarm Kit",
+    "price": 59.99,
+    "rating": 4.2,
+    "reviews_count": 4205,
+    "reason": "A cheap starter alarm for apartments, with 4,205 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With 4G Backup",
+    "asin": "B0D3LC2HNV",
+    "name": "LWOHSI PG108",
+    "price": 139.99,
+    "rating": 4.1,
+    "reviews_count": 32,
+    "reason": "A Wi-Fi plus 4G panel that can text and call up to five numbers.",
+    "amazon_url": "https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0GQNT6SD7",
+    "name": "ADT Blu Starter Kit",
+    "reason": "Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.",
+    "amazon_url": "https://www.amazon.com/dp/B0GQNT6SD7?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

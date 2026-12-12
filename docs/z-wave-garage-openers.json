@@ -33,6 +33,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0846DZJD8",
+    "name": "Zooz ZEN16 MultiRelay 800LR",
+    "price": 42.95,
+    "rating": 4.6,
+    "reviews_count": 508,
+    "reason": "The favorite DIY garage controller: one module for up to three doors.",
+    "amazon_url": "https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best All-in-One",
+    "asin": "B0FXYWJ47K",
+    "name": "GoControl GD00Z-7 Smart Garage Door Controller",
+    "price": 65.0,
+    "rating": 4.5,
+    "reviews_count": 2,
+    "reason": "Everything for one door in the box, including the tilt sensor.",
+    "amazon_url": "https://www.amazon.com/dp/B0FXYWJ47K?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B085LKPHK6",
+    "name": "GoControl GD00Z-8-GC (reseller listing)",
+    "reason": "The title names a Z-Wave garage controller, but the only product detail tells you to measure your door's backset and cross bore, which is how you size a door lock. Buy the GD00Z-7 listing above instead.",
+    "amazon_url": "https://www.amazon.com/dp/B085LKPHK6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

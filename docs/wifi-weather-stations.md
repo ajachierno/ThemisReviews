@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-weather-stations.html
 Data (JSON): https://themisreviews.com/wifi-weather-stations.json  
 Data (CSV): https://themisreviews.com/wifi-weather-stations.csv
 
+## Quick answer
+
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,210 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,210 reviews). The best-known home weather station, and a Home Assistant favorite.
+- Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $127.49, 4.2 stars (578 reviews). A cheaper Ambient station with wind and rain.
+
 We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review volume, and features: wind and rain sensors, an indoor display, and Weather Underground or Home Assistant support.
 
 ## Ranking

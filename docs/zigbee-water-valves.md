@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/zigbee-water-valves.html
 Data (JSON): https://themisreviews.com/zigbee-water-valves.json  
 Data (CSV): https://themisreviews.com/zigbee-water-valves.csv
 
+## Quick answer
+
+Our top pick is the Aqara Valve Controller T1 at $55.99, rated 3.9 stars from 418 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1), $55.99, 3.9 stars (418 reviews). The only valve here that reaches every major system, through Matter from the Aqara hub.
+- Skip: iSolartech Zigbee Ball Valve Manipulator (Tuya/SmartThings). Buy the reinforced-arm Zigbee 3.0 model instead; this listing can't decide which product it is.
+
 We pulled the Zigbee water shutoff valves and valve controllers on Amazon and scored them on rating, review volume, and features.
 
 ## Ranking

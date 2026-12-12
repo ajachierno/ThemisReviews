@@ -32,6 +32,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B08X3JJD3Z",
+    "name": "MOES Zigbee touch switch (no neutral)",
+    "price": 29.99,
+    "rating": 4.2,
+    "reviews_count": 67,
+    "reason": "A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.",
+    "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F6T5JCZL",
+    "name": "Martin Jerry RP-ZB-S01",
+    "price": 24.99,
+    "rating": 3.6,
+    "reviews_count": 95,
+    "reason": "A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.",
+    "amazon_url": "https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FQC22X6M",
+    "name": "Youngzuth 3way Zigbee switch",
+    "reason": "The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQC22X6M?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

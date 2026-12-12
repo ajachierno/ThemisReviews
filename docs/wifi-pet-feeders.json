@@ -33,6 +33,53 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $53.99, rated 4.3 stars from 7,586 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GTY42R3Z",
+    "name": "HoneyGuaridan S303D feeder for 2 cats",
+    "price": 53.99,
+    "rating": 4.3,
+    "reviews_count": 7586,
+    "reason": "A $53.99 two-bowl feeder that splits every portion evenly between two pets, with 7,586 reviews at 4.3 stars.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GSR1GTHW",
+    "name": "MUBBI Feeder with camera (7 L)",
+    "price": 56.69,
+    "rating": 4.4,
+    "reviews_count": 132,
+    "reason": "A big camera feeder with an elevated bowl and removable legs.",
+    "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Two Pets",
+    "asin": "B0CFFKBW58",
+    "name": "PETKIT YumShare Dual-Hopper with camera",
+    "price": 123.49,
+    "rating": 4.5,
+    "reviews_count": 493,
+    "reason": "Two hoppers on separate schedules, for two pets or two foods.",
+    "amazon_url": "https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Most Popular",
+    "asin": "B0B5ZJY9MT",
+    "name": "PETLIBRO Feeder with 1080p camera",
+    "price": 104.49,
+    "rating": 4.1,
+    "reviews_count": 12090,
+    "reason": "The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.",
+    "amazon_url": "https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

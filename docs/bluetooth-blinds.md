@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/bluetooth-blinds.html
 Data (JSON): https://themisreviews.com/bluetooth-blinds.json  
 Data (CSV): https://themisreviews.com/bluetooth-blinds.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.3 stars from 58 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $179.99, 4.3 stars (58 reviews). Everything you need for voice-controlled curtains in one box.
+
 We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored them on rating, review volume, and features: rod type, solar charging, and Matter through a hub.
 
 ## Ranking

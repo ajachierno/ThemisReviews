@@ -32,6 +32,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Lutron Pico wall-mounting kit at $38.75, rated 4.9 stars from 418 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B00JR202JQ",
+    "name": "Lutron Pico wall-mounting kit",
+    "price": 38.75,
+    "rating": 4.9,
+    "reviews_count": 418,
+    "reason": "Everything to put a Pico on the wall as a wireless 3-way switch.",
+    "amazon_url": "https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Wall Kit",
+    "asin": "B07HM6L48C",
+    "name": "Lutron Caseta 3-way dimmer kit",
+    "price": 74.95,
+    "rating": 4.7,
+    "reviews_count": 3072,
+    "reason": "A dimmer and Pico together for a 3-way setup without new wiring.",
+    "amazon_url": "https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Starter Kit",
+    "asin": "B00JJY1QG0",
+    "name": "Lutron Caseta lamp dimmer kit",
+    "price": 54.95,
+    "rating": 4.7,
+    "reviews_count": 1829,
+    "reason": "A plug-in lamp dimmer and Pico, so a lamp gets a switch by the door.",
+    "amazon_url": "https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B00K1Y8S4U",
+    "name": "Lutron Pico 3-button (higher-priced listing)",
+    "reason": "This listing has the same title and bullets as the $24.95 Pico, but costs $53.29 and never says how many are in the box.",
+    "amazon_url": "https://www.amazon.com/dp/B00K1Y8S4U?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

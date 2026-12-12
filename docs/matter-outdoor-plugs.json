@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CVN3CNCD",
+    "name": "Tapo P400M",
+    "price": 23.39,
+    "rating": 4.5,
+    "reviews_count": 1170,
+    "reason": "The Matter outdoor plug to buy: two outlets, IP65, and low price.",
+    "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07X52W1J8",
+    "name": "Minoston Matter outdoor plug (heavy duty)",
+    "price": 19.99,
+    "rating": 4.3,
+    "reviews_count": 3846,
+    "reason": "A cheap single-outlet Matter plug with thousands of reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Holiday Lights",
+    "asin": "B0GTZWZTMK",
+    "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
+    "price": 25.99,
+    "rating": 4.7,
+    "reviews_count": 64,
+    "reason": "A well-rated two-outlet Matter plug, sold by Amazon.",
+    "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-ceiling-lights.html
 Data (JSON): https://themisreviews.com/wifi-ceiling-lights.json  
 Data (CSV): https://themisreviews.com/wifi-ceiling-lights.csv
 
+## Quick answer
+
+Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.5 stars from 417 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1), $149.99, 4.5 stars (417 reviews). Downlights with a glowing color ring around the edge, and Matter.
+- Best Budget: [Philips Smart Retrofit Downlight 5/6-inch (WiZ)](https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1), $79.93, 4.5 stars (39 reviews). Philips WiZ retrofits that connect straight to your router.
+
 We pulled the smart recessed lights on Amazon and scored them on rating, review volume, and features: color and tunable white, pack size, and voice control.
 
 ## Ranking

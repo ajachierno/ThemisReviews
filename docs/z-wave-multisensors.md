@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/z-wave-multisensors.html
 Data (JSON): https://themisreviews.com/z-wave-multisensors.json  
 Data (CSV): https://themisreviews.com/z-wave-multisensors.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.6 stars from 127 Amazon reviews (prices checked Dec 3, 2026).
+
+- Best Overall: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.6 stars (127 reviews). A Long Range 4-in-1 with an adjustable bracket.
+
 We pulled the Z-Wave multisensors on Amazon and scored them on rating, review volume, and features: how many readings they take, USB power, and 800 Series chips.
 
 ## Ranking

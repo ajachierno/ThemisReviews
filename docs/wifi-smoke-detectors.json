@@ -33,6 +33,40 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 569 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0FP3MM8W4",
+    "name": "Kidde Smart Smoke + CO with Ring (RGCUDR)",
+    "price": 69.97,
+    "rating": 4.3,
+    "reviews_count": 569,
+    "reason": "Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.",
+    "amazon_url": "https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0F7N5YS7T",
+    "name": "Kidde Smart Smoke with Ring, hardwired (RGSAR)",
+    "price": 54.97,
+    "rating": 4.2,
+    "reviews_count": 258,
+    "reason": "The smoke-only hardwired Ring model, with Alexa notifications.",
+    "amazon_url": "https://www.amazon.com/dp/B0F7N5YS7T?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B00XV1RD0K",
+    "name": "Google Google Nest Protect (discontinued)",
+    "reason": "The Nest Protect was a great alarm, but Google stopped making it in 2025, and Amazon now has only third-party offers for it.",
+    "amazon_url": "https://www.amazon.com/dp/B00XV1RD0K?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

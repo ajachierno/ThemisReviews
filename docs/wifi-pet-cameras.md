@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/wifi-pet-cameras.html
 Data (JSON): https://themisreviews.com/wifi-pet-cameras.json  
 Data (CSV): https://themisreviews.com/wifi-pet-cameras.csv
 
+## Quick answer
+
+Our top pick is the Furbo 360° Dog Camera (no-fee version) at $129.00, rated 4.4 stars from 9,612 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Furbo 360° Dog Camera (no-fee version)](https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1), $129.00, 4.4 stars (9,612 reviews). The original treat-tossing camera, sold here without a required plan.
+- Best Budget: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.69, 4.5 stars (24,046 reviews). Skip the treats and get a great pan-tilt camera for $30.69.
+- Best Treat Cam: [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). Adds auto tracking and an AI photo album for $6 more.
+- Best Auto-Tracking: [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). TKENPRO's sharpest camera, with motion alerts.
+- Skip: Furbo Mini 360° (plan-required version). This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription. Furbo's no-fee 360° camera above costs $129 and works out of the box.
+
 We pulled the pet cameras on Amazon and scored them on rating, review volume, and features: treat tossing, 360-degree view, and whether core features need a subscription.
 
 ## Ranking

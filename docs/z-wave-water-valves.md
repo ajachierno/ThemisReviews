@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/z-wave-water-valves.html
 Data (JSON): https://themisreviews.com/z-wave-water-valves.json  
 Data (CSV): https://themisreviews.com/z-wave-water-valves.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZAC36 Titan Water Valve Actuator at $199.95, rated 4.4 stars from 128 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Zooz ZAC36 Titan Water Valve Actuator](https://www.amazon.com/dp/B09G82YM3B?tag=themisreviews-20&linkCode=ll1), $199.95, 4.4 stars (128 reviews). Shuts your main water off automatically when a leak is found, and installs in minutes.
+- Best Rated: [EcoNet Controls Bulldog Valve Robot (EVC200-HCSML)](https://www.amazon.com/dp/B07DJZCFBH?tag=themisreviews-20&linkCode=ll1), $215.00, 4.7 stars (283 reviews). A well-rated, long-running valve robot for Z-Wave hubs.
+
 We pulled the Z-Wave water shutoff valves on Amazon and scored them on rating, review volume, and features: install without a plumber, pipe sizes, and leak sensors in the box.
 
 ## Ranking

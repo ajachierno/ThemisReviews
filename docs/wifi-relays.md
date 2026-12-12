@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-relays.html
 Data (JSON): https://themisreviews.com/wifi-relays.json  
 Data (CSV): https://themisreviews.com/wifi-relays.csv
 
+## Quick answer
+
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,005 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,005 reviews). Two metered channels for two lights, shades, or appliances.
+- Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,225 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
+- Best With Power Metering: [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1), $54.86, 4.6 stars (508 reviews). Two small metered relays to track what lights and gadgets use.
+- Best for Low-Voltage DIY: [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1), $17.99, 4.6 stars (1,535 reviews). An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
+
 We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rating, review volume, and features: power metering, local control, and dry contacts.
 
 ## Ranking

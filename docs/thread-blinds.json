@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-09",
+  "lead": "Our top pick is the Eve MotionBlinds Upgrade Kit at $219.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 9, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D54KR9W7",
+    "name": "Eve MotionBlinds Upgrade Kit",
+    "price": 219.95,
+    "rating": 4.4,
+    "reviews_count": 47,
+    "reason": "The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.",
+    "amazon_url": "https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget Kit",
+    "asin": "B0F42GMH45",
+    "name": "TeFei Matter blinds motor kit (Home Assistant)",
+    "price": 112.68,
+    "rating": 4.2,
+    "reviews_count": 8,
+    "reason": "TeFei's kit that also names Home Assistant, with a remote and an optional 5 V power supply.",
+    "amazon_url": "https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Complete Shade",
+    "asin": "B09M9PZJWT",
+    "name": "SmartWings Motorized roller shade (70% blackout)",
+    "price": 169.99,
+    "rating": 4.3,
+    "reviews_count": 27,
+    "reason": "SmartWings' semi-blackout shade, sold by SmartWings directly, in multiple fabrics.",
+    "amazon_url": "https://www.amazon.com/dp/B09M9PZJWT?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0D9F4P592",
+    "name": "Blindsmart Matter Thread blinds motor",
+    "reason": "The listing says the motor needs \"AT LEAST ONE REMOTE\" to set its limits, but never says a remote is included.",
+    "amazon_url": "https://www.amazon.com/dp/B0D9F4P592?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

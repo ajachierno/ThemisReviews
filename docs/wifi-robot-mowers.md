@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-robot-mowers.html
 Data (JSON): https://themisreviews.com/wifi-robot-mowers.json  
 Data (CSV): https://themisreviews.com/wifi-robot-mowers.csv
 
+## Quick answer
+
+Our top pick is the HOOKII Neomow X SE at $1,099.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $1,099.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $1,099.
+- Best for Hills: [Roborock RockMow X115H](https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1), $2,057.02, 4.5 stars (20 reviews). Roborock's 4WD mower for bumpy, sloped lawns.
+
 We pulled the robot lawn mowers on Amazon and scored them on rating, review volume, and features: wire-free navigation, lawn size, and all-wheel drive.
 
 ## Ranking

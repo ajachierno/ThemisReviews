@@ -31,6 +31,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 278 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BPY2KRHH",
+    "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
+    "price": 12.99,
+    "rating": 4.4,
+    "reviews_count": 278,
+    "reason": "The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.",
+    "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DXQF3NQ7",
+    "name": "NOUS Zigbee smart plug (energy)",
+    "price": 11.99,
+    "rating": 4.5,
+    "reviews_count": 43,
+    "reason": "A cheap ETL-certified plug with energy monitoring that works with Home Assistant and SmartThings.",
+    "amazon_url": "https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Hue Homes",
+    "asin": "B08CRYGLGN",
+    "name": "Philips Hue Smart Plug (2-pack)",
+    "price": 74.99,
+    "rating": 4.7,
+    "reviews_count": 5412,
+    "reason": "The plug for Hue households, with 5,412 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+    "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09K5BGQK6",
+    "name": "Sparkleiot Zigbee mini plug (4-pack)",
+    "reason": "The listing tells you to pair these to Google Home as a Zigbee hub, which no Google device can do, and they're rated well below a standard plug.",
+    "amazon_url": "https://www.amazon.com/dp/B09K5BGQK6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

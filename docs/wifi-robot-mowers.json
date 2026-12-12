@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the HOOKII Neomow X SE at $1,099.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0G1SCJ18P",
+    "name": "HOOKII Neomow X SE",
+    "price": 1099.0,
+    "rating": 4.6,
+    "reviews_count": 10,
+    "reason": "LiDAR and three-quarter-acre coverage for $1,099.",
+    "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Hills",
+    "asin": "B0GS1933S1",
+    "name": "Roborock RockMow X115H",
+    "price": 2057.02,
+    "rating": 4.5,
+    "reviews_count": 20,
+    "reason": "Roborock's 4WD mower for bumpy, sloped lawns.",
+    "amazon_url": "https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

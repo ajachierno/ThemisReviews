@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-10",
+  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,005 Amazon reviews (prices checked Dec 10, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DZJ1W814",
+    "name": "Shelly 2PM Gen4",
+    "price": 38.99,
+    "rating": 4.6,
+    "reviews_count": 1005,
+    "reason": "Two metered channels on Matter, with the most reviews of any multi-channel relay here.",
+    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With Power Metering",
+    "asin": "B0DNQ9DKBV",
+    "name": "SwitchBot Relay Switch 1PM",
+    "price": 14.99,
+    "rating": 4.4,
+    "reviews_count": 617,
+    "reason": "A metered Matter relay that also extends SwitchBot's Bluetooth range.",
+    "amazon_url": "https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Dry Contact",
+    "asin": "B0H8YW595V",
+    "name": "Shelly 1 Gen4",
+    "price": 27.99,
+    "rating": 4.4,
+    "reviews_count": 54,
+    "reason": "A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.",
+    "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

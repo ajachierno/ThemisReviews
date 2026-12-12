@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/wifi-indoor-cameras.html
 Data (JSON): https://themisreviews.com/wifi-indoor-cameras.json  
 Data (CSV): https://themisreviews.com/wifi-indoor-cameras.csv
 
+## Quick answer
+
+Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,007 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (24,007 reviews). The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
+- Best Budget: [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (34,580 reviews). A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
+- Best for Alexa: [eufy Indoor Cam E30 (4K)](https://www.amazon.com/dp/B0DJVGZQW7?tag=themisreviews-20&linkCode=ll1), $59.99, 4.4 stars (2,654 reviews). 4K with pan, local storage, no subscription, and Apple HomeKit support.
+- Best No Subscription: [Reolink E1 (4MP)](https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1), $35.99, 4.2 stars (18,970 reviews). The camera for local-control fans: ONVIF and RTSP streams, local storage, and Home Assistant support.
+- Skip: Funstorm B11 "4K" mini cam. It promises 4K and 100 days on a battery for $26.98, but never names its app and offers only a cloud storage trial.
+
 We pulled the best-selling indoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: pan and tilt, local storage, and resolution.
 
 ## Ranking

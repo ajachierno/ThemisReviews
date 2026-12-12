@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/z-wave-door-locks.html
 Data (JSON): https://themisreviews.com/z-wave-door-locks.json  
 Data (CSV): https://themisreviews.com/z-wave-door-locks.csv
 
+## Quick answer
+
+Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 10, 2026).
+
+- Best Overall: [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1), $114.00, 4.1 stars (388 reviews). The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
+- Best Budget: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $149.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
+- Best Long Range: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $213.00, 4.0 stars (90 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
+- Best Fingerprint: [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1), $229.99, 3.4 stars (57 reviews). Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
+
 We pulled the Z-Wave smart locks selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, fingerprint readers, and touchscreens. Z-Wave locks need a Z-Wave hub.
 
 ## Ranking

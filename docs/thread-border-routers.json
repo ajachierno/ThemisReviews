@@ -33,6 +33,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,771 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CWLHSKYC",
+    "name": "Aqara Hub M3",
+    "price": 119.99,
+    "rating": 4.1,
+    "reviews_count": 1771,
+    "reason": "A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.",
+    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DWK8318H",
+    "name": "Aqara Hub M100",
+    "price": 49.99,
+    "rating": 3.9,
+    "reviews_count": 1104,
+    "reason": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
+    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Standalone Hub",
+    "asin": "B0FLXXF4YW",
+    "name": "Aqara Hub M200",
+    "price": 59.49,
+    "rating": 4.1,
+    "reviews_count": 450,
+    "reason": "A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.",
+    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
+    "asin": "B0FMJH4DPN",
+    "name": "SONOFF Dongle Max (Dongle-M)",
+    "price": 39.6,
+    "rating": 4.3,
+    "reviews_count": 766,
+    "reason": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
+    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0CLBN88HN",
+    "name": "Google Nest Hub (2nd Gen) \"global\" bundle",
+    "reason": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

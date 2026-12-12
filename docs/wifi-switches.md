@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-switches.html
 Data (JSON): https://themisreviews.com/wifi-switches.json  
 Data (CSV): https://themisreviews.com/wifi-switches.csv
 
+## Quick answer
+
+Our top pick is the Kasa HS210 kit at $25.99, rated 4.6 stars from 20,005 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1), $25.99, 4.6 stars (20,005 reviews). The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.
+- Best Budget: [Tapo S500 (4-pack)](https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1), $42.99, 4.6 stars (904 reviews). TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.
+- Best for 3-Way: [MOES Smart toggle switch](https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (79 reviews). One of the few Wi-Fi switches with a real toggle that stays in place, and it handles 3-way.
+- Skip: Bkiyougo 10A wireless smart switch (2-pack). It's listed as a Wi-Fi light switch, but it's a bare relay module meant to be wired into a circuit, and its own ratings don't agree with each other.
+
 We pulled the best-selling Wi-Fi light switches on Amazon and scored them on rating, review volume, and features: 3-way support, no-neutral options, and Apple Home support. Wi-Fi switches with Matter have their own page, so this list covers the app-based ones.
 
 ## Ranking

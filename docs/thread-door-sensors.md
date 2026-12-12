@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/thread-door-sensors.html
 Data (JSON): https://themisreviews.com/thread-door-sensors.json  
 Data (CSV): https://themisreviews.com/thread-door-sensors.csv
 
+## Quick answer
+
+Our top pick is the Eve Door & Window (Matter) at $43.95, rated 4.1 stars from 155 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $43.95, 4.1 stars (155 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
+- Best Budget: [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1), $28.49, 3.1 stars (149 reviews). One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
+
 We pulled the door and window sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
 ## Ranking

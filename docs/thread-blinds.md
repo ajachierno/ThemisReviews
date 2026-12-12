@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/thread-blinds.html
 Data (JSON): https://themisreviews.com/thread-blinds.json  
 Data (CSV): https://themisreviews.com/thread-blinds.csv
 
+## Quick answer
+
+Our top pick is the Eve MotionBlinds Upgrade Kit at $219.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1), $219.95, 4.4 stars (47 reviews). The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.
+- Best Budget Kit: [TeFei Matter blinds motor kit (Home Assistant)](https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1), $112.68, 4.2 stars (8 reviews). TeFei's kit that also names Home Assistant, with a remote and an optional 5 V power supply.
+- Best Complete Shade: [SmartWings Motorized roller shade (70% blackout)](https://www.amazon.com/dp/B09M9PZJWT?tag=themisreviews-20&linkCode=ll1), $169.99, 4.3 stars (27 reviews). SmartWings' semi-blackout shade, sold by SmartWings directly, in multiple fabrics.
+- Skip: Blindsmart Matter Thread blinds motor. The listing says the motor needs "AT LEAST ONE REMOTE" to set its limits, but never says a remote is included.
+
 Thread blinds are new, so most have few reviews. We scored the Matter-over-Thread motors and shades on Amazon on rating, review volume, and features: retrofit fit, battery or solar power, and app support.
 
 ## Ranking

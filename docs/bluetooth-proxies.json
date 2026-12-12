@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $17.99, rated 4.7 stars from 582 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0D8T53CQ5",
+    "name": "ELEGOO ESP-32 dev boards (3-pack)",
+    "price": 17.99,
+    "rating": 4.7,
+    "reviews_count": 582,
+    "reason": "Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.",
+    "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08D5ZD528",
+    "name": "Aitrip ESP-WROOM-32 board",
+    "price": 16.99,
+    "rating": 4.4,
+    "reviews_count": 1294,
+    "reason": "The most-reviewed generic ESP32 board here.",
+    "amazon_url": "https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Ethernet (PoE)",
+    "asin": "B0DKXFB7PW",
+    "name": "UeeKKoo ESP32-S3 PoE Ethernet board",
+    "price": 30.71,
+    "rating": 4.6,
+    "reviews_count": 51,
+    "reason": "An ESP32-S3 with wired Ethernet and a PoE option, so Bluetooth gets the radio to itself.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/matter-blinds.html
 Data (JSON): https://themisreviews.com/matter-blinds.json  
 Data (CSV): https://themisreviews.com/matter-blinds.csv
 
+## Quick answer
+
+Our top pick is the MUSCLEAREA Blackout shades with Matter motor at $107.99, rated 4.6 stars from 37 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [MUSCLEAREA Blackout shades with Matter motor](https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1), $107.99, 4.6 stars (37 reviews). Blackout shades with a hub-free Matter motor and solar charging.
+- Best Complete Shades: [SmartWings Motorized Roller Shades (Matter motor option)](https://www.amazon.com/dp/B0G2B2WZ7L?tag=themisreviews-20&linkCode=ll1), $169.99, 5.0 stars (1 reviews). Premium blackout shades; pick the SW301 Matter motor at checkout.
+
 We pulled the smart blinds, shades, and motors on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
 ## Ranking

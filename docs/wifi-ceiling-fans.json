@@ -33,6 +33,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 210 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0F1MVQ4HT",
+    "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
+    "price": 127.99,
+    "rating": 4.4,
+    "reviews_count": 210,
+    "reason": "A flush-mount Matter fan with a reversible DC motor.",
+    "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
+    "asin": "B0GR3WJL89",
+    "name": "Linkind Matter Smart Ceiling Fan 52 in.",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews_count": 38,
+    "reason": "A highly rated Matter fan, though new to the market.",
+    "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

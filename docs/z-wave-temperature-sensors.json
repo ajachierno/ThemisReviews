@@ -33,6 +33,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-03",
+  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 3, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0B3G9Z4LJ",
+    "name": "Zooz ZSE44 800LR",
+    "price": 44.95,
+    "rating": 4.0,
+    "reviews_count": 136,
+    "reason": "The best dedicated Z-Wave climate sensor: extra small, with Long Range.",
+    "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GR6BB2YT",
+    "name": "Aeotec Door Window Sensor 8",
+    "price": 39.99,
+    "rating": 4.1,
+    "reviews_count": 17,
+    "reason": "A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.",
+    "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multisensor",
+    "asin": "B09GDL6BGY",
+    "name": "Zooz Q Sensor ZSE11 800LR",
+    "price": 46.95,
+    "rating": 3.6,
+    "reviews_count": 127,
+    "reason": "A four-in-one motion and climate sensor with Long Range and optional USB power.",
+    "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B09MWM5DWB",
+    "name": "Trane ZSENS930 Z-Wave sensor",
+    "reason": "It says Z-Wave in the title, but the listing says it only pairs with Trane ComfortLink and AccuLink systems, and you can't return it.",
+    "amazon_url": "https://www.amazon.com/dp/B09MWM5DWB?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

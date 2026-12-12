@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/z-wave-relays.html
 Data (JSON): https://themisreviews.com/z-wave-relays.json  
 Data (CSV): https://themisreviews.com/z-wave-relays.csv
 
+## Quick answer
+
+Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). The Swiss Army knife of Z-Wave relays: three dry contacts for garage doors, sprinklers, and fireplaces.
+- Best With Power Metering: [Shelly Wave 2PM US LR](https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1), $45.99, 4.5 stars (17 reviews). Two channels with power metering and UL certification, for appliances and lights.
+- Best for Gates and Garages: [Zooz ZEN17 800LR](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1), $45.75, 4.5 stars (191 reviews). Two relays plus two sensor inputs, ideal for a garage door with its own position sensor.
+
 We pulled the Z-Wave relays and in-wall modules on Amazon and scored them on rating, review volume, and features: 800 Series Long Range, dry contacts, and power metering.
 
 ## Ranking

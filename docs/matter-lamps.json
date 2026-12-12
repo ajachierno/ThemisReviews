@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0GQTF4X6H",
+    "name": "Govee Lantern Floor Lamp",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews_count": 487,
+    "reason": "A soft lantern that looks good switched off.",
+    "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D41XL87F",
+    "name": "Govee RGBIC Smart Table Lamp 2",
+    "price": 63.99,
+    "rating": 4.7,
+    "reviews_count": 2739,
+    "reason": "The best-selling smart table lamp, with real white light and Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Bright Lamp",
+    "asin": "B0CTH2QF23",
+    "name": "Govee Floor Lamp 2",
+    "price": 129.99,
+    "rating": 4.5,
+    "reviews_count": 2622,
+    "reason": "Govee's most-reviewed Matter floor lamp, bright enough to light a room.",
+    "amazon_url": "https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

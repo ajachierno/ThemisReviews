@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-leak-sensors.html
 Data (JSON): https://themisreviews.com/wifi-leak-sensors.json  
 Data (CSV): https://themisreviews.com/wifi-leak-sensors.csv
 
+## Quick answer
+
+Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,330 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (2,330 reviews). The best-value kit: three sensors and a base, both sounding 120 dB alarms.
+- Best Kit: [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (2,330 reviews). Four slim sensors that fit under low appliances, with a base that sounds the alarm.
+- Best Direct Wi-Fi Sensor: [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (2,021 reviews). A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
+
 We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rating, review volume, and features. Some connect straight to Wi-Fi; several popular kits use their own long-range radio to a base station that connects to Wi-Fi. The table shows which.
 
 ## Ranking

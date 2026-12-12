@@ -33,6 +33,43 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0846DZJD8",
+    "name": "Zooz ZEN16 MultiRelay 800LR",
+    "price": 42.95,
+    "rating": 4.6,
+    "reviews_count": 508,
+    "reason": "The Swiss Army knife of Z-Wave relays: three dry contacts for garage doors, sprinklers, and fireplaces.",
+    "amazon_url": "https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best With Power Metering",
+    "asin": "B0F5RTPLG2",
+    "name": "Shelly Wave 2PM US LR",
+    "price": 45.99,
+    "rating": 4.5,
+    "reviews_count": 17,
+    "reason": "Two channels with power metering and UL certification, for appliances and lights.",
+    "amazon_url": "https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Gates and Garages",
+    "asin": "B096LLL1C6",
+    "name": "Zooz ZEN17 800LR",
+    "price": 45.75,
+    "rating": 4.5,
+    "reviews_count": 191,
+    "reason": "Two relays plus two sensor inputs, ideal for a garage door with its own position sensor.",
+    "amazon_url": "https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

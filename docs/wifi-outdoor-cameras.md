@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-outdoor-cameras.html
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
 Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
+## Quick answer
+
+Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,948 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $54.99, 4.2 stars (3,948 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
+- Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $52.98, 4.3 stars (33,937 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
+- Best Image: [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1), $119.96, 4.2 stars (1,541 reviews). 4K solar camera with on-device facial recognition and local storage.
+
 We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: local storage, solar or battery power, and resolution.
 
 ## Ranking

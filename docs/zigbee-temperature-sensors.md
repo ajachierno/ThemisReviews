@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-temperature-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-temperature-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-temperature-sensors.csv
 
+## Quick answer
+
+Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.4 stars from 842 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.4 stars (842 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
+- Best Budget: [SONOFF SNZB-02WD](https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1), $19.90, 4.4 stars (653 reviews). An IP65 waterproof sensor with a display, for greenhouses, bathrooms, and garages.
+- Skip: PersianCat Zigbee temperature and humidity sensor. The bullets were copied from a door sensor listing, so you can't tell what this temperature sensor actually does.
+
 We pulled the Zigbee temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: built-in displays, probes, and open Zigbee 3.0 pairing.
 
 ## Ranking

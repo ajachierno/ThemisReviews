@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/zigbee-leak-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-leak-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-leak-sensors.csv
 
+## Quick answer
+
+Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 529 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (529 reviews). SmartThings' official leak sensor, with temperature monitoring and the best rating here.
+- Best Budget: [Centralite Water Sensor](https://www.amazon.com/dp/B072DYHPY7?tag=themisreviews-20&linkCode=ll1), $14.95, 3.8 stars (150 reviews). A simple leak sensor with pull-tab pairing. Works on any non-conductive floor.
+- Best with Alarm: [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1), $20.99, 4.2 stars (360 reviews). A leak sensor with its own 120 dB siren, so you hear it even with the internet down.
+- Best for SmartThings: [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1), $16.47, 4.5 stars (459 reviews). A well-rated Zigbee leak sensor with long battery life, and it catches drips.
+- Skip: Tuya (Toyanc) Zigbee leak sensor with alarm. The title sells a built-in alarm, but the listing puts it at 55 dB, about as loud as normal conversation.
+
 We pulled the Zigbee water leak sensors selling on Amazon and scored them on rating, review volume, and features: built-in sirens, sensing cables, and open Zigbee 3.0 pairing.
 
 ## Ranking

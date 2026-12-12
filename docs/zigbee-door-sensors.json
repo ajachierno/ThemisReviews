@@ -32,6 +32,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B095TPSQ3S",
+    "name": "Aeotec SmartThings Multipurpose Sensor",
+    "price": 38.99,
+    "rating": 4.5,
+    "reviews_count": 369,
+    "reason": "The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.",
+    "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0GKFB3XCL",
+    "name": "SONOFF SNZB-04PR2",
+    "price": 13.9,
+    "rating": 4.2,
+    "reviews_count": 372,
+    "reason": "A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.",
+    "amazon_url": "https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Aqara Homes",
+    "asin": "B07D37VDM3",
+    "name": "Aqara Door and Window Sensor",
+    "price": 15.29,
+    "rating": 4.4,
+    "reviews_count": 6155,
+    "reason": "The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.",
+    "amazon_url": "https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Multi-Sensor",
+    "asin": "B0G52D5CY6",
+    "name": "Shelly BLU Door/Window ZB",
+    "price": 22.99,
+    "rating": 4.6,
+    "reviews_count": 66,
+    "reason": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
+    "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B01N3CVD4L",
+    "name": "Visonic / Xfinity MCT-350 (XHS2)",
+    "reason": "It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.",
+    "amazon_url": "https://www.amazon.com/dp/B01N3CVD4L?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

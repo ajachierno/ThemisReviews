@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/wifi-outdoor-lights.html
 Data (JSON): https://themisreviews.com/wifi-outdoor-lights.json  
 Data (CSV): https://themisreviews.com/wifi-outdoor-lights.csv
 
+## Quick answer
+
+Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,623 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $399.99, 4.2 stars (2,623 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
+- Best Budget: [Linkind HP5 Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1), $116.99, 4.2 stars (419 reviews). Tunable-white permanent lights for $40 less than Govee's.
+- Best Premium: [ASAHOM S107B Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0FKGH55C7?tag=themisreviews-20&linkCode=ll1), $139.99, 4.5 stars (555 reviews). RGBCW lights with an external-antenna controller for a garage far from the router.
+
 We pulled the best-selling smart outdoor lights on Amazon, from permanent eave lights to patio string lights, and scored them on rating, review volume, and features: weatherproofing, multicolor effects, and voice control.
 
 ## Ranking

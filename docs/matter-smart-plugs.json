@@ -32,6 +32,50 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0CVN3CNCD",
+    "name": "Tapo P400M outdoor",
+    "price": 23.39,
+    "rating": 4.5,
+    "reviews_count": 1170,
+    "reason": "The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.",
+    "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Energy Monitoring",
+    "asin": "B0DKGBP38V",
+    "name": "Tapo P110M (2-pack)",
+    "price": 21.99,
+    "rating": 4.4,
+    "reviews_count": 780,
+    "reason": "Tapo's energy-monitoring Matter plug, two for $21.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Outdoor",
+    "asin": "B07X52W1J8",
+    "name": "Minoston Matter outdoor plug",
+    "price": 19.99,
+    "rating": 4.3,
+    "reviews_count": 3846,
+    "reason": "A cheaper single-outlet outdoor Matter plug with 3,846 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0HB9F2J9W",
+    "name": "JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack)",
+    "reason": "The listing never says how much power the plug can handle, and it's unclear who actually makes it.",
+    "amazon_url": "https://www.amazon.com/dp/B0HB9F2J9W?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

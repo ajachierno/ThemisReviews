@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/wifi-pet-fountains.html
 Data (JSON): https://themisreviews.com/wifi-pet-fountains.json  
 Data (CSV): https://themisreviews.com/wifi-pet-fountains.csv
 
+## Quick answer
+
+Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,709 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (4,709 reviews). The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
+- Best Budget: [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1), $61.35, 3.9 stars (174 reviews). A 10 L fountain for big dogs or multi-pet homes.
+- Best Cordless: [PETKIT Eversweet Max 2 Cordless (3 L)](https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1), $79.89, 4.1 stars (186 reviews). A cordless fountain whose parts are dishwasher safe, except the battery pack.
+- Best Premium: [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1), $210.99, 4.2 stars (173 reviews). Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.
+
 We pulled the smart pet water fountains on Amazon and scored them on rating, review volume, and features: wireless pumps, capacity, drinking tracking, and app alerts.
 
 ## Ranking

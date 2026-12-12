@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-bulbs.html
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
 Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
+## Quick answer
+
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (246 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
+- Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.3 stars (1,724 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
+- Best Bright Bulb: [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1), $22.00, 4.6 stars (179 reviews). The brightest Matter bulb here, for rooms with one main light.
+
 We pulled the Matter smart bulbs selling on Amazon and scored them on rating, review volume, and features: full color, brightness, and Thread versus Wi-Fi. The table shows which radio each bulb uses.
 
 ## Ranking

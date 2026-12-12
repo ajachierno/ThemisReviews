@@ -32,6 +32,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $164.99, rated 4.4 stars from 837 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0BNHQJ95L",
+    "name": "SwitchBot Blind Tilt 3-pack + Hub Mini",
+    "price": 164.99,
+    "rating": 4.4,
+    "reviews_count": 837,
+    "reason": "The easiest way to automate the horizontal blinds you already own.",
+    "amazon_url": "https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget Motor",
+    "asin": "B0H6ZQ6WVN",
+    "name": "Aura SmartShade beaded-chain motor",
+    "price": 99.0,
+    "rating": 3.8,
+    "reviews_count": 33,
+    "reason": "Motorizes beaded-chain roller and zebra shades without replacing them.",
+    "amazon_url": "https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

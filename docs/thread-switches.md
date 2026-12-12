@@ -8,6 +8,16 @@ Web page: https://themisreviews.com/thread-switches.html
 Data (JSON): https://themisreviews.com/thread-switches.json  
 Data (CSV): https://themisreviews.com/thread-switches.csv
 
+## Quick answer
+
+Our top pick is the THIRDREALITY MT1 at $34.99, rated 3.9 stars from 64 Amazon reviews (prices checked Dec 4, 2026).
+
+- Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 3.9 stars (64 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
+- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $49.95, 3.9 stars (86 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
+- Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (76 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
+- Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (65 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
+- Skip: Wemo Smart Light Switch with Thread. Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.
+
 Thread light switches are still uncommon, so this list is short. We pulled the Thread switches and dimmers selling on Amazon and scored them on rating, review volume, and features. Every switch here needs a Thread border router.
 
 ## Ranking

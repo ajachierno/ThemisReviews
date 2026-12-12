@@ -8,6 +8,12 @@ Web page: https://themisreviews.com/matter-air-purifiers.html
 Data (JSON): https://themisreviews.com/matter-air-purifiers.json  
 Data (CSV): https://themisreviews.com/matter-air-purifiers.csv
 
+## Quick answer
+
+Our top pick is the SwitchBot Air Purifier Table at $179.99, rated 4.4 stars from 388 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (388 reviews). Same purifier, built into a side table with a lamp and wireless charger.
+
 We pulled the air purifiers on Amazon whose listings name Matter or HomeKit support and scored them on rating, review volume, and features.
 
 ## Ranking

@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/zigbee-presence-sensors.html
 Data (JSON): https://themisreviews.com/zigbee-presence-sensors.json  
 Data (CSV): https://themisreviews.com/zigbee-presence-sensors.csv
 
+## Quick answer
+
+Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 265 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (265 reviews). Detects breathing-level movement and lets you set up to seven zones.
+- Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,053 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
+- Best for Aqara Homes: [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (516 reviews). Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
+
 We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating, review volume, and features: radar band, light sensing, and open Zigbee 3.0 pairing.
 
 ## Ranking

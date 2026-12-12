@@ -8,6 +8,15 @@ Web page: https://themisreviews.com/thread-smart-plugs.html
 Data (JSON): https://themisreviews.com/thread-smart-plugs.json  
 Data (CSV): https://themisreviews.com/thread-smart-plugs.csv
 
+## Quick answer
+
+Our top pick is the Eve Energy (Matter) at $35.82, rated 4.1 stars from 783 Amazon reviews (prices checked Dec 9, 2026).
+
+- Best Overall: [Eve Energy (Matter)](https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1), $35.82, 4.1 stars (783 reviews). The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.
+- Best Budget: [Onvis Thread plug with energy monitoring](https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (49 reviews). Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.
+- Best Outdoor: [Onvis Outdoor Thread plug](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1), $35.99, 4.1 stars (18 reviews). An outdoor Thread plug with energy monitoring. New, with very few reviews.
+- Skip: Wemo Smart Plug with Thread. Belkin has wound down Wemo, this plug only works with Apple Home, and it's rated 3.1 stars by over a thousand buyers.
+
 Thread plugs are the easiest way to extend a Thread network, because each one routes signal for other devices. We pulled the ones selling on Amazon and scored them on rating, review volume, and features. Every plug here needs a Thread border router.
 
 ## Ranking

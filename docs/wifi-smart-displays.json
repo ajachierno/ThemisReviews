@@ -33,6 +33,60 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,150 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DC8ZMR1P",
+    "name": "Amazon Echo Show 8 (newest)",
+    "price": 99.99,
+    "rating": 4.2,
+    "reviews_count": 10150,
+    "reason": "The best all-round smart display: big enough to see, small enough for any counter, with a built-in hub.",
+    "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B09B2SBHQK",
+    "name": "Amazon Echo Show 5 (newest)",
+    "price": 64.99,
+    "rating": 4.2,
+    "reviews_count": 74742,
+    "reason": "A cheap, compact display for nightstands and desks.",
+    "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Kitchens",
+    "asin": "B0DC91H3JK",
+    "name": "Amazon Echo Show 11 (newest)",
+    "price": 154.99,
+    "rating": 4.2,
+    "reviews_count": 10150,
+    "reason": "The bigger Echo Show with a Full HD screen, for watching shows and cameras.",
+    "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Control Panel",
+    "asin": "B0BCR7M9KX",
+    "name": "Amazon Echo Hub",
+    "price": 129.99,
+    "rating": 3.9,
+    "reviews_count": 1872,
+    "reason": "Not a TV, but a wall-mounted smart home control panel for Alexa homes.",
+    "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0FP69CPG6",
+    "name": "Google Nest Hub Max (Japan model)",
+    "reason": "It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for $299.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0FP69CPG6?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
  "awards": [
   {
    "label": "Best Overall",

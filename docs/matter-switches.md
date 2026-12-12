@@ -8,6 +8,14 @@ Web page: https://themisreviews.com/matter-switches.html
 Data (JSON): https://themisreviews.com/matter-switches.json  
 Data (CSV): https://themisreviews.com/matter-switches.csv
 
+## Quick answer
+
+Our top pick is the Tapo S515 at $18.99, rated 4.4 stars from 630 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $18.99, 4.4 stars (630 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
+- Best Budget: [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1), $15.99, 4.6 stars (598 reviews). One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
+- Skip: MOES Matter-WiFi 1 gang switch. You can't tell from this listing what you're buying. The title says a single 1-gang switch, and the bullets describe a double switch that controls two fixtures.
+
 We pulled the Matter light switches selling on Amazon and scored them on rating, review volume, and features: 3-way support, Thread versus Wi-Fi, and no-neutral options. The comparison table shows whether each switch runs Matter over Wi-Fi or over Thread.
 
 ## Ranking

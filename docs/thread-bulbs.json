@@ -31,6 +31,33 @@
   "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
+ "quick_answer": {
+  "as_of": "2026-12-11",
+  "lead": "Our top pick is the Aqara LED Light Bulb T2 (Color) at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 11, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0DN63SFWL",
+    "name": "Aqara LED Light Bulb T2 (Color)",
+    "price": 23.99,
+    "rating": 4.1,
+    "reviews_count": 246,
+    "reason": "One of the few Thread bulbs on Amazon, and it can switch to Zigbee if you change systems.",
+    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best White Bulb",
+    "asin": "B0DN1542G5",
+    "name": "Aqara LED Light Bulb T2 (Tunable White)",
+    "price": 16.99,
+    "rating": 3.6,
+    "reviews_count": 127,
+    "reason": "A bright white Thread bulb for lamps and fixtures that don't need color.",
+    "amazon_url": "https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
  "awards": [
   {
    "label": "Best Overall",

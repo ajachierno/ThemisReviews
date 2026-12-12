@@ -8,6 +8,13 @@ Web page: https://themisreviews.com/wifi-pool-cleaners.html
 Data (JSON): https://themisreviews.com/wifi-pool-cleaners.json  
 Data (CSV): https://themisreviews.com/wifi-pool-cleaners.csv
 
+## Quick answer
+
+Our top pick is the Beatbot Sora 10 at $499.00, rated 4.4 stars from 615 Amazon reviews (prices checked Dec 11, 2026).
+
+- Best Overall: [Beatbot Sora 10](https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1), $499.00, 4.4 stars (615 reviews). The longest runtime here, enough for pools up to 3,229 sq ft.
+- Best Easy Retrieval: [Polaris Freedom SC](https://www.amazon.com/dp/B0F9HHLK4J?tag=themisreviews-20&linkCode=ll1), $799.00, 3.8 stars (51 reviews). Climbs to the waterline when you tap it, so you never fish for it.
+
 We pulled the robotic pool cleaners on Amazon with app control and scored them on rating, review volume, and features: cordless operation, wall and waterline cleaning, and runtime.
 
 ## Ranking
