@@ -1,4 +1,4 @@
-# The 9 Best Wi-Fi Water Leak Sensors
+# The 10 Best Wi-Fi Water Leak Sensors
 
 Leak sensors and kits that alert your phone without a smart home hub.
 
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,330 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (2,330 reviews). The best-value kit: three sensors and a base, both sounding 120 dB alarms.
-- Best Kit: [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (2,330 reviews). Four slim sensors that fit under low appliances, with a base that sounds the alarm.
-- Best Direct Wi-Fi Sensor: [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (2,021 reviews). A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
+- Best Overall: [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (2,335 reviews). The best-value kit: three sensors and a base, both sounding 120 dB alarms.
+- Best Kit: [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (2,335 reviews). Four slim sensors that fit under low appliances, with a base that sounds the alarm.
+- Best Direct Wi-Fi Sensor: [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (2,033 reviews). A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
 
 We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rating, review volume, and features. Some connect straight to Wi-Fi; several popular kits use their own long-range radio to a base station that connects to Wi-Fi. The table shows which.
 
@@ -22,15 +22,16 @@ We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rati
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 2330 | 88 | Best Overall |
-| 2 | [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.5 | 2330 | 88 | Best Kit |
-| 3 | [GoveeLife Water Leak Detector 2 (6-pack)](https://www.amazon.com/dp/B0C3B91TJB?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 1985 | 87 |  |
-| 4 | [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 2021 | 86 | Best Direct Wi-Fi Sensor |
-| 5 | [TECKNET Wi-Fi water leak detector](https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 429 | 86 |  |
-| 6 | [GoveeLife Water Leak Detector 1s (3-pack)](https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 3116 | 85 |  |
-| 7 | [Stechro WD77 kit with W13 gateway](https://www.amazon.com/dp/B0DPM4PYHJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 128 | 84 |  |
+| 1 | [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 2335 | 88 | Best Overall |
+| 2 | [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.5 | 2335 | 88 | Best Kit |
+| 3 | [GoveeLife Water Leak Detector 2 (6-pack)](https://www.amazon.com/dp/B0C3B91TJB?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 1986 | 87 |  |
+| 4 | [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 2033 | 86 | Best Direct Wi-Fi Sensor |
+| 5 | [TECKNET Wi-Fi water leak detector](https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 430 | 86 |  |
+| 6 | [GoveeLife Water Leak Detector 1s (3-pack)](https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 3135 | 85 |  |
+| 7 | [Stechro WD77 kit with W13 gateway](https://www.amazon.com/dp/B0DPM4PYHJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 129 | 84 |  |
 | 8 | [YoLink Water Leak Sensor 1 (3-pack)](https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1) | $47.49 | 4.7 | 1351 | 81 |  |
-| 9 | [Tapo T300](https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.7 | 574 | 81 |  |
+| 9 | [Tapo T300](https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.7 | 577 | 81 |  |
+| 10 | [YoLink Water Leak Sensor 1 Kit (4-pack + hub)](https://www.amazon.com/dp/B084WYB8PM?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.6 | 5152 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 X-Sense Wi-Fi Water Leak Detector Kit, 120 dB, 3 Sensors + Base, SWS54
 
-Price $39.99, 4.5 stars from 2330 Amazon reviews, score 88. 500+ bought in past month.
+Price $39.99, 4.5 stars from 2335 Amazon reviews, score 88. 500+ bought in past month.
 
 The best-value kit: three sensors and a base, both sounding 120 dB alarms.
 
@@ -47,7 +48,7 @@ Pros:
 - Three sensors plus base for $39.99
 - Sensor and base both sound alarms
 - Long sensor range
-- 2,330 reviews, 500+ bought in the past month
+- 2,335 reviews, 500+ bought in the past month
 
 Cons:
 
@@ -64,7 +65,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0BDF94TMV
 
 X-Sense Ultra-Slim Wi-Fi Water Leak Detector, 4 Sensors + Base, SWS0A41
 
-Price $52.99, 4.5 stars from 2330 Amazon reviews, score 88. 500+ bought in past month.
+Price $52.99, 4.5 stars from 2335 Amazon reviews, score 88. 500+ bought in past month.
 
 Four slim sensors that fit under low appliances, with a base that sounds the alarm.
 
@@ -87,9 +88,9 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0DFCMJH5L
 
 ### 3. GoveeLife Water Leak Detector 2 (6-pack)
 
-GoveeLife Smart Water Leak Detector 2 with 1968ft Ultra-Long Range, 6 Pack
+GoveeLife Smart Water Leak Detector 2 with 1968ft Range, 6 Sensors+Gateway
 
-Price $119.99, 4.4 stars from 1985 Amazon reviews, score 87. 1K+ bought in past month.
+Price $119.99, 4.4 stars from 1986 Amazon reviews, score 87. 1K+ bought in past month.
 
 Six long-range sensors with a gateway that can announce leaks through Alexa.
 
@@ -117,7 +118,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0C3B91TJB
 
 SwitchBot WiFi Water Leak Detector for Home, Water Leak Sensor, 1m Cable
 
-Price $19.99, 4.4 stars from 2021 Amazon reviews, score 86. 500+ bought in past month.
+Price $19.99, 4.4 stars from 2033 Amazon reviews, score 86. 500+ bought in past month.
 
 A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
 
@@ -128,7 +129,7 @@ Pros:
 - No hub needed
 - 1 m probe also watches water levels in tubs or tanks
 - Alexa, Google, SmartThings, and IFTTT
-- 2,021 reviews
+- 2,033 reviews
 
 Cons:
 
@@ -145,7 +146,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0CRRMD559
 
 TECKNET WiFi Water Leak Detector, Smart Leak Sensor with App Alerts
 
-Price $25.99, 4.4 stars from 429 Amazon reviews, score 86. 200+ bought in past month.
+Price $25.99, 4.4 stars from 430 Amazon reviews, score 86. 200+ bought in past month.
 
 A rugged IP67 Tuya sensor with an adjustable 120 dB alarm.
 
@@ -170,9 +171,9 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0F947BJVQ
 
 ### 6. GoveeLife Water Leak Detector 1s (3-pack)
 
-GoveeLife Upgraded Smart Water Leak Detector 1s with High Alarm, 3 Pack
+GoveeLife Smart Water Leak Detector 1s with High Alarm, 3 Sensors + Gateway
 
-Price $37.99, 4.2 stars from 3116 Amazon reviews, score 85. 7K+ bought in past month.
+Price $37.99, 4.2 stars from 3135 Amazon reviews, score 85. 7K+ bought in past month.
 
 Loud sensors with a 5-year battery and SMS, app, and email alerts, selling 3K+ a month.
 
@@ -198,7 +199,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0DQLDBXWF
 
 Stechro Wi-Fi Water Leak Detector Kit, 120dB Alarm, 4 Water Sensors and 1 Gateway
 
-Price $39.99, 4.3 stars from 128 Amazon reviews, score 84.
+Price $39.99, 4.3 stars from 129 Amazon reviews, score 84.
 
 A Tuya leak kit with a gateway and adjustable 120 dB alarms.
 
@@ -252,7 +253,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B083Z5Z9HM
 
 Tapo Smart Water Leak Detector, Requires Tapo Hub, T300
 
-Price $16.99, 4.7 stars from 574 Amazon reviews, score 81. 1K+ bought in past month.
+Price $16.99, 4.7 stars from 577 Amazon reviews, score 81. 1K+ bought in past month.
 
 A cheap, well-rated sensor for homes already running a Tapo hub.
 
@@ -272,6 +273,34 @@ Specs: connection: Tapo hub (sold separately); siren: 90 dB; pack: 1 sensor; pow
 
 Buy on Amazon: https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-leak-sensors.html#B0CHZ83LQD
+
+### 10. YoLink Water Leak Sensor 1 Kit (4-pack + hub)
+
+YoLink Water Leak Sensor 1 Kit: 4-Pack + Hub
+
+Price $54.99, 4.6 stars from 5152 Amazon reviews, score 80. 2K+ bought in past month.
+
+YoLink's long-range leak sensors with the hub in the box, so four spots are covered out of the box. The sensors are silent; alerts come through the app, email, or SMS.
+
+Works with: Home Assistant
+
+Pros:
+
+- Hub included, unlike the 3-pack above
+- LoRa reaches up to 2,034 ft in open air
+- Can trigger YoLink shutoff valves directly, without internet
+- 4.6 stars from 5,152 reviews
+
+Cons:
+
+- No siren on the sensors
+- Hub needs power and a network connection for phone alerts
+- Proprietary system
+
+Specs: connection: LoRa to included YoLink hub (hub on Ethernet or 2.4 GHz Wi-Fi); siren: None (sensors are silent); pack: 4 sensors + hub; power: Up to 5 years (2 AAA each); app: YoLink; extras: Up to 2,034 ft open-air range; IP68 sensor housing
+
+Buy on Amazon: https://www.amazon.com/dp/B084WYB8PM?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-leak-sensors.html#B084WYB8PM
 
 ## Buyer's guide
 
@@ -293,7 +322,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
-- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. Added YoLink Water Leak Sensor 1 Kit (4-pack + hub). Added the YoLink Water Leak Sensor 1 Kit (4 sensors plus hub, $54.99, 4.6 stars from 5,152 reviews), which includes the hub the YoLink 3-pack needs. All other picks kept; prices and ratings re-checked.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.

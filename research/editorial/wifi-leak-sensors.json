@@ -102,7 +102,7 @@
         "No hub needed",
         "1 m probe also watches water levels in tubs or tanks",
         "Alexa, Google, SmartThings, and IFTTT",
-        "2,021 reviews"
+        "2,033 reviews"
       ],
       "cons": [
         "Wi-Fi limits battery life to about 2 years",
@@ -166,7 +166,7 @@
         "Three sensors plus base for $39.99",
         "Sensor and base both sound alarms",
         "Long sensor range",
-        "2,330 reviews, 500+ bought in the past month"
+        "2,335 reviews, 500+ bought in the past month"
       ],
       "cons": [
         "No voice assistant or smart home integration named",
@@ -234,6 +234,39 @@
       "cons": [
         "YoLink hub not included",
         "No siren on the sensor",
+        "Proprietary system"
+      ]
+    },
+    {
+      "asin": "B084WYB8PM",
+      "brand": "YoLink",
+      "model": "Water Leak Sensor 1 Kit (4-pack + hub)",
+      "systems": [
+        "home-assistant"
+      ],
+      "specs": {
+        "connection": "LoRa to included YoLink hub (hub on Ethernet or 2.4 GHz Wi-Fi)",
+        "siren": "None (sensors are silent)",
+        "pack": "4 sensors + hub",
+        "power": "Up to 5 years (2 AAA each)",
+        "app": "YoLink",
+        "extras": "Up to 2,034 ft open-air range; IP68 sensor housing"
+      },
+      "features": {
+        "siren": false,
+        "direct_wifi": false,
+        "multi": true
+      },
+      "verdict": "YoLink's long-range leak sensors with the hub in the box, so four spots are covered out of the box. The sensors are silent; alerts come through the app, email, or SMS.",
+      "pros": [
+        "Hub included, unlike the 3-pack above",
+        "LoRa reaches up to 2,034 ft in open air",
+        "Can trigger YoLink shutoff valves directly, without internet",
+        "4.6 stars from 5,152 reviews"
+      ],
+      "cons": [
+        "No siren on the sensors",
+        "Hub needs power and a network connection for phone alerts",
         "Proprietary system"
       ]
     },
