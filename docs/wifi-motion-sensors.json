@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-11",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 271 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 271 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,7 +52,7 @@
     "name": "Jiestar Wi-Fi motion sensor",
     "price": 13.99,
     "rating": 3.6,
-    "reviews_count": 1020,
+    "reviews_count": 1021,
     "reason": "A mini Tuya sensor with a rotating bracket and Alexa routines.",
     "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Akamatis Litos v3",
     "price": 26.99,
     "rating": 4.4,
-    "reviews_count": 46,
+    "reviews_count": 47,
     "reason": "A small ESP32 presence and light sensor made only for Home Assistant, fully local.",
     "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -72,7 +72,7 @@
     "name": "Jiestar Wi-Fi motion sensor (4-pack)",
     "price": 39.99,
     "rating": 3.6,
-    "reviews_count": 1020,
+    "reviews_count": 1021,
     "reason": "Four Jiestar sensors for about $10 each.",
     "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
    }
@@ -93,7 +93,7 @@
    "asin": "B0CLY75LMK",
    "name": "Jiestar Wi-Fi motion sensor",
    "price": 13.99,
-   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,020 reviews, $13.99.",
+   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,021 reviews, $13.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,7 +101,7 @@
    "asin": "B0H2QYVWZ7",
    "name": "Akamatis Litos v3",
    "price": 26.99,
-   "why": "Highest score (75) among picks marked Yes for Detects still people: 4.4 stars from 46 reviews, $26.99.",
+   "why": "Highest score (75) among picks marked Yes for Detects still people: 4.4 stars from 47 reviews, $26.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B0CQR8TDZV",
    "name": "Jiestar Wi-Fi motion sensor (4-pack)",
    "price": 39.99,
-   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,020 reviews, $39.99.",
+   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,021 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -176,7 +176,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 351,
+   "reviews_count": 352,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -227,7 +227,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 46,
+   "reviews_count": 47,
    "score": 75,
    "awards": [
     "Best Presence Sensor"
@@ -278,7 +278,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1020,
+   "reviews_count": 1021,
    "score": 70,
    "awards": [
     "Best Budget"
@@ -298,7 +298,7 @@
    "pros": [
     "Mini size with rotating bracket",
     "Alexa routines",
-    "1,020 reviews"
+    "1,021 reviews"
    ],
    "cons": [
     "3.6 stars",
@@ -330,7 +330,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1020,
+   "reviews_count": 1021,
    "score": 70,
    "awards": [
     "Best for Home Assistant"
@@ -375,53 +375,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0BZ4215GC",
-   "name": "GoveeLife Wireless Smart Motion Sensor, Group Control Multiple Devices",
-   "brand": "GoveeLife",
-   "model": "Wireless motion sensor",
-   "price": 14.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 457,
-   "score": 67,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Govee Home app only",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "700+ bought in past month",
-   "verdict": "A cheap motion trigger for Govee lights. It needs another Govee Wi-Fi product as a gateway and doesn't work with voice assistants.",
-   "pros": [
-    "$14.99, 4.1 stars from 457 reviews",
-    "Controls Govee lights directly",
-    "Adjustable trigger interval"
-   ],
-   "cons": [
-    "Can't connect to Alexa or Google, per the listing",
-    "Needs at least one Govee Wi-Fi device as a gateway",
-    "Only useful in a Govee setup"
-   ],
-   "specs": {
-    "type": "PIR motion",
-    "power": "Battery",
-    "range": "16-19 ft, ±60°",
-    "app": "Govee Home",
-    "pack": "1 sensor"
-   },
-   "features": {
-    "presence": false,
-    "usb_option": false,
-    "voice": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61VY8LdmB7L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BZ4215GC?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-motion-sensors.html#B0BZ4215GC"
-  },
-  {
-   "rank": 7,
    "asin": "B0DDBR4Z9V",
    "name": "WiFi Smart PIR Motion Sensor with App Alerts, Works with Alexa (1-Pack)",
    "brand": "Gaoducash",
@@ -471,7 +424,7 @@
    "page_url": "https://themisreviews.com/wifi-motion-sensors.html#B0DDBR4Z9V"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0CPXYJK2F",
    "name": "Smart PIR Motion Sensor, WiFi, App Notification Alerts, No Hub Required",
    "brand": "Gaoducash",
@@ -537,6 +490,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Dropped GoveeLife Wireless motion sensor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

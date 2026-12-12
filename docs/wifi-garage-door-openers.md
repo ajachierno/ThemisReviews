@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-garage-door-openers.csv
 
 ## Quick answer
 
-Our top pick is the Genie StealthDrive Connect 7155-TKV at $339.99, rated 4.4 stars from 5,111 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Genie StealthDrive Connect 7155-TKV at $339.99, rated 4.4 stars from 5,121 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1), $339.99, 4.4 stars (5,111 reviews). The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
-- Best Budget: [Chamberlain Belt Drive myQ Opener 1/2 HP](https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1), $219.00, 4.4 stars (235 reviews). A quiet myQ opener with battery backup for standard doors.
-- Best with Camera: [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1), $255.59, 4.3 stars (307 reviews). A camera in the opener lets you check the garage from the myQ app.
-- Best Premium: [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1), $530.20, 4.5 stars (658 reviews). Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.
+- Best Overall: [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1), $339.99, 4.4 stars (5,121 reviews). The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
+- Best Budget: [Chamberlain Belt Drive myQ Opener 1/2 HP](https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1), $219.00, 4.4 stars (244 reviews). A quiet myQ opener with battery backup for standard doors.
+- Best with Camera: [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1), $255.59, 4.3 stars (332 reviews). A camera in the opener lets you check the garage from the myQ app.
+- Best Premium: [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1), $530.20, 4.5 stars (664 reviews). Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.
 - Skip: LiftMaster 6690L. A $532.50 opener that can't be installed out of the box.
 
 We pulled the complete garage door openers on Amazon with built-in Wi-Fi and scored them on rating, review volume, and features: belt drive, battery backup, built-in camera, and smart home support.
@@ -24,14 +24,14 @@ We pulled the complete garage door openers on Amazon with built-in Wi-Fi and sco
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1) | $339.99 | 4.4 | 5111 | 90 | Best Overall |
-| 2 | [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1) | $255.59 | 4.3 | 307 | 87 | Best with Camera |
-| 3 | [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1) | $530.20 | 4.5 | 658 | 84 | Best Premium |
-| 4 | [Chamberlain 1 HP Belt Drive myQ Opener with camera](https://www.amazon.com/dp/B0G95ZTYDG?tag=themisreviews-20&linkCode=ll1) | $349.00 | 4.5 | 40 | 84 |  |
-| 5 | [Chamberlain Belt Drive myQ Opener 1/2 HP](https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1) | $219.00 | 4.4 | 235 | 83 | Best Budget |
-| 6 | [Genie QuietLift Connect (with keypad)](https://www.amazon.com/dp/B07MV2WHF4?tag=themisreviews-20&linkCode=ll1) | $229.72 | 4.4 | 2056 | 82 |  |
-| 7 | [Chamberlain Chain Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQXRQ561?tag=themisreviews-20&linkCode=ll1) | $263.19 | 4.4 | 187 | 82 |  |
-| 8 | [Craftsman Belt Drive Opener 3/4 HP](https://www.amazon.com/dp/B0FQYW1Y69?tag=themisreviews-20&linkCode=ll1) | $227.00 | 4.5 | 67 | 81 |  |
+| 1 | [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1) | $339.99 | 4.4 | 5121 | 90 | Best Overall |
+| 2 | [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1) | $255.59 | 4.3 | 332 | 87 | Best with Camera |
+| 3 | [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1) | $530.20 | 4.5 | 664 | 84 | Best Premium |
+| 4 | [Chamberlain 1 HP Belt Drive myQ Opener with camera](https://www.amazon.com/dp/B0G95ZTYDG?tag=themisreviews-20&linkCode=ll1) | $349.00 | 4.4 | 49 | 84 |  |
+| 5 | [Chamberlain Belt Drive myQ Opener 1/2 HP](https://www.amazon.com/dp/B0FQYM9DQS?tag=themisreviews-20&linkCode=ll1) | $219.00 | 4.4 | 244 | 83 | Best Budget |
+| 6 | [Genie QuietLift Connect (with keypad)](https://www.amazon.com/dp/B07MV2WHF4?tag=themisreviews-20&linkCode=ll1) | $229.72 | 4.4 | 2062 | 82 |  |
+| 7 | [Chamberlain Chain Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQXRQ561?tag=themisreviews-20&linkCode=ll1) | $263.19 | 4.4 | 209 | 82 |  |
+| 8 | [Craftsman Belt Drive Opener 3/4 HP](https://www.amazon.com/dp/B0FQYW1Y69?tag=themisreviews-20&linkCode=ll1) | $227.00 | 4.6 | 72 | 82 |  |
 | 9 | [Chamberlain C2212T](https://www.amazon.com/dp/B09B2VHJDL?tag=themisreviews-20&linkCode=ll1) | $309.99 | 4.4 | 510 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Genie StealthDrive Connect Smart Belt Drive Garage Door Opener, 7155-TKV
 
-Price $339.99, 4.4 stars from 5111 Amazon reviews, score 90. 1K+ bought in past month.
+Price $339.99, 4.4 stars from 5121 Amazon reviews, score 90. 1K+ bought in past month.
 
 The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
 
@@ -48,7 +48,7 @@ Works with: Amazon Alexa, Google Home, SmartThings, Home Assistant (Aladdin Conn
 
 Pros:
 
-- 5,111 reviews
+- 5,121 reviews
 - Battery backup
 - Works with SmartThings
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B07SKCGMY7
 
 Chamberlain Belt Drive myQ Garage Door Opener, 3/4HP w/Fixed Camera
 
-Price $255.59, 4.3 stars from 307 Amazon reviews, score 87. 2K+ bought in past month.
+Price $255.59, 4.3 stars from 332 Amazon reviews, score 87. 1K+ bought in past month.
 
 A camera in the opener lets you check the garage from the myQ app.
 
@@ -75,7 +75,7 @@ Pros:
 
 - Built-in 130° camera
 - Battery backup
-- 2K+ bought in the past month
+- 1K+ bought in the past month
 
 Cons:
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B0FQYSF58M
 
 Chamberlain Wall Mount myQ Garage Door Opener, Battery Backup
 
-Price $530.20, 4.5 stars from 658 Amazon reviews, score 84. 1K+ bought in past month.
+Price $530.20, 4.5 stars from 664 Amazon reviews, score 84. 1K+ bought in past month.
 
 Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.
 
@@ -100,7 +100,7 @@ Pros:
 
 - No ceiling rail
 - Handles tall and heavy doors
-- 4.5 stars from 658 reviews
+- 4.5 stars from 664 reviews
 
 Cons:
 
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B0C7K97GX2
 
 Chamberlain 1 HP Belt Drive Smart Garage Door Opener with Built-in Camera, Single LED Lighting, Battery Backup, and myQ Connectivity
 
-Price $349.00, 4.5 stars from 40 Amazon reviews, score 84. 300+ bought in past month.
+Price $349.00, 4.4 stars from 49 Amazon reviews, score 84. 300+ bought in past month.
 
 A 1 HP motor for heavy doors, with a camera and a 10-year warranty.
 
@@ -129,7 +129,7 @@ Pros:
 
 Cons:
 
-- Only 40 reviews
+- Only 49 reviews
 - $349.00
 - Single light
 
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B0G95ZTYDG
 
 Chamberlain Belt Drive myQ Garage Door Opener, 1/2 HP w/Battery Backup
 
-Price $219.00, 4.4 stars from 235 Amazon reviews, score 83. 1K+ bought in past month.
+Price $219.00, 4.4 stars from 244 Amazon reviews, score 83. 500+ bought in past month.
 
 A quiet myQ opener with battery backup for standard doors.
 
@@ -156,7 +156,7 @@ Cons:
 
 - One bulb socket, bulb sold separately
 - 1/2 HP
-- Only 235 reviews
+- Only 244 reviews
 
 Specs: drive: Belt; power: 1/2 HP DC; camera: No; extras: Battery backup, 5-year motor and belt warranty
 
@@ -167,7 +167,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B0FQYM9DQS
 
 Genie QuietLift Connect Wi-Fi Smart Garage Door Opener with Wireless Keypad, 3/4 HPc Belt Drive, Model 3053-TKV
 
-Price $229.72, 4.4 stars from 2056 Amazon reviews, score 82. 300+ bought in past month.
+Price $229.72, 4.4 stars from 2062 Amazon reviews, score 82. 500+ bought in past month.
 
 A quiet belt drive that comes with a wireless keypad.
 
@@ -176,7 +176,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (Aladdin Connect app)
 Pros:
 
 - Keypad included
-- 2,056 reviews
+- 2,062 reviews
 - Sold by Amazon
 
 Cons:
@@ -194,7 +194,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B07MV2WHF4
 
 Chamberlain Chain Drive myQ Garage Door Opener, 3/4HP w/Fixed Camera
 
-Price $263.19, 4.4 stars from 187 Amazon reviews, score 82. 2K+ bought in past month.
+Price $263.19, 4.4 stars from 209 Amazon reviews, score 82. 1K+ bought in past month.
 
 The camera model with a chain drive for detached garages where noise matters less.
 
@@ -219,7 +219,7 @@ Review: https://themisreviews.com/wifi-garage-door-openers.html#B0FQXRQ561
 
 Craftsman Belt Drive Garage Door Opener, 3/4 HP, Wi-Fi, Battery Backup
 
-Price $227.00, 4.5 stars from 67 Amazon reviews, score 81. 200+ bought in past month.
+Price $227.00, 4.6 stars from 72 Amazon reviews, score 82. 100+ bought in past month.
 
 Craftsman's myQ opener, with the battery included.
 
@@ -231,7 +231,7 @@ Pros:
 
 Cons:
 
-- Only 67 reviews
+- Only 72 reviews
 - Bulbs not included
 - Low stock
 

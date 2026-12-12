@@ -2,7 +2,7 @@
 
 Z-Wave flood sensors for your hub, ranked from live Amazon data.
 
-Data captured 2026-12-04 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-leak-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-leak-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Ecolink FLF-ZWAVE5-ECO at $34.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 4, 2026).
+Our top pick is the Ecolink FLF-ZWAVE5-ECO at $34.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1), $34.99, 4.3 stars (381 reviews). The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
 - Best Budget: [Aeotec Water Sensor 7 Pro](https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (118 reviews). A sensitive leak sensor with temperature and humidity for bathrooms and laundry rooms.
@@ -134,7 +134,7 @@ Pros:
 
 Cons:
 
-- Only 7 reviews
+- Only 8 reviews
 - 17 left in stock at capture time
 - $39.99
 

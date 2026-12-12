@@ -50,10 +50,36 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Presence Sensor", "kind": "special", "rule": {"type": "feature", "key": "presence"}},
-    {"label": "Best for Home Assistant", "kind": "premium", "rule": {"type": "system", "key": "home-assistant"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Presence Sensor",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "presence"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "premium",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    }
   ],
   "products": [
     {
@@ -90,7 +116,8 @@
       ]
     },
     {
-      "asin": "B0DDBR4Z9V", "name": "WiFi Smart PIR Motion Sensor with App Alerts, Works with Alexa (1-Pack)",
+      "asin": "B0DDBR4Z9V",
+      "name": "WiFi Smart PIR Motion Sensor with App Alerts, Works with Alexa (1-Pack)",
       "brand": "Gaoducash",
       "model": "Wi-Fi PIR motion sensor",
       "systems": [
@@ -122,7 +149,8 @@
       ]
     },
     {
-      "asin": "B0CPXYJK2F", "name": "Smart PIR Motion Sensor, WiFi, App Notification Alerts, No Hub Required",
+      "asin": "B0CPXYJK2F",
+      "name": "Smart PIR Motion Sensor, WiFi, App Notification Alerts, No Hub Required",
       "brand": "Gaoducash",
       "model": "Smart PIR motion sensor",
       "systems": [
@@ -177,7 +205,7 @@
       "pros": [
         "Mini size with rotating bracket",
         "Alexa routines",
-        "1,020 reviews"
+        "1,021 reviews"
       ],
       "cons": [
         "3.6 stars",
@@ -250,7 +278,8 @@
       ]
     },
     {
-      "asin": "B0H2QYVWZ7", "name": "Akamatis Litos v3 Human Presence & Light Sensor, mmWave, 2.4 GHz Wi-Fi, for Home Assistant",
+      "asin": "B0H2QYVWZ7",
+      "name": "Akamatis Litos v3 Human Presence & Light Sensor, mmWave, 2.4 GHz Wi-Fi, for Home Assistant",
       "brand": "Akamatis",
       "model": "Litos v3",
       "systems": [
@@ -278,36 +307,6 @@
         "Works only with Home Assistant",
         "Only 47 reviews",
         "Needs an existing Home Assistant setup"
-      ]
-    },
-    {
-      "asin": "B0BZ4215GC",
-      "brand": "GoveeLife",
-      "model": "Wireless motion sensor",
-      "systems": [],
-      "systems_label": "Govee Home app only",
-      "specs": {
-        "type": "PIR motion",
-        "power": "Battery",
-        "range": "16-19 ft, ±60°",
-        "app": "Govee Home",
-        "pack": "1 sensor"
-      },
-      "features": {
-        "presence": false,
-        "usb_option": false,
-        "voice": false
-      },
-      "verdict": "A cheap motion trigger for Govee lights. It needs another Govee Wi-Fi product as a gateway and doesn't work with voice assistants.",
-      "pros": [
-        "$14.99, 4.1 stars from 457 reviews",
-        "Controls Govee lights directly",
-        "Adjustable trigger interval"
-      ],
-      "cons": [
-        "Can't connect to Alexa or Google, per the listing",
-        "Needs at least one Govee Wi-Fi device as a gateway",
-        "Only useful in a Govee setup"
       ]
     }
   ],

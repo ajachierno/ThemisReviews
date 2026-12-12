@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-11",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -113,7 +113,7 @@
     "Batteries included, or USB power"
    ],
    "cons": [
-    "3.6 stars",
+    "3.7 stars",
     "SmartThings needs a custom Edge driver",
     "Basic Z-Wave hubs may not show all readings"
    ],
@@ -302,9 +302,9 @@
    "model": "HSM200",
    "price": 49.95,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 114,
-   "score": 74,
+   "rating": 3.5,
+   "reviews_count": 115,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -326,7 +326,7 @@
     "Temperature and light"
    ],
    "cons": [
-    "3.4 stars",
+    "3.5 stars",
     "Placement limited to outlets",
     "SmartThings needs HomeSeer's Edge driver"
    ],
@@ -404,7 +404,7 @@
    "name": "Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)",
    "brand": "Ecolink",
    "model": "PIRZWAVE2.5-ECO",
-   "price": 32.59,
+   "price": 32.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 693,
@@ -502,58 +502,6 @@
    "image": "https://m.media-amazon.com/images/I/3165XOts8DL._AC_SY300_SX300_QL70_FMwebp_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B00FB1TBKS"
-  },
-  {
-   "rank": 9,
-   "asin": "B0DF88BT77",
-   "name": "Smart Motion Sensor (MS100 G8), 800 Series Mesh & Long Range Z-Wave Technology, Compatible with HomeSeer, Home Assistant, Hubitat (1-Pack)",
-   "brand": "HomeSeer",
-   "model": "MS100 G8",
-   "price": 39.95,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 11,
-   "score": 65,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A Long Range motion sensor that also reports when a room has been empty for a set time.",
-   "pros": [
-    "Reports no-motion periods for vacancy automations",
-    "800 Series Long Range",
-    "Battery or USB power"
-   ],
-   "cons": [
-    "3.9 stars from 11 reviews",
-    "9 left in stock at capture time",
-    "$39.95"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "power": "Battery or micro USB",
-    "extras": "No-motion timer",
-    "location": "Indoor",
-    "pets": "Not listed"
-   },
-   "features": {
-    "long_range": true,
-    "extra_sensors": false,
-    "usb_power": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51G1pKAozwL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DF88BT77?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B0DF88BT77"
   }
  ],
  "avoid": [],
@@ -572,6 +520,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Dropped HomeSeer MS100 G8.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 12, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.6 stars (127 reviews). A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.
@@ -25,11 +25,10 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 | 2 | [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.1 | 272 | 83 | Best Overall |
 | 3 | [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.3 | 578 | 77 |  |
 | 4 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 66 | 77 |  |
-| 5 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.4 | 114 | 74 |  |
+| 5 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
 | 6 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 114 | 70 |  |
-| 7 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.59 | 4.2 | 693 | 68 |  |
+| 7 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.2 | 693 | 68 |  |
 | 8 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $32.30 | 3.9 | 409 | 65 |  |
-| 9 | [HomeSeer MS100 G8](https://www.amazon.com/dp/B0DF88BT77?tag=themisreviews-20&linkCode=ll1) | $39.95 | 3.9 | 11 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -51,7 +50,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - SmartThings needs a custom Edge driver
 - Basic Z-Wave hubs may not show all readings
 
@@ -148,7 +147,7 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B0DCL43CS2
 
 HomeSeer HSM200 Z-Wave Plus Motion, Temperature and Light Sensor, AC Powered, RGB LED Indicator
 
-Price $49.95, 3.4 stars from 114 Amazon reviews, score 74.
+Price $49.95, 3.5 stars from 115 Amazon reviews, score 75.
 
 A plug-in multisensor with a programmable color LED that doubles as a status light.
 
@@ -162,7 +161,7 @@ Pros:
 
 Cons:
 
-- 3.4 stars
+- 3.5 stars
 - Placement limited to outlets
 - SmartThings needs HomeSeer's Edge driver
 
@@ -202,7 +201,7 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B08XHZP7NV
 
 Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)
 
-Price $32.59, 4.2 stars from 693 Amazon reviews, score 68.
+Price $32.99, 4.2 stars from 693 Amazon reviews, score 68.
 
 A long-running PIR sensor with pet immunity and a 5-year battery rating.
 
@@ -253,33 +252,6 @@ Specs: series: Z-Wave Plus; power: Battery; extras: Motion only; location: Indoo
 Buy on Amazon: https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B00FB1TBKS
 
-### 9. HomeSeer MS100 G8
-
-Smart Motion Sensor (MS100 G8), 800 Series Mesh & Long Range Z-Wave Technology, Compatible with HomeSeer, Home Assistant, Hubitat (1-Pack)
-
-Price $39.95, 3.9 stars from 11 Amazon reviews, score 65.
-
-A Long Range motion sensor that also reports when a room has been empty for a set time.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Reports no-motion periods for vacancy automations
-- 800 Series Long Range
-- Battery or USB power
-
-Cons:
-
-- 3.9 stars from 11 reviews
-- 9 left in stock at capture time
-- $39.95
-
-Specs: series: 800 Series; power: Battery or micro USB; extras: No-motion timer; location: Indoor; pets: Not listed
-
-Buy on Amazon: https://www.amazon.com/dp/B0DF88BT77?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-motion-sensors.html#B0DF88BT77
-
 ## Buyer's guide
 
 ### PIR motion or mmWave presence?
@@ -296,6 +268,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-12: Dropped HomeSeer MS100 G8. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

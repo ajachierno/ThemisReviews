@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-range-extenders.csv
 
 ## Quick answer
 
-Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.5 stars from 513 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1), $28.99, 4.5 stars (513 reviews). A cheap 800 Series plug sold as a repeater and range extender.
-- Best Long Range Plug: [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (80 reviews). A Long Range smart plug that strengthens the mesh while it switches a lamp.
-- Best for Ring Alarm: [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1), $14.99, 4.3 stars (4,217 reviews). Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.
+- Best Overall: [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1), $28.99, 4.6 stars (516 reviews). A cheap 800 Series plug sold as a repeater and range extender.
+- Best Long Range Plug: [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (82 reviews). A Long Range smart plug that strengthens the mesh while it switches a lamp.
+- Best for Ring Alarm: [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1), $14.99, 4.3 stars (4,218 reviews). Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.
 
 We pulled the Z-Wave range extenders on Amazon and scored them on rating, review volume, and features: 800 Series and Long Range support, and a pass-through outlet.
 
@@ -22,11 +22,11 @@ We pulled the Z-Wave range extenders on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.5 | 513 | 88 | Best Overall |
-| 2 | [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) | $35.95 | 4.8 | 80 | 86 | Best Long Range Plug |
-| 3 | [Aeotec Range Extender 7](https://www.amazon.com/dp/B081G97TLB?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 848 | 82 |  |
+| 1 | [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.6 | 516 | 89 | Best Overall |
+| 2 | [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) | $35.95 | 4.8 | 82 | 86 | Best Long Range Plug |
+| 3 | [Aeotec Range Extender 7](https://www.amazon.com/dp/B081G97TLB?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 849 | 82 |  |
 | 4 | [New One Z-Wave 800 smart plug (repeater)](https://www.amazon.com/dp/B0CQS4SS9F?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.7 | 35 | 80 |  |
-| 5 | [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 4217 | 76 | Best for Ring Alarm |
+| 5 | [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 4218 | 76 | Best for Ring Alarm |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Minoston MP21Z Mini Z-Wave 800 Series Smart Plug with Built-in Repeater, 15A, Hub Required
 
-Price $28.99, 4.5 stars from 513 Amazon reviews, score 88. 100+ bought in past month.
+Price $28.99, 4.6 stars from 516 Amazon reviews, score 89. 100+ bought in past month.
 
 A cheap 800 Series plug sold as a repeater and range extender.
 
@@ -43,7 +43,7 @@ Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 Pros:
 
 - $28.99
-- 4.5 stars from 513 reviews
+- 4.6 stars from 516 reviews
 - Compact
 
 Cons:
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/z-wave-range-extenders.html#B0CQX4JFV2
 
 Zooz 800 Series Z-Wave Long Range Smart Plug ZEN04 800LR | Hub Required | Works with the Z-Box Hub, Home Assistant, and Hubitat
 
-Price $35.95, 4.8 stars from 80 Amazon reviews, score 86. 400+ bought in past month.
+Price $35.95, 4.8 stars from 82 Amazon reviews, score 86. 400+ bought in past month.
 
 A Long Range smart plug that strengthens the mesh while it switches a lamp.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- Only 80 reviews
+- Only 82 reviews
 - $35.95
 - Not a dimmer
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/z-wave-range-extenders.html#B0BHL9MBRZ
 
 Aeotec Range Extender 7, Z-Wave Hub Range Extender, Gen7
 
-Price $34.99, 4.2 stars from 848 Amazon reviews, score 82. 300+ bought in past month.
+Price $34.99, 4.2 stars from 849 Amazon reviews, score 82. 300+ bought in past month.
 
 The standard fix for a weak spot in a Z-Wave mesh.
 
@@ -113,9 +113,9 @@ Review: https://themisreviews.com/z-wave-range-extenders.html#B081G97TLB
 
 ### 4. New One Z-Wave 800 smart plug (repeater)
 
-Z-Wave Smart Plug, 800 Series Z-Wave Outlet with Built-in Repeater
+New One Z-Wave Smart Plug, 800 Series Z-Wave Outlet with Built-in Repeater
 
-Price $26.99, 4.7 stars from 35 Amazon reviews, score 80. 50+ bought in past month.
+Price $26.99, 4.7 stars from 35 Amazon reviews, score 80. 100+ bought in past month.
 
 An 800 Series plug that relays signals up to four hops deep.
 
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/z-wave-range-extenders.html#B0CQS4SS9F
 
 Ring Alarm Range Extender (2nd Gen)
 
-Price $14.99, 4.3 stars from 4217 Amazon reviews, score 76. 1K+ bought in past month.
+Price $14.99, 4.3 stars from 4218 Amazon reviews, score 76. 1K+ bought in past month.
 
 Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.
 
@@ -151,7 +151,7 @@ Works with: Amazon Alexa (Ring Alarm only)
 Pros:
 
 - $14.99
-- 4,217 reviews
+- 4,218 reviews
 - Sold by Amazon
 
 Cons:
@@ -181,6 +181,7 @@ Z-Wave extenders work with any Z-Wave controller in your region. Zigbee repeater
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.

@@ -14,7 +14,7 @@
  },
  "product_type": "Sirens",
  "data_captured": "2026-12-12",
- "updated": "2026-11-25",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 49 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 52 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZSE50 800LR Siren & Chime",
     "price": 47.95,
     "rating": 4.4,
-    "reviews_count": 49,
+    "reviews_count": 52,
     "reason": "The best Z-Wave chime: upload any sound, and it keeps working through power cuts.",
     "amazon_url": "https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0G21S2TF9",
    "name": "Zooz ZSE50 800LR Siren & Chime",
    "price": 47.95,
-   "why": "Highest score on the page (76): 4.4 stars from 49 reviews, $47.95.",
+   "why": "Highest score on the page (77): 4.4 stars from 52 reviews, $47.95.",
    "amazon_url": "https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,8 +89,8 @@
    "price": 47.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 49,
-   "score": 76,
+   "reviews_count": 52,
+   "score": 77,
    "awards": [
     "Best Overall"
    ],
@@ -116,7 +116,7 @@
    "cons": [
     "90 dB, quieter than the others",
     "Not supported by SmartThings, per the listing",
-    "Only 49 reviews"
+    "Only 52 reviews"
    ],
    "specs": {
     "volume": "Up to 90 dB",
@@ -257,6 +257,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-11-25",
    "notes": [

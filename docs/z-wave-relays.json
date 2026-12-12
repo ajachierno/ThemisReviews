@@ -14,7 +14,7 @@
  },
  "product_type": "Relays and modules",
  "data_captured": "2026-12-12",
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -215,9 +215,9 @@
    "model": "ZEN51 relay",
    "price": 37.95,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 135,
-   "score": 79,
+   "rating": 4.3,
+   "reviews_count": 137,
+   "score": 80,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -238,9 +238,9 @@
     "Can go at the light if the switch box has no neutral"
    ],
    "cons": [
-    "4.2 stars",
+    "4.3 stars",
     "Mechanical or momentary switches only",
-    "Only 135 reviews"
+    "Only 137 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -265,7 +265,7 @@
    "name": "Zooz 700 Series Z-Wave Long Range Double Relay ZEN52, Controls 2 Lights Individually, Z-Wave Hub Required",
    "brand": "Zooz",
    "model": "ZEN52 double relay",
-   "price": 37.04,
+   "price": 39.95,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 108,
@@ -282,7 +282,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Two independently controlled lights from one tiny relay in a double-gang box.",
    "pros": [
     "Controls 2 loads",
@@ -292,7 +292,7 @@
    "cons": [
     "Neutral required",
     "Only 108 reviews",
-    "$37.04"
+    "$39.95"
    ],
    "specs": {
     "channels": "2",
@@ -533,9 +533,9 @@
    "model": "Wave 1PM Mini US LR",
    "price": 35.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 14,
-   "score": 64,
+   "rating": 4.1,
+   "reviews_count": 16,
+   "score": 65,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -557,7 +557,7 @@
     "Long Range"
    ],
    "cons": [
-    "4.0 stars from 14 reviews",
+    "4.1 stars from 16 reviews",
     "Load rating isn't in the bullets",
     "$35.99"
    ],
@@ -648,6 +648,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

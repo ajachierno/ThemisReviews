@@ -23,7 +23,7 @@ We pulled the smart power strips on Amazon whose listings name Matter support an
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P316M](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 388 | 90 | Best Overall |
 | 2 | [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.9 | 71 | 65 | Best for Charging |
-| 3 | [Jinvoo Matter Smart Power Strip](https://www.amazon.com/dp/B0H8Q1KJ13?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.5 | 7 | 62 |  |
+| 3 | [Jinvoo Matter Smart Power Strip](https://www.amazon.com/dp/B0H8Q1KJ13?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 8 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/matter-power-strips.html#B0DYD7FKKB
 
 Matter Smart Surge Protector Power Strip with USB C Ports ETL FCC Certifed
 
-Price $35.99, 4.5 stars from 7 Amazon reviews, score 62.
+Price $35.99, 4.4 stars from 8 Amazon reviews, score 62.
 
 A smaller strip with fast USB-C charging.
 
@@ -99,8 +99,8 @@ Pros:
 
 Cons:
 
-- Only 7 reviews
-- 4.5 stars
+- Only 8 reviews
+- 4.4 stars
 - Energy monitoring isn't in the bullets
 
 Specs: outlets: 4, individually controlled; usb: 2 USB-C (20 W PD) + 2 USB-A; energy: Not stated in bullets; extras: Surge protection, ETL and UL, 5 ft cord

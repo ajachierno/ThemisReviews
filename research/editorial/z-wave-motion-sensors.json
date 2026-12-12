@@ -50,8 +50,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Multi-Sensor", "kind": "premium", "rule": {"type": "feature", "key": "extra_sensors"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Multi-Sensor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "extra_sensors"
+      }
+    }
   ],
   "products": [
     {
@@ -156,40 +169,6 @@
         "Only 1 left in stock at capture time",
         "3.9 stars",
         "Older model"
-      ]
-    },
-    {
-      "asin": "B0DF88BT77",
-      "brand": "HomeSeer",
-      "model": "MS100 G8",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "power": "Battery or micro USB",
-        "extras": "No-motion timer",
-        "location": "Indoor",
-        "pets": "Not listed"
-      },
-      "features": {
-        "long_range": true,
-        "extra_sensors": false,
-        "usb_power": true
-      },
-      "verdict": "A Long Range motion sensor that also reports when a room has been empty for a set time.",
-      "pros": [
-        "Reports no-motion periods for vacancy automations",
-        "800 Series Long Range",
-        "Battery or USB power"
-      ],
-      "cons": [
-        "3.9 stars from 11 reviews",
-        "9 left in stock at capture time",
-        "$39.95"
       ]
     },
     {
@@ -328,7 +307,7 @@
         "Temperature and light"
       ],
       "cons": [
-        "3.4 stars",
+        "3.5 stars",
         "Placement limited to outlets",
         "SmartThings needs HomeSeer's Edge driver"
       ]
@@ -362,7 +341,7 @@
         "Batteries included, or USB power"
       ],
       "cons": [
-        "3.6 stars",
+        "3.7 stars",
         "SmartThings needs a custom Edge driver",
         "Basic Z-Wave hubs may not show all readings"
       ]

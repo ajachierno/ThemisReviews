@@ -14,7 +14,7 @@
  },
  "product_type": "Range extenders",
  "data_captured": "2026-12-12",
- "updated": "2026-12-03",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,15 +35,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-12",
-  "lead": "Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.5 stars from 513 Amazon reviews (prices checked Dec 12, 2026).",
+  "lead": "Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0CQX4JFV2",
     "name": "Minoston Mini Z-Wave 800 plug (repeater)",
     "price": 28.99,
-    "rating": 4.5,
-    "reviews_count": 513,
+    "rating": 4.6,
+    "reviews_count": 516,
     "reason": "A cheap 800 Series plug sold as a repeater and range extender.",
     "amazon_url": "https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Zooz ZEN04 800LR Smart Plug",
     "price": 35.95,
     "rating": 4.8,
-    "reviews_count": 80,
+    "reviews_count": 82,
     "reason": "A Long Range smart plug that strengthens the mesh while it switches a lamp.",
     "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Ring Alarm Range Extender (2nd Gen)",
     "price": 14.99,
     "rating": 4.3,
-    "reviews_count": 4217,
+    "reviews_count": 4218,
     "reason": "Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.",
     "amazon_url": "https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0CQX4JFV2",
    "name": "Minoston Mini Z-Wave 800 plug (repeater)",
    "price": 28.99,
-   "why": "Highest score on the page (88): 4.5 stars from 513 reviews, $28.99.",
+   "why": "Highest score on the page (89): 4.6 stars from 516 reviews, $28.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR Smart Plug",
    "price": 35.95,
-   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 80 reviews, $35.95.",
+   "why": "Highest score of the picks that fit this award (86): 4.8 stars from 82 reviews, $35.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B07ZB2VP4K",
    "name": "Ring Alarm Range Extender (2nd Gen)",
    "price": 14.99,
-   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,217 reviews, $14.99.",
+   "why": "Highest score (76) among Ring picks: 4.3 stars from 4,218 reviews, $14.99.",
    "amazon_url": "https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,9 +106,9 @@
    "model": "Mini Z-Wave 800 plug (repeater)",
    "price": 28.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 513,
-   "score": 88,
+   "rating": 4.6,
+   "reviews_count": 516,
+   "score": 89,
    "awards": [
     "Best Overall"
    ],
@@ -128,7 +128,7 @@
    "verdict": "A cheap 800 Series plug sold as a repeater and range extender.",
    "pros": [
     "$28.99",
-    "4.5 stars from 513 reviews",
+    "4.6 stars from 516 reviews",
     "Compact"
    ],
    "cons": [
@@ -160,7 +160,7 @@
    "price": 35.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 80,
+   "reviews_count": 82,
    "score": 86,
    "awards": [
     "Best Long Range Plug"
@@ -185,7 +185,7 @@
     "800 Series Long Range"
    ],
    "cons": [
-    "Only 80 reviews",
+    "Only 82 reviews",
     "$35.95",
     "Not a dimmer"
    ],
@@ -213,7 +213,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 848,
+   "reviews_count": 849,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -258,7 +258,7 @@
   {
    "rank": 4,
    "asin": "B0CQS4SS9F",
-   "name": "Z-Wave Smart Plug, 800 Series Z-Wave Outlet with Built-in Repeater",
+   "name": "New One Z-Wave Smart Plug, 800 Series Z-Wave Outlet with Built-in Repeater",
    "brand": "New One",
    "model": "Z-Wave 800 smart plug (repeater)",
    "price": 26.99,
@@ -279,7 +279,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "An 800 Series plug that relays signals up to four hops deep.",
    "pros": [
     "4.7 stars",
@@ -315,7 +315,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4217,
+   "reviews_count": 4218,
    "score": 76,
    "awards": [
     "Best for Ring Alarm"
@@ -333,7 +333,7 @@
    "verdict": "Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.",
    "pros": [
     "$14.99",
-    "4,217 reviews",
+    "4,218 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -373,6 +373,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

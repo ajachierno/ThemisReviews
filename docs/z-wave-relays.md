@@ -24,13 +24,13 @@ We pulled the Z-Wave relays and in-wall modules on Amazon and scored them on rat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) | $42.95 | 4.6 | 508 | 91 | Best Overall |
 | 2 | [Zooz ZEN17 800LR](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) | $45.75 | 4.5 | 191 | 90 | Best for Gates and Garages |
-| 3 | [Zooz ZEN51 relay](https://www.amazon.com/dp/B0B5VR87JX?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.2 | 135 | 79 |  |
-| 4 | [Zooz ZEN52 double relay](https://www.amazon.com/dp/B0B5VRGF3T?tag=themisreviews-20&linkCode=ll1) | $37.04 | 4.3 | 108 | 79 |  |
+| 3 | [Zooz ZEN51 relay](https://www.amazon.com/dp/B0B5VR87JX?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.3 | 137 | 80 |  |
+| 4 | [Zooz ZEN52 double relay](https://www.amazon.com/dp/B0B5VRGF3T?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.3 | 108 | 79 |  |
 | 5 | [Shelly Wave 2PM US LR](https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1) | $45.99 | 4.5 | 17 | 76 | Best With Power Metering |
 | 6 | [Zooz ZEN58 XS low-voltage relay](https://www.amazon.com/dp/B0G2MN4TNF?tag=themisreviews-20&linkCode=ll1) | $32.95 | 4.8 | 17 | 73 |  |
 | 7 | [Shelly Wave 1 US LR](https://www.amazon.com/dp/B0F5BLCXYN?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 20 | 71 |  |
 | 8 | [Enerwave Z-Wave Plus relay](https://www.amazon.com/dp/B01G7OD1F8?tag=themisreviews-20&linkCode=ll1) | $42.80 | 4.1 | 268 | 67 |  |
-| 9 | [Shelly Wave 1PM Mini US LR](https://www.amazon.com/dp/B0FSLL24GH?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.0 | 14 | 64 |  |
+| 9 | [Shelly Wave 1PM Mini US LR](https://www.amazon.com/dp/B0FSLL24GH?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 16 | 65 |  |
 | 10 | [Shelly Wave 1 Mini US LR](https://www.amazon.com/dp/B0FSLD56D9?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.0 | 12 | 64 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/z-wave-relays.html#B096LLL1C6
 
 Zooz 700 Series Z-Wave Long Range Smart Relay ZEN51, Installs Behind Wall Switch or at the Light, Z-Wave Hub Required
 
-Price $37.95, 4.2 stars from 135 Amazon reviews, score 79. 100+ bought in past month.
+Price $37.95, 4.3 stars from 137 Amazon reviews, score 80. 100+ bought in past month.
 
 Keeps your favorite switch and adds Z-Wave behind it, even in 3-way setups.
 
@@ -108,9 +108,9 @@ Pros:
 
 Cons:
 
-- 4.2 stars
+- 4.3 stars
 - Mechanical or momentary switches only
-- Only 135 reviews
+- Only 137 reviews
 
 Specs: channels: 1; rating: Dry contact; series: 700 Series LR; extras: 3-way compatible; neutral: Required at the relay location
 
@@ -121,7 +121,7 @@ Review: https://themisreviews.com/z-wave-relays.html#B0B5VR87JX
 
 Zooz 700 Series Z-Wave Long Range Double Relay ZEN52, Controls 2 Lights Individually, Z-Wave Hub Required
 
-Price $37.04, 4.3 stars from 108 Amazon reviews, score 79.
+Price $39.95, 4.3 stars from 108 Amazon reviews, score 79. 50+ bought in past month.
 
 Two independently controlled lights from one tiny relay in a double-gang box.
 
@@ -137,7 +137,7 @@ Cons:
 
 - Neutral required
 - Only 108 reviews
-- $37.04
+- $39.95
 
 Specs: channels: 2; rating: Not stated in bullets; series: 700 Series LR; extras: Signal repeater, 3-way compatible; neutral: Required
 
@@ -257,7 +257,7 @@ Review: https://themisreviews.com/z-wave-relays.html#B01G7OD1F8
 
 Shelly Wave 1PM Mini US LR Z-Wave Smart Switch Relay
 
-Price $35.99, 4.0 stars from 14 Amazon reviews, score 64.
+Price $35.99, 4.1 stars from 16 Amazon reviews, score 65.
 
 The tiny Shelly with power metering, to see what a light or appliance uses.
 
@@ -271,7 +271,7 @@ Pros:
 
 Cons:
 
-- 4.0 stars from 14 reviews
+- 4.1 stars from 16 reviews
 - Load rating isn't in the bullets
 - $35.99
 
@@ -323,6 +323,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.

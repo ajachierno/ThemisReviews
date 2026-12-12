@@ -43,7 +43,7 @@ Pros:
 - Dimmer for the light plus a 15 A relay for the fan
 - 800 Series Long Range
 - Scene control from the buttons
-- 4.3 stars from 334 reviews
+- 4.3 stars from 335 reviews
 
 Cons:
 

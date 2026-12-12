@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-sirens.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 49 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 52 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Zooz ZSE50 800LR Siren & Chime](https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1), $47.95, 4.4 stars (49 reviews). The best Z-Wave chime: upload any sound, and it keeps working through power cuts.
+- Best Overall: [Zooz ZSE50 800LR Siren & Chime](https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1), $47.95, 4.4 stars (52 reviews). The best Z-Wave chime: upload any sound, and it keeps working through power cuts.
 - Best Loud Siren: [Aeotec Siren 6](https://www.amazon.com/dp/B07P8ZRWQM?tag=themisreviews-20&linkCode=ll1), $79.99, 3.4 stars (380 reviews). The alarm-grade option: 110 dB plus a bright strobe.
 
 We pulled the Z-Wave sirens on Amazon and scored them on rating, review volume, and features: volume, selectable tones, and plug-in power that repeats the mesh.
@@ -21,7 +21,7 @@ We pulled the Z-Wave sirens on Amazon and scored them on rating, review volume, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZSE50 800LR Siren & Chime](https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.4 | 49 | 76 | Best Overall |
+| 1 | [Zooz ZSE50 800LR Siren & Chime](https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.4 | 52 | 77 | Best Overall |
 | 2 | [Aeotec Siren 6](https://www.amazon.com/dp/B07P8ZRWQM?tag=themisreviews-20&linkCode=ll1) | $79.99 | 3.4 | 380 | 74 | Best Loud Siren |
 | 3 | [Ecolink Z-Wave 700 Chime + Siren (ISZW7-ECO)](https://www.amazon.com/dp/B099CS76K3?tag=themisreviews-20&linkCode=ll1) | $59.99 | 3.3 | 69 | 68 |  |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz Z-Wave Long Range Smart Siren & Chime ZSE50 800LR (Z-Wave Hub Required) | Works with Z-Box, Home Assistant, Hubitat, and HomeSeer
 
-Price $47.95, 4.4 stars from 49 Amazon reviews, score 76. 100+ bought in past month.
+Price $47.95, 4.4 stars from 52 Amazon reviews, score 77. 100+ bought in past month.
 
 The best Z-Wave chime: upload any sound, and it keeps working through power cuts.
 
@@ -48,7 +48,7 @@ Cons:
 
 - 90 dB, quieter than the others
 - Not supported by SmartThings, per the listing
-- Only 49 reviews
+- Only 52 reviews
 
 Specs: volume: Up to 90 dB; sounds: Preloaded plus your own MP3/WAV; power: Plug-in with backup battery; series: 800 Series, Long Range
 
@@ -125,6 +125,7 @@ Plug-in sirens also act as mesh repeaters, which strengthens the network. Batter
 
 ## What changed
 
+- 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-07: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-31: Prices, ratings, and review counts refreshed from Amazon.

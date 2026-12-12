@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-03",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,18 +33,28 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-03",
-  "lead": "Our top pick is the meross MS600 at $25.99, rated 3.8 stars from 200 Amazon reviews (prices checked Dec 3, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DYC9235W",
     "name": "meross MS600",
-    "price": 25.99,
+    "price": 26.99,
     "rating": 3.8,
-    "reviews_count": 200,
+    "reviews_count": 204,
     "reason": "A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.",
     "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0CT8W9NRB",
+    "name": "Aqara Motion and Light Sensor P2",
+    "price": 26.99,
+    "rating": 3.5,
+    "reviews_count": 692,
+    "reason": "Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.",
+    "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Presence Sensor",
@@ -52,7 +62,7 @@
     "name": "GL Technologies LWR01",
     "price": 39.99,
     "rating": 3.1,
-    "reviews_count": 147,
+    "reviews_count": 151,
     "reason": "The earlier GL presence sensor, splashproof for bathrooms.",
     "amazon_url": "https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1"
    }
@@ -64,16 +74,24 @@
    "label": "Best Overall",
    "asin": "B0DYC9235W",
    "name": "meross MS600",
-   "price": 25.99,
-   "why": "Highest score on the page (82): 3.8 stars from 200 reviews, $25.99.",
+   "price": 26.99,
+   "why": "Highest score on the page (82): 3.8 stars from 204 reviews, $26.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B0CT8W9NRB",
+   "name": "Aqara Motion and Light Sensor P2",
+   "price": 26.99,
+   "why": "Highest score (76) among the cheapest third of picks (up to $26.99 each): 3.5 stars from 692 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Presence Sensor",
    "asin": "B0F9YVNJ1C",
    "name": "GL Technologies LWR01",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (75): 3.1 stars from 147 reviews, $39.99.",
+   "why": "Highest score of the picks that fit this award (75): 3.1 stars from 151 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -85,10 +103,10 @@
    "name": "meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor",
    "brand": "meross",
    "model": "MS600",
-   "price": 25.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 200,
+   "reviews_count": 204,
    "score": 82,
    "awards": [
     "Best Overall"
@@ -142,12 +160,14 @@
    "name": "Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor",
    "brand": "Aqara",
    "model": "Motion and Light Sensor P2",
-   "price": 33.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 689,
+   "reviews_count": 692,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -168,7 +188,7 @@
    "pros": [
     "170° horizontal view, up to 23 ft",
     "Separate light sensor",
-    "689 reviews"
+    "692 reviews"
    ],
    "cons": [
     "3.5 stars",
@@ -200,7 +220,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.1,
-   "reviews_count": 147,
+   "reviews_count": 151,
    "score": 75,
    "awards": [
     "Best Presence Sensor"
@@ -265,6 +285,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

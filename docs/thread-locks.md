@@ -106,7 +106,6 @@ Pros:
 
 Cons:
 
-- $99.99, $24 more than the Bolt SE
 - Only 53 reviews
 - 4.3 stars
 - Newer brand in locks

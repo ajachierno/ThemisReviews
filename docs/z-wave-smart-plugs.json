@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-10",
-  "lead": "Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 80 Amazon reviews (prices checked Dec 10, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 82 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZEN04 800LR",
     "price": 35.95,
     "rating": 4.8,
-    "reviews_count": 80,
+    "reviews_count": 82,
     "reason": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
     "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,30 +52,30 @@
     "asin": "B0CGHR5NV1",
     "name": "Minoston Mini plug (800 Series LR)",
     "price": 27.99,
-    "rating": 4.6,
-    "reviews_count": 119,
+    "rating": 4.5,
+    "reviews_count": 123,
     "reason": "Minoston's mini plug with Z-Wave Long Range.",
     "amazon_url": "https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Outdoor",
-    "asin": "B081DWCYP3",
-    "name": "Minoston MP22Z outdoor plug (800 Series LR)",
-    "price": 31.99,
-    "rating": 4.3,
-    "reviews_count": 884,
-    "reason": "A weather-resistant Long Range plug for outdoor lights, pumps, and fountains, with the most reviews of any outdoor plug here.",
-    "amazon_url": "https://www.amazon.com/dp/B081DWCYP3?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Dual Outlet",
     "asin": "B0BHC73DLB",
     "name": "Zooz ZEN14 outdoor double",
     "price": 39.95,
-    "rating": 4.2,
-    "reviews_count": 106,
+    "rating": 4.3,
+    "reviews_count": 110,
     "reason": "Two outdoor outlets controlled separately, in an IP65 housing.",
     "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Dual Outlet",
+    "asin": "B0CRL5F1QY",
+    "name": "Minoston Dual outlet plug (800 Series LR)",
+    "price": 29.74,
+    "rating": 4.4,
+    "reviews_count": 60,
+    "reason": "Two independently controlled outlets in one plug, with Long Range.",
+    "amazon_url": "https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -86,7 +86,7 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR",
    "price": 35.95,
-   "why": "Highest score on the page (86): 4.8 stars from 80 reviews, $35.95.",
+   "why": "Highest score on the page (86): 4.8 stars from 82 reviews, $35.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,24 +94,24 @@
    "asin": "B0CGHR5NV1",
    "name": "Minoston Mini plug (800 Series LR)",
    "price": 27.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.6 stars from 119 reviews, $27.99.",
+   "why": "Highest score (77) among the cheapest third of picks (up to $28.99 each): 4.5 stars from 123 reviews, $27.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Outdoor",
-   "asin": "B081DWCYP3",
-   "name": "Minoston MP22Z outdoor plug (800 Series LR)",
-   "price": 31.99,
-   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 884 reviews, $31.99.",
-   "amazon_url": "https://www.amazon.com/dp/B081DWCYP3?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Dual Outlet",
    "asin": "B0BHC73DLB",
    "name": "Zooz ZEN14 outdoor double",
    "price": 39.95,
-   "why": "Highest score of the picks that fit this award (81): 4.2 stars from 106 reviews, $39.95.",
+   "why": "Highest score of the picks that fit this award (82): 4.3 stars from 110 reviews, $39.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Dual Outlet",
+   "asin": "B0CRL5F1QY",
+   "name": "Minoston Dual outlet plug (800 Series LR)",
+   "price": 29.74,
+   "why": "Highest score of the picks that fit this award (75): 4.4 stars from 60 reviews, $29.74.",
+   "amazon_url": "https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -125,7 +125,7 @@
    "price": 35.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 80,
+   "reviews_count": 82,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -172,15 +172,15 @@
   },
   {
    "rank": 2,
-   "asin": "B081DWCYP3",
-   "name": "Minoston Outdoor Z-Wave 800 Series LR Smart Plug, IP65 Weather-Resistant, Built-in Repeater, Black (MP22Z)",
-   "brand": "Minoston",
-   "model": "MP22Z outdoor plug (800 Series LR)",
-   "price": 31.99,
+   "asin": "B0BHC73DLB",
+   "name": "Zooz 800 Series Z-Wave Long Range Outdoor Double Plug ZEN14 | Hub Required | Works with The Z-Box Hub, Home Assistant, and Hubitat",
+   "brand": "Zooz",
+   "model": "ZEN14 outdoor double",
+   "price": 39.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 884,
-   "score": 81,
+   "reviews_count": 110,
+   "score": 82,
    "awards": [
     "Best Outdoor"
    ],
@@ -196,7 +196,59 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "Two outdoor outlets controlled separately, in an IP65 housing.",
+   "pros": [
+    "Two independently controlled outdoor outlets",
+    "IP65 weatherproof",
+    "Long Range"
+   ],
+   "cons": [
+    "15 A total shared between both outlets",
+    "4.3 stars",
+    "No energy monitoring"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "location": "Outdoor (IP65)",
+    "outlets": "2, independent",
+    "load": "15 A total"
+   },
+   "features": {
+    "long_range": true,
+    "energy": false,
+    "outdoor": true,
+    "dual": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71dWHlfu0bL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B0BHC73DLB"
+  },
+  {
+   "rank": 3,
+   "asin": "B081DWCYP3",
+   "name": "Minoston Outdoor Z-Wave 800 Series LR Smart Plug, IP65 Weather-Resistant, Built-in Repeater, Black (MP22Z)",
+   "brand": "Minoston",
+   "model": "MP22Z outdoor plug (800 Series LR)",
+   "price": 31.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 884,
+   "score": 81,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A weather-resistant Long Range plug for outdoor lights, pumps, and fountains, with the most reviews of any outdoor plug here.",
    "pros": [
     "IP65 weather-resistant housing",
@@ -226,60 +278,6 @@
    "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B081DWCYP3"
   },
   {
-   "rank": 3,
-   "asin": "B0BHC73DLB",
-   "name": "Zooz 800 Series Z-Wave Long Range Outdoor Double Plug ZEN14 | Hub Required | Works with The Z-Box Hub, Home Assistant, and Hubitat",
-   "brand": "Zooz",
-   "model": "ZEN14 outdoor double",
-   "price": 39.95,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 106,
-   "score": 81,
-   "awards": [
-    "Best Dual Outlet"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "Two outdoor outlets controlled separately, in an IP65 housing.",
-   "pros": [
-    "Two independently controlled outdoor outlets",
-    "IP65 weatherproof",
-    "Long Range"
-   ],
-   "cons": [
-    "15 A total shared between both outlets",
-    "4.2 stars",
-    "No energy monitoring"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "location": "Outdoor (IP65)",
-    "outlets": "2, independent",
-    "load": "15 A total"
-   },
-   "features": {
-    "long_range": true,
-    "energy": false,
-    "outdoor": true,
-    "dual": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71dWHlfu0bL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B0BHC73DLB"
-  },
-  {
    "rank": 4,
    "asin": "B0CGHR5NV1",
    "name": "Zwave Outlet Mini, Compact Size, 800 Series Z-Wave Long Range, ETL",
@@ -287,8 +285,8 @@
    "model": "Mini plug (800 Series LR)",
    "price": 27.99,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 119,
+   "rating": 4.5,
+   "reviews_count": 123,
    "score": 77,
    "awards": [
     "Best Budget"
@@ -305,7 +303,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Minoston's mini plug with Z-Wave Long Range.",
    "pros": [
     "Z-Wave Long Range",
@@ -314,7 +312,7 @@
    ],
    "cons": [
     "No energy monitoring",
-    "119 reviews",
+    "123 reviews",
     "Load rating isn't in the listing"
    ],
    "specs": {
@@ -339,12 +337,14 @@
    "name": "Minoston 800 Series Z-Wave LR Dual Outlet Plug, 2 Independent Sockets, Repeater",
    "brand": "Minoston",
    "model": "Dual outlet plug (800 Series LR)",
-   "price": 34.99,
+   "price": 29.74,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 59,
+   "reviews_count": 60,
    "score": 75,
-   "awards": [],
+   "awards": [
+    "Best Dual Outlet"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -357,7 +357,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Two independently controlled outlets in one plug, with Long Range.",
    "pros": [
     "Each outlet controlled separately",
@@ -366,7 +366,7 @@
    ],
    "cons": [
     "No energy monitoring",
-    "59 reviews",
+    "60 reviews",
     "Covers both sockets of a duplex outlet"
    ],
    "specs": {
@@ -391,7 +391,7 @@
    "name": "NEO Z-Wave Plus Smart Mini Plug 3-Pack, 500 Series S2",
    "brand": "NEO",
    "model": "Smart mini plug (3-pack)",
-   "price": 19.99,
+   "price": 56.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 107,
@@ -412,7 +412,7 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "The lowest price per plug here, sold as a 3-pack, and it still meters energy.",
    "pros": [
-    "$19.99 for three, about $19 each",
+    "$56.99 for three, about $19 each",
     "Energy monitoring",
     "Compact, repeats signal"
    ],
@@ -447,8 +447,8 @@
    "price": 34.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 59,
-   "score": 73,
+   "reviews_count": 61,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -498,9 +498,9 @@
    "model": "Energy monitoring plug (LR)",
    "price": 25.95,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 23,
-   "score": 72,
+   "rating": 4.2,
+   "reviews_count": 24,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -522,7 +522,7 @@
     "Over-current protection"
    ],
    "cons": [
-    "Only 23 reviews",
+    "Only 24 reviews",
     "Load rating isn't listed",
     "Newer brand on Amazon"
    ],
@@ -544,15 +544,15 @@
   },
   {
    "rank": 9,
-   "asin": "B01NAO4B9Z",
-   "name": "Leviton Decora Smart Plug, Z-Wave, DZPA1-2BW, White",
-   "brand": "Leviton",
-   "model": "DZPA1-2BW",
-   "price": 31.16,
+   "asin": "B0CQX4JFV2",
+   "name": "Minoston Z-Wave 800 Series Mini Smart Plug, 15A, Built-in Repeater (MP21Z)",
+   "brand": "Minoston",
+   "model": "Mini plug (800 Series)",
+   "price": 28.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 734,
-   "score": 70,
+   "rating": 4.6,
+   "reviews_count": 516,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -567,9 +567,61 @@
     "subscription": true
    },
    "bought_last_month": "100+ bought in past month",
+   "verdict": "A compact 800 Series plug that leaves the second outlet free, with 516 reviews.",
+   "pros": [
+    "Mini size leaves the other outlet usable",
+    "800 Series with S2 and SmartStart",
+    "516 reviews at 4.6 stars"
+   ],
+   "cons": [
+    "Long Range isn't mentioned in the listing",
+    "No energy monitoring",
+    "Sold by a third-party seller"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "location": "Indoor",
+    "outlets": "1",
+    "load": "15 A"
+   },
+   "features": {
+    "long_range": false,
+    "energy": false,
+    "outdoor": false,
+    "dual": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61pIYAaVcUL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B0CQX4JFV2"
+  },
+  {
+   "rank": 10,
+   "asin": "B01NAO4B9Z",
+   "name": "Leviton Decora Smart Plug, Z-Wave, DZPA1-2BW, White",
+   "brand": "Leviton",
+   "model": "DZPA1-2BW",
+   "price": 31.16,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 736,
+   "score": 70,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A long-running name-brand Z-Wave plug with the second-most reviews here.",
    "pros": [
-    "734 reviews at 4.5 stars",
+    "736 reviews at 4.5 stars",
     "15 A grounded receptacle",
     "Repeats Z-Wave signal"
    ],
@@ -593,58 +645,6 @@
    "image": "https://m.media-amazon.com/images/I/61vGR2W+AuL._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B01NAO4B9Z?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B01NAO4B9Z"
-  },
-  {
-   "rank": 10,
-   "asin": "B0CQX4JFV2",
-   "name": "Minoston Z-Wave 800 Series Mini Smart Plug, 15A, Built-in Repeater (MP21Z)",
-   "brand": "Minoston",
-   "model": "Mini plug (800 Series)",
-   "price": 28.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 513,
-   "score": 70,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A compact 800 Series plug that leaves the second outlet free, with 513 reviews.",
-   "pros": [
-    "Mini size leaves the other outlet usable",
-    "800 Series with S2 and SmartStart",
-    "513 reviews at 4.5 stars"
-   ],
-   "cons": [
-    "Long Range isn't mentioned in the listing",
-    "No energy monitoring",
-    "Sold by a third-party seller"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "location": "Indoor",
-    "outlets": "1",
-    "load": "15 A"
-   },
-   "features": {
-    "long_range": false,
-    "energy": false,
-    "outdoor": false,
-    "dual": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61pIYAaVcUL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-smart-plugs.html#B0CQX4JFV2"
   }
  ],
  "avoid": [],
@@ -667,6 +667,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "New Best Outdoor: Zooz ZEN14 outdoor double.",
+    "New Best Dual Outlet: Minoston Dual outlet plug (800 Series LR).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

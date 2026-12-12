@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN55 DC Signal Sensor (800 Series LR) at $44.95, rated 4.9 stars from 62 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Zooz ZEN55 DC Signal Sensor (800 Series LR) at $44.95, rated 4.9 stars from 63 Amazon reviews (prices checked Dec 12, 2026).
 
-- Best Overall: [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.9 stars (62 reviews). Wires into one interconnected alarm so the whole system reports to your hub.
+- Best Overall: [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.9 stars (63 reviews). Wires into one interconnected alarm so the whole system reports to your hub.
 
 We pulled the Z-Wave smoke and carbon monoxide alarms on Amazon and scored them on rating, review volume, and features.
 
@@ -20,8 +20,8 @@ We pulled the Z-Wave smoke and carbon monoxide alarms on Amazon and scored them 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.9 | 62 | 86 | Best Overall |
-| 2 | [First Alert 10-Year Battery Smoke & CO Alarm (Z-Wave Plus)](https://www.amazon.com/dp/B0DY21V8MG?tag=themisreviews-20&linkCode=ll1) | $62.98 | 3.7 | 305 | 78 |  |
+| 1 | [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.9 | 63 | 86 | Best Overall |
+| 2 | [First Alert 10-Year Battery Smoke & CO Alarm (Z-Wave Plus)](https://www.amazon.com/dp/B0DY21V8MG?tag=themisreviews-20&linkCode=ll1) | $62.93 | 3.8 | 312 | 79 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -29,7 +29,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz 800 Series Z-Wave Long Range DC Signal Sensor ZEN55 | for Use with Analog Smoke & CO Detectors Only | Z-Wave Hub Required (Sold Separately)
 
-Price $44.95, 4.9 stars from 62 Amazon reviews, score 86. 100+ bought in past month.
+Price $44.95, 4.9 stars from 63 Amazon reviews, score 86. 100+ bought in past month.
 
 Wires into one interconnected alarm so the whole system reports to your hub.
 
@@ -45,7 +45,7 @@ Cons:
 
 - Analog interconnected alarms only
 - Needs wiring
-- Only 62 reviews
+- Only 63 reviews
 
 Specs: type: Add-on for wired alarms; power: Wired; detects: Whatever your alarms detect; extras: 120 V relay, Z-Wave Long Range
 
@@ -56,7 +56,7 @@ Review: https://themisreviews.com/z-wave-smoke-detectors.html#B0C7HVF4SJ
 
 First Alert 10-Year Battery Combination Smoke & Carbon Monoxide Alarm
 
-Price $62.98, 3.7 stars from 305 Amazon reviews, score 78. 1K+ bought in past month.
+Price $62.93, 3.8 stars from 312 Amazon reviews, score 79. 1K+ bought in past month.
 
 Replaces a ceiling alarm and reports smoke and CO to your hub.
 
@@ -70,9 +70,9 @@ Pros:
 
 Cons:
 
-- 3.7 stars
+- 3.8 stars
 - Not interconnected with wired alarms
-- $62.98
+- $62.93
 
 Specs: type: Standalone alarm; power: 10-year sealed battery; detects: Smoke and CO; extras: Works with Ring Alarm
 

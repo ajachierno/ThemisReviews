@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-09",
-  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,053 Amazon reviews (prices checked Dec 9, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,053 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,8 +52,8 @@
     "asin": "B0GS5F4V6R",
     "name": "THIRDREALITY Smart Night Light-T",
     "price": 19.99,
-    "rating": 3.6,
-    "reviews_count": 53,
+    "rating": 3.7,
+    "reviews_count": 56,
     "reason": "A night light that also works as a motion sensor and Thread repeater.",
     "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
    }
@@ -74,7 +74,7 @@
    "asin": "B0GS5F4V6R",
    "name": "THIRDREALITY Smart Night Light-T",
    "price": 19.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 53 reviews, $19.99.",
+   "why": "Highest score (73) among the cheapest third of picks (up to $25.99 each): 3.7 stars from 56 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -143,10 +143,10 @@
    "name": "Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor",
    "brand": "Aqara",
    "model": "Motion and Light Sensor P2",
-   "price": 33.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 689,
+   "reviews_count": 692,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -167,7 +167,7 @@
    "bought_last_month": "200+ bought in past month",
    "verdict": "A basic Thread motion sensor that also reports light level.",
    "pros": [
-    "$33.99",
+    "$26.99",
     "687 reviews",
     "No Aqara hub needed"
    ],
@@ -200,9 +200,9 @@
    "model": "Smart Night Light-T",
    "price": 19.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 53,
-   "score": 71,
+   "rating": 3.7,
+   "reviews_count": 56,
+   "score": 73,
    "awards": [
     "Best Budget"
    ],
@@ -221,7 +221,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A night light that also works as a motion sensor and Thread repeater.",
    "pros": [
     "Night light plus motion sensor",
@@ -229,8 +229,8 @@
     "$19.99"
    ],
    "cons": [
-    "3.6 stars",
-    "Only 53 reviews",
+    "3.7 stars",
+    "Only 56 reviews",
     "Placement limited to outlets"
    ],
    "specs": {
@@ -374,6 +374,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

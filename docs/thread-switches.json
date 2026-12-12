@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-12",
+ "updated": "2026-12-12",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-04",
-  "lead": "Our top pick is the THIRDREALITY MT1 at $34.99, rated 3.9 stars from 64 Amazon reviews (prices checked Dec 4, 2026).",
+  "as_of": "2026-12-12",
+  "lead": "Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 12, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0F3JD2SK3",
     "name": "THIRDREALITY MT1",
     "price": 34.99,
-    "rating": 3.9,
-    "reviews_count": 64,
+    "rating": 4.0,
+    "reviews_count": 67,
     "reason": "A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,8 +51,8 @@
     "asin": "B0DCK65T2Y",
     "name": "Eve Light Switch (Matter)",
     "price": 49.95,
-    "rating": 3.9,
-    "reviews_count": 86,
+    "rating": 3.8,
+    "reviews_count": 88,
     "reason": "The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.",
     "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
    },
@@ -92,7 +92,7 @@
    "asin": "B0F3JD2SK3",
    "name": "THIRDREALITY MT1",
    "price": 34.99,
-   "why": "Highest score on the page (78): 3.9 stars from 64 reviews, $34.99.",
+   "why": "Highest score on the page (79): 4.0 stars from 67 reviews, $34.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -100,7 +100,7 @@
    "asin": "B0DCK65T2Y",
    "name": "Eve Light Switch (Matter)",
    "price": 49.95,
-   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.9 stars from 86 reviews, $49.95.",
+   "why": "Highest score (68) among the cheapest third of picks (up to $49.95 each): 3.8 stars from 88 reviews, $49.95.",
    "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -130,9 +130,9 @@
    "model": "MT1",
    "price": 34.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 64,
-   "score": 78,
+   "rating": 4.0,
+   "reviews_count": 67,
+   "score": 79,
    "awards": [
     "Best Overall"
    ],
@@ -302,9 +302,9 @@
    "model": "Light Switch (Matter)",
    "price": 49.95,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 86,
-   "score": 69,
+   "rating": 3.8,
+   "reviews_count": 88,
+   "score": 68,
    "awards": [
     "Best Budget"
    ],
@@ -361,7 +361,7 @@
    "price": 54.95,
    "currency": "USD",
    "rating": 3.3,
-   "reviews_count": 58,
+   "reviews_count": 59,
    "score": 61,
    "awards": [],
    "works_with": [
@@ -414,16 +414,16 @@
    "name": "Wemo Smart Light Switch with Thread for Apple HomeKit, 3-Way Compatible",
    "brand": "Wemo",
    "model": "Smart Light Switch with Thread",
-   "price": 24.74,
+   "price": 24.49,
    "currency": "USD",
    "rating": 2.9,
-   "reviews_count": 236,
+   "reviews_count": 237,
    "flag": "Discontinued brand, Apple Home only, 2.9 stars",
    "verdict": "Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.",
    "reasons": [
     "Belkin ended support for Wemo products on January 31, 2026. This Thread model still works inside Apple Home, but there's no Wemo app or future development behind it.",
     "It only works with Apple HomeKit, per the listing title.",
-    "2.9 stars from 236 reviews.",
+    "2.9 stars from 237 reviews.",
     "It's sold by a reseller with limited stock, and the spec table lists a 200 milliamp current rating."
    ],
    "works_with": [
@@ -454,6 +454,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-12",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [
