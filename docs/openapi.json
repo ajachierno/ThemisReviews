@@ -3,7 +3,7 @@
  "info": {
   "title": "ThemisReviews data",
   "version": "2026-12-11",
-  "description": "Side-by-side reviews of smart home gear. Start with the system that runs your house, pick the protocol it speaks, then choose the switches, sensors, and locks that work on it. Static, read-only JSON files, regenerated on every site build. No key or sign-up. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+  "description": "Side-by-side reviews of smart home gear. Start with the system that runs your house, pick the protocol it speaks, then choose the switches, sensors, and locks that work on it. Static, read-only JSON files, regenerated on every site build. No key or sign-up. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url. A remote MCP server with search tools over the same data is at https://themisreviews-mcp.site-requests.workers.dev/mcp."
  },
  "servers": [
   {

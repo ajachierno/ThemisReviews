@@ -192,6 +192,10 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best RF Bridges and SDR Receivers](https://themisreviews.com/rf-bridges.html): Best SDR Receiver [RTL-SDR Blog V3 + dipole antenna kit](https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1) ($47.95); Best Budget SDR [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) ($37.95); Best RF Bridge [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) ($49.99); Best Premium SDR [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) ($59.95). Data captured 2026-12-09. JSON: https://themisreviews.com/rf-bridges.json
 - [The Best Wireless Home Weather Stations](https://themisreviews.com/rf-weather-stations.html): Best Overall [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) ($127.49); Best Budget [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Smart Home Station [Sainlogic Wi-Fi weather station (newer)](https://www.amazon.com/dp/B0H7RPJ912?tag=themisreviews-20&linkCode=ll1) ($169.99). Data captured 2026-12-11. JSON: https://themisreviews.com/rf-weather-stations.json
 
+## MCP server
+
+- [ThemisReviews MCP server](https://themisreviews-mcp.site-requests.workers.dev/mcp): remote MCP server (Streamable HTTP, no sign-in) with tools to search every ranked product by keyword and filters, get a full ranking page, compare products and list the ranking pages. Every result includes the tagged amazon_url and the review_url.
+
 ## Site
 
 - [How we rank](https://themisreviews.com/how-we-rank.html): where the numbers come from, the score formula, how awards are chosen

@@ -6026,5 +6026,11 @@
    "title": "Every review page's picks, prices, ratings and scores (CSV)",
    "url": "https://themisreviews.com/themis-reviews-data.csv"
   }
- ]
+ ],
+ "mcp_server": {
+  "url": "https://themisreviews-mcp.site-requests.workers.dev/mcp",
+  "transport": "streamable-http",
+  "auth": "none",
+  "tools": "search_products, get_ranking, compare_products, list_categories"
+ }
 }

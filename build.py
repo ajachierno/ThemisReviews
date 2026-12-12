@@ -2467,7 +2467,8 @@ def main():
                     {"title": "Every review page's picks, prices, ratings and scores (CSV)",
                      "url": f"{base_url(site)}/{ALL_CSV}"}])
         write_agent_index(site, other)
-        st = agent_extras.build(OUT, site["brand"], base_url(site), site["affiliate_tag"], LINK_NOTE, site["description"])
+        st = agent_extras.build(OUT, site["brand"], base_url(site), site["affiliate_tag"], LINK_NOTE, site["description"],
+                                site.get("mcp_endpoint"))
         print(f"Agent files: products.json ({st['products']} products), {st['markdown']} .md twins, llms-full.txt, "
               f"changes.json + feed.xml ({st['changes']} notes), openapi.json; {st['amazon_links']} Amazon links, all tagged")
     print(f"search index: {n_search} entries")
