@@ -8,8 +8,17 @@
   "custom_domain": "themisreviews.com",
   "cloudflare_beacon_token": "0a56253cfa98492e924bd06709891206",
   "same_as": [
+    "https://www.instagram.com/themisreviews/",
+    "https://www.youtube.com/@ThemisReviews",
+    "https://www.facebook.com/themisreviews",
     "https://www.pinterest.com/themisreviews/",
     "https://github.com/ajachierno/ThemisReviews"
+  ],
+  "socials": [
+    {"text": "Instagram", "href": "https://www.instagram.com/themisreviews/"},
+    {"text": "YouTube", "href": "https://www.youtube.com/@ThemisReviews"},
+    {"text": "Facebook", "href": "https://www.facebook.com/themisreviews"},
+    {"text": "Pinterest", "href": "https://www.pinterest.com/themisreviews/"}
   ],
   "updated": "2026-10-05",
   "protocols": [

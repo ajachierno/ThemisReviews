@@ -303,6 +303,12 @@ def write_all_csv():
     return len(CSV_ROWS)
 
 
+def social_links(site):
+    """Footer links to the Themis social accounts (data/site.json "socials")."""
+    return "".join(f' &middot;\n  <a href="{esc(s["href"])}" target="_blank" rel="noopener">{esc(s["text"])}</a>'
+                   for s in site.get("socials", []))
+
+
 def csv_button(href, is_home=False):
     """Small download note for the bottom of the page (above the footer disclosure)."""
     what = ("every page on Themis Reviews in one file" if is_home else "the data behind this page")
@@ -547,7 +553,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
   When you buy through links on this site we may earn an Amazon Associates commission, at no
   extra cost to you. Prices and ratings come from Amazon and change over time.</p>
   <p class="foot-links"><a href="how-we-rank.html">How we rank</a> &middot; <a href="about.html">About</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot;
-  <a href="{esc(site['repo_url'])}/issues/new" target="_blank" rel="noopener">Report a mistake</a></p>
+  <a href="{esc(site['repo_url'])}/issues/new" target="_blank" rel="noopener">Report a mistake</a>{social_links(site)}</p>
   <p class="muted">{home_link}Last updated on {esc(updated or site['updated'])}. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon,
   the Z-Wave Alliance, the Connectivity Standards Alliance, the Thread Group, Lutron, or any manufacturer.</p>
 </footer>
