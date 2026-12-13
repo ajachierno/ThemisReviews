@@ -2,7 +2,7 @@
 
 Wi-Fi baby monitors with phone apps and parent displays, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Baby monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Baby monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-baby-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-baby-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-baby-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Blemil 5.5" smart monitor at $99.99, rated 4.6 stars from 154 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Blemil 5.5" smart monitor at $99.99, rated 4.6 stars from 154 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1), $99.99, 4.6 stars (154 reviews). The biggest parent screen here, with up to 22 hours of battery.
 - Best Smart Features: [ARENTI D3 kit](https://www.amazon.com/dp/B0DJS63Y2Q?tag=themisreviews-20&linkCode=ll1), $75.99, 4.3 stars (259 reviews). The single-camera D3 with lullabies and a night light.

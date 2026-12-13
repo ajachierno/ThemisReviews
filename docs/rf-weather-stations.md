@@ -2,7 +2,7 @@
 
 Indoor-outdoor weather stations with wireless sensors, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-weather-stations.html  
 Data (JSON): https://themisreviews.com/rf-weather-stations.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/rf-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-1965 at $127.49, rated 4.2 stars from 578 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Ambient Weather WS-1965 at $127.49, rated 4.2 stars from 580 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $127.49, 4.2 stars (578 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
+- Best Overall: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $127.49, 4.2 stars (580 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 - Best Budget: [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1), $39.99, 4.4 stars (3,154 reviews). A $39.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
 - Best Smart Home Station: [Sainlogic Wi-Fi weather station (newer)](https://www.amazon.com/dp/B0H7RPJ912?tag=themisreviews-20&linkCode=ll1), $169.99, 4.5 stars (66 reviews). A Sainlogic Wi-Fi station with a leveled rain gauge and Bluetooth setup.
 
@@ -22,7 +22,7 @@ We pulled the wireless home weather stations selling on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $127.49 | 4.2 | 578 | 88 | Best Overall |
+| 1 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $127.49 | 4.2 | 580 | 88 | Best Overall |
 | 2 | [AcuRite Iris 5-in-1 (01512MCB)](https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1) | $153.49 | 4.4 | 7168 | 83 |  |
 | 3 | [Sainlogic Wi-Fi weather station (newer)](https://www.amazon.com/dp/B0H7RPJ912?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.5 | 66 | 83 | Best Smart Home Station |
 | 4 | [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 3154 | 80 | Best Budget |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Ambient Weather WS-1965 Wi-Fi Weather Station
 
-Price $127.49, 4.2 stars from 578 Amazon reviews, score 88. 500+ bought in past month.
+Price $127.49, 4.2 stars from 580 Amazon reviews, score 88. 500+ bought in past month.
 
 A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 
@@ -253,6 +253,7 @@ The number of measurements the outdoor sensor takes: usually temperature, humidi
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

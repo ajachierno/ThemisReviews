@@ -2,7 +2,7 @@
 
 Universal remotes and hubs that control your TV, streamer, and smart home, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-universal-remotes.html  
 Data (JSON): https://themisreviews.com/wifi-universal-remotes.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-universal-remotes.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $85.49, rated 4.2 stars from 5,377 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $85.49, rated 4.2 stars from 5,377 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1), $85.49, 4.2 stars (5,377 reviews). A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.
 - Best for Home Assistant: [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1), $359.99, 4.1 stars (90 reviews). A touchscreen home theater remote that doubles as a Home Assistant controller.

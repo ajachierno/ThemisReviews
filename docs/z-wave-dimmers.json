@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-09",
-  "lead": "Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 9, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0987MJFTL",
-    "name": "Aeotec illumino Wall Dimmer (Gen7)",
-    "price": 36.99,
-    "rating": 3.7,
-    "reviews_count": 26,
-    "reason": "A 700 Series dimmer with S2 security that works in multi-pole circuits using the existing traveler wire.",
-    "amazon_url": "https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0FX36Z8VN",
+    "name": "UltraPro 800 Series LR dimmer, paddle",
+    "price": 29.2,
+    "rating": 4.0,
+    "reviews_count": 47,
+    "reason": "An 800 Series Long Range dimmer with flying leads for easy wiring.",
+    "amazon_url": "https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -78,11 +78,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0987MJFTL",
-   "name": "Aeotec illumino Wall Dimmer (Gen7)",
-   "price": 36.99,
-   "why": "Highest score (59) among the cheapest third of picks (up to $36.99 each): 3.7 stars from 26 reviews, $36.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0FX36Z8VN",
+   "name": "UltraPro 800 Series LR dimmer, paddle",
+   "price": 29.2,
+   "why": "Highest score (81) among the cheapest third of picks (up to $29.20 each): 4.0 stars from 47 reviews, $29.20.",
+   "amazon_url": "https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -150,12 +150,14 @@
    "name": "UltraPro Z-Wave Long Range Dimmer Switch, 800 Series, Paddle, 1 Pack",
    "brand": "UltraPro",
    "model": "800 Series LR dimmer, paddle",
-   "price": 38.74,
+   "price": 29.2,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 47,
    "score": 81,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -171,7 +173,7 @@
    "bought_last_month": null,
    "verdict": "An 800 Series Long Range dimmer with flying leads for easy wiring.",
    "pros": [
-    "Within $3 of the cheapest 800 Series Long Range dimmers here",
+    "Among the cheapest 800 Series Long Range dimmers here",
     "Color-coded flying leads",
     "Works with one traditional 3-way switch",
     "ETL certified, sold by Amazon"
@@ -370,9 +372,7 @@
    "rating": 3.7,
    "reviews_count": 26,
    "score": 59,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -637,6 +637,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "New Best Budget: UltraPro 800 Series LR dimmer, paddle.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

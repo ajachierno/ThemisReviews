@@ -2,7 +2,7 @@
 
 Wi-Fi recessed downlights and canless wafer lights, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ceiling-lights.html  
 Data (JSON): https://themisreviews.com/wifi-ceiling-lights.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ceiling-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.5 stars from 417 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Govee RGBIC Recessed Light 4-inch at $114.99, rated 4.5 stars from 417 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1), $149.99, 4.5 stars (417 reviews). Downlights with a glowing color ring around the edge, and Matter.
+- Best Overall: [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1), $114.99, 4.5 stars (417 reviews). Downlights with a glowing color ring around the edge, and Matter.
 - Best Budget: [Philips Smart Retrofit Downlight 5/6-inch (WiZ)](https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1), $79.93, 4.5 stars (39 reviews). Philips WiZ retrofits that connect straight to your router.
 
 We pulled the smart recessed lights on Amazon and scored them on rating, review volume, and features: color and tunable white, pack size, and voice control.
@@ -21,7 +21,7 @@ We pulled the smart recessed lights on Amazon and scored them on rating, review 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.5 | 417 | 96 | Best Overall |
+| 1 | [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.5 | 417 | 96 | Best Overall |
 | 2 | [HALO HLB 6-inch Canless (WiZ)](https://www.amazon.com/dp/B0C1F1XLWS?tag=themisreviews-20&linkCode=ll1) | $39.97 | 4.6 | 142 | 88 |  |
 | 3 | [Govee Smart Recessed Lighting 6-inch](https://www.amazon.com/dp/B0B1V6G21S?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.6 | 1256 | 84 |  |
 | 4 | [Govee Smart Recessed Lighting 4-inch](https://www.amazon.com/dp/B0C4FBK4RY?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.6 | 1256 | 84 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Smart Recessed Lighting 4 inch, RGBIC LED Recessed Light 900LM 4 Pack
 
-Price $149.99, 4.5 stars from 417 Amazon reviews, score 96. 500+ bought in past month.
+Price $114.99, 4.5 stars from 417 Amazon reviews, score 96. 500+ bought in past month.
 
 Downlights with a glowing color ring around the edge, and Matter.
 
@@ -52,7 +52,7 @@ Pros:
 
 Cons:
 
-- $149.99
+- $114.99
 - 2.4 GHz Wi-Fi only
 - Only 417 reviews
 
@@ -320,6 +320,7 @@ Wi-Fi lights connect straight to your router. Hue fixtures need the Hue Bridge.
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Philips Smart Retrofit Downlight 5/6-inch (WiZ).
 - 2026-12-03: New Best Budget: Govee Smart Recessed Lighting 6-inch. Prices, ratings, and review counts refreshed from Amazon.

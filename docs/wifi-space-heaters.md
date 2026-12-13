@@ -2,7 +2,7 @@
 
 Wi-Fi space heaters with thermostats, schedules, and safety cutoffs, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-space-heaters.html  
 Data (JSON): https://themisreviews.com/wifi-space-heaters.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-space-heaters.csv
 
 ## Quick answer
 
-Our top pick is the FLANUR Smart Space Heater 1500W at $69.99, rated 4.4 stars from 954 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the FLANUR Smart Space Heater 1500W at $69.99, rated 4.4 stars from 954 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (954 reviews). The best value: thermostat, ETL, and both voice assistants for $69.99.
 - Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $56.99, 4.1 stars (243 reviews). A cheap thermostat heater with voice control.

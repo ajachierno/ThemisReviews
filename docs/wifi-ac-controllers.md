@@ -2,7 +2,7 @@
 
 Make a mini-split, window, or portable AC smart, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ac-controllers.html  
 Data (JSON): https://themisreviews.com/wifi-ac-controllers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ac-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Cielo Breez Max at $102.93, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Cielo Breez Max at $102.69, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $102.93, 4.6 stars (1,118 reviews). The most connected AC controller, and it can group units into zones.
+- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $102.69, 4.6 stars (1,118 reviews). The most connected AC controller, and it can group units into zones.
 - Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $61.20, 4.5 stars (742 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.
 - Best for Apple Home: [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1), $89.00, 4.2 stars (6,069 reviews). The most-reviewed AC controller, with HomeKit support.
 
@@ -22,7 +22,7 @@ We pulled the smart AC controllers on Amazon and scored them on rating, review v
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $102.93 | 4.6 | 1118 | 96 | Best Overall |
+| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $102.69 | 4.6 | 1118 | 96 | Best Overall |
 | 2 | [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1) | $89.00 | 4.2 | 6069 | 93 | Best for Apple Home |
 | 3 | [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1) | $61.20 | 4.5 | 742 | 88 | Best Budget |
 | 4 | [Sensibo Air](https://www.amazon.com/dp/B08T9XXFRW?tag=themisreviews-20&linkCode=ll1) | $109.00 | 4.1 | 1382 | 83 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Breez Max Smart WiFi Thermostat for Mini-Split, Window, Portable AC (White)
 
-Price $102.93, 4.6 stars from 1118 Amazon reviews, score 96. 500+ bought in past month.
+Price $102.69, 4.6 stars from 1118 Amazon reviews, score 96. 500+ bought in past month.
 
 The most connected AC controller, and it can group units into zones.
 
@@ -50,7 +50,7 @@ Pros:
 
 Cons:
 
-- $102.93
+- $102.69
 - 2.4 GHz Wi-Fi
 - IR line of sight needed
 
@@ -235,6 +235,7 @@ For mini-splits, yes: the controller reads the room temperature and adjusts the 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

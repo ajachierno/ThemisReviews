@@ -2,7 +2,7 @@
 
 In-wall dimmers for Z-Wave hubs, ranked from live Amazon data.
 
-Data captured 2026-12-09 from Amazon listings; protocol: Z-Wave; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-dimmers.html  
 Data (JSON): https://themisreviews.com/z-wave-dimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 9, 2026).
+Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1), $46.95, 4.4 stars (171 reviews). Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.
-- Best Budget: [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1), $36.99, 3.7 stars (26 reviews). A 700 Series dimmer with S2 security that works in multi-pole circuits using the existing traveler wire.
+- Best Budget: [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1), $29.20, 4.0 stars (47 reviews). An 800 Series Long Range dimmer with flying leads for easy wiring.
 - Skip: GoControl ZWAVE SMRT 3WY DIMMR. The listing tells you almost nothing about what you're buying. Three of its four bullets are filler, and none give a load rating or wiring requirements.
 
 We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, and scored them on rating, review volume, and features: 800 Series Long Range radios, 3-way support without add-on switches, and adjustable dimming. On/off switches are on our Z-Wave light switches page.
@@ -23,11 +23,11 @@ We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) | $46.95 | 4.4 | 171 | 94 | Best Overall |
-| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $38.74 | 4.0 | 47 | 81 |  |
+| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $29.20 | 4.0 | 47 | 81 | Best Budget |
 | 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 29 | 77 |  |
 | 4 | [Enbrighten 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0GTRJT4GK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 27 | 76 |  |
 | 5 | [Leviton ZW6HD-1RW](https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.3 | 111 | 70 |  |
-| 6 | [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.7 | 26 | 59 | Best Budget |
+| 6 | [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.7 | 26 | 59 |  |
 | 7 | [Eaton RF9640 Universal Dimmer](https://www.amazon.com/dp/B07NLX2L3M?tag=themisreviews-20&linkCode=ll1) | $19.77 | 3.8 | 44 | 56 |  |
 | 8 | [Leviton DZ6HD-2RW](https://www.amazon.com/dp/B0FWKJ5JWS?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.6 | 10 | 55 |  |
 | 9 | [Square D X Series SQR22102WHZ](https://www.amazon.com/dp/B0CL11Y96R?tag=themisreviews-20&linkCode=ll1) | $21.72 | 2.8 | 8 | 38 |  |
@@ -63,11 +63,11 @@ Specs: series: 800 Series; style: Paddle; three way: Existing 3-, 4-, 5-way swit
 Buy on Amazon: https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-dimmers.html#B0921T7L2V
 
-### 2. UltraPro 800 Series LR dimmer, paddle
+### 2. UltraPro 800 Series LR dimmer, paddle (Best Budget)
 
 UltraPro Z-Wave Long Range Dimmer Switch, 800 Series, Paddle, 1 Pack
 
-Price $38.74, 4.0 stars from 47 Amazon reviews, score 81.
+Price $29.20, 4.0 stars from 47 Amazon reviews, score 81.
 
 An 800 Series Long Range dimmer with flying leads for easy wiring.
 
@@ -75,7 +75,7 @@ Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- Within $3 of the cheapest 800 Series Long Range dimmers here
+- Among the cheapest 800 Series Long Range dimmers here
 - Color-coded flying leads
 - Works with one traditional 3-way switch
 - ETL certified, sold by Amazon
@@ -174,7 +174,7 @@ Specs: series: 800 Series; style: Decora paddle; three way: DD00R or DD0SR compa
 Buy on Amazon: https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-dimmers.html#B0D2DQXBC2
 
-### 6. Aeotec illumino Wall Dimmer (Gen7) (Best Budget)
+### 6. Aeotec illumino Wall Dimmer (Gen7)
 
 Zwave Light dimmer Switch: Aeotec Wall Dimmer Switch, 3 Way, Repeater, On Off Dim, SmartThings Switch, Z-Wave Plus, Gen7, illumino, ZWave hub Required
 
@@ -333,6 +333,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-13: New Best Budget: UltraPro 800 Series LR dimmer, paddle. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.

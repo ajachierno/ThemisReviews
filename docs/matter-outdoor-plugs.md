@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,170 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,846 reviews). A cheap single-outlet Matter plug with thousands of reviews.
@@ -28,7 +28,7 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 | 4 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3846 | 75 | Best Budget |
 | 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B0814RVFJC?tag=themisreviews-20&linkCode=ll1) | $34.98 | 4.2 | 770 | 74 |  |
 | 6 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 18 | 70 |  |
-| 7 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.61 | 3.7 | 74 | 66 |  |
+| 7 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.60 | 3.7 | 74 | 66 |  |
 | 8 | [Linkind Matter Outdoor Smart Plug](https://www.amazon.com/dp/B0H2VW2J1P?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.4 | 26 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -199,7 +199,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0HC79KN8J
 
 Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack
 
-Price $26.61, 3.7 stars from 74 Amazon reviews, score 66. 100+ bought in past month.
+Price $26.60, 3.7 stars from 74 Amazon reviews, score 66. 100+ bought in past month.
 
 Legrand's two-outlet Matter plug, set up through a Matter controller.
 
@@ -209,7 +209,7 @@ Pros:
 
 - Two outlets
 - Sold by Amazon
-- $26.61
+- $26.60
 
 Cons:
 
@@ -265,6 +265,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: New Best Budget: Minoston Matter outdoor plug (heavy duty). Prices, ratings, and review counts refreshed from Amazon. Dropped Kasa EP40M. New Best for Holiday Lights: Enbrighten Matter Outdoor Smart Plug (2 outlets).

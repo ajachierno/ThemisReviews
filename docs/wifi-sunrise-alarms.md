@@ -2,7 +2,7 @@
 
 Sunrise alarm clocks with app control and sleep sounds, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-sunrise-alarms.html  
 Data (JSON): https://themisreviews.com/wifi-sunrise-alarms.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-sunrise-alarms.csv
 
 ## Quick answer
 
-Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 66 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 66 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1), $32.99, 4.0 stars (66 reviews). A sleep trainer with personalized plans and surround color lighting.
 - Best Budget: [ANJANK App Smart Sunrise Alarm Clock](https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1), $35.99, 3.8 stars (37 reviews). Separate weekday and weekend alarms, set from anywhere.

@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that add phone and voice control to the opener you already have.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-openers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (690 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
 - Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (3,981 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
@@ -28,7 +28,7 @@ We pulled the best-selling smart garage door controllers on Amazon and scored th
 | 3 | [meross MSG100HK](https://www.amazon.com/dp/B084Z5QZR2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 6784 | 84 |  |
 | 4 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 100 | 83 | Best Matter Pick |
 | 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $61.00 | 4.3 | 61140 | 82 |  |
-| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.6 | 239 | 80 |  |
+| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $48.97 | 4.6 | 239 | 80 |  |
 | 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 3981 | 79 | Best Budget |
 | 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $28.79 | 4.4 | 5918 | 78 |  |
 | 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.0 | 85 | 74 |  |
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08GD3D9YJ
 
 Genie Aladdin Connect Smart Garage Door Controller, Single Door Kit ALKT2-R
 
-Price $49.99, 4.6 stars from 239 Amazon reviews, score 80. 8K+ bought in past month.
+Price $48.97, 4.6 stars from 239 Amazon reviews, score 80. 8K+ bought in past month.
 
 Genie's universal kit, with Alexa, Ring, and Amazon Key support and no monthly fee.
 
@@ -326,6 +326,7 @@ Openers sold in the US must stop and reverse if the safety sensors detect someth
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

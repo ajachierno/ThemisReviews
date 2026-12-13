@@ -2,7 +2,7 @@
 
 Permanent roofline lights and smart string lights you control from your phone, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-lights.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,623 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,623 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $399.99, 4.2 stars (2,623 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
 - Best Budget: [Linkind HP5 Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1), $116.99, 4.2 stars (419 reviews). Tunable-white permanent lights for $40 less than Govee's.

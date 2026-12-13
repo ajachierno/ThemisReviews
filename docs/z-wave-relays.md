@@ -2,7 +2,7 @@
 
 Hidden Z-Wave relays for lights, fans, garage doors, and fireplaces, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-relays.html  
 Data (JSON): https://themisreviews.com/z-wave-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-relays.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). The Swiss Army knife of Z-Wave relays: three dry contacts for garage doors, sprinklers, and fireplaces.
 - Best With Power Metering: [Shelly Wave 2PM US LR](https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1), $45.99, 4.5 stars (17 reviews). Two channels with power metering and UL certification, for appliances and lights.
@@ -25,7 +25,7 @@ We pulled the Z-Wave relays and in-wall modules on Amazon and scored them on rat
 | 1 | [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) | $42.95 | 4.6 | 508 | 91 | Best Overall |
 | 2 | [Zooz ZEN17 800LR](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) | $45.75 | 4.5 | 191 | 90 | Best for Gates and Garages |
 | 3 | [Zooz ZEN51 relay](https://www.amazon.com/dp/B0B5VR87JX?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.3 | 137 | 80 |  |
-| 4 | [Zooz ZEN52 double relay](https://www.amazon.com/dp/B0B5VRGF3T?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.3 | 108 | 79 |  |
+| 4 | [Zooz ZEN52 double relay](https://www.amazon.com/dp/B0B5VRGF3T?tag=themisreviews-20&linkCode=ll1) | $37.04 | 4.3 | 108 | 79 |  |
 | 5 | [Shelly Wave 2PM US LR](https://www.amazon.com/dp/B0F5RTPLG2?tag=themisreviews-20&linkCode=ll1) | $45.99 | 4.5 | 17 | 76 | Best With Power Metering |
 | 6 | [Zooz ZEN58 XS low-voltage relay](https://www.amazon.com/dp/B0G2MN4TNF?tag=themisreviews-20&linkCode=ll1) | $32.95 | 4.8 | 17 | 73 |  |
 | 7 | [Shelly Wave 1 US LR](https://www.amazon.com/dp/B0F5BLCXYN?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 20 | 71 |  |
@@ -121,7 +121,7 @@ Review: https://themisreviews.com/z-wave-relays.html#B0B5VR87JX
 
 Zooz 700 Series Z-Wave Long Range Double Relay ZEN52, Controls 2 Lights Individually, Z-Wave Hub Required
 
-Price $39.95, 4.3 stars from 108 Amazon reviews, score 79. 50+ bought in past month.
+Price $37.04, 4.3 stars from 108 Amazon reviews, score 79. 50+ bought in past month.
 
 Two independently controlled lights from one tiny relay in a double-gang box.
 
@@ -137,7 +137,7 @@ Cons:
 
 - Neutral required
 - Only 108 reviews
-- $39.95
+- $37.04
 
 Specs: channels: 2; rating: Not stated in bullets; series: 700 Series LR; extras: Signal repeater, 3-way compatible; neutral: Required
 
@@ -323,6 +323,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

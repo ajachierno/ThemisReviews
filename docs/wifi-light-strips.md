@@ -2,7 +2,7 @@
 
 Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-light-strips.html  
 Data (JSON): https://themisreviews.com/wifi-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $79.99, 4.4 stars (662 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 - Best Budget: [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1), $16.19, 4.4 stars (8,490 reviews). A long, cheap Wi-Fi strip with a remote and voice control.
@@ -31,7 +31,7 @@ We pulled the best-selling Wi-Fi LED light strips on Amazon and scored them on r
 | 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 25378 | 80 |  |
 | 7 | [hyrion 100 ft Wi-Fi strip](https://www.amazon.com/dp/B09JB9YMT2?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 11663 | 80 |  |
 | 8 | [Govee RGB strip 16.4 ft](https://www.amazon.com/dp/B07N1CMGQQ?tag=themisreviews-20&linkCode=ll1) | $19.98 | 4.5 | 62028 | 77 |  |
-| 9 | [Kasa KL400L5](https://www.amazon.com/dp/B09BG9B2JQ?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.4 | 5211 | 76 |  |
+| 9 | [Kasa KL400L5](https://www.amazon.com/dp/B09BG9B2JQ?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 5211 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -258,7 +258,7 @@ Review: https://themisreviews.com/wifi-light-strips.html#B07N1CMGQQ
 
 Kasa Smart LED Light Strip, RGB, 16.4ft, Multicolor, KL400L5
 
-Price $21.99, 4.4 stars from 5211 Amazon reviews, score 76. 1K+ bought in past month.
+Price $24.99, 4.4 stars from 5211 Amazon reviews, score 76. 1K+ bought in past month.
 
 A Kasa strip that slots into an existing Kasa plug and switch setup.
 
@@ -272,7 +272,7 @@ Pros:
 
 Cons:
 
-- $21.99 for 16.4 ft
+- $24.99 for 16.4 ft
 - RGB only
 - 4.4 stars
 
@@ -297,6 +297,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon. Dropped Cync GE Cync strip (Matter). New Best Budget: DAYBETTER 100 ft Wi-Fi strip.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-12",
- "updated": "2026-12-12",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-12",
-  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.60, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 12, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FMJH4DPN",
     "name": "SONOFF Dongle Max (Dongle-M)",
-    "price": 39.6,
+    "price": 42.9,
     "rating": 4.3,
     "reviews_count": 766,
     "reason": "A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.",
@@ -51,7 +51,7 @@
     "label": "Best Zigbee + Thread",
     "asin": "B0FMJD288B",
     "name": "SONOFF Dongle Plus MG24",
-    "price": 33.62,
+    "price": 35.9,
     "rating": 4.6,
     "reviews_count": 848,
     "reason": "SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.",
@@ -82,16 +82,16 @@
    "label": "Best Overall",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 39.6,
-   "why": "Highest score on the page (86): 4.3 stars from 766 reviews, $39.60.",
+   "price": 42.9,
+   "why": "Highest score on the page (86): 4.3 stars from 766 reviews, $42.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Zigbee + Thread",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
-   "price": 33.62,
-   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 848 reviews, $33.62.",
+   "price": 35.9,
+   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 848 reviews, $35.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -111,7 +111,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 39.6,
+   "price": 42.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 766,
@@ -138,7 +138,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$39.60",
+    "$42.90",
     "Network setup takes more work than a USB stick"
    ],
    "specs": {
@@ -164,7 +164,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 33.62,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 848,
@@ -190,7 +190,7 @@
     "2K+ bought in the past month"
    ],
    "cons": [
-    "$33.62",
+    "$35.90",
     "Runs Zigbee or Thread, one at a time",
     "Needs a computer running hub software"
    ],
@@ -565,6 +565,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-12",
    "notes": [

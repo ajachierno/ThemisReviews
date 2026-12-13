@@ -2,7 +2,7 @@
 
 Echo Show and Nest Hub screens for your kitchen, nightstand, and smart home, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Smart displays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Smart displays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-displays.html  
 Data (JSON): https://themisreviews.com/wifi-smart-displays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-displays.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,150 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,150 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (10,150 reviews). The best all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
 - Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (74,742 reviews). A cheap, compact display for nightstands and desks.

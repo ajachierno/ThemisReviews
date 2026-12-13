@@ -2,7 +2,7 @@
 
 Zigbee curtain robots and motorized tracks, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Zigbee; product type: Curtain motors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Zigbee; product type: Curtain motors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-curtain-motors.html  
 Data (JSON): https://themisreviews.com/zigbee-curtain-motors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-curtain-motors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Curtain Motor E1 (Rod) at $99.99, rated 4.2 stars from 35 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Aqara Curtain Motor E1 (Rod) at $99.99, rated 4.2 stars from 35 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Aqara Curtain Motor E1 (Rod)](https://www.amazon.com/dp/B0CYP7KNR6?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (35 reviews). The rod version of the E1.
-- Best for Zigbee2MQTT: [DILANG Zigbee Curtain Robot](https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1), $52.99, 3.0 stars (11 reviews). A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.
+- Best for Zigbee2MQTT: [DILANG Zigbee Curtain Robot](https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1), $49.99, 3.0 stars (11 reviews). A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.
 
 We pulled the Zigbee curtain motors on Amazon and scored them on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ We pulled the Zigbee curtain motors on Amazon and scored them on rating, review 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Curtain Motor E1 (Rod)](https://www.amazon.com/dp/B0CYP7KNR6?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 35 | 68 | Best Overall |
-| 2 | [DILANG Zigbee Curtain Robot](https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1) | $52.99 | 3.0 | 11 | 56 | Best for Zigbee2MQTT |
+| 2 | [DILANG Zigbee Curtain Robot](https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.0 | 11 | 56 | Best for Zigbee2MQTT |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/zigbee-curtain-motors.html#B0CYP7KNR6
 
 DILANG Zigbee Curtain Robot, Automatic Curtain Opener for U/T Rails, Works with Tuya and Smart Life
 
-Price $52.99, 3.0 stars from 11 Amazon reviews, score 56.
+Price $49.99, 3.0 stars from 11 Amazon reviews, score 56.
 
 A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.
 
@@ -66,7 +66,7 @@ Works with: Home Assistant (Tuya app)
 Pros:
 
 - Zigbee2MQTT support
-- $52.99
+- $49.99
 - Pull-to-start
 
 Cons:
@@ -96,6 +96,7 @@ Bluetooth robots need the maker's hub for voice control and away-from-home contr
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Dropped Aqara Curtain Motor E1 (Track). New Best Overall: Aqara Curtain Motor E1 (Rod).
 - 2026-11-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-15: Prices, ratings, and review counts refreshed from Amazon.

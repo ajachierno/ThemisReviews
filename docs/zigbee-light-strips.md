@@ -2,7 +2,7 @@
 
 Philips Hue lightstrips and Zigbee LED strip controllers, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-light-strips.html  
 Data (JSON): https://themisreviews.com/zigbee-light-strips.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Philips Hue Flux 16 ft](https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1), $109.99, 4.4 stars (98 reviews). Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.
-- Best Budget: [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1), $69.79, 4.3 stars (1,240 reviews). A 16 ft Hue strip with real white LEDs at a lower price than Flux.
+- Best Budget: [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1), $74.95, 4.3 stars (1,240 reviews). A 16 ft Hue strip with real white LEDs at a lower price than Flux.
 - Best Premium: [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1), $127.47, 4.5 stars (186 reviews). Hue's premium micro-LED strip, which shows an even line of light with no visible dots.
 - Skip: XXK "LM052" Zigbee controller. It's sold as an LM052 controller, but the bullets describe "our LM053 controller," so you can't be sure what ships.
 
@@ -27,7 +27,7 @@ We pulled the Zigbee light strips and LED strip controllers on Amazon, mostly Ph
 | 2 | [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1) | $127.47 | 4.5 | 186 | 89 | Best Premium |
 | 3 | [Philips Hue Flux 10 ft](https://www.amazon.com/dp/B0GNTM6WK1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.4 | 98 | 88 |  |
 | 4 | [Philips Hue Gradient Lightstrip 6 ft](https://www.amazon.com/dp/B09BDK76R2?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 630 | 83 |  |
-| 5 | [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1) | $69.79 | 4.3 | 1240 | 82 | Best Budget |
+| 5 | [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.3 | 1240 | 82 | Best Budget |
 | 6 | [Philips Hue Outdoor Lightstrip 7 ft](https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1) | $78.96 | 4.6 | 398 | 79 |  |
 | 7 | [Philips Hue Essential Flex 16 ft](https://www.amazon.com/dp/B0GLT1W392?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 46 | 76 |  |
 | 8 | [GLEDOPTO Pro Max 5-in-1 controller](https://www.amazon.com/dp/B0FQJBRXYP?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.3 | 49 | 71 |  |
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/zigbee-light-strips.html#B09BDK76R2
 
 Philips Hue Indoor 16 Ft Smart LED Solo Lightstrip Base Kit, 1 Pack, Works with Alexa, Google Assistant and Apple HomeKit
 
-Price $69.79, 4.3 stars from 1240 Amazon reviews, score 82. 1K+ bought in past month.
+Price $74.95, 4.3 stars from 1240 Amazon reviews, score 82. 1K+ bought in past month.
 
 A 16 ft Hue strip with real white LEDs at a lower price than Flux.
 
@@ -165,7 +165,7 @@ Cons:
 
 - Sold by a reseller, 9 left at capture time
 - One color at a time
-- $69.79
+- $74.95
 
 Specs: type: Strip; length: 16 ft; color: RGBWW, 1,700 lm; hub: Hue Bridge
 
@@ -340,6 +340,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

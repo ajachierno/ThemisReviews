@@ -2,7 +2,7 @@
 
 Wi-Fi humidifiers that hold a humidity target and alert you when they need water, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-humidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-humidifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-humidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,050 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,050 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Dreo HM717S Smart Humidifier 8L](https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1), $99.92, 4.5 stars (1,050 reviews). The large-room pick: 8 liters, warm or cool, and voice control.
 - Best Budget: [Levoit Smart Humidifier 6.2L](https://www.amazon.com/dp/B0GR99R7XD?tag=themisreviews-20&linkCode=ll1), $67.98, 4.4 stars (45,544 reviews). A big-tank Levoit for living rooms, at 26 dB.

@@ -2,7 +2,7 @@
 
 Z-Wave receptacles that replace a standard outlet, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-outlets.html  
 Data (JSON): https://themisreviews.com/z-wave-outlets.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Enbrighten Z-Wave duplex outlet at $29.49, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Enbrighten Z-Wave duplex outlet at $29.49, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1), $29.49, 4.4 stars (106 reviews). The best-rated Z-Wave outlet, and it strengthens your mesh.
 

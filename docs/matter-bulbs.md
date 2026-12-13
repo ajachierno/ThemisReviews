@@ -2,7 +2,7 @@
 
 Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-bulbs.html  
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (246 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
 - Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.3 stars (1,724 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.

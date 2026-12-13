@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Curtain motors",
- "data_captured": "2026-12-12",
- "updated": "2026-12-03",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-12",
-  "lead": "Our top pick is the Aqara Curtain Motor E1 (Rod) at $99.99, rated 4.2 stars from 35 Amazon reviews (prices checked Dec 12, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the Aqara Curtain Motor E1 (Rod) at $99.99, rated 4.2 stars from 35 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -50,7 +50,7 @@
     "label": "Best for Zigbee2MQTT",
     "asin": "B0DS6XY9H4",
     "name": "DILANG Zigbee Curtain Robot",
-    "price": 52.99,
+    "price": 49.99,
     "rating": 3.0,
     "reviews_count": 11,
     "reason": "A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.",
@@ -72,8 +72,8 @@
    "label": "Best for Zigbee2MQTT",
    "asin": "B0DS6XY9H4",
    "name": "DILANG Zigbee Curtain Robot",
-   "price": 52.99,
-   "why": "Highest score of the picks that fit this award (56): 3.0 stars from 11 reviews, $52.99.",
+   "price": 49.99,
+   "why": "Highest score of the picks that fit this award (56): 3.0 stars from 11 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DS6XY9H4?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -137,7 +137,7 @@
    "name": "DILANG Zigbee Curtain Robot, Automatic Curtain Opener for U/T Rails, Works with Tuya and Smart Life",
    "brand": "DILANG",
    "model": "Zigbee Curtain Robot",
-   "price": 52.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 3.0,
    "reviews_count": 11,
@@ -158,7 +158,7 @@
    "verdict": "A cheap Zigbee robot that Home Assistant users can run through Zigbee2MQTT.",
    "pros": [
     "Zigbee2MQTT support",
-    "$52.99",
+    "$49.99",
     "Pull-to-start"
    ],
    "cons": [
@@ -198,6 +198,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-03",
    "notes": [

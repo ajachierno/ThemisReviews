@@ -2,7 +2,7 @@
 
 Plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-smart-plugs.html  
 Data (JSON): https://themisreviews.com/matter-smart-plugs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,170 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,170 reviews). The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
-- Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $21.99, 4.4 stars (780 reviews). Tapo's energy-monitoring Matter plug, two for $21.99.
+- Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $23.75, 4.4 stars (780 reviews). Tapo's energy-monitoring Matter plug, two for $23.75.
 - Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,846 reviews). A cheaper single-outlet outdoor Matter plug with 3,846 reviews.
 - Skip: JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack). The listing never says how much power the plug can handle, and it's unclear who actually makes it.
 
@@ -24,9 +24,9 @@ We pulled the Matter smart plugs selling on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1170 | 83 | Best Overall |
-| 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.4 | 780 | 82 | Best Energy Monitoring |
+| 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $23.75 | 4.4 | 780 | 82 | Best Energy Monitoring |
 | 3 | [meross Matter plug with energy monitoring](https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 195 | 82 |  |
-| 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.3 | 2355 | 81 |  |
+| 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 2355 | 81 |  |
 | 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3846 | 75 | Best Outdoor |
 | 6 | [Tapo P125M](https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.5 | 3146 | 70 |  |
 | 7 | [Linkind Matter smart plug](https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 3103 | 70 |  |
@@ -66,9 +66,9 @@ Review: https://themisreviews.com/matter-smart-plugs.html#B0CVN3CNCD
 
 Tapo Smart Plug, Matter Compatible, Energy Monitoring, P110M(2-Pack), 15A
 
-Price $21.99, 4.4 stars from 780 Amazon reviews, score 82. 2K+ bought in past month.
+Price $23.75, 4.4 stars from 780 Amazon reviews, score 82. 2K+ bought in past month.
 
-Tapo's energy-monitoring Matter plug, two for $21.99.
+Tapo's energy-monitoring Matter plug, two for $23.75.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/matter-smart-plugs.html#B0CJFHQZ7Y
 
 Kasa Matter Smart Plug with Energy Monitoring, KP125MP2, 15A/1800W Max
 
-Price $24.99, 4.3 stars from 2355 Amazon reviews, score 81. 4K+ bought in past month.
+Price $29.99, 4.3 stars from 2355 Amazon reviews, score 81. 4K+ bought in past month.
 
 Kasa's Matter plug with energy monitoring, for people already using the Kasa app.
 
@@ -316,6 +316,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

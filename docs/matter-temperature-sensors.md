@@ -2,7 +2,7 @@
 
 Temperature and humidity sensors that work across every major smart home system, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/matter-temperature-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $88.39, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $88.39, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1), $88.39, 4.2 stars (10,505 reviews). Four weatherproof sensors and the hub that brings them into Matter.
-- Best Outdoor: [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1), $64.99, 3.8 stars (82 reviews). An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
+- Best Outdoor: [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1), $64.95, 3.8 stars (82 reviews). An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
 - Skip: Eve Weather (Matter), reseller listing. This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.
 
 We pulled the temperature and humidity sensors on Amazon whose listings name Matter support and scored them on rating, review volume, and features: display, accuracy, and battery life.
@@ -23,7 +23,7 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Mat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $88.39 | 4.2 | 10505 | 87 | Best Overall |
-| 2 | [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1) | $64.99 | 3.8 | 82 | 84 | Best Outdoor |
+| 2 | [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1) | $64.95 | 3.8 | 82 | 84 | Best Outdoor |
 | 3 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 148 | 82 |  |
 | 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 29 | 69 |  |
 | 5 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 53 | 59 |  |
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0CCP6HLN5
 
 Eve Weather (Matter) – Smart Weather Station
 
-Price $64.99, 3.8 stars from 82 Amazon reviews, score 84. 200+ bought in past month.
+Price $64.95, 3.8 stars from 82 Amazon reviews, score 84. 200+ bought in past month.
 
 An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
 
@@ -77,7 +77,7 @@ Cons:
 
 - 3.8 stars
 - Sold by a reseller, 6 left at capture time
-- $64.99
+- $64.95
 
 Specs: measures: Temperature, humidity, pressure trend; radio: Thread (Matter); display: Yes; extras: Outdoor use
 
@@ -197,6 +197,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

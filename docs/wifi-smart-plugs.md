@@ -2,7 +2,7 @@
 
 No-hub smart plugs that connect straight to your router.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-smart-plugs.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Kasa KP115 at $18.99, rated 4.5 stars from 17,801 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Kasa KP115 at $18.99, rated 4.5 stars from 17,801 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1), $18.99, 4.5 stars (17,801 reviews). A mini plug with real-time and historical energy monitoring, for barely more than the plain version.
 - Best Energy Monitoring: [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,478 reviews). Two energy-monitoring plugs for about $10 each, with bill estimates and an auto-shutoff for devices that draw too much power.
-- Best Outdoor: [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1), $47.32, 4.6 stars (17,678 reviews). An outdoor plug with two outlets controlled separately, 15 A each, and a weather cover.
+- Best Outdoor: [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1), $18.99, 4.6 stars (17,678 reviews). An outdoor plug with two outlets controlled separately, 15 A each, and a weather cover.
 - Skip: MOOEGG 10A Wi-Fi smart plug. It's cheap, but it's rated for 10 A. The Kasa EP10 costs $1 less and handles 15 A.
 
 We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating, review volume, and features: energy monitoring, outdoor ratings, and Apple Home support. Wi-Fi plugs with Matter are on our Matter page.
@@ -25,7 +25,7 @@ We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.5 | 17801 | 80 | Best Overall |
 | 2 | [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.5 | 1478 | 80 | Best Energy Monitoring |
-| 3 | [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1) | $47.32 | 4.6 | 17678 | 79 | Best Outdoor |
+| 3 | [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 17678 | 79 | Best Outdoor |
 | 4 | [Amazon Smart Plug](https://www.amazon.com/dp/B089DR29T6?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.7 | 571379 | 72 |  |
 | 5 | [Kasa HS103P2 (2-pack)](https://www.amazon.com/dp/B07B8W2KHZ?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 151078 | 71 |  |
 | 6 | [Kasa EP10 Ultra Mini](https://www.amazon.com/dp/B091699Z3W?tag=themisreviews-20&linkCode=ll1) | $10.00 | 4.5 | 18555 | 70 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-smart-plugs.html#B0D7FQ93QN
 
 Kasa Outdoor Smart Plug, Smart Home Wi-Fi Outlet with 2 Sockets, EP40
 
-Price $47.32, 4.6 stars from 17678 Amazon reviews, score 79. 10K+ bought in past month.
+Price $18.99, 4.6 stars from 17678 Amazon reviews, score 79. 10K+ bought in past month.
 
 An outdoor plug with two outlets controlled separately, 15 A each, and a weather cover.
 
@@ -316,6 +316,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Dropped Kasa EP25P4 (4-pack). New Best Overall: Kasa KP115. New Best Energy Monitoring: Tapo P115 (2-pack). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

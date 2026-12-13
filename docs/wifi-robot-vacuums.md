@@ -2,7 +2,7 @@
 
 Robot vacuums and mops, from budget to self-emptying, ranked from live Amazon data.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-vacuums.html  
 Data (JSON): https://themisreviews.com/wifi-robot-vacuums.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the dreame L40 Ultra Gen 2 at $749.99, rated 4.3 stars from 1,141 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the dreame L40 Ultra Gen 2 at $799.99, rated 4.3 stars from 1,141 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [dreame L40 Ultra Gen 2](https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1), $749.99, 4.3 stars (1,141 reviews). The strongest suction here, with a brush and mop that extend into corners.
+- Best Overall: [dreame L40 Ultra Gen 2](https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1), $799.99, 4.3 stars (1,141 reviews). The strongest suction here, with a brush and mop that extend into corners.
 - Best Mopping: [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1), $569.96, 3.8 stars (1,019 reviews). eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.
 - Best Budget: [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1), $239.99, 4.2 stars (488 reviews). A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.
 
@@ -22,7 +22,7 @@ We pulled the best-selling robot vacuums on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [dreame L40 Ultra Gen 2](https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1) | $749.99 | 4.3 | 1141 | 94 | Best Overall |
+| 1 | [dreame L40 Ultra Gen 2](https://www.amazon.com/dp/B0FSJPFDPV?tag=themisreviews-20&linkCode=ll1) | $799.99 | 4.3 | 1141 | 94 | Best Overall |
 | 2 | [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1) | $569.96 | 3.8 | 1019 | 89 | Best Mopping |
 | 3 | [dreame D30 Ultra CE](https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1) | $399.96 | 4.4 | 360 | 88 |  |
 | 4 | [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.2 | 488 | 87 | Best Budget |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 DREAME L40 Ultra Gen 2 Robot Vacuum and Mop with 25,000Pa Suction
 
-Price $749.99, 4.3 stars from 1141 Amazon reviews, score 94. 2K+ bought in past month.
+Price $799.99, 4.3 stars from 1141 Amazon reviews, score 94. 2K+ bought in past month.
 
 The strongest suction here, with a brush and mop that extend into corners.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - Only 1,141 reviews
-- $749.99
+- $799.99
 - 2.4 GHz Wi-Fi only
 
 Specs: suction: 25,000 Pa; dock: All-in-one self-cleaning dock; voice: Alexa, Google, Siri
@@ -324,6 +324,7 @@ Most robot vacuums use their maker's Wi-Fi app with Alexa and Google voice comma
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-12",
- "updated": "2026-12-12",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-12",
-  "lead": "Our top pick is the meross Outdoor Smart Plug (2 sockets) at $25.99, rated 4.4 stars from 3,974 Amazon reviews (prices checked Dec 12, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the meross Outdoor Smart Plug (2 sockets) at $25.99, rated 4.4 stars from 3,974 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B094YHJJVG",
-    "name": "Amazon Basics Outdoor Smart Plug",
-    "price": 23.99,
-    "rating": 4.5,
-    "reviews_count": 3843,
-    "reason": "An IP65 two-outlet plug for Alexa homes, and only Alexa homes.",
-    "amazon_url": "https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B07JQSX11M",
+    "name": "BN-LINK Outdoor Smart Plug (3 outlets)",
+    "price": 19.99,
+    "rating": 4.3,
+    "reviews_count": 13809,
+    "reason": "Three heavy-duty outlets on a short cord, with 13,777 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Apple Home",
@@ -91,11 +91,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B094YHJJVG",
-   "name": "Amazon Basics Outdoor Smart Plug",
-   "price": 23.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $23.99 each): 4.5 stars from 3,843 reviews, $23.99.",
-   "amazon_url": "https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B07JQSX11M",
+   "name": "BN-LINK Outdoor Smart Plug (3 outlets)",
+   "price": 19.99,
+   "why": "Highest score (81) among the cheapest third of picks (up to $20.69 each): 4.3 stars from 13,809 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
@@ -287,9 +287,7 @@
    "rating": 4.5,
    "reviews_count": 3843,
    "score": 83,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -386,7 +384,9 @@
    "rating": 4.3,
    "reviews_count": 13809,
    "score": 81,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -531,7 +531,7 @@
    "name": "Kasa Outdoor Smart Plug, Smart Home Wi-Fi Outlet with 2 Sockets, EP40",
    "brand": "Kasa",
    "model": "EP40 Outdoor Smart Plug",
-   "price": 47.32,
+   "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 17678,
@@ -643,6 +643,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "New Best Budget: BN-LINK Outdoor Smart Plug (3 outlets).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-12",
    "notes": [

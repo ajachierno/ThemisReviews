@@ -2,7 +2,7 @@
 
 Battery remotes and wired scene controllers for Z-Wave hubs, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-buttons.html  
 Data (JSON): https://themisreviews.com/z-wave-buttons.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-buttons.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN37 800LR at $46.95, rated 4.3 stars from 77 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Zooz ZEN37 800LR at $46.95, rated 4.3 stars from 77 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Zooz ZEN37 800LR](https://www.amazon.com/dp/B0CV8RXT5W?tag=themisreviews-20&linkCode=ll1), $46.95, 4.3 stars (77 reviews). Four buttons and up to 24 scenes on a rechargeable remote you can mount or carry.
 - Best Battery Remote: [Zooz ZEN34 800LR](https://www.amazon.com/dp/B08TMWLY74?tag=themisreviews-20&linkCode=ll1), $37.95, 4.4 stars (415 reviews). A battery remote shaped like a paddle switch, for adding a switch anywhere without wiring.
