@@ -218,7 +218,7 @@ Review: https://themisreviews.com/rf-weather-stations.html#B0B9HMYR9T
 
 ### 8. La Crosse Technology C85845-INT
 
-La Crosse Technology Weather Station with Customizable Alerts, Weather Forecast, Temperature, Dew Point, Humidity, Time, Heat Index, Large Display, Adjustable Brightness, Wireless, Black, C85845-INT
+La Crosse Technology C85845-INT Color Wireless Weather Station with Forecast, Alerts and Atomic Clock
 
 Price $68.91, 4.4 stars from 22244 Amazon reviews, score 75. 2K+ bought in past month.
 
