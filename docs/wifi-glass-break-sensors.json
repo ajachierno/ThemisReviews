@@ -1,0 +1,452 @@
+{
+ "site": "ThemisReviews",
+ "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html",
+ "json_url": "https://themisreviews.com/wifi-glass-break-sensors.json",
+ "csv_url": "https://themisreviews.com/wifi-glass-break-sensors.csv",
+ "slug": "wifi-glass-break-sensors",
+ "title": "The Best Wi-Fi Glass Break Sensors",
+ "subtitle": "Wi-Fi sensors that alert your phone when someone breaks a window, ranked.",
+ "intro": "We pulled the Wi-Fi glass break and window vibration sensors on Amazon and scored them on rating, review volume, and features: acoustic detection, a built-in alarm, adjustable sensitivity, and voice assistant support.",
+ "protocol": {
+  "slug": "wifi",
+  "name": "Wi-Fi",
+  "url": "https://themisreviews.com/#wifi"
+ },
+ "product_type": "Glass break sensors",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.3,
+   "features": 0.25
+  },
+  "feature_weights": {
+   "acoustic": 0.3,
+   "alarm": 0.25,
+   "adjust": 0.25,
+   "voice": 0.2
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "method_url": "https://themisreviews.com/how-we-rank.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 92 Amazon reviews (prices checked Dec 13, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B09NDC39TB",
+    "name": "Xinji WiFi Window Vibration Alarm",
+    "price": 20.99,
+    "rating": 3.8,
+    "reviews_count": 92,
+    "reason": "A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.",
+    "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0DYMH829Y",
+    "name": "SENCKIT Smart Vibration Sensor",
+    "price": 11.99,
+    "rating": 3.7,
+    "reviews_count": 206,
+    "reason": "The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.",
+    "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Acoustic Sensor",
+    "asin": "B0CC9J4QRK",
+    "name": "Feit Electric Wi-Fi Glass Break Sensor",
+    "price": 34.27,
+    "rating": 3.8,
+    "reviews_count": 5,
+    "reason": "The only Wi-Fi sensor here that listens for breaking glass, so one unit can cover a room instead of one pane.",
+    "amazon_url": "https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": [
+   {
+    "asin": "B0DYMK851H",
+    "name": "Xinji Group Smart Vibration Sensor (reseller listing)",
+    "reason": "This listing shares its title, bullets and ratings with the SENCKIT sensor above but costs $37.96 instead of $11.99.",
+    "amazon_url": "https://www.amazon.com/dp/B0DYMK851H?tag=themisreviews-20&linkCode=ll1"
+   }
+  ]
+ },
+ "awards": [
+  {
+   "label": "Best Overall",
+   "asin": "B09NDC39TB",
+   "name": "Xinji WiFi Window Vibration Alarm",
+   "price": 20.99,
+   "why": "Highest score on the page (77): 3.8 stars from 92 reviews, $20.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B0DYMH829Y",
+   "name": "SENCKIT Smart Vibration Sensor",
+   "price": 11.99,
+   "why": "Highest score (70) among the cheapest third of picks (up to $14.99 each): 3.7 stars from 206 reviews, $11.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Acoustic Sensor",
+   "asin": "B0CC9J4QRK",
+   "name": "Feit Electric Wi-Fi Glass Break Sensor",
+   "price": 34.27,
+   "why": "Highest score of the picks that fit this award (58): 3.8 stars from 5 reviews, $34.27.",
+   "amazon_url": "https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1"
+  }
+ ],
+ "systems_note": "These sensors connect straight to 2.4 GHz Wi-Fi with no hub and send alerts through the maker's app. Most are vibration sensors that stick to the glass; only the Feit listens for the sound of breaking glass.",
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B09NDC39TB",
+   "name": "Xinji WiFi Door and Window Alarm, Vibration Sensor with 130dB Alarm and App Alerts, Works with Alexa and Google Home",
+   "brand": "Xinji",
+   "model": "WiFi Window Vibration Alarm",
+   "price": 20.99,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 92,
+   "score": 77,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.",
+   "pros": [
+    "130 dB siren",
+    "Works with Alexa and Google Home",
+    "24-month warranty"
+   ],
+   "cons": [
+    "Feels knocks, can't hear breaking glass",
+    "2.4 GHz Wi-Fi only",
+    "One sensor per pane"
+   ],
+   "specs": {
+    "detects": "Vibration on glass, doors, windows",
+    "alarm": "130 dB",
+    "sensitivity": "Adjustable",
+    "power": "2 AAA (included)"
+   },
+   "features": {
+    "acoustic": false,
+    "alarm": true,
+    "adjust": true,
+    "voice": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61HYgdOXZ2L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B09NDC39TB"
+  },
+  {
+   "rank": 2,
+   "asin": "B0DYMH829Y",
+   "name": "SENCKIT Smart Vibration Sensor, Wi-Fi Glass Break Detector with App Alerts and Adjustable Sensitivity",
+   "brand": "SENCKIT",
+   "model": "Smart Vibration Sensor",
+   "price": 11.99,
+   "currency": "USD",
+   "rating": 3.7,
+   "reviews_count": 206,
+   "score": 70,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [],
+   "works_with_note": "Tuya / Smart Life app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.",
+   "pros": [
+    "$11.99",
+    "Can trigger other Tuya devices, like a siren",
+    "Keeps an event history"
+   ],
+   "cons": [
+    "No built-in alarm",
+    "2.4 GHz Wi-Fi only",
+    "Feels knocks, can't hear breaking glass"
+   ],
+   "specs": {
+    "detects": "Vibration, drops",
+    "alarm": "None, app alerts",
+    "sensitivity": "Adjustable",
+    "power": "2 AAA (included)"
+   },
+   "features": {
+    "acoustic": false,
+    "alarm": false,
+    "adjust": true,
+    "voice": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61AKkNKy9bL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B0DYMH829Y"
+  },
+  {
+   "rank": 3,
+   "asin": "B09WYWS6QK",
+   "name": "Evernary WiFi Window Alarm 2-Pack, Glass Break Vibration Sensor with Phone App and Siren",
+   "brand": "Evernary",
+   "model": "WiFi Window Alarm (2-pack)",
+   "price": 38.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 27,
+   "score": 67,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Phone app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Two loud window alarms with app alerts, for a pair of sliding doors or ground-floor windows.",
+   "pros": [
+    "2-pack",
+    "Built-in siren",
+    "App shows every sensor's status"
+   ],
+   "cons": [
+    "Listing doesn't name the app",
+    "Title and bullets disagree on loudness",
+    "Only 27 ratings"
+   ],
+   "specs": {
+    "detects": "Vibration on glass",
+    "alarm": "120 dB (title) / 130 dB (bullets)",
+    "sensitivity": "Adjustable",
+    "power": "2 AAA each"
+   },
+   "features": {
+    "acoustic": false,
+    "alarm": true,
+    "adjust": true,
+    "voice": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51iVDRS2R1L._AC_SL1200_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09WYWS6QK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B09WYWS6QK"
+  },
+  {
+   "rank": 4,
+   "asin": "B0CQ52FK81",
+   "name": "Evernary WiFi Window Alarm 4-Pack, Glass Break Vibration Sensor with Phone App and Siren",
+   "brand": "Evernary",
+   "model": "WiFi Window Alarm (4-pack)",
+   "price": 76.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 27,
+   "score": 67,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Phone app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "The same Evernary alarm in a 4-pack, at about the same price per sensor as the 2-pack.",
+   "pros": [
+    "4-pack",
+    "Built-in siren",
+    "Same 27-rating sensor as the 2-pack"
+   ],
+   "cons": [
+    "$76.99",
+    "Listing doesn't name the app",
+    "Title and bullets disagree on loudness"
+   ],
+   "specs": {
+    "detects": "Vibration on glass",
+    "alarm": "120 dB (title) / 130 dB (bullets)",
+    "sensitivity": "Adjustable",
+    "power": "2 AAA each"
+   },
+   "features": {
+    "acoustic": false,
+    "alarm": true,
+    "adjust": true,
+    "voice": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61NQ-0Fkv9L._AC_SL1350_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CQ52FK81?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B0CQ52FK81"
+  },
+  {
+   "rank": 5,
+   "asin": "B0DYD2C9GQ",
+   "name": "Chatthen WiFi Vibration Sensor, Tuya Smart Window Alarm Sensor with Adjustable Sensitivity",
+   "brand": "Chatthen",
+   "model": "WiFi Vibration Sensor",
+   "price": 14.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 23,
+   "score": 62,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Tuya / Smart Life app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Best-rated of the Tuya vibration sensors, but it has far fewer ratings than the rest.",
+   "pros": [
+    "4.2 stars",
+    "Can trigger Tuya lights and cameras",
+    "Batteries included"
+   ],
+   "cons": [
+    "Only 23 ratings",
+    "No built-in alarm",
+    "Feels knocks, can't hear breaking glass"
+   ],
+   "specs": {
+    "detects": "Vibration",
+    "alarm": "None, app alerts",
+    "sensitivity": "Adjustable",
+    "power": "2 AAA (included)"
+   },
+   "features": {
+    "acoustic": false,
+    "alarm": false,
+    "adjust": true,
+    "voice": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51Dx49KI-kL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DYD2C9GQ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B0DYD2C9GQ"
+  },
+  {
+   "rank": 6,
+   "asin": "B0CC9J4QRK",
+   "name": "Feit Electric Wi-Fi Glass Break Sensor, 85dB Alarm, GLASSBREAK/WiFi",
+   "brand": "Feit Electric",
+   "model": "Wi-Fi Glass Break Sensor",
+   "price": 34.27,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 5,
+   "score": 58,
+   "awards": [
+    "Best Acoustic Sensor"
+   ],
+   "works_with": [],
+   "works_with_note": "Feit Electric app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "The only Wi-Fi sensor here that listens for breaking glass, so one unit can cover a room instead of one pane.",
+   "pros": [
+    "Listens for breaking glass, not just knocks",
+    "Built-in 85 dB alarm",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "Only 5 ratings",
+    "Feit Electric app only",
+    "Sensitivity can't be adjusted"
+   ],
+   "specs": {
+    "detects": "Sound of breaking glass",
+    "alarm": "85 dB",
+    "sensitivity": "Not listed",
+    "power": "Replaceable batteries (included)"
+   },
+   "features": {
+    "acoustic": true,
+    "alarm": true,
+    "adjust": false,
+    "voice": false
+   },
+   "image": "https://m.media-amazon.com/images/I/711bk3fks0L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#B0CC9J4QRK"
+  }
+ ],
+ "avoid": [
+  {
+   "asin": "B0DYMK851H",
+   "name": "Xinji Smart Vibration Sensor, Wi-Fi Glass Break Detector with App Alerts and Adjustable Sensitivity",
+   "brand": "Xinji Group",
+   "model": "Smart Vibration Sensor (reseller listing)",
+   "price": 37.96,
+   "currency": "USD",
+   "rating": 3.7,
+   "reviews_count": 206,
+   "flag": "Same sensor as the SENCKIT pick, about three times the price",
+   "verdict": "This listing shares its title, bullets and ratings with the SENCKIT sensor above but costs $37.96 instead of $11.99.",
+   "reasons": [
+    "Title, bullets and the 206 ratings match the SENCKIT listing word for word.",
+    "It costs $37.96; the SENCKIT listing sells the same sensor for $11.99.",
+    "The listing showed only 6 left in stock when we checked."
+   ],
+   "works_with": [],
+   "bought_last_month": null,
+   "image": "https://m.media-amazon.com/images/I/61N30eeyF5L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DYMK851H?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-glass-break-sensors.html#avoid-B0DYMK851H"
+  }
+ ],
+ "buyers_guide": [
+  {
+   "q": "Acoustic or vibration: which kind do I need?",
+   "a": "An acoustic sensor listens for the sound of breaking glass and can cover every window in a room from a wall or ceiling. A vibration sensor sticks to one pane and reacts to knocks and shocks, so you need one per window, and a hard bump can set it off."
+  },
+  {
+   "q": "Where should I put a glass break sensor?",
+   "a": "Acoustic sensors go on a wall or ceiling within the range on the listing, with a clear line to the glass. Vibration sensors go in a corner of the pane itself. Keep both away from things that rattle, like a door that slams."
+  },
+  {
+   "q": "Do I need one if I have door and window sensors?",
+   "a": "A contact sensor only trips when a window opens. Someone who breaks the glass and climbs through without opening the frame won't set it off, so glass break sensors cover large windows and sliding glass doors."
+  },
+  {
+   "q": "Can I use these as a security system?",
+   "a": "They can send alerts and sound a siren, but they aren't a monitored alarm. For police dispatch or an insurance discount you need a professionally monitored system with its own glass break sensors."
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Published with 6 picks and 1 to avoid."
+   ]
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}

@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of smart home gear. Start with the system that runs your house, pick the protocol it speaks, then choose the switches, sensors, and locks that work on it.",
  "llms_txt": "https://themisreviews.com/llms.txt",
  "sitemap": "https://themisreviews.com/sitemap.xml",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every review page has a JSON twin at the same path with .json in place of .html.",
  "protocols": [
@@ -56,7 +56,7 @@
  "openapi": "https://themisreviews.com/openapi.json",
  "page_markdown": "Every review page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
- "page_count": 162,
+ "page_count": 163,
  "pages": [
   {
    "slug": "z-wave-switches",
@@ -3932,6 +3932,43 @@
    ]
   },
   {
+   "slug": "wifi-glass-break-sensors",
+   "title": "The Best Wi-Fi Glass Break Sensors",
+   "url": "https://themisreviews.com/wifi-glass-break-sensors.html",
+   "json": "https://themisreviews.com/wifi-glass-break-sensors.json",
+   "protocol": "Wi-Fi",
+   "product_type": "Glass break sensors",
+   "data_captured": "2026-12-13",
+   "updated": "2026-12-13",
+   "products": 6,
+   "awards": [
+    {
+     "label": "Best Overall",
+     "asin": "B09NDC39TB",
+     "name": "Xinji WiFi Window Vibration Alarm",
+     "price": 20.99,
+     "why": "Highest score on the page (77): 3.8 stars from 92 reviews, $20.99.",
+     "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Budget",
+     "asin": "B0DYMH829Y",
+     "name": "SENCKIT Smart Vibration Sensor",
+     "price": 11.99,
+     "why": "Highest score (70) among the cheapest third of picks (up to $14.99 each): 3.7 stars from 206 reviews, $11.99.",
+     "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Acoustic Sensor",
+     "asin": "B0CC9J4QRK",
+     "name": "Feit Electric Wi-Fi Glass Break Sensor",
+     "price": 34.27,
+     "why": "Highest score of the picks that fit this award (58): 3.8 stars from 5 reviews, $34.27.",
+     "amazon_url": "https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1"
+    }
+   ]
+  },
+  {
    "slug": "bluetooth-switches",
    "title": "The Best Bluetooth Light Switches",
    "url": "https://themisreviews.com/bluetooth-switches.html",
@@ -5969,6 +6006,10 @@
   {
    "title": "Smart mailbox sensors",
    "url": "https://themisreviews.com/smart-mailbox-sensors.html"
+  },
+  {
+   "title": "Smart glass break sensors",
+   "url": "https://themisreviews.com/smart-glass-break-sensors.html"
   },
   {
    "title": "Smart trackers",
