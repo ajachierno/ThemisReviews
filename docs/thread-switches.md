@@ -2,7 +2,7 @@
 
 Every in-wall Thread switch we could find on Amazon, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-switches.html  
 Data (JSON): https://themisreviews.com/thread-switches.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/thread-switches.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (67 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
 - Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $49.95, 3.8 stars (88 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
 - Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (76 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
-- Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (65 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
+- Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (68 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 - Skip: Wemo Smart Light Switch with Thread. Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.
 
 Thread light switches are still uncommon, so this list is short. We pulled the Thread switches and dimmers selling on Amazon and scored them on rating, review volume, and features. Every switch here needs a Thread border router.
@@ -26,7 +26,7 @@ Thread light switches are still uncommon, so this list is short. We pulled the T
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.0 | 67 | 79 | Best Overall |
 | 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 76 | 76 | Best for No-Neutral Boxes |
-| 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 65 | 75 | Best Thread Dimmer |
+| 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 68 | 76 | Best Thread Dimmer |
 | 4 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 88 | 68 | Best Budget |
 | 5 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.3 | 59 | 61 |  |
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/thread-switches.html#B0DN1H69ZP
 
 Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol
 
-Price $49.99, 3.8 stars from 65 Amazon reviews, score 75. 400+ bought in past month.
+Price $49.99, 3.8 stars from 68 Amazon reviews, score 76. 400+ bought in past month.
 
 A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 
@@ -136,7 +136,7 @@ Pros:
 Cons:
 
 - Needs a Thread border router
-- 3.9-star rating
+- 3.8-star rating
 - On/off only
 
 Specs: type: In-wall on/off; neutral: Not stated in listing; three way text: Yes, replaces one switch; also: Matter only; extras: No cloud or account
@@ -208,6 +208,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.

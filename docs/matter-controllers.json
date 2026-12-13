@@ -14,7 +14,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-13",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -341,7 +341,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1872,
+   "reviews_count": 1876,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -391,7 +391,7 @@
    "price": 59.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 102,
+   "reviews_count": 114,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -430,7 +430,7 @@
     "local": true,
     "screen": false
    },
-   "image": "https://m.media-amazon.com/images/I/61K5+FIpVpL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61FrhekpztL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-controllers.html#B0H7BQVT8F"
   },
@@ -466,7 +466,7 @@
     "No subscription required"
    ],
    "cons": [
-    "3.9 stars",
+    "3.8 stars",
     "$219.95",
     "A Thread border router isn't listed"
    ],
@@ -687,6 +687,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-12",
    "notes": [

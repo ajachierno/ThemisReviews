@@ -2,7 +2,7 @@
 
 Z-Wave sensors that combine motion, temperature, humidity, and light, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-multisensors.html  
 Data (JSON): https://themisreviews.com/z-wave-multisensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-multisensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.6 stars from 127 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.7 stars from 129 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.6 stars (127 reviews). A Long Range 4-in-1 with an adjustable bracket.
+- Best Overall: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.7 stars (129 reviews). A Long Range 4-in-1 with an adjustable bracket.
 
 We pulled the Z-Wave multisensors on Amazon and scored them on rating, review volume, and features: how many readings they take, USB power, and 800 Series chips.
 
@@ -20,8 +20,8 @@ We pulled the Z-Wave multisensors on Amazon and scored them on rating, review vo
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.6 | 127 | 80 | Best Overall |
-| 2 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 114 | 76 |  |
+| 1 | [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.7 | 129 | 81 | Best Overall |
+| 2 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 76 |  |
 | 3 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 70 |  |
 | 4 | [Aeotec TriSensor 8](https://www.amazon.com/dp/B0D47WR1S2?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 41 | 60 |  |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)
 
-Price $46.95, 3.6 stars from 127 Amazon reviews, score 80.
+Price $46.95, 3.7 stars from 129 Amazon reviews, score 81.
 
 A Long Range 4-in-1 with an adjustable bracket.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- 3.7 stars
+- 3.6 stars
 - Some basic hubs don't show all readings
 - $46.95
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/z-wave-multisensors.html#B09GDL6BGY
 
 Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor: Motion, Temperature, Light, Humidity, UV, Vibration
 
-Price $69.99, 3.8 stars from 114 Amazon reviews, score 76.
+Price $69.99, 3.8 stars from 115 Amazon reviews, score 76.
 
 The most readings in one Z-Wave sensor, and small enough for a ceiling light fitting.
 
@@ -151,6 +151,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-10: New Best Overall: Zooz ZSE11 Q Sensor 800LR.

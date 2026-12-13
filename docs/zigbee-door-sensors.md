@@ -13,9 +13,9 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
-- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (372 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
-- Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $15.29, 4.4 stars (6,155 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
-- Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (66 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
+- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.1 stars (409 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+- Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $15.29, 4.4 stars (7,811 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
+- Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (79 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
 - Skip: Visonic / Xfinity MCT-350 (XHS2). It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.
 
 We pulled the Zigbee door and window sensors selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing and size. Zigbee is the cheapest way to cover every door and window.
@@ -25,14 +25,14 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Overall |
-| 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 66 | 88 | Best Multi-Sensor |
-| 3 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 372 | 85 | Best Budget |
-| 4 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.2 | 104 | 85 |  |
-| 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 797 | 81 |  |
-| 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 205 | 81 |  |
-| 7 | [Haozee Door and window sensor](https://www.amazon.com/dp/B0FHH6WTD6?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 70 | 77 |  |
-| 8 | [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1) | $15.29 | 4.4 | 6155 | 70 | Best for Aqara Homes |
-| 9 | [Aqara Door and Window Sensor (3-pack)](https://www.amazon.com/dp/B09TP7VMKB?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.3 | 1722 | 69 |  |
+| 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 79 | 89 | Best Multi-Sensor |
+| 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.3 | 116 | 86 |  |
+| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.1 | 409 | 84 | Best Budget |
+| 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 802 | 81 |  |
+| 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 208 | 81 |  |
+| 7 | [Haozee Door and window sensor](https://www.amazon.com/dp/B0FHH6WTD6?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 71 | 77 |  |
+| 8 | [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1) | $15.29 | 4.4 | 7811 | 70 | Best for Aqara Homes |
+| 9 | [Aqara Door and Window Sensor (3-pack)](https://www.amazon.com/dp/B09TP7VMKB?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 7811 | 70 |  |
 | 10 | [colorpanda Zigbee mini contact sensor](https://www.amazon.com/dp/B0GWCCCWT3?tag=themisreviews-20&linkCode=ll1) | $9.99 | 3.2 | 14 | 44 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B095TPSQ3S
 
 Shelly BLU Door/Window ZB Black, Zigbee & Bluetooth Operated Sensor
 
-Price $22.99, 4.6 stars from 66 Amazon reviews, score 88. 100+ bought in past month.
+Price $22.99, 4.6 stars from 79 Amazon reviews, score 89. 100+ bought in past month.
 
 A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
 
@@ -83,7 +83,7 @@ Pros:
 Cons:
 
 - Only 3 left in stock at capture time
-- 66 reviews
+- 79 reviews
 - $22.99
 
 Specs: hub: Zigbee hub or Bluetooth gateway; battery: Up to 5 years; extras: Tilt angle, light level; pack: 1 sensor
@@ -91,38 +91,11 @@ Specs: hub: Zigbee hub or Bluetooth gateway; battery: Up to 5 years; extras: Til
 Buy on Amazon: https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6
 
-### 3. SONOFF SNZB-04PR2 (Best Budget)
-
-SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack
-
-Price $13.90, 4.2 stars from 372 Amazon reviews, score 85. 500+ bought in past month.
-
-A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
-
-Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- $13.90
-- Tamper alert
-- 500+ bought in the past month
-
-Cons:
-
-- 4.2 stars
-- Needs a Zigbee hub
-- Sold by the brand, not Amazon
-
-Specs: hub: Any Zigbee hub; battery: AAA; extras: Open/close only; pack: 1 sensor
-
-Buy on Amazon: https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-door-sensors.html#B0GKFB3XCL
-
-### 4. SONOFF SNZB-04PR1
+### 3. SONOFF SNZB-04PR1
 
 SONOFF SNZB-04PR1 Zigbee Door and Window Sensor
 
-Price $15.90, 4.2 stars from 104 Amazon reviews, score 85. 200+ bought in past month.
+Price $15.90, 4.3 stars from 116 Amazon reviews, score 86. 200+ bought in past month.
 
 A sibling of the PR2 with tamper detection and local Zigbee automations.
 
@@ -136,7 +109,7 @@ Pros:
 
 Cons:
 
-- 4.2 stars from 104 reviews
+- 4.3 stars from 116 reviews
 - Costs more than the PR2
 - Battery type isn't listed
 
@@ -145,11 +118,38 @@ Specs: hub: Any Zigbee hub; battery: Not listed; extras: Open/close only; pack: 
 Buy on Amazon: https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1
 
+### 4. SONOFF SNZB-04PR2 (Best Budget)
+
+SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack
+
+Price $13.90, 4.1 stars from 409 Amazon reviews, score 84. 500+ bought in past month.
+
+A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- $13.90
+- Tamper alert
+- 500+ bought in the past month
+
+Cons:
+
+- 4.1 stars
+- Needs a Zigbee hub
+- Sold by the brand, not Amazon
+
+Specs: hub: Any Zigbee hub; battery: AAA; extras: Open/close only; pack: 1 sensor
+
+Buy on Amazon: https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-door-sensors.html#B0GKFB3XCL
+
 ### 5. THIRDREALITY Zigbee contact sensor
 
 THIRDREALITY Zigbee Contact Sensor, Door and Window Monitor, Works with Home Assistant, SmartThings, Homey, Hubitat or Echo Zigbee Hub, Hub Required
 
-Price $19.99, 4.4 stars from 797 Amazon reviews, score 81. 500+ bought in past month.
+Price $19.99, 4.4 stars from 802 Amazon reviews, score 81. 500+ bought in past month.
 
 The most flexible Zigbee door sensor: it pairs to Echo hubs and every major open Zigbee platform.
 
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B08R9PH4JT
 
 THIRDREALITY Zigbee Contact Sensor 2 Pack, Door and Window Monitor, Works with Home Assistant, SmartThings, Homey, Hubitat or Echo Zigbee Hub
 
-Price $37.99, 4.4 stars from 205 Amazon reviews, score 81. 400+ bought in past month.
+Price $37.99, 4.4 stars from 208 Amazon reviews, score 81. 500+ bought in past month.
 
 The same ThirdReality sensor in a two-pack, for a front and back door.
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B09XCWRHCT
 
 Door and Window Sensor, Requires Zigbee Hub
 
-Price $9.99, 4.4 stars from 70 Amazon reviews, score 77.
+Price $9.99, 4.4 stars from 71 Amazon reviews, score 77.
 
 The cheapest decent Zigbee door sensor, with Home Assistant support named in the listing.
 
@@ -218,7 +218,7 @@ Pros:
 
 Cons:
 
-- Only 70 reviews
+- Only 71 reviews
 - Battery type isn't listed
 - Sold by the brand
 
@@ -231,7 +231,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0FHH6WTD6
 
 Aqara Zigbee Door and Window Sensor 1 Pack, Wireless Mini Contact Sensor
 
-Price $15.29, 4.4 stars from 6155 Amazon reviews, score 70. 500+ bought in past month.
+Price $15.29, 4.4 stars from 7811 Amazon reviews, score 70. 500+ bought in past month.
 
 The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
 
@@ -239,7 +239,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 
 Pros:
 
-- 4.4 stars from 6,155 reviews
+- 4.4 stars from 7,811 reviews
 - Very small
 - 500+ bought in the past month
 
@@ -258,7 +258,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B07D37VDM3
 
 Aqara Zigbee Door and Window Sensor 3 Pack, Wireless Mini Contact Sensor
 
-Price $37.99, 4.3 stars from 1722 Amazon reviews, score 69. 2K+ bought in past month.
+Price $37.99, 4.4 stars from 7811 Amazon reviews, score 70. 2K+ bought in past month.
 
 Three of the Aqara sensors for $37.99, about $14 each, if you already run an Aqara hub.
 
@@ -267,7 +267,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 Pros:
 
 - About $14 per sensor
-- 4.3 stars from 1,722 reviews, 2K+ bought in the past month
+- 4.4 stars from 7,811 reviews, 2K+ bought in the past month
 - Apple Home and Alexa through the Aqara hub
 
 Cons:

@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF Dongle Max (Dongle-M)",
     "price": 42.9,
     "rating": 4.3,
-    "reviews_count": 766,
+    "reviews_count": 805,
     "reason": "A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.",
     "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "SONOFF Dongle Plus MG24",
     "price": 35.9,
     "rating": 4.6,
-    "reviews_count": 848,
+    "reviews_count": 879,
     "reason": "SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Philips Hue Bridge",
     "price": 55.0,
     "rating": 4.5,
-    "reviews_count": 11449,
+    "reviews_count": 11457,
     "reason": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
     "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
    }
@@ -83,7 +83,7 @@
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
    "price": 42.9,
-   "why": "Highest score on the page (86): 4.3 stars from 766 reviews, $42.90.",
+   "why": "Highest score on the page (86): 4.3 stars from 805 reviews, $42.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
    "price": 35.9,
-   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 848 reviews, $35.90.",
+   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 879 reviews, $35.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -99,7 +99,7 @@
    "asin": "B016H0QZ7I",
    "name": "Philips Hue Bridge",
    "price": 55.0,
-   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,449 reviews, $55.00.",
+   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,457 reviews, $55.00.",
    "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -114,7 +114,7 @@
    "price": 42.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 766,
+   "reviews_count": 805,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -167,7 +167,7 @@
    "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 848,
+   "reviews_count": 879,
    "score": 84,
    "awards": [
     "Best Zigbee + Thread"
@@ -220,7 +220,7 @@
    "price": 55.0,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 11449,
+   "reviews_count": 11457,
    "score": 83,
    "awards": [
     "Best No-Computer Hub"
@@ -243,7 +243,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
    "pros": [
-    "11,449 reviews at 4.5 stars",
+    "11,457 reviews at 4.5 stars",
     "Lights keep working when Wi-Fi is down",
     "Matter support",
     "Sold by Amazon"
@@ -279,7 +279,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 146,
+   "reviews_count": 147,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -301,7 +301,7 @@
    "cons": [
     "Thread support is experimental, per the listing",
     "Sold by a reseller",
-    "Only 146 reviews"
+    "Only 147 reviews"
    ],
    "specs": {
     "type": "USB stick",
@@ -329,7 +329,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3880,
+   "reviews_count": 3905,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -344,7 +344,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A Zigbee stick for Home Assistant setups: cheap, highly rated, and ready out of the box.",
    "pros": [
-    "4.7 stars from 3,880 reviews",
+    "4.7 stars from 3,905 reviews",
     "External antenna, +20 dBm output",
     "Pre-flashed coordinator firmware",
     "$24.90, 1K+ bought in the past month"
@@ -380,7 +380,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5804,
+   "reviews_count": 5832,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -395,7 +395,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The classic TI-based Zigbee stick, with the most reviews of any USB dongle here.",
    "pros": [
-    "5,804 reviews at 4.6 stars",
+    "5,832 reviews at 4.6 stars",
     "Works with ZHA and Zigbee2MQTT",
     "External SMA antenna and aluminum case"
    ],
@@ -430,7 +430,7 @@
    "price": 59.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 102,
+   "reviews_count": 114,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -454,7 +454,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 102 reviews",
+    "Only 114 reviews",
     "Home Assistant support is through MQTT",
     "$59.90"
    ],
@@ -471,7 +471,7 @@
     "antenna": false,
     "network": false
    },
-   "image": "https://m.media-amazon.com/images/I/61K5+FIpVpL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61FrhekpztL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-coordinators.html#B0H7BQVT8F"
   },
@@ -484,7 +484,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 2776,
+   "reviews_count": 2823,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -500,7 +500,7 @@
     "$24.90",
     "Up to 128 devices",
     "Local scenes keep running when the internet is down",
-    "2,776 reviews"
+    "2,823 reviews"
    ],
    "cons": [
     "The listing names only SONOFF Zigbee devices",

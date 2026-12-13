@@ -14,7 +14,7 @@
  },
  "product_type": "Buttons and remotes",
  "data_captured": "2026-12-13",
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,260 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Philips Hue Dimmer Switch V2",
     "price": 27.98,
     "rating": 4.7,
-    "reviews_count": 4260,
+    "reviews_count": 4272,
     "reason": "The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.",
     "amazon_url": "https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0G2LNPCP7",
     "name": "SONOFF Fusion SNZB-01M",
     "price": 19.9,
-    "rating": 4.1,
-    "reviews_count": 449,
+    "rating": 4.2,
+    "reviews_count": 476,
     "reason": "Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.",
     "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,8 +62,8 @@
     "asin": "B0B6LDPZ5M",
     "name": "Philips Hue Tap Dial Switch",
     "price": 54.99,
-    "rating": 4.7,
-    "reviews_count": 981,
+    "rating": 4.6,
+    "reviews_count": 987,
     "reason": "Four scene buttons and a dial for smooth dimming, for Hue homes.",
     "amazon_url": "https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Philips Hue Smart Button",
     "price": 32.99,
     "rating": 4.7,
-    "reviews_count": 4260,
+    "reviews_count": 4272,
     "reason": "A one-button Hue remote that sets the right light for the time of day.",
     "amazon_url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B08W8GLPD5",
    "name": "Philips Hue Dimmer Switch V2",
    "price": 27.98,
-   "why": "Highest score on the page (97): 4.7 stars from 4,260 reviews, $27.98.",
+   "why": "Highest score on the page (97): 4.7 stars from 4,272 reviews, $27.98.",
    "amazon_url": "https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,7 +94,7 @@
    "asin": "B0G2LNPCP7",
    "name": "SONOFF Fusion SNZB-01M",
    "price": 19.9,
-   "why": "Highest score (92) among the cheapest third of picks (up to $19.99 each): 4.1 stars from 449 reviews, $19.90.",
+   "why": "Highest score (93) among the cheapest third of picks (up to $19.99 each): 4.2 stars from 476 reviews, $19.90.",
    "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -102,7 +102,7 @@
    "asin": "B0B6LDPZ5M",
    "name": "Philips Hue Tap Dial Switch",
    "price": 54.99,
-   "why": "Highest score (97) among picks that work with Home Assistant: 4.7 stars from 981 reviews, $54.99.",
+   "why": "Highest score (96) among picks that work with Home Assistant: 4.6 stars from 987 reviews, $54.99.",
    "amazon_url": "https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,7 +110,7 @@
    "asin": "B0FCZRXH8Z",
    "name": "Philips Hue Smart Button",
    "price": 32.99,
-   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,260 reviews, $32.99.",
+   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,272 reviews, $32.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 27.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4260,
+   "reviews_count": 4272,
    "score": 97,
    "awards": [
     "Best Overall"
@@ -146,7 +146,7 @@
    "bought_last_month": "4K+ bought in past month",
    "verdict": "The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.",
    "pros": [
-    "4.7 stars from 4,260 reviews",
+    "4.7 stars from 4,272 reviews",
     "Magnetic remote doubles as a wall switch",
     "Cycles through four scenes",
     "Sold by Amazon"
@@ -180,9 +180,9 @@
    "model": "Tap Dial Switch",
    "price": 54.99,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 981,
-   "score": 97,
+   "rating": 4.6,
+   "reviews_count": 987,
+   "score": 96,
    "awards": [
     "Best for Home Assistant"
    ],
@@ -199,12 +199,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Four scene buttons and a dial for smooth dimming, for Hue homes.",
    "pros": [
     "Rotary dial for dimming",
     "Four scene buttons",
-    "4.7 stars from 981 reviews"
+    "4.6 stars from 987 reviews"
    ],
    "cons": [
     "$54.99",
@@ -235,9 +235,9 @@
    "model": "Fusion SNZB-01M",
    "price": 19.9,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 449,
-   "score": 92,
+   "rating": 4.2,
+   "reviews_count": 476,
+   "score": 93,
    "awards": [
     "Best Budget"
    ],
@@ -263,8 +263,8 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "4.1 stars",
-    "Only 449 reviews",
+    "4.2 stars",
+    "Only 476 reviews",
     "$19.90"
    ],
    "specs": {
@@ -292,7 +292,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4260,
+   "reviews_count": 4272,
    "score": 91,
    "awards": [
     "Best Premium"
@@ -319,7 +319,7 @@
    ],
    "cons": [
     "Requires a Hue Bridge",
-    "Only 4,260 reviews",
+    "Only 4,272 reviews",
     "$32.99"
    ],
    "specs": {
@@ -347,7 +347,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 145,
+   "reviews_count": 147,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -371,7 +371,7 @@
     "Battery included"
    ],
    "cons": [
-    "Only 145 reviews",
+    "Only 147 reviews",
     "$24.99",
     "Sold by a reseller"
    ],
@@ -400,7 +400,7 @@
    "price": 16.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1239,
+   "reviews_count": 1261,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -416,12 +416,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "A cheap single button that pairs with any Zigbee 3.0 hub.",
    "pros": [
     "$16.90",
     "Open Zigbee 3.0",
-    "600+ bought in the past month"
+    "800+ bought in the past month"
    ],
    "cons": [
     "One button",
@@ -453,7 +453,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 765,
+   "reviews_count": 773,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -474,7 +474,7 @@
    "pros": [
     "Names SmartThings, Hubitat, and Home Assistant",
     "Magnet or tape mount",
-    "4.3 stars from 765 reviews"
+    "4.3 stars from 773 reviews"
    ],
    "cons": [
     "One button",
@@ -506,7 +506,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 718,
+   "reviews_count": 722,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -571,7 +571,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A four-button remote that speaks both Zigbee and Bluetooth, with a magnetic holder.",
    "pros": [
     "Zigbee or Bluetooth",
@@ -608,7 +608,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3130,
+   "reviews_count": 3139,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -627,7 +627,7 @@
    "pros": [
     "$13.99",
     "Single, double, and long press",
-    "3,130 reviews, 1K+ bought in the past month"
+    "3,139 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "Aqara hubs only, per the listing",
@@ -667,6 +667,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

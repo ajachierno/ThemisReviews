@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-13",
- "updated": "2026-12-04",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,25 +34,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Aqara Climate Sensor W100 at $39.99, rated 3.8 stars from 148 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 30 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0DWSK5H33",
-    "name": "Aqara Climate Sensor W100",
-    "price": 39.99,
-    "rating": 3.8,
-    "reviews_count": 148,
-    "reason": "A wall-mounted display and scene controller that also measures the room.",
-    "amazon_url": "https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
     "asin": "B0HB4LXMWL",
     "name": "mirsz Matter Temperature Humidity Sensor",
     "price": 29.99,
     "rating": 4.1,
-    "reviews_count": 29,
+    "reviews_count": 30,
     "reason": "A simple, accurate display sensor for any Matter system.",
     "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
    }
@@ -62,18 +52,10 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0DWSK5H33",
-   "name": "Aqara Climate Sensor W100",
-   "price": 39.99,
-   "why": "Highest score on the page (88): 3.8 stars from 148 reviews, $39.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Budget",
    "asin": "B0HB4LXMWL",
    "name": "mirsz Matter Temperature Humidity Sensor",
    "price": 29.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $29.99 each): 4.1 stars from 29 reviews, $29.99.",
+   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 30 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -90,9 +72,7 @@
    "rating": 3.8,
    "reviews_count": 148,
    "score": 88,
-   "awards": [
-    "Best Overall"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -144,10 +124,10 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 29,
-   "score": 74,
+   "reviews_count": 30,
+   "score": 78,
    "awards": [
-    "Best Budget"
+    "Best Overall"
    ],
    "works_with": [
     "Home Assistant",
@@ -172,7 +152,7 @@
     "4.1 stars"
    ],
    "cons": [
-    "Only 29 reviews",
+    "Only 30 reviews",
     "Lesser-known brand",
     "No buttons"
    ],
@@ -266,6 +246,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "New Best Overall: mirsz Matter Temperature Humidity Sensor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

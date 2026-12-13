@@ -51,8 +51,8 @@
     "asin": "B0GKFB3XCL",
     "name": "SONOFF SNZB-04PR2",
     "price": 13.9,
-    "rating": 4.2,
-    "reviews_count": 372,
+    "rating": 4.1,
+    "reviews_count": 409,
     "reason": "A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.",
     "amazon_url": "https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Aqara Door and Window Sensor",
     "price": 15.29,
     "rating": 4.4,
-    "reviews_count": 6155,
+    "reviews_count": 7811,
     "reason": "The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.",
     "amazon_url": "https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1"
    },
@@ -72,7 +72,7 @@
     "name": "Shelly BLU Door/Window ZB",
     "price": 22.99,
     "rating": 4.6,
-    "reviews_count": 66,
+    "reviews_count": 79,
     "reason": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
     "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
    }
@@ -100,7 +100,7 @@
    "asin": "B0GKFB3XCL",
    "name": "SONOFF SNZB-04PR2",
    "price": 13.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $13.90 each): 4.2 stars from 372 reviews, $13.90.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $13.90 each): 4.1 stars from 409 reviews, $13.90.",
    "amazon_url": "https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -108,7 +108,7 @@
    "asin": "B07D37VDM3",
    "name": "Aqara Door and Window Sensor",
    "price": 15.29,
-   "why": "Highest score (70) among Aqara picks: 4.4 stars from 6,155 reviews, $15.29.",
+   "why": "Highest score (70) among Aqara picks: 4.4 stars from 7,811 reviews, $15.29.",
    "amazon_url": "https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -116,7 +116,7 @@
    "asin": "B0G52D5CY6",
    "name": "Shelly BLU Door/Window ZB",
    "price": 22.99,
-   "why": "Highest score of the picks that fit this award (88): 4.6 stars from 66 reviews, $22.99.",
+   "why": "Highest score of the picks that fit this award (89): 4.6 stars from 79 reviews, $22.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -187,8 +187,8 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 66,
-   "score": 88,
+   "reviews_count": 79,
+   "score": 89,
    "awards": [
     "Best Multi-Sensor"
    ],
@@ -214,7 +214,7 @@
    ],
    "cons": [
     "Only 3 left in stock at capture time",
-    "66 reviews",
+    "79 reviews",
     "$22.99"
    ],
    "specs": {
@@ -234,15 +234,67 @@
   },
   {
    "rank": 3,
+   "asin": "B0HB933HR1",
+   "name": "SONOFF SNZB-04PR1 Zigbee Door and Window Sensor",
+   "brand": "SONOFF",
+   "model": "SNZB-04PR1",
+   "price": 15.9,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 116,
+   "score": 86,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "A sibling of the PR2 with tamper detection and local Zigbee automations.",
+   "pros": [
+    "Tamper alert",
+    "Local automations keep working without internet",
+    "200+ bought in the past month"
+   ],
+   "cons": [
+    "4.3 stars from 116 reviews",
+    "Costs more than the PR2",
+    "Battery type isn't listed"
+   ],
+   "specs": {
+    "hub": "Any Zigbee hub",
+    "battery": "Not listed",
+    "extras": "Open/close only",
+    "pack": "1 sensor"
+   },
+   "features": {
+    "open_hub": true,
+    "tamper": true,
+    "extra_sensors": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61W67d0nSLL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1"
+  },
+  {
+   "rank": 4,
    "asin": "B0GKFB3XCL",
    "name": "SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack",
    "brand": "SONOFF",
    "model": "SNZB-04PR2",
    "price": 13.9,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 372,
-   "score": 85,
+   "rating": 4.1,
+   "reviews_count": 409,
+   "score": 84,
    "awards": [
     "Best Budget"
    ],
@@ -267,7 +319,7 @@
     "500+ bought in the past month"
    ],
    "cons": [
-    "4.2 stars",
+    "4.1 stars",
     "Needs a Zigbee hub",
     "Sold by the brand, not Amazon"
    ],
@@ -287,58 +339,6 @@
    "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B0GKFB3XCL"
   },
   {
-   "rank": 4,
-   "asin": "B0HB933HR1",
-   "name": "SONOFF SNZB-04PR1 Zigbee Door and Window Sensor",
-   "brand": "SONOFF",
-   "model": "SNZB-04PR1",
-   "price": 15.9,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 104,
-   "score": 85,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "A sibling of the PR2 with tamper detection and local Zigbee automations.",
-   "pros": [
-    "Tamper alert",
-    "Local automations keep working without internet",
-    "200+ bought in the past month"
-   ],
-   "cons": [
-    "4.2 stars from 104 reviews",
-    "Costs more than the PR2",
-    "Battery type isn't listed"
-   ],
-   "specs": {
-    "hub": "Any Zigbee hub",
-    "battery": "Not listed",
-    "extras": "Open/close only",
-    "pack": "1 sensor"
-   },
-   "features": {
-    "open_hub": true,
-    "tamper": true,
-    "extra_sensors": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61W67d0nSLL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1"
-  },
-  {
    "rank": 5,
    "asin": "B08R9PH4JT",
    "name": "THIRDREALITY Zigbee Contact Sensor, Door and Window Monitor, Works with Home Assistant, SmartThings, Homey, Hubitat or Echo Zigbee Hub, Hub Required",
@@ -347,7 +347,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 797,
+   "reviews_count": 802,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -400,7 +400,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 205,
+   "reviews_count": 208,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -416,7 +416,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The same ThirdReality sensor in a two-pack, for a front and back door.",
    "pros": [
     "Two sensors",
@@ -452,7 +452,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 70,
+   "reviews_count": 71,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -476,7 +476,7 @@
     "Low-battery alerts"
    ],
    "cons": [
-    "Only 70 reviews",
+    "Only 71 reviews",
     "Battery type isn't listed",
     "Sold by the brand"
    ],
@@ -504,7 +504,7 @@
    "price": 15.29,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6155,
+   "reviews_count": 7811,
    "score": 70,
    "awards": [
     "Best for Aqara Homes"
@@ -523,7 +523,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.",
    "pros": [
-    "4.4 stars from 6,155 reviews",
+    "4.4 stars from 7,811 reviews",
     "Very small",
     "500+ bought in the past month"
    ],
@@ -555,9 +555,9 @@
    "model": "Door and Window Sensor (3-pack)",
    "price": 37.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1722,
-   "score": 69,
+   "rating": 4.4,
+   "reviews_count": 7811,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Apple Home",
@@ -574,7 +574,7 @@
    "verdict": "Three of the Aqara sensors for $37.99, about $14 each, if you already run an Aqara hub.",
    "pros": [
     "About $14 per sensor",
-    "4.3 stars from 1,722 reviews, 2K+ bought in the past month",
+    "4.4 stars from 7,811 reviews, 2K+ bought in the past month",
     "Apple Home and Alexa through the Aqara hub"
    ],
    "cons": [

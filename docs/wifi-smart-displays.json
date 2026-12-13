@@ -14,7 +14,7 @@
  },
  "product_type": "Smart displays",
  "data_captured": "2026-12-13",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,150 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,249 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Amazon Echo Show 8 (newest)",
     "price": 99.99,
     "rating": 4.2,
-    "reviews_count": 10150,
+    "reviews_count": 10249,
     "reason": "The best all-round smart display: big enough to see, small enough for any counter, with a built-in hub.",
     "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Amazon Echo Show 11 (newest)",
     "price": 154.99,
     "rating": 4.2,
-    "reviews_count": 10150,
+    "reviews_count": 10249,
     "reason": "The bigger Echo Show with a Full HD screen, for watching shows and cameras.",
     "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Amazon Echo Hub",
     "price": 129.99,
     "rating": 3.9,
-    "reviews_count": 1872,
+    "reviews_count": 1876,
     "reason": "Not a TV, but a wall-mounted smart home control panel for Alexa homes.",
     "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
    }
@@ -93,7 +93,7 @@
    "asin": "B0DC8ZMR1P",
    "name": "Amazon Echo Show 8 (newest)",
    "price": 99.99,
-   "why": "Highest score on the page (93): 4.2 stars from 10,150 reviews, $99.99.",
+   "why": "Highest score on the page (93): 4.2 stars from 10,249 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B0DC91H3JK",
    "name": "Amazon Echo Show 11 (newest)",
    "price": 154.99,
-   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 10,150 reviews, $154.99.",
+   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 10,249 reviews, $154.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -117,7 +117,7 @@
    "asin": "B0BCR7M9KX",
    "name": "Amazon Echo Hub",
    "price": 129.99,
-   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,872 reviews, $129.99.",
+   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,876 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -132,7 +132,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10150,
+   "reviews_count": 10249,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -183,7 +183,7 @@
    "price": 154.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10150,
+   "reviews_count": 10249,
    "score": 93,
    "awards": [
     "Best for Kitchens"
@@ -233,7 +233,7 @@
    "price": 229.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6893,
+   "reviews_count": 6912,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -282,7 +282,7 @@
    "price": 349.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6893,
+   "reviews_count": 6912,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -330,7 +330,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1872,
+   "reviews_count": 1876,
    "score": 78,
    "awards": [
     "Best Control Panel"
@@ -431,7 +431,7 @@
    "price": 224.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 518,
+   "reviews_count": 520,
    "score": 73,
    "awards": [],
    "works_with": [],
@@ -478,7 +478,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 3720,
+   "reviews_count": 3725,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

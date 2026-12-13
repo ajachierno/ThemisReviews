@@ -2,7 +2,7 @@
 
 Every Z-Wave thermostat we found on Amazon, ranked.
 
-Data captured 2026-12-03 from Amazon listings; protocol: Z-Wave; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-thermostats.html  
 Data (JSON): https://themisreviews.com/z-wave-thermostats.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the Honeywell T6 Pro Z-Wave (TH6320ZW2003) at $142.99, rated 4.2 stars from 724 Amazon reviews (prices checked Dec 3, 2026).
+Our top pick is the Honeywell T6 Pro Z-Wave (TH6320ZW2003) at $142.99, rated 4.2 stars from 725 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1), $142.99, 4.2 stars (724 reviews). The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.
+- Best Overall: [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1), $142.99, 4.2 stars (725 reviews). The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.
 
 Z-Wave thermostats are rare now; most makers moved to Wi-Fi. We scored the ones on Amazon on rating, review volume, and features. Two are built mainly for security panels.
 
@@ -20,9 +20,9 @@ Z-Wave thermostats are rare now; most makers moved to Wi-Fi. We scored the ones 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1) | $142.99 | 4.2 | 724 | 80 | Best Overall |
+| 1 | [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1) | $142.99 | 4.2 | 725 | 80 | Best Overall |
 | 2 | [2GIG STZ-1](https://www.amazon.com/dp/B0BDGP3NFR?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.7 | 7 | 79 |  |
-| 3 | [2GIG STZ1-345](https://www.amazon.com/dp/B08VDT7P77?tag=themisreviews-20&linkCode=ll1) | $89.99 | 3.8 | 30 | 54 |  |
+| 3 | [2GIG STZ1-345](https://www.amazon.com/dp/B08VDT7P77?tag=themisreviews-20&linkCode=ll1) | $89.99 | 3.8 | 31 | 54 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Honeywell TH6320ZW2003 T6 Pro Series Z-Wave Stat Thermostat &, Smart Home
 
-Price $142.99, 4.2 stars from 724 Amazon reviews, score 80. 100+ bought in past month.
+Price $142.99, 4.2 stars from 725 Amazon reviews, score 80. 100+ bought in past month.
 
 The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.
 
@@ -38,7 +38,7 @@ Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- 724 reviews at 4.2 stars
+- 725 reviews at 4.2 stars
 - Works with most Z-Wave controllers
 - 100+ bought in the past month
 
@@ -84,7 +84,7 @@ Review: https://themisreviews.com/z-wave-thermostats.html#B0BDGP3NFR
 
 2GIG STZ1-345 Z-Wave 700 Thermostat for Security Panels GC2, GC3, GC2e
 
-Price $89.99, 3.8 stars from 30 Amazon reviews, score 54.
+Price $89.99, 3.8 stars from 31 Amazon reviews, score 54.
 
 A 700 Series thermostat designed for 2GIG alarm panels.
 
@@ -98,7 +98,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars from 30 reviews
+- 3.8 stars from 31 reviews
 - Made mainly for security panels
 - Sold by a reseller
 
@@ -123,6 +123,7 @@ If some rooms run hotter or colder than where the thermostat hangs, yes. Remote 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

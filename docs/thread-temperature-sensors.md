@@ -10,10 +10,9 @@ Data (CSV): https://themisreviews.com/thread-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Climate Sensor W100 at $39.99, rated 3.8 stars from 148 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 30 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1), $39.99, 3.8 stars (148 reviews). A wall-mounted display and scene controller that also measures the room.
-- Best Budget: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (29 reviews). A simple, accurate display sensor for any Matter system.
+- Best Overall: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (30 reviews). A simple, accurate display sensor for any Matter system.
 
 We pulled the temperature and humidity sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -21,13 +20,13 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Thr
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 148 | 88 | Best Overall |
-| 2 | [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 29 | 74 | Best Budget |
+| 1 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 148 | 88 |  |
+| 2 | [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 30 | 78 | Best Overall |
 | 3 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 53 | 47 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Aqara Climate Sensor W100 (Best Overall)
+### 1. Aqara Climate Sensor W100
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
@@ -54,11 +53,11 @@ Specs: type: Sensor with 3.4 in display; sensing: Temperature ±0.2°C, humidity
 Buy on Amazon: https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-temperature-sensors.html#B0DWSK5H33
 
-### 2. mirsz Matter Temperature Humidity Sensor (Best Budget)
+### 2. mirsz Matter Temperature Humidity Sensor (Best Overall)
 
 Matter over Thread Temperature and Humidity Sensor with LCD
 
-Price $29.99, 4.1 stars from 29 Amazon reviews, score 74. 100+ bought in past month.
+Price $29.99, 4.1 stars from 30 Amazon reviews, score 78. 100+ bought in past month.
 
 A simple, accurate display sensor for any Matter system.
 
@@ -72,7 +71,7 @@ Pros:
 
 Cons:
 
-- Only 29 reviews
+- Only 30 reviews
 - Lesser-known brand
 - No buttons
 
@@ -128,6 +127,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-13: New Best Overall: mirsz Matter Temperature Humidity Sensor. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

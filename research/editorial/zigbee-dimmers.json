@@ -22,7 +22,7 @@
      "specs": {"neutral": "Required", "three_way_text": "Up to 4 add-ons (46199)", "led_load": "Not listed", "hub": "Echo with Zigbee hub, or any Zigbee 3.0 hub", "extras": "Auto-detecting line and load"},
      "features": {"no_neutral": false, "three_way": true, "open_hub": true},
      "verdict": "The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.",
-     "pros": ["Pairs with Echo Studio, Echo Show 10, and Echo Plus with no extra hub", "315 reviews, sold by Amazon", "Auto-detecting line and load terminals", "Zigbee 3.0 without well-known network keys"],
+     "pros": ["Pairs with Echo Studio, Echo Show 10, and Echo Plus with no extra hub", "316 reviews, sold by Amazon", "Auto-detecting line and load terminals", "Zigbee 3.0 without well-known network keys"],
      "cons": ["3-way needs Enbrighten 46199 add-on switches", "Needs a neutral wire", "3.9 stars"]},
     {"asin": "B0F2N68K3C", "brand": "Aqara", "model": "H2 dimmer", "systems": ["home-assistant", "apple-home", "google-home", "alexa", "smartthings", "hubitat", "homey"],
      "specs": {"neutral": "Optional", "three_way_text": "Not listed", "led_load": "Not listed", "hub": "Aqara hub (Zigbee) or Thread border router (Matter)", "extras": "Forward and reverse phase, brightness limits"},

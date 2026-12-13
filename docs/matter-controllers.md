@@ -27,8 +27,8 @@ We pulled the Matter hubs and controllers selling on Amazon and scored them on r
 | 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $59.49 | 4.1 | 453 | 88 | Best Budget |
 | 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 76 | 86 | Best Local Hub |
 | 4 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1114 | 85 |  |
-| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1872 | 84 |  |
-| 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 102 | 81 |  |
+| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1876 | 84 |  |
+| 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 114 | 81 |  |
 | 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $219.95 | 3.8 | 421 | 77 |  |
 | 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 223 | 74 |  |
 | 9 | [Aeotec Smart Home Hub 2 (V4)](https://www.amazon.com/dp/B0G3YCFLJT?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 53 | 74 |  |
@@ -152,7 +152,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0DWK8318H
 
 Amazon Echo Hub (newest model), 8", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices
 
-Price $129.99, 3.9 stars from 1872 Amazon reviews, score 84.
+Price $129.99, 3.9 stars from 1876 Amazon reviews, score 84.
 
 A wall-mounted Alexa control panel with Zigbee, Thread, and Matter built in.
 
@@ -180,7 +180,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0BCR7M9KX
 
 SONOFF Bridge Max Smart Home Hub (Bridge-M)
 
-Price $59.90, 4.3 stars from 102 Amazon reviews, score 81. 200+ bought in past month.
+Price $59.90, 4.3 stars from 114 Amazon reviews, score 81. 200+ bought in past month.
 
 Bridges Zigbee and BTHome devices into Matter, with a local web console and no cloud.
 
@@ -221,7 +221,7 @@ Pros:
 
 Cons:
 
-- 3.9 stars
+- 3.8 stars
 - $219.95
 - A Thread border router isn't listed
 
@@ -346,6 +346,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. New Best Local Hub: Homey Pro (2026).
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon. Added Aqara Hub M200. Dropped SwitchBot Hub 3. New Best Budget: Aqara Hub M200. New Best Local Hub: Aqara Hub M100. Replaced the SwitchBot Hub 3 (3.8 stars from 23 reviews) with the Aqara Hub M200 ($59.49, 4.1 stars from 450 reviews), which adds a Thread border router, Zigbee, IR and PoE. Other picks kept; prices and ratings re-checked.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

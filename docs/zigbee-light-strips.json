@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 98 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Philips Hue Flux 16 ft",
     "price": 109.99,
     "rating": 4.4,
-    "reviews_count": 98,
+    "reviews_count": 106,
     "reason": "Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.",
     "amazon_url": "https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Philips Hue Solo Lightstrip 16 ft",
     "price": 74.95,
     "rating": 4.3,
-    "reviews_count": 1240,
+    "reviews_count": 1248,
     "reason": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
     "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Philips Hue OmniGlow 9.8 ft",
     "price": 127.47,
     "rating": 4.5,
-    "reviews_count": 186,
+    "reviews_count": 196,
     "reason": "Hue's premium micro-LED strip, which shows an even line of light with no visible dots.",
     "amazon_url": "https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1"
    }
@@ -83,7 +83,7 @@
    "asin": "B0GNTQR5S1",
    "name": "Philips Hue Flux 16 ft",
    "price": 109.99,
-   "why": "Highest score on the page (95): 4.4 stars from 98 reviews, $109.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 106 reviews, $109.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0D326FYQ4",
    "name": "Philips Hue Solo Lightstrip 16 ft",
    "price": 74.95,
-   "why": "Highest score (82) among the cheapest third of picks (up to $74.95 each): 4.3 stars from 1,240 reviews, $74.95.",
+   "why": "Highest score (82) among the cheapest third of picks (up to $74.95 each): 4.3 stars from 1,248 reviews, $74.95.",
    "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -99,7 +99,7 @@
    "asin": "B0FQLNRJCG",
    "name": "Philips Hue OmniGlow 9.8 ft",
    "price": 127.47,
-   "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 186 reviews, $127.47.",
+   "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 196 reviews, $127.47.",
    "amazon_url": "https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -114,7 +114,7 @@
    "price": 109.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 98,
+   "reviews_count": 106,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -144,7 +144,7 @@
    ],
    "cons": [
     "$109.99",
-    "Only 98 reviews",
+    "Only 106 reviews",
     "Full features need a Hue Bridge"
    ],
    "specs": {
@@ -172,7 +172,7 @@
    "price": 127.47,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 186,
+   "reviews_count": 196,
    "score": 89,
    "awards": [
     "Best Premium"
@@ -192,17 +192,17 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Hue's premium micro-LED strip, which shows an even line of light with no visible dots.",
    "pros": [
     "Uniform, dot-free light",
     "Ultra-bright true white",
-    "4.5 stars, 500+ bought in the past month"
+    "4.5 stars, 1K+ bought in the past month"
    ],
    "cons": [
     "$127.47",
     "9.8 ft",
-    "Only 186 reviews"
+    "Only 196 reviews"
    ],
    "specs": {
     "type": "Micro-LED strip",
@@ -229,7 +229,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 98,
+   "reviews_count": 106,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -255,7 +255,7 @@
     "$79.99, 2K+ bought in the past month"
    ],
    "cons": [
-    "Only 98 reviews",
+    "Only 106 reviews",
     "10 ft",
     "Hue Bridge for automations"
    ],
@@ -283,9 +283,9 @@
    "model": "Gradient Lightstrip 6 ft",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 630,
-   "score": 83,
+   "rating": 4.3,
+   "reviews_count": 639,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -312,7 +312,7 @@
    "cons": [
     "$89.99 for 6 ft",
     "Sold by a reseller",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "type": "Strip",
@@ -339,7 +339,7 @@
    "price": 74.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1240,
+   "reviews_count": 1248,
    "score": 82,
    "awards": [
     "Best Budget"
@@ -364,7 +364,7 @@
    "pros": [
     "1,700 lumens",
     "RGBWW for true whites",
-    "1,240 reviews"
+    "1,248 reviews"
    ],
    "cons": [
     "Sold by a reseller, 9 left at capture time",
@@ -396,7 +396,7 @@
    "price": 78.96,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 398,
+   "reviews_count": 400,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -414,7 +414,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The weatherproof Hue strip for outdoor railings, steps, and landscaping.",
    "pros": [
     "Weatherproof",
@@ -506,7 +506,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 49,
+   "reviews_count": 50,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -531,7 +531,7 @@
     "Works with an optional RF remote"
    ],
    "cons": [
-    "Only 49 reviews",
+    "Only 50 reviews",
     "Remote not included",
     "$27.99"
    ],
@@ -612,9 +612,9 @@
    "model": "LM052 5-in-1 controller",
    "price": 24.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 47,
-   "score": 65,
+   "rating": 4.1,
+   "reviews_count": 49,
+   "score": 67,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -639,7 +639,7 @@
    ],
    "cons": [
     "Strip and power supply not included",
-    "Only 47 reviews",
+    "Only 49 reviews",
     "Wiring the strip is on you"
    ],
    "specs": {

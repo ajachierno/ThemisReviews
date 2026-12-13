@@ -14,7 +14,7 @@
  },
  "product_type": "Dimmers",
  "data_captured": "2026-12-13",
- "updated": "2026-12-04",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 315 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 316 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Enbrighten Zigbee in-wall dimmer",
     "price": 44.99,
     "rating": 3.9,
-    "reviews_count": 315,
+    "reviews_count": 316,
     "reason": "The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.",
     "amazon_url": "https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1"
    }
@@ -62,7 +62,7 @@
    "asin": "B08428GDS8",
    "name": "Enbrighten Zigbee in-wall dimmer",
    "price": 44.99,
-   "why": "Highest score on the page (81): 3.9 stars from 315 reviews, $44.99.",
+   "why": "Highest score on the page (81): 3.9 stars from 316 reviews, $44.99.",
    "amazon_url": "https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -77,7 +77,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 315,
+   "reviews_count": 316,
    "score": 81,
    "awards": [
     "Best Overall"
@@ -99,7 +99,7 @@
    "verdict": "The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.",
    "pros": [
     "Pairs with Echo Studio, Echo Show 10, and Echo Plus with no extra hub",
-    "315 reviews, sold by Amazon",
+    "316 reviews, sold by Amazon",
     "Auto-detecting line and load terminals",
     "Zigbee 3.0 without well-known network keys"
    ],
@@ -133,8 +133,8 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 65,
-   "score": 75,
+   "reviews_count": 68,
+   "score": 76,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -239,6 +239,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

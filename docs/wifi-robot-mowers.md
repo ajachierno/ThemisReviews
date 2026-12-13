@@ -68,7 +68,7 @@ Pros:
 
 Cons:
 
-- $2,057.02
+- $1,399.98
 - Only 20 reviews
 - 0.37 acre
 

@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-13",
-  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 13, 2026).",
+  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 217 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZEN76 800LR",
     "price": 43.95,
     "rating": 4.4,
-    "reviews_count": 214,
+    "reviews_count": 217,
     "reason": "The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.",
     "amazon_url": "https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "UltraPro 800 Series LR paddle",
     "price": 24.99,
     "rating": 3.9,
-    "reviews_count": 98,
+    "reviews_count": 99,
     "reason": "The cheapest way into 800 Series Long Range. Flying leads make it easy to connect with wire nuts.",
     "amazon_url": "https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,7 +73,7 @@
    "asin": "B0921F1KVY",
    "name": "Zooz ZEN76 800LR",
    "price": 43.95,
-   "why": "Highest score on the page (95): 4.4 stars from 214 reviews, $43.95.",
+   "why": "Highest score on the page (95): 4.4 stars from 217 reviews, $43.95.",
    "amazon_url": "https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -81,7 +81,7 @@
    "asin": "B0FX3CTLW2",
    "name": "UltraPro 800 Series LR paddle",
    "price": 24.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 98 reviews, $24.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 99 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -96,7 +96,7 @@
    "price": 43.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 214,
+   "reviews_count": 217,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -113,7 +113,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.",
    "pros": [
     "Works with existing on/off switches in 3-, 4-, and 5-way setups",
@@ -146,6 +146,61 @@
   },
   {
    "rank": 2,
+   "asin": "B0GHZN4M22",
+   "name": "Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Paddle",
+   "brand": "Enbrighten",
+   "model": "800 Series LR paddle",
+   "price": 39.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 70,
+   "score": 87,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.",
+   "pros": [
+    "Up to 1,300 ft. range when paired as Z-Wave Long Range",
+    "Works with one standard 3-way switch or up to four Enbrighten add-ons",
+    "Auto-detecting line and load terminals",
+    "20% shallower housing than earlier models",
+    "White and light almond paddles in the box"
+   ],
+   "cons": [
+    "Full 3-way features need Enbrighten add-on switches",
+    "Newer listing with fewer reviews than older models",
+    "Needs a neutral wire"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "style": "Paddle",
+    "three_way": "Standard 3-way or up to 4 add-ons",
+    "neutral": "Required",
+    "extras": "8-color LED, white and almond paddles"
+   },
+   "features": {
+    "long_range": true,
+    "direct_3way": true,
+    "scene_control": false,
+    "custom_led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/81PvpSwNfQL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-switches.html#B0GHZN4M22"
+  },
+  {
+   "rank": 3,
    "asin": "B0FX3CTLW2",
    "name": "UltraPro Z-Wave Long Range On/Off Switch, 800 Series, Paddle, 1 Pack",
    "brand": "UltraPro",
@@ -153,7 +208,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 98,
+   "reviews_count": 99,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -201,61 +256,6 @@
    "page_url": "https://themisreviews.com/z-wave-switches.html#B0FX3CTLW2"
   },
   {
-   "rank": 3,
-   "asin": "B0GHZN4M22",
-   "name": "Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Paddle",
-   "brand": "Enbrighten",
-   "model": "800 Series LR paddle",
-   "price": 39.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 63,
-   "score": 86,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.",
-   "pros": [
-    "Up to 1,300 ft. range when paired as Z-Wave Long Range",
-    "Works with one standard 3-way switch or up to four Enbrighten add-ons",
-    "Auto-detecting line and load terminals",
-    "20% shallower housing than earlier models",
-    "White and light almond paddles in the box"
-   ],
-   "cons": [
-    "Full 3-way features need Enbrighten add-on switches",
-    "Newer listing with fewer reviews than older models",
-    "Needs a neutral wire"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "style": "Paddle",
-    "three_way": "Standard 3-way or up to 4 add-ons",
-    "neutral": "Required",
-    "extras": "8-color LED, white and almond paddles"
-   },
-   "features": {
-    "long_range": true,
-    "direct_3way": true,
-    "scene_control": false,
-    "custom_led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/81PvpSwNfQL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-switches.html#B0GHZN4M22"
-  },
-  {
    "rank": 4,
    "asin": "B0G1N7R29W",
    "name": "Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Toggle",
@@ -279,7 +279,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The same Long Range switch in a toggle, for rooms where a paddle would look out of place.",
    "pros": [
     "One of the few 800 Series Long Range toggle switches",
@@ -311,6 +311,61 @@
   },
   {
    "rank": 5,
+   "asin": "B0FB2VN95Q",
+   "name": "Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required",
+   "brand": "Zooz",
+   "model": "ZEN75 800LR",
+   "price": 49.95,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 17,
+   "score": 82,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A heavy-duty version of Zooz's on/off switch for big lighting loads, fans, pumps, and 277 V commercial circuits.",
+   "pros": [
+    "Up to 600 W of LED lighting and motors up to 1 HP",
+    "Runs on 120 to 277 V",
+    "Direct 3-way with a regular 3-way switch",
+    "Pigtails included",
+    "Scene control and adjustable LED"
+   ],
+   "cons": [
+    "One leg stays hot when off, so it isn't a disconnect for service work",
+    "Costs more than the ZEN76 for a typical light",
+    "Few reviews so far"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "style": "Paddle",
+    "three_way": "Existing 3-way switch",
+    "neutral": "Required",
+    "extras": "120-277 V, 1 HP motors"
+   },
+   "features": {
+    "long_range": true,
+    "direct_3way": true,
+    "scene_control": true,
+    "custom_led": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51zPYibu6SL._SX342_SY445_QL70_FMwebp_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-switches.html#B0FB2VN95Q"
+  },
+  {
+   "rank": 6,
    "asin": "B0846CJTRN",
    "name": "Zooz ZEN30 800LR Z-Wave Long Range Double Switch for Fan and Light (No Speed Control), White",
    "brand": "Zooz",
@@ -318,7 +373,7 @@
    "price": 44.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 334,
+   "reviews_count": 335,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -365,61 +420,6 @@
    "page_url": "https://themisreviews.com/z-wave-switches.html#B0846CJTRN"
   },
   {
-   "rank": 6,
-   "asin": "B0FB2VN95Q",
-   "name": "Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required",
-   "brand": "Zooz",
-   "model": "ZEN75 800LR",
-   "price": 49.95,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 15,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A heavy-duty version of Zooz's on/off switch for big lighting loads, fans, pumps, and 277 V commercial circuits.",
-   "pros": [
-    "Up to 600 W of LED lighting and motors up to 1 HP",
-    "Runs on 120 to 277 V",
-    "Direct 3-way with a regular 3-way switch",
-    "Pigtails included",
-    "Scene control and adjustable LED"
-   ],
-   "cons": [
-    "One leg stays hot when off, so it isn't a disconnect for service work",
-    "Costs more than the ZEN76 for a typical light",
-    "Few reviews so far"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "style": "Paddle",
-    "three_way": "Existing 3-way switch",
-    "neutral": "Required",
-    "extras": "120-277 V, 1 HP motors"
-   },
-   "features": {
-    "long_range": true,
-    "direct_3way": true,
-    "scene_control": true,
-    "custom_led": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51zPYibu6SL._SX342_SY445_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-switches.html#B0FB2VN95Q"
-  },
-  {
    "rank": 7,
    "asin": "B0D2DRSXC1",
    "name": "Leviton Decora Smart Switch, Z-Wave 800 Series, ZW15S-1RW, White",
@@ -428,8 +428,8 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 162,
-   "score": 68,
+   "reviews_count": 165,
+   "score": 69,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -479,10 +479,10 @@
    "name": "Enbrighten Z-Wave On/Off Switch, Toggle, Light Almond, 1 Pack",
    "brand": "Enbrighten",
    "model": "On/Off toggle (Z-Wave Plus)",
-   "price": 18.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 243,
+   "reviews_count": 245,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -533,7 +533,7 @@
    "name": "Eaton Z-Wave Plus RF9601DW Wireless Switch, Single Pole, 3-Way, White",
    "brand": "Eaton",
    "model": "RF9601DW",
-   "price": 36.07,
+   "price": 35.27,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 89,
@@ -551,7 +551,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A dependable Z-Wave Plus switch from a big electrical brand, with a 4.5-star rating. It's older tech, and 3-way needs Eaton's accessory switch.",
    "pros": [
     "4.5-star rating",

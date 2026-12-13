@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-13",
+ "updated": "2026-12-13",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-09",
-  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 265 Amazon reviews (prices checked Dec 9, 2026).",
+  "as_of": "2026-12-13",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 13, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF SNZB-06P24",
     "price": 24.9,
     "rating": 4.0,
-    "reviews_count": 265,
+    "reviews_count": 285,
     "reason": "Detects breathing-level movement and lets you set up to seven zones.",
     "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara FP300",
     "price": 39.99,
     "rating": 3.6,
-    "reviews_count": 1053,
+    "reviews_count": 1098,
     "reason": "A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Aqara FP1E",
     "price": 39.99,
     "rating": 4.0,
-    "reviews_count": 516,
+    "reviews_count": 522,
     "reason": "Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.",
     "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 24.9,
-   "why": "Highest score on the page (86): 4.0 stars from 265 reviews, $24.90.",
+   "why": "Highest score on the page (86): 4.0 stars from 285 reviews, $24.90.",
    "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,053 reviews, $39.99.",
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,098 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0D5QPH3T6",
    "name": "Aqara FP1E",
    "price": 39.99,
-   "why": "Highest score (66) among Aqara picks: 4.0 stars from 516 reviews, $39.99.",
+   "why": "Highest score (66) among Aqara picks: 4.0 stars from 522 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 265,
+   "reviews_count": 285,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -125,13 +125,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Detects breathing-level movement and lets you set up to seven zones.",
    "pros": [
     "24 GHz mmWave",
     "7 configurable zones",
     "Self-learning calibration",
-    "300+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "4.0 stars",
@@ -163,7 +163,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1053,
+   "reviews_count": 1098,
    "score": 81,
    "awards": [
     "Best Battery-Powered"
@@ -221,7 +221,7 @@
    "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 535,
+   "reviews_count": 548,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -263,7 +263,7 @@
     "open_zigbee": true,
     "battery": false
    },
-   "image": "https://m.media-amazon.com/images/I/51f3jD8nNiL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61CPJKw+Q1L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0CNGKFG9Y"
   },
@@ -275,9 +275,9 @@
    "model": "Zigbee presence sensor",
    "price": 29.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 62,
-   "score": 76,
+   "rating": 3.8,
+   "reviews_count": 63,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -296,8 +296,8 @@
     "$29.99"
    ],
    "cons": [
-    "3.9 stars",
-    "Only 62 reviews",
+    "3.8 stars",
+    "Only 63 reviews",
     "Power source isn't in the bullets"
    ],
    "specs": {
@@ -324,9 +324,9 @@
    "model": "Presence Sensor R3",
    "price": 37.99,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 71,
-   "score": 71,
+   "rating": 3.3,
+   "reviews_count": 75,
+   "score": 72,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -341,7 +341,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A 60 GHz sensor with an RGB light that can show status or act as a night light.",
    "pros": [
     "60 GHz mmWave",
@@ -349,8 +349,8 @@
     "Zigbee repeater"
    ],
    "cons": [
-    "3.2 stars",
-    "Only 71 reviews",
+    "3.3 stars",
+    "Only 75 reviews",
     "$37.99"
    ],
    "specs": {
@@ -378,7 +378,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 516,
+   "reviews_count": 522,
    "score": 66,
    "awards": [
     "Best for Aqara Homes"
@@ -399,7 +399,7 @@
    "pros": [
     "AI filtering for pets and fans",
     "Matter through an Aqara hub",
-    "516 reviews"
+    "522 reviews"
    ],
    "cons": [
     "Aqara hub required",
@@ -473,64 +473,15 @@
   },
   {
    "rank": 8,
-   "asin": "B0H5CLBGWV",
-   "name": "Zigbee Human Presence Sensor, Battery-Powered, Zigbee Hub Required",
-   "brand": "Blindsmart",
-   "model": "Battery Zigbee presence sensor",
-   "price": 29.99,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 27,
-   "score": 59,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "Smart Life",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A battery presence sensor for Tuya Smart Life setups.",
-   "pros": [
-    "Battery powered",
-    "3.9 stars",
-    "Detects sitting and typing"
-   ],
-   "cons": [
-    "Tuya Zigbee hub required",
-    "Only 27 reviews",
-    "Only 10 left at capture time"
-   ],
-   "specs": {
-    "radar": "24 GHz",
-    "power": "1 replaceable battery",
-    "extras": "None listed",
-    "hub": "Tuya / Smart Life Zigbee hub"
-   },
-   "features": {
-    "zones": false,
-    "light": false,
-    "open_zigbee": false,
-    "battery": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51UiaLWNYeL._AC_SL1254_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0H5CLBGWV"
-  },
-  {
-   "rank": 9,
    "asin": "B0GWM6YVQL",
    "name": "THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings",
    "brand": "THIRDREALITY",
    "model": "Presence Sensor R2",
    "price": 39.99,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 22,
-   "score": 59,
+   "rating": 3.3,
+   "reviews_count": 25,
+   "score": 61,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -553,7 +504,7 @@
     "Detects through wood and glass"
    ],
    "cons": [
-    "3.2 stars from 22 reviews",
+    "3.3 stars from 25 reviews",
     "No light sensor",
     "$39.99"
    ],
@@ -574,6 +525,55 @@
    "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0GWM6YVQL"
   },
   {
+   "rank": 9,
+   "asin": "B0H5CLBGWV",
+   "name": "Zigbee Human Presence Sensor, Battery-Powered, Zigbee Hub Required",
+   "brand": "Blindsmart",
+   "model": "Battery Zigbee presence sensor",
+   "price": 29.99,
+   "currency": "USD",
+   "rating": 3.9,
+   "reviews_count": 28,
+   "score": 59,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": "Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A battery presence sensor for Tuya Smart Life setups.",
+   "pros": [
+    "Battery powered",
+    "3.9 stars",
+    "Detects sitting and typing"
+   ],
+   "cons": [
+    "Tuya Zigbee hub required",
+    "Only 28 reviews",
+    "Only 10 left at capture time"
+   ],
+   "specs": {
+    "radar": "24 GHz",
+    "power": "1 replaceable battery",
+    "extras": "None listed",
+    "hub": "Tuya / Smart Life Zigbee hub"
+   },
+   "features": {
+    "zones": false,
+    "light": false,
+    "open_zigbee": false,
+    "battery": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51UiaLWNYeL._AC_SL1254_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0H5CLBGWV"
+  },
+  {
    "rank": 10,
    "asin": "B0GYJ3LQ5W",
    "name": "Zigbee Human Presence Sensor, Millimeter Wave Radar, Detects Stationary People, Works with Home Assistant, SmartThings, Hubitat or Echo",
@@ -581,9 +581,9 @@
    "model": "Zigbee mmWave presence sensor",
    "price": 18.99,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 18,
-   "score": 56,
+   "rating": 3.2,
+   "reviews_count": 20,
+   "score": 54,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -598,7 +598,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A generic Zigbee presence sensor that names Echo, SmartThings, Home Assistant, and Hubitat.",
    "pros": [
     "Works with Echo Zigbee hubs",
@@ -606,8 +606,8 @@
     "$18.99"
    ],
    "cons": [
-    "Only 18 reviews",
-    "3.5 stars",
+    "Only 20 reviews",
+    "3.2 stars",
     "Unknown brand"
    ],
    "specs": {
@@ -622,7 +622,7 @@
     "open_zigbee": true,
     "battery": false
    },
-   "image": "https://m.media-amazon.com/images/I/61ulb-p+ThL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/51dP0mmIATL._AC_SL1254_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GYJ3LQ5W?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0GYJ3LQ5W"
   }
@@ -643,6 +643,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-13",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

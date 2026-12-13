@@ -4,9 +4,9 @@
   "byline": "Visit the Mopeka Store",
   "price": "$59.39",
   "rating": "4.3 out of 5 stars",
-  "reviews": "(2,868)",
+  "reviews": "(2,877)",
   "bought": "2K+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A2DVBGSF3I1J6J\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B09J6MXJKT\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Mopeka",
   "image": "https://m.media-amazon.com/images/I/7126aqlTcML._AC_SL1500_.jpg",
   "bullets": [
@@ -21,23 +21,21 @@
    "Brand": "Mopeka",
    "Item dimensions L x W x H": "0.31 x 2.87 x 2.87 inches",
    "Material": "Plastic",
-   "Item Weight": "0.04 kg",
+   "Item Weight": "1.41 ounces",
    "Style": "Pro"
   },
   "first_available": null,
   "asin": "B09J6MXJKT",
-  "captured": "2026-12-13",
-  "rating_captured": "2026-12-04",
-  "price_source": "creators_api"
+  "captured": "2026-12-13"
  },
  "B0C7HJ9J14": {
   "title": "Mopeka Pro Check Universal Bluetooth Sensor for Steel Tanks, 250-Gallon",
   "byline": "Visit the Mopeka Store",
   "price": "$65.69",
-  "rating": "4.3 out of 5 stars",
-  "reviews": "(1,031)",
+  "rating": "4.2 out of 5 stars",
+  "reviews": "(1,036)",
   "bought": "1K+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A2DVBGSF3I1J6J\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0C7HJ9J14\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Mopeka",
   "image": "https://m.media-amazon.com/images/I/71HNkXKYDuL._AC_SL1500_.jpg",
   "bullets": [
@@ -53,14 +51,12 @@
    "Brand": "Mopeka",
    "Item dimensions L x W x H": "4.53 x 0.7 x 5.87 inches",
    "Material": "Plastic",
-   "Item Weight": "0.04 kg",
+   "Item Weight": "1.41 ounces",
    "Style": "Universal"
   },
   "first_available": null,
   "asin": "B0C7HJ9J14",
-  "captured": "2026-12-13",
-  "rating_captured": "2026-12-04",
-  "price_source": "creators_api"
+  "captured": "2026-12-13"
  },
  "B0FBSQV5HR": {
   "title": "Wireless Propane Tank Gauge Sensor - Bluetooth Propane Level Indicator for BBQ, Camping & Outdoor Cooking - Propane Tank Monitor for Steel, Aluminum & Composite Cylinders - App Compatible - Senso4s",
@@ -82,14 +78,84 @@
   "specs": {
    "Brand": "SENSO4S",
    "Item dimensions L x W x H": "7.8 x 7 x 1.1 inches",
-   "Item Weight": "0.43 kg",
+   "Item Weight": "15.2 ounces",
    "Number of Items": "1",
    "Unit Count": "1 Count"
   },
   "first_available": null,
   "asin": "B0FBSQV5HR",
-  "captured": "2026-12-13",
-  "rating_captured": "2026-12-04",
-  "price_source": "creators_api"
+  "captured": "2026-12-13"
+ },
+ "B0BKLFQ3CL": {
+  "title": "Mopeka PRO+ Long-Range Bluetooth Propane Tank Monitor, 2,000-Gallon Max",
+  "byline": "Visit the Mopeka Store",
+  "price": "$155.99",
+  "rating": "4.1 out of 5 stars",
+  "reviews": "(315)",
+  "bought": null,
+  "availability": "P.when(\"A\", \"load\").execute(\"aod-assets-loaded\", function(A){\n        function logAssetsNotLoaded() {\n            if (window.ueLogError) {\n                var customError = { message: 'Failed to load AOD assets for WDG: biss_basic_display_on_website, Device: web' };\n                var additionalInfo = {\n                    logLevel : 'ERROR',\n                    attribution : 'aod_assets_not_loaded'\n                };\n                ueLogError (customError, additionalInfo);\n            }\n            if (window.ue && window.ue.count) {\n                window.ue.count(\"aod-assets-not-loaded\", 1);\n            }\n        }\n\n        function verifyAssetsLoaded() {\n            var assetsLoadedPageState = A.state('aod:assetsLoaded');\n            var logAssetsNotLoadedState = A.state('aod:logAssetsNotLoaded');\n\n            if((assetsLoadedPageState == null || !assetsLoadedPageState.isAodAssetsLoaded)\n                && (logAssetsNotLoadedState == null || !logAssetsNotLoadedState.isAodAssetsNotLoadedLogged)) {\n                A.state('aod:logAssetsNotLoaded', {isAodAssetsNotLoadedLogged: true});\n                logAssetsNotLoaded();\n            }\n        }\n\n        setTimeout(verifyAssetsLoaded, 50000)\n    });\n                     Currently unavailable.                     We don't know when or if this item will be back in stock.",
+  "seller": null,
+  "image": "https://m.media-amazon.com/images/I/615RiHOmo9L._AC_SL1500_.jpg",
+  "bullets": [
+   "WIRELESS ULTRASONIC MONITOR - Monitor the level of your above-ground propane tank wirelessly from your phone with Mopeka's patented ultrasonic Pro+ Sensor. The sonar technology has a 99.5% accuracy and can read down to a .01 of an inch. It can detect tank levels for all commodities and custom LPG tank sizes up to 2000 gallons.",
+   "This sensor is configured specifically for use in North American and non-European/UK markets. The Mopeka Co-Pilot App and Tank Check App are compatible only with this model in these regions. The European and UK Market version of this sensor will not function in this region.",
+   "LONG RANGE - The Pro+ Sensor has an RF signal that ranges up to 1000 feet. Is your propane tank father away? Pair it with Mopeka's Wifi Bridge to extend the range farther to get accurate readings outside the sensor's range using the Mopeka Co-Pilot app.",
+   "LONG-LASTING BATTERY - Designed to meet the demands of commercial propane tanks, Mopeka's Pro+ Sensor has a battery life of up to five years with replacable batteries. This digital level can withstand the harsh elements of the outdoors, making it ideal for any above-ground tank.",
+   "FREE MOBILE APP - Download our user-friendly Mopeka Co-Pilot app for free on Apple and Google Play stores to get real-time data about your tank. With unlimited tank and sensor support, the app allows customizable alarms to suit your preferences and check your tank's level wherever you are.",
+   "This sensor is configured specifically for use in North American and non-European/UK markets. The Mopeka Co-Pilot App and Tank Check App are compatible only with this model in these regions. This unit will not function in European and UK Markets.",
+   "This sensor is configured specifically for use in North American and non-European/UK markets. The Mopeka Co-Pilot App and Tank Check App are compatible only with this model in these regions. This unit will not function in European and UK Markets."
+  ],
+  "specs": {
+   "Manufacturer": "‎Mopeka Products, LLC",
+   "Brand": "‎Mopeka",
+   "Model": "‎854069008268",
+   "Item Weight": "‎4.2 ounces",
+   "Package Dimensions": "‎6.73 x 6.42 x 1.46 inches",
+   "Item model number": "‎M1015002A",
+   "Batteries": "‎2 AAA batteries required. (included)",
+   "Manufacturer Part Number": "‎M1015002A",
+   "ASIN": "B0BKLFQ3CL",
+   "Customer Reviews": "4.1 4.1 out of 5 stars (315) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (event) { if (window.ue) { ue.count(\"acrLinkClickCount\", (ue.count(\"acrLinkClickCount\") || 0) + 1); } } ); } }); P.when('A', 'cf').execute(function(A) { A.declarative('acrStarsLink-click-metrics', 'click', { \"allowLinkDefault\" : true }, function(event){ if(window.ue) { ue.count(\"acrStarsLinkWithPopoverClickCount\", (ue.count(\"acrStarsLinkWithPopoverClickCount\") || 0) + 1); } }); }); 4.1 out of 5 stars",
+   "Best Sellers Rank": "#53,826 in Automotive (See Top 100 in Automotive) #31 in RV Freshwater Tanks & Inlets",
+   "Date First Available": "October 26, 2022"
+  },
+  "first_available": "October 26, 2022",
+  "asin": "B0BKLFQ3CL",
+  "captured": "2026-12-13"
+ },
+ "B0FCPN9JLW": {
+  "title": "Mopeka PRO+ Cellular and Bluetooth Propane Tank Sensor, 2,000-Gallon Max",
+  "byline": "Visit the Mopeka Store",
+  "price": "$80.84",
+  "rating": "4.0 out of 5 stars",
+  "reviews": "(16)",
+  "bought": null,
+  "availability": "P.when(\"A\", \"load\").execute(\"aod-assets-loaded\", function(A){\n        function logAssetsNotLoaded() {\n            if (window.ueLogError) {\n                var customError = { message: 'Failed to load AOD assets for WDG: biss_basic_display_on_website, Device: web' };\n                var additionalInfo = {\n                    logLevel : 'ERROR',\n                    attribution : 'aod_assets_not_loaded'\n                };\n                ueLogError (customError, additionalInfo);\n            }\n            if (window.ue && window.ue.count) {\n                window.ue.count(\"aod-assets-not-loaded\", 1);\n            }\n        }\n\n        function verifyAssetsLoaded() {\n            var assetsLoadedPageState = A.state('aod:assetsLoaded');\n            var logAssetsNotLoadedState = A.state('aod:logAssetsNotLoaded');\n\n            if((assetsLoadedPageState == null || !assetsLoadedPageState.isAodAssetsLoaded)\n                && (logAssetsNotLoadedState == null || !logAssetsNotLoadedState.isAodAssetsNotLoadedLogged)) {\n                A.state('aod:logAssetsNotLoaded', {isAodAssetsNotLoadedLogged: true});\n                logAssetsNotLoaded();\n            }\n        }\n\n        setTimeout(verifyAssetsLoaded, 50000)\n    });\n                     Currently unavailable.                     We don't know when or if this item will be back in stock.",
+  "seller": null,
+  "image": "https://m.media-amazon.com/images/I/61n0EuB7UTL._AC_SL1500_.jpg",
+  "bullets": [
+   "ENHANCED ACCURACY – Check the levels on your propane tanks with Mopeka's Pro + Cellular Sensor. With an accuracy of 99.5%, you can quickly and easily monitor the levels of all your pressurized tanks, except for composite tanks. We believe in accuracy above everything.",
+   "This sensor is configured specifically for use in North American and non-European/UK markets. The Mopeka Co-Pilot App and Tank Check App are compatible only with this model in these regions. The European and UK Market version of this sensor will not function in this region.",
+   "LONG-LASTING BATTERY - Designed to meet the demands of your home or commercial infrastructure, Mopeka's Pro + Cellular has a battery life of up to five years. This digital level can withstand the harsh elements of the outdoors, making it ideal for any tanks that are outdoors or hard to reach.",
+   "EFFORTLESS INSTALLATION - Say goodbye to complicated setups. Our tank sensor easily attaches to the underside of your tank and be secured in seconds.",
+   "CUTTING-EDGE TECHNOLOGY - The Pro + Cellular comes with integrated temperature sensing, a tank \"bubble level\" indicator, configurable sample timing, firmware updates, and customizable alarms/alerts, all designed to enhance reading quality and precision. It works seamlessly with both vertical and horizontal cylinders, making it a versatile and reliable option for tank monitoring."
+  ],
+  "specs": {
+   "Manufacturer": "‎Mopeka",
+   "Brand": "‎Mopeka",
+   "Model": "‎854069008251",
+   "Item Weight": "‎8.4 ounces",
+   "Package Dimensions": "‎6.81 x 6.65 x 1.54 inches",
+   "Item model number": "‎854069008251",
+   "Batteries": "‎2 AAA batteries required. (included)",
+   "Manufacturer Part Number": "‎854069008251",
+   "ASIN": "B0FCPN9JLW",
+   "Customer Reviews": "4.0 4.0 out of 5 stars (16) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (event) { if (window.ue) { ue.count(\"acrLinkClickCount\", (ue.count(\"acrLinkClickCount\") || 0) + 1); } } ); } }); P.when('A', 'cf').execute(function(A) { A.declarative('acrStarsLink-click-metrics', 'click', { \"allowLinkDefault\" : true }, function(event){ if(window.ue) { ue.count(\"acrStarsLinkWithPopoverClickCount\", (ue.count(\"acrStarsLinkWithPopoverClickCount\") || 0) + 1); } }); }); 4.0 out of 5 stars",
+   "Best Sellers Rank": "#53,826 in Automotive (See Top 100 in Automotive) #182 in RV Gas Supply Parts & Accessories",
+   "Date First Available": "June 10, 2025"
+  },
+  "first_available": "June 10, 2025",
+  "asin": "B0FCPN9JLW",
+  "captured": "2026-12-13"
  }
 }

@@ -25,7 +25,7 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Mat
 | 1 | [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $88.39 | 4.2 | 10505 | 87 | Best Overall |
 | 2 | [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1) | $64.95 | 3.8 | 82 | 84 | Best Outdoor |
 | 3 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 148 | 82 |  |
-| 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 29 | 69 |  |
+| 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 30 | 73 |  |
 | 5 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 53 | 59 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -115,7 +115,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0DWSK5H33
 
 Matter over Thread Temperature and Humidity Sensor with LCD
 
-Price $29.99, 4.1 stars from 29 Amazon reviews, score 69. 100+ bought in past month.
+Price $29.99, 4.1 stars from 30 Amazon reviews, score 73. 100+ bought in past month.
 
 A cheap Thread sensor with a display and good stated accuracy.
 
@@ -177,7 +177,7 @@ This is the same Eve Weather (Matter) sold above, from a different reseller at $
 
 - Listed at $104.98; the other Eve Weather (Matter) listing was $64.95 on the same day.
 - Sold by a third-party reseller.
-- 3.6 stars from 157 reviews.
+- 3.6 stars from 158 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0D817K9TL?tag=themisreviews-20&linkCode=ll1
 

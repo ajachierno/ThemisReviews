@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-coordinators.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 766 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.3 stars (766 reviews). A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
-- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $35.90, 4.6 stars (848 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
-- Best No-Computer Hub: [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1), $55.00, 4.5 stars (11,449 reviews). The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
+- Best Overall: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.3 stars (805 reviews). A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
+- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $35.90, 4.6 stars (879 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
+- Best No-Computer Hub: [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1), $55.00, 4.5 stars (11,457 reviews). The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
 - Skip: Tuya Smart Multi-Mode Gateway. The listing contradicts itself: it says there's "no fear of disconnecting from the Ethernet" on a Wi-Fi gateway with no Ethernet port listed, and it sends device data to the cloud.
 
 We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, Thread support on the same radio, and network (Ethernet or PoE) connections. The table shows whether each is a stick or a hub.
@@ -23,14 +23,14 @@ We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.3 | 766 | 86 | Best Overall |
-| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 848 | 84 | Best Zigbee + Thread |
-| 3 | [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1) | $55.00 | 4.5 | 11449 | 83 | Best No-Computer Hub |
-| 4 | [SMLIGHT SLZB-07](https://www.amazon.com/dp/B0D737SJ5G?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 146 | 80 |  |
-| 5 | [SONOFF ZBDongle-E](https://www.amazon.com/dp/B0B6P22YJC?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.7 | 3880 | 79 |  |
-| 6 | [SONOFF ZBDongle-P](https://www.amazon.com/dp/B09KXTCMSC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 5804 | 78 |  |
-| 7 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 102 | 76 |  |
-| 8 | [SONOFF Zigbee Bridge Pro](https://www.amazon.com/dp/B09ZQQZSQZ?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.0 | 2776 | 74 |  |
+| 1 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.3 | 805 | 86 | Best Overall |
+| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 879 | 84 | Best Zigbee + Thread |
+| 3 | [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1) | $55.00 | 4.5 | 11457 | 83 | Best No-Computer Hub |
+| 4 | [SMLIGHT SLZB-07](https://www.amazon.com/dp/B0D737SJ5G?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 147 | 80 |  |
+| 5 | [SONOFF ZBDongle-E](https://www.amazon.com/dp/B0B6P22YJC?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.7 | 3905 | 79 |  |
+| 6 | [SONOFF ZBDongle-P](https://www.amazon.com/dp/B09KXTCMSC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 5832 | 78 |  |
+| 7 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 114 | 76 |  |
+| 8 | [SONOFF Zigbee Bridge Pro](https://www.amazon.com/dp/B09ZQQZSQZ?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.0 | 2823 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)
 
-Price $42.90, 4.3 stars from 766 Amazon reviews, score 86. 1K+ bought in past month.
+Price $42.90, 4.3 stars from 805 Amazon reviews, score 86. 1K+ bought in past month.
 
 A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0FMJH4DPN
 
 SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)
 
-Price $35.90, 4.6 stars from 848 Amazon reviews, score 84. 2K+ bought in past month.
+Price $35.90, 4.6 stars from 879 Amazon reviews, score 84. 2K+ bought in past month.
 
 SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0FMJD288B
 
 Philips Hue Bridge, Smart Lighting Hub with Multi-Room and Out-of-Home Control, Matter-Compatible
 
-Price $55.00, 4.5 stars from 11449 Amazon reviews, score 83. 3K+ bought in past month.
+Price $55.00, 4.5 stars from 11457 Amazon reviews, score 83. 3K+ bought in past month.
 
 The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
 
@@ -102,7 +102,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 11,449 reviews at 4.5 stars
+- 11,457 reviews at 4.5 stars
 - Lights keep working when Wi-Fi is down
 - Matter support
 - Sold by Amazon
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B016H0QZ7I
 
 SMLIGHT SLZB-07 Zigbee 3.0 Coordinator Thread/Matter Mini USB Adapter Works with Zigbee2MQTT, Home Assistant, ZHA
 
-Price $34.99, 4.4 stars from 146 Amazon reviews, score 80.
+Price $34.99, 4.4 stars from 147 Amazon reviews, score 80.
 
 A mini SMLIGHT stick with an amplifier and antenna, pre-flashed for ZHA and Zigbee2MQTT.
 
@@ -138,7 +138,7 @@ Cons:
 
 - Thread support is experimental, per the listing
 - Sold by a reseller
-- Only 146 reviews
+- Only 147 reviews
 
 Specs: type: USB stick; chip: EFR32MG21; thread: True; connection: USB; needs: Home Assistant (ZHA) or Zigbee2MQTT
 
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0D737SJ5G
 
 SONOFF Zigbee USB Dongle Plus (ZBDongle-E)
 
-Price $24.90, 4.7 stars from 3880 Amazon reviews, score 79. 1K+ bought in past month.
+Price $24.90, 4.7 stars from 3905 Amazon reviews, score 79. 1K+ bought in past month.
 
 A Zigbee stick for Home Assistant setups: cheap, highly rated, and ready out of the box.
 
@@ -157,7 +157,7 @@ Works with: Home Assistant
 
 Pros:
 
-- 4.7 stars from 3,880 reviews
+- 4.7 stars from 3,905 reviews
 - External antenna, +20 dBm output
 - Pre-flashed coordinator firmware
 - $24.90, 1K+ bought in the past month
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0B6P22YJC
 
 SONOFF Zigbee 3.0 USB Dongle Plus Gateway with Antenna for Home Assistant (1 Pack)
 
-Price $39.99, 4.6 stars from 5804 Amazon reviews, score 78. 500+ bought in past month.
+Price $39.99, 4.6 stars from 5832 Amazon reviews, score 78. 500+ bought in past month.
 
 The classic TI-based Zigbee stick, with the most reviews of any USB dongle here.
 
@@ -185,7 +185,7 @@ Works with: Home Assistant
 
 Pros:
 
-- 5,804 reviews at 4.6 stars
+- 5,832 reviews at 4.6 stars
 - Works with ZHA and Zigbee2MQTT
 - External SMA antenna and aluminum case
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B09KXTCMSC
 
 SONOFF Bridge Max Smart Home Hub (Bridge-M)
 
-Price $59.90, 4.3 stars from 102 Amazon reviews, score 76. 200+ bought in past month.
+Price $59.90, 4.3 stars from 114 Amazon reviews, score 76. 200+ bought in past month.
 
 A local Zigbee hub that bridges its devices into Alexa, Google Home, and Apple Home through Matter.
 
@@ -219,7 +219,7 @@ Pros:
 
 Cons:
 
-- Only 102 reviews
+- Only 114 reviews
 - Home Assistant support is through MQTT
 - $59.90
 
@@ -232,7 +232,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0H7BQVT8F
 
 SONOFF Zigbee Bridge Pro Hub, ZigBee 3.0 Smart Gateway, APP Control and Multi-Device Management, Compatible with SONOFF Zigbee Devices
 
-Price $24.90, 4.0 stars from 2776 Amazon reviews, score 74. 300+ bought in past month.
+Price $24.90, 4.0 stars from 2823 Amazon reviews, score 74. 300+ bought in past month.
 
 A cheap app hub for SONOFF's own Zigbee devices, with local scenes and up to 128 devices.
 
@@ -241,7 +241,7 @@ Pros:
 - $24.90
 - Up to 128 devices
 - Local scenes keep running when the internet is down
-- 2,776 reviews
+- 2,823 reviews
 
 Cons:
 

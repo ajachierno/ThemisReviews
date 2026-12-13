@@ -2,7 +2,7 @@
 
 Z-Wave climate sensors and multisensors, ranked.
 
-Data captured 2026-12-03 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-temperature-sensors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 3, 2026).
+Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 13, 2026).
 
 - Best Overall: [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.0 stars (136 reviews). The best dedicated Z-Wave climate sensor: extra small, with Long Range.
 - Best Budget: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (17 reviews). A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.
-- Best Multisensor: [Zooz Q Sensor ZSE11 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.6 stars (127 reviews). A four-in-one motion and climate sensor with Long Range and optional USB power.
+- Best Multisensor: [Zooz Q Sensor ZSE11 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.7 stars (129 reviews). A four-in-one motion and climate sensor with Long Range and optional USB power.
 - Skip: Trane ZSENS930 Z-Wave sensor. It says Z-Wave in the title, but the listing says it only pairs with Trane ComfortLink and AccuLink systems, and you can't return it.
 
 Dedicated Z-Wave temperature sensors are rare, so this list includes multisensors that also report temperature. We scored them on rating, review volume, and features: humidity, Long Range, and extra sensing.
@@ -23,11 +23,11 @@ Dedicated Z-Wave temperature sensors are rare, so this list includes multisensor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz Q Sensor ZSE11 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.6 | 127 | 85 | Best Multisensor |
+| 1 | [Zooz Q Sensor ZSE11 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.7 | 129 | 86 | Best Multisensor |
 | 2 | [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.0 | 136 | 80 | Best Overall |
-| 3 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 114 | 79 |  |
+| 3 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 79 |  |
 | 4 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 17 | 75 | Best Budget |
-| 5 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 7 | 75 |  |
+| 5 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 8 | 75 |  |
 | 6 | [Zooz ZSE70 Outdoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 66 | 72 |  |
 | 7 | [Aeotec aërQ](https://www.amazon.com/dp/B0987MNJZ1?tag=themisreviews-20&linkCode=ll1) | $34.99 | 3.5 | 173 | 69 |  |
 | 8 | [Aeotec TriSensor 8](https://www.amazon.com/dp/B0D47WR1S2?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 41 | 68 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)
 
-Price $46.95, 3.6 stars from 127 Amazon reviews, score 85.
+Price $46.95, 3.7 stars from 129 Amazon reviews, score 86.
 
 A four-in-one motion and climate sensor with Long Range and optional USB power.
 
@@ -52,7 +52,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - Many basic hubs can't display multisensors, per Zooz
 - Sold by a reseller
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0B3G9Z4LJ
 
 Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor: Motion, Temperature, Light, Humidity, UV, Vibration
 
-Price $69.99, 3.8 stars from 114 Amazon reviews, score 79.
+Price $69.99, 3.8 stars from 115 Amazon reviews, score 79.
 
 Six sensors in one small puck, and it can run on USB power so you never change batteries.
 
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0GR6BB2YT
 
 Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity
 
-Price $39.95, 4.2 stars from 7 Amazon reviews, score 75. 100+ bought in past month.
+Price $39.95, 4.2 stars from 8 Amazon reviews, score 75. 100+ bought in past month.
 
 A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.
 
@@ -161,7 +161,7 @@ Pros:
 
 Cons:
 
-- Only 7 reviews
+- Only 8 reviews
 - $39.95
 - Bigger than a plain climate sensor
 
@@ -283,6 +283,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-25: Prices, ratings, and review counts refreshed from Amazon.

@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-buttons.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,260 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 13, 2026).
 
-- Best Overall: [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1), $27.98, 4.7 stars (4,260 reviews). The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.
-- Best Budget: [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1), $19.90, 4.1 stars (449 reviews). Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
-- Best for Home Assistant: [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1), $54.99, 4.7 stars (981 reviews). Four scene buttons and a dial for smooth dimming, for Hue homes.
-- Best Premium: [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1), $32.99, 4.7 stars (4,260 reviews). A one-button Hue remote that sets the right light for the time of day.
+- Best Overall: [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1), $27.98, 4.7 stars (4,272 reviews). The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.
+- Best Budget: [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1), $19.90, 4.2 stars (476 reviews). Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
+- Best for Home Assistant: [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1), $54.99, 4.6 stars (987 reviews). Four scene buttons and a dial for smooth dimming, for Hue homes.
+- Best Premium: [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1), $32.99, 4.7 stars (4,272 reviews). A one-button Hue remote that sets the right light for the time of day.
 
 We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them on rating, review volume, and features: multiple press types, extra buttons, and open Zigbee 3.0 pairing.
 
@@ -23,16 +23,16 @@ We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1) | $27.98 | 4.7 | 4260 | 97 | Best Overall |
-| 2 | [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.7 | 981 | 97 | Best for Home Assistant |
-| 3 | [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.1 | 449 | 92 | Best Budget |
-| 4 | [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.7 | 4260 | 91 | Best Premium |
-| 5 | [Blindsmart 4-way Zigbee scene controller](https://www.amazon.com/dp/B0F1CJ6DHT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 145 | 87 |  |
-| 6 | [SONOFF SNZB-01P](https://www.amazon.com/dp/B0CL9JTMWF?tag=themisreviews-20&linkCode=ll1) | $16.90 | 4.2 | 1239 | 82 |  |
-| 7 | [THIRDREALITY Smart Button](https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 765 | 82 |  |
-| 8 | [Aqara Cube T1 Pro](https://www.amazon.com/dp/B0BHWS3VTZ?tag=themisreviews-20&linkCode=ll1) | $22.99 | 3.8 | 718 | 82 |  |
+| 1 | [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1) | $27.98 | 4.7 | 4272 | 97 | Best Overall |
+| 2 | [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.6 | 987 | 96 | Best for Home Assistant |
+| 3 | [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.2 | 476 | 93 | Best Budget |
+| 4 | [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.7 | 4272 | 91 | Best Premium |
+| 5 | [Blindsmart 4-way Zigbee scene controller](https://www.amazon.com/dp/B0F1CJ6DHT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 147 | 87 |  |
+| 6 | [SONOFF SNZB-01P](https://www.amazon.com/dp/B0CL9JTMWF?tag=themisreviews-20&linkCode=ll1) | $16.90 | 4.2 | 1261 | 82 |  |
+| 7 | [THIRDREALITY Smart Button](https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 773 | 82 |  |
+| 8 | [Aqara Cube T1 Pro](https://www.amazon.com/dp/B0BHWS3VTZ?tag=themisreviews-20&linkCode=ll1) | $22.99 | 3.8 | 722 | 82 |  |
 | 9 | [Shelly BLU RC Button 4 ZB](https://www.amazon.com/dp/B0G83YMKGG?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.0 | 32 | 80 |  |
-| 10 | [Aqara Wireless Mini Switch](https://www.amazon.com/dp/B07D19YXND?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 3130 | 75 |  |
+| 10 | [Aqara Wireless Mini Switch](https://www.amazon.com/dp/B07D19YXND?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 3139 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Philips Hue Smart Dimmer Switch Remote, 1-Pack, White
 
-Price $27.98, 4.7 stars from 4260 Amazon reviews, score 97. 4K+ bought in past month.
+Price $27.98, 4.7 stars from 4272 Amazon reviews, score 97. 4K+ bought in past month.
 
 The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.
 
@@ -48,7 +48,7 @@ Works with: Home Assistant, Apple Home, SmartThings, Hubitat Elevation, Homey Pr
 
 Pros:
 
-- 4.7 stars from 4,260 reviews
+- 4.7 stars from 4,272 reviews
 - Magnetic remote doubles as a wall switch
 - Cycles through four scenes
 - Sold by Amazon
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B08W8GLPD5
 
 Philips Hue Wall Tap Dial Light Switch, Portable, Black, 1-Pack
 
-Price $54.99, 4.7 stars from 981 Amazon reviews, score 97. 500+ bought in past month.
+Price $54.99, 4.6 stars from 987 Amazon reviews, score 96. 1K+ bought in past month.
 
 Four scene buttons and a dial for smooth dimming, for Hue homes.
 
@@ -78,7 +78,7 @@ Pros:
 
 - Rotary dial for dimming
 - Four scene buttons
-- 4.7 stars from 981 reviews
+- 4.6 stars from 987 reviews
 
 Cons:
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0B6LDPZ5M
 
 SONOFF Fusion Zigbee Smart Scene Button SNZB-01M, wireless switch
 
-Price $19.90, 4.1 stars from 449 Amazon reviews, score 92. 1K+ bought in past month.
+Price $19.90, 4.2 stars from 476 Amazon reviews, score 93. 1K+ bought in past month.
 
 Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
 
@@ -110,8 +110,8 @@ Pros:
 
 Cons:
 
-- 4.1 stars
-- Only 449 reviews
+- 4.2 stars
+- Only 476 reviews
 - $19.90
 
 Specs: buttons: 4; actions: Single, double, triple, long (16 total); hub: Any Zigbee 3.0 hub; extras: Zigbee binding, TouchLink dimming
@@ -123,7 +123,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0G2LNPCP7
 
 Philips Hue Wireless Smart Button, White, Battery Powered, Requires Hue Bridge, 1 Pack
 
-Price $32.99, 4.7 stars from 4260 Amazon reviews, score 91. 1K+ bought in past month.
+Price $32.99, 4.7 stars from 4272 Amazon reviews, score 91. 1K+ bought in past month.
 
 A one-button Hue remote that sets the right light for the time of day.
 
@@ -138,7 +138,7 @@ Pros:
 Cons:
 
 - Requires a Hue Bridge
-- Only 4,260 reviews
+- Only 4,272 reviews
 - $32.99
 
 Specs: buttons: 1; actions: Press, hold to dim, scenes; hub: Hue Bridge; extras: Time-based light
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0FCZRXH8Z
 
 Wireless Zigbee Smart Button, 4-Way Remote Switch and Scene Controller
 
-Price $24.99, 4.2 stars from 145 Amazon reviews, score 87. 300+ bought in past month.
+Price $24.99, 4.2 stars from 147 Amazon reviews, score 87. 300+ bought in past month.
 
 Four buttons with three actions each, for blinds and scenes.
 
@@ -164,7 +164,7 @@ Pros:
 
 Cons:
 
-- Only 145 reviews
+- Only 147 reviews
 - $24.99
 - Sold by a reseller
 
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0F1CJ6DHT
 
 SONOFF SNZB-01P Zigbee Wireless Push Button, SONOFF Zigbee Bridge Required, 1-Pack
 
-Price $16.90, 4.2 stars from 1239 Amazon reviews, score 82. 600+ bought in past month.
+Price $16.90, 4.2 stars from 1261 Amazon reviews, score 82. 800+ bought in past month.
 
 A cheap single button that pairs with any Zigbee 3.0 hub.
 
@@ -187,7 +187,7 @@ Pros:
 
 - $16.90
 - Open Zigbee 3.0
-- 600+ bought in the past month
+- 800+ bought in the past month
 
 Cons:
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0CL9JTMWF
 
 THIRDREALITY Zigbee Smart Button, 3-Way Remote Control, Zigbee Hub Required
 
-Price $19.99, 4.3 stars from 765 Amazon reviews, score 82. 500+ bought in past month.
+Price $19.99, 4.3 stars from 773 Amazon reviews, score 82. 500+ bought in past month.
 
 A simple Zigbee 3.0 button that names SmartThings, Hubitat, and Home Assistant.
 
@@ -214,7 +214,7 @@ Pros:
 
 - Names SmartThings, Hubitat, and Home Assistant
 - Magnet or tape mount
-- 4.3 stars from 765 reviews
+- 4.3 stars from 773 reviews
 
 Cons:
 
@@ -231,7 +231,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B09ZQGZX3G
 
 Aqara Cube T1 Pro, Requires AQARA ZIGBEE 3.0 HUB
 
-Price $22.99, 3.8 stars from 718 Amazon reviews, score 82. 100+ bought in past month.
+Price $22.99, 3.8 stars from 722 Amazon reviews, score 82. 100+ bought in past month.
 
 A gesture cube: flip, rotate, or shake it to trigger different scenes.
 
@@ -258,7 +258,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0BHWS3VTZ
 
 Shelly BLU RC Button 4 ZB Smart Remote Controller, Multi-Click
 
-Price $23.99, 4.0 stars from 32 Amazon reviews, score 80. 600+ bought in past month.
+Price $23.99, 4.0 stars from 32 Amazon reviews, score 80. 500+ bought in past month.
 
 A four-button remote that speaks both Zigbee and Bluetooth, with a magnetic holder.
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0G83YMKGG
 
 Aqara Zigbee Wireless Mini Switch, Zigbee Button Works with HomeKit Alexa
 
-Price $13.99, 4.3 stars from 3130 Amazon reviews, score 75. 1K+ bought in past month.
+Price $13.99, 4.3 stars from 3139 Amazon reviews, score 75. 1K+ bought in past month.
 
 A tiny, cheap button with three actions for Aqara hub owners.
 
@@ -295,7 +295,7 @@ Pros:
 
 - $13.99
 - Single, double, and long press
-- 3,130 reviews, 1K+ bought in the past month
+- 3,139 reviews, 1K+ bought in the past month
 
 Cons:
 
@@ -324,6 +324,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
