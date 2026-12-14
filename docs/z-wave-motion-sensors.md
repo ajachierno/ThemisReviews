@@ -27,7 +27,7 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 | 4 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 66 | 77 |  |
 | 5 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
 | 6 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
-| 7 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.59 | 4.2 | 693 | 68 |  |
+| 7 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.2 | 693 | 68 |  |
 | 8 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $34.00 | 3.9 | 409 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -50,7 +50,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - SmartThings needs a custom Edge driver
 - Basic Z-Wave hubs may not show all readings
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B08XHZP7NV
 
 Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)
 
-Price $32.59, 4.2 stars from 693 Amazon reviews, score 68.
+Price $32.99, 4.2 stars from 693 Amazon reviews, score 68.
 
 A long-running PIR sensor with pet immunity and a 5-year battery rating.
 

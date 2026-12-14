@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/zigbee-smart-plugs.json",
  "csv_url": "https://themisreviews.com/zigbee-smart-plugs.csv",
  "slug": "zigbee-smart-plugs",
- "title": "The 9 Best Zigbee Smart Plugs",
+ "title": "The Best Zigbee Smart Plugs",
  "subtitle": "Cheap Zigbee outlets that double as mesh repeaters, ranked from live Amazon data.",
  "intro": "We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring, open Zigbee 3.0 pairing, and signal repeating. Plugs are the easiest way to strengthen a Zigbee mesh.",
  "protocol": {
@@ -33,7 +33,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 278 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,19 +41,19 @@
     "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
     "price": 12.99,
     "rating": 4.4,
-    "reviews_count": 278,
+    "reviews_count": 280,
     "reason": "The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.",
     "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0DXQF3NQ7",
-    "name": "NOUS Zigbee smart plug (energy)",
-    "price": 11.99,
-    "rating": 4.5,
-    "reviews_count": 43,
-    "reason": "A cheap ETL-certified plug with energy monitoring that works with Home Assistant and SmartThings.",
-    "amazon_url": "https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B08K45W4LR",
+    "name": "CMARS Zigbee mini plug",
+    "price": 26.99,
+    "rating": 4.2,
+    "reviews_count": 606,
+    "reason": "A mini Zigbee plug that pairs straight to Echo devices with no extra app.",
+    "amazon_url": "https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Hue Homes",
@@ -61,8 +61,8 @@
     "name": "Philips Hue Smart Plug (2-pack)",
     "price": 74.99,
     "rating": 4.7,
-    "reviews_count": 5412,
-    "reason": "The plug for Hue households, with 5,412 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+    "reviews_count": 5421,
+    "reason": "The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
     "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
    }
   ],
@@ -81,23 +81,23 @@
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
    "price": 12.99,
-   "why": "Highest score on the page (95): 4.4 stars from 278 reviews, $12.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 280 reviews, $12.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0DXQF3NQ7",
-   "name": "NOUS Zigbee smart plug (energy)",
-   "price": 11.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $12.99 each): 4.5 stars from 43 reviews, $11.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B08K45W4LR",
+   "name": "CMARS Zigbee mini plug",
+   "price": 26.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $13.49 each): 4.2 stars from 606 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Hue Homes",
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug (2-pack)",
    "price": 74.99,
-   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,412 reviews, $74.99.",
+   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,421 reviews, $74.99.",
    "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -112,7 +112,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 278,
+   "reviews_count": 280,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -130,13 +130,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.",
    "pros": [
     "Real-time power monitoring",
     "Pairs with Echo (4th gen), Echo Show 10, and other Zigbee hubs",
     "Doesn't block the second outlet",
-    "600+ bought in the past month"
+    "800+ bought in the past month"
    ],
    "cons": [
     "Needs a Zigbee hub",
@@ -166,7 +166,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 95,
+   "reviews_count": 97,
    "score": 93,
    "awards": [],
    "works_with": [
@@ -182,7 +182,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Two outlets, each with its own control and energy readings, and the broadest hub list here.",
    "pros": [
     "Two independently controlled outlets",
@@ -191,7 +191,7 @@
    ],
    "cons": [
     "Covers both sockets of a wall outlet",
-    "95 reviews",
+    "97 reviews",
     "Load rating isn't listed"
    ],
    "specs": {
@@ -216,8 +216,8 @@
    "model": "Smart Plug Gen3",
    "price": 14.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 81,
+   "rating": 4.3,
+   "reviews_count": 87,
    "score": 93,
    "awards": [],
    "works_with": [
@@ -241,7 +241,7 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "Only 81 reviews so far",
+    "Only 87 reviews so far",
     "$2 more than the original",
     "Needs a Zigbee hub"
    ],
@@ -261,60 +261,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0DXQF3NQ7",
-   "name": "NOUS Zigbee Smart Plug with Energy Monitoring, Zigbee Hub Required, ETL Certified",
-   "brand": "NOUS",
-   "model": "Zigbee smart plug (energy)",
-   "price": 11.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 43,
-   "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "A cheap ETL-certified plug with energy monitoring that works with Home Assistant and SmartThings.",
-   "pros": [
-    "$11.99 with energy monitoring",
-    "ETL certified",
-    "Works with Home Assistant and SmartThings"
-   ],
-   "cons": [
-    "Listing pairs 15 A with 1500 W, which doesn't add up at 120 V",
-    "Only 43 reviews",
-    "Needs a Zigbee hub"
-   ],
-   "specs": {
-    "hub": "Any Zigbee 3.0 hub",
-    "load": "15 A (listing says 1500 W)",
-    "pack": "1 plug",
-    "extras": "ETL"
-   },
-   "features": {
-    "energy": true,
-    "open_hub": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71JIVZQobmL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DXQF3NQ7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0DXQF3NQ7"
-  },
-  {
-   "rank": 5,
    "asin": "B07CJ2MM6Z",
    "name": "Aqara Zigbee Smart Plug with Energy Monitoring, Overload Protection",
    "brand": "Aqara",
@@ -322,7 +268,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 714,
+   "reviews_count": 716,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -340,7 +286,7 @@
    "verdict": "A solid energy-monitoring plug for homes already running an Aqara hub.",
    "pros": [
     "Energy monitoring and overload protection",
-    "714 reviews, 1K+ bought in the past month",
+    "716 reviews, 1K+ bought in the past month",
     "Works with Apple Home, Alexa, and Google through the Aqara hub"
    ],
    "cons": [
@@ -363,58 +309,7 @@
    "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B07CJ2MM6Z"
   },
   {
-   "rank": 6,
-   "asin": "B0CFVMQZJ1",
-   "name": "Innr Zigbee Smart Plug, Works with Philips Hue*, Energy Monitor, 2-Pack",
-   "brand": "Innr",
-   "model": "Zigbee smart plug",
-   "price": 34.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 197,
-   "score": 81,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "A Hue-compatible plug that also works with SmartThings, Home Assistant, and Hubitat.",
-   "pros": [
-    "Connects to Hue, SmartThings, Home Assistant, and Hubitat hubs",
-    "Repeats Zigbee signal",
-    "Sold by Innr"
-   ],
-   "cons": [
-    "Doesn't work with Apple Home, per the listing",
-    "No energy monitoring on this model",
-    "$34.99 for one plug"
-   ],
-   "specs": {
-    "hub": "Hue, SmartThings, Home Assistant, Hubitat",
-    "load": "Not listed",
-    "pack": "1 plug",
-    "extras": "Works with Hue bridge"
-   },
-   "features": {
-    "energy": false,
-    "open_hub": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71Ni5EMxJZL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0CFVMQZJ1"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "asin": "B08K45W4LR",
    "name": "CMARS Zigbee Mini Smart Plug, Range Extender, Hub Required (2 Pack)",
    "brand": "CMARS",
@@ -422,9 +317,11 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 605,
+   "reviews_count": 606,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -440,7 +337,7 @@
    "verdict": "A mini Zigbee plug that pairs straight to Echo devices with no extra app.",
    "pros": [
     "No third-party app, pairs to Alexa directly",
-    "605 reviews",
+    "606 reviews",
     "Compact"
    ],
    "cons": [
@@ -463,7 +360,7 @@
    "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B08K45W4LR"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "asin": "B08G46WWBB",
    "name": "DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)",
    "brand": "DOGAIN",
@@ -512,7 +409,58 @@
    "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B08G46WWBB"
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "asin": "B0CFVMQZJ1",
+   "name": "Innr Zigbee Smart Plug, Works with Philips Hue*, Energy Monitor, 2-Pack",
+   "brand": "Innr",
+   "model": "Zigbee smart plug",
+   "price": 34.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 201,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "A Hue-compatible plug that also works with SmartThings, Home Assistant, and Hubitat.",
+   "pros": [
+    "Connects to Hue, SmartThings, Home Assistant, and Hubitat hubs",
+    "Repeats Zigbee signal",
+    "Sold by Innr"
+   ],
+   "cons": [
+    "Doesn't work with Apple Home, per the listing",
+    "No energy monitoring on this model",
+    "$34.99 for one plug"
+   ],
+   "specs": {
+    "hub": "Hue, SmartThings, Home Assistant, Hubitat",
+    "load": "Not listed",
+    "pack": "1 plug",
+    "extras": "Works with Hue bridge"
+   },
+   "features": {
+    "energy": false,
+    "open_hub": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71Ni5EMxJZL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0CFVMQZJ1"
+  },
+  {
+   "rank": 8,
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug, White, 2 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
    "brand": "Philips Hue",
@@ -520,7 +468,7 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5412,
+   "reviews_count": 5421,
    "score": 72,
    "awards": [
     "Best for Hue Homes"
@@ -538,10 +486,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
-   "verdict": "The plug for Hue households, with 5,412 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
    "pros": [
-    "4.7 stars from 5,412 reviews",
+    "4.7 stars from 5,421 reviews",
     "Works with Alexa, Google, and Apple Home through the Hue Bridge",
     "Bluetooth control without a bridge"
    ],
@@ -615,7 +563,9 @@
   {
    "date": "2026-12-14",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped NOUS Zigbee smart plug (energy).",
+    "New Best Budget: CMARS Zigbee mini plug."
    ]
   },
   {

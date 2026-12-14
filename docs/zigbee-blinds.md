@@ -291,7 +291,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (Smart Life (Tuya Zigbee g
 Pros:
 
 - Reuse your existing fittings
-- $98.88
+- $89.88
 - Fits AM25 series
 
 Cons:

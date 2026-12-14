@@ -2,7 +2,7 @@
 
 Alexa, Google, and Sonos speakers, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Smart speakers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Smart speakers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-speakers.html  
 Data (JSON): https://themisreviews.com/wifi-smart-speakers.json  
@@ -10,13 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-smart-speakers.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,165 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,444 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (6,165 reviews). The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.
-- Best Smart Home Hub: [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1), $154.99, 4.0 stars (1,568 reviews). Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.
-- Best for Bedrooms: [Amazon Echo Spot (newest)](https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (47,638 reviews). An Alexa alarm clock with a small screen for nightstands and desks.
-- Best Sound: [Sonos Era 100](https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1), $179.00, 4.4 stars (2,872 reviews). The music-first pick: real stereo sound in a compact speaker, with Alexa built in.
-- Skip: Google Home speaker (South Korea model). It's a South Korea model with no US wall plug, sold by a reseller for $139.99.
+- Best Overall: [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (6,444 reviews). The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.
+- Best Smart Home Hub: [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1), $154.99, 4.0 stars (1,630 reviews). Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.
+- Best for Bedrooms: [Amazon Echo Spot (newest)](https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (48,034 reviews). An Alexa alarm clock with a small screen for nightstands and desks.
+- Best Sound: [Sonos Era 100](https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1), $179.00, 4.4 stars (2,894 reviews). The music-first pick: real stereo sound in a compact speaker, with Alexa built in.
 
 We pulled the best-selling smart speakers on Amazon and scored them on rating, review volume, and features: a built-in smart home hub, sound quality, and which voice assistant it runs.
 
@@ -24,15 +23,15 @@ We pulled the best-selling smart speakers on Amazon and scored them on rating, r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 6165 | 86 | Best Overall |
-| 2 | [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.0 | 1568 | 84 | Best Smart Home Hub |
-| 3 | [Amazon Echo Spot (newest)](https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 47638 | 78 | Best for Bedrooms |
-| 4 | [Sonos Era 100](https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1) | $179.00 | 4.4 | 2872 | 78 | Best Sound |
-| 5 | [Google Nest Audio (reseller)](https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.4 | 349 | 78 |  |
-| 6 | [Bose Lifestyle Ultra Speaker](https://www.amazon.com/dp/B0GLH11HYK?tag=themisreviews-20&linkCode=ll1) | $299.00 | 4.2 | 420 | 77 |  |
-| 7 | [Amazon Echo Dot (newest, with hub)](https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 122 | 77 |  |
-| 8 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 74742 | 75 |  |
-| 9 | [Amazon Echo Dot (5th gen)](https://www.amazon.com/dp/B09B8V1LZ3?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.7 | 203001 | 72 |  |
+| 1 | [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 6444 | 86 | Best Overall |
+| 2 | [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.0 | 1630 | 84 | Best Smart Home Hub |
+| 3 | [Amazon Echo Dot (newest, with hub)](https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.6 | 251 | 80 |  |
+| 4 | [Amazon Echo Spot (newest)](https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 48034 | 78 | Best for Bedrooms |
+| 5 | [Sonos Era 100](https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1) | $179.00 | 4.4 | 2894 | 78 | Best Sound |
+| 6 | [Bose Lifestyle Ultra Speaker](https://www.amazon.com/dp/B0GLH11HYK?tag=themisreviews-20&linkCode=ll1) | $299.00 | 4.2 | 440 | 77 |  |
+| 7 | [Google Nest Audio (reseller)](https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.3 | 354 | 77 |  |
+| 8 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 75254 | 75 |  |
+| 9 | [Amazon Echo Dot (5th gen)](https://www.amazon.com/dp/B09B8V1LZ3?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.7 | 203536 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Amazon Echo Dot Max (newest model), Alexa Speaker with Room-Filling Sound and Nearly 2x Bass, Designed for Alexa+, Graphite
 
-Price $49.99, 4.3 stars from 6165 Amazon reviews, score 86. 10K+ bought in past month.
+Price $49.99, 4.3 stars from 6444 Amazon reviews, score 86. 10K+ bought in past month.
 
 The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.
 
@@ -68,7 +67,7 @@ Review: https://themisreviews.com/wifi-smart-speakers.html#B0D6SX8VLQ
 
 Amazon Echo Studio, Smart speaker with immersive Dolby Atmos sound, Built-in smart home hub, Designed for Alexa+, Graphite
 
-Price $154.99, 4.0 stars from 1568 Amazon reviews, score 84. 5K+ bought in past month.
+Price $154.99, 4.0 stars from 1630 Amazon reviews, score 84. 6K+ bought in past month.
 
 Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.
 
@@ -84,7 +83,7 @@ Pros:
 Cons:
 
 - $154.99
-- 4.0 stars from 1,568 reviews
+- 4.0 stars from 1,630 reviews
 - Alexa only
 
 Specs: assistant: Alexa; extras: Dolby Atmos, built-in smart home hub, eero Wi-Fi extender, room adaptation
@@ -92,11 +91,39 @@ Specs: assistant: Alexa; extras: Dolby Atmos, built-in smart home hub, eero Wi-F
 Buy on Amazon: https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-speakers.html#B0DMQ1QMVV
 
-### 3. Amazon Echo Spot (newest) (Best for Bedrooms)
+### 3. Amazon Echo Dot (newest, with hub)
+
+Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White
+
+Price $49.99, 4.6 stars from 251 Amazon reviews, score 80. 10K+ bought in past month.
+
+The newest Echo Dot, and the first one with a smart home hub built in.
+
+Works with: Amazon Alexa
+
+Pros:
+
+- Built-in smart home hub
+- 1.5x the bass of the previous Echo Dot, per the listing
+- Adds up to 1,000 sq. ft. to an eero network
+- Sold by Amazon
+
+Cons:
+
+- $49.99, $20 more than the 5th-gen Echo Dot
+- Only 251 reviews so far
+- Alexa only
+
+Specs: assistant: Alexa; extras: Built-in smart home hub, eero Wi-Fi extender, stereo pairing
+
+Buy on Amazon: https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-smart-speakers.html#B0GFQH35ZY
+
+### 4. Amazon Echo Spot (newest) (Best for Bedrooms)
 
 Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Glacier White
 
-Price $44.99, 4.5 stars from 47638 Amazon reviews, score 78. 10K+ bought in past month.
+Price $44.99, 4.5 stars from 48034 Amazon reviews, score 78. 10K+ bought in past month.
 
 An Alexa alarm clock with a small screen for nightstands and desks.
 
@@ -106,7 +133,7 @@ Pros:
 
 - Clock, weather, and song titles on screen
 - Wake-up routines with gradual light
-- 47,638 reviews at 4.5 stars
+- 48,034 reviews at 4.5 stars
 
 Cons:
 
@@ -119,11 +146,11 @@ Specs: assistant: Alexa; extras: Smart alarm clock screen
 Buy on Amazon: https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-speakers.html#B0BFCBKXWL
 
-### 4. Sonos Era 100 (Best Sound)
+### 5. Sonos Era 100 (Best Sound)
 
 Sonos Era 100 - Black - Wireless, Alexa Enabled Smart Speaker
 
-Price $179.00, 4.4 stars from 2872 Amazon reviews, score 78. 3K+ bought in past month.
+Price $179.00, 4.4 stars from 2894 Amazon reviews, score 78. 5K+ bought in past month.
 
 The music-first pick: real stereo sound in a compact speaker, with Alexa built in.
 
@@ -147,38 +174,11 @@ Specs: assistant: Alexa (built in); extras: Stereo, Bluetooth, line-in
 Buy on Amazon: https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-speakers.html#B0BW34LCB8
 
-### 5. Google Nest Audio (reseller)
-
-Google Nest Audio Smart Speaker, Chalk (reseller listing)
-
-Price $129.99, 4.4 stars from 349 Amazon reviews, score 78. 200+ bought in past month.
-
-The Google pick, but Google doesn't sell on Amazon, so you're paying a reseller premium.
-
-Works with: Google Home
-
-Pros:
-
-- Google Assistant
-- 30 W woofer for its size
-- Broadcast to every Nest speaker
-
-Cons:
-
-- Sold by a reseller at $129.99
-- Only 349 reviews on this listing
-- Buying from the Google Store is usually cheaper
-
-Specs: assistant: Google Assistant; extras: Multi-room with Nest and Chromecast
-
-Buy on Amazon: https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-smart-speakers.html#B0CL7P33RH
-
 ### 6. Bose Lifestyle Ultra Speaker
 
 Bose Lifestyle Ultra Speaker, Wireless Home Speaker, TrueSpatial Audio, CleanBass, AirPlay & Google Cast, White Smoke
 
-Price $299.00, 4.2 stars from 420 Amazon reviews, score 77. 500+ bought in past month.
+Price $299.00, 4.2 stars from 440 Amazon reviews, score 77. 500+ bought in past month.
 
 A room-filling Bose speaker with AirPlay and Google Cast for iPhone and Android homes alike.
 
@@ -199,39 +199,38 @@ Specs: assistant: Voice commands (assistant not named); extras: AirPlay, Google 
 Buy on Amazon: https://www.amazon.com/dp/B0GLH11HYK?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-speakers.html#B0GLH11HYK
 
-### 7. Amazon Echo Dot (newest, with hub)
+### 7. Google Nest Audio (reseller)
 
-Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White
+Google Nest Audio Smart Speaker, Chalk (reseller listing)
 
-Price $49.99, 4.3 stars from 122 Amazon reviews, score 77. 6K+ bought in past month.
+Price $129.99, 4.3 stars from 354 Amazon reviews, score 77. 200+ bought in past month.
 
-The newest Echo Dot, and the first one with a smart home hub built in.
+The Google pick, but Google doesn't sell on Amazon, so you're paying a reseller premium.
 
-Works with: Amazon Alexa
+Works with: Google Home
 
 Pros:
 
-- Built-in smart home hub
-- 1.5x the bass of the previous Echo Dot, per the listing
-- Adds up to 1,000 sq. ft. to an eero network
-- Sold by Amazon
+- Google Assistant
+- 30 W woofer for its size
+- Broadcast to every Nest speaker
 
 Cons:
 
-- $49.99, $20 more than the 5th-gen Echo Dot
-- Only 122 reviews so far
-- Alexa only
+- Sold by a reseller at $129.99
+- Only 354 reviews on this listing
+- Buying from the Google Store is usually cheaper
 
-Specs: assistant: Alexa; extras: Built-in smart home hub, eero Wi-Fi extender, stereo pairing
+Specs: assistant: Google Assistant; extras: Multi-room with Nest and Chromecast
 
-Buy on Amazon: https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-smart-speakers.html#B0GFQH35ZY
+Buy on Amazon: https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-smart-speakers.html#B0CL7P33RH
 
 ### 8. Amazon Echo Show 5 (newest)
 
 Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal
 
-Price $64.99, 4.2 stars from 74742 Amazon reviews, score 75. 10K+ bought in past month.
+Price $64.99, 4.2 stars from 75254 Amazon reviews, score 75. 10K+ bought in past month.
 
 A small Alexa screen for a nightstand or kitchen counter, with video calls and camera feeds.
 
@@ -240,7 +239,7 @@ Works with: Amazon Alexa
 Pros:
 
 - 5.5-inch screen for video, cameras, and photos
-- 74,742 reviews at 4.2 stars
+- 75,254 reviews at 4.2 stars
 - Built-in camera with a shutter
 - Sold by Amazon
 
@@ -259,7 +258,7 @@ Review: https://themisreviews.com/wifi-smart-speakers.html#B09B2SBHQK
 
 Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, Charcoal
 
-Price $39.99, 4.7 stars from 203001 Amazon reviews, score 72. 10K+ bought in past month.
+Price $39.99, 4.7 stars from 203536 Amazon reviews, score 72. 10K+ bought in past month.
 
 A smart speaker for most rooms: cheap, small, and the most-reviewed speaker on Amazon.
 
@@ -268,7 +267,7 @@ Works with: Amazon Alexa
 Pros:
 
 - $39.99
-- 203,001 reviews at 4.7 stars
+- 203,536 reviews at 4.7 stars
 - Built-in motion and temperature sensors trigger routines
 - Sold by Amazon
 
@@ -282,22 +281,6 @@ Specs: assistant: Alexa; extras: Motion and temperature sensors for routines
 
 Buy on Amazon: https://www.amazon.com/dp/B09B8V1LZ3?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-speakers.html#B09B8V1LZ3
-
-## Listing to avoid
-
-### Google Home speaker (South Korea model)
-
-Google Home Smart Speaker (South Korea Model), Wi-Fi Voice Assistant Speaker, White/Slate, No US Plug, Adapter Needed
-
-Why we flag it: Korean model with no US plug
-
-It's a South Korea model with no US wall plug, sold by a reseller for $139.99.
-
-- "This version is made for Korea and does not include a US wall plug," per the listing.
-- A power adapter or converter may be needed to use it in the US.
-- $139.99 from a reseller for an older Google speaker.
-
-Amazon listing: https://www.amazon.com/dp/B0FBCSKRB6?tag=themisreviews-20&linkCode=ll1
 
 ## Buyer's guide
 
@@ -315,6 +298,7 @@ Small speakers like the Echo Dot are fine for voice and casual music. If music m
 
 ## What changed
 
+- 2026-12-14: Removed Google Home speaker (South Korea model) from the avoid list. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon. Added Amazon Echo Studio (newest), Amazon Echo Dot (newest, with hub), Amazon Echo Show 5 (newest). Added three Amazon speakers: the Echo Studio ($219.99, Dolby Atmos and a built-in smart home hub, now Best Smart Home Hub), the newest Echo Dot, the first Dot with a built-in hub ($99.99), and the Echo Show 5 ($99.99). The Sonos Era 100 is sold by Amazon again at $179.00. Other picks kept; prices and ratings re-checked.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

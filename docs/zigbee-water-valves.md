@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-water-valves.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Valve Controller T1 at $55.99, rated 3.9 stars from 418 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Aqara Valve Controller T1 at $55.99, rated 3.9 stars from 423 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1), $55.99, 3.9 stars (418 reviews). The only valve here that reaches every major system, through Matter from the Aqara hub.
+- Best Overall: [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1), $55.99, 3.9 stars (423 reviews). The only valve here that reaches every major system, through Matter from the Aqara hub.
 - Skip: iSolartech Zigbee Ball Valve Manipulator (Tuya/SmartThings). Buy the reinforced-arm Zigbee 3.0 model instead; this listing can't decide which product it is.
 
 We pulled the Zigbee water shutoff valves and valve controllers on Amazon and scored them on rating, review volume, and features.
@@ -21,7 +21,7 @@ We pulled the Zigbee water shutoff valves and valve controllers on Amazon and sc
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1) | $55.99 | 3.9 | 418 | 84 | Best Overall |
+| 1 | [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1) | $55.99 | 3.9 | 423 | 84 | Best Overall |
 | 2 | [Reutov Zigbee Smart Water Shutoff Valve 3/4-inch](https://www.amazon.com/dp/B0DK5VQ29S?tag=themisreviews-20&linkCode=ll1) | $139.00 | 4.3 | 11 | 58 |  |
 | 3 | [iSolartech Smart Valve PRO (Zigbee 3.0)](https://www.amazon.com/dp/B0G3WJGBZN?tag=themisreviews-20&linkCode=ll1) | $46.99 | 4.0 | 1 | 54 |  |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Valve Controller T1,Matter Over Bridge, Zigbee 3.0 Hub Required
 
-Price $55.99, 3.9 stars from 418 Amazon reviews, score 84. 300+ bought in past month.
+Price $55.99, 3.9 stars from 423 Amazon reviews, score 84. 400+ bought in past month.
 
 The only valve here that reaches every major system, through Matter from the Aqara hub.
 
@@ -41,7 +41,7 @@ Pros:
 
 - No plumbing work
 - Matter through the hub
-- 418 reviews
+- 423 reviews
 
 Cons:
 
@@ -138,6 +138,7 @@ Z-Wave valves need a Z-Wave hub. Pair them with leak sensors on the same hub so 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

@@ -14,7 +14,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-14",
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -53,7 +53,7 @@
     "name": "Lutron Caseta Smart Hub (L-BDG2)",
     "price": 89.95,
     "rating": 4.6,
-    "reviews_count": 1975,
+    "reviews_count": 1977,
     "reason": "Just the hub, for when you already have Caseta switches or want to pick your own.",
     "amazon_url": "https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Lutron Caseta Smart Dimmer Starter Kit",
     "price": 115.01,
     "rating": 4.7,
-    "reviews_count": 2707,
+    "reviews_count": 2708,
     "reason": "A simple way to start Caseta: the hub, a dimmer, and a Pico remote for about $25 more than the hub alone.",
     "amazon_url": "https://www.amazon.com/dp/B07G5V6M6G?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,7 +84,7 @@
    "asin": "B00XPW67ZM",
    "name": "Lutron Caseta Smart Hub (L-BDG2)",
    "price": 89.95,
-   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 1,975 reviews, $89.95.",
+   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 1,977 reviews, $89.95.",
    "amazon_url": "https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B07G5V6M6G",
    "name": "Lutron Caseta Smart Dimmer Starter Kit",
    "price": 115.01,
-   "why": "Highest score (94) among picks marked Yes for Pico remote: 4.7 stars from 2,707 reviews, $115.01.",
+   "why": "Highest score (94) among picks marked Yes for Pico remote: 4.7 stars from 2,708 reviews, $115.01.",
    "amazon_url": "https://www.amazon.com/dp/B07G5V6M6G?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -163,7 +163,7 @@
    "price": 115.01,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2707,
+   "reviews_count": 2708,
    "score": 94,
    "awards": [
     "Best Starter Kit"
@@ -185,7 +185,7 @@
    "verdict": "A simple way to start Caseta: the hub, a dimmer, and a Pico remote for about $25 more than the hub alone.",
    "pros": [
     "Hub, dimmer, and Pico in one box",
-    "4.7 stars from 2,707 reviews",
+    "4.7 stars from 2,708 reviews",
     "Sold by Amazon, 500+ bought in the past month",
     "Works without Wi-Fi"
    ],
@@ -219,7 +219,7 @@
    "price": 189.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2588,
+   "reviews_count": 2589,
    "score": 94,
    "awards": [],
    "works_with": [
@@ -235,11 +235,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Two dimmers and two Picos with the hub, enough for two rooms.",
    "pros": [
     "Two dimmers and two Pico remotes",
-    "4.7 stars from 2,588 reviews",
+    "4.7 stars from 2,589 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -272,7 +272,7 @@
    "price": 153.38,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 353,
+   "reviews_count": 354,
    "score": 94,
    "awards": [],
    "works_with": [
@@ -297,7 +297,7 @@
    ],
    "cons": [
     "$153.38",
-    "Only 353 reviews",
+    "Only 354 reviews",
     "One dimmer"
    ],
    "specs": {
@@ -431,7 +431,7 @@
    "price": 89.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1975,
+   "reviews_count": 1977,
    "score": 80,
    "awards": [
     "Best Hub Only"
@@ -486,7 +486,7 @@
    "price": 79.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 451,
+   "reviews_count": 452,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -547,6 +547,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-12",
    "notes": [

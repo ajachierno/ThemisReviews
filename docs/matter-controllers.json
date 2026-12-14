@@ -14,7 +14,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-14",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,772 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Hub M3",
     "price": 119.99,
     "rating": 4.1,
-    "reviews_count": 1772,
+    "reviews_count": 1777,
     "reason": "The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.",
     "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 119.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,772 reviews, $119.99.",
+   "why": "Highest score on the page (88): 4.1 stars from 1,777 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -114,7 +114,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1772,
+   "reviews_count": 1777,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -285,7 +285,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1114,
+   "reviews_count": 1116,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -466,7 +466,7 @@
     "No subscription required"
    ],
    "cons": [
-    "3.8 stars",
+    "3.9 stars",
     "$219.95",
     "A Thread border router isn't listed"
    ],
@@ -687,6 +687,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

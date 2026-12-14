@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart speakers",
- "data_captured": "2026-12-11",
- "updated": "2026-12-05",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,165 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,444 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Amazon Echo Dot Max",
     "price": 49.99,
     "rating": 4.3,
-    "reviews_count": 6165,
+    "reviews_count": 6444,
     "reason": "The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.",
     "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Amazon Echo Studio (newest)",
     "price": 154.99,
     "rating": 4.0,
-    "reviews_count": 1568,
+    "reviews_count": 1630,
     "reason": "Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.",
     "amazon_url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Amazon Echo Spot (newest)",
     "price": 44.99,
     "rating": 4.5,
-    "reviews_count": 47638,
+    "reviews_count": 48034,
     "reason": "An Alexa alarm clock with a small screen for nightstands and desks.",
     "amazon_url": "https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -72,19 +72,12 @@
     "name": "Sonos Era 100",
     "price": 179.0,
     "rating": 4.4,
-    "reviews_count": 2872,
+    "reviews_count": 2894,
     "reason": "The music-first pick: real stereo sound in a compact speaker, with Alexa built in.",
     "amazon_url": "https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1"
    }
   ],
-  "avoid": [
-   {
-    "asin": "B0FBCSKRB6",
-    "name": "Google Home speaker (South Korea model)",
-    "reason": "It's a South Korea model with no US wall plug, sold by a reseller for $139.99.",
-    "amazon_url": "https://www.amazon.com/dp/B0FBCSKRB6?tag=themisreviews-20&linkCode=ll1"
-   }
-  ]
+  "avoid": []
  },
  "awards": [
   {
@@ -92,7 +85,7 @@
    "asin": "B0D6SX8VLQ",
    "name": "Amazon Echo Dot Max",
    "price": 49.99,
-   "why": "Highest score on the page (86): 4.3 stars from 6,165 reviews, $49.99.",
+   "why": "Highest score on the page (86): 4.3 stars from 6,444 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -100,7 +93,7 @@
    "asin": "B0DMQ1QMVV",
    "name": "Amazon Echo Studio (newest)",
    "price": 154.99,
-   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,568 reviews, $154.99.",
+   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,630 reviews, $154.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -108,7 +101,7 @@
    "asin": "B0BFCBKXWL",
    "name": "Amazon Echo Spot (newest)",
    "price": 44.99,
-   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 47,638 reviews, $44.99.",
+   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 48,034 reviews, $44.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -116,7 +109,7 @@
    "asin": "B0BW34LCB8",
    "name": "Sonos Era 100",
    "price": 179.0,
-   "why": "Highest score of the picks that fit this award (78): 4.4 stars from 2,872 reviews, $179.00.",
+   "why": "Highest score of the picks that fit this award (78): 4.4 stars from 2,894 reviews, $179.00.",
    "amazon_url": "https://www.amazon.com/dp/B0BW34LCB8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -131,7 +124,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6165,
+   "reviews_count": 6444,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -180,7 +173,7 @@
    "price": 154.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1568,
+   "reviews_count": 1630,
    "score": 84,
    "awards": [
     "Best Smart Home Hub"
@@ -194,7 +187,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.",
    "pros": [
     "Dolby Atmos and spatial audio",
@@ -204,7 +197,7 @@
    ],
    "cons": [
     "$154.99",
-    "4.0 stars from 1,568 reviews",
+    "4.0 stars from 1,630 reviews",
     "Alexa only"
    ],
    "specs": {
@@ -222,6 +215,53 @@
   },
   {
    "rank": 3,
+   "asin": "B0GFQH35ZY",
+   "name": "Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White",
+   "brand": "Amazon",
+   "model": "Echo Dot (newest, with hub)",
+   "price": 49.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 251,
+   "score": 80,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "10K+ bought in past month",
+   "verdict": "The newest Echo Dot, and the first one with a smart home hub built in.",
+   "pros": [
+    "Built-in smart home hub",
+    "1.5x the bass of the previous Echo Dot, per the listing",
+    "Adds up to 1,000 sq. ft. to an eero network",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "$49.99, $20 more than the 5th-gen Echo Dot",
+    "Only 251 reviews so far",
+    "Alexa only"
+   ],
+   "specs": {
+    "assistant": "Alexa",
+    "extras": "Built-in smart home hub, eero Wi-Fi extender, stereo pairing"
+   },
+   "features": {
+    "hub": true,
+    "sound": false,
+    "display": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71klAJGigLL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0GFQH35ZY"
+  },
+  {
+   "rank": 4,
    "asin": "B0BFCBKXWL",
    "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Glacier White",
    "brand": "Amazon",
@@ -229,7 +269,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 47638,
+   "reviews_count": 48034,
    "score": 78,
    "awards": [
     "Best for Bedrooms"
@@ -248,7 +288,7 @@
    "pros": [
     "Clock, weather, and song titles on screen",
     "Wake-up routines with gradual light",
-    "47,638 reviews at 4.5 stars"
+    "48,034 reviews at 4.5 stars"
    ],
    "cons": [
     "Small screen, no video",
@@ -269,7 +309,7 @@
    "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0BFCBKXWL"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0BW34LCB8",
    "name": "Sonos Era 100 - Black - Wireless, Alexa Enabled Smart Speaker",
    "brand": "Sonos",
@@ -277,7 +317,7 @@
    "price": 179.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2872,
+   "reviews_count": 2894,
    "score": 78,
    "awards": [
     "Best Sound"
@@ -292,7 +332,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "The music-first pick: real stereo sound in a compact speaker, with Alexa built in.",
    "pros": [
     "Stereo with dual tweeters",
@@ -319,52 +359,6 @@
    "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0BW34LCB8"
   },
   {
-   "rank": 5,
-   "asin": "B0CL7P33RH",
-   "name": "Google Nest Audio Smart Speaker, Chalk (reseller listing)",
-   "brand": "Google",
-   "model": "Nest Audio (reseller)",
-   "price": 129.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 349,
-   "score": 78,
-   "awards": [],
-   "works_with": [
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "The Google pick, but Google doesn't sell on Amazon, so you're paying a reseller premium.",
-   "pros": [
-    "Google Assistant",
-    "30 W woofer for its size",
-    "Broadcast to every Nest speaker"
-   ],
-   "cons": [
-    "Sold by a reseller at $129.99",
-    "Only 349 reviews on this listing",
-    "Buying from the Google Store is usually cheaper"
-   ],
-   "specs": {
-    "assistant": "Google Assistant",
-    "extras": "Multi-room with Nest and Chromecast"
-   },
-   "features": {
-    "hub": false,
-    "sound": true,
-    "display": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81-qmWPiqTL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0CL7P33RH"
-  },
-  {
    "rank": 6,
    "asin": "B0GLH11HYK",
    "name": "Bose Lifestyle Ultra Speaker, Wireless Home Speaker, TrueSpatial Audio, CleanBass, AirPlay & Google Cast, White Smoke",
@@ -373,7 +367,7 @@
    "price": 299.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 420,
+   "reviews_count": 440,
    "score": 77,
    "awards": [],
    "works_with": [],
@@ -410,18 +404,18 @@
   },
   {
    "rank": 7,
-   "asin": "B0GFQH35ZY",
-   "name": "Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White",
-   "brand": "Amazon",
-   "model": "Echo Dot (newest, with hub)",
-   "price": 49.99,
+   "asin": "B0CL7P33RH",
+   "name": "Google Nest Audio Smart Speaker, Chalk (reseller listing)",
+   "brand": "Google",
+   "model": "Nest Audio (reseller)",
+   "price": 129.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 122,
+   "reviews_count": 354,
    "score": 77,
    "awards": [],
    "works_with": [
-    "Amazon Alexa"
+    "Google Home"
    ],
    "works_with_note": null,
    "works_without": {
@@ -429,31 +423,30 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
-   "verdict": "The newest Echo Dot, and the first one with a smart home hub built in.",
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "The Google pick, but Google doesn't sell on Amazon, so you're paying a reseller premium.",
    "pros": [
-    "Built-in smart home hub",
-    "1.5x the bass of the previous Echo Dot, per the listing",
-    "Adds up to 1,000 sq. ft. to an eero network",
-    "Sold by Amazon"
+    "Google Assistant",
+    "30 W woofer for its size",
+    "Broadcast to every Nest speaker"
    ],
    "cons": [
-    "$49.99, $20 more than the 5th-gen Echo Dot",
-    "Only 122 reviews so far",
-    "Alexa only"
+    "Sold by a reseller at $129.99",
+    "Only 354 reviews on this listing",
+    "Buying from the Google Store is usually cheaper"
    ],
    "specs": {
-    "assistant": "Alexa",
-    "extras": "Built-in smart home hub, eero Wi-Fi extender, stereo pairing"
+    "assistant": "Google Assistant",
+    "extras": "Multi-room with Nest and Chromecast"
    },
    "features": {
-    "hub": true,
-    "sound": false,
+    "hub": false,
+    "sound": true,
     "display": false
    },
-   "image": "https://m.media-amazon.com/images/I/71klAJGigLL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GFQH35ZY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0GFQH35ZY"
+   "image": "https://m.media-amazon.com/images/I/81-qmWPiqTL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CL7P33RH?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B0CL7P33RH"
   },
   {
    "rank": 8,
@@ -464,7 +457,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 74742,
+   "reviews_count": 75254,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -480,7 +473,7 @@
    "verdict": "A small Alexa screen for a nightstand or kitchen counter, with video calls and camera feeds.",
    "pros": [
     "5.5-inch screen for video, cameras, and photos",
-    "74,742 reviews at 4.2 stars",
+    "75,254 reviews at 4.2 stars",
     "Built-in camera with a shutter",
     "Sold by Amazon"
    ],
@@ -511,7 +504,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 203001,
+   "reviews_count": 203536,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -527,7 +520,7 @@
    "verdict": "A smart speaker for most rooms: cheap, small, and the most-reviewed speaker on Amazon.",
    "pros": [
     "$39.99",
-    "203,001 reviews at 4.7 stars",
+    "203,536 reviews at 4.7 stars",
     "Built-in motion and temperature sensors trigger routines",
     "Sold by Amazon"
    ],
@@ -550,32 +543,7 @@
    "page_url": "https://themisreviews.com/wifi-smart-speakers.html#B09B8V1LZ3"
   }
  ],
- "avoid": [
-  {
-   "asin": "B0FBCSKRB6",
-   "name": "Google Home Smart Speaker (South Korea Model), Wi-Fi Voice Assistant Speaker, White/Slate, No US Plug, Adapter Needed",
-   "brand": "Google",
-   "model": "Home speaker (South Korea model)",
-   "price": 139.99,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 26,
-   "flag": "Korean model with no US plug",
-   "verdict": "It's a South Korea model with no US wall plug, sold by a reseller for $139.99.",
-   "reasons": [
-    "\"This version is made for Korea and does not include a US wall plug,\" per the listing.",
-    "A power adapter or converter may be needed to use it in the US.",
-    "$139.99 from a reseller for an older Google speaker."
-   ],
-   "works_with": [
-    "Google Home"
-   ],
-   "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/71t3ThqZSEL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FBCSKRB6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-smart-speakers.html#avoid-B0FBCSKRB6"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "Alexa, Google, or Siri?",
@@ -591,6 +559,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Removed Google Home speaker (South Korea model) from the avoid list.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-05",
    "notes": [

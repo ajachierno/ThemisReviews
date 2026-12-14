@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,772 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,772 reviews). The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
+- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,777 reviews). The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
 - Best Budget: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $59.49, 4.1 stars (453 reviews). An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.
 - Best Local Hub: [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1), $449.00, 4.0 stars (76 reviews). Matter and Thread plus five other radios, for homes that want one hub for everything.
 - Skip: Tuya Hub M Gateway. At $109.99 it costs nearly twice as much as the Aqara Hub M200, and its listing can't decide whether it supports third-party Zigbee devices.
@@ -23,10 +23,10 @@ We pulled the Matter hubs and controllers selling on Amazon and scored them on r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 1772 | 88 | Best Overall |
+| 1 | [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 1777 | 88 | Best Overall |
 | 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $59.49 | 4.1 | 453 | 88 | Best Budget |
 | 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 76 | 86 | Best Local Hub |
-| 4 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1114 | 85 |  |
+| 4 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1116 | 85 |  |
 | 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1876 | 84 |  |
 | 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 114 | 81 |  |
 | 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $219.95 | 3.8 | 421 | 77 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR
 
-Price $119.99, 4.1 stars from 1772 Amazon reviews, score 88. 1K+ bought in past month.
+Price $119.99, 4.1 stars from 1777 Amazon reviews, score 88. 1K+ bought in past month.
 
 The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
 
@@ -124,7 +124,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0G52DX5M3
 
 Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi
 
-Price $49.99, 3.8 stars from 1114 Amazon reviews, score 85. 500+ bought in past month.
+Price $49.99, 3.8 stars from 1116 Amazon reviews, score 85. 500+ bought in past month.
 
 A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.
 
@@ -221,7 +221,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars
+- 3.9 stars
 - $219.95
 - A Thread border router isn't listed
 
@@ -346,6 +346,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. New Best Local Hub: Homey Pro (2026).
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon. Added Aqara Hub M200. Dropped SwitchBot Hub 3. New Best Budget: Aqara Hub M200. New Best Local Hub: Aqara Hub M100. Replaced the SwitchBot Hub 3 (3.8 stars from 23 reviews) with the Aqara Hub M200 ($59.49, 4.1 stars from 450 reviews), which adds a Thread border router, Zigbee, IR and PoE. Other picks kept; prices and ratings re-checked.

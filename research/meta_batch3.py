@@ -48,7 +48,7 @@ PAGES = {
         "Plug-in Z-Wave outlets that also strengthen your mesh, ranked from live Amazon data.",
         "We pulled the Z-Wave smart plugs selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, energy monitoring, and outdoor ratings. Every Z-Wave plug also acts as a repeater for the rest of your network.",
         900, PLUG_GUIDE),
-    "zigbee-smart-plugs": _p("smart-plugs", "Smart plugs", "plug", "The 10 Best Zigbee Smart Plugs",
+    "zigbee-smart-plugs": _p("smart-plugs", "Smart plugs", "plug", "The Best Zigbee Smart Plugs",
         "Cheap Zigbee outlets that double as mesh repeaters, ranked from live Amazon data.",
         "We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring, open Zigbee 3.0 pairing, and signal repeating. Plugs are the easiest way to strengthen a Zigbee mesh.",
         6000, PLUG_GUIDE),

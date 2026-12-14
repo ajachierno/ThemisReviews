@@ -71,7 +71,7 @@
         "type": "overall"
       },
       "asin": "B08X3JJD3Z",
-      "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 67 reviews, $29.99."
+      "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 68 reviews, $29.99."
     },
     {
       "label": "Best Budget",
@@ -80,7 +80,7 @@
         "type": "budget"
       },
       "asin": "B0F6T5JCZL",
-      "why": "Highest score (78) among the cheapest third of picks (up to $24.99 each): 3.6 stars from 95 reviews, $24.99."
+      "why": "Highest score (79) among the cheapest third of picks (up to $24.99 each): 3.7 stars from 96 reviews, $24.99."
     }
   ],
   "products": [
@@ -109,7 +109,7 @@
       "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
       "pros": [
         "Installs without a neutral wire",
-        "534 reviews and 300+ bought in the past month",
+        "533 reviews and 300+ bought in the past month",
         "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
         "Cuts power if it overheats"
       ],
@@ -122,7 +122,7 @@
       "image": "https://m.media-amazon.com/images/I/61FUIaGCp2L._AC_SL1500_.jpg",
       "price": 39.99,
       "rating": 4.3,
-      "reviews_count": 534,
+      "reviews_count": 533,
       "bought": "300+ bought in past month"
     },
     {
@@ -163,7 +163,7 @@
       "price": 39.99,
       "rating": 4.4,
       "reviews_count": 157,
-      "bought": null
+      "bought": "100+ bought in past month"
     },
     {
       "asin": "B081ZRND3K",
@@ -189,7 +189,7 @@
       "verdict": "The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.",
       "pros": [
         "Cheaper than the no-neutral version",
-        "270 reviews",
+        "271 reviews",
         "Apple Home, Google, and Alexa through the Aqara hub",
         "Overheat protection"
       ],
@@ -202,7 +202,7 @@
       "image": "https://m.media-amazon.com/images/I/61xHc8qSOFL._AC_SL1500_.jpg",
       "price": 35.99,
       "rating": 4.1,
-      "reviews_count": 270,
+      "reviews_count": 271,
       "bought": "300+ bought in past month"
     },
     {
@@ -247,8 +247,8 @@
       "image": "https://m.media-amazon.com/images/I/61lq1-DChlL._SL1500_.jpg",
       "price": 49.99,
       "rating": 3.8,
-      "reviews_count": 76,
-      "bought": "300+ bought in past month"
+      "reviews_count": 77,
+      "bought": "400+ bought in past month"
     },
     {
       "asin": "B0D4DGJ32V",
@@ -367,7 +367,7 @@
       "image": "https://m.media-amazon.com/images/I/51QP88SxYNL._SL1001_.jpg",
       "price": 29.99,
       "rating": 4.2,
-      "reviews_count": 67,
+      "reviews_count": 68,
       "bought": null
     },
     {
@@ -406,7 +406,7 @@
       "image": "https://m.media-amazon.com/images/I/61ks-jXsOPL._SL1500_.jpg",
       "price": 29.99,
       "rating": 3.6,
-      "reviews_count": 64,
+      "reviews_count": 66,
       "bought": null
     },
     {
@@ -448,36 +448,12 @@
       "name": "Martin Jerry Zigbee Smart Switch, No Neutral Required, 1-Channel Rocker Paddle (RP-ZB-S01)",
       "image": "https://m.media-amazon.com/images/I/61iN8dmxeHL._SL1248_.jpg",
       "price": 24.99,
-      "rating": 3.6,
-      "reviews_count": 95,
-      "bought": "50+ bought in past month"
-    }
-  ],
-  "avoid": [
-    {
-      "asin": "B0FQC22X6M",
-      "brand": "Youngzuth",
-      "model": "3way Zigbee switch",
-      "systems": [
-        "alexa",
-        "google-home"
-      ],
-      "flag": "\"3way\" in the title, no 3-way wiring in the listing, 1.5 A rating",
-      "verdict": "The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.",
-      "reasons": [
-        "\"3way\" leads the title, but none of the bullets mention 3-way wiring or a companion switch.",
-        "The spec table lists a 1.5 A current rating, about 180 W at 120 V. Every other switch here is rated several times higher.",
-        "The bullets are generic (\"multiple state settings\") and don't name a single compatible hub.",
-        "For about the same price, the Martin Jerry and MOES switches above document their wiring and hub support."
-      ],
-      "name": "3way Zigbee Smart Light Switch, No Neutral Wire Required,Alexa & Google Home Compatible, Wall Mount Single Button, White Youngzuth，Requires Zigbee HUB",
-      "image": "https://m.media-amazon.com/images/I/51W7gaLlO3L._SL1500_.jpg",
-      "price": 39.99,
-      "rating": 3.4,
-      "reviews_count": 9,
+      "rating": 3.7,
+      "reviews_count": 96,
       "bought": null
     }
   ],
+  "avoid": [],
   "systems_note": "Brand-hub switches (Aqara, MOES, SONOFF) are shown with the systems their listings name.",
   "buyers_guide": [
     {

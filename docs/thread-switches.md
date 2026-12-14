@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/thread-switches.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (67 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
-- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $44.99, 3.8 stars (88 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
-- Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (76 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
+- Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (68 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
+- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $44.99, 3.8 stars (89 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
+- Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (77 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
 - Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (68 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 - Skip: Wemo Smart Light Switch with Thread. Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.
 
@@ -24,11 +24,11 @@ Thread light switches are still uncommon, so this list is short. We pulled the T
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.0 | 67 | 79 | Best Overall |
-| 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 76 | 76 | Best for No-Neutral Boxes |
+| 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.0 | 68 | 79 | Best Overall |
+| 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 77 | 76 | Best for No-Neutral Boxes |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 68 | 75 | Best Thread Dimmer |
-| 4 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 88 | 68 | Best Budget |
-| 5 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.3 | 59 | 61 |  |
+| 4 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 89 | 68 | Best Budget |
+| 5 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.3 | 59 | 61 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Smart Switch MT1, Matter over Thread, Retrofit for Toggle/Rocker Switches, No Wiring
 
-Price $34.99, 4.0 stars from 67 Amazon reviews, score 79. 200+ bought in past month.
+Price $34.99, 4.0 stars from 68 Amazon reviews, score 79. 200+ bought in past month.
 
 A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
 
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F3JD2SK3
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.8 stars from 76 Amazon reviews, score 76. 300+ bought in past month.
+Price $49.99, 3.8 stars from 77 Amazon reviews, score 76. 400+ bought in past month.
 
 Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F2N68K3C
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 88 Amazon reviews, score 68. 300+ bought in past month.
+Price $44.99, 3.8 stars from 89 Amazon reviews, score 68. 300+ bought in past month.
 
 The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/thread-switches.html#B0DCK65T2Y
 
 Eve Dimmer Switch (Matter over Thread), Single-Pole, Neutral Wire Required
 
-Price $54.95, 3.3 stars from 59 Amazon reviews, score 61. 100+ bought in past month.
+Price $44.99, 3.3 stars from 59 Amazon reviews, score 61. 100+ bought in past month.
 
 Eve's Thread dimmer with flicker-free dimming and a touch-and-rocker design. Reviews are mixed.
 

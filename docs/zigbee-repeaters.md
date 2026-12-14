@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-repeaters.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 184 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 186 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1), $29.49, 4.5 stars (184 reviews). The simplest fix for Zigbee dead spots.
-- Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (278 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
-- Best Multi-Use: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $14.99, 4.4 stars (81 reviews). The newer plug, with an enhanced radio for repeating.
+- Best Overall: [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1), $29.49, 4.5 stars (186 reviews). The simplest fix for Zigbee dead spots.
+- Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (280 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
+- Best Multi-Use: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $14.99, 4.3 stars (87 reviews). The newer plug, with an enhanced radio for repeating.
 
 We pulled the Zigbee repeaters and range extenders on Amazon and scored them on rating, review volume, and features: Zigbee 3.0 support, hub compatibility, and size.
 
@@ -22,10 +22,10 @@ We pulled the Zigbee repeaters and range extenders on Amazon and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1) | $29.49 | 4.5 | 184 | 90 | Best Overall |
-| 2 | [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 278 | 87 | Best Budget |
-| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 81 | 86 | Best Multi-Use |
-| 4 | [THIRDREALITY Multi-Function Night Light](https://www.amazon.com/dp/B0C9LNXYLL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 258 | 82 |  |
+| 1 | [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1) | $29.49 | 4.5 | 186 | 90 | Best Overall |
+| 2 | [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 280 | 87 | Best Budget |
+| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 87 | 85 | Best Multi-Use |
+| 4 | [THIRDREALITY Multi-Function Night Light](https://www.amazon.com/dp/B0C9LNXYLL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 260 | 82 |  |
 | 5 | [LinkTap Zigbee Extender](https://www.amazon.com/dp/B0DSC6QCDB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 65 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aeotec Range Extender Zi - Zigbee Network Extender - Improves Range and Stability of Zigbee Network
 
-Price $29.49, 4.5 stars from 184 Amazon reviews, score 90. 400+ bought in past month.
+Price $29.49, 4.5 stars from 186 Amazon reviews, score 90. 400+ bought in past month.
 
 The simplest fix for Zigbee dead spots.
 
@@ -50,7 +50,7 @@ Cons:
 
 - Does nothing else
 - $29.49
-- Only 184 reviews
+- Only 186 reviews
 
 Specs: type: Dedicated repeater; extra: Leaves the other outlet free; hub: SmartThings, Home Assistant, other Zigbee hubs
 
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0BXFBH6JR
 
 THIRDREALITY Zigbee Smart Plug with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
 
-Price $12.99, 4.4 stars from 278 Amazon reviews, score 87. 600+ bought in past month.
+Price $12.99, 4.4 stars from 280 Amazon reviews, score 87. 800+ bought in past month.
 
 Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- Only 278 reviews
+- Only 280 reviews
 - 4.4 stars
 - Not a dedicated repeater
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0BPY2KRHH
 
 THIRDREALITY Smart Plug Gen3 with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
 
-Price $14.99, 4.4 stars from 81 Amazon reviews, score 86. 1K+ bought in past month.
+Price $14.99, 4.3 stars from 87 Amazon reviews, score 85. 1K+ bought in past month.
 
 The newer plug, with an enhanced radio for repeating.
 
@@ -103,7 +103,7 @@ Pros:
 Cons:
 
 - Only 77 reviews
-- 4.4 stars
+- 4.3 stars
 - $14.99
 
 Specs: type: Smart plug that repeats; extra: ±1% power monitoring; hub: Any Zigbee 3.0 hub, incl. Echo
@@ -115,7 +115,7 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0G4VZB6NC
 
 THIRDREALITY Multi-Function Night Light, Zigbee Repeater with Motion Sensor and RGB Light
 
-Price $29.99, 4.3 stars from 258 Amazon reviews, score 82. 500+ bought in past month.
+Price $29.99, 4.3 stars from 260 Amazon reviews, score 82. 500+ bought in past month.
 
 Three devices in one plug: night light, motion sensor, and repeater.
 
@@ -130,7 +130,7 @@ Pros:
 Cons:
 
 - $29.99
-- Only 258 reviews
+- Only 260 reviews
 - Hub required
 
 Specs: type: Night light that repeats; extra: Motion sensor, light sensor, RGB light; hub: Zigbee hub
@@ -179,6 +179,7 @@ Z-Wave extenders work with any Z-Wave controller in your region. Zigbee repeater
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-27: Prices, ratings, and review counts refreshed from Amazon.

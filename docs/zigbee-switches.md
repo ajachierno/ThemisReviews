@@ -2,7 +2,7 @@
 
 In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.
 
-Data captured 2026-12-09 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-switches.html  
 Data (JSON): https://themisreviews.com/zigbee-switches.json  
@@ -10,11 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-switches.csv
 
 ## Quick answer
 
-Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 9, 2026).
+Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 68 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (67 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
-- Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.6 stars (95 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
-- Skip: Youngzuth 3way Zigbee switch. The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.
+- Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (68 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
+- Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (96 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
 
 We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.
 
@@ -22,15 +21,15 @@ We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 76 | 84 |  |
-| 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 67 | 79 | Best Overall |
-| 3 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 534 | 77 |  |
-| 4 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.6 | 95 | 77 | Best Budget |
-| 5 | [SONOFF ZBM5-1C-120W](https://www.amazon.com/dp/B0DNHLKWYV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 64 | 74 |  |
+| 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 77 | 84 |  |
+| 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 68 | 79 | Best Overall |
+| 3 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 96 | 78 | Best Budget |
+| 4 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 533 | 77 |  |
+| 5 | [SONOFF ZBM5-1C-120W](https://www.amazon.com/dp/B0DNHLKWYV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 66 | 74 |  |
 | 6 | [MOES Zigbee 3-way, 1 gang](https://www.amazon.com/dp/B0D4DGJ32V?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.9 | 58 | 74 |  |
 | 7 | [MOES Zigbee 1 gang (neutral)](https://www.amazon.com/dp/B0CTZRTS12?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.1 | 78 | 70 |  |
 | 8 | [Aqara Smart Light Switch (neutral, double rocker)](https://www.amazon.com/dp/B081ZRBPLC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 157 | 68 |  |
-| 9 | [Aqara Smart Light Switch (neutral, single rocker)](https://www.amazon.com/dp/B081ZRND3K?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 270 | 67 |  |
+| 9 | [Aqara Smart Light Switch (neutral, single rocker)](https://www.amazon.com/dp/B081ZRND3K?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 271 | 67 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.8 stars from 76 Amazon reviews, score 84. 300+ bought in past month.
+Price $49.99, 3.8 stars from 77 Amazon reviews, score 84. 400+ bought in past month.
 
 Aqara's newer switch runs on Zigbee or Matter over Thread, wires with or without a neutral, and handles 3-way. The second button works as a wireless scene switch.
 
@@ -67,7 +66,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0DN1H69ZP
 
 MOES Zigbee Smart Touch Wall Light Switch, No Neutral Wire, Tuya Zigbee Hub Required
 
-Price $29.99, 4.2 stars from 67 Amazon reviews, score 79.
+Price $29.99, 4.2 stars from 68 Amazon reviews, score 79.
 
 A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
 
@@ -91,39 +90,11 @@ Specs: neutral: Optional; three way text: App-linked switches; hub: Tuya Zigbee 
 Buy on Amazon: https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-switches.html#B08X3JJD3Z
 
-### 3. Aqara Smart Light Switch (no neutral, single rocker)
-
-Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB
-
-Price $39.99, 4.3 stars from 534 Amazon reviews, score 77. 300+ bought in past month.
-
-A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.
-
-Works with: Apple Home, Google Home, Amazon Alexa, SmartThings
-
-Pros:
-
-- Installs without a neutral wire
-- 534 reviews and 300+ bought in the past month
-- Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub
-- Cuts power if it overheats
-
-Cons:
-
-- Needs an Aqara hub, sold separately
-- No 3-way support listed
-- No-neutral switches don't route Zigbee traffic for other devices
-
-Specs: neutral: Not needed; three way text: Not listed; hub: Aqara hub; style: Rocker; extras: Over-temperature cutoff
-
-Buy on Amazon: https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-switches.html#B081ZQWX1F
-
-### 4. Martin Jerry RP-ZB-S01 (Best Budget)
+### 3. Martin Jerry RP-ZB-S01 (Best Budget)
 
 Martin Jerry Zigbee Smart Switch, No Neutral Required, 1-Channel Rocker Paddle (RP-ZB-S01)
 
-Price $24.99, 3.6 stars from 95 Amazon reviews, score 77. 50+ bought in past month.
+Price $24.99, 3.7 stars from 96 Amazon reviews, score 78.
 
 A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
 
@@ -147,11 +118,39 @@ Specs: neutral: Not needed; three way text: No (single pole only); hub: Any Zigb
 Buy on Amazon: https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-switches.html#B0F6T5JCZL
 
+### 4. Aqara Smart Light Switch (no neutral, single rocker)
+
+Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB
+
+Price $39.99, 4.3 stars from 533 Amazon reviews, score 77. 300+ bought in past month.
+
+A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.
+
+Works with: Apple Home, Google Home, Amazon Alexa, SmartThings
+
+Pros:
+
+- Installs without a neutral wire
+- 533 reviews and 300+ bought in the past month
+- Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub
+- Cuts power if it overheats
+
+Cons:
+
+- Needs an Aqara hub, sold separately
+- No 3-way support listed
+- No-neutral switches don't route Zigbee traffic for other devices
+
+Specs: neutral: Not needed; three way text: Not listed; hub: Aqara hub; style: Rocker; extras: Over-temperature cutoff
+
+Buy on Amazon: https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-switches.html#B081ZQWX1F
+
 ### 5. SONOFF ZBM5-1C-120W
 
 SONOFF Zigbee Smart Light Switch ZBM5-1C-120W, Neutral or No Neutral, SONOFF Hub Required
 
-Price $29.99, 3.6 stars from 64 Amazon reviews, score 74.
+Price $29.99, 3.6 stars from 66 Amazon reviews, score 74.
 
 A neutral-optional wall switch that works with Home Assistant through Zigbee2MQTT. Reviews are mixed.
 
@@ -234,7 +233,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0CTZRTS12
 
 Aqara Zigbee Smart Light Switch (with Neutral, Double Rocker)
 
-Price $39.99, 4.4 stars from 157 Amazon reviews, score 68.
+Price $39.99, 4.4 stars from 157 Amazon reviews, score 68. 100+ bought in past month.
 
 Two independent switches in one gang, for a box where you want separate control of a light and a fan, or two lights.
 
@@ -262,7 +261,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B081ZRBPLC
 
 Aqara Zigbee Smart Light Switch (with Neutral, Single Rocker)
 
-Price $35.99, 4.1 stars from 270 Amazon reviews, score 67. 300+ bought in past month.
+Price $35.99, 4.1 stars from 271 Amazon reviews, score 67. 300+ bought in past month.
 
 The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.
 
@@ -271,7 +270,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 Pros:
 
 - Cheaper than the no-neutral version
-- 270 reviews
+- 271 reviews
 - Apple Home, Google, and Alexa through the Aqara hub
 - Overheat protection
 
@@ -285,23 +284,6 @@ Specs: neutral: Required; three way text: Not listed; hub: Aqara hub; style: Roc
 
 Buy on Amazon: https://www.amazon.com/dp/B081ZRND3K?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-switches.html#B081ZRND3K
-
-## Listing to avoid
-
-### Youngzuth 3way Zigbee switch
-
-3way Zigbee Smart Light Switch, No Neutral Wire Required,Alexa & Google Home Compatible, Wall Mount Single Button, White Youngzuth，Requires Zigbee HUB
-
-Why we flag it: "3way" in the title, no 3-way wiring in the listing, 1.5 A rating
-
-The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.
-
-- "3way" leads the title, but none of the bullets mention 3-way wiring or a companion switch.
-- The spec table lists a 1.5 A current rating, about 180 W at 120 V. Every other switch here is rated several times higher.
-- The bullets are generic ("multiple state settings") and don't name a single compatible hub.
-- For about the same price, the Martin Jerry and MOES switches above document their wiring and hub support.
-
-Amazon listing: https://www.amazon.com/dp/B0FQC22X6M?tag=themisreviews-20&linkCode=ll1
 
 ## Buyer's guide
 
@@ -327,6 +309,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-14: Removed Youngzuth 3way Zigbee switch from the avoid list. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: New Best Budget: Martin Jerry RP-ZB-S01. Prices, ratings, and review counts refreshed from Amazon.

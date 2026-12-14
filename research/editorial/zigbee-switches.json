@@ -91,7 +91,7 @@
       "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
       "pros": [
         "Installs without a neutral wire",
-        "534 reviews and 300+ bought in the past month",
+        "533 reviews and 300+ bought in the past month",
         "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
         "Cuts power if it overheats"
       ],
@@ -159,7 +159,7 @@
       "verdict": "The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.",
       "pros": [
         "Cheaper than the no-neutral version",
-        "270 reviews",
+        "271 reviews",
         "Apple Home, Google, and Alexa through the Aqara hub",
         "Overheat protection"
       ],
@@ -384,24 +384,6 @@
       ]
     }
   ],
-  "avoid": [
-    {
-      "asin": "B0FQC22X6M",
-      "brand": "Youngzuth",
-      "model": "3way Zigbee switch",
-      "systems": [
-        "alexa",
-        "google-home"
-      ],
-      "flag": "\"3way\" in the title, no 3-way wiring in the listing, 1.5 A rating",
-      "verdict": "The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.",
-      "reasons": [
-        "\"3way\" leads the title, but none of the bullets mention 3-way wiring or a companion switch.",
-        "The spec table lists a 1.5 A current rating, about 180 W at 120 V. Every other switch here is rated several times higher.",
-        "The bullets are generic (\"multiple state settings\") and don't name a single compatible hub.",
-        "For about the same price, the Martin Jerry and MOES switches above document their wiring and hub support."
-      ]
-    }
-  ],
+  "avoid": [],
   "systems_note": "Brand-hub switches (Aqara, MOES, SONOFF) are shown with the systems their listings name."
 }

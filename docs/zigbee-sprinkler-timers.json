@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Sprinklers and timers",
- "data_captured": "2026-12-04",
- "updated": "2026-12-04",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-04",
-  "lead": "Our top pick is the SONOFF Hydro ONE (SWV-ZFU) at $36.90, rated 3.9 stars from 49 Amazon reviews (prices checked Dec 4, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the SONOFF Hydro ONE (SWV-ZFU) at $36.90, rated 3.9 stars from 50 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF Hydro ONE (SWV-ZFU)",
     "price": 36.9,
     "rating": 3.9,
-    "reviews_count": 49,
+    "reviews_count": 50,
     "reason": "The most complete Zigbee hose timer: flow meter, weather adjustments, and leak and frost alerts.",
     "amazon_url": "https://www.amazon.com/dp/B0H3L2JVZP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "SONOFF Hydro DUO (SWV-ZF2U)",
     "price": 46.5,
     "rating": 3.5,
-    "reviews_count": 21,
+    "reviews_count": 23,
     "reason": "Two zones with six schedules each and a flow meter.",
     "amazon_url": "https://www.amazon.com/dp/B0H4VC5XRQ?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0H3L2JVZP",
    "name": "SONOFF Hydro ONE (SWV-ZFU)",
    "price": 36.9,
-   "why": "Highest score on the page (80): 3.9 stars from 49 reviews, $36.90.",
+   "why": "Highest score on the page (80): 3.9 stars from 50 reviews, $36.90.",
    "amazon_url": "https://www.amazon.com/dp/B0H3L2JVZP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0H4VC5XRQ",
    "name": "SONOFF Hydro DUO (SWV-ZF2U)",
    "price": 46.5,
-   "why": "Highest score of the picks that fit this award (74): 3.5 stars from 21 reviews, $46.50.",
+   "why": "Highest score of the picks that fit this award (74): 3.5 stars from 23 reviews, $46.50.",
    "amazon_url": "https://www.amazon.com/dp/B0H4VC5XRQ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 36.9,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 49,
+   "reviews_count": 50,
    "score": 80,
    "awards": [
     "Best Overall"
@@ -130,7 +130,7 @@
     "50+ bought in the past month"
    ],
    "cons": [
-    "3.9 stars from 49 reviews",
+    "3.9 stars from 50 reviews",
     "Needs a Zigbee hub",
     "4 AA batteries"
    ],
@@ -159,7 +159,7 @@
    "price": 46.5,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 21,
+   "reviews_count": 23,
    "score": 74,
    "awards": [
     "Best Two-Zone"
@@ -181,7 +181,7 @@
     "USB-C or AA power"
    ],
    "cons": [
-    "3.5 stars from 21 reviews",
+    "3.5 stars from 23 reviews",
     "$46.50",
     "Needs a Zigbee hub"
    ],
@@ -260,9 +260,9 @@
    "model": "Zigbee water timer with flow meter",
    "price": 24.9,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 28,
-   "score": 62,
+   "rating": 3.5,
+   "reviews_count": 29,
+   "score": 63,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -281,7 +281,7 @@
     "Watering cycles from 1 second for drip lines"
    ],
    "cons": [
-    "3.4 stars from 28 reviews",
+    "3.5 stars from 29 reviews",
     "Needs a Zigbee hub",
     "Weather adjustment isn't listed"
    ],
@@ -309,9 +309,9 @@
    "model": "GX-03 2-zone",
    "price": 45.99,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 9,
-   "score": 56,
+   "rating": 3.3,
+   "reviews_count": 10,
+   "score": 55,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -330,8 +330,8 @@
     "Brass inlet"
    ],
    "cons": [
-    "Only 9 reviews",
-    "3.5 stars",
+    "Only 10 reviews",
+    "3.3 stars",
     "Needs a Zigbee hub"
    ],
    "specs": {
@@ -367,6 +367,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

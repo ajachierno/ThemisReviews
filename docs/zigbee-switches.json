@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-09",
-  "lead": "Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 9, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 68 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "MOES Zigbee touch switch (no neutral)",
     "price": 29.99,
     "rating": 4.2,
-    "reviews_count": 67,
+    "reviews_count": 68,
     "reason": "A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.",
     "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,20 +51,13 @@
     "asin": "B0F6T5JCZL",
     "name": "Martin Jerry RP-ZB-S01",
     "price": 24.99,
-    "rating": 3.6,
-    "reviews_count": 95,
+    "rating": 3.7,
+    "reviews_count": 96,
     "reason": "A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.",
     "amazon_url": "https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1"
    }
   ],
-  "avoid": [
-   {
-    "asin": "B0FQC22X6M",
-    "name": "Youngzuth 3way Zigbee switch",
-    "reason": "The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.",
-    "amazon_url": "https://www.amazon.com/dp/B0FQC22X6M?tag=themisreviews-20&linkCode=ll1"
-   }
-  ]
+  "avoid": []
  },
  "awards": [
   {
@@ -72,7 +65,7 @@
    "asin": "B08X3JJD3Z",
    "name": "MOES Zigbee touch switch (no neutral)",
    "price": 29.99,
-   "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 67 reviews, $29.99.",
+   "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 68 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -80,7 +73,7 @@
    "asin": "B0F6T5JCZL",
    "name": "Martin Jerry RP-ZB-S01",
    "price": 24.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $24.99 each): 3.6 stars from 95 reviews, $24.99.",
+   "why": "Highest score (78) among the cheapest third of picks (up to $24.99 each): 3.7 stars from 96 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -95,7 +88,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 76,
+   "reviews_count": 77,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -113,7 +106,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Aqara's newer switch runs on Zigbee or Matter over Thread, wires with or without a neutral, and handles 3-way. The second button works as a wireless scene switch.",
    "pros": [
     "Choose Zigbee or Matter over Thread",
@@ -152,7 +145,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 67,
+   "reviews_count": 68,
    "score": 79,
    "awards": [
     "Best Overall"
@@ -199,68 +192,15 @@
   },
   {
    "rank": 3,
-   "asin": "B081ZQWX1F",
-   "name": "Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB",
-   "brand": "Aqara",
-   "model": "Smart Light Switch (no neutral, single rocker)",
-   "price": 39.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 534,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": true,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
-   "pros": [
-    "Installs without a neutral wire",
-    "534 reviews and 300+ bought in the past month",
-    "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
-    "Cuts power if it overheats"
-   ],
-   "cons": [
-    "Needs an Aqara hub, sold separately",
-    "No 3-way support listed",
-    "No-neutral switches don't route Zigbee traffic for other devices"
-   ],
-   "specs": {
-    "neutral": "Not needed",
-    "three_way_text": "Not listed",
-    "hub": "Aqara hub",
-    "style": "Rocker",
-    "extras": "Over-temperature cutoff"
-   },
-   "features": {
-    "no_neutral": true,
-    "three_way": false,
-    "open_hub": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61FUIaGCp2L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-switches.html#B081ZQWX1F"
-  },
-  {
-   "rank": 4,
    "asin": "B0F6T5JCZL",
    "name": "Martin Jerry Zigbee Smart Switch, No Neutral Required, 1-Channel Rocker Paddle (RP-ZB-S01)",
    "brand": "Martin Jerry",
    "model": "RP-ZB-S01",
    "price": 24.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 95,
-   "score": 77,
+   "rating": 3.7,
+   "reviews_count": 96,
+   "score": 78,
    "awards": [
     "Best Budget"
    ],
@@ -278,7 +218,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.",
    "pros": [
     "No neutral needed",
@@ -308,6 +248,59 @@
    "page_url": "https://themisreviews.com/zigbee-switches.html#B0F6T5JCZL"
   },
   {
+   "rank": 4,
+   "asin": "B081ZQWX1F",
+   "name": "Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB",
+   "brand": "Aqara",
+   "model": "Smart Light Switch (no neutral, single rocker)",
+   "price": 39.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 533,
+   "score": 77,
+   "awards": [],
+   "works_with": [
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": true,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
+   "pros": [
+    "Installs without a neutral wire",
+    "533 reviews and 300+ bought in the past month",
+    "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
+    "Cuts power if it overheats"
+   ],
+   "cons": [
+    "Needs an Aqara hub, sold separately",
+    "No 3-way support listed",
+    "No-neutral switches don't route Zigbee traffic for other devices"
+   ],
+   "specs": {
+    "neutral": "Not needed",
+    "three_way_text": "Not listed",
+    "hub": "Aqara hub",
+    "style": "Rocker",
+    "extras": "Over-temperature cutoff"
+   },
+   "features": {
+    "no_neutral": true,
+    "three_way": false,
+    "open_hub": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61FUIaGCp2L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-switches.html#B081ZQWX1F"
+  },
+  {
    "rank": 5,
    "asin": "B0DNHLKWYV",
    "name": "SONOFF Zigbee Smart Light Switch ZBM5-1C-120W, Neutral or No Neutral, SONOFF Hub Required",
@@ -316,7 +309,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 64,
+   "reviews_count": 66,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -485,7 +478,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Two independent switches in one gang, for a box where you want separate control of a light and a fan, or two lights.",
    "pros": [
     "Controls two circuits from one gang",
@@ -523,7 +516,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 270,
+   "reviews_count": 271,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -541,7 +534,7 @@
    "verdict": "The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.",
    "pros": [
     "Cheaper than the no-neutral version",
-    "270 reviews",
+    "271 reviews",
     "Apple Home, Google, and Alexa through the Aqara hub",
     "Overheat protection"
    ],
@@ -567,34 +560,7 @@
    "page_url": "https://themisreviews.com/zigbee-switches.html#B081ZRND3K"
   }
  ],
- "avoid": [
-  {
-   "asin": "B0FQC22X6M",
-   "name": "3way Zigbee Smart Light Switch, No Neutral Wire Required,Alexa & Google Home Compatible, Wall Mount Single Button, White Youngzuth，Requires Zigbee HUB",
-   "brand": "Youngzuth",
-   "model": "3way Zigbee switch",
-   "price": 39.99,
-   "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 9,
-   "flag": "\"3way\" in the title, no 3-way wiring in the listing, 1.5 A rating",
-   "verdict": "The title promises a 3-way no-neutral Zigbee switch. The listing never explains how 3-way works, and its own spec table rates it at 1.5 A.",
-   "reasons": [
-    "\"3way\" leads the title, but none of the bullets mention 3-way wiring or a companion switch.",
-    "The spec table lists a 1.5 A current rating, about 180 W at 120 V. Every other switch here is rated several times higher.",
-    "The bullets are generic (\"multiple state settings\") and don't name a single compatible hub.",
-    "For about the same price, the Martin Jerry and MOES switches above document their wiring and hub support."
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/51W7gaLlO3L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FQC22X6M?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-switches.html#avoid-B0FQC22X6M"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "Will any Zigbee switch work with my hub?",
@@ -618,6 +584,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Removed Youngzuth 3way Zigbee switch from the avoid list.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

@@ -2,7 +2,7 @@
 
 Presence sensors that work with every major smart home platform.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-presence-sensors.html  
 Data (JSON): https://themisreviews.com/matter-presence-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara FP300 at $39.99, rated 3.6 stars from 1,053 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Aqara FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,053 reviews). The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
-- Best Rated: [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1), $51.99, 3.8 stars (31 reviews). An IP67 battery presence sensor on Matter over Thread, usable outdoors.
+- Best Overall: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,098 reviews). The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
+- Best Rated: [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1), $51.99, 3.4 stars (32 reviews). An IP67 battery presence sensor on Matter over Thread, usable outdoors.
 
 Matter presence sensors are new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -21,8 +21,8 @@ Matter presence sensors are new, so this list is short. We scored the ones on Am
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1053 | 80 | Best Overall |
-| 2 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.8 | 31 | 66 | Best Rated |
+| 1 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1098 | 80 | Best Overall |
+| 2 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.4 | 32 | 63 | Best Rated |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $39.99, 3.6 stars from 1053 Amazon reviews, score 80. 3K+ bought in past month.
+Price $39.99, 3.6 stars from 1098 Amazon reviews, score 80. 3K+ bought in past month.
 
 The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/matter-presence-sensors.html#B0FG2MD3YP
 
 meross Presence Sensor MS605, Matter Over Thread, IP67 and Battery-Powered
 
-Price $51.99, 3.8 stars from 31 Amazon reviews, score 66. 50+ bought in past month.
+Price $51.99, 3.4 stars from 32 Amazon reviews, score 63. 50+ bought in past month.
 
 An IP67 battery presence sensor on Matter over Thread, usable outdoors.
 
@@ -72,9 +72,9 @@ Pros:
 
 Cons:
 
-- 3.8 stars
+- 3.4 stars
 - $51.99
-- Only 31 reviews
+- Only 32 reviews
 
 Specs: radar: mmWave; power: Battery; extras: IP67, foldable stand; hub: Thread border router
 
@@ -97,6 +97,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.

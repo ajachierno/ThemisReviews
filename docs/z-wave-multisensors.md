@@ -2,7 +2,7 @@
 
 Z-Wave sensors that combine motion, temperature, humidity, and light, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-multisensors.html  
 Data (JSON): https://themisreviews.com/z-wave-multisensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-multisensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.7 stars from 129 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.7 stars from 129 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.7 stars (129 reviews). A Long Range 4-in-1 with an adjustable bracket.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - Some basic hubs don't show all readings
 - $46.95
 

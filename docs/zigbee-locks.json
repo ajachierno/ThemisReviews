@@ -14,7 +14,7 @@
  },
  "product_type": "Smart locks",
  "data_captured": "2026-12-14",
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-14",
-  "lead": "Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,619 Amazon reviews (prices checked Dec 14, 2026).",
+  "lead": "Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,630 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Aqara Smart Lock U100",
     "price": 124.99,
     "rating": 4.1,
-    "reviews_count": 2619,
+    "reviews_count": 2630,
     "reason": "The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.",
     "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B0BZSD2L1W",
    "name": "Aqara Smart Lock U100",
    "price": 124.99,
-   "why": "Highest score on the page (84): 4.1 stars from 2,619 reviews, $124.99.",
+   "why": "Highest score on the page (84): 4.1 stars from 2,630 reviews, $124.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -88,7 +88,7 @@
    "price": 124.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2619,
+   "reviews_count": 2630,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -109,7 +109,7 @@
    "pros": [
     "Fingerprint reader, up to 50 prints",
     "Apple Home Key tap to unlock",
-    "2,619 reviews, 1K+ bought in the past month"
+    "2,630 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "Remote and voice features need an Aqara Zigbee hub",
@@ -140,8 +140,8 @@
    "model": "914 SmartCode (Zigbee 3.0)",
    "price": 170.37,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 107,
+   "rating": 3.8,
+   "reviews_count": 108,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -165,7 +165,7 @@
     "SmartKey security, re-key it yourself"
    ],
    "cons": [
-    "3.9 stars",
+    "3.8 stars",
     "$170.37",
     "Only 30 codes"
    ],
@@ -310,6 +310,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [
