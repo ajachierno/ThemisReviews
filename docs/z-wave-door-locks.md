@@ -2,7 +2,7 @@
 
 Z-Wave deadbolts for hub-based smart homes, ranked from live Amazon data.
 
-Data captured 2026-12-10 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-locks.html  
 Data (JSON): https://themisreviews.com/z-wave-door-locks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-door-locks.csv
 
 ## Quick answer
 
-Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 10, 2026).
+Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1), $114.00, 4.1 stars (388 reviews). The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
-- Best Budget: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $149.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
+- Best Budget: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $139.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
 - Best Long Range: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $213.00, 4.0 stars (90 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
 - Best Fingerprint: [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1), $229.99, 3.4 stars (57 reviews). Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
 
@@ -25,7 +25,7 @@ We pulled the Z-Wave smart locks selling on Amazon and scored them on rating, re
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1) | $114.00 | 4.1 | 388 | 74 | Best Overall |
 | 2 | [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1) | $213.00 | 4.0 | 90 | 74 | Best Long Range |
-| 3 | [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.3 | 64 | 74 | Best Budget |
+| 3 | [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 64 | 74 | Best Budget |
 | 4 | [Yale Assure Lock Touchscreen (Z-Wave)](https://www.amazon.com/dp/B07XHNZH2W?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 225 | 73 |  |
 | 5 | [Schlage Connect (Camelot trim)](https://www.amazon.com/dp/B07KQPQMXS?tag=themisreviews-20&linkCode=ll1) | $174.99 | 4.1 | 5477 | 72 |  |
 | 6 | [Yale Assure Lock 2 Touchscreen (Z-Wave)](https://www.amazon.com/dp/B0BMSVX3Z2?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 38 | 70 |  |
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/z-wave-door-locks.html#B0DTBJJ8KR
 
 ULTRALOQ Bolt Z-Wave Deadbolt Smart Lock with 800 Series Z-Wave Long Range
 
-Price $149.99, 4.3 stars from 64 Amazon reviews, score 74. 50+ bought in past month.
+Price $139.99, 4.3 stars from 64 Amazon reviews, score 74. 50+ bought in past month.
 
 A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
 
@@ -107,7 +107,7 @@ Cons:
 
 - Only 64 reviews
 - Sold by the brand
-- $149.99
+- $139.99
 
 Specs: series: 800 Series (ZG28); entry: Keypad; key: Not stated in bullets; extras: Remote access through your hub
 
@@ -267,6 +267,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

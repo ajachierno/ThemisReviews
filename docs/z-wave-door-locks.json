@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-10",
-  "lead": "Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 10, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,7 +51,7 @@
     "label": "Best Budget",
     "asin": "B0GT9NHTNB",
     "name": "ULTRALOQ Bolt Z-Wave",
-    "price": 149.99,
+    "price": 139.99,
     "rating": 4.3,
     "reviews_count": 64,
     "reason": "A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.",
@@ -93,8 +93,8 @@
    "label": "Best Budget",
    "asin": "B0GT9NHTNB",
    "name": "ULTRALOQ Bolt Z-Wave",
-   "price": 149.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $174.99 each): 4.3 stars from 64 reviews, $149.99.",
+   "price": 139.99,
+   "why": "Highest score (74) among the cheapest third of picks (up to $174.99 each): 4.3 stars from 64 reviews, $139.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -229,7 +229,7 @@
    "name": "ULTRALOQ Bolt Z-Wave Deadbolt Smart Lock with 800 Series Z-Wave Long Range",
    "brand": "ULTRALOQ",
    "model": "Bolt Z-Wave",
-   "price": 149.99,
+   "price": 139.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 64,
@@ -259,7 +259,7 @@
    "cons": [
     "Only 64 reviews",
     "Sold by the brand",
-    "$149.99"
+    "$139.99"
    ],
    "specs": {
     "series": "800 Series (ZG28)",
@@ -558,6 +558,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

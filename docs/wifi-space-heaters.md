@@ -2,7 +2,7 @@
 
 Wi-Fi space heaters with thermostats, schedules, and safety cutoffs, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-space-heaters.html  
 Data (JSON): https://themisreviews.com/wifi-space-heaters.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-space-heaters.csv
 
 ## Quick answer
 
-Our top pick is the FLANUR Smart Space Heater 1500W at $69.99, rated 4.4 stars from 954 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the FLANUR Smart Space Heater 1500W at $55.99, rated 4.4 stars from 954 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (954 reviews). The best value: thermostat, ETL, and both voice assistants for $69.99.
+- Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $55.99, 4.4 stars (954 reviews). The best value: thermostat, ETL, and both voice assistants for $55.99.
 - Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $56.99, 4.1 stars (243 reviews). A cheap thermostat heater with voice control.
 
 We pulled the space heaters on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: thermostat control, tip-over protection, and voice control.
@@ -21,8 +21,8 @@ We pulled the space heaters on Amazon with Wi-Fi app control and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 954 | 90 | Best Overall |
-| 2 | [Ballu Mica Infrared Panel Heater](https://www.amazon.com/dp/B0FJF36X7D?tag=themisreviews-20&linkCode=ll1) | $164.99 | 4.3 | 416 | 89 |  |
+| 1 | [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1) | $55.99 | 4.4 | 954 | 90 | Best Overall |
+| 2 | [Ballu Mica Infrared Panel Heater](https://www.amazon.com/dp/B0FJF36X7D?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.3 | 416 | 89 |  |
 | 3 | [GiveBest Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CDQ1Y78W?tag=themisreviews-20&linkCode=ll1) | $84.97 | 4.3 | 2253 | 87 |  |
 | 4 | [Dreo Smart Electric Wall Heater (large room)](https://www.amazon.com/dp/B0D819MVKF?tag=themisreviews-20&linkCode=ll1) | $88.74 | 4.5 | 3453 | 83 |  |
 | 5 | [Heat Storm HS-1500-PHX-WIFI Infrared](https://www.amazon.com/dp/B07JXRWJ8D?tag=themisreviews-20&linkCode=ll1) | $148.88 | 4.4 | 14006 | 82 |  |
@@ -36,15 +36,15 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 FLANUR Space Heater for Indoor Use, 1500W Smart Electric Heater, Black
 
-Price $69.99, 4.4 stars from 954 Amazon reviews, score 90. 1K+ bought in past month.
+Price $55.99, 4.4 stars from 954 Amazon reviews, score 90. 1K+ bought in past month.
 
-The best value: thermostat, ETL, and both voice assistants for $69.99.
+The best value: thermostat, ETL, and both voice assistants for $55.99.
 
 Works with: Amazon Alexa, Google Home (Companion app)
 
 Pros:
 
-- $69.99
+- $55.99
 - Alexa and Google
 - Thermostat
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-space-heaters.html#B0H93JB64R
 
 Ballu Mica Infrared Smart Panel Heater, Programmable Thermostat, Wi-Fi App Control, Stand or Wall Mount, Alexa
 
-Price $164.99, 4.3 stars from 416 Amazon reviews, score 89. 2K+ bought in past month.
+Price $189.99, 4.3 stars from 416 Amazon reviews, score 89. 2K+ bought in past month.
 
 A slim mica panel heater for large rooms, with a programmable thermostat.
 
@@ -77,7 +77,7 @@ Pros:
 
 Cons:
 
-- $164.99
+- $189.99
 - Only 416 reviews
 - Google isn't named in the bullets
 
@@ -258,6 +258,7 @@ A 1,500 W heater on high uses 1.5 kWh an hour, about 25 cents at the US average 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-13",
- "updated": "2026-12-13",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the M5Stack ATOM Lite at $15.37, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the M5Stack ATOM Lite at $15.09, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0D6LDXRJ4",
     "name": "M5Stack ATOM Lite",
-    "price": 15.37,
+    "price": 15.09,
     "rating": 4.5,
     "reviews_count": 86,
     "reason": "A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.",
@@ -75,8 +75,8 @@
    "label": "Best Overall",
    "asin": "B0D6LDXRJ4",
    "name": "M5Stack ATOM Lite",
-   "price": 15.37,
-   "why": "Highest score on the page (85): 4.5 stars from 86 reviews, $15.37.",
+   "price": 15.09,
+   "why": "Highest score on the page (85): 4.5 stars from 86 reviews, $15.09.",
    "amazon_url": "https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -104,7 +104,7 @@
    "name": "M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey",
    "brand": "M5Stack",
    "model": "ATOM Lite",
-   "price": 15.37,
+   "price": 15.09,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 86,
@@ -126,7 +126,7 @@
    "pros": [
     "24 x 24 mm with a case",
     "Supported by ESPHome's ready-made Bluetooth proxy",
-    "$15.37, 500+ bought in the past month"
+    "$15.09, 500+ bought in the past month"
    ],
    "cons": [
     "Wi-Fi only",
@@ -562,7 +562,7 @@
    "name": "Waveshare ESP32-S3 ETH Development Board, 10/100 RJ45 Ethernet, PoE, OV2640 Camera Support",
    "brand": "Waveshare",
    "model": "ESP32-S3 ETH (camera + PoE)",
-   "price": 34.99,
+   "price": 37.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 32,
@@ -585,7 +585,7 @@
     "Sold by Waveshare"
    ],
    "cons": [
-    "$34.99 includes a camera you may not need",
+    "$37.99 includes a camera you may not need",
     "Only 32 reviews",
     "Needs your own ESPHome config"
    ],
@@ -623,6 +623,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

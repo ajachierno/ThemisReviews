@@ -2,7 +2,7 @@
 
 Every Lutron Caseta Smart Hub and hub kit we found on Amazon, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Lutron Clear Connect; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Lutron Clear Connect; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-bridges.html  
 Data (JSON): https://themisreviews.com/lutron-bridges.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/lutron-bridges.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2) at $224.00, rated 4.7 stars from 171 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2) at $224.00, rated 4.7 stars from 171 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2)](https://www.amazon.com/dp/B01AVLTHY2?tag=themisreviews-20&linkCode=ll1), $224.00, 4.7 stars (171 reviews). The Pro bridge with a dimmer, Pico, and wallplate, for Hubitat and other systems that need the integration port.
 - Best Hub Only: [Lutron Caseta Smart Hub (L-BDG2)](https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1), $89.95, 4.6 stars (1,975 reviews). Just the hub, for when you already have Caseta switches or want to pick your own.

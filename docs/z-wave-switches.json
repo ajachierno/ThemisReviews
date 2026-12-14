@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-13",
- "updated": "2026-12-13",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 217 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 217 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0FX3CTLW2",
-    "name": "UltraPro 800 Series LR paddle",
-    "price": 24.99,
-    "rating": 3.9,
-    "reviews_count": 99,
-    "reason": "The cheapest way into 800 Series Long Range. Flying leads make it easy to connect with wire nuts.",
-    "amazon_url": "https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0GHZN4M22",
+    "name": "Enbrighten 800 Series LR paddle",
+    "price": 39.99,
+    "rating": 4.2,
+    "reviews_count": 70,
+    "reason": "Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.",
+    "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -78,11 +78,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0FX3CTLW2",
-   "name": "UltraPro 800 Series LR paddle",
-   "price": 24.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $39.90 each): 3.9 stars from 99 reviews, $24.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GHZN4M22",
+   "name": "Enbrighten 800 Series LR paddle",
+   "price": 39.99,
+   "why": "Highest score (87) among the cheapest third of picks (up to $39.99 each): 4.2 stars from 70 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -155,7 +155,9 @@
    "rating": 4.2,
    "reviews_count": 70,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -210,9 +212,7 @@
    "rating": 3.9,
    "reviews_count": 99,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -533,7 +533,7 @@
    "name": "Eaton Z-Wave Plus RF9601DW Wireless Switch, Single Pole, 3-Way, White",
    "brand": "Eaton",
    "model": "RF9601DW",
-   "price": 35.27,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 89,
@@ -691,6 +691,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "New Best Budget: Enbrighten 800 Series LR paddle.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

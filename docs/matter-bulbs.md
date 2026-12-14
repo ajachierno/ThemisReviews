@@ -2,7 +2,7 @@
 
 Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-bulbs.html  
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (246 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
 - Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.3 stars (1,724 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
@@ -27,8 +27,8 @@ We pulled the Matter smart bulbs selling on Amazon and scored them on rating, re
 | 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 1724 | 81 | Best Budget |
 | 4 | [Nanoleaf Essentials A19 (2-pack)](https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.2 | 1612 | 80 |  |
 | 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $36.54 | 4.4 | 214 | 76 |  |
-| 6 | [Linkind Matter BR30 (4-pack)](https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.2 | 586 | 74 |  |
-| 7 | [OREiN Matter BR30](https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 27 | 71 |  |
+| 6 | [Linkind Matter BR30 (4-pack)](https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1) | $29.96 | 4.2 | 586 | 74 |  |
+| 7 | [OREiN Matter BR30](https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 27 | 71 |  |
 | 8 | [OREiN Matter A19 RGBTW (4-pack)](https://www.amazon.com/dp/B0BVQX6875?tag=themisreviews-20&linkCode=ll1) | $21.57 | 4.4 | 1543 | 70 |  |
 | 9 | [Linkind Matter A19](https://www.amazon.com/dp/B0BHS1X2G7?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 1106 | 70 |  |
 | 10 | [Lightinginside Matter RGBCW A19](https://www.amazon.com/dp/B0GT2SV4PR?tag=themisreviews-20&linkCode=ll1) | $39.80 | 3.2 | 76 | 57 |  |
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0BVB24KYL
 
 Linkind Matter BR30 Smart Light Bulbs, Alexa/Apple/Google Home, 4 Pack
 
-Price $31.99, 4.2 stars from 586 Amazon reviews, score 74. 1K+ bought in past month.
+Price $29.96, 4.2 stars from 586 Amazon reviews, score 74. 1K+ bought in past month.
 
 Four Matter BR30 bulbs for recessed cans.
 
@@ -202,7 +202,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0BJTFQKB9
 
 OREiN Matter Smart Light Bulbs BR30, Works with Alexa/Apple Home/Google
 
-Price $24.99, 3.7 stars from 27 Amazon reviews, score 71. 50+ bought in past month.
+Price $49.99, 3.7 stars from 27 Amazon reviews, score 71. 50+ bought in past month.
 
 A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.
 
@@ -216,7 +216,7 @@ Pros:
 Cons:
 
 - 3.7 stars from 27 reviews
-- $24.99, up from $18.99 earlier in October
+- $49.99, up from $18.99 earlier in October
 - Pack size isn't stated
 
 Specs: radio: Wi-Fi; light: Color + white; lumens: 1,200 lm; shape: BR30 (recessed); pack: Not stated
@@ -321,6 +321,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: New Best Budget: Tapo L535E (2-pack). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

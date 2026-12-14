@@ -2,7 +2,7 @@
 
 Smart ceiling fans that work across every major smart home system, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Matter; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-ceiling-fans.html  
 Data (JSON): https://themisreviews.com/matter-ceiling-fans.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-ceiling-fans.csv
 
 ## Quick answer
 
-Our top pick is the Govee 20-inch RGBIC Fandelier at $189.99, rated 4.3 stars from 174 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Govee 20-inch RGBIC Fandelier at $189.99, rated 4.3 stars from 174 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Govee 20-inch RGBIC Fandelier](https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1), $189.99, 4.3 stars (174 reviews). A compact fan light that oscillates, for bedrooms and offices.
 - Best Budget: [Linkind Matter 52-inch Smart Ceiling Fan](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (38 reviews). The cheapest Matter-certified fan, with a DC motor and a reverse mode.

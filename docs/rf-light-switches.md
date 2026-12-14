@@ -2,7 +2,7 @@
 
 Stick-on RF switches and receivers that add a light switch without running wires.
 
-Data captured 2026-12-13 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-light-switches.html  
 Data (JSON): https://themisreviews.com/rf-light-switches.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/rf-light-switches.csv
 
 ## Quick answer
 
-Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,434 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SURAIELEC Wireless light switch kit at $17.99, rated 4.6 stars from 1,434 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $19.99, 4.6 stars (1,434 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
+- Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $17.99, 4.6 stars (1,434 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
 - Best Budget: [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1), $11.99, 4.8 stars (224 reviews). An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.
 - Best Battery-Free: [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1), $32.99, 4.9 stars (21 reviews). The press itself powers the switch, so there's no battery to replace. Good for bathrooms and spots you'll forget about.
 - Skip: Sunmerit Wireless dimmer switch kit. The listing can't keep its story straight about how this kit connects, and its own spec table rates it far below the loads it advertises.
@@ -23,7 +23,7 @@ These kits pair a battery or self-powered wall switch with a receiver wired in a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.6 | 1434 | 91 | Best Overall |
+| 1 | [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 1434 | 91 | Best Overall |
 | 2 | [SURAIELEC 3-way wireless switch kit](https://www.amazon.com/dp/B0CKMTSTQ5?tag=themisreviews-20&linkCode=ll1) | $24.69 | 4.4 | 297 | 83 |  |
 | 3 | [treewell Wireless switch kit, decorator rocker](https://www.amazon.com/dp/B0FHKR3MFG?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.7 | 222 | 80 |  |
 | 4 | [treewell 3-way wireless switch kit](https://www.amazon.com/dp/B0FHJLT9RH?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.7 | 222 | 80 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Wireless Light Switch Kit with Receiver, 15A RF Remote Control
 
-Price $19.99, 4.6 stars from 1434 Amazon reviews, score 91. 1K+ bought in past month.
+Price $17.99, 4.6 stars from 1434 Amazon reviews, score 91. 1K+ bought in past month.
 
 A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
 
@@ -330,6 +330,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

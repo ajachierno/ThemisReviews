@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Energy monitors",
- "data_captured": "2026-12-13",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 239 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 239 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -61,7 +61,7 @@
     "label": "Best for Home Assistant",
     "asin": "B0FQ9ZNKBL",
     "name": "Refoss Monitor with 16 x 60 A sensors",
-    "price": 169.99,
+    "price": 159.99,
     "rating": 4.3,
     "reviews_count": 85,
     "reason": "Local monitoring of 18 circuits at ±1% precision, per the listing.",
@@ -91,8 +91,8 @@
    "label": "Best for Home Assistant",
    "asin": "B0FQ9ZNKBL",
    "name": "Refoss Monitor with 16 x 60 A sensors",
-   "price": 169.99,
-   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $169.99.",
+   "price": 159.99,
+   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -250,7 +250,7 @@
    "name": "Refoss Smart Home Energy Monitor with 16 60A Circuit Sensor, Local Control",
    "brand": "Refoss",
    "model": "Monitor with 16 x 60 A sensors",
-   "price": 169.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 85,
@@ -277,7 +277,7 @@
    "cons": [
     "Only 85 reviews",
     "4.3 stars",
-    "$169.99"
+    "$159.99"
    ],
    "specs": {
     "sensors": "16 x 60 A (18 circuits total)",
@@ -555,6 +555,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

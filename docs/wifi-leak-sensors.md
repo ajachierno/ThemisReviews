@@ -2,7 +2,7 @@
 
 Leak sensors and kits that alert your phone without a smart home hub.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-leak-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-leak-sensors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (2,335 reviews). The best-value kit: three sensors and a base, both sounding 120 dB alarms.
 - Best Kit: [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (2,335 reviews). Four slim sensors that fit under low appliances, with a base that sounds the alarm.
-- Best Direct Wi-Fi Sensor: [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (2,033 reviews). A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
+- Best Direct Wi-Fi Sensor: [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1), $16.99, 4.4 stars (2,033 reviews). A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
 
 We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rating, review volume, and features. Some connect straight to Wi-Fi; several popular kits use their own long-range radio to a base station that connects to Wi-Fi. The table shows which.
 
@@ -24,10 +24,10 @@ We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rati
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 2335 | 88 | Best Overall |
 | 2 | [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.5 | 2335 | 88 | Best Kit |
-| 3 | [GoveeLife Water Leak Detector 2 (6-pack)](https://www.amazon.com/dp/B0C3B91TJB?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 1986 | 87 |  |
-| 4 | [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 2033 | 86 | Best Direct Wi-Fi Sensor |
+| 3 | [GoveeLife Water Leak Detector 2 (6-pack)](https://www.amazon.com/dp/B0C3B91TJB?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.4 | 1986 | 87 |  |
+| 4 | [SwitchBot Wi-Fi water leak detector](https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.4 | 2033 | 86 | Best Direct Wi-Fi Sensor |
 | 5 | [TECKNET Wi-Fi water leak detector](https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 430 | 86 |  |
-| 6 | [GoveeLife Water Leak Detector 1s (3-pack)](https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 3135 | 85 |  |
+| 6 | [GoveeLife Water Leak Detector 1s (3-pack)](https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.2 | 3135 | 85 |  |
 | 7 | [Stechro WD77 kit with W13 gateway](https://www.amazon.com/dp/B0DPM4PYHJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 129 | 84 |  |
 | 8 | [YoLink Water Leak Sensor 1 (3-pack)](https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1) | $47.49 | 4.7 | 1351 | 81 |  |
 | 9 | [Tapo T300](https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.7 | 577 | 81 |  |
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0DFCMJH5L
 
 GoveeLife Smart Water Leak Detector 2 with 1968ft Range, 6 Sensors+Gateway
 
-Price $119.99, 4.4 stars from 1986 Amazon reviews, score 87. 1K+ bought in past month.
+Price $79.99, 4.4 stars from 1986 Amazon reviews, score 87. 1K+ bought in past month.
 
 Six long-range sensors with a gateway that can announce leaks through Alexa.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $119.99
+- $79.99
 - 4.4 stars
 - Proprietary system
 
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0C3B91TJB
 
 SwitchBot WiFi Water Leak Detector for Home, Water Leak Sensor, 1m Cable
 
-Price $19.99, 4.4 stars from 2033 Amazon reviews, score 86. 500+ bought in past month.
+Price $16.99, 4.4 stars from 2033 Amazon reviews, score 86. 500+ bought in past month.
 
 A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0F947BJVQ
 
 GoveeLife Smart Water Leak Detector 1s with High Alarm, 3 Sensors + Gateway
 
-Price $37.99, 4.2 stars from 3135 Amazon reviews, score 85. 7K+ bought in past month.
+Price $54.99, 4.2 stars from 3135 Amazon reviews, score 85. 7K+ bought in past month.
 
 Loud sensors with a 5-year battery and SMS, app, and email alerts, selling 3K+ a month.
 
@@ -322,6 +322,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. Added YoLink Water Leak Sensor 1 Kit (4-pack + hub). Added the YoLink Water Leak Sensor 1 Kit (4 sensors plus hub, $54.99, 4.6 stars from 5,152 reviews), which includes the hub the YoLink 3-pack needs. All other picks kept; prices and ratings re-checked.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

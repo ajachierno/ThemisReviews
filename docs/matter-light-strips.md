@@ -2,7 +2,7 @@
 
 LED strips that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-light-strips.html  
 Data (JSON): https://themisreviews.com/matter-light-strips.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 101 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 101 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1), $134.99, 4.5 stars (101 reviews). Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
-- Best Budget: [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (329 reviews). A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.
+- Best Budget: [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1), $29.99, 4.4 stars (329 reviews). A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.
 - Best Premium: [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1), $105.99, 4.6 stars (1,366 reviews). A long Matter strip with smooth neon light and plenty of effects.
 
 We pulled the LED light strips on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
@@ -23,7 +23,7 @@ We pulled the LED light strips on Amazon whose listings name Matter support and 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.5 | 101 | 96 | Best Overall |
-| 2 | [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.4 | 329 | 90 | Best Budget |
+| 2 | [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 329 | 90 | Best Budget |
 | 3 | [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1) | $105.99 | 4.6 | 1366 | 89 | Best Premium |
 | 4 | [Govee Strip Light 2 Pro 6.56 ft](https://www.amazon.com/dp/B0D7MHL8YB?tag=themisreviews-20&linkCode=ll1) | $47.99 | 4.4 | 662 | 85 |  |
 | 5 | [LIFX Lightstrip 20 ft](https://www.amazon.com/dp/B0GFH6QWCT?tag=themisreviews-20&linkCode=ll1) | $39.98 | 3.9 | 60 | 75 |  |
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/matter-light-strips.html#B0H6MDZC4R
 
 SwitchBot LED Strip Light 16.4 ft (5 m), Matter over Wi-Fi, RGBICWW with Music Sync
 
-Price $33.99, 4.4 stars from 329 Amazon reviews, score 90. 50+ bought in past month.
+Price $29.99, 4.4 stars from 329 Amazon reviews, score 90. 50+ bought in past month.
 
 A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.
 
@@ -72,7 +72,7 @@ Pros:
 
 - Certified for Matter over Wi-Fi
 - Real white LEDs, 2700K to 6500K
-- $33.99
+- $29.99
 
 Cons:
 
@@ -182,6 +182,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Dropped Cync GE Cync strip (Matter). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon. Added SwitchBot LED Strip Light 16.4 ft (Matter). New Best Budget: SwitchBot LED Strip Light 16.4 ft (Matter). Added the SwitchBot LED Strip Light (16.4 ft), certified for Matter over Wi-Fi, at $33.99 with 4.4 stars from 327 reviews; it now holds Best Budget. The LIFX Lightstrip 20 ft dropped from $59.98 to $39.98.

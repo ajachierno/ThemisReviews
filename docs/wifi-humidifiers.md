@@ -2,7 +2,7 @@
 
 Wi-Fi humidifiers that hold a humidity target and alert you when they need water, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-humidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-humidifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-humidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,050 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,050 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Dreo HM717S Smart Humidifier 8L](https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1), $99.92, 4.5 stars (1,050 reviews). The large-room pick: 8 liters, warm or cool, and voice control.
 - Best Budget: [Levoit Smart Humidifier 6.2L](https://www.amazon.com/dp/B0GR99R7XD?tag=themisreviews-20&linkCode=ll1), $67.98, 4.4 stars (45,544 reviews). A big-tank Levoit for living rooms, at 26 dB.
@@ -30,8 +30,8 @@ We pulled the smart humidifiers on Amazon and scored them on rating, review volu
 | 6 | [Levoit Smart Humidifier 6.2L](https://www.amazon.com/dp/B0GR99R7XD?tag=themisreviews-20&linkCode=ll1) | $67.98 | 4.4 | 45544 | 82 | Best Budget |
 | 7 | [GoveeLife Smart Humidifier 3L](https://www.amazon.com/dp/B0BT93MJ4G?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 3694 | 80 |  |
 | 8 | [Levoit Superior Studio Evaporative](https://www.amazon.com/dp/B0GR9DHR8W?tag=themisreviews-20&linkCode=ll1) | $118.99 | 4.1 | 464 | 79 |  |
-| 9 | [Levoit Dual 200S (3L)](https://www.amazon.com/dp/B0C2GKJ9RT?tag=themisreviews-20&linkCode=ll1) | $49.03 | 4.5 | 1601 | 77 |  |
-| 10 | [Dreo Smart Humidifier 4L](https://www.amazon.com/dp/B0CCVX6FSD?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.4 | 12724 | 76 |  |
+| 9 | [Levoit Dual 200S (3L)](https://www.amazon.com/dp/B0C2GKJ9RT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.5 | 1601 | 77 |  |
+| 10 | [Dreo Smart Humidifier 4L](https://www.amazon.com/dp/B0CCVX6FSD?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.4 | 12724 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -251,7 +251,7 @@ Review: https://themisreviews.com/wifi-humidifiers.html#B0GR9DHR8W
 
 Levoit 3L Dual 200S Smart Humidifiers for Bedroom, Top Fill, Quiet, Blue
 
-Price $49.03, 4.5 stars from 1601 Amazon reviews, score 77. 1K+ bought in past month.
+Price $49.99, 4.5 stars from 1601 Amazon reviews, score 77. 1K+ bought in past month.
 
 A compact 3 L smart humidifier with an auto mode.
 
@@ -267,7 +267,7 @@ Cons:
 
 - Voice assistants aren't named in the bullets
 - 3 L
-- $49.03
+- $49.99
 
 Specs: tank: 3 L, top fill; coverage: Bedroom; mist: Cool; auto: Yes
 
@@ -278,7 +278,7 @@ Review: https://themisreviews.com/wifi-humidifiers.html#B0C2GKJ9RT
 
 DREO Smart Humidifiers for Bedroom, 4L Top Fill Cool Mist Humidifier
 
-Price $49.98, 4.4 stars from 12724 Amazon reviews, score 76. 20K+ bought in past month.
+Price $44.99, 4.4 stars from 12724 Amazon reviews, score 76. 20K+ bought in past month.
 
 The bedroom humidifier to get: quiet, simple, and works with Alexa and Google.
 
@@ -317,6 +317,7 @@ Remote control, schedules, a humidity target, refill and filter alerts, and voic
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices and ratings re-checked. The Levoit Superior Studio rose from 3.6 to 4.1 stars, now from 464 reviews (was 110).
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

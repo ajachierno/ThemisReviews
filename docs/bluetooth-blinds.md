@@ -2,7 +2,7 @@
 
 SwitchBot curtain openers and blind tilters that retrofit what you already have, ranked.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-blinds.html  
 Data (JSON): https://themisreviews.com/bluetooth-blinds.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.3 stars from 58 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.3 stars from 58 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $179.99, 4.3 stars (58 reviews). Everything you need for voice-controlled curtains in one box.
 
@@ -22,7 +22,7 @@ We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored th
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.3 | 58 | 81 | Best Overall |
 | 2 | [SwitchBot Curtain 3 Rod (2025) 2-pack](https://www.amazon.com/dp/B0F9W85LWF?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.3 | 183 | 79 |  |
-| 3 | [SwitchBot Blind Tilt](https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 1478 | 77 |  |
+| 3 | [SwitchBot Blind Tilt](https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.4 | 1478 | 77 |  |
 | 4 | [SwitchBot Curtain 3 Rod (2025) 2-pack with remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $144.99 | 4.1 | 262 | 77 |  |
 | 5 | [SwitchBot Curtain opener with solar panel](https://www.amazon.com/dp/B0FSL2PLK6?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.5 | 32 | 71 |  |
 | 6 | [SwitchBot Curtain 3 (U Rail)](https://www.amazon.com/dp/B0C6XZYFS7?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.5 | 534 | 70 |  |
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0F9W85LWF
 
 SwitchBot Blind Tilt Motorized Blind Opener, Bluetooth, Solar Powered, Add Hub Mini for Alexa and Google Home
 
-Price $59.99, 4.4 stars from 1478 Amazon reviews, score 77. 900+ bought in past month.
+Price $52.99, 4.4 stars from 1478 Amazon reviews, score 77. 900+ bought in past month.
 
 Tilts existing horizontal blinds to within 2 degrees, and closes them when the sun hits.
 
@@ -291,6 +291,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that add phone and voice control to the opener you already have.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-openers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 690 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (690 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
 - Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (3,981 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
@@ -31,7 +31,7 @@ We pulled the best-selling smart garage door controllers on Amazon and scored th
 | 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $48.97 | 4.6 | 239 | 80 |  |
 | 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 3981 | 79 | Best Budget |
 | 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $28.79 | 4.4 | 5918 | 78 |  |
-| 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.0 | 85 | 74 |  |
+| 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $22.31 | 4.0 | 85 | 74 |  |
 | 10 | [AGSHOME Smart Wi-Fi Garage Door Opener](https://www.amazon.com/dp/B07TCW1WJ1?tag=themisreviews-20&linkCode=ll1) | $23.59 | 4.3 | 1371 | 69 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -259,16 +259,16 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B07L5DPK8P
 
 SwitchBot Smart Garage Door Opener, Wi-Fi, Matter Certified, Alexa, Google, Siri, SmartThings, No Hub Needed
 
-Price $24.99, 4.0 stars from 85 Amazon reviews, score 74. 100+ bought in past month.
+Price $22.31, 4.0 stars from 85 Amazon reviews, score 74. 100+ bought in past month.
 
-A $24.99 Matter-certified controller that works with every major platform and falls back to Bluetooth.
+A $22.31 Matter-certified controller that works with every major platform and falls back to Bluetooth.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
 - Matter certified
-- $24.99
+- $22.31
 - Bluetooth control when Wi-Fi is down
 - No monthly fees
 
@@ -326,6 +326,7 @@ Openers sold in the US must stop and reverse if the safety sensors detect someth
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

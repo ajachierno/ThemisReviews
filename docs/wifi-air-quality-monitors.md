@@ -2,7 +2,7 @@
 
 Wi-Fi monitors for PM2.5, CO2, VOCs, and radon, ranked from live Amazon data.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-quality-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-air-quality-monitors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-air-quality-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Airthings View Plus (2960) at $317.14, rated 4.0 stars from 2,017 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Airthings View Plus (2960) at $312.16, rated 4.0 stars from 2,017 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $317.14, 4.0 stars (2,017 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
-- Best for Alexa: [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (284 reviews). A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.
+- Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $312.16, 4.0 stars (2,017 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
+- Best for Alexa: [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1), $67.99, 4.3 stars (284 reviews). A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.
 
 We pulled the smart indoor air quality monitors selling on Amazon and scored them on rating, review volume, and features: real NDIR CO2 sensors, PM2.5, radon, and smart home support.
 
@@ -21,14 +21,14 @@ We pulled the smart indoor air quality monitors selling on Amazon and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1) | $317.14 | 4.0 | 2017 | 91 | Best Overall |
-| 2 | [SwitchBot CO2 Detector (Meter Pro)](https://www.amazon.com/dp/B0DLN46519?tag=themisreviews-20&linkCode=ll1) | $59.48 | 4.2 | 1774 | 82 |  |
-| 3 | [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 284 | 82 | Best for Alexa |
+| 1 | [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1) | $312.16 | 4.0 | 2017 | 91 | Best Overall |
+| 2 | [SwitchBot CO2 Detector (Meter Pro)](https://www.amazon.com/dp/B0DLN46519?tag=themisreviews-20&linkCode=ll1) | $59.47 | 4.2 | 1774 | 82 |  |
+| 3 | [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.3 | 284 | 82 | Best for Alexa |
 | 4 | [SONOFF AirGuard CO2 SAWF-08P](https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1) | $49.90 | 4.3 | 217 | 82 |  |
 | 5 | [BREATHE Airmonitor Plus Gen 2](https://www.amazon.com/dp/B0CLYRBRSB?tag=themisreviews-20&linkCode=ll1) | $107.99 | 4.1 | 538 | 81 |  |
 | 6 | [Amazon Smart Air Quality Monitor](https://www.amazon.com/dp/B08W8KS8D3?tag=themisreviews-20&linkCode=ll1) | $51.99 | 4.2 | 5613 | 80 |  |
 | 7 | [SONOFF SAWF-07P](https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1) | $39.90 | 3.8 | 219 | 77 |  |
-| 8 | [GoveeLife H5106 PM2.5 monitor](https://www.amazon.com/dp/B0BZV1XG6Y?tag=themisreviews-20&linkCode=ll1) | $39.98 | 4.3 | 1062 | 75 |  |
+| 8 | [GoveeLife H5106 PM2.5 monitor](https://www.amazon.com/dp/B0BZV1XG6Y?tag=themisreviews-20&linkCode=ll1) | $45.99 | 4.3 | 1062 | 75 |  |
 | 9 | [Temtop M10+](https://www.amazon.com/dp/B0D1K7GNPM?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 177 | 74 |  |
 | 10 | [AprilAire ZAWTHCPV](https://www.amazon.com/dp/B0GRWHXJZT?tag=themisreviews-20&linkCode=ll1) | $164.39 | 4.2 | 37 | 68 |  |
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Airthings 2960 View Plus - Battery Powered Radon & Air Quality Monitor (PM, CO2, VOC, Humidity, Temp, Pressure)
 
-Price $317.14, 4.0 stars from 2017 Amazon reviews, score 91. 900+ bought in past month.
+Price $312.16, 4.0 stars from 2017 Amazon reviews, score 91. 900+ bought in past month.
 
 The monitor to get if radon is a concern, with nearly every other reading too.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $317.14
+- $312.16
 - 4.0 stars
 - Radon readings take days to settle
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-air-quality-monitors.html#B097YW5Q72
 
 SwitchBot CO2 Detector, Air Quality Monitor Indoor, CO2 Monitor for CO2/TEMP/Humidity, Portable Carbon Dioxide Detector for Home/Car/Office/Greenhouse
 
-Price $59.48, 4.2 stars from 1774 Amazon reviews, score 82. 1K+ bought in past month.
+Price $59.47, 4.2 stars from 1774 Amazon reviews, score 82. 1K+ bought in past month.
 
 A portable NDIR CO2 meter with a screen, for bedrooms and offices.
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-air-quality-monitors.html#B0DLN46519
 
 GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm
 
-Price $89.99, 4.3 stars from 284 Amazon reviews, score 82. 1K+ bought in past month.
+Price $67.99, 4.3 stars from 284 Amazon reviews, score 82. 1K+ bought in past month.
 
 A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.
 
@@ -111,7 +111,7 @@ Cons:
 
 - No PM2.5 or VOCs
 - Only 284 reviews
-- $89.99
+- $67.99
 
 Specs: measures: CO2, temperature, humidity; co2: NDIR; power: Not stated in bullets; app: App alerts, display alarm
 
@@ -231,13 +231,13 @@ Review: https://themisreviews.com/wifi-air-quality-monitors.html#B0G2W4FVQF
 
 GoveeLife Smart Air Quality Monitor with PM2.5 H5106, LED Display Wired
 
-Price $39.98, 4.3 stars from 1062 Amazon reviews, score 75. 1K+ bought in past month.
+Price $45.99, 4.3 stars from 1062 Amazon reviews, score 75. 1K+ bought in past month.
 
 A cheap PM2.5 monitor that can switch on a Govee air purifier.
 
 Pros:
 
-- $39.98
+- $45.99
 - Controls Govee purifiers
 - 4.3 stars, 1K+ bought in the past month
 
@@ -318,6 +318,7 @@ Usually not. Unless it's UL 2034 listed with a loud alarm, keep a real CO alarm 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

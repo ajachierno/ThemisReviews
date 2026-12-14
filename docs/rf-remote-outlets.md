@@ -2,7 +2,7 @@
 
 433 MHz plug-in outlets with handheld remotes: no Wi-Fi, app, or hub, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: 433 MHz RF; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: 433 MHz RF; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-remote-outlets.html  
 Data (JSON): https://themisreviews.com/rf-remote-outlets.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-remote-outlets.csv
 
 ## Quick answer
 
-Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (9,810 reviews). The outdoor pick: weatherproof, 15 A, and handles small motors.
 - Best Budget: [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1), $8.99, 4.7 stars (3,012 reviews). A 15 A remote outlet for heaters, fans, and bigger loads.
-- Best Whole-Room Kit: [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1), $26.99, 4.7 stars (29,957 reviews). The bigger BN-LINK kit, with a second remote.
+- Best Whole-Room Kit: [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1), $25.99, 4.7 stars (29,957 reviews). The bigger BN-LINK kit, with a second remote.
 
 We pulled the remote control outlet kits on Amazon and scored them on rating, review volume, and features: how many outlets and remotes come in the kit, range, and outdoor use.
 
@@ -23,12 +23,12 @@ We pulled the remote control outlet kits on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 9810 | 96 | Best Overall |
-| 2 | [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.7 | 29957 | 86 | Best Whole-Room Kit |
+| 2 | [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 29957 | 86 | Best Whole-Room Kit |
 | 3 | [BN-LINK Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B01NASZ0UM?tag=themisreviews-20&linkCode=ll1) | $16.14 | 4.7 | 24905 | 86 |  |
 | 4 | [Syantek Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B08MFBL8RZ?tag=themisreviews-20&linkCode=ll1) | $16.74 | 4.7 | 3976 | 86 |  |
-| 5 | [BN-LINK Mini Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B07CY8RSBF?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.6 | 7496 | 85 |  |
+| 5 | [BN-LINK Mini Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B07CY8RSBF?tag=themisreviews-20&linkCode=ll1) | $25.64 | 4.6 | 7496 | 85 |  |
 | 6 | [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1) | $8.99 | 4.7 | 3012 | 84 | Best Budget |
-| 7 | [TESSAN Remote Outlet Kit (3 outlets, magnetic remote)](https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1) | $25.49 | 4.6 | 498 | 80 |  |
+| 7 | [TESSAN Remote Outlet Kit (3 outlets, magnetic remote)](https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 498 | 80 |  |
 | 8 | [BN-LINK Remote Outlet (1 outlet + 1 remote)](https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.7 | 29957 | 77 |  |
 | 9 | [DEWENWILS Indoor Remote Control Outlet (compact)](https://www.amazon.com/dp/B07D2BY7VY?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 7906 | 77 |  |
 | 10 | [DEWENWILS Remote Control Outlet Switch (100 ft)](https://www.amazon.com/dp/B07HRD1GXP?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.7 | 5672 | 77 |  |
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B082TX3CV1
 
 BN-LINK Wireless Remote Control Outlet Switch, 100 ft Range, 5 Outlets + 2 Remotes, 10A, ETL & FCC Certified
 
-Price $26.99, 4.7 stars from 29957 Amazon reviews, score 86. 10K+ bought in past month.
+Price $25.99, 4.7 stars from 29957 Amazon reviews, score 86. 10K+ bought in past month.
 
 The bigger BN-LINK kit, with a second remote.
 
@@ -72,7 +72,7 @@ Pros:
 
 - 5 outlets and 2 remotes
 - 29,957 reviews
-- $26.99
+- $25.99
 
 Cons:
 
@@ -139,7 +139,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B08MFBL8RZ
 
 BN-LINK Mini Wireless Remote Control Outlet Switch, 5 Outlets + 2 Remotes, 10A
 
-Price $26.99, 4.6 stars from 7496 Amazon reviews, score 85. 6K+ bought in past month.
+Price $25.64, 4.6 stars from 7496 Amazon reviews, score 85. 6K+ bought in past month.
 
 Smaller outlets that don't block the socket next door.
 
@@ -153,7 +153,7 @@ Cons:
 
 - 10 A limit
 - Indoor only
-- $26.99
+- $25.64
 
 Specs: kit: 5 mini outlets, 2 remotes; range: Not stated in bullets; rating: 10 A / 1,250 W; extras: Compact
 
@@ -189,7 +189,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B09X2W2TRT
 
 TESSAN Remote Control Outlet Plug, Remote Light Switch Wireless, 100FT RF
 
-Price $25.49, 4.6 stars from 498 Amazon reviews, score 80. 5K+ bought in past month.
+Price $29.99, 4.6 stars from 498 Amazon reviews, score 80. 5K+ bought in past month.
 
 A pre-paired kit with a remote that sticks to the fridge.
 
@@ -201,7 +201,7 @@ Pros:
 
 Cons:
 
-- $25.49
+- $29.99
 - Only 498 reviews
 - Load rating isn't in the bullets
 
@@ -301,6 +301,7 @@ Not directly. An RF bridge, such as the ones on our RF bridges page, can learn t
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

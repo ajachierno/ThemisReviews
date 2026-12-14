@@ -2,7 +2,7 @@
 
 Wi-Fi IR blasters that bring TVs, ACs, and fans into your smart home, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ir-remotes.html  
 Data (JSON): https://themisreviews.com/wifi-ir-remotes.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ir-remotes.csv
 
 ## Quick answer
 
-Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,395 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,395 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
 - Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (223 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
@@ -29,7 +29,7 @@ We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored t
 | 5 | [BroadLink RM4C mini](https://www.amazon.com/dp/B0CNCKFZK9?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.2 | 320 | 74 |  |
 | 6 | [BroadLink RM mini 3](https://www.amazon.com/dp/B07K2DHXB6?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.0 | 1511 | 72 |  |
 | 7 | [MOES Wi-Fi Smart IR remote](https://www.amazon.com/dp/B07QH1X7PX?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 1255 | 69 |  |
-| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.2 | 55956 | 68 |  |
+| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.2 | 55956 | 68 |  |
 | 9 | [Frankever Wi-Fi IR blaster](https://www.amazon.com/dp/B07ZP5NQWF?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 690 | 67 |  |
 | 10 | [Xinji Wi-Fi Smart IR remote](https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 243 | 67 |  |
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07QH1X7PX
 
 SwitchBot Hub Mini Wi-Fi IR Blaster Universal Remote for TV and Air Conditioner, Alexa and Google Home
 
-Price $35.99, 4.2 stars from 55956 Amazon reviews, score 68. 300+ bought in past month.
+Price $27.99, 4.2 stars from 55956 Amazon reviews, score 68. 300+ bought in past month.
 
 The most-reviewed IR blaster, and it brings SwitchBot curtains and bots online too.
 
@@ -243,7 +243,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- $35.99
+- $27.99
 - IR only
 
 Specs: signals: IR; extras: Hub for SwitchBot Bluetooth devices; app: SwitchBot
@@ -321,6 +321,7 @@ IR covers most TVs and AC units. Some ceiling fans, shades, and outlets use radi
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

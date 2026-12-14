@@ -2,7 +2,7 @@
 
 Motorized shades, blind kits, and curtain tracks with app and voice control, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-blinds.html  
 Data (JSON): https://themisreviews.com/wifi-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $164.99, rated 4.4 stars from 837 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $139.99, rated 4.4 stars from 837 Amazon reviews (prices checked Dec 14, 2026).
 
-- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $164.99, 4.4 stars (837 reviews). The easiest way to automate the horizontal blinds you already own.
+- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (837 reviews). The easiest way to automate the horizontal blinds you already own.
 - Best Budget Motor: [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1), $99.00, 3.8 stars (33 reviews). Motorizes beaded-chain roller and zebra shades without replacing them.
 
 We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them on rating, review volume, and features. Several popular shades use a radio remote plus a Wi-Fi hub; the table shows which.
@@ -21,7 +21,7 @@ We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $164.99 | 4.4 | 837 | 85 | Best Overall |
+| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.4 | 837 | 85 | Best Overall |
 | 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $116.77 | 4.2 | 72 | 83 |  |
 | 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.5 | 40 | 83 |  |
 | 4 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.8 | 33 | 76 | Best Budget Motor |
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Blind Tilt Motorized Blinds Kit 3-Pack, Solar Powered, 2.4 GHz Wi-Fi Remote, Alexa, Google Home, Siri
 
-Price $164.99, 4.4 stars from 837 Amazon reviews, score 85. 800+ bought in past month.
+Price $139.99, 4.4 stars from 837 Amazon reviews, score 85. 800+ bought in past month.
 
 The easiest way to automate the horizontal blinds you already own.
 
@@ -49,7 +49,7 @@ Cons:
 
 - Tilt only, doesn't raise blinds
 - Bluetooth with a Wi-Fi hub
-- $164.99
+- $139.99
 
 Specs: type: Retrofit tilt motor for horizontal blinds; power: Solar + battery; hub: Hub Mini included
 
@@ -181,6 +181,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Make a mini-split, window, or portable AC smart, ranked from live Amazon data.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ac-controllers.html  
 Data (JSON): https://themisreviews.com/wifi-ac-controllers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ac-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Cielo Breez Max at $102.69, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Cielo Breez Max at $102.69, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $102.69, 4.6 stars (1,118 reviews). The most connected AC controller, and it can group units into zones.
 - Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $61.20, 4.5 stars (742 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.

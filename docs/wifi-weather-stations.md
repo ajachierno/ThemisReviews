@@ -2,7 +2,7 @@
 
 Backyard weather stations that upload to the internet and your phone, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-weather-stations.html  
 Data (JSON): https://themisreviews.com/wifi-weather-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). The best-known home weather station, and a Home Assistant favorite.
 - Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $127.49, 4.2 stars (580 reviews). A cheaper Ambient station with wind and rain.
@@ -25,10 +25,10 @@ We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review
 | 2 | [Ambient Weather WS-2000](https://www.amazon.com/dp/B07GRBY9NP?tag=themisreviews-20&linkCode=ll1) | $254.99 | 4.4 | 3016 | 95 |  |
 | 3 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $127.49 | 4.2 | 580 | 88 | Best Budget |
 | 4 | [Tempest Weather System](https://www.amazon.com/dp/B0868WY7NY?tag=themisreviews-20&linkCode=ll1) | $296.65 | 4.2 | 2249 | 87 |  |
-| 5 | [AcuRite Iris 5-in-1 with Wi-Fi](https://www.amazon.com/dp/B07D9D6CXW?tag=themisreviews-20&linkCode=ll1) | $133.17 | 4.0 | 3020 | 86 |  |
+| 5 | [AcuRite Iris 5-in-1 with Wi-Fi](https://www.amazon.com/dp/B07D9D6CXW?tag=themisreviews-20&linkCode=ll1) | $136.68 | 4.0 | 3020 | 86 |  |
 | 6 | [VEVOR 7-in-1 Wi-Fi Weather Station](https://www.amazon.com/dp/B0FM3CVKNL?tag=themisreviews-20&linkCode=ll1) | $100.90 | 4.1 | 401 | 84 |  |
 | 7 | [Sainlogic 12-in-1 Dual-Band Wi-Fi Weather Station](https://www.amazon.com/dp/B0H7RQPHBR?tag=themisreviews-20&linkCode=ll1) | $129.97 | 4.3 | 1087 | 81 |  |
-| 8 | [Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)](https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.3 | 518 | 81 |  |
+| 8 | [Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)](https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.3 | 518 | 81 |  |
 | 9 | [La Crosse Technology Professional Smart Wi-Fi Weather Station](https://www.amazon.com/dp/B0BL53M5HR?tag=themisreviews-20&linkCode=ll1) | $211.99 | 4.2 | 1417 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B0868WY7NY
 
 AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)
 
-Price $133.17, 4.0 stars from 3020 Amazon reviews, score 86. 2K+ bought in past month.
+Price $136.68, 4.0 stars from 3020 Amazon reviews, score 86. 2K+ bought in past month.
 
 AcuRite's popular 5-in-1, connected to Weather Underground.
 
@@ -159,7 +159,7 @@ Cons:
 
 - 4.0 stars
 - No solar sensor
-- $133.17
+- $136.68
 
 Specs: sensors: Wind, rain, temperature, humidity; display: Display; online: Weather Underground; power: Not stated in bullets
 
@@ -221,7 +221,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B0H7RQPHBR
 
 Sainlogic 5GHz/2.4GHz WiFi Weather Station with Hurricane Tracking
 
-Price $169.99, 4.3 stars from 518 Amazon reviews, score 81. 200+ bought in past month.
+Price $179.99, 4.3 stars from 518 Amazon reviews, score 81. 200+ bought in past month.
 
 Works on 5 GHz Wi-Fi as well as 2.4 GHz.
 
@@ -233,7 +233,7 @@ Pros:
 
 Cons:
 
-- $169.99
+- $179.99
 - Only 518 reviews
 - Forecast service details aren't in the bullets
 
@@ -283,6 +283,7 @@ Most use an indoor display or small gateway that receives the outdoor sensor by 
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

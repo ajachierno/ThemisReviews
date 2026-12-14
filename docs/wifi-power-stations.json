@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Power stations",
- "data_captured": "2026-12-13",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-14",
+ "updated": "2026-12-14",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-13",
-  "lead": "Our top pick is the EcoFlow DELTA 3 Classic at $529.00, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 13, 2026).",
+  "as_of": "2026-12-14",
+  "lead": "Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 14, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FQVC4RF5",
     "name": "EcoFlow DELTA 3 Classic",
-    "price": 529.0,
+    "price": 510.98,
     "rating": 4.7,
     "reviews_count": 1482,
     "reason": "EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0C1SMJTDT",
-    "name": "BLUETTI AC180",
-    "price": 499.0,
-    "rating": 4.5,
-    "reviews_count": 1958,
-    "reason": "A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.",
-    "amazon_url": "https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0F42CSQWG",
+    "name": "BLUETTI Elite 100 V2",
+    "price": 498.99,
+    "rating": 4.4,
+    "reviews_count": 748,
+    "reason": "A quiet 1 kWh unit that doubles as a UPS for your router and PC.",
+    "amazon_url": "https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Home Backup",
@@ -75,17 +75,17 @@
    "label": "Best Overall",
    "asin": "B0FQVC4RF5",
    "name": "EcoFlow DELTA 3 Classic",
-   "price": 529.0,
-   "why": "Highest score on the page (97): 4.7 stars from 1,482 reviews, $529.00.",
+   "price": 510.98,
+   "why": "Highest score on the page (97): 4.7 stars from 1,482 reviews, $510.98.",
    "amazon_url": "https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0C1SMJTDT",
-   "name": "BLUETTI AC180",
-   "price": 499.0,
-   "why": "Highest score (89) among the cheapest third of picks (up to $499.00 each): 4.5 stars from 1,958 reviews, $499.00.",
-   "amazon_url": "https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0F42CSQWG",
+   "name": "BLUETTI Elite 100 V2",
+   "price": 498.99,
+   "why": "Highest score (95) among the cheapest third of picks (up to $498.99 each): 4.4 stars from 748 reviews, $498.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Backup",
@@ -104,7 +104,7 @@
    "name": "EF ECOFLOW Portable Power Station Delta 3 Classic, 1024Wh 1800W AC",
    "brand": "EcoFlow",
    "model": "DELTA 3 Classic",
-   "price": 529.0,
+   "price": 510.98,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1482,
@@ -127,7 +127,7 @@
     "Charging schedules"
    ],
    "cons": [
-    "$529.00",
+    "$510.98",
     "EcoFlow app",
     "1,482 reviews"
    ],
@@ -202,12 +202,14 @@
    "name": "BLUETTI Elite 100 V2 Portable Power Station for Camping 1024Wh 1800W",
    "brand": "BLUETTI",
    "model": "Elite 100 V2",
-   "price": 549.0,
+   "price": 498.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 748,
    "score": 95,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "BLUETTI app",
    "works_without": {
@@ -223,7 +225,7 @@
     "Remote control from the app"
    ],
    "cons": [
-    "$549.00",
+    "$498.99",
     "Heavier than the mini",
     "App needed for some settings"
    ],
@@ -254,9 +256,7 @@
    "rating": 4.5,
    "reviews_count": 1958,
    "score": 89,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "BLUETTI app",
    "works_without": {
@@ -439,7 +439,7 @@
    "name": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
    "brand": "BLUETTI",
    "model": "Elite 100 mini",
-   "price": 429.99,
+   "price": 399.98,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 20,
@@ -455,7 +455,7 @@
    "bought_last_month": "4K+ bought in past month",
    "verdict": "1 kWh in a small vertical box, ideal for keeping a CPAP or network running.",
    "pros": [
-    "$429.99",
+    "$399.98",
     "10 ms UPS",
     "6,000+ cycles"
    ],
@@ -497,6 +497,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-14",
+   "notes": [
+    "New Best Budget: BLUETTI Elite 100 V2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

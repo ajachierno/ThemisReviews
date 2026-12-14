@@ -2,7 +2,7 @@
 
 Panel-mounted monitors that show what your home and each circuit use, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-energy-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-energy-monitors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-energy-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 239 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 239 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (239 reviews). Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
 - Best Budget: [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.5 stars (247 reviews). Whole-home totals for $99.99, with room to add circuit sensors later.
-- Best for Home Assistant: [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1), $169.99, 4.3 stars (85 reviews). Local monitoring of 18 circuits at ±1% precision, per the listing.
+- Best for Home Assistant: [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1), $159.99, 4.3 stars (85 reviews). Local monitoring of 18 circuits at ±1% precision, per the listing.
 
 We pulled the whole-home energy monitors on Amazon and scored them on rating, review volume, and features: circuit-level sensors, local control, and Home Assistant support.
 
@@ -25,7 +25,7 @@ We pulled the whole-home energy monitors on Amazon and scored them on rating, re
 | 1 | [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.4 | 239 | 91 | Best Overall |
 | 2 | [Emporia Vue 3 with 16 circuit sensors](https://www.amazon.com/dp/B0C79PNK84?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.6 | 922 | 89 |  |
 | 3 | [Emporia Vue 3 with 8 circuit sensors](https://www.amazon.com/dp/B0C79TVH4Y?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.6 | 338 | 89 |  |
-| 4 | [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.3 | 85 | 89 | Best for Home Assistant |
+| 4 | [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.3 | 85 | 89 | Best for Home Assistant |
 | 5 | [Refoss EM16P](https://www.amazon.com/dp/B0DJNV3GPR?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 198 | 88 |  |
 | 6 | [Meross Smart Home Energy Monitor](https://www.amazon.com/dp/B0FSZYR7V4?tag=themisreviews-20&linkCode=ll1) | $159.98 | 4.4 | 197 | 86 |  |
 | 7 | [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 247 | 79 | Best Budget |
@@ -116,7 +116,7 @@ Review: https://themisreviews.com/wifi-energy-monitors.html#B0C79TVH4Y
 
 Refoss Smart Home Energy Monitor with 16 60A Circuit Sensor, Local Control
 
-Price $169.99, 4.3 stars from 85 Amazon reviews, score 89. 400+ bought in past month.
+Price $159.99, 4.3 stars from 85 Amazon reviews, score 89. 400+ bought in past month.
 
 Local monitoring of 18 circuits at ±1% precision, per the listing.
 
@@ -132,7 +132,7 @@ Cons:
 
 - Only 85 reviews
 - 4.3 stars
-- $169.99
+- $159.99
 
 Specs: sensors: 16 x 60 A (18 circuits total); local: Web UI, open API, MQTT, WebSocket; solar: Yes; cert: Not stated in bullets
 
@@ -286,6 +286,7 @@ Many monitors can track solar production and net metering with extra sensors. Ch
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon. New Best for Home Assistant: Refoss Monitor with 16 x 60 A sensors.

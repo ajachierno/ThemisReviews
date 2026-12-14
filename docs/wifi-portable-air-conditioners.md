@@ -2,7 +2,7 @@
 
 Portable air conditioners with Wi-Fi app and voice control, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-portable-air-conditioners.html  
 Data (JSON): https://themisreviews.com/wifi-portable-air-conditioners.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-portable-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $499.99, rated 4.6 stars from 94 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $499.99, rated 4.6 stars from 94 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1), $499.99, 4.6 stars (94 reviews). Self-evaporating, so you rarely drain it.
 - Best Budget: [BLACK+DECKER BPACT12WT 12,000 BTU](https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1), $399.99, 4.1 stars (7,509 reviews). The mid-size BLACK+DECKER for bedrooms and offices.

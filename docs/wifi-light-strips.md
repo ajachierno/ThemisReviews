@@ -2,7 +2,7 @@
 
 Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-light-strips.html  
 Data (JSON): https://themisreviews.com/wifi-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 14, 2026).
 
 - Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $79.99, 4.4 stars (662 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 - Best Budget: [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1), $16.19, 4.4 stars (8,490 reviews). A long, cheap Wi-Fi strip with a remote and voice control.
@@ -28,7 +28,7 @@ We pulled the best-selling Wi-Fi LED light strips on Amazon and scored them on r
 | 3 | [Govee RGBIC Neon Rope 10 ft](https://www.amazon.com/dp/B0BXNCRPS1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.5 | 995 | 84 |  |
 | 4 | [Tapo L930-5 RGBWIC](https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1) | $27.99 | 3.8 | 412 | 84 | Best for Apple Home |
 | 5 | [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1) | $16.19 | 4.4 | 8490 | 81 | Best Budget |
-| 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 25378 | 80 |  |
+| 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $16.98 | 4.3 | 25378 | 80 |  |
 | 7 | [hyrion 100 ft Wi-Fi strip](https://www.amazon.com/dp/B09JB9YMT2?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 11663 | 80 |  |
 | 8 | [Govee RGB strip 16.4 ft](https://www.amazon.com/dp/B07N1CMGQQ?tag=themisreviews-20&linkCode=ll1) | $19.98 | 4.5 | 62028 | 77 |  |
 | 9 | [Kasa KL400L5](https://www.amazon.com/dp/B09BG9B2JQ?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 5211 | 76 |  |
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-light-strips.html#B0CFQRCSQ1
 
 DAYBETTER Smart Wi-Fi LED Strip Lights 100 ft, Tuya App, Alexa and Google Assistant
 
-Price $18.99, 4.3 stars from 25378 Amazon reviews, score 80. 3K+ bought in past month.
+Price $16.98, 4.3 stars from 25378 Amazon reviews, score 80. 3K+ bought in past month.
 
 The Tuya version, so it joins a Smart Life setup and Home Assistant's Tuya integration.
 
@@ -192,7 +192,7 @@ Cons:
 
 - RGB only
 - 4.3 stars
-- $18.99
+- $16.98
 
 Specs: length: 100 ft; color: RGB; control: Tuya app, Alexa, Google; extras: Music sync, no hub
 
@@ -297,6 +297,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon. Dropped Cync GE Cync strip (Matter). New Best Budget: DAYBETTER 100 ft Wi-Fi strip.
