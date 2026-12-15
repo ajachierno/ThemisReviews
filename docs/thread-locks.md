@@ -24,13 +24,13 @@ We pulled the smart locks on Amazon whose listings name Thread and scored them o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 10413 | 81 | Best Overall |
 | 2 | [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.1 | 512 | 79 | Best Hands-Free |
-| 3 | [Philips Smart Lock (Matter over Thread)](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 77 |  |
+| 3 | [Philips Smart Lock (Matter over Thread)](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 78 |  |
 | 4 | [ULTRALOQ Bolt Mission (UWB)](https://www.amazon.com/dp/B0H1LG78QW?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.2 | 1352 | 74 |  |
-| 5 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $129.00 | 3.5 | 93 | 73 |  |
+| 5 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $129.00 | 3.5 | 93 | 74 |  |
 | 6 | [Schlage Sense Pro (UWB)](https://www.amazon.com/dp/B0GZWVC674?tag=themisreviews-20&linkCode=ll1) | $338.74 | 3.4 | 77 | 72 |  |
-| 7 | [Aqara Smart Lock with Handle U300](https://www.amazon.com/dp/B0FXWGYDQW?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.8 | 92 | 69 |  |
+| 7 | [Aqara Smart Lock with Handle U300](https://www.amazon.com/dp/B0FXWGYDQW?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.8 | 92 | 70 |  |
 | 8 | [Yale Smart Lock Deadbolt with Matter](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $152.99 | 3.5 | 315 | 68 |  |
-| 9 | [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1) | $199.00 | 3.6 | 102 | 66 | Best Retrofit |
+| 9 | [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1) | $199.00 | 3.6 | 102 | 67 | Best Retrofit |
 | 10 | [Level Lock Pro](https://www.amazon.com/dp/B0FKLBYHD2?tag=themisreviews-20&linkCode=ll1) | $349.00 | 3.9 | 175 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/thread-locks.html#B0FRS6T6HL
 
 Philips Smart Lock, Matter over Thread, Fingerprint and Touchscreen Keypad Deadbolt with Auto Lock
 
-Price $99.99, 4.3 stars from 53 Amazon reviews, score 77.
+Price $99.99, 4.3 stars from 53 Amazon reviews, score 78.
 
 A sleek touchscreen fingerprint lock on Matter over Thread.
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/thread-locks.html#B0H1LG78QW
 
 Kwikset Aura Reach Smart Lock, Matter over Thread and Bluetooth Keyless Entry Deadbolt, Satin Nickel
 
-Price $129.00, 3.5 stars from 93 Amazon reviews, score 73. 100+ bought in past month.
+Price $129.00, 3.5 stars from 93 Amazon reviews, score 74. 100+ bought in past month.
 
 A BHMA-certified Kwikset that wakes as you approach and can unlock by geofence.
 
@@ -200,7 +200,7 @@ Review: https://themisreviews.com/thread-locks.html#B0GZWVC674
 
 Aqara Smart Lock with Handle U300, Apple Home Key, Smart Lever Lock, Black
 
-Price $199.99, 3.8 stars from 92 Amazon reviews, score 69. 500+ bought in past month.
+Price $199.99, 3.8 stars from 92 Amazon reviews, score 70. 500+ bought in past month.
 
 A lever-handle smart lock for side doors and offices.
 
@@ -254,7 +254,7 @@ Review: https://themisreviews.com/thread-locks.html#B0BCGH7D8H
 
 Level Bolt Smart Deadbolt - Make Your Lock Smart, Keep Your Keys & Hardware
 
-Price $199.00, 3.6 stars from 102 Amazon reviews, score 66. 500+ bought in past month.
+Price $199.00, 3.6 stars from 102 Amazon reviews, score 67. 500+ bought in past month.
 
 Replaces only the bolt, so nothing changes on the outside of your door.
 

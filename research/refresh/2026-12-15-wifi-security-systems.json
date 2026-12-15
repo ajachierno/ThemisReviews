@@ -4,9 +4,9 @@
   "byline": "Visit the Ring Store",
   "price": "$329.99",
   "rating": "4.6 out of 5 stars",
-  "reviews": "(6,474)",
+  "reviews": "(6,478)",
   "bought": "2K+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"ATVPDKIKX0DER\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B08YMBQJ49\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Amazon.com",
   "image": "https://m.media-amazon.com/images/I/71r9c8WvxPL._SL1500_.jpg",
   "bullets": [
@@ -18,20 +18,18 @@
    "Better with Alexa - Arm and disarm your Ring Alarm using only your voice with a Ring Protect subscription (sold separately)."
   ],
   "specs": {},
-  "first_available": null,
+  "first_available": "June 9, 2021",
   "asin": "B08YMBQJ49",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
  },
  "B07C38HT49": {
   "title": "SimpliSafe 8 Piece Wireless Home Security System - Optional 24/7 Professional Monitoring - No Contract - Compatible with Alexa and Google Assistant , White",
   "byline": null,
   "price": "$131.99",
   "rating": "4.5 out of 5 stars",
-  "reviews": "(2,709)",
+  "reviews": "(2,717)",
   "bought": "1K+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"ATVPDKIKX0DER\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B07C38HT49\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Amazon.com",
   "image": "https://m.media-amazon.com/images/I/61bDb5ohttL._AC_SL1500_.jpg",
   "bullets": [
@@ -54,16 +52,14 @@
   },
   "first_available": null,
   "asin": "B07C38HT49",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
  },
  "B083KC44TG": {
   "title": "eufy Security 5-Piece Home Alarm Kit, Home Security System",
   "byline": null,
   "price": "$259.99",
   "rating": "4.3 out of 5 stars",
-  "reviews": "(1,234)",
+  "reviews": "(1,233)",
   "bought": null,
   "availability": "In Stock",
   "seller": "Anker EufyHome",
@@ -80,9 +76,7 @@
   },
   "first_available": null,
   "asin": "B083KC44TG",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
  },
  "B0D3LC2HNV": {
   "title": "LWOHSI PG108 Alarm System for Home Security,WiFi+GSM 4G DIY Alarm Kit with Phone APP Alert, Door/Window Sensor, Remote, Compatible with Alexa and Google for House, Apartment",
@@ -110,18 +104,16 @@
   },
   "first_available": null,
   "asin": "B0D3LC2HNV",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
  },
  "B0CZLL7BPT": {
   "title": "15-Piece WiFi Home Security System, DIY Wireless Alarm Kit, No Subscription",
   "byline": "Visit the tolviviov Store",
   "price": "$114.99",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(930)",
+  "reviews": "(933)",
   "bought": "100+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"AMEYGMZN0DBBJ\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0CZLL7BPT\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "tolviviov Direct",
   "image": "https://m.media-amazon.com/images/I/71zJlutdgKL._AC_SL1500_.jpg",
   "bullets": [
@@ -140,16 +132,14 @@
   },
   "first_available": null,
   "asin": "B0CZLL7BPT",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
  },
  "B0GQNT6SD7": {
   "title": "ADT Blu Home Security System Starter Kit, DIY Home Alarm System, ADT+ App",
   "byline": "Visit the ADT Blu Store",
   "price": "$249.00",
-  "rating": "3.4 out of 5 stars",
-  "reviews": "(49)",
+  "rating": "3.5 out of 5 stars",
+  "reviews": "(54)",
   "bought": null,
   "availability": "In Stock",
   "seller": "ADT Home Security",
@@ -170,8 +160,59 @@
   },
   "first_available": null,
   "asin": "B0GQNT6SD7",
-  "captured": "2026-12-15",
-  "rating_captured": "2026-12-05",
-  "price_source": "creators_api"
+  "captured": "2026-12-15"
+ },
+ "B08HSVCB5M": {
+  "title": "Ring Alarm Pro (newest model)",
+  "byline": "Visit the Ring Store",
+  "price": "$34.99",
+  "rating": "4.4 out of 5 stars",
+  "reviews": "(1,717)",
+  "bought": null,
+  "availability": "P.when(\"A\", \"load\").execute(\"aod-assets-loaded\", function(A){\n        function logAssetsNotLoaded() {\n            if (window.ueLogError) {\n                var customError = { message: 'Failed to load AOD assets for WDG: vdo_devices_display_on_website, Device: web' };\n                var additionalInfo = {\n                    logLevel : 'ERROR',\n                    attribution : 'aod_assets_not_loaded'\n                };\n                ueLogError (customError, additionalInfo);\n            }\n            if (window.ue && window.ue.count) {\n                window.ue.count(\"aod-assets-not-loaded\", 1);\n            }\n        }\n\n        function verifyAssetsLoaded() {\n            var assetsLoadedPageState = A.state('aod:assetsLoaded');\n            var logAssetsNotLoadedState = A.state('aod:logAssetsNotLoaded');\n\n            if((assetsLoadedPageState == null || !assetsLoadedPageState.isAodAssetsLoaded)\n                && (logAssetsNotLoadedState == null || !logAssetsNotLoadedState.isAodAssetsNotLoadedLogged)) {\n                A.state('aod:logAssetsNotLoaded', {isAodAssetsNotLoadedLogged: true});\n                logAssetsNotLoaded();\n            }\n        }\n\n        setTimeout(verifyAssetsLoaded, 50000)\n    });\n                     Currently unavailable.                     We don't know when or if this item will be back in stock.",
+  "seller": null,
+  "image": "https://m.media-amazon.com/images/I/71314+bJW5L._SL1500_.jpg",
+  "bullets": [
+   "Ring’s best home security system with built-in eero Wi-Fi 6 router to help protect against break-ins, and more. Plus, Alarm Pro ensures your connected home runs on a secure mesh wifi network.",
+   "Customizable home protection. This kit includes one Alarm Pro Base Station, two Keypads, eight Contact Sensors for windows/doors, two Motion Detectors for hallways/rooms, and one Alarm Range Extender. Cover more rooms and detect more threats when you add Alarm Sensors, and eero 6 extenders, all sold separately, at any time.",
+   "Fast and secure internet. Helps keep your devices connected with reliable wifi with speeds up to 900 mbps and covers up to 1,500 sq. ft. Create a secure network with optional online threat protection.",
+   "Easy installation. Everything you need for installation is in the box. Simply plug-in the Pro Base Station, set up via the Ring and eero Apps, and place your sensors in your ideal locations.",
+   "More peace of mind. Subscribe to a compatible Ring Protect Plan (sold separately) to Arm your Alarm from anywhere, keep your system online if the Wi-Fi goes down, and more. Plus, get 24/7 Professional Monitoring for emergency police, fire and medical response, and more.",
+   "Do even more with Ring Alarm Pro - Connect Alarm Glass Break Sensor, Alarm Smoke & CO Listener, Alarm Flood & Freeze Sensor, Security Cameras, Video Doorbells, Ring Smart Lighting, and more, to secure every corner of your home.",
+   "Better with Alexa - Arm and disarm your Ring Alarm using only your voice with a Ring Protect subscription (sold separately)."
+  ],
+  "specs": {},
+  "first_available": "September 28, 2021",
+  "asin": "B08HSVCB5M",
+  "captured": "2026-12-15"
+ },
+ "B08LKXCL65": {
+  "title": "WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors",
+  "byline": "Visit the tolviviov Store",
+  "price": "$59.99",
+  "rating": "4.2 out of 5 stars",
+  "reviews": "(4,192)",
+  "bought": null,
+  "availability": "In Stock",
+  "seller": "tolviviov Direct",
+  "image": "https://m.media-amazon.com/images/I/71e3gJyiIBL._AC_SL1500_.jpg",
+  "bullets": [
+   "WIFI Network: WIFI connection, Only works on 2.4GHz WiFi network, does NOT support 5GHz WiFi networks.",
+   "SMART ALARM SYSTEM for Home: tolviviov Alarm Security System is an affordable solution for your apartment security. You have full control over the door alarms for home security through your smartphone and get instant notifications of alarms alert in your house or apartment.",
+   "CUSTOMIZATION: You can add extra door and window sensors, motion detectors, wireless doorbell, and water detectors to different rooms in your home security systems;It supports expansion of up to 20 sensors and 5 remote controls/keypads, which can be added to the WiFi alarm station.",
+   "DIY INSTALLATION: Easily set up tolviviov Wireless Home Security System in minutes without tools. The wireless connection devices does not damage the wall. The alarm station should ALWAYS CONNECT to AC adapter. The backup battery works for 8 hours, only as an emergency battery.",
+   "VOICE CONTROL: Your tolviviov Home Alarm System can be easily controlled by Away, Disarm, and Home modes with your voice.",
+   "ALPHA WIRELESS SECURITY SYSTEM: A smart way to protect your house with tolviviov Smart Home Security System. 8-piece kit includes the 1 alarm siren station, 5 windows & door sensors and 2 remote controls. No contracts and No subscription fee."
+  ],
+  "specs": {
+   "Brand": "tolviviov",
+   "Color": "Grey-8pack",
+   "Power Source": "Battery Powered",
+   "Compatible Devices": "Smartphone",
+   "Item dimensions L x W x H": "9.06 x 6.69 x 1.97 inches"
+  },
+  "first_available": null,
+  "asin": "B08LKXCL65",
+  "captured": "2026-12-15"
  }
 }

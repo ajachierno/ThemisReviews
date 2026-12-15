@@ -22,7 +22,7 @@ We pulled the universal remotes on Amazon and scored them on rating, review volu
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1) | $73.49 | 4.2 | 5377 | 87 | Best Overall |
-| 2 | [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1) | $359.99 | 4.1 | 90 | 77 | Best for Home Assistant |
+| 2 | [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1) | $359.99 | 4.1 | 90 | 78 | Best for Home Assistant |
 | 3 | [SofaBaton X1S](https://www.amazon.com/dp/B0CTH5HGGT?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.6 | 486 | 69 |  |
 | 4 | [SwitchBot Universal Remote with Hub 3](https://www.amazon.com/dp/B0FT3F7ZGZ?tag=themisreviews-20&linkCode=ll1) | $142.49 | 3.3 | 29 | 68 |  |
 
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/wifi-universal-remotes.html#B0CXJC5ZZT
 
 SofaBaton X2 Universal Remote with Hub & Charing Dock & APP & Touchscreen
 
-Price $359.99, 4.1 stars from 90 Amazon reviews, score 77. 100+ bought in past month.
+Price $359.99, 4.1 stars from 90 Amazon reviews, score 78. 100+ bought in past month.
 
 A touchscreen home theater remote that doubles as a Home Assistant controller.
 

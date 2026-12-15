@@ -61,7 +61,7 @@ PAGES = {
         "Zigbee bulbs for Hue bridges, Echo hubs, and open Zigbee hubs, ranked.",
         "We pulled the Zigbee smart bulbs selling on Amazon and scored them on rating, review volume, and features: full color, brightness, and open Zigbee pairing. Zigbee bulbs also strengthen your Zigbee mesh.",
         8000, BULB_GUIDE),
-    "wifi-bulbs": _p("bulbs", "Smart bulbs", "bulb", "The 10 Best Wi-Fi Smart Bulbs",
+    "wifi-bulbs": _p("bulbs", "Smart bulbs", "bulb", "The Best Wi-Fi Smart Bulbs",
         "No-hub smart bulbs that connect straight to your router.",
         "We pulled the best-selling Wi-Fi smart bulbs on Amazon and scored them on rating, review volume, and features: full color, brightness, and voice assistant support. Wi-Fi bulbs with Matter are on our Matter page.",
         28000, BULB_GUIDE),

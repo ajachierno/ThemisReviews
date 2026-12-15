@@ -28,7 +28,7 @@ We pulled the Matter smart locks selling on Amazon and scored them on rating, re
 | 4 | [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.0 | 697 | 75 | Best Budget Home Key |
 | 5 | [TCL Palm vein deadbolt](https://www.amazon.com/dp/B0GX14GPT3?tag=themisreviews-20&linkCode=ll1) | $169.99 | 5.0 | 11 | 75 |  |
 | 6 | [Kwikset Halo Select](https://www.amazon.com/dp/B0DJPTB7KG?tag=themisreviews-20&linkCode=ll1) | $209.00 | 3.9 | 298 | 74 |  |
-| 7 | [Philips Matter over Thread lock](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 72 |  |
+| 7 | [Philips Matter over Thread lock](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 73 |  |
 | 8 | [Yale Smart Lock with Matter (Google)](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $152.99 | 3.5 | 315 | 62 |  |
 | 9 | [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1) | $199.00 | 3.6 | 102 | 60 |  |
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/matter-locks.html#B0DJPTB7KG
 
 Philips Smart Lock, Matter over Thread, Fingerprint and Touchscreen Keypad Deadbolt with Auto Lock
 
-Price $99.99, 4.3 stars from 53 Amazon reviews, score 72.
+Price $99.99, 4.3 stars from 53 Amazon reviews, score 73.
 
 A touchscreen fingerprint deadbolt with Matter over Thread, for $99.99.
 

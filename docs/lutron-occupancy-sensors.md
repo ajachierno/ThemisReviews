@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/lutron-occupancy-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 965 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 968 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (965 reviews). Walk in and the lights come on; leave and they go off.
+- Best Overall: [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (968 reviews). Walk in and the lights come on; leave and they go off.
 - Best for Bedrooms: [Lutron Caseta Vacancy Sensor (manual on, auto off)](https://www.amazon.com/dp/B084CMP3Q6?tag=themisreviews-20&linkCode=ll1), $54.95, 4.1 stars (26 reviews). Only turns lights off, so nobody gets blinded at night.
 
 We pulled Lutron's Caseta occupancy and vacancy sensors on Amazon and scored them on rating, review volume, and features.
@@ -21,7 +21,7 @@ We pulled Lutron's Caseta occupancy and vacancy sensors on Amazon and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.5 | 965 | 96 | Best Overall |
+| 1 | [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.5 | 968 | 96 | Best Overall |
 | 2 | [Lutron Caseta Vacancy Sensor (manual on, auto off)](https://www.amazon.com/dp/B084CMP3Q6?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.1 | 26 | 56 | Best for Bedrooms |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lutron Caseta Smart Lighting Auto On/Off Wireless Occupancy Motion Sensor
 
-Price $54.95, 4.5 stars from 965 Amazon reviews, score 96. 500+ bought in past month.
+Price $54.95, 4.5 stars from 968 Amazon reviews, score 96. 500+ bought in past month.
 
 Walk in and the lights come on; leave and they go off.
 
@@ -96,6 +96,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-01: Prices, ratings, and review counts refreshed from Amazon.

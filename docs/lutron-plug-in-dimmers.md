@@ -2,7 +2,7 @@
 
 Caseta plug-in lamp dimmers and switches, ranked.
 
-Data captured 2026-12-05 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-plug-in-dimmers.html  
 Data (JSON): https://themisreviews.com/lutron-plug-in-dimmers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/lutron-plug-in-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $232.17, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 5, 2026).
+Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $232.17, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1), $232.17, 4.4 stars (79 reviews). Two lamp dimmers plus the hub, for a living room and bedroom.
 - Best Starter Kit: [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1), $114.95, 4.6 stars (147 reviews). Everything to start a Caseta system with a lamp, no wiring at all.
-- Best Outdoor: [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1), $94.95, 4.6 stars (140 reviews). Caseta's reliability for patio lights and fountains.
+- Best Outdoor: [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1), $94.95, 4.6 stars (143 reviews). Caseta's reliability for patio lights and fountains.
 
 We pulled Lutron's Caseta plug-in lamp dimmers and switches on Amazon and scored them on rating, review volume, and features.
 
@@ -24,8 +24,8 @@ We pulled Lutron's Caseta plug-in lamp dimmers and switches on Amazon and scored
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1) | $232.17 | 4.4 | 79 | 86 | Best Overall |
 | 2 | [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1) | $114.95 | 4.6 | 147 | 85 | Best Starter Kit |
-| 3 | [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1) | $94.95 | 4.6 | 140 | 81 | Best Outdoor |
-| 4 | [Lutron Caseta Lamp Dimmer Kit (dimmer + Pico)](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.7 | 1829 | 80 |  |
+| 3 | [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1) | $94.95 | 4.6 | 143 | 81 | Best Outdoor |
+| 4 | [Lutron Caseta Lamp Dimmer Kit (dimmer + Pico)](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.7 | 1832 | 80 |  |
 | 5 | [Lutron Caseta Plug-in Lamp Dimmer](https://www.amazon.com/dp/B00KHSXB60?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.7 | 1426 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/lutron-plug-in-dimmers.html#B0777TC8QZ
 
 Lutron Caseta Smart Outdoor Plug & Remote for Lights (Smart Hub Required)
 
-Price $94.95, 4.6 stars from 140 Amazon reviews, score 81. 400+ bought in past month.
+Price $94.95, 4.6 stars from 143 Amazon reviews, score 81. 500+ bought in past month.
 
 Caseta's reliability for patio lights and fountains.
 
@@ -115,7 +115,7 @@ Review: https://themisreviews.com/lutron-plug-in-dimmers.html#B08Z4HK39S
 
 Lutron Caseta Smart Lamp Dimmer Kit; Plug-In Dimmer & Pico Wireless Remote
 
-Price $54.95, 4.7 stars from 1829 Amazon reviews, score 80. 1K+ bought in past month.
+Price $54.95, 4.7 stars from 1832 Amazon reviews, score 80. 1K+ bought in past month.
 
 A lamp dimmer and a remote that work together right out of the box.
 
@@ -124,7 +124,7 @@ Works with: Apple Home, Google Home, Amazon Alexa, SmartThings, Home Assistant
 Pros:
 
 - Pico remote included
-- 4.7 stars from 1,829 reviews
+- 4.7 stars from 1,832 reviews
 - Works without the bridge
 
 Cons:
@@ -181,6 +181,7 @@ Dimmable LED and incandescent bulbs. Check the wattage limit on the listing.
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-27: Prices, ratings, and review counts refreshed from Amazon.

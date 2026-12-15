@@ -110,7 +110,7 @@ Pros:
 Cons:
 
 - Single-pole only, not for 3-way
-- 3.6-star rating
+- 3.7-star rating
 - The power LED is only adjustable through the SmartLife hub
 
 Specs: neutral: Not needed; three way text: No (single pole only); hub: Any Zigbee 3.0 hub; style: Rocker paddle; extras: Adjustable night light

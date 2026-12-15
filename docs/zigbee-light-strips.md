@@ -30,8 +30,8 @@ We pulled the Zigbee light strips and LED strip controllers on Amazon, mostly Ph
 | 5 | [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1) | $69.79 | 4.3 | 1248 | 82 | Best Budget |
 | 6 | [Philips Hue Outdoor Lightstrip 7 ft](https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1) | $78.96 | 4.6 | 400 | 79 |  |
 | 7 | [Philips Hue Essential Flex 16 ft](https://www.amazon.com/dp/B0GLT1W392?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 46 | 76 |  |
-| 8 | [GLEDOPTO Pro Max 5-in-1 controller](https://www.amazon.com/dp/B0FQJBRXYP?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.3 | 50 | 71 |  |
-| 9 | [GLEDOPTO Zigbee 3.0 RGBCCT controller Pro](https://www.amazon.com/dp/B0F83MNQMS?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.2 | 46 | 68 |  |
+| 8 | [GLEDOPTO Pro Max 5-in-1 controller](https://www.amazon.com/dp/B0FQJBRXYP?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.3 | 50 | 72 |  |
+| 9 | [GLEDOPTO Zigbee 3.0 RGBCCT controller Pro](https://www.amazon.com/dp/B0F83MNQMS?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.2 | 46 | 69 |  |
 | 10 | [BTF-LIGHTING LM052 5-in-1 controller](https://www.amazon.com/dp/B0BPBPGJ5G?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.1 | 49 | 67 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/zigbee-light-strips.html#B0GLT1W392
 
 GLEDOPTO ZigBee 3.0 LED Strip Controller Pro Max, 5 in 1 RGBCCT/RGBW/RGB/CCT/Dimmer, 20A Pluggable Fuse, ZigBee Hub Required
 
-Price $27.99, 4.3 stars from 50 Amazon reviews, score 71. 100+ bought in past month.
+Price $27.99, 4.3 stars from 50 Amazon reviews, score 72. 100+ bought in past month.
 
 Gledopto's 5-in-1 controller with a replaceable 20 A fuse and an optional RF remote.
 
@@ -257,7 +257,7 @@ Review: https://themisreviews.com/zigbee-light-strips.html#B0FQJBRXYP
 
 GLEDOPTO ZigBee 3.0 RGBCCT LED Strip Controller Pro, RGB plus Warm and Cold White, PWM Dimming, ZigBee Hub Required
 
-Price $21.99, 4.2 stars from 46 Amazon reviews, score 68. 50+ bought in past month.
+Price $21.99, 4.2 stars from 46 Amazon reviews, score 69. 50+ bought in past month.
 
 A Zigbee controller for RGB+CCT strips that even pairs with a Hue Bridge.
 

@@ -59,13 +59,13 @@
    },
    {
     "label": "Best Bright Lamp",
-    "asin": "B0CTH2QF23",
-    "name": "Govee Floor Lamp 2",
-    "price": 159.99,
-    "rating": 4.5,
-    "reviews_count": 2622,
-    "reason": "Govee's most-reviewed Matter floor lamp, bright enough to light a room.",
-    "amazon_url": "https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0GQT4YJ5F",
+    "name": "Govee Floor Lamp 3",
+    "price": 169.99,
+    "rating": 4.6,
+    "reviews_count": 379,
+    "reason": "The brightest Matter lamp here, with the widest white range.",
+    "amazon_url": "https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -89,11 +89,11 @@
   },
   {
    "label": "Best Bright Lamp",
-   "asin": "B0CTH2QF23",
-   "name": "Govee Floor Lamp 2",
-   "price": 159.99,
-   "why": "Highest score of the picks that fit this award (92): 4.5 stars from 2,622 reviews, $159.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GQT4YJ5F",
+   "name": "Govee Floor Lamp 3",
+   "price": 169.99,
+   "why": "Highest score of the picks that fit this award (93): 4.6 stars from 379 reviews, $169.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -157,15 +157,15 @@
   },
   {
    "rank": 2,
-   "asin": "B0CTH2QF23",
-   "name": "Govee Floor Lamp 2, RGBIC Smart Floor Lamp for Living Room, Bedroom",
+   "asin": "B0GQT4YJ5F",
+   "name": "Govee Floor Lamp 3 with Luminblend+ Technology, 1000K-10000K Standing Lamp",
    "brand": "Govee",
-   "model": "Floor Lamp 2",
-   "price": 159.99,
+   "model": "Floor Lamp 3",
+   "price": 169.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 2622,
-   "score": 92,
+   "rating": 4.6,
+   "reviews_count": 379,
+   "score": 93,
    "awards": [
     "Best Bright Lamp"
    ],
@@ -184,10 +184,65 @@
     "hub": true,
     "subscription": true
    },
+   "bought_last_month": "9K+ bought in past month",
+   "verdict": "The brightest Matter lamp here, with the widest white range.",
+   "pros": [
+    "2,100 lm",
+    "1,000K–10,000K white",
+    "9K+ bought in the past month"
+   ],
+   "cons": [
+    "2,100 lm only at cool white",
+    "$169.99",
+    "Only 379 reviews"
+   ],
+   "specs": {
+    "style": "Corner pole",
+    "brightness": "2,100 lm at 6,500K",
+    "color": "LuminBlend+, 1,000K–10,000K",
+    "extras": "Wider wall-wash"
+   },
+   "features": {
+    "white": true,
+    "bright": true,
+    "cordless": false,
+    "effects": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61j-NE3I1DL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-lamps.html#B0GQT4YJ5F"
+  },
+  {
+   "rank": 3,
+   "asin": "B0CTH2QF23",
+   "name": "Govee Floor Lamp 2, RGBIC Smart Floor Lamp for Living Room, Bedroom",
+   "brand": "Govee",
+   "model": "Floor Lamp 2",
+   "price": 159.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 2629,
+   "score": 92,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Govee Home app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
    "bought_last_month": "1K+ bought in past month",
    "verdict": "Govee's most-reviewed Matter floor lamp, bright enough to light a room.",
    "pros": [
-    "2,622 reviews",
+    "2,629 reviews",
     "1,725 lm",
     "Warm and cool white"
    ],
@@ -211,61 +266,6 @@
    "image": "https://m.media-amazon.com/images/I/61X1OBENlqL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-lamps.html#B0CTH2QF23"
-  },
-  {
-   "rank": 3,
-   "asin": "B0GQT4YJ5F",
-   "name": "Govee Floor Lamp 3 with Luminblend+ Technology, 1000K-10000K Standing Lamp",
-   "brand": "Govee",
-   "model": "Floor Lamp 3",
-   "price": 169.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 363,
-   "score": 92,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Govee Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "8K+ bought in past month",
-   "verdict": "The brightest Matter lamp here, with the widest white range.",
-   "pros": [
-    "2,100 lm",
-    "1,000K–10,000K white",
-    "8K+ bought in the past month"
-   ],
-   "cons": [
-    "2,100 lm only at cool white",
-    "$169.99",
-    "Only 363 reviews"
-   ],
-   "specs": {
-    "style": "Corner pole",
-    "brightness": "2,100 lm at 6,500K",
-    "color": "LuminBlend+, 1,000K–10,000K",
-    "extras": "Wider wall-wash"
-   },
-   "features": {
-    "white": true,
-    "bright": true,
-    "cordless": false,
-    "effects": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61j-NE3I1DL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-lamps.html#B0GQT4YJ5F"
   },
   {
    "rank": 4,
@@ -500,7 +500,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 440,
+   "reviews_count": 441,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -526,7 +526,7 @@
     "Matter"
    ],
    "cons": [
-    "Smaller review pool (440) than the Govee lamps",
+    "Smaller review pool (441) than the Govee lamps",
     "1,200 lm"
    ],
    "specs": {
@@ -553,9 +553,9 @@
    "model": "Matter Smart Floor Lamp",
    "price": 79.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 99,
-   "score": 79,
+   "rating": 4.3,
+   "reviews_count": 102,
+   "score": 80,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -580,8 +580,8 @@
     "$79.99"
    ],
    "cons": [
-    "Only 99 reviews",
-    "4.2 stars",
+    "Only 102 reviews",
+    "4.3 stars",
     "Fewer effects than Govee"
    ],
    "specs": {
@@ -608,9 +608,9 @@
    "model": "Torchiere Floor Lamp",
    "price": 89.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 279,
-   "score": 75,
+   "rating": 4.4,
+   "reviews_count": 287,
+   "score": 76,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -636,8 +636,8 @@
    ],
    "cons": [
     "Brightness isn't in the bullets",
-    "4.3 stars",
-    "Only 279 reviews"
+    "4.4 stars",
+    "Only 287 reviews"
    ],
    "specs": {
     "style": "Torchiere",
@@ -679,7 +679,8 @@
   {
    "date": "2026-12-15",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Bright Lamp: Govee Floor Lamp 3."
    ]
   },
   {

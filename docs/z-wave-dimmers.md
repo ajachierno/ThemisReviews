@@ -23,7 +23,7 @@ We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) | $46.95 | 4.4 | 171 | 94 | Best Overall |
-| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $29.21 | 4.0 | 47 | 81 | Best Budget |
+| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $29.21 | 4.0 | 47 | 82 | Best Budget |
 | 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 29 | 77 |  |
 | 4 | [Enbrighten 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0GTRJT4GK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 27 | 76 |  |
 | 5 | [Leviton ZW6HD-1RW](https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.3 | 111 | 70 |  |
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0921T7L2V
 
 UltraPro Z-Wave Long Range Dimmer Switch, 800 Series, Paddle, 1 Pack
 
-Price $29.21, 4.0 stars from 47 Amazon reviews, score 81.
+Price $29.21, 4.0 stars from 47 Amazon reviews, score 82.
 
 An 800 Series Long Range dimmer with flying leads for easy wiring.
 

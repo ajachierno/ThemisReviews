@@ -24,7 +24,7 @@ We pulled the Matter smart thermostats selling on Amazon and scored them on rati
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 292 | 85 | Best Overall |
 | 2 | [Google Nest Learning Thermostat (4th gen)](https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.4 | 2756 | 80 | Most Capable |
-| 3 | [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 130 | 74 | Best Budget |
+| 3 | [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 130 | 75 | Best Budget |
 | 4 | [Google Nest Thermostat](https://www.amazon.com/dp/B08HRWWCTR?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 29925 | 67 |  |
 | 5 | [Honeywell Home X7B](https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.2 | 87 | 67 |  |
 | 6 | [Honeywell Home X2S](https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1) | $66.50 | 4.1 | 145 | 65 |  |
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B0D5BGST5N
 
 meross Matter Smart Thermostat for Electric Baseboard Heaters
 
-Price $79.99, 4.2 stars from 130 Amazon reviews, score 74. 1K+ bought in past month.
+Price $79.99, 4.2 stars from 130 Amazon reviews, score 75. 1K+ bought in past month.
 
 A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.
 

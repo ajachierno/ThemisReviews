@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-path-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Outdoor Cylinder Pathway Lights at $109.99, rated 4.5 stars from 99 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Govee Outdoor Cylinder Pathway Lights at $135.99, rated 4.4 stars from 104 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1), $109.99, 4.5 stars (99 reviews). Bright, all-around light for long walkways.
-- Best Budget: [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1), $80.99, 4.2 stars (195 reviews). Color spotlights that also do warm and cool white for everyday use.
+- Best Overall: [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1), $135.99, 4.4 stars (104 reviews). Bright, all-around light for long walkways.
+- Best Budget: [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1), $76.49, 4.1 stars (201 reviews). Color spotlights that also do warm and cool white for everyday use.
 
 We pulled the smart path and landscape lights on Amazon and scored them on rating, review volume, and features: color and warm white, weather rating, and voice control.
 
@@ -21,11 +21,11 @@ We pulled the smart path and landscape lights on Amazon and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.5 | 99 | 89 | Best Overall |
-| 2 | [Govee Outdoor Pathway Lights 2 Lite](https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1) | $144.99 | 4.3 | 176 | 87 |  |
-| 3 | [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.2 | 195 | 80 | Best Budget |
-| 4 | [Govee Outdoor Spotlights Lite](https://www.amazon.com/dp/B0GFVZWSGW?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.0 | 183 | 78 |  |
-| 5 | [APPECK RGBCW Pathway Lights](https://www.amazon.com/dp/B0FQ3KX7FL?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 62 | 77 |  |
+| 1 | [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.4 | 104 | 88 | Best Overall |
+| 2 | [Govee Outdoor Pathway Lights 2 Lite](https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1) | $144.99 | 4.3 | 184 | 87 |  |
+| 3 | [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.1 | 201 | 79 | Best Budget |
+| 4 | [Govee Outdoor Spotlights Lite](https://www.amazon.com/dp/B0GFVZWSGW?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.1 | 196 | 79 |  |
+| 5 | [APPECK RGBCW Pathway Lights](https://www.amazon.com/dp/B0FQ3KX7FL?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 63 | 79 |  |
 | 6 | [WiZ Elpas Bollard Path Light Starter Kit](https://www.amazon.com/dp/B0CC3RW3YM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.9 | 13 | 72 |  |
 | 7 | [Feit Electric Smart Outdoor Cone Path Lights](https://www.amazon.com/dp/B0DSQKD597?tag=themisreviews-20&linkCode=ll1) | $76.66 | 4.4 | 9 | 65 |  |
 | 8 | [Enbrighten Eternity Landscape Lighting (50 ft)](https://www.amazon.com/dp/B0F9B2B3Z4?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.2 | 27 | 63 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Outdoor Cylinder Pathway Lights, 8 Pack, 425 Lumens, IP67 Waterproof
 
-Price $109.99, 4.5 stars from 99 Amazon reviews, score 89.
+Price $135.99, 4.4 stars from 104 Amazon reviews, score 88.
 
 Bright, all-around light for long walkways.
 
@@ -44,12 +44,12 @@ Pros:
 
 - 425 lm per light
 - IP67 throughout
-- 4.5 stars
+- 4.4 stars
 
 Cons:
 
 - Voice assistants aren't named in the bullets
-- $109.99
+- $135.99
 - Only 92 reviews
 
 Specs: type: 360° path lights; pack: 8-pack; brightness: Up to 425 lm each; extras: IP67 lights and box, RGBWIC
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0GQ3JNL38
 
 Govee Outdoor Pathway Lights 2 Lite, 8 pack, 190 Lumens, IP67 Waterproof
 
-Price $144.99, 4.3 stars from 176 Amazon reviews, score 87. 2K+ bought in past month.
+Price $144.99, 4.3 stars from 184 Amazon reviews, score 87. 2K+ bought in past month.
 
 Path lights that cast a flowing S-shaped band of color along the edge.
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0FWKP22YT
 
 Lumary Upgraded Smart Landscape Lights, 56 ft Outdoor Spotlights, 6Pack
 
-Price $80.99, 4.2 stars from 195 Amazon reviews, score 80.
+Price $76.49, 4.1 stars from 201 Amazon reviews, score 79.
 
 Color spotlights that also do warm and cool white for everyday use.
 
@@ -98,11 +98,11 @@ Pros:
 
 - Alexa and Google
 - Tunable white
-- $80.99
+- $76.49
 
 Cons:
 
-- 4.2 stars
+- 4.1 stars
 - Weather rating isn't in the bullets
 - Only 184 reviews
 
@@ -113,21 +113,21 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0GKP32WT3
 
 ### 4. Govee Outdoor Spotlights Lite
 
-Govee Outdoor Spotlights Lite 4 pack, IP67 Waterproof, APP, WiFi
+Govee Outdoor Spotlights Lite 4 Pack, IP67 Waterproof, APP, WiFi
 
-Price $69.99, 4.0 stars from 183 Amazon reviews, score 78. 3K+ bought in past month.
+Price $89.99, 4.1 stars from 196 Amazon reviews, score 79. 3K+ bought in past month.
 
 A cheap way to light up trees and walls in color.
 
 Pros:
 
-- $69.99
+- $89.99
 - Color and white
 - Weatherproof
 
 Cons:
 
-- 4.0 stars
+- 4.1 stars
 - Brightness isn't in the bullets
 - 4-pack
 
@@ -140,7 +140,7 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0GFVZWSGW
 
 Pathway Lights,RGBCW Walkway Lights with APP Control,4 Pack
 
-Price $59.99, 4.3 stars from 62 Amazon reviews, score 77.
+Price $59.99, 4.3 stars from 63 Amazon reviews, score 79. 50+ bought in past month.
 
 Budget color path lights with a remote and Smart Life app.
 
@@ -155,7 +155,7 @@ Pros:
 Cons:
 
 - 4-pack
-- Only 62 reviews
+- Only 63 reviews
 - IP65
 
 Specs: type: Path lights; pack: 4-pack; brightness: Not stated in bullets; extras: IP65, 111 scenes, remote

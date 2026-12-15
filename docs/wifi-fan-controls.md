@@ -25,8 +25,8 @@ We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, re
 | 3 | [Treatlife Fan + dimmer combo](https://www.amazon.com/dp/B086PPRWL7?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 4755 | 82 |  |
 | 4 | [SONOFF iFAN04 canopy controller](https://www.amazon.com/dp/B09C21LX9R?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.1 | 188 | 80 |  |
 | 5 | [Nexete Wi-Fi fan remote kit](https://www.amazon.com/dp/B0F6QDGR46?tag=themisreviews-20&linkCode=ll1) | $24.97 | 4.3 | 162 | 76 |  |
-| 6 | [Treatlife 4-speed fan switch](https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.3 | 1400 | 75 |  |
-| 7 | [GHome Fan + dimmer combo](https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.0 | 72 | 75 |  |
+| 6 | [GHome Fan + dimmer combo](https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.0 | 72 | 76 |  |
+| 7 | [Treatlife 4-speed fan switch](https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.3 | 1400 | 75 |  |
 | 8 | [MOES Fan + light switch](https://www.amazon.com/dp/B07YXJS276?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 287 | 74 |  |
 | 9 | [Leviton Decora Smart D24SF (Wi-Fi 2nd Gen)](https://www.amazon.com/dp/B0C6BPTQ36?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 165 | 74 |  |
 | 10 | [Amazon Basics Smart fan control](https://www.amazon.com/dp/B0CPY3ZJNH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 142 | 72 |  |
@@ -169,7 +169,34 @@ Specs: speeds: 3 + light dimmer; light: Yes, dimmer; install: Receiver in the ca
 Buy on Amazon: https://www.amazon.com/dp/B0F6QDGR46?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-fan-controls.html#B0F6QDGR46
 
-### 6. Treatlife 4-speed fan switch
+### 6. GHome Fan + dimmer combo
+
+GHome Smart Dimmer and 4-Speed Ceiling Fan Control Switch Combo, 2.4 GHz Wi-Fi, Alexa and Google Assistant
+
+Price $28.99, 4.0 stars from 72 Amazon reviews, score 76. 100+ bought in past month.
+
+Another 2-in-1 fan and light switch for Alexa and Google.
+
+Works with: Amazon Alexa, Google Home
+
+Pros:
+
+- Fan and light in one
+- 4 speeds
+- $28.99
+
+Cons:
+
+- Only 72 reviews
+- 4 A max
+- 2.4 GHz only
+
+Specs: speeds: 4; light: Yes, dimmer; install: Wall switch; neutral: Required
+
+Buy on Amazon: https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fan-controls.html#B0F5PX38GH
+
+### 7. Treatlife 4-speed fan switch
 
 TREATLIFE Smart 4-Speed Ceiling Fan Switch, 2.4 GHz Wi-Fi, Neutral Required, Alexa and Google Home
 
@@ -195,33 +222,6 @@ Specs: speeds: 4; light: No; install: Wall switch; neutral: Required
 
 Buy on Amazon: https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-fan-controls.html#B08P5D3ZKW
-
-### 7. GHome Fan + dimmer combo
-
-GHome Smart Dimmer and 4-Speed Ceiling Fan Control Switch Combo, 2.4 GHz Wi-Fi, Alexa and Google Assistant
-
-Price $28.99, 4.0 stars from 72 Amazon reviews, score 75. 100+ bought in past month.
-
-Another 2-in-1 fan and light switch for Alexa and Google.
-
-Works with: Amazon Alexa, Google Home
-
-Pros:
-
-- Fan and light in one
-- 4 speeds
-- $28.99
-
-Cons:
-
-- Only 72 reviews
-- 4 A max
-- 2.4 GHz only
-
-Specs: speeds: 4; light: Yes, dimmer; install: Wall switch; neutral: Required
-
-Buy on Amazon: https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-fan-controls.html#B0F5PX38GH
 
 ### 8. MOES Fan + light switch
 
