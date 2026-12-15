@@ -2,7 +2,7 @@
 
 Motion and presence sensors that work with every major platform.
 
-Data captured 2026-12-12 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-motion-sensors.html  
 Data (JSON): https://themisreviews.com/matter-motion-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 12, 2026).
+Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.8 stars (204 reviews). A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
-- Best Budget: [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1), $26.99, 3.5 stars (692 reviews). Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.
+- Best Budget: [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1), $26.99, 3.5 stars (693 reviews). Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.
 - Best Presence Sensor: [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1), $39.99, 3.1 stars (151 reviews). The earlier GL presence sensor, splashproof for bathrooms.
 
 We pulled the Matter motion and presence sensors selling on Amazon and scored them on rating, review volume, and features. Most run Matter over Thread and need a Thread border router; the table shows which.
@@ -23,7 +23,7 @@ We pulled the Matter motion and presence sensors selling on Amazon and scored th
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.8 | 204 | 82 | Best Overall |
-| 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.5 | 692 | 76 | Best Budget |
+| 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.5 | 693 | 76 | Best Budget |
 | 3 | [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.1 | 151 | 75 | Best Presence Sensor |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/matter-motion-sensors.html#B0DYC9235W
 
 Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor
 
-Price $26.99, 3.5 stars from 692 Amazon reviews, score 76. 200+ bought in past month.
+Price $26.99, 3.5 stars from 693 Amazon reviews, score 76. 200+ bought in past month.
 
 Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.
 
@@ -125,6 +125,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

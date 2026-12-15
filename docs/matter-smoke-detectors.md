@@ -2,7 +2,7 @@
 
 Matter-over-Thread smoke and CO alarms for any smart home platform.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-smoke-detectors.html  
 Data (JSON): https://themisreviews.com/matter-smoke-detectors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Heiman S1-TM at $43.59, rated 4.1 stars from 30 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Heiman S1-TM at $43.59, rated 4.1 stars from 30 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1), $43.59, 4.1 stars (30 reviews). A Matter smoke alarm that doubles as a temperature and humidity sensor.
 - Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $37.99, 3.6 stars (92 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.

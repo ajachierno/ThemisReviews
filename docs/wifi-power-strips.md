@@ -2,7 +2,7 @@
 
 Wi-Fi power strips with individually controlled outlets, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Smart power strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Smart power strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-strips.html  
 Data (JSON): https://themisreviews.com/wifi-power-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-power-strips.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P316M Smart Power Strip at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Tapo P316M Smart Power Strip at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Tapo P316M Smart Power Strip](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (388 reviews). Matter and energy monitoring on every outlet, for less than the Kasa.
 - Best Budget: [Tapo P306 Outlet Extender](https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (679 reviews). A wall-plug extender with smart outlets and smart USB ports, and HomeKit.
@@ -27,7 +27,7 @@ We pulled the smart power strips on Amazon and scored them on rating, review vol
 | 4 | [Geeni Surge Ultra Smart 8-Outlet](https://www.amazon.com/dp/B0CP4D62RX?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 554 | 82 |  |
 | 5 | [BN-LINK Smart Power Strip (6 outlets)](https://www.amazon.com/dp/B097NJ8Y4N?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.0 | 635 | 78 |  |
 | 6 | [GHome Smart Outlet Extender](https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 1753 | 76 |  |
-| 7 | [Amazon Basics Smart Power Strip (6 outlets)](https://www.amazon.com/dp/B0C453CLSY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 724 | 75 |  |
+| 7 | [Amazon Basics Smart Power Strip (6 outlets)](https://www.amazon.com/dp/B0C453CLSY?tag=themisreviews-20&linkCode=ll1) | $34.79 | 4.3 | 724 | 75 |  |
 | 8 | [Yozisital Smart Power Strip (6 smart + 2)](https://www.amazon.com/dp/B0DZWLRKGW?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 388 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -198,7 +198,7 @@ Review: https://themisreviews.com/wifi-power-strips.html#B0B9WQL3FD
 
 Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only
 
-Price $39.99, 4.3 stars from 724 Amazon reviews, score 75. 2K+ bought in past month.
+Price $34.79, 4.3 stars from 724 Amazon reviews, score 75. 2K+ bought in past month.
 
 Six outlets and USB-C for Alexa homes, and only Alexa homes.
 
@@ -264,6 +264,7 @@ On most smart strips, yes: each outlet appears as its own switch in the app and 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Dropped Kasa KP303 Smart Power Strip. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: New Best Budget: Tapo P306 Outlet Extender. Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 433 MHz plug-in outlets with handheld remotes: no Wi-Fi, app, or hub, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: 433 MHz RF; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: 433 MHz RF; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-remote-outlets.html  
 Data (JSON): https://themisreviews.com/rf-remote-outlets.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-remote-outlets.csv
 
 ## Quick answer
 
-Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (9,810 reviews). The outdoor pick: weatherproof, 15 A, and handles small motors.
 - Best Budget: [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1), $8.99, 4.7 stars (3,012 reviews). A 15 A remote outlet for heaters, fans, and bigger loads.
@@ -31,7 +31,7 @@ We pulled the remote control outlet kits on Amazon and scored them on rating, re
 | 7 | [TESSAN Remote Outlet Kit (3 outlets, magnetic remote)](https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 498 | 80 |  |
 | 8 | [BN-LINK Remote Outlet (1 outlet + 1 remote)](https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.7 | 29957 | 77 |  |
 | 9 | [DEWENWILS Indoor Remote Control Outlet (compact)](https://www.amazon.com/dp/B07D2BY7VY?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 7906 | 77 |  |
-| 10 | [DEWENWILS Remote Control Outlet Switch (100 ft)](https://www.amazon.com/dp/B07HRD1GXP?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.7 | 5672 | 77 |  |
+| 10 | [DEWENWILS Remote Control Outlet Switch (100 ft)](https://www.amazon.com/dp/B07HRD1GXP?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 5672 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -264,7 +264,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B07D2BY7VY
 
 DEWENWILS Remote Control Outlet Switch, 100 Feet Range, ETL Listed
 
-Price $11.99, 4.7 stars from 5672 Amazon reviews, score 77. 2K+ bought in past month.
+Price $12.99, 4.7 stars from 5672 Amazon reviews, score 77. 2K+ bought in past month.
 
 A well-rated remote outlet with a 100-foot range.
 
@@ -272,7 +272,7 @@ Pros:
 
 - 4.7 stars from 5,672 reviews
 - ETL listed
-- $11.99
+- $12.99
 
 Cons:
 
@@ -301,6 +301,7 @@ Not directly. An RF bridge, such as the ones on our RF bridges page, can learn t
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

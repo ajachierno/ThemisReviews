@@ -2,7 +2,7 @@
 
 Sensors that alert your phone when the mail arrives, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mailbox-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-mailbox-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-mailbox-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Bistee WiFi Mail Chime at $31.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1), $31.99, 4.3 stars (729 reviews). Three kinds of alerts so nobody misses the mail.
-- Best Long-Range: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,587 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
+- Best Overall: [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1), $32.99, 4.3 stars (729 reviews). Three kinds of alerts so nobody misses the mail.
+- Best Long-Range: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.98, 4.3 stars (1,587 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
 
 We pulled the mailbox sensors on Amazon with app alerts and scored them on rating, review volume, and features: range, battery life, and smart home support.
 
@@ -21,8 +21,8 @@ We pulled the mailbox sensors on Amazon with app alerts and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.3 | 729 | 87 | Best Overall |
-| 2 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1587 | 76 | Best Long-Range |
+| 1 | [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.3 | 729 | 87 | Best Overall |
+| 2 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.98 | 4.3 | 1587 | 76 | Best Long-Range |
 | 3 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 |  |
 | 4 | [Briidea WiFi Mailbox Alert with LoRa](https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1) | $38.99 | 2.9 | 34 | 64 |  |
 | 5 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 60 | 61 |  |
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 WiFi Mail Chime, Smart Wireless Mailbox Chime Sensor Long Range
 
-Price $31.99, 4.3 stars from 729 Amazon reviews, score 87. 100+ bought in past month.
+Price $32.99, 4.3 stars from 729 Amazon reviews, score 87. 100+ bought in past month.
 
 Three kinds of alerts so nobody misses the mail.
 
@@ -46,7 +46,7 @@ Pros:
 Cons:
 
 - 4.3 stars
-- $31.99
+- $32.99
 - Range isn't stated in feet
 
 Specs: range: Long range; alerts: App push, LED, and chime; power: Battery; extras: IP65
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0H25CFN1Y
 
 X-Sense Smart Mailbox Alarm for Delivered Mail, APP Alerts
 
-Price $29.99, 4.3 stars from 1587 Amazon reviews, score 76.
+Price $29.98, 4.3 stars from 1587 Amazon reviews, score 76.
 
 The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
 
@@ -66,7 +66,7 @@ Pros:
 
 - 1,587 reviews
 - Base station included
-- $29.99
+- $29.98
 
 Cons:
 
@@ -170,6 +170,7 @@ Most do. The hub plugs in indoors and passes alerts to the app.
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

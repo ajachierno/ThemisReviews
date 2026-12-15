@@ -2,7 +2,7 @@
 
 No-hub smart switches that connect straight to your router.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Wi-Fi; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-switches.html  
 Data (JSON): https://themisreviews.com/wifi-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-switches.csv
 
 ## Quick answer
 
-Our top pick is the Kasa HS210 kit at $25.99, rated 4.6 stars from 20,005 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Kasa HS210 kit at $25.99, rated 4.6 stars from 20,005 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1), $25.99, 4.6 stars (20,005 reviews). The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.
 - Best Budget: [Kasa HS200](https://www.amazon.com/dp/B01EZV35QU?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (43,356 reviews). The best-selling smart switch on Amazon for good reason: it's cheap, reliable, and the Kasa app is easy to live with.
@@ -25,14 +25,14 @@ We pulled the best-selling Wi-Fi light switches on Amazon and scored them on rat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.6 | 20005 | 96 | Best Overall |
 | 2 | [Kasa HS200](https://www.amazon.com/dp/B01EZV35QU?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 43356 | 86 | Best Budget |
-| 3 | [Tapo S500 (4-pack)](https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.6 | 904 | 86 |  |
+| 3 | [Tapo S500 (4-pack)](https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1) | $44.65 | 4.6 | 904 | 86 |  |
 | 4 | [GHome SW5](https://www.amazon.com/dp/B0BS3LG9TX?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.2 | 1010 | 83 |  |
-| 5 | [Lesim 1 gang touch switch](https://www.amazon.com/dp/B07DXDP662?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 644 | 82 |  |
+| 5 | [Lesim 1 gang touch switch](https://www.amazon.com/dp/B07DXDP662?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.1 | 644 | 82 |  |
 | 6 | [TREATLIFE Single pole smart switch](https://www.amazon.com/dp/B07R7PCCT9?tag=themisreviews-20&linkCode=ll1) | $18.04 | 4.5 | 4268 | 79 |  |
 | 7 | [Nexete Smart Wi-Fi switch](https://www.amazon.com/dp/B078ZNJNSK?tag=themisreviews-20&linkCode=ll1) | $15.97 | 4.3 | 258 | 77 |  |
 | 8 | [MOES Smart toggle switch](https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 79 | 77 | Best for 3-Way |
 | 9 | [BN-LINK In-wall smart switch](https://www.amazon.com/dp/B07KYX37T8?tag=themisreviews-20&linkCode=ll1) | $14.99 | 3.6 | 800 | 71 |  |
-| 10 | [Amazon Basics Smart Light Switch](https://www.amazon.com/dp/B095X911T8?tag=themisreviews-20&linkCode=ll1) | $15.81 | 4.4 | 4248 | 70 |  |
+| 10 | [Amazon Basics Smart Light Switch](https://www.amazon.com/dp/B095X911T8?tag=themisreviews-20&linkCode=ll1) | $15.11 | 4.4 | 4248 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -96,7 +96,7 @@ Review: https://themisreviews.com/wifi-switches.html#B01EZV35QU
 
 Tapo Smart Light Switch, Single Pole, Need Neutral Wire, S500(4-Pack)
 
-Price $42.99, 4.6 stars from 904 Amazon reviews, score 86. 2K+ bought in past month.
+Price $44.65, 4.6 stars from 904 Amazon reviews, score 86. 2K+ bought in past month.
 
 TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.
 
@@ -152,7 +152,7 @@ Review: https://themisreviews.com/wifi-switches.html#B0BS3LG9TX
 
 Smart Light Switch WiFi Wall Switch Touch Switch 1 Gang, Voice Control, Remote Control, Timer & Schedule UL Certified, No Hub Required
 
-Price $19.99, 4.1 stars from 644 Amazon reviews, score 82. 100+ bought in past month.
+Price $18.99, 4.1 stars from 644 Amazon reviews, score 82. 100+ bought in past month.
 
 A glass touch panel for people who want the switch to look modern. Works with the Smart Life app.
 
@@ -288,7 +288,7 @@ Review: https://themisreviews.com/wifi-switches.html#B07KYX37T8
 
 Amazon Basics Smart Light Switch, Single Pole, Works with Alexa Only, Voice Control, Schedule, 2.4 GHz Wi-Fi, No Hub Required, Easy to Install, White
 
-Price $15.81, 4.4 stars from 4248 Amazon reviews, score 70. 3K+ bought in past month.
+Price $15.11, 4.4 stars from 4248 Amazon reviews, score 70. 3K+ bought in past month.
 
 A low-cost switch for an Alexa-only home. It's set up and controlled entirely through the Alexa app.
 
@@ -296,7 +296,7 @@ Works with: Amazon Alexa
 
 Pros:
 
-- $15.81
+- $15.11
 - Sets up in the Alexa app with no extra app
 - 4.4 stars from 4,248 reviews, sold by Amazon
 - Schedules through Alexa routines
@@ -357,6 +357,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: New Best Budget: Kasa HS200. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

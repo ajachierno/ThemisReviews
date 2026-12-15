@@ -2,7 +2,7 @@
 
 Wi-Fi fan speed switches, combos, and canopy controllers, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fan-controls.html  
 Data (JSON): https://themisreviews.com/wifi-fan-controls.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-fan-controls.csv
 
 ## Quick answer
 
-Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,431 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,431 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1), $61.55, 4.4 stars (1,431 reviews). Two Treatlife combos for two fans.
 
@@ -29,7 +29,7 @@ We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, re
 | 7 | [GHome Fan + dimmer combo](https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.0 | 72 | 75 |  |
 | 8 | [MOES Fan + light switch](https://www.amazon.com/dp/B07YXJS276?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 287 | 74 |  |
 | 9 | [Leviton Decora Smart D24SF (Wi-Fi 2nd Gen)](https://www.amazon.com/dp/B0C6BPTQ36?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 165 | 74 |  |
-| 10 | [Amazon Basics Smart fan control](https://www.amazon.com/dp/B0CPY3ZJNH?tag=themisreviews-20&linkCode=ll1) | $37.79 | 4.2 | 142 | 72 |  |
+| 10 | [Amazon Basics Smart fan control](https://www.amazon.com/dp/B0CPY3ZJNH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 142 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -281,7 +281,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B0C6BPTQ36
 
 Amazon Basics Smart Ceiling Fan Control Switch, 4-Speed, Single Pole, 2.4 GHz Wi-Fi, Works with Alexa
 
-Price $37.79, 4.2 stars from 142 Amazon reviews, score 72. 100+ bought in past month.
+Price $39.99, 4.2 stars from 142 Amazon reviews, score 72. 100+ bought in past month.
 
 A cheap fan speed switch for Alexa-only homes.
 
@@ -289,7 +289,7 @@ Works with: Amazon Alexa
 
 Pros:
 
-- $37.79
+- $39.99
 - 4 speeds with LED indicators
 - Sold by Amazon
 
@@ -320,6 +320,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

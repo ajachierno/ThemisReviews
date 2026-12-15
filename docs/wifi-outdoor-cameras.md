@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,948 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,948 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $54.99, 4.2 stars (3,948 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
 - Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $52.98, 4.3 stars (33,937 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
@@ -28,7 +28,7 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 | 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $67.95 | 4.3 | 6675 | 86 |  |
 | 5 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 330 | 86 |  |
 | 6 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.2 | 1984 | 85 |  |
-| 7 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.2 | 7061 | 84 |  |
+| 7 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 7061 | 84 |  |
 | 8 | [Tapo C500](https://www.amazon.com/dp/B0BW2CYQZJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 7322 | 79 |  |
 | 9 | [Ring Outdoor Cam 2K](https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 1419 | 78 |  |
 | 10 | [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) | $52.98 | 4.3 | 33937 | 77 | Most Popular |
@@ -199,7 +199,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0F6CKH9BB
 
 SEHMUA Solar Wireless Outdoor Security Camera, 2K 360° View, Battery Powered, Wi-Fi
 
-Price $35.99, 4.2 stars from 7061 Amazon reviews, score 84. 1K+ bought in past month.
+Price $39.99, 4.2 stars from 7061 Amazon reviews, score 84. 1K+ bought in past month.
 
 A cheap solar pan camera for driveways and yards.
 
@@ -207,7 +207,7 @@ Pros:
 
 - Solar powered
 - 360° view
-- $35.99
+- $39.99
 
 Cons:
 
@@ -317,6 +317,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

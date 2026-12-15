@@ -2,7 +2,7 @@
 
 Temperature and humidity sensors that work across every major smart home system, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/matter-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1), $79.55, 4.2 stars (10,505 reviews). Four weatherproof sensors and the hub that brings them into Matter.
 - Best Outdoor: [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1), $64.95, 3.8 stars (82 reviews). An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
@@ -24,7 +24,7 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Mat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10505 | 87 | Best Overall |
 | 2 | [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1) | $64.95 | 3.8 | 82 | 84 | Best Outdoor |
-| 3 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 148 | 82 |  |
+| 3 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 152 | 82 |  |
 | 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 30 | 73 |  |
 | 5 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 53 | 59 |  |
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0D81BVH6P
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
-Price $39.99, 3.8 stars from 148 Amazon reviews, score 82. 700+ bought in past month.
+Price $39.99, 3.8 stars from 152 Amazon reviews, score 82. 700+ bought in past month.
 
 A sensor and scene remote in one, on Thread or Zigbee.
 
@@ -197,6 +197,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

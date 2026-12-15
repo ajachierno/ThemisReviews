@@ -2,7 +2,7 @@
 
 No-hub smart bulbs that connect straight to your router.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-bulbs.html  
 Data (JSON): https://themisreviews.com/wifi-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Govee 1000 lm A19 (4-pack) at $36.99, rated 4.6 stars from 6,007 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Govee 1000 lm A19 (4-pack) at $36.99, rated 4.6 stars from 6,007 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Govee 1000 lm A19 (4-pack)](https://www.amazon.com/dp/B0C3TSTG69?tag=themisreviews-20&linkCode=ll1), $36.99, 4.6 stars (6,007 reviews). Brighter Govee bulbs in a four-pack, with Bluetooth for control when Wi-Fi drops.
 - Most Popular: [Govee A19 smart bulb](https://www.amazon.com/dp/B09B7QNYHR?tag=themisreviews-20&linkCode=ll1), $18.99, 4.6 stars (27,852 reviews). The most-reviewed Wi-Fi bulb here, with 54 preset scenes in the Govee app.
@@ -29,7 +29,7 @@ We pulled the best-selling Wi-Fi smart bulbs on Amazon and scored them on rating
 | 5 | [Govee A19 smart bulb](https://www.amazon.com/dp/B09B7QNYHR?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 27852 | 81 | Most Popular |
 | 6 | [Amazon Basics Color A19](https://www.amazon.com/dp/B0CG5VDC8P?tag=themisreviews-20&linkCode=ll1) | $10.39 | 4.4 | 14993 | 80 |  |
 | 7 | [Kasa KL125P4 (4-pack)](https://www.amazon.com/dp/B08TB8Z5HF?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 11690 | 80 |  |
-| 8 | [Tapo L531E](https://www.amazon.com/dp/B0CS8T6VPV?tag=themisreviews-20&linkCode=ll1) | $22.64 | 4.3 | 7634 | 79 |  |
+| 8 | [Tapo L531E](https://www.amazon.com/dp/B0CS8T6VPV?tag=themisreviews-20&linkCode=ll1) | $22.60 | 4.3 | 7634 | 79 |  |
 | 9 | [Feit Electric A19 RGBW (3-pack)](https://www.amazon.com/dp/B07ZWSZ431?tag=themisreviews-20&linkCode=ll1) | $9.98 | 4.3 | 6450 | 79 |  |
 | 10 | [Kasa KL110](https://www.amazon.com/dp/B07G1PH3JL?tag=themisreviews-20&linkCode=ll1) | $10.79 | 4.4 | 17701 | 70 |  |
 
@@ -229,7 +229,7 @@ Review: https://themisreviews.com/wifi-bulbs.html#B08TB8Z5HF
 
 Tapo Multicolor Dimmable Smart Light Bulbs, L531E, A19 E26, 800LM
 
-Price $22.64, 4.3 stars from 7634 Amazon reviews, score 79. 100+ bought in past month.
+Price $22.60, 4.3 stars from 7634 Amazon reviews, score 79. 100+ bought in past month.
 
 Absurdly cheap full color with good color accuracy.
 
@@ -237,7 +237,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 
 Pros:
 
-- $22.64 for a full-color bulb
+- $22.60 for a full-color bulb
 - CRI over 90 for accurate colors
 - 220° beam angle
 - Sold by Amazon
@@ -322,6 +322,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

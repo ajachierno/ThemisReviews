@@ -2,7 +2,7 @@
 
 Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-doorbells.html  
 Data (JSON): https://themisreviews.com/wifi-doorbells.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
 ## Quick answer
 
-Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,410 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,410 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $89.99, 4.4 stars (2,410 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 - Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $44.99, 4.3 stars (3,993 reviews). A no-subscription battery doorbell with 8 GB of local storage.
@@ -23,7 +23,7 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 2410 | 95 | Best Overall |
-| 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $101.99 | 4.4 | 1614 | 95 |  |
+| 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 1614 | 95 |  |
 | 3 | [Aqara Doorbell Camera G410](https://www.amazon.com/dp/B0F6CJ93GS?tag=themisreviews-20&linkCode=ll1) | $99.99 | 3.9 | 1646 | 90 |  |
 | 4 | [aosu 5MP Video Doorbell (battery or wired)](https://www.amazon.com/dp/B09H2T18WD?tag=themisreviews-20&linkCode=ll1) | $119.98 | 4.4 | 10638 | 87 |  |
 | 5 | [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.3 | 3993 | 86 | Best Budget |
@@ -31,7 +31,7 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 | 7 | [Ring Battery Doorbell 2K (newest)](https://www.amazon.com/dp/B0G2D1R15Q?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 10803 | 77 |  |
 | 8 | [Ring Wired Doorbell 2K (newest)](https://www.amazon.com/dp/B0FJJ66YZ1?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 3872 | 77 |  |
 | 9 | [Ring Wired Doorbell 4K Pro](https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.3 | 2160 | 77 |  |
-| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 2158 | 76 |  |
+| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $48.40 | 4.1 | 2158 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC
 
 REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2
 
-Price $101.99, 4.4 stars from 1614 Amazon reviews, score 95. 3K+ bought in past month.
+Price $119.99, 4.4 stars from 1614 Amazon reviews, score 95. 3K+ bought in past month.
 
 A wired Ethernet doorbell with local storage, for homes that want no Wi-Fi and no cloud.
 
@@ -84,7 +84,7 @@ Cons:
 
 - Needs an Ethernet run to the door
 - Voice assistants aren't named in the bullets
-- $101.99
+- $119.99
 
 Specs: resolution: 2K; power: PoE (Ethernet); storage: microSD, local; extras: Chime included
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0F151GFYR
 
 Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam
 
-Price $49.99, 4.1 stars from 2158 Amazon reviews, score 76. 9K+ bought in past month.
+Price $48.40, 4.1 stars from 2158 Amazon reviews, score 76. 9K+ bought in past month.
 
 A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.
 
@@ -295,7 +295,7 @@ Pros:
 
 - Wired or battery
 - Apple Home, Alexa, and Google
-- $49.99, 9K+ bought last month
+- $48.40, 9K+ bought last month
 
 Cons:
 
@@ -337,6 +337,7 @@ Many cameras store clips in the cloud only with a monthly plan. Others record to
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Added aosu 5MP Video Doorbell (battery or wired). Dropped Wyze Duo Cam Doorbell. New Best Overall: Tapo D225. Prices, ratings, and review counts refreshed from Amazon. Replaced the Wyze Duo Cam Doorbell with the aosu 5MP doorbell ($119.98, 4.4 stars from 10,638 reviews), which records to an included base station with no subscription. Other picks kept; prices and ratings re-checked.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

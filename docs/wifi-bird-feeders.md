@@ -2,7 +2,7 @@
 
 Camera bird feeders that photograph and identify your visitors, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Bird feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Bird feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-bird-feeders.html  
 Data (JSON): https://themisreviews.com/wifi-bird-feeders.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-bird-feeders.csv
 
 ## Quick answer
 
-Our top pick is the Kiwibit Solar Smart Bird Feeder 4K (no subscription) at $209.99, rated 4.5 stars from 396 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Kiwibit Solar Smart Bird Feeder 4K (no subscription) at $219.99, rated 4.5 stars from 396 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Kiwibit Solar Smart Bird Feeder 4K (no subscription)](https://www.amazon.com/dp/B0G1S7CZG7?tag=themisreviews-20&linkCode=ll1), $209.99, 4.5 stars (396 reviews). 4K video and lifetime bird ID with one purchase.
+- Best Overall: [Kiwibit Solar Smart Bird Feeder 4K (no subscription)](https://www.amazon.com/dp/B0G1S7CZG7?tag=themisreviews-20&linkCode=ll1), $219.99, 4.5 stars (396 reviews). 4K video and lifetime bird ID with one purchase.
 - Best Budget: [HARYMOR Bird Feeder Camera (2K, 3x zoom)](https://www.amazon.com/dp/B0DYDGBGQT?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (380 reviews). A 2K feeder with zoom and a high-gain Wi-Fi antenna.
 - Best 4K: [Kiwibit Bird Feeder Camera 4K (external solar)](https://www.amazon.com/dp/B0DZHNDJQM?tag=themisreviews-20&linkCode=ll1), $119.99, 4.5 stars (552 reviews). 4K with a separate solar panel you can aim at the sun; AI ID is a trial.
 
@@ -22,7 +22,7 @@ We pulled the smart bird feeders on Amazon and scored them on rating, review vol
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kiwibit Solar Smart Bird Feeder 4K (no subscription)](https://www.amazon.com/dp/B0G1S7CZG7?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.5 | 396 | 90 | Best Overall |
+| 1 | [Kiwibit Solar Smart Bird Feeder 4K (no subscription)](https://www.amazon.com/dp/B0G1S7CZG7?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.5 | 396 | 90 | Best Overall |
 | 2 | [Kiwibit Bird Feeder Camera 4K (external solar)](https://www.amazon.com/dp/B0DZHNDJQM?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.5 | 552 | 87 | Best 4K |
 | 3 | [Birdfy Smart Bird Feeder (60 fps slow motion)](https://www.amazon.com/dp/B0FHWJF8Q7?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.5 | 166 | 84 |  |
 | 4 | [HARYMOR Bird Feeder Camera (2K, 3x zoom)](https://www.amazon.com/dp/B0DYDGBGQT?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 380 | 80 | Best Budget |
@@ -35,7 +35,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Solar Smart Bird Feeder with Camera, 4K Live Video, No Subscription
 
-Price $209.99, 4.5 stars from 396 Amazon reviews, score 90.
+Price $219.99, 4.5 stars from 396 Amazon reviews, score 90.
 
 4K video and lifetime bird ID with one purchase.
 
@@ -47,7 +47,7 @@ Pros:
 
 Cons:
 
-- $209.99
+- $219.99
 - Only 396 reviews
 - 4.5 stars
 
@@ -197,6 +197,7 @@ Most run on a rechargeable battery, and many include or offer a solar panel so y
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon. Dropped Birdfy Hanging Smart Bird Feeder, NETVUE Birdfy Smart Bird Feeder 2K (beginner). New Best Budget: HARYMOR Bird Feeder Camera (2K, 3x zoom).
 - 2026-12-04: New Best Budget: Birdfy Smart Bird Feeder (60 fps slow motion). Prices, ratings, and review counts refreshed from Amazon.

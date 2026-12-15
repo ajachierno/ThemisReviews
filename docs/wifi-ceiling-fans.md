@@ -2,7 +2,7 @@
 
 Ceiling fans with Wi-Fi built in, so you control the fan and light from your phone or voice, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ceiling-fans.html  
 Data (JSON): https://themisreviews.com/wifi-ceiling-fans.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ceiling-fans.csv
 
 ## Quick answer
 
-Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $159.99, rated 4.4 stars from 210 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 210 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1), $159.99, 4.4 stars (210 reviews). A flush-mount Matter fan with a reversible DC motor.
+- Best Overall: [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1), $127.99, 4.4 stars (210 reviews). A flush-mount Matter fan with a reversible DC motor.
 - Best for Apple Home: [Linkind Matter Smart Ceiling Fan 52 in.](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (38 reviews). A highly rated Matter fan, though new to the market.
 
 We pulled the smart ceiling fans on Amazon and scored them on rating, review volume, and features: a dimmable light, DC motor, reverse mode, and voice control.
@@ -21,15 +21,15 @@ We pulled the smart ceiling fans on Amazon and scored them on rating, review vol
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.4 | 210 | 95 | Best Overall |
+| 1 | [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1) | $127.99 | 4.4 | 210 | 95 | Best Overall |
 | 2 | [Linkind Matter Smart Ceiling Fan 52 in.](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 38 | 92 | Best for Apple Home |
-| 3 | [Dreo Smart RGBIC Ceiling Fan (low profile)](https://www.amazon.com/dp/B0D65VQMZR?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.5 | 691 | 89 |  |
-| 4 | [Sofucor Smart Ceiling Fan 52 in. (5 blades)](https://www.amazon.com/dp/B0CN38CD5J?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.4 | 1667 | 88 |  |
+| 3 | [Dreo Smart RGBIC Ceiling Fan (low profile)](https://www.amazon.com/dp/B0D65VQMZR?tag=themisreviews-20&linkCode=ll1) | $197.98 | 4.5 | 691 | 89 |  |
+| 4 | [Sofucor Smart Ceiling Fan 52 in. (5 blades)](https://www.amazon.com/dp/B0CN38CD5J?tag=themisreviews-20&linkCode=ll1) | $168.99 | 4.4 | 1667 | 88 |  |
 | 5 | [Sofucor Smart Ceiling Fan 52 in. (low profile)](https://www.amazon.com/dp/B0FK9P8FKZ?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 1057 | 88 |  |
 | 6 | [ZMISHIBO 52 in. Smart Ceiling Fan with RGB Light](https://www.amazon.com/dp/B0FC262LBH?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 191 | 87 |  |
 | 7 | [Dreo Ceiling Fan 44 in. (flush mount)](https://www.amazon.com/dp/B0D7ZL3Z5T?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.7 | 598 | 85 |  |
-| 8 | [Dreo Smart Ceiling Fan 52 in. (12 speeds)](https://www.amazon.com/dp/B0CW9PK1K4?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.5 | 1168 | 83 |  |
-| 9 | [Qutaotao 52 in. Smart Low Profile Fan (wood)](https://www.amazon.com/dp/B0CLGRLM3C?tag=themisreviews-20&linkCode=ll1) | $143.99 | 4.2 | 1088 | 80 |  |
+| 8 | [Dreo Smart Ceiling Fan 52 in. (12 speeds)](https://www.amazon.com/dp/B0CW9PK1K4?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.5 | 1168 | 83 |  |
+| 9 | [Qutaotao 52 in. Smart Low Profile Fan (wood)](https://www.amazon.com/dp/B0CLGRLM3C?tag=themisreviews-20&linkCode=ll1) | $142.49 | 4.2 | 1088 | 80 |  |
 | 10 | [Dreo Bedroom Ceiling Fan 42 in.](https://www.amazon.com/dp/B0DRJYL93N?tag=themisreviews-20&linkCode=ll1) | $98.95 | 4.6 | 478 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lumary Smart WiFi Ceiling Fans with Lights, Low Profile Flush Mount White
 
-Price $159.99, 4.4 stars from 210 Amazon reviews, score 95.
+Price $127.99, 4.4 stars from 210 Amazon reviews, score 95.
 
 A flush-mount Matter fan with a reversible DC motor.
 
@@ -54,7 +54,7 @@ Cons:
 
 - 4.4 stars
 - Only 210 reviews
-- $159.99
+- $127.99
 
 Specs: size: Not stated in bullets; mount: Flush mount; light: LED; motor: DC, reversible
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0GR3WJL89
 
 DREO Smart RGBIC Ceiling Fan with Lights, Low Profile, 52 Inch, Dimmable, Alexa/App, 25dB Quiet, Black
 
-Price $219.99, 4.5 stars from 691 Amazon reviews, score 89. 200+ bought in past month.
+Price $197.98, 4.5 stars from 691 Amazon reviews, score 89. 200+ bought in past month.
 
 Dreo's low-profile model with a color light ring.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- $219.99
+- $197.98
 - Google isn't named in the bullets
 - No Matter
 
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0D65VQMZR
 
 Sofucor 52 Inch Smart Ceiling Fan with Light, 5 ABS Blades
 
-Price $135.99, 4.4 stars from 1667 Amazon reviews, score 88. 100+ bought in past month.
+Price $168.99, 4.4 stars from 1667 Amazon reviews, score 88. 100+ bought in past month.
 
 A downrod version with Alexa and Google.
 
@@ -134,7 +134,7 @@ Pros:
 Cons:
 
 - 4.4 stars
-- $135.99
+- $168.99
 - No Matter
 
 Specs: size: 52 in.; mount: Downrod; light: LED; motor: DC, reversible
@@ -227,7 +227,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0D7ZL3Z5T
 
 DREO Smart Ceiling Fan with Lights, 52 Inch, 12 Speeds, RGBIC Light, 22dB Quiet DC Motor, Remote/App/Alexa Control, White
 
-Price $169.99, 4.5 stars from 1168 Amazon reviews, score 83. 100+ bought in past month.
+Price $189.99, 4.5 stars from 1168 Amazon reviews, score 83. 100+ bought in past month.
 
 An all-round smart fan: quiet DC motor, lots of speeds, and voice control.
 
@@ -242,7 +242,7 @@ Pros:
 Cons:
 
 - No Matter
-- $169.99
+- $189.99
 - Reverse isn't named in the bullets
 
 Specs: size: 52 in.; mount: Not stated in bullets; light: Dimmable LED, RGBIC accent; motor: DC, 12 speeds, 3 modes
@@ -254,7 +254,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0CW9PK1K4
 
 52” Smart Low Profile Ceiling Fans with Light Remote,Wood,Flush Mount,White
 
-Price $143.99, 4.2 stars from 1088 Amazon reviews, score 80. 100+ bought in past month.
+Price $142.49, 4.2 stars from 1088 Amazon reviews, score 80. 100+ bought in past month.
 
 A wood-blade flush mount with Alexa and Google.
 
@@ -269,7 +269,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- $143.99
+- $142.49
 - Lesser-known brand
 
 Specs: size: 52 in.; mount: Flush mount; light: Dimmable LED; motor: DC
@@ -320,6 +320,7 @@ Roughly 42-48 inches for a bedroom up to 150 square feet, 52 inches for a typica
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

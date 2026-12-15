@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Door and window sensors",
- "data_captured": "2026-12-14",
- "updated": "2026-12-14",
+ "data_captured": "2026-12-15",
+ "updated": "2026-12-15",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.5 stars from 381 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-15",
+  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.5 stars from 381 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -79,7 +79,7 @@
    "asin": "B0BTL8B72D",
    "name": "Aqara Door and Window Sensor P2",
    "price": 23.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $28.49 each): 3.7 stars from 1,167 reviews, $23.99.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $25.49 each): 3.7 stars from 1,167 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -251,11 +251,11 @@
    "name": "Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White",
    "brand": "Aqara",
    "model": "Multi-State Sensor P100",
-   "price": 28.49,
+   "price": 25.49,
    "currency": "USD",
-   "rating": 3.1,
-   "reviews_count": 149,
-   "score": 58,
+   "rating": 3.2,
+   "reviews_count": 157,
+   "score": 59,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -346,6 +346,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-15",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-14",
    "notes": [

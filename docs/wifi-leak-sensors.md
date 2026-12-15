@@ -2,7 +2,7 @@
 
 Leak sensors and kits that alert your phone without a smart home hub.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-leak-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-leak-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the X-Sense SWS54 kit at $39.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [X-Sense SWS54 kit](https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (2,335 reviews). The best-value kit: three sensors and a base, both sounding 120 dB alarms.
 - Best Kit: [X-Sense SWS0A41 ultra-slim kit](https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (2,335 reviews). Four slim sensors that fit under low appliances, with a base that sounds the alarm.
@@ -29,9 +29,9 @@ We pulled the Wi-Fi water leak sensors selling on Amazon and scored them on rati
 | 5 | [TECKNET Wi-Fi water leak detector](https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 430 | 86 |  |
 | 6 | [GoveeLife Water Leak Detector 1s (3-pack)](https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.2 | 3135 | 85 |  |
 | 7 | [Stechro WD77 kit with W13 gateway](https://www.amazon.com/dp/B0DPM4PYHJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 129 | 84 |  |
-| 8 | [YoLink Water Leak Sensor 1 (3-pack)](https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1) | $47.49 | 4.7 | 1351 | 81 |  |
+| 8 | [YoLink Water Leak Sensor 1 (3-pack)](https://www.amazon.com/dp/B083Z5Z9HM?tag=themisreviews-20&linkCode=ll1) | $42.29 | 4.7 | 1351 | 81 |  |
 | 9 | [Tapo T300](https://www.amazon.com/dp/B0CHZ83LQD?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.7 | 577 | 81 |  |
-| 10 | [YoLink Water Leak Sensor 1 Kit (4-pack + hub)](https://www.amazon.com/dp/B084WYB8PM?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.6 | 5152 | 80 |  |
+| 10 | [YoLink Water Leak Sensor 1 Kit (4-pack + hub)](https://www.amazon.com/dp/B084WYB8PM?tag=themisreviews-20&linkCode=ll1) | $49.49 | 4.6 | 5152 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -226,7 +226,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0DPM4PYHJ
 
 YoLink Water Leak Sensor 1, 3-Pack, YS7903
 
-Price $47.49, 4.7 stars from 1351 Amazon reviews, score 81. 1K+ bought in past month.
+Price $42.29, 4.7 stars from 1351 Amazon reviews, score 81. 1K+ bought in past month.
 
 The longest-range option, for sheds, detached garages, and big basements. You'll need YoLink's hub.
 
@@ -278,7 +278,7 @@ Review: https://themisreviews.com/wifi-leak-sensors.html#B0CHZ83LQD
 
 YoLink Water Leak Sensor 1 Kit: 4-Pack + Hub
 
-Price $54.99, 4.6 stars from 5152 Amazon reviews, score 80. 2K+ bought in past month.
+Price $49.49, 4.6 stars from 5152 Amazon reviews, score 80. 2K+ bought in past month.
 
 YoLink's long-range leak sensors with the hub in the box, so four spots are covered out of the box. The sensors are silent; alerts come through the app, email, or SMS.
 
@@ -322,6 +322,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon. Added YoLink Water Leak Sensor 1 Kit (4-pack + hub). Added the YoLink Water Leak Sensor 1 Kit (4 sensors plus hub, $54.99, 4.6 stars from 5,152 reviews), which includes the hub the YoLink 3-pack needs. All other picks kept; prices and ratings re-checked.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Indoor-outdoor weather stations with wireless sensors, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-weather-stations.html  
 Data (JSON): https://themisreviews.com/rf-weather-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
 - Best Budget: [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (3,163 reviews). A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
@@ -26,7 +26,7 @@ We pulled the wireless home weather stations selling on Amazon and scored them o
 | 2 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $127.49 | 4.2 | 580 | 88 | Best Smart Home Station |
 | 3 | [AcuRite Iris 5-in-1 (01512MCB)](https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1) | $153.49 | 4.4 | 7170 | 83 |  |
 | 4 | [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.4 | 3163 | 80 | Best Budget |
-| 5 | [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1) | $32.29 | 4.3 | 28915 | 79 |  |
+| 5 | [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 28915 | 79 |  |
 | 6 | [AcuRite Iris 5-in-1 sensor (06004M)](https://www.amazon.com/dp/B00T0K8MNI?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 1716 | 79 |  |
 | 7 | [La Crosse V11-TH Wi-Fi station](https://www.amazon.com/dp/B0B9HMYR9T?tag=themisreviews-20&linkCode=ll1) | $84.43 | 3.9 | 84 | 77 |  |
 | 8 | [La Crosse Technology C85845-INT](https://www.amazon.com/dp/B071VKV4HJ?tag=themisreviews-20&linkCode=ll1) | $68.91 | 4.4 | 22244 | 75 |  |
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/rf-weather-stations.html#B0CWL7ST6S
 
 Newentor Weather Station Wireless Indoor Outdoor Thermometer,Black,1Sensor
 
-Price $32.29, 4.3 stars from 28915 Amazon reviews, score 79. 10K+ bought in past month.
+Price $39.99, 4.3 stars from 28915 Amazon reviews, score 79. 10K+ bought in past month.
 
 The most-reviewed station here, with an atomic clock and up to 3 sensors.
 
@@ -283,6 +283,7 @@ The number of measurements the outdoor sensor takes: usually temperature, humidi
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon. Added Ambient Weather WS-2902, La Crosse Technology C85845-INT. Dropped Sainlogic Wi-Fi weather station (newer). New Best Overall: Ambient Weather WS-2902. New Best Smart Home Station: Ambient Weather WS-1965. Replaced the newer Sainlogic Wi-Fi station, whose review count fell from 66 to 29 and which ranked #63 in search, with the Ambient Weather WS-2902 ($169.99, 4.4 stars from 13,211 reviews). Added the La Crosse C85845 color forecast station ($68.91, 4.4 stars from 22,244 reviews, sold by Amazon). Other picks kept; prices and ratings re-checked.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

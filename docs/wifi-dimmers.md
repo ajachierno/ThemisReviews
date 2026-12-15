@@ -2,7 +2,7 @@
 
 No-hub smart dimmers that connect straight to your router.
 
-Data captured 2026-12-10 from Amazon listings; protocol: Wi-Fi; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dimmers.html  
 Data (JSON): https://themisreviews.com/wifi-dimmers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton DN6HD-1RW at $44.98, rated 4.2 stars from 64 Amazon reviews (prices checked Dec 10, 2026).
+Our top pick is the Leviton DN6HD-1RW at $44.98, rated 4.2 stars from 64 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Leviton DN6HD-1RW](https://www.amazon.com/dp/B0C9W2G2V9?tag=themisreviews-20&linkCode=ll1), $44.98, 4.2 stars (64 reviews). One of the few Wi-Fi-controlled dimmers that installs without a neutral. It needs Leviton's MLWSB bridge.
 - Best for 3-Way: [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (2,696 reviews). Kasa's 3-way dimmer kit for stairs and hallways, with 1% to 100% dimming.
@@ -31,7 +31,7 @@ We pulled the best-selling Wi-Fi dimmers on Amazon and scored them on rating, re
 | 7 | [Tapo S500D (4-pack)](https://www.amazon.com/dp/B0DHYJKVX9?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.6 | 455 | 71 |  |
 | 8 | [Kasa HS220](https://www.amazon.com/dp/B079775ZZQ?tag=themisreviews-20&linkCode=ll1) | $14.97 | 4.5 | 35082 | 70 |  |
 | 9 | [TREATLIFE Smart dimmer (single pole)](https://www.amazon.com/dp/B07YKGMXDM?tag=themisreviews-20&linkCode=ll1) | $21.49 | 4.5 | 1720 | 70 |  |
-| 10 | [Amazon Basics Smart Dimmer (single pole)](https://www.amazon.com/dp/B095X5H16X?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 1516 | 68 |  |
+| 10 | [Amazon Basics Smart Dimmer (single pole)](https://www.amazon.com/dp/B095X5H16X?tag=themisreviews-20&linkCode=ll1) | $17.39 | 4.2 | 1516 | 68 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -287,7 +287,7 @@ Review: https://themisreviews.com/wifi-dimmers.html#B07YKGMXDM
 
 Amazon Basics Smart Dimmer Switch, Single Pole, Works with Alexa Only, Voice Control, 2.4 GHz Wi-Fi, No Hub Required, Neutral Wire Required, White
 
-Price $19.99, 4.2 stars from 1516 Amazon reviews, score 68. 1K+ bought in past month.
+Price $17.39, 4.2 stars from 1516 Amazon reviews, score 68. 1K+ bought in past month.
 
 The simplest dimmer for an Alexa home. Setup and control happen entirely in the Alexa app.
 
@@ -355,6 +355,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

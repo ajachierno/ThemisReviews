@@ -2,7 +2,7 @@
 
 Multi-camera NVR systems that record 24/7 without a subscription, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-camera-systems.html  
 Data (JSON): https://themisreviews.com/wifi-camera-systems.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-camera-systems.csv
 
 ## Quick answer
 
-Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,069.99, 4.4 stars (1,593 reviews). A large-property system with room to double the cameras.
 - Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (554 reviews). Six pan-tilt cameras that follow people, for $349.99.
-- Best 4K: [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1), $889.99, 4.4 stars (918 reviews). Six 4K cameras for faces and plates at a distance.
+- Best 4K: [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1), $799.99, 4.4 stars (918 reviews). Six 4K cameras for faces and plates at a distance.
 
 We pulled the security camera systems on Amazon and scored them on rating, review volume, and features: resolution, number of cameras, storage, and PoE or Wi-Fi.
 
@@ -23,11 +23,11 @@ We pulled the security camera systems on Amazon and scored them on rating, revie
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1) | $1,069.99 | 4.4 | 1593 | 95 | Best Overall |
-| 2 | [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1) | $889.99 | 4.4 | 918 | 95 | Best 4K |
+| 2 | [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1) | $799.99 | 4.4 | 918 | 95 | Best 4K |
 | 3 | [Reolink RLK8-410B6 (8-channel, 6 x 5MP)](https://www.amazon.com/dp/B07VPMX7Q5?tag=themisreviews-20&linkCode=ll1) | $669.99 | 4.5 | 615 | 89 |  |
 | 4 | [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.2 | 554 | 87 | Best Budget |
 | 5 | [Reolink RLK8-410B4 (8-channel, 4 x 5MP)](https://www.amazon.com/dp/B016UCNP3A?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.5 | 2900 | 83 |  |
-| 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.4 | 2805 | 82 |  |
+| 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $459.98 | 4.4 | 2805 | 82 |  |
 | 7 | [ANNKE Wireless 4K NVR System (4 dual-lens PT cameras)](https://www.amazon.com/dp/B0H6G9MT1M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.5 | 37 | 77 |  |
 | 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $479.99 | 4.3 | 2285 | 75 |  |
 | 9 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $299.96 | 4.2 | 4334 | 68 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B082KGF6FX
 
 REOLINK 8CH 4K/8MP Security Camera System with 2TB HDD RLK8-800B6
 
-Price $889.99, 4.4 stars from 918 Amazon reviews, score 95. 100+ bought in past month.
+Price $799.99, 4.4 stars from 918 Amazon reviews, score 95. 100+ bought in past month.
 
 Six 4K cameras for faces and plates at a distance.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- $889.99
+- $799.99
 - 2 TB fills faster at 4K
 - Cable install
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B016UCNP3A
 
 REOLINK 5MP 8CH Home Security Camera System with 2TB HDD RLK8-520D4-5MP
 
-Price $459.99, 4.4 stars from 2805 Amazon reviews, score 82. 500+ bought in past month.
+Price $459.98, 4.4 stars from 2805 Amazon reviews, score 82. 500+ bought in past month.
 
 The same system with vandal-resistant dome cameras.
 
@@ -187,7 +187,7 @@ Pros:
 Cons:
 
 - 5MP
-- $459.99
+- $459.98
 - Domes are harder to aim
 
 Specs: cameras: 4 x 5MP domes; recorder: 8-channel NVR, 2 TB; connection: PoE; extras: Person and vehicle detection
@@ -311,6 +311,7 @@ Many NVR systems support RTSP streams, and Reolink has an official Home Assistan
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Alexa, Google, and Sonos speakers, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Wi-Fi; product type: Smart speakers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Smart speakers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-speakers.html  
 Data (JSON): https://themisreviews.com/wifi-smart-speakers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-speakers.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,444 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,444 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Amazon Echo Dot Max](https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (6,444 reviews). The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.
 - Best Smart Home Hub: [Amazon Echo Studio (newest)](https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1), $154.99, 4.0 stars (1,630 reviews). Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.

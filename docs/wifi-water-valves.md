@@ -2,7 +2,7 @@
 
 Automatic main water shutoffs and valve robots, ranked from live Amazon data.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-water-valves.html  
 Data (JSON): https://themisreviews.com/wifi-water-valves.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-water-valves.csv
 
 ## Quick answer
 
-Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $319.00, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $287.10, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 15, 2026).
 
-- Best Overall: [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1), $319.00, 4.4 stars (169 reviews). YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
+- Best Overall: [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1), $287.10, 4.4 stars (169 reviews). YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
 - Best Budget: [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1), $259.99, 4.7 stars (102 reviews). A replacement 1 in. stainless valve with sensors, for when a valve robot won't fit your old valve.
 - Best Flow Monitor: [Frizzlife LPG365 with 3 leak sensors](https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1), $529.99, 4.4 stars (48 reviews). Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.
 
@@ -22,8 +22,8 @@ We pulled the smart water shutoff valves selling on Amazon and scored them on ra
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1) | $319.00 | 4.4 | 169 | 87 | Best Overall |
-| 2 | [YoLink X3 + EVO valve kit (4 sensors + hub)](https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1) | $296.99 | 4.9 | 56 | 86 |  |
+| 1 | [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1) | $287.10 | 4.4 | 169 | 87 | Best Overall |
+| 2 | [YoLink X3 + EVO valve kit (4 sensors + hub)](https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.9 | 56 | 86 |  |
 | 3 | [Frizzlife LPG365 with 3 leak sensors](https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1) | $529.99 | 4.4 | 48 | 86 | Best Flow Monitor |
 | 4 | [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1) | $279.98 | 4.5 | 413 | 84 |  |
 | 5 | [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.7 | 102 | 83 | Best Budget |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 YoLink Water Shutoff Kit: Controller + Bulldog + 3-Pack Sensors + Hub
 
-Price $319.00, 4.4 stars from 169 Amazon reviews, score 87. 100+ bought in past month.
+Price $287.10, 4.4 stars from 169 Amazon reviews, score 87. 100+ bought in past month.
 
 YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $319.00
+- $287.10
 - Only 3 sensors
 - Needs the YoLink hub
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-water-valves.html#B0BRXL12FH
 
 YoLink Water Shutoff Kit: X3 Controller + EVO + 4-Pack Sensors + Hub
 
-Price $296.99, 4.9 stars from 56 Amazon reviews, score 86. 200+ bought in past month.
+Price $329.99, 4.9 stars from 56 Amazon reviews, score 86. 200+ bought in past month.
 
 The most complete DIY kit: leak sensors that shut the water off by themselves, even without internet or power.
 
@@ -82,7 +82,7 @@ Pros:
 
 Cons:
 
-- $296.99
+- $329.99
 - Needs the YoLink hub for app alerts
 - Valve robot fits quarter-turn valves
 
@@ -321,6 +321,7 @@ Robots fit most quarter-turn ball valves, but not gate valves with round handles
 
 ## What changed
 
+- 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: New Best Overall: YoLink Controller + Bulldog kit (3 sensors + hub). Removed UseeLink Wi-Fi valve robot from the avoid list. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

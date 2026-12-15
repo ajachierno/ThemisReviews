@@ -2,7 +2,7 @@
 
 Zigbee buttons, remotes, and dimmer switches for scenes and shortcuts.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Zigbee; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-15 from Amazon listings; protocol: Zigbee; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-buttons.html  
 Data (JSON): https://themisreviews.com/zigbee-buttons.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-buttons.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 15, 2026).
 
 - Best Overall: [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1), $27.98, 4.7 stars (4,272 reviews). The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.
 - Best Budget: [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1), $19.90, 4.2 stars (476 reviews). Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
