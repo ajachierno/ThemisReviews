@@ -35,27 +35,27 @@
  },
  "quick_answer": {
   "as_of": "2026-12-15",
-  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $54.90, rated 4.6 stars from 331 Amazon reviews (prices checked Dec 15, 2026).",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $54.75, rated 4.6 stars from 332 Amazon reviews (prices checked Dec 15, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BVKYKKRK",
     "name": "Leviton D26HD-1RW (2nd gen)",
-    "price": 54.9,
+    "price": 54.75,
     "rating": 4.6,
-    "reviews_count": 331,
+    "reviews_count": 332,
     "reason": "The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.",
     "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0C2B8SP3W",
-    "name": "Tapo S505D",
-    "price": 18.99,
+    "asin": "B0CC8KRB2N",
+    "name": "Kasa KS225",
+    "price": 18.9,
     "rating": 4.6,
-    "reviews_count": 859,
-    "reason": "One of the cheapest well-reviewed Matter dimmers, with fade on and off.",
-    "amazon_url": "https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 1092,
+    "reason": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
+    "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best No-Neutral",
@@ -82,17 +82,17 @@
    "label": "Best Overall",
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
-   "price": 54.9,
-   "why": "Highest score on the page (85): 4.6 stars from 331 reviews, $54.90.",
+   "price": 54.75,
+   "why": "Highest score on the page (85): 4.6 stars from 332 reviews, $54.75.",
    "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0C2B8SP3W",
-   "name": "Tapo S505D",
-   "price": 18.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $19.47 each): 4.6 stars from 859 reviews, $18.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0CC8KRB2N",
+   "name": "Kasa KS225",
+   "price": 18.9,
+   "why": "Highest score (71) among the cheapest third of picks (up to $19.47 each): 4.6 stars from 1,092 reviews, $18.90.",
+   "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best No-Neutral",
@@ -111,10 +111,10 @@
    "name": "Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW",
    "brand": "Leviton",
    "model": "D26HD-1RW (2nd gen)",
-   "price": 54.9,
+   "price": 54.75,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 331,
+   "reviews_count": 332,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -140,12 +140,13 @@
     "Bulb type, minimum dim, and maximum bright settings",
     "Wired or wireless 3-way",
     "Night settings and fade rates",
-    "100+ bought in the past month, sold by Amazon"
+    "100+ bought in the past month"
    ],
    "cons": [
     "Matter has to be turned on with a firmware update in the My Leviton app",
     "Needs a neutral wire",
-    "Costs more than Tapo or Kasa"
+    "Costs more than Tapo or Kasa",
+    "Sold by a third-party seller, not Amazon, at our latest check"
    ],
    "specs": {
     "radio": "Wi-Fi",
@@ -172,7 +173,7 @@
    "price": 40.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 466,
+   "reviews_count": 467,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -279,14 +280,14 @@
   },
   {
    "rank": 4,
-   "asin": "B0C2B8SP3W",
-   "name": "Tapo Matter Smart Dimmer Switch, S505D, Single Pole, Need Neutral Wire",
-   "brand": "Tapo",
-   "model": "S505D",
-   "price": 18.99,
+   "asin": "B0CC8KRB2N",
+   "name": "Kasa Matter Smart Dimmer Switch, KS225, Single Pole, Need Neutral Wire",
+   "brand": "Kasa",
+   "model": "KS225",
+   "price": 18.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 859,
+   "reviews_count": 1092,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -307,9 +308,65 @@
     "subscription": true
    },
    "bought_last_month": "1K+ bought in past month",
+   "verdict": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
+   "pros": [
+    "4.6 stars from 1,092 reviews",
+    "Local control over your network when the internet is down",
+    "1% to 100% dimming",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "Single-pole only",
+    "Needs a neutral wire",
+    "Costs more than the Tapo S505D"
+   ],
+   "specs": {
+    "radio": "Wi-Fi",
+    "neutral": "Required",
+    "three_way_text": "No (single pole)",
+    "pack": "1 dimmer"
+   },
+   "features": {
+    "three_way": false,
+    "no_neutral": false,
+    "dim_tuning": false,
+    "energy_monitoring": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51Rt3oms+cL._SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-dimmers.html#B0CC8KRB2N"
+  },
+  {
+   "rank": 5,
+   "asin": "B0C2B8SP3W",
+   "name": "Tapo Matter Smart Dimmer Switch, S505D, Single Pole, Need Neutral Wire",
+   "brand": "Tapo",
+   "model": "S505D",
+   "price": 18.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 867,
+   "score": 71,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "One of the cheapest well-reviewed Matter dimmers, with fade on and off.",
    "pros": [
-    "$18.99 with 4.6 stars from 859 reviews",
+    "$18.99 with 4.6 stars from 867 reviews",
     "Fade on and off",
     "Away mode and schedules",
     "Sold by Amazon"
@@ -336,7 +393,7 @@
    "page_url": "https://themisreviews.com/matter-dimmers.html#B0C2B8SP3W"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0CBNXTBSY",
    "name": "Tapo Matter Smart Dimmer Switch S505D(2-Pack), Single Pole",
    "brand": "Tapo",
@@ -344,7 +401,7 @@
    "price": 30.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 859,
+   "reviews_count": 867,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -389,62 +446,6 @@
    "image": "https://m.media-amazon.com/images/I/61xQEwiCAUL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0CBNXTBSY?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-dimmers.html#B0CBNXTBSY"
-  },
-  {
-   "rank": 6,
-   "asin": "B0CC8KRB2N",
-   "name": "Kasa Matter Smart Dimmer Switch, KS225, Single Pole, Need Neutral Wire",
-   "brand": "Kasa",
-   "model": "KS225",
-   "price": 18.9,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1090,
-   "score": 70,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
-   "pros": [
-    "4.5 stars from 1,090 reviews",
-    "Local control over your network when the internet is down",
-    "1% to 100% dimming",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "Single-pole only",
-    "Needs a neutral wire",
-    "Costs more than the Tapo S505D"
-   ],
-   "specs": {
-    "radio": "Wi-Fi",
-    "neutral": "Required",
-    "three_way_text": "No (single pole)",
-    "pack": "1 dimmer"
-   },
-   "features": {
-    "three_way": false,
-    "no_neutral": false,
-    "dim_tuning": false,
-    "energy_monitoring": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51Rt3oms+cL._SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-dimmers.html#B0CC8KRB2N"
   },
   {
    "rank": 7,
@@ -589,11 +590,11 @@
    "pros": [
     "Color-coded flying leads, 20% shallower housing",
     "Keeps dimming at the wall when the internet is down",
-    "Matter or the Enbrighten app, no hub"
+    "Matter or the Enbrighten app, no hub",
+    "Sold by Amazon"
    ],
    "cons": [
     "Only 13 reviews",
-    "Sold by a reseller with 1 left in stock at capture time",
     "Listing doesn't cover neutral or 3-way"
    ],
    "specs": {
@@ -735,7 +736,9 @@
   {
    "date": "2026-12-15",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Budget: Kasa KS225.",
+    "All picks kept. Prices and ratings re-checked. The Leviton D26HD (2nd gen) is now sold by a third-party seller at $54.75, in line with its usual price; the Enbrighten Matter dimmer is back in stock from Amazon at $24.99. The Kasa KS225 moved from 4.5 to 4.6 stars."
    ]
   },
   {
