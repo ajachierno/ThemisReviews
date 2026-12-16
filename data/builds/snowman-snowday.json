@@ -1,0 +1,62 @@
+{
+ "slug": "snowman-snowday",
+ "title": "Gunther's White Christmas",
+ "platform": "Google Home",
+ "checked": "2026-12-15",
+ "hook": "It's Christmas Eve, it hasn't snowed, and Gunther the snowman refuses to accept that. It takes $372.25 of smart home gear to give him a white Christmas indoors. It lasts until the robot vacuum shows up.",
+ "extra": "Props not included: one toy train set with its transformer, one crate of confetti-size paper snow on a hanging shelf, a ceiling pulley and some string, one snowman.",
+ "total": 372.25,
+ "devices": [
+  {
+   "label": "Google Nest Audio",
+   "role": "trigger",
+   "price": 129.99,
+   "asin": "B0CL7P33RH",
+   "review": "wifi-smart-speakers"
+  },
+  {
+   "label": "Tapo L535E bulbs",
+   "role": "action",
+   "price": 18.99,
+   "asin": "B0CFG9SHPQ",
+   "review": "matter-bulbs"
+  },
+  {
+   "label": "Tapo P110M",
+   "role": "action",
+   "price": 23.78,
+   "asin": "B0DKGBP38V",
+   "review": "matter-smart-plugs"
+  },
+  {
+   "label": "SwitchBot K11+",
+   "role": "payoff",
+   "price": 199.49,
+   "asin": "B0FBRK76L8",
+   "review": "matter-robot-vacuums"
+  }
+ ],
+ "needs": [
+  "no extra hub: Google lists the Nest Audio as a Google Home hub for Matter over Wi-Fi, and both Tapo devices are Wi-Fi Matter devices, so no Thread border router is needed (Matter setup also needs IPv6 turned on in your router)",
+  "the Tapo L535E bulbs and the Tapo P110M added to Google Home over Matter",
+  "the SwitchBot K11+ linked to Google Home through your SwitchBot account (in the Home app: Works with Google, then SwitchBot); starting it over Matter alone isn't documented"
+ ],
+ "rules": [
+  "One Google Home automation, written in the script editor at home.google.com.",
+  "Starter: the \"Hey Google\" voice starter (assistant.event.OkGoogle) with the phrase \"start snow day\", said to the Nest Audio.",
+  "Action 1: set both Tapo L535E bulbs to ice blue (device.command.ColorAbsolute).",
+  "Action 2: turn on the Tapo P110M (device.command.OnOff), which powers the toy train's transformer.",
+  "Action 3: wait about a minute (time.delay) while the snow falls.",
+  "Action 4: start the SwitchBot K11+ (device.command.StartStop with start: true, the same command Google uses in its own vacuum example script)."
+ ],
+ "caveats": [
+  "Use the script editor for the vacuum. The automation editor in the Google Home app only offers pause, resume and dock for robot vacuums. The other way in the app editor is a \"Hey Google\" command action that says \"start vacuuming\".",
+  "The bulbs start out on in warm white. A colour command may be ignored by a bulb that's off, so if yours could be off, turn them on in the same step.",
+  "TP-Link lists the L535E's colour changing as \"via app and cloud only\". If colour control doesn't show up for the bulbs in Google Home over Matter, link your Tapo account to Google Home as well.",
+  "Leave the train transformer's throttle set, so the train moves as soon as the plug turns on. Some transformers need a button press after power comes back; check yours.",
+  "Cut the paper snow to confetti size. Full-size paper snowflakes are flat sheets that can catch on the side brushes or block the intake.",
+  "The fireplace stays unlit. No snowmen were melted. Gunther is a cartoon."
+ ],
+ "timing": "The train, the wait and the vacuum are sped up for the video. In the real script the wait is about a minute, and a real K11+ takes a few minutes to clean a floor.",
+ "video": "https://www.youtube.com/shorts/ZXtZgX0W1mc"
+}
