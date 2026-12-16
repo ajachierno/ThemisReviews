@@ -60,8 +60,8 @@
         "type": "feature",
         "key": "antenna"
       },
-      "asin": "B0BMKB3L47",
-      "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,510 reviews, $47.95."
+      "asin": "B01B4L48QU",
+      "why": "Highest score of the picks that fit this award (80): 4.3 stars from 357 reviews, $47.95."
     },
     {
       "label": "Best Budget SDR",
@@ -70,7 +70,7 @@
         "type": "budget"
       },
       "asin": "B0BMKZCKTF",
-      "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,148 reviews, $37.95."
+      "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,152 reviews, $37.95."
     },
     {
       "label": "Best RF Bridge",
@@ -89,46 +89,10 @@
         "type": "premium"
       },
       "asin": "B01GDN1T4S",
-      "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,039 reviews, $59.95."
+      "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,049 reviews, $59.95."
     }
   ],
   "products": [
-    {
-      "asin": "B0BMKB3L47",
-      "brand": "RTL-SDR Blog",
-      "model": "V3 + dipole antenna kit",
-      "systems": [],
-      "systems_label": "rtl_433 (DIY)",
-      "specs": {
-        "type": "SDR receiver",
-        "rf": "500 kHz to 1.7 GHz",
-        "direction": "Receive only",
-        "extras": "1 PPM TCXO, bias tee, dipole kit"
-      },
-      "features": {
-        "sends": false,
-        "ha": false,
-        "tcxo": true,
-        "antenna": true
-      },
-      "verdict": "The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.",
-      "pros": [
-        "1 PPM TCXO for stable tuning",
-        "Dipole antenna kit included",
-        "6,510 reviews"
-      ],
-      "cons": [
-        "Receive only",
-        "Needs rtl_433 setup",
-        "Stock wasn't shown at capture time"
-      ],
-      "name": "RTL-SDR Blog V3 R860 RTL2832U 1PPM TCXO HF Bias Tee SMA Software Defined Radio with Dipole Antenna Kit",
-      "image": "https://m.media-amazon.com/images/I/71TXUQcJ4PL._AC_SL1500_.jpg",
-      "price": 47.95,
-      "rating": 4.4,
-      "reviews_count": 6510,
-      "bought": "1K+ bought in past month"
-    },
     {
       "asin": "B0BMKZCKTF",
       "brand": "RTL-SDR Blog",
@@ -162,7 +126,7 @@
       "image": "https://m.media-amazon.com/images/I/61vpNX7rLNL._AC_SL1500_.jpg",
       "price": 37.95,
       "rating": 4.6,
-      "reviews_count": 3148,
+      "reviews_count": 3152,
       "bought": "500+ bought in past month"
     },
     {
@@ -198,7 +162,7 @@
       "image": "https://m.media-amazon.com/images/I/611x-3wPnfL._AC_SL1500_.jpg",
       "price": 49.95,
       "rating": 4.4,
-      "reviews_count": 2906,
+      "reviews_count": 2910,
       "bought": "500+ bought in past month"
     },
     {
@@ -223,7 +187,7 @@
       "pros": [
         "Bundle with antennas",
         "0.5 PPM TCXO",
-        "4,039 reviews, 1K+ bought in the past month"
+        "4,049 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "$59.95",
@@ -234,7 +198,7 @@
       "image": "https://m.media-amazon.com/images/I/71nQQh3SxRL._AC_SL1500_.jpg",
       "price": 59.95,
       "rating": 4.2,
-      "reviews_count": 4039,
+      "reviews_count": 4049,
       "bought": "1K+ bought in past month"
     },
     {

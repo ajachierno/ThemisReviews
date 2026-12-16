@@ -14,7 +14,7 @@
  },
  "product_type": "Energy monitors",
  "data_captured": "2026-12-16",
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 239 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 241 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Fusion Energy Monitor with 16 x 50 A sensors",
     "price": 139.99,
     "rating": 4.4,
-    "reviews_count": 239,
+    "reviews_count": 241,
     "reason": "Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.",
     "amazon_url": "https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Emporia Vue 3 (whole-home only)",
     "price": 99.99,
     "rating": 4.5,
-    "reviews_count": 247,
+    "reviews_count": 251,
     "reason": "Whole-home totals for $99.99, with room to add circuit sensors later.",
     "amazon_url": "https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Refoss Monitor with 16 x 60 A sensors",
     "price": 159.99,
     "rating": 4.3,
-    "reviews_count": 85,
+    "reviews_count": 88,
     "reason": "Local monitoring of 18 circuits at ±1% precision, per the listing.",
     "amazon_url": "https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0D6VZQBPF",
    "name": "Fusion Energy Monitor with 16 x 50 A sensors",
    "price": 139.99,
-   "why": "Highest score on the page (91): 4.4 stars from 239 reviews, $139.99.",
+   "why": "Highest score on the page (91): 4.4 stars from 241 reviews, $139.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0C7B1LKDW",
    "name": "Emporia Vue 3 (whole-home only)",
    "price": 99.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.5 stars from 247 reviews, $99.99.",
+   "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.5 stars from 251 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0FQ9ZNKBL",
    "name": "Refoss Monitor with 16 x 60 A sensors",
    "price": 159.99,
-   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 85 reviews, $159.99.",
+   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 88 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 239,
+   "reviews_count": 241,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -121,7 +121,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.",
    "pros": [
     "16 circuit sensors",
@@ -158,7 +158,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 922,
+   "reviews_count": 929,
    "score": 89,
    "awards": [],
    "works_with": [],
@@ -206,7 +206,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 338,
+   "reviews_count": 341,
    "score": 89,
    "awards": [],
    "works_with": [],
@@ -253,7 +253,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 85,
+   "reviews_count": 88,
    "score": 89,
    "awards": [
     "Best for Home Assistant"
@@ -275,7 +275,7 @@
     "Local API and MQTT"
    ],
    "cons": [
-    "Only 85 reviews",
+    "Only 88 reviews",
     "4.3 stars",
     "$159.99"
    ],
@@ -304,7 +304,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 198,
+   "reviews_count": 199,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -353,7 +353,7 @@
    "price": 159.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 197,
+   "reviews_count": 200,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -365,7 +365,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "An ETL-certified monitor with cost charts, alerts, and Home Assistant support.",
    "pros": [
     "ETL certified",
@@ -373,7 +373,7 @@
     "Usage-spike alerts"
    ],
    "cons": [
-    "Only 197 reviews",
+    "Only 200 reviews",
     "Circuit sensors aren't detailed",
     "$159.98"
    ],
@@ -402,7 +402,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 247,
+   "reviews_count": 251,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -450,9 +450,9 @@
    "model": "Vue with 16 sensors + 4 smart plugs",
    "price": 225.58,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 9,
-   "score": 69,
+   "rating": 4.8,
+   "reviews_count": 10,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Amazon Alexa"
@@ -468,10 +468,10 @@
    "pros": [
     "16 sensors and 4 smart plugs",
     "Per-outlet energy data",
-    "4.7 stars"
+    "4.8 stars"
    ],
    "cons": [
-    "Only 9 reviews",
+    "Only 10 reviews",
     "$225.58",
     "Cloud only"
    ],
@@ -555,6 +555,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-16",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-14",
    "notes": [

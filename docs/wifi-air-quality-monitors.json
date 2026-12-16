@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,017 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,020 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Airthings View Plus (2960)",
     "price": 329.99,
     "rating": 4.0,
-    "reviews_count": 2017,
+    "reviews_count": 2020,
     "reason": "The monitor to get if radon is a concern, with nearly every other reading too.",
     "amazon_url": "https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0FFMZL15X",
     "name": "GoveeLife H5140 CO2 monitor",
     "price": 67.99,
-    "rating": 4.3,
-    "reviews_count": 284,
+    "rating": 4.4,
+    "reviews_count": 293,
     "reason": "A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.",
     "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "asin": "B097YW5Q72",
    "name": "Airthings View Plus (2960)",
    "price": 329.99,
-   "why": "Highest score on the page (91): 4.0 stars from 2,017 reviews, $329.99.",
+   "why": "Highest score on the page (91): 4.0 stars from 2,020 reviews, $329.99.",
    "amazon_url": "https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,7 +74,7 @@
    "asin": "B0FFMZL15X",
    "name": "GoveeLife H5140 CO2 monitor",
    "price": 67.99,
-   "why": "Highest score (82) among picks that work with Amazon Alexa: 4.3 stars from 284 reviews, $67.99.",
+   "why": "Highest score (83) among picks that work with Amazon Alexa: 4.4 stars from 293 reviews, $67.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 329.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 2017,
+   "reviews_count": 2020,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -135,14 +135,67 @@
   },
   {
    "rank": 2,
+   "asin": "B0FFMZL15X",
+   "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
+   "brand": "GoveeLife",
+   "model": "H5140 CO2 monitor",
+   "price": 67.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 293,
+   "score": 83,
+   "awards": [
+    "Best for Alexa"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "GoveeLife app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.",
+   "pros": [
+    "NDIR CO2 sensor",
+    "Display with alarm",
+    "Alexa and Google",
+    "4.4 stars, 1K+ bought in the past month"
+   ],
+   "cons": [
+    "No PM2.5 or VOCs",
+    "Only 293 reviews",
+    "$67.99"
+   ],
+   "specs": {
+    "measures": "CO2, temperature, humidity",
+    "co2": "NDIR",
+    "power": "Not stated in bullets",
+    "app": "App alerts, display alarm"
+   },
+   "features": {
+    "ndir_co2": true,
+    "pm25": false,
+    "smart_home": true,
+    "radon": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61U3nJdW8BL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0FFMZL15X"
+  },
+  {
+   "rank": 3,
    "asin": "B0DLN46519",
    "name": "SwitchBot CO2 Detector, Air Quality Monitor Indoor, CO2 Monitor for CO2/TEMP/Humidity, Portable Carbon Dioxide Detector for Home/Car/Office/Greenhouse",
    "brand": "SwitchBot",
    "model": "CO2 Detector (Meter Pro)",
    "price": 59.47,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1774,
+   "rating": 4.3,
+   "reviews_count": 1800,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -160,7 +213,7 @@
     "NDIR CO2 sensor",
     "Portable, battery powered",
     "Official Home Assistant integration",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "cons": [
     "Remote alerts need a SwitchBot Hub",
@@ -184,59 +237,6 @@
    "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0DLN46519"
   },
   {
-   "rank": 3,
-   "asin": "B0FFMZL15X",
-   "name": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140, Display & Alarm",
-   "brand": "GoveeLife",
-   "model": "H5140 CO2 monitor",
-   "price": 67.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 284,
-   "score": 82,
-   "awards": [
-    "Best for Alexa"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "GoveeLife app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.",
-   "pros": [
-    "NDIR CO2 sensor",
-    "Display with alarm",
-    "Alexa and Google",
-    "4.3 stars, 1K+ bought in the past month"
-   ],
-   "cons": [
-    "No PM2.5 or VOCs",
-    "Only 284 reviews",
-    "$67.99"
-   ],
-   "specs": {
-    "measures": "CO2, temperature, humidity",
-    "co2": "NDIR",
-    "power": "Not stated in bullets",
-    "app": "App alerts, display alarm"
-   },
-   "features": {
-    "ndir_co2": true,
-    "pm25": false,
-    "smart_home": true,
-    "radon": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61U3nJdW8BL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0FFMZL15X"
-  },
-  {
    "rank": 4,
    "asin": "B0G2WDPB29",
    "name": "SONOFF AirGuard CO2 SAWF-08P Smart Air Quality Monitor, CO2, Temperature, Humidity, Matter, 2.4 GHz Wi-Fi",
@@ -245,7 +245,7 @@
    "price": 49.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 217,
+   "reviews_count": 222,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -272,7 +272,7 @@
     "$49.90"
    ],
    "cons": [
-    "Only 217 reviews",
+    "Only 222 reviews",
     "No PM2.5",
     "2.4 GHz Wi-Fi only"
    ],
@@ -301,7 +301,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 538,
+   "reviews_count": 543,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -349,7 +349,7 @@
    "price": 51.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5613,
+   "reviews_count": 5622,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -361,12 +361,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "The easiest pick for Alexa homes, with alerts on Echo speakers and routines that run purifiers and fans.",
    "pros": [
     "Alexa routines can run purifiers, fans, and dehumidifiers",
     "Announcements on Echo devices",
-    "5,613 reviews, sold by Amazon",
+    "5,622 reviews, sold by Amazon",
     "$51.99"
    ],
    "cons": [
@@ -399,7 +399,7 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 219,
+   "reviews_count": 222,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -427,7 +427,7 @@
    "cons": [
     "3.8 stars",
     "No CO2",
-    "Only 219 reviews"
+    "Only 222 reviews"
    ],
    "specs": {
     "measures": "PM2.5, PM10, temperature, humidity",
@@ -453,9 +453,9 @@
    "model": "H5106 PM2.5 monitor",
    "price": 45.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1062,
-   "score": 75,
+   "rating": 4.4,
+   "reviews_count": 1072,
+   "score": 76,
    "awards": [],
    "works_with": [],
    "works_with_note": "GoveeLife app",
@@ -469,7 +469,7 @@
    "pros": [
     "$45.99",
     "Controls Govee purifiers",
-    "4.3 stars, 1K+ bought in the past month"
+    "4.4 stars, 1K+ bought in the past month"
    ],
    "cons": [
     "No CO2",
@@ -501,7 +501,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 177,
+   "reviews_count": 182,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -582,7 +582,7 @@
     "smart_home": false,
     "radon": false
    },
-   "image": "https://m.media-amazon.com/images/I/71jXhRh3YOL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71atMLphc4L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GRWHXJZT?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-air-quality-monitors.html#B0GRWHXJZT"
   }

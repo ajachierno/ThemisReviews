@@ -46,36 +46,6 @@
   ],
   "products": [
     {
-      "asin": "B0BMKB3L47",
-      "brand": "RTL-SDR Blog",
-      "model": "V3 + dipole antenna kit",
-      "systems": [],
-      "systems_label": "rtl_433 (DIY)",
-      "specs": {
-        "type": "SDR receiver",
-        "rf": "500 kHz to 1.7 GHz",
-        "direction": "Receive only",
-        "extras": "1 PPM TCXO, bias tee, dipole kit"
-      },
-      "features": {
-        "sends": false,
-        "ha": false,
-        "tcxo": true,
-        "antenna": true
-      },
-      "verdict": "The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.",
-      "pros": [
-        "1 PPM TCXO for stable tuning",
-        "Dipole antenna kit included",
-        "6,510 reviews"
-      ],
-      "cons": [
-        "Receive only",
-        "Needs rtl_433 setup",
-        "Stock wasn't shown at capture time"
-      ]
-    },
-    {
       "asin": "B0BMKZCKTF",
       "brand": "RTL-SDR Blog",
       "model": "V3 (dongle only)",
@@ -159,7 +129,7 @@
       "pros": [
         "Bundle with antennas",
         "0.5 PPM TCXO",
-        "4,039 reviews, 1K+ bought in the past month"
+        "4,049 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "$59.95",

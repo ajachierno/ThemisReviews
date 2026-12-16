@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-camera-systems.csv
 Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,069.99, 4.4 stars (1,593 reviews). A large-property system with room to double the cameras.
-- Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (554 reviews). Six pan-tilt cameras that follow people, for $349.99.
+- Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (563 reviews). Six pan-tilt cameras that follow people, for $349.99.
 - Best 4K: [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1), $799.99, 4.4 stars (918 reviews). Six 4K cameras for faces and plates at a distance.
 
 We pulled the security camera systems on Amazon and scored them on rating, review volume, and features: resolution, number of cameras, storage, and PoE or Wi-Fi.
@@ -25,13 +25,13 @@ We pulled the security camera systems on Amazon and scored them on rating, revie
 | 1 | [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1) | $1,069.99 | 4.4 | 1593 | 95 | Best Overall |
 | 2 | [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1) | $799.99 | 4.4 | 918 | 95 | Best 4K |
 | 3 | [Reolink RLK8-410B6 (8-channel, 6 x 5MP)](https://www.amazon.com/dp/B07VPMX7Q5?tag=themisreviews-20&linkCode=ll1) | $669.99 | 4.5 | 615 | 89 |  |
-| 4 | [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.2 | 554 | 87 | Best Budget |
-| 5 | [Reolink RLK8-410B4 (8-channel, 4 x 5MP)](https://www.amazon.com/dp/B016UCNP3A?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.5 | 2900 | 83 |  |
-| 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $542.99 | 4.4 | 2805 | 82 |  |
+| 4 | [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.2 | 563 | 87 | Best Budget |
+| 5 | [Reolink RLK8-410B4 (8-channel, 4 x 5MP)](https://www.amazon.com/dp/B016UCNP3A?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.4 | 2902 | 82 |  |
+| 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $542.99 | 4.4 | 2808 | 82 |  |
 | 7 | [ANNKE Wireless 4K NVR System (4 dual-lens PT cameras)](https://www.amazon.com/dp/B0H6G9MT1M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.5 | 37 | 77 |  |
-| 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $479.97 | 4.3 | 2285 | 75 |  |
-| 9 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $299.96 | 4.2 | 4334 | 68 |  |
-| 10 | [Hiseeu 5MP Wi-Fi Camera System](https://www.amazon.com/dp/B07QM5996S?tag=themisreviews-20&linkCode=ll1) | $179.98 | 4.2 | 866 | 68 |  |
+| 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $479.97 | 4.3 | 2295 | 75 |  |
+| 9 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $299.96 | 4.2 | 4379 | 68 |  |
+| 10 | [Hiseeu 5MP Wi-Fi Camera System](https://www.amazon.com/dp/B07QM5996S?tag=themisreviews-20&linkCode=ll1) | $179.98 | 4.2 | 870 | 68 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B07VPMX7Q5
 
 【Human Track】Hiseeu 4K PoE PTZ Security Camera System, 6pcs 5MP PTZ Cameras
 
-Price $349.99, 4.2 stars from 554 Amazon reviews, score 87. 300+ bought in past month.
+Price $349.99, 4.2 stars from 563 Amazon reviews, score 87. 300+ bought in past month.
 
 Six pan-tilt cameras that follow people, for $349.99.
 
@@ -134,7 +134,7 @@ Cons:
 
 - 4.2 stars
 - Lesser-known app
-- Only 554 reviews
+- Only 563 reviews
 
 Specs: cameras: 6 x 5MP pan-tilt-zoom; recorder: 4K NVR with HDD; connection: PoE; extras: Human tracking, no monthly fees
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B0CF9Y9WMK
 
 REOLINK 8CH 5MP PoE Security Camera System with 2TB HDD RLK8-410B4-5MP
 
-Price $459.99, 4.5 stars from 2900 Amazon reviews, score 83. 200+ bought in past month.
+Price $459.99, 4.4 stars from 2902 Amazon reviews, score 82. 300+ bought in past month.
 
 The proven starter system: wired, reliable, and room for four more cameras.
 
@@ -153,7 +153,7 @@ Works with: Home Assistant (Reolink app)
 
 Pros:
 
-- 2,900 reviews
+- 2,902 reviews
 - PoE, one cable per camera
 - Home Assistant integration
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B016UCNP3A
 
 REOLINK 5MP 8CH Home Security Camera System with 2TB HDD RLK8-520D4-5MP
 
-Price $542.99, 4.4 stars from 2805 Amazon reviews, score 82. 500+ bought in past month.
+Price $542.99, 4.4 stars from 2808 Amazon reviews, score 82. 500+ bought in past month.
 
 The same system with vandal-resistant dome cameras.
 
@@ -181,7 +181,7 @@ Works with: Home Assistant (Reolink app)
 Pros:
 
 - Dome cameras
-- 2,805 reviews
+- 2,808 reviews
 - PoE
 
 Cons:
@@ -224,7 +224,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B0H6G9MT1M
 
 Hiseeu Wireless Security Camera System, 4K NVR Kit with 12 5MP Cameras, 3TB HDD, 2.4/5 GHz Wi-Fi, IP66
 
-Price $479.97, 4.3 stars from 2285 Amazon reviews, score 75.
+Price $479.97, 4.3 stars from 2295 Amazon reviews, score 75. 100+ bought in past month.
 
 Twelve cameras for a big property on a budget.
 
@@ -232,7 +232,7 @@ Pros:
 
 - 12 cameras
 - No monthly fees
-- 2,285 reviews
+- 2,295 reviews
 
 Cons:
 
@@ -249,7 +249,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B0DD3GXD3S
 
 aosu D1 Classic 4-Cam Kit, Security Cameras Wireless Outdoor, Solar Powered
 
-Price $299.96, 4.2 stars from 4334 Amazon reviews, score 68. 2K+ bought in past month.
+Price $299.96, 4.2 stars from 4379 Amazon reviews, score 68. 2K+ bought in past month.
 
 Four battery cameras with solar panels: no wiring at all.
 
@@ -257,7 +257,7 @@ Pros:
 
 - Solar powered
 - No monthly fees
-- 4,334 reviews
+- 4,379 reviews
 
 Cons:
 
@@ -274,7 +274,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B0CNRDG796
 
 Hiseeu Wireless Security Camera, 5MP WiFi Security Camera System, 500GB HDD
 
-Price $179.98, 4.2 stars from 866 Amazon reviews, score 68. 300+ bought in past month.
+Price $179.98, 4.2 stars from 870 Amazon reviews, score 68. 300+ bought in past month.
 
 The cheapest whole system, with no data cables to run.
 

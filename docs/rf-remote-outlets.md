@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-remote-outlets.csv
 
 ## Quick answer
 
-Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,810 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the HBN Outdoor Remote Control Outlets at $12.99, rated 4.5 stars from 9,830 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (9,810 reviews). The outdoor pick: weatherproof, 15 A, and handles small motors.
-- Best Budget: [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1), $8.99, 4.7 stars (3,012 reviews). A 15 A remote outlet for heaters, fans, and bigger loads.
-- Best Whole-Room Kit: [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1), $25.99, 4.7 stars (29,957 reviews). The bigger BN-LINK kit, with a second remote.
+- Best Overall: [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (9,830 reviews). The outdoor pick: weatherproof, 15 A, and handles small motors.
+- Best Budget: [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1), $8.99, 4.7 stars (3,025 reviews). A 15 A remote outlet for heaters, fans, and bigger loads.
+- Best Whole-Room Kit: [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1), $25.99, 4.7 stars (30,002 reviews). The bigger BN-LINK kit, with a second remote.
 
 We pulled the remote control outlet kits on Amazon and scored them on rating, review volume, and features: how many outlets and remotes come in the kit, range, and outdoor use.
 
@@ -22,16 +22,16 @@ We pulled the remote control outlet kits on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 9810 | 96 | Best Overall |
-| 2 | [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 29957 | 86 | Best Whole-Room Kit |
-| 3 | [BN-LINK Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B01NASZ0UM?tag=themisreviews-20&linkCode=ll1) | $16.14 | 4.7 | 24905 | 86 |  |
-| 4 | [Syantek Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B08MFBL8RZ?tag=themisreviews-20&linkCode=ll1) | $16.74 | 4.7 | 3976 | 86 |  |
-| 5 | [BN-LINK Mini Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B07CY8RSBF?tag=themisreviews-20&linkCode=ll1) | $25.64 | 4.6 | 7496 | 85 |  |
-| 6 | [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1) | $8.99 | 4.7 | 3012 | 84 | Best Budget |
-| 7 | [TESSAN Remote Outlet Kit (3 outlets, magnetic remote)](https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 498 | 80 |  |
-| 8 | [BN-LINK Remote Outlet (1 outlet + 1 remote)](https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.7 | 29957 | 77 |  |
-| 9 | [DEWENWILS Indoor Remote Control Outlet (compact)](https://www.amazon.com/dp/B07D2BY7VY?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 7906 | 77 |  |
-| 10 | [DEWENWILS Remote Control Outlet Switch (100 ft)](https://www.amazon.com/dp/B07HRD1GXP?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 5672 | 77 |  |
+| 1 | [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 9830 | 96 | Best Overall |
+| 2 | [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 30002 | 86 | Best Whole-Room Kit |
+| 3 | [BN-LINK Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B01NASZ0UM?tag=themisreviews-20&linkCode=ll1) | $16.14 | 4.7 | 24931 | 86 |  |
+| 4 | [Syantek Remote Outlet Kit (3 outlets + 1 remote)](https://www.amazon.com/dp/B08MFBL8RZ?tag=themisreviews-20&linkCode=ll1) | $16.74 | 4.7 | 4014 | 86 |  |
+| 5 | [BN-LINK Mini Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B07CY8RSBF?tag=themisreviews-20&linkCode=ll1) | $25.64 | 4.6 | 7503 | 85 |  |
+| 6 | [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1) | $8.99 | 4.7 | 3025 | 84 | Best Budget |
+| 7 | [TESSAN Remote Outlet Kit (3 outlets, magnetic remote)](https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 524 | 80 |  |
+| 8 | [DEWENWILS Indoor Remote Control Outlet (compact)](https://www.amazon.com/dp/B07D2BY7VY?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.8 | 7731 | 78 |  |
+| 9 | [BN-LINK Remote Outlet (1 outlet + 1 remote)](https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.7 | 30002 | 77 |  |
+| 10 | [DEWENWILS Remote Control Outlet Switch (100 ft)](https://www.amazon.com/dp/B07HRD1GXP?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.7 | 5676 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 HBN Remote Control Outlets Outdoor Waterproof Indoor Wireless Light Switch
 
-Price $12.99, 4.5 stars from 9810 Amazon reviews, score 96. 6K+ bought in past month.
+Price $12.99, 4.5 stars from 9830 Amazon reviews, score 96. 7K+ bought in past month.
 
 The outdoor pick: weatherproof, 15 A, and handles small motors.
 
@@ -47,7 +47,7 @@ Pros:
 
 - Outdoor rated
 - 15 A and 1/2 HP motors
-- 9,810 reviews
+- 9,830 reviews
 
 Cons:
 
@@ -64,14 +64,14 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B082TX3CV1
 
 BN-LINK Wireless Remote Control Outlet Switch, 100 ft Range, 5 Outlets + 2 Remotes, 10A, ETL & FCC Certified
 
-Price $25.99, 4.7 stars from 29957 Amazon reviews, score 86. 10K+ bought in past month.
+Price $25.99, 4.7 stars from 30002 Amazon reviews, score 86. 10K+ bought in past month.
 
 The bigger BN-LINK kit, with a second remote.
 
 Pros:
 
 - 5 outlets and 2 remotes
-- 29,957 reviews
+- 30,002 reviews
 - $25.99
 
 Cons:
@@ -89,13 +89,13 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B01N23GRYD
 
 BN-LINK Wireless Remote Control Outlet Switch, 100 ft Range, 3 Outlets + 1 Remote, 10A, ETL & FCC Certified
 
-Price $16.14, 4.7 stars from 24905 Amazon reviews, score 86. 10K+ bought in past month.
+Price $16.14, 4.7 stars from 24931 Amazon reviews, score 86. 10K+ bought in past month.
 
 The best-selling remote outlet kit: three outlets on one remote.
 
 Pros:
 
-- 24,905 reviews
+- 24,931 reviews
 - 3 outlets
 - ETL listed
 
@@ -114,7 +114,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B01NASZ0UM
 
 Syantek Remote Control Outlet Kit, Expandable, 100 ft Range, 3 Outlets + 1 Remote, ETL Listed
 
-Price $16.74, 4.7 stars from 3976 Amazon reviews, score 86. 10K+ bought in past month.
+Price $16.74, 4.7 stars from 4014 Amazon reviews, score 86. 10K+ bought in past month.
 
 A three-outlet kit that's easy to expand.
 
@@ -139,7 +139,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B08MFBL8RZ
 
 BN-LINK Mini Wireless Remote Control Outlet Switch, 5 Outlets + 2 Remotes, 10A
 
-Price $25.64, 4.6 stars from 7496 Amazon reviews, score 85. 6K+ bought in past month.
+Price $25.64, 4.6 stars from 7503 Amazon reviews, score 85. 6K+ bought in past month.
 
 Smaller outlets that don't block the socket next door.
 
@@ -147,7 +147,7 @@ Pros:
 
 - Compact plugs
 - 5 outlets, 2 remotes
-- 7,496 reviews
+- 7,503 reviews
 
 Cons:
 
@@ -164,7 +164,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B07CY8RSBF
 
 DEWENWILS Indoor Remote Outlet, Wireless Switch, 15A/1875W, 100FT RF Range
 
-Price $8.99, 4.7 stars from 3012 Amazon reviews, score 84. 5K+ bought in past month.
+Price $8.99, 4.7 stars from 3025 Amazon reviews, score 84. 5K+ bought in past month.
 
 A 15 A remote outlet for heaters, fans, and bigger loads.
 
@@ -178,7 +178,7 @@ Cons:
 
 - Kit contents aren't in the bullets
 - Indoor only
-- Only 3,012 reviews
+- Only 3,025 reviews
 
 Specs: kit: Not stated in bullets; range: 100 ft; rating: 15 A / 1,875 W; extras: Remote battery included
 
@@ -189,7 +189,7 @@ Review: https://themisreviews.com/rf-remote-outlets.html#B09X2W2TRT
 
 TESSAN Remote Control Outlet Plug, Remote Light Switch Wireless, 100FT RF
 
-Price $29.99, 4.6 stars from 498 Amazon reviews, score 80. 5K+ bought in past month.
+Price $29.99, 4.6 stars from 524 Amazon reviews, score 80. 6K+ bought in past month.
 
 A pre-paired kit with a remote that sticks to the fridge.
 
@@ -202,7 +202,7 @@ Pros:
 Cons:
 
 - $29.99
-- Only 498 reviews
+- Only 524 reviews
 - Load rating isn't in the bullets
 
 Specs: kit: 3 outlets, 1 pre-paired remote; range: 100 ft; rating: Not stated in bullets; extras: Magnetic remote mount
@@ -210,43 +210,18 @@ Specs: kit: 3 outlets, 1 pre-paired remote; range: 100 ft; rating: Not stated in
 Buy on Amazon: https://www.amazon.com/dp/B0DJ6QDHWH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/rf-remote-outlets.html#B0DJ6QDHWH
 
-### 8. BN-LINK Remote Outlet (1 outlet + 1 remote)
-
-BN-LINK Wireless Remote Control Outlet Switch, 100 ft Range, 1 Outlet + 1 Remote, 10A, ETL & FCC Certified
-
-Price $9.99, 4.7 stars from 29957 Amazon reviews, score 77. 10K+ bought in past month.
-
-A single remote outlet for one hard-to-reach lamp.
-
-Pros:
-
-- $9.99
-- 29,957 reviews
-- Expandable
-
-Cons:
-
-- One outlet
-- 10 A limit
-- Indoor only
-
-Specs: kit: 1 outlet, 1 remote; range: 100 ft; rating: 10 A / 1,200 W; extras: ETL and FCC
-
-Buy on Amazon: https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/rf-remote-outlets.html#B07FK5SP9H
-
-### 9. DEWENWILS Indoor Remote Control Outlet (compact)
+### 8. DEWENWILS Indoor Remote Control Outlet (compact)
 
 DEWENWILS Indoor Remote Control Outlet, Wireless On Off Power Switch
 
-Price $12.99, 4.7 stars from 7906 Amazon reviews, score 77. 2K+ bought in past month.
+Price $12.99, 4.8 stars from 7731 Amazon reviews, score 78. 2K+ bought in past month.
 
 A tiny remote outlet that leaves the other socket free.
 
 Pros:
 
 - $12.99
-- 4.7 stars from 7,906 reviews
+- 4.8 stars from 7,731 reviews
 - Grounded 3-prong
 
 Cons:
@@ -260,17 +235,42 @@ Specs: kit: Not stated in bullets; range: Not stated in bullets; rating: Not sta
 Buy on Amazon: https://www.amazon.com/dp/B07D2BY7VY?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/rf-remote-outlets.html#B07D2BY7VY
 
+### 9. BN-LINK Remote Outlet (1 outlet + 1 remote)
+
+BN-LINK Wireless Remote Control Outlet Switch, 100 ft Range, 1 Outlet + 1 Remote, 10A, ETL & FCC Certified
+
+Price $9.99, 4.7 stars from 30002 Amazon reviews, score 77. 10K+ bought in past month.
+
+A single remote outlet for one hard-to-reach lamp.
+
+Pros:
+
+- $9.99
+- 30,002 reviews
+- Expandable
+
+Cons:
+
+- One outlet
+- 10 A limit
+- Indoor only
+
+Specs: kit: 1 outlet, 1 remote; range: 100 ft; rating: 10 A / 1,200 W; extras: ETL and FCC
+
+Buy on Amazon: https://www.amazon.com/dp/B07FK5SP9H?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-remote-outlets.html#B07FK5SP9H
+
 ### 10. DEWENWILS Remote Control Outlet Switch (100 ft)
 
 DEWENWILS Remote Control Outlet Switch, 100 Feet Range, ETL Listed
 
-Price $12.99, 4.7 stars from 5672 Amazon reviews, score 77. 2K+ bought in past month.
+Price $12.99, 4.7 stars from 5676 Amazon reviews, score 77. 2K+ bought in past month.
 
 A well-rated remote outlet with a 100-foot range.
 
 Pros:
 
-- 4.7 stars from 5,672 reviews
+- 4.7 stars from 5,676 reviews
 - ETL listed
 - $12.99
 
@@ -301,6 +301,7 @@ Not directly. An RF bridge, such as the ones on our RF bridges page, can learn t
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

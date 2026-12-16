@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 187 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 189 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $229.99, 4.2 stars (187 reviews). The same Midea with a pump, for basements without a floor drain.
-- Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (292 reviews). Midea's large-basement model with voice control.
+- Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $229.99, 4.2 stars (189 reviews). The same Midea with a pump, for basements without a floor drain.
+- Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (303 reviews). Midea's large-basement model with voice control.
 - Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $422.47, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
-- Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (7,270 reviews). An all-round smart dehumidifier for a bedroom or small basement.
+- Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (7,271 reviews). An all-round smart dehumidifier for a bedroom or small basement.
 
 We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, continuous drainage, a built-in pump, and full-bucket alerts.
 
@@ -23,24 +23,24 @@ We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 187 | 93 | Best Overall |
-| 2 | [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.4 | 292 | 88 | Best for Large Basements |
-| 3 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 7270 | 82 | Best Compact |
-| 4 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.95 | 4.6 | 72 | 82 |  |
+| 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 189 | 93 | Best Overall |
+| 2 | [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.4 | 303 | 88 | Best for Large Basements |
+| 3 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.95 | 4.7 | 96 | 85 |  |
+| 4 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 7271 | 82 | Best Compact |
 | 5 | [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1) | $422.47 | 4.3 | 134 | 81 | Best With a Pump |
-| 6 | [Midea Cube 20 Pint](https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 2613 | 79 |  |
-| 7 | [Frigidaire 22-Pint Wi-Fi Dehumidifier](https://www.amazon.com/dp/B0DFZHBSZX?tag=themisreviews-20&linkCode=ll1) | $198.00 | 4.1 | 171 | 79 |  |
-| 8 | [GoveeLife Dehumidifier (50-137 pints)](https://www.amazon.com/dp/B0BR7RHQB9?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.0 | 1632 | 78 |  |
-| 9 | [hOmeLabs 50 Pint Dehumidifier (7,000 sq. ft.)](https://www.amazon.com/dp/B073VBWKJZ?tag=themisreviews-20&linkCode=ll1) | $269.95 | 4.4 | 25682 | 76 |  |
-| 10 | [LG PuriCare 50-Pint WiFi Dehumidifier](https://www.amazon.com/dp/B0H42G5D34?tag=themisreviews-20&linkCode=ll1) | $289.00 | 4.1 | 59 | 70 |  |
+| 6 | [Frigidaire 22-Pint Wi-Fi Dehumidifier](https://www.amazon.com/dp/B0DFZHBSZX?tag=themisreviews-20&linkCode=ll1) | $198.00 | 4.2 | 177 | 80 |  |
+| 7 | [Midea Cube 20 Pint](https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 2621 | 79 |  |
+| 8 | [GoveeLife Dehumidifier (50-137 pints)](https://www.amazon.com/dp/B0BR7RHQB9?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.0 | 1635 | 78 |  |
+| 9 | [hOmeLabs 50 Pint Dehumidifier (7,000 sq. ft.)](https://www.amazon.com/dp/B073VBWKJZ?tag=themisreviews-20&linkCode=ll1) | $269.95 | 4.4 | 25683 | 76 |  |
+| 10 | [LG PuriCare 50-Pint WiFi Dehumidifier](https://www.amazon.com/dp/B0H42G5D34?tag=themisreviews-20&linkCode=ll1) | $289.00 | 4.2 | 60 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
 ### 1. Midea 50 Pint Dehumidifier with Pump (Best Overall)
 
-Midea 50 Pint Dehumidifier with Pump, 4,500 Sq. Ft, Energy star
+Midea 4,500 Sq. Ft. Dehumidifier With Pump Included, 50 Pint - Ideal For Basements, Large & Medium Sized Rooms, And Bathrooms (White)
 
-Price $229.99, 4.2 stars from 187 Amazon reviews, score 93. 200+ bought in past month.
+Price $229.99, 4.2 stars from 189 Amazon reviews, score 93. 200+ bought in past month.
 
 The same Midea with a pump, for basements without a floor drain.
 
@@ -55,7 +55,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- Only 187 reviews
+- Only 189 reviews
 - $229.99
 
 Specs: capacity: 50 pints/day; coverage: Up to 4,500 sq. ft.; drain: Built-in pump; app: Midea SmartHome
@@ -65,9 +65,9 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GL7R3RJV
 
 ### 2. Midea 50 Pint Dehumidifier (Best for Large Basements)
 
-Midea 50 Pint Dehumidifier for Basement, 4,500 Sq. Ft, Energy star
+Midea 4,500 Sq. Ft.Dehumidifier for Basement, With Reusable Air Filter 50 Pint - Ideal For Basements, Large & Medium Sized Rooms, And Bathrooms (White)
 
-Price $209.99, 4.4 stars from 292 Amazon reviews, score 88. 1K+ bought in past month.
+Price $209.99, 4.4 stars from 303 Amazon reviews, score 88. 1K+ bought in past month.
 
 Midea's large-basement model with voice control.
 
@@ -81,7 +81,7 @@ Pros:
 
 Cons:
 
-- Only 292 reviews
+- Only 303 reviews
 - No pump
 - $209.99
 
@@ -90,11 +90,36 @@ Specs: capacity: 50 pints/day; coverage: Up to 4,500 sq. ft.; drain: Bucket or h
 Buy on Amazon: https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GL7QFBJ9
 
-### 3. Midea 22 Pint Dehumidifier (Best Compact)
+### 3. Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)
+
+DREO 4500 Sq Ft Smart Dehumidifier, 1.85 Gal Water Tank, Energy Star 2025
+
+Price $199.95, 4.7 stars from 96 Amazon reviews, score 85. 2K+ bought in past month.
+
+Dreo's current listing of its Energy Star dehumidifier, with real-time energy tracking and a 41 dB low setting in the app.
+
+Pros:
+
+- Energy tracking in the app
+- Energy Star 2025 certified
+- $199.95, sold by Amazon
+
+Cons:
+
+- Only 96 reviews on this listing
+- Voice control isn't in the bullets
+- No pump
+
+Specs: capacity: 75 pints a day max (95°F, 95% RH); coverage: Up to 4,500 sq. ft.; drain: 1.85-gallon tank or hose; app: Dreo, with energy tracking
+
+Buy on Amazon: https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-dehumidifiers.html#B0HFJ8WRRL
+
+### 4. Midea 22 Pint Dehumidifier (Best Compact)
 
 Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star
 
-Price $179.99, 4.4 stars from 7270 Amazon reviews, score 82. 1K+ bought in past month.
+Price $179.99, 4.4 stars from 7271 Amazon reviews, score 82. 900+ bought in past month.
 
 An all-round smart dehumidifier for a bedroom or small basement.
 
@@ -102,7 +127,7 @@ Works with: Amazon Alexa, Google Home (SmartHome app)
 
 Pros:
 
-- 7,270 reviews
+- 7,271 reviews
 - Alexa and Google
 - Energy Star
 
@@ -116,31 +141,6 @@ Specs: capacity: 22 pints/day; coverage: Up to 1,500 sq. ft.; drain: Bucket or h
 
 Buy on Amazon: https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-dehumidifiers.html#B07NRDBBH5
-
-### 4. Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)
-
-DREO 4500 Sq Ft Smart Dehumidifier, 1.85 Gal Water Tank, Energy Star 2025
-
-Price $199.95, 4.6 stars from 72 Amazon reviews, score 82. 1K+ bought in past month.
-
-Dreo's current listing of its Energy Star dehumidifier, with real-time energy tracking and a 41 dB low setting in the app.
-
-Pros:
-
-- Energy tracking in the app
-- Energy Star 2025 certified
-- $199.95, sold by Amazon
-
-Cons:
-
-- Only 72 reviews on this listing
-- Voice control isn't in the bullets
-- No pump
-
-Specs: capacity: 75 pints a day max (95°F, 95% RH); coverage: Up to 4,500 sq. ft.; drain: 1.85-gallon tank or hose; app: Dreo, with energy tracking
-
-Buy on Amazon: https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-dehumidifiers.html#B0HFJ8WRRL
 
 ### 5. ALORAIR Smart Wi-Fi 70 Pint Crawlspace (Best With a Pump)
 
@@ -167,38 +167,11 @@ Specs: capacity: 70 pints/day; coverage: Crawlspace or basement; drain: Built-in
 Buy on Amazon: https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GWQDR1PK
 
-### 6. Midea Cube 20 Pint
-
-Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star
-
-Price $169.99, 4.1 stars from 2613 Amazon reviews, score 79. 3K+ bought in past month.
-
-A compact cube that tucks its bucket underneath.
-
-Works with: Amazon Alexa, Google Home (SmartHome app)
-
-Pros:
-
-- Compact
-- Alexa and Google
-- 2,613 reviews
-
-Cons:
-
-- 4.1 stars
-- 20 pints
-- $169.99
-
-Specs: capacity: 20 pints/day; coverage: Up to 1,500 sq. ft.; drain: Stacked bucket or hose; app: Midea SmartHome
-
-Buy on Amazon: https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8
-
-### 7. Frigidaire 22-Pint Wi-Fi Dehumidifier
+### 6. Frigidaire 22-Pint Wi-Fi Dehumidifier
 
 Frigidaire 22-Pint Portable Dehumidifier with Wi-Fi, Energy Star, Custom Humidity Control, Auto Shut Off
 
-Price $198.00, 4.1 stars from 171 Amazon reviews, score 79. 300+ bought in past month.
+Price $198.00, 4.2 stars from 177 Amazon reviews, score 80. 300+ bought in past month.
 
 A small Wi-Fi dehumidifier from a big appliance brand.
 
@@ -212,7 +185,7 @@ Pros:
 
 Cons:
 
-- Only 171 reviews
+- Only 177 reviews
 - $198.00
 - 22 pints
 
@@ -221,11 +194,38 @@ Specs: capacity: 22 pints/day; coverage: Small to medium rooms; drain: Not state
 Buy on Amazon: https://www.amazon.com/dp/B0DFZHBSZX?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-dehumidifiers.html#B0DFZHBSZX
 
+### 7. Midea Cube 20 Pint
+
+Midea Cube 20 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star
+
+Price $169.99, 4.1 stars from 2621 Amazon reviews, score 79. 3K+ bought in past month.
+
+A compact cube that tucks its bucket underneath.
+
+Works with: Amazon Alexa, Google Home (SmartHome app)
+
+Pros:
+
+- Compact
+- Alexa and Google
+- 2,621 reviews
+
+Cons:
+
+- 4.1 stars
+- 20 pints
+- $169.99
+
+Specs: capacity: 20 pints/day; coverage: Up to 1,500 sq. ft.; drain: Stacked bucket or hose; app: Midea SmartHome
+
+Buy on Amazon: https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8
+
 ### 8. GoveeLife Dehumidifier (50-137 pints)
 
 GoveeLife Dehumidifier for Home 4,500ft², 50 to 137 Pints, 2.0Gal Bucket
 
-Price $259.99, 4.0 stars from 1632 Amazon reviews, score 78. 500+ bought in past month.
+Price $259.99, 4.0 stars from 1635 Amazon reviews, score 78. 400+ bought in past month.
 
 A big-capacity unit with app, voice, and touch control.
 
@@ -235,7 +235,7 @@ Pros:
 
 - Alexa and Google
 - 2-gallon bucket
-- 1,632 reviews
+- 1,635 reviews
 
 Cons:
 
@@ -252,13 +252,13 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B0BR7RHQB9
 
 hOmeLabs Dehumidifier 7,000 Sq Ft 50 Pint (MAX 120 Pint at 95°F, 90% RH)
 
-Price $269.95, 4.4 stars from 25682 Amazon reviews, score 76. 200+ bought in past month.
+Price $269.95, 4.4 stars from 25683 Amazon reviews, score 76. 200+ bought in past month.
 
 The most-reviewed large dehumidifier, now with Wi-Fi.
 
 Pros:
 
-- 25,682 reviews
+- 25,683 reviews
 - Up to 7,000 sq. ft.
 - Remote control by app
 
@@ -277,7 +277,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B073VBWKJZ
 
 LG PuriCare 50-Pint WiFi Dehumidifier, Wi-Fi, LG ThinQ App
 
-Price $289.00, 4.1 stars from 59 Amazon reviews, score 70. 100+ bought in past month.
+Price $289.00, 4.2 stars from 60 Amazon reviews, score 71. 100+ bought in past month.
 
 LG's 50-pint unit, controlled in the ThinQ app with your other LG appliances.
 
@@ -291,7 +291,7 @@ Pros:
 
 Cons:
 
-- Only 59 reviews
+- Only 60 reviews
 - $289.00
 - Voice assistants aren't named in the bullets
 

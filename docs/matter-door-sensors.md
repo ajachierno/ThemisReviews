@@ -128,7 +128,7 @@ Pros:
 
 Cons:
 
-- 3.1 stars from 131 reviews
+- 3.2 stars from 157 reviews
 - Object mode needs an Aqara hub on Zigbee
 - Needs a Thread border router for Matter
 

@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/thread-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 783 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 785 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Eve Energy (Matter)](https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1), $32.94, 4.1 stars (783 reviews). The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.
-- Best Budget: [Onvis Thread plug with energy monitoring](https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (49 reviews). Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.
-- Best Outdoor: [Onvis Outdoor Thread plug](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1), $30.59, 4.1 stars (18 reviews). An outdoor Thread plug with energy monitoring. New, with very few reviews.
+- Best Overall: [Eve Energy (Matter)](https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1), $32.94, 4.1 stars (785 reviews). The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.
+- Best Budget: [Onvis Thread plug with energy monitoring](https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (51 reviews). Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.
+- Best Outdoor: [Onvis Outdoor Thread plug](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1), $30.59, 4.3 stars (21 reviews). An outdoor Thread plug with energy monitoring. New, with very few reviews.
 - Skip: Wemo Smart Plug with Thread. Belkin has wound down Wemo, this plug only works with Apple Home, and it's rated 3.1 stars by over a thousand buyers.
 
 Thread plugs are the easiest way to extend a Thread network, because each one routes signal for other devices. We pulled the ones selling on Amazon and scored them on rating, review volume, and features. Every plug here needs a Thread border router.
@@ -23,12 +23,12 @@ Thread plugs are the easiest way to extend a Thread network, because each one ro
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Eve Energy (Matter)](https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1) | $32.94 | 4.1 | 783 | 82 | Best Overall |
-| 2 | [Eve Energy (Matter) 2-pack](https://www.amazon.com/dp/B0C1CL2MV3?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.1 | 783 | 82 |  |
-| 3 | [Onvis Thread plug with energy monitoring](https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 49 | 79 | Best Budget |
-| 4 | [Onvis Outdoor Thread plug](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $30.59 | 4.1 | 18 | 79 | Best Outdoor |
-| 5 | [Onvis T20 smart outlet with power meter](https://www.amazon.com/dp/B0H948PZGL?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 7 | 64 |  |
-| 6 | [Onvis Thread mini plug](https://www.amazon.com/dp/B0CWTKW9BB?tag=themisreviews-20&linkCode=ll1) | $15.99 | 3.7 | 52 | 56 |  |
+| 1 | [Eve Energy (Matter)](https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1) | $32.94 | 4.1 | 785 | 82 | Best Overall |
+| 2 | [Eve Energy (Matter) 2-pack](https://www.amazon.com/dp/B0C1CL2MV3?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.1 | 785 | 82 |  |
+| 3 | [Onvis Outdoor Thread plug](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $30.59 | 4.3 | 21 | 81 | Best Outdoor |
+| 4 | [Onvis Thread plug with energy monitoring](https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 51 | 80 | Best Budget |
+| 5 | [Onvis T20 smart outlet with power meter](https://www.amazon.com/dp/B0H948PZGL?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 8 | 65 |  |
+| 6 | [Onvis Thread mini plug](https://www.amazon.com/dp/B0CWTKW9BB?tag=themisreviews-20&linkCode=ll1) | $15.99 | 3.6 | 53 | 55 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Eve Energy (Matter) - Smart Plug, App and Voice Control, 100% Privacy, Matter Over Thread, Works with Apple Home, Alexa, Google Home, SmartThings
 
-Price $32.94, 4.1 stars from 783 Amazon reviews, score 82. 2K+ bought in past month.
+Price $32.94, 4.1 stars from 785 Amazon reviews, score 82. 2K+ bought in past month.
 
 The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.
 
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/thread-smart-plugs.html#B0BZBGD87V
 
 Eve Energy (Matter) 2-Pack - Smart Plug & Power Meter
 
-Price $69.95, 4.1 stars from 783 Amazon reviews, score 82. 1K+ bought in past month.
+Price $69.95, 4.1 stars from 785 Amazon reviews, score 82. 1K+ bought in past month.
 
 Two Eve Energy plugs. Two or more Thread plugs give your network a sturdier mesh.
 
@@ -87,38 +87,11 @@ Specs: location: Indoor; load: Not listed; pack: 2 plugs; app: Eve (optional); e
 Buy on Amazon: https://www.amazon.com/dp/B0C1CL2MV3?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-smart-plugs.html#B0C1CL2MV3
 
-### 3. Onvis Thread plug with energy monitoring (Best Budget)
-
-Matter Over Thread Smart Plug with Energy Monitoring, App & Voice Control
-
-Price $19.99, 4.2 stars from 49 Amazon reviews, score 79. 50+ bought in past month.
-
-Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Real-time and historical energy data
-- 15 A / 1,800 W
-- $19.99
-
-Cons:
-
-- Only 49 reviews
-- Needs a Thread border router
-- Sold by the brand, not Amazon
-
-Specs: location: Indoor; load: 15 A / 1,800 W; pack: 1 plug; app: Onvis; extras: Historical usage
-
-Buy on Amazon: https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/thread-smart-plugs.html#B0H7X7T22R
-
-### 4. Onvis Outdoor Thread plug (Best Outdoor)
+### 3. Onvis Outdoor Thread plug (Best Outdoor)
 
 Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65
 
-Price $30.59, 4.1 stars from 18 Amazon reviews, score 79. 300+ bought in past month.
+Price $30.59, 4.3 stars from 21 Amazon reviews, score 81. 300+ bought in past month.
 
 An outdoor Thread plug with energy monitoring. New, with very few reviews.
 
@@ -132,7 +105,7 @@ Pros:
 
 Cons:
 
-- Only 18 reviews
+- Only 21 reviews
 - Load rating isn't in the bullets
 - Needs a Thread router in range
 
@@ -141,11 +114,38 @@ Specs: location: Outdoor (IP65); load: Not listed; pack: 1 plug; app: Onvis; ext
 Buy on Amazon: https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J
 
+### 4. Onvis Thread plug with energy monitoring (Best Budget)
+
+Matter Over Thread Smart Plug with Energy Monitoring, App & Voice Control
+
+Price $19.99, 4.3 stars from 51 Amazon reviews, score 80. 100+ bought in past month.
+
+Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Real-time and historical energy data
+- 15 A / 1,800 W
+- $19.99
+
+Cons:
+
+- Only 51 reviews
+- Needs a Thread border router
+- Sold by the brand, not Amazon
+
+Specs: location: Indoor; load: 15 A / 1,800 W; pack: 1 plug; app: Onvis; extras: Historical usage
+
+Buy on Amazon: https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/thread-smart-plugs.html#B0H7X7T22R
+
 ### 5. Onvis T20 smart outlet with power meter
 
 Smart Outlet with Power Meter, Matter Over Thread
 
-Price $39.99, 4.1 stars from 7 Amazon reviews, score 64. 50+ bought in past month.
+Price $39.99, 4.2 stars from 8 Amazon reviews, score 65. 50+ bought in past month.
 
 An Onvis outlet that reports live voltage, current, and wattage. Very new.
 
@@ -159,7 +159,7 @@ Pros:
 
 Cons:
 
-- Only 7 reviews and 3 left in stock at capture time
+- Only 8 reviews and 3 left in stock at capture time
 - $39.99
 - Load rating isn't listed
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/thread-smart-plugs.html#B0H948PZGL
 
 Matter Over Thread Smart Plug, Smart Mini Outlet, Works with Apple Home, Alexa & Google Home, 15A/1800W （1Pack）
 
-Price $15.99, 3.7 stars from 52 Amazon reviews, score 56. 50+ bought in past month.
+Price $15.99, 3.6 stars from 53 Amazon reviews, score 55. 50+ bought in past month.
 
 One of the cheapest Thread plugs here, in a mini size with a 15 A rating.
 
@@ -187,7 +187,7 @@ Pros:
 Cons:
 
 - No energy monitoring
-- 3.7 stars
+- 3.6 stars
 - Sold by the brand, not Amazon
 
 Specs: location: Indoor; load: 15 A / 1,800 W; pack: 1 plug; app: Onvis; extras: Mini size

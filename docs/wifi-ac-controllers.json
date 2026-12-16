@@ -14,7 +14,7 @@
  },
  "product_type": "AC controllers",
  "data_captured": "2026-12-16",
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the Cielo Breez Max at $102.69, rated 4.6 stars from 1,118 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the Cielo Breez Max at $102.69, rated 4.6 stars from 1,125 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Cielo Breez Max",
     "price": 102.69,
     "rating": 4.6,
-    "reviews_count": 1118,
+    "reviews_count": 1125,
     "reason": "The most connected AC controller, and it can group units into zones.",
     "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Cielo Breez Lite",
     "price": 61.2,
     "rating": 4.5,
-    "reviews_count": 742,
+    "reviews_count": 744,
     "reason": "Cielo's cheapest controller still gets SmartThings and both voice assistants.",
     "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Sensibo Sky",
     "price": 89.0,
     "rating": 4.2,
-    "reviews_count": 6069,
+    "reviews_count": 6074,
     "reason": "The most-reviewed AC controller, with HomeKit support.",
     "amazon_url": "https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
    "asin": "B0C7VMZ9FG",
    "name": "Cielo Breez Max",
    "price": 102.69,
-   "why": "Highest score on the page (96): 4.6 stars from 1,118 reviews, $102.69.",
+   "why": "Highest score on the page (96): 4.6 stars from 1,125 reviews, $102.69.",
    "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,7 +83,7 @@
    "asin": "B0BMTRCNG3",
    "name": "Cielo Breez Lite",
    "price": 61.2,
-   "why": "Highest score (88) among the cheapest third of picks (up to $73.34 each): 4.5 stars from 742 reviews, $61.20.",
+   "why": "Highest score (88) among the cheapest third of picks (up to $61.20 each): 4.5 stars from 744 reviews, $61.20.",
    "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B07MTGD3D9",
    "name": "Sensibo Sky",
    "price": 89.0,
-   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,069 reviews, $89.00.",
+   "why": "Highest score (93) among picks that work with Apple Home: 4.2 stars from 6,074 reviews, $89.00.",
    "amazon_url": "https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,7 +106,7 @@
    "price": 102.69,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1118,
+   "reviews_count": 1125,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -158,7 +158,7 @@
    "price": 89.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 6069,
+   "reviews_count": 6074,
    "score": 93,
    "awards": [
     "Best for Apple Home"
@@ -179,7 +179,7 @@
    "verdict": "The most-reviewed AC controller, with HomeKit support.",
    "pros": [
     "HomeKit, Alexa, and Google",
-    "6,069 reviews",
+    "6,074 reviews",
     "Official Home Assistant integration"
    ],
    "cons": [
@@ -210,7 +210,7 @@
    "price": 61.2,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 742,
+   "reviews_count": 744,
    "score": 88,
    "awards": [
     "Best Budget"
@@ -234,7 +234,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "Only 742 reviews",
+    "Only 744 reviews",
     "No display",
     "Sold by a reseller"
    ],
@@ -261,7 +261,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1382,
+   "reviews_count": 1386,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -277,7 +277,7 @@
    "verdict": "Sensibo's newer model balances real-feel temperature with indoor and outdoor data.",
    "pros": [
     "Climate zone tech",
-    "1,382 reviews",
+    "1,386 reviews",
     "Home Assistant integration"
    ],
    "cons": [
@@ -322,7 +322,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A cheap Smart Life IR controller with a temperature and humidity display.",
    "pros": [
     "$49.99",
@@ -357,7 +357,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1870,
+   "reviews_count": 1869,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -374,7 +374,7 @@
    "verdict": "A simple Cielo for Alexa and Google homes.",
    "pros": [
     "$99.99",
-    "4.4 stars from 1,870 reviews",
+    "4.4 stars from 1,869 reviews",
     "Alexa and Google"
    ],
    "cons": [
@@ -402,7 +402,7 @@
    "name": "MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System",
    "brand": "MrCool",
    "model": "SmartHVAC Wi-Fi kit",
-   "price": 73.34,
+   "price": 56.35,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 65,
@@ -420,7 +420,7 @@
    "pros": [
     "Made for MrCool units",
     "4.5 stars",
-    "$73.34"
+    "$56.35"
    ],
    "cons": [
     "MrCool systems only",
@@ -458,6 +458,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-16",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

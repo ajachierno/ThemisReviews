@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-12",
- "updated": "2026-12-12",
+ "data_captured": "2026-12-16",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,18 +34,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-12",
-  "lead": "Our top pick is the RTL-SDR Blog V3 + dipole antenna kit at $47.95, rated 4.4 stars from 6,510 Amazon reviews (prices checked Dec 12, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 357 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best SDR Receiver",
-    "asin": "B0BMKB3L47",
-    "name": "RTL-SDR Blog V3 + dipole antenna kit",
+    "asin": "B01B4L48QU",
+    "name": "Nooelec NESDR Nano 2+",
     "price": 47.95,
-    "rating": 4.4,
-    "reviews_count": 6510,
-    "reason": "The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.",
-    "amazon_url": "https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1"
+    "rating": 4.3,
+    "reviews_count": 357,
+    "reason": "A tiny SDR for a Raspberry Pi or mini PC with crowded ports.",
+    "amazon_url": "https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget SDR",
@@ -53,7 +53,7 @@
     "name": "RTL-SDR Blog V3 (dongle only)",
     "price": 37.95,
     "rating": 4.6,
-    "reviews_count": 3148,
+    "reviews_count": 3152,
     "reason": "The V3 dongle by itself, for when you already have an antenna.",
     "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Nooelec NESDR SMArt v5 bundle",
     "price": 59.95,
     "rating": 4.2,
-    "reviews_count": 4039,
+    "reviews_count": 4049,
     "reason": "The v5 with antennas and accessories in the box.",
     "amazon_url": "https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1"
    }
@@ -90,18 +90,18 @@
  "awards": [
   {
    "label": "Best SDR Receiver",
-   "asin": "B0BMKB3L47",
-   "name": "RTL-SDR Blog V3 + dipole antenna kit",
+   "asin": "B01B4L48QU",
+   "name": "Nooelec NESDR Nano 2+",
    "price": 47.95,
-   "why": "Highest score of the picks that fit this award (81): 4.4 stars from 6,510 reviews, $47.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1"
+   "why": "Highest score of the picks that fit this award (80): 4.3 stars from 357 reviews, $47.95.",
+   "amazon_url": "https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget SDR",
    "asin": "B0BMKZCKTF",
    "name": "RTL-SDR Blog V3 (dongle only)",
    "price": 37.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,148 reviews, $37.95.",
+   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,152 reviews, $37.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -117,7 +117,7 @@
    "asin": "B01GDN1T4S",
    "name": "Nooelec NESDR SMArt v5 bundle",
    "price": 59.95,
-   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,039 reviews, $59.95.",
+   "why": "Highest score (79) among the priciest third of picks: 4.2 stars from 4,049 reviews, $59.95.",
    "amazon_url": "https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,55 +125,6 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B0BMKB3L47",
-   "name": "RTL-SDR Blog V3 R860 RTL2832U 1PPM TCXO HF Bias Tee SMA Software Defined Radio with Dipole Antenna Kit",
-   "brand": "RTL-SDR Blog",
-   "model": "V3 + dipole antenna kit",
-   "price": 47.95,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 6510,
-   "score": 81,
-   "awards": [
-    "Best SDR Receiver"
-   ],
-   "works_with": [],
-   "works_with_note": "rtl_433 (DIY)",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "The default SDR for rtl_433: stable, well documented, and it comes with an antenna kit.",
-   "pros": [
-    "1 PPM TCXO for stable tuning",
-    "Dipole antenna kit included",
-    "6,510 reviews"
-   ],
-   "cons": [
-    "Receive only",
-    "Needs rtl_433 setup",
-    "Stock wasn't shown at capture time"
-   ],
-   "specs": {
-    "type": "SDR receiver",
-    "rf": "500 kHz to 1.7 GHz",
-    "direction": "Receive only",
-    "extras": "1 PPM TCXO, bias tee, dipole kit"
-   },
-   "features": {
-    "sends": false,
-    "ha": false,
-    "tcxo": true,
-    "antenna": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71TXUQcJ4PL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BMKB3L47?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/rf-bridges.html#B0BMKB3L47"
-  },
-  {
-   "rank": 2,
    "asin": "B0872P4HX7",
    "name": "Broadlink Rm4 Pro Universal Remote with Sensor Cable,RF/IR Smart Remote",
    "brand": "BroadLink",
@@ -227,7 +178,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B0872P4HX7"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B01B4L48QU",
    "name": "NESDR Nano 2 Plus - Tiny Black RTL-SDR USB Set (RTL2832U & R820T2) with Ultra-Low Phase Noise 0.5PPM TCXO, MCX Antenna",
    "brand": "Nooelec",
@@ -237,7 +188,9 @@
    "rating": 4.3,
    "reviews_count": 357,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best SDR Receiver"
+   ],
    "works_with": [],
    "works_with_note": "rtl_433 (DIY)",
    "works_without": {
@@ -274,7 +227,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B01B4L48QU"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B01GDN1T4S",
    "name": "Nooelec NESDR Smart v5 RTL-SDR Bundle, 100 kHz-1.75 GHz Software Defined Radio with 3 Antennas",
    "brand": "Nooelec",
@@ -282,7 +235,7 @@
    "price": 59.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4039,
+   "reviews_count": 4049,
    "score": 79,
    "awards": [
     "Best Premium SDR"
@@ -299,7 +252,7 @@
    "pros": [
     "Bundle with antennas",
     "0.5 PPM TCXO",
-    "4,039 reviews, 1K+ bought in the past month"
+    "4,049 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "$59.95",
@@ -323,7 +276,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B01GDN1T4S"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0BMKZCKTF",
    "name": "RTL-SDR Blog V3 R860 RTL2832U 1PPM TCXO SMA Software Defined Radio (Dongle Only) (Black)",
    "brand": "RTL-SDR Blog",
@@ -331,7 +284,7 @@
    "price": 37.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3148,
+   "reviews_count": 3152,
    "score": 78,
    "awards": [
     "Best Budget SDR"
@@ -372,7 +325,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B0BMKZCKTF"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B01HA642SW",
    "name": "Nooelec NESDR Smart v5 RTL-SDR Software Defined Radio, 100 kHz-1.75 GHz, 0.5 PPM TCXO, Aluminum Enclosure",
    "brand": "Nooelec",
@@ -380,7 +333,7 @@
    "price": 49.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2906,
+   "reviews_count": 2910,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -419,7 +372,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B01HA642SW"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B009U7WZCA",
    "name": "Nooelec NESDR Mini USB RTL-SDR and ADS-B Receiver Set, RTL2832U and R820T Tuner",
    "brand": "Nooelec",
@@ -466,7 +419,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B009U7WZCA"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B079C3FHPG",
    "name": "Nooelec NESDR SMArTee v2 RTL-SDR with Bias Tee, 0.5 PPM TCXO, SMA Input, Aluminum Enclosure",
    "brand": "Nooelec",
@@ -513,7 +466,7 @@
    "page_url": "https://themisreviews.com/rf-bridges.html#B079C3FHPG"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0F29LWRS9",
    "name": "Wi-Fi Universal IR/RF Remote Hub, 433.92 MHz Fixed-Code Only",
    "brand": "Toyanc",
@@ -607,6 +560,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-16",
+   "notes": [
+    "Dropped RTL-SDR Blog V3 + dipole antenna kit.",
+    "New Best SDR Receiver: Nooelec NESDR Nano 2+.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-12",
    "notes": [

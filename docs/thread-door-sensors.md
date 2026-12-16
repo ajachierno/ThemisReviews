@@ -42,12 +42,12 @@ Pros:
 
 - Door and vibration in one
 - Thread or Zigbee
-- $28.49
+- $25.49
 
 Cons:
 
-- 3.1 stars
-- Only 137 reviews
+- 3.2 stars
+- Only 157 reviews
 - Vibration tuning takes trial and error
 
 Specs: type: Contact and vibration sensor; sensing: Open and closed, vibration; power: Not stated in bullets; extras: Thread or Zigbee

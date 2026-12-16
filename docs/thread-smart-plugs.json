@@ -33,7 +33,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-16",
-  "lead": "Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 783 Amazon reviews (prices checked Dec 16, 2026).",
+  "lead": "Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 785 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,7 +41,7 @@
     "name": "Eve Energy (Matter)",
     "price": 32.94,
     "rating": 4.1,
-    "reviews_count": 783,
+    "reviews_count": 785,
     "reason": "The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.",
     "amazon_url": "https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1"
    },
@@ -50,8 +50,8 @@
     "asin": "B0H7X7T22R",
     "name": "Onvis Thread plug with energy monitoring",
     "price": 19.99,
-    "rating": 4.2,
-    "reviews_count": 49,
+    "rating": 4.3,
+    "reviews_count": 51,
     "reason": "Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.",
     "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1"
    },
@@ -60,8 +60,8 @@
     "asin": "B0HC79KN8J",
     "name": "Onvis Outdoor Thread plug",
     "price": 30.59,
-    "rating": 4.1,
-    "reviews_count": 18,
+    "rating": 4.3,
+    "reviews_count": 21,
     "reason": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
     "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1"
    }
@@ -81,7 +81,7 @@
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter)",
    "price": 32.94,
-   "why": "Highest score on the page (82): 4.1 stars from 783 reviews, $32.94.",
+   "why": "Highest score on the page (82): 4.1 stars from 785 reviews, $32.94.",
    "amazon_url": "https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "asin": "B0H7X7T22R",
    "name": "Onvis Thread plug with energy monitoring",
    "price": 19.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $19.99 each): 4.2 stars from 49 reviews, $19.99.",
+   "why": "Highest score (80) among the cheapest third of picks (up to $19.99 each): 4.3 stars from 51 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -97,7 +97,7 @@
    "asin": "B0HC79KN8J",
    "name": "Onvis Outdoor Thread plug",
    "price": 30.59,
-   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 18 reviews, $30.59.",
+   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 21 reviews, $30.59.",
    "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -112,7 +112,7 @@
    "price": 32.94,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 783,
+   "reviews_count": 785,
    "score": 82,
    "awards": [
     "Best Overall"
@@ -169,7 +169,7 @@
    "price": 69.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 783,
+   "reviews_count": 785,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -216,71 +216,15 @@
   },
   {
    "rank": 3,
-   "asin": "B0H7X7T22R",
-   "name": "Matter Over Thread Smart Plug with Energy Monitoring, App & Voice Control",
-   "brand": "Onvis",
-   "model": "Thread plug with energy monitoring",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 49,
-   "score": 79,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.",
-   "pros": [
-    "Real-time and historical energy data",
-    "15 A / 1,800 W",
-    "$19.99"
-   ],
-   "cons": [
-    "Only 49 reviews",
-    "Needs a Thread border router",
-    "Sold by the brand, not Amazon"
-   ],
-   "specs": {
-    "location": "Indoor",
-    "load": "15 A / 1,800 W",
-    "pack": "1 plug",
-    "app": "Onvis",
-    "extras": "Historical usage"
-   },
-   "features": {
-    "energy": true,
-    "outdoor": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61tEdBM5H8L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0H7X7T22R"
-  },
-  {
-   "rank": 4,
    "asin": "B0HC79KN8J",
    "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
    "brand": "Onvis",
    "model": "Outdoor Thread plug",
    "price": 30.59,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 18,
-   "score": 79,
+   "rating": 4.3,
+   "reviews_count": 21,
+   "score": 81,
    "awards": [
     "Best Outdoor"
    ],
@@ -307,7 +251,7 @@
     "Extends Thread coverage outdoors"
    ],
    "cons": [
-    "Only 18 reviews",
+    "Only 21 reviews",
     "Load rating isn't in the bullets",
     "Needs a Thread router in range"
    ],
@@ -327,6 +271,62 @@
    "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J"
   },
   {
+   "rank": 4,
+   "asin": "B0H7X7T22R",
+   "name": "Matter Over Thread Smart Plug with Energy Monitoring, App & Voice Control",
+   "brand": "Onvis",
+   "model": "Thread plug with energy monitoring",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 51,
+   "score": 80,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.",
+   "pros": [
+    "Real-time and historical energy data",
+    "15 A / 1,800 W",
+    "$19.99"
+   ],
+   "cons": [
+    "Only 51 reviews",
+    "Needs a Thread border router",
+    "Sold by the brand, not Amazon"
+   ],
+   "specs": {
+    "location": "Indoor",
+    "load": "15 A / 1,800 W",
+    "pack": "1 plug",
+    "app": "Onvis",
+    "extras": "Historical usage"
+   },
+   "features": {
+    "energy": true,
+    "outdoor": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61tEdBM5H8L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0H7X7T22R"
+  },
+  {
    "rank": 5,
    "asin": "B0H948PZGL",
    "name": "Smart Outlet with Power Meter, Matter Over Thread",
@@ -334,9 +334,9 @@
    "model": "T20 smart outlet with power meter",
    "price": 39.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 7,
-   "score": 64,
+   "rating": 4.2,
+   "reviews_count": 8,
+   "score": 65,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -361,7 +361,7 @@
     "Matter over Thread"
    ],
    "cons": [
-    "Only 7 reviews and 3 left in stock at capture time",
+    "Only 8 reviews and 3 left in stock at capture time",
     "$39.99",
     "Load rating isn't listed"
    ],
@@ -388,9 +388,9 @@
    "model": "Thread mini plug",
    "price": 15.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 52,
-   "score": 56,
+   "rating": 3.6,
+   "reviews_count": 53,
+   "score": 55,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -416,7 +416,7 @@
    ],
    "cons": [
     "No energy monitoring",
-    "3.7 stars",
+    "3.6 stars",
     "Sold by the brand, not Amazon"
    ],
    "specs": {
@@ -441,7 +441,7 @@
    "name": "Wemo Smart Plug with Thread for Apple HomeKit, NFC Setup",
    "brand": "Wemo",
    "model": "Smart Plug with Thread",
-   "price": 27.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 3.1,
    "reviews_count": 1171,
@@ -456,7 +456,7 @@
    "works_with": [
     "Apple Home"
    ],
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "image": "https://m.media-amazon.com/images/I/41s350A1mZL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09T4S3QKC?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-smart-plugs.html#avoid-B09T4S3QKC"
