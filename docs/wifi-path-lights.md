@@ -2,7 +2,7 @@
 
 Wi-Fi pathway and landscape lights with color and schedules, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-path-lights.html  
 Data (JSON): https://themisreviews.com/wifi-path-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-path-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Outdoor Cylinder Pathway Lights at $135.99, rated 4.4 stars from 104 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Govee Outdoor Cylinder Pathway Lights at $135.99, rated 4.4 stars from 104 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1), $135.99, 4.4 stars (104 reviews). Bright, all-around light for long walkways.
 - Best Budget: [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1), $76.49, 4.1 stars (201 reviews). Color spotlights that also do warm and cool white for everyday use.
@@ -22,7 +22,7 @@ We pulled the smart path and landscape lights on Amazon and scored them on ratin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.4 | 104 | 88 | Best Overall |
-| 2 | [Govee Outdoor Pathway Lights 2 Lite](https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1) | $144.99 | 4.3 | 184 | 87 |  |
+| 2 | [Govee Outdoor Pathway Lights 2 Lite](https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.3 | 184 | 87 |  |
 | 3 | [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.1 | 201 | 79 | Best Budget |
 | 4 | [Govee Outdoor Spotlights Lite](https://www.amazon.com/dp/B0GFVZWSGW?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.1 | 196 | 79 |  |
 | 5 | [APPECK RGBCW Pathway Lights](https://www.amazon.com/dp/B0FQ3KX7FL?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 63 | 79 |  |
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0GQ3JNL38
 
 Govee Outdoor Pathway Lights 2 Lite, 8 pack, 190 Lumens, IP67 Waterproof
 
-Price $144.99, 4.3 stars from 184 Amazon reviews, score 87. 2K+ bought in past month.
+Price $169.99, 4.3 stars from 184 Amazon reviews, score 87. 2K+ bought in past month.
 
 Path lights that cast a flowing S-shaped band of color along the edge.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $144.99
+- $169.99
 - 190 lm
 - 4.3 stars
 
@@ -258,6 +258,7 @@ Most outdoor light kits connect over Wi-Fi with Bluetooth for setup, so no hub. 
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: New Best Budget: Lumary Smart Landscape Lights (56 ft). Prices, ratings, and review counts refreshed from Amazon.

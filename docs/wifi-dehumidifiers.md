@@ -2,7 +2,7 @@
 
 Wi-Fi dehumidifiers for basements and damp rooms, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dehumidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-dehumidifiers.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 187 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 187 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $229.99, 4.2 stars (187 reviews). The same Midea with a pump, for basements without a floor drain.
 - Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (292 reviews). Midea's large-basement model with voice control.
 - Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $422.47, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
-- Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $188.65, 4.4 stars (7,270 reviews). An all-round smart dehumidifier for a bedroom or small basement.
+- Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (7,270 reviews). An all-round smart dehumidifier for a bedroom or small basement.
 
 We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, continuous drainage, a built-in pump, and full-bucket alerts.
 
@@ -25,7 +25,7 @@ We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 187 | 93 | Best Overall |
 | 2 | [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.4 | 292 | 88 | Best for Large Basements |
-| 3 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $188.65 | 4.4 | 7270 | 82 | Best Compact |
+| 3 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 7270 | 82 | Best Compact |
 | 4 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.95 | 4.6 | 72 | 82 |  |
 | 5 | [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1) | $422.47 | 4.3 | 134 | 81 | Best With a Pump |
 | 6 | [Midea Cube 20 Pint](https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 2613 | 79 |  |
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GL7QFBJ9
 
 Midea 22 Pint Dehumidifier for Basement, 1,500 Sq. Ft, Energy star
 
-Price $188.65, 4.4 stars from 7270 Amazon reviews, score 82. 1K+ bought in past month.
+Price $179.99, 4.4 stars from 7270 Amazon reviews, score 82. 1K+ bought in past month.
 
 An all-round smart dehumidifier for a bedroom or small basement.
 
@@ -110,7 +110,7 @@ Cons:
 
 - 22 pints
 - No pump
-- $188.65
+- $179.99
 
 Specs: capacity: 22 pints/day; coverage: Up to 1,500 sq. ft.; drain: Bucket or hose; app: Midea SmartHome
 
@@ -316,6 +316,7 @@ A full-bucket alert on your phone, a humidity target, schedules, and remote cont
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

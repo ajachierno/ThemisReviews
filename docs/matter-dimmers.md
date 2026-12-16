@@ -2,7 +2,7 @@
 
 Dimmers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-dimmers.html  
 Data (JSON): https://themisreviews.com/matter-dimmers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton D26HD-1RW (2nd gen) at $54.75, rated 4.6 stars from 332 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Leviton D26HD-1RW (2nd gen) at $58.84, rated 4.6 stars from 332 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $54.75, 4.6 stars (332 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
+- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $58.84, 4.6 stars (332 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 - Best Budget: [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1), $18.90, 4.6 stars (1,092 reviews). Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.
 - Best No-Neutral: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (68 reviews). The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.
 - Skip: Legrand Radiant Wi-Fi Matter dimmer (listing). The title says smart dimmer light switch, but the bullets describe a smart outlet. With the listing contradicting itself, you can't be sure what will arrive.
@@ -23,7 +23,7 @@ We pulled the Matter dimmers selling on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $54.75 | 4.6 | 332 | 85 | Best Overall |
+| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $58.84 | 4.6 | 332 | 85 | Best Overall |
 | 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $40.49 | 4.4 | 467 | 83 |  |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 68 | 75 | Best No-Neutral |
 | 4 | [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1) | $18.90 | 4.6 | 1092 | 71 | Best Budget |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW
 
-Price $54.75, 4.6 stars from 332 Amazon reviews, score 85. 100+ bought in past month.
+Price $58.84, 4.6 stars from 332 Amazon reviews, score 85. 100+ bought in past month.
 
 The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 
@@ -362,6 +362,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Kasa KS225. All picks kept. Prices and ratings re-checked. The Leviton D26HD (2nd gen) is now sold by a third-party seller at $54.75, in line with its usual price; the Enbrighten Matter dimmer is back in stock from Amazon at $24.99. The Kasa KS225 moved from 4.5 to 4.6 stars.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

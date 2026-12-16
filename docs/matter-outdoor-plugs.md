@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,203 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,203 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,203 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,852 reviews). A cheap single-outlet Matter plug with thousands of reviews.
@@ -28,7 +28,7 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 | 4 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3852 | 75 | Best Budget |
 | 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B0814RVFJC?tag=themisreviews-20&linkCode=ll1) | $34.98 | 4.2 | 772 | 74 |  |
 | 6 | [Linkind Matter Outdoor Smart Plug](https://www.amazon.com/dp/B0H2VW2J1P?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.5 | 30 | 70 |  |
-| 7 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $32.39 | 4.1 | 18 | 70 |  |
+| 7 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $30.59 | 4.1 | 18 | 70 |  |
 | 8 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.60 | 3.7 | 74 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -199,7 +199,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0H2VW2J1P
 
 Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65
 
-Price $32.39, 4.1 stars from 18 Amazon reviews, score 70. 300+ bought in past month.
+Price $30.59, 4.1 stars from 18 Amazon reviews, score 70. 300+ bought in past month.
 
 The only Thread outdoor plug here, with energy monitoring.
 
@@ -215,7 +215,7 @@ Cons:
 
 - Only 13 reviews
 - Needs a Thread border router
-- $32.39
+- $30.59
 
 Specs: outlets: 1; weather: IP65; radio: Thread (Matter); extras: Energy monitoring
 
@@ -265,6 +265,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

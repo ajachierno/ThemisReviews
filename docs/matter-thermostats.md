@@ -2,7 +2,7 @@
 
 Thermostats that work with every major smart home platform.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-thermostats.html  
 Data (JSON): https://themisreviews.com/matter-thermostats.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Thermostat W200 at $119.99, rated 4.2 stars from 292 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Aqara Smart Thermostat W200 at $119.99, rated 4.2 stars from 292 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (292 reviews). A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.
 - Best Budget: [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1), $79.99, 4.2 stars (130 reviews). A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.

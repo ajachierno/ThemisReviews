@@ -2,7 +2,7 @@
 
 Wi-Fi flush mount ceiling lights with tunable white and color, ranked.
 
-Data captured 2026-12-09 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-flush-mount-lights.html  
 Data (JSON): https://themisreviews.com/wifi-flush-mount-lights.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-flush-mount-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 9, 2026).
+Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Govee Smart Ceiling Light 12-inch](https://www.amazon.com/dp/B0CRV5F1VB?tag=themisreviews-20&linkCode=ll1), $49.98, 4.5 stars (2,102 reviews). A bright, cheap ceiling light with a color halo and Matter.
-- Best Budget: [BLNAN 13-inch Smart RGB Flush Mount](https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1), $38.89, 4.4 stars (270 reviews). An ultra-slim fixture for low or popcorn ceilings.
+- Best Budget: [SwitchBot RGBICWW Ceiling Light 12-inch](https://www.amazon.com/dp/B0H1J192F3?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (671 reviews). A Matter-certified light that joins Apple Home or Home Assistant without a SwitchBot hub.
 - Best Premium: [Govee Smart Ceiling Light 15-inch](https://www.amazon.com/dp/B0F1N5HPVH?tag=themisreviews-20&linkCode=ll1), $99.99, 4.6 stars (609 reviews). Nearly twice the light of the 12-inch, with segmented color across the whole face.
 
 We pulled the smart flush mount ceiling lights on Amazon and scored them on rating, review volume, and features: brightness, color and tunable white, and voice control.
@@ -26,9 +26,9 @@ We pulled the smart flush mount ceiling lights on Amazon and scored them on rati
 | 2 | [Govee Smart Ceiling Light 15-inch](https://www.amazon.com/dp/B0F1N5HPVH?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.6 | 609 | 96 | Best Premium |
 | 3 | [Govee Smart Ceiling Light Pro 18-inch](https://www.amazon.com/dp/B0GSYPZ4L5?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.6 | 609 | 96 |  |
 | 4 | [Govee Ceiling Light Ultra 21-inch](https://www.amazon.com/dp/B0GR9VMV71?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.5 | 100 | 96 |  |
-| 5 | [SwitchBot RGBICWW Ceiling Light 12-inch](https://www.amazon.com/dp/B0H1J192F3?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 671 | 92 |  |
+| 5 | [SwitchBot RGBICWW Ceiling Light 12-inch](https://www.amazon.com/dp/B0H1J192F3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 671 | 92 | Best Budget |
 | 6 | [LIFX 13-inch Smart Ceiling Light](https://www.amazon.com/dp/B0H6N18HKY?tag=themisreviews-20&linkCode=ll1) | $79.97 | 4.5 | 32 | 89 |  |
-| 7 | [BLNAN 13-inch Smart RGB Flush Mount](https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1) | $38.89 | 4.4 | 270 | 83 | Best Budget |
+| 7 | [BLNAN 13-inch Smart RGB Flush Mount](https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1) | $38.89 | 4.4 | 270 | 83 |  |
 | 8 | [MELEGAN 12-inch Smart RGB Flush Mount (2-pack)](https://www.amazon.com/dp/B0C7VPW49D?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 396 | 76 |  |
 | 9 | [TALOYA Smart Ceiling Light 12-inch](https://www.amazon.com/dp/B07WY3VM1M?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.2 | 3826 | 74 |  |
 | 10 | [Globe Electric 60839 Wi-Fi Flush Mount 11-inch](https://www.amazon.com/dp/B082VXG9RG?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.9 | 318 | 71 |  |
@@ -143,11 +143,11 @@ Specs: size: 21 in; brightness: 5,000 lm; color: RGBIC, 616 LEDs, CRI 95; extras
 Buy on Amazon: https://www.amazon.com/dp/B0GR9VMV71?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-flush-mount-lights.html#B0GR9VMV71
 
-### 5. SwitchBot RGBICWW Ceiling Light 12-inch
+### 5. SwitchBot RGBICWW Ceiling Light 12-inch (Best Budget)
 
 SwitchBot RGBICWW Ceiling Light 12 Inch, Matter Flush Mount, 2000 lm, 2700-6500K, Apple Home and Alexa
 
-Price $49.99, 4.1 stars from 671 Amazon reviews, score 92.
+Price $29.99, 4.1 stars from 671 Amazon reviews, score 92.
 
 A Matter-certified light that joins Apple Home or Home Assistant without a SwitchBot hub.
 
@@ -157,7 +157,7 @@ Pros:
 
 - Matter certified
 - Works with Home Assistant
-- $49.99
+- $29.99
 
 Cons:
 
@@ -197,7 +197,7 @@ Specs: size: 13 in; brightness: 2,000 lm; color: RGBW, 1,500K–9,000K, 56 zones
 Buy on Amazon: https://www.amazon.com/dp/B0H6N18HKY?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-flush-mount-lights.html#B0H6N18HKY
 
-### 7. BLNAN 13-inch Smart RGB Flush Mount (Best Budget)
+### 7. BLNAN 13-inch Smart RGB Flush Mount
 
 BLNAN Smart RGB LED Flush Mount Ceiling Light with Remote, 13 Inch 24W, Works with Alexa and Google Home
 
@@ -321,6 +321,7 @@ Wi-Fi lights connect straight to your router. Hue fixtures need the Hue Bridge.
 
 ## What changed
 
+- 2026-12-16: New Best Budget: SwitchBot RGBICWW Ceiling Light 12-inch. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: BLNAN 13-inch Smart RGB Flush Mount.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-02: Prices, ratings, and review counts refreshed from Amazon.

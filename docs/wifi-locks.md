@@ -2,7 +2,7 @@
 
 Smart deadbolts with built-in Wi-Fi, no hub needed.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-locks.html  
 Data (JSON): https://themisreviews.com/wifi-locks.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-locks.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,682 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,682 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Wyze Lock Bolt v2](https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1), $64.98, 4.5 stars (1,682 reviews). A fast fingerprint lock with auto-lock and a USB-C emergency port, for $64.98.
 - Best Budget: [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1), $53.98, 4.3 stars (903 reviews). The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.
 - Best Fingerprint: [Tapo DL110](https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1), $109.93, 4.5 stars (897 reviews). A 4.5-star lock with a fast fingerprint reader and a rechargeable battery.
-- Best for iPhone: [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1), $284.97, 4.0 stars (936 reviews). The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.
+- Best for iPhone: [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1), $285.21, 4.0 stars (936 reviews). The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.
 
 We pulled the best-selling Wi-Fi smart locks on Amazon and scored them on rating, review volume, and features: fingerprint readers, auto-lock, and Apple Home Key. Locks with Matter are on our Matter page.
 
@@ -28,7 +28,7 @@ We pulled the best-selling Wi-Fi smart locks on Amazon and scored them on rating
 | 3 | [Tapo DL110](https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1) | $109.93 | 4.5 | 897 | 79 | Best Fingerprint |
 | 4 | [eufy Smart Lock C220](https://www.amazon.com/dp/B0C7C69FPS?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 4282 | 77 |  |
 | 5 | [Philips Wi-Fi smart deadbolt](https://www.amazon.com/dp/B0F5QKCD3S?tag=themisreviews-20&linkCode=ll1) | $79.97 | 4.3 | 1379 | 77 |  |
-| 6 | [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1) | $284.97 | 4.0 | 936 | 75 | Best for iPhone |
+| 6 | [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1) | $285.21 | 4.0 | 936 | 75 | Best for iPhone |
 | 7 | [Yale Wi-Fi smart deadbolt (keypad)](https://www.amazon.com/dp/B0B9HWYMV5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 3.7 | 1568 | 71 |  |
 | 8 | [Tapo DL100](https://www.amazon.com/dp/B0F5BH3HDV?tag=themisreviews-20&linkCode=ll1) | $59.49 | 4.5 | 725 | 70 |  |
 | 9 | [Schlage Encode (Century trim)](https://www.amazon.com/dp/B07HXMLCBT?tag=themisreviews-20&linkCode=ll1) | $229.31 | 4.3 | 16784 | 69 |  |
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-locks.html#B0F5QKCD3S
 
 Schlage Encode Plus Smart WiFi Deadbolt Lock, Tap to Unlock, Satin Nickel
 
-Price $284.97, 4.0 stars from 936 Amazon reviews, score 75. 500+ bought in past month.
+Price $285.21, 4.0 stars from 936 Amazon reviews, score 75. 500+ bought in past month.
 
 The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.
 
@@ -187,7 +187,7 @@ Pros:
 
 Cons:
 
-- $284.97, the most expensive lock here
+- $285.21, the most expensive lock here
 - Only 11 left in stock at capture time
 - 4.0 stars
 
@@ -321,6 +321,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

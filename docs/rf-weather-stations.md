@@ -2,7 +2,7 @@
 
 Indoor-outdoor weather stations with wireless sensors, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-weather-stations.html  
 Data (JSON): https://themisreviews.com/rf-weather-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
 - Best Budget: [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (3,163 reviews). A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.

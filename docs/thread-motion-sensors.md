@@ -2,7 +2,7 @@
 
 Thread motion sensors that work through Matter with every major smart home system, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-motion-sensors.html  
 Data (JSON): https://themisreviews.com/thread-motion-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/thread-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,098 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
-- Best Budget: [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1), $19.99, 3.7 stars (56 reviews). A night light that also works as a motion sensor and Thread repeater.
+- Best Budget: [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1), $26.99, 3.5 stars (693 reviews). A basic Thread motion sensor that also reports light level.
 
 We pulled the motion sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -22,8 +22,8 @@ We pulled the motion sensors on Amazon whose listings name Thread and scored the
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1098 | 82 | Best Overall |
-| 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.5 | 693 | 74 |  |
-| 3 | [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.7 | 56 | 73 | Best Budget |
+| 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.5 | 693 | 74 | Best Budget |
+| 3 | [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.7 | 56 | 73 |  |
 | 4 | [mirsz Matter Motion Sensor (PIR)](https://www.amazon.com/dp/B0H9RV4BL4?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 27 | 65 |  |
 | 5 | [Onvis Smart Motion Sensor](https://www.amazon.com/dp/B0CT8Q9X39?tag=themisreviews-20&linkCode=ll1) | $25.99 | 3.6 | 25 | 57 |  |
 
@@ -56,7 +56,7 @@ Specs: type: Presence sensor, battery; sensing: mmWave presence, PIR motion, and
 Buy on Amazon: https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0FG2MD3YP
 
-### 2. Aqara Motion and Light Sensor P2
+### 2. Aqara Motion and Light Sensor P2 (Best Budget)
 
 Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor
 
@@ -83,11 +83,11 @@ Specs: type: Motion sensor; sensing: PIR motion, light level; power: Battery; ex
 Buy on Amazon: https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0CT8W9NRB
 
-### 3. THIRDREALITY Smart Night Light-T (Best Budget)
+### 3. THIRDREALITY Smart Night Light-T
 
 THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor
 
-Price $19.99, 3.7 stars from 56 Amazon reviews, score 73. 400+ bought in past month.
+Price $29.99, 3.7 stars from 56 Amazon reviews, score 73. 400+ bought in past month.
 
 A night light that also works as a motion sensor and Thread repeater.
 
@@ -97,7 +97,7 @@ Pros:
 
 - Night light plus motion sensor
 - Plug-in, no batteries
-- $19.99
+- $29.99
 
 Cons:
 
@@ -184,6 +184,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-16: New Best Budget: Aqara Motion and Light Sensor P2. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

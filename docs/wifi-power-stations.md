@@ -2,7 +2,7 @@
 
 Battery power stations with app control for outages, camping, and backup, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-stations.html  
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 - Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (748 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.
@@ -26,7 +26,7 @@ We pulled the portable power stations on Amazon with Wi-Fi app control and score
 | 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $899.00 | 4.6 | 716 | 96 | Best for Home Backup |
 | 3 | [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1) | $498.99 | 4.4 | 748 | 95 | Best Budget |
 | 4 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.5 | 1958 | 89 |  |
-| 5 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $1,059.99 | 4.5 | 34 | 89 |  |
+| 5 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $879.99 | 4.5 | 34 | 89 |  |
 | 6 | [Jackery Explorer 1000 v2](https://www.amazon.com/dp/B0D7PPG25F?tag=themisreviews-20&linkCode=ll1) | $559.00 | 4.7 | 3793 | 86 |  |
 | 7 | [OUPES Mega 1 Lite](https://www.amazon.com/dp/B0GTQ7BHVL?tag=themisreviews-20&linkCode=ll1) | $489.00 | 4.5 | 81 | 83 |  |
 | 8 | [BLUETTI Elite 100 mini](https://www.amazon.com/dp/B0HD6GN86Q?tag=themisreviews-20&linkCode=ll1) | $399.98 | 4.0 | 20 | 72 |  |
@@ -137,7 +137,7 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0C1SMJTDT
 
 Anker SOLIX C1000 Gen 2 Solar Powered Generator with 200W Solar Panel
 
-Price $1,059.99, 4.5 stars from 34 Amazon reviews, score 89. 3K+ bought in past month.
+Price $879.99, 4.5 stars from 34 Amazon reviews, score 89. 3K+ bought in past month.
 
 A complete solar kit that can charge off-peak to save on your power bill.
 
@@ -249,6 +249,7 @@ Only larger systems with a transfer switch or smart panel, sold separately. Most
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: New Best Budget: BLUETTI Elite 100 V2. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: New Best for Home Backup: EcoFlow DELTA 3 Max. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: New Best Budget: BLUETTI AC180. Prices, ratings, and review counts refreshed from Amazon.

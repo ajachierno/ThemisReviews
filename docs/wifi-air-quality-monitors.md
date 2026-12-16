@@ -2,7 +2,7 @@
 
 Wi-Fi monitors for PM2.5, CO2, VOCs, and radon, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-quality-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-air-quality-monitors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-air-quality-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Airthings View Plus (2960) at $309.99, rated 4.0 stars from 2,017 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,017 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $309.99, 4.0 stars (2,017 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
+- Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $329.99, 4.0 stars (2,017 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
 - Best for Alexa: [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1), $67.99, 4.3 stars (284 reviews). A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.
 
 We pulled the smart indoor air quality monitors selling on Amazon and scored them on rating, review volume, and features: real NDIR CO2 sensors, PM2.5, radon, and smart home support.
@@ -21,7 +21,7 @@ We pulled the smart indoor air quality monitors selling on Amazon and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1) | $309.99 | 4.0 | 2017 | 91 | Best Overall |
+| 1 | [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.0 | 2017 | 91 | Best Overall |
 | 2 | [SwitchBot CO2 Detector (Meter Pro)](https://www.amazon.com/dp/B0DLN46519?tag=themisreviews-20&linkCode=ll1) | $59.47 | 4.2 | 1774 | 82 |  |
 | 3 | [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.3 | 284 | 82 | Best for Alexa |
 | 4 | [SONOFF AirGuard CO2 SAWF-08P](https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1) | $49.90 | 4.3 | 217 | 82 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Airthings 2960 View Plus - Battery Powered Radon & Air Quality Monitor (PM, CO2, VOC, Humidity, Temp, Pressure)
 
-Price $309.99, 4.0 stars from 2017 Amazon reviews, score 91. 900+ bought in past month.
+Price $329.99, 4.0 stars from 2017 Amazon reviews, score 91. 900+ bought in past month.
 
 The monitor to get if radon is a concern, with nearly every other reading too.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $309.99
+- $329.99
 - 4.0 stars
 - Radon readings take days to settle
 
@@ -318,6 +318,7 @@ Usually not. Unless it's UL 2034 listed with a loud alarm, keep a real CO alarm 
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

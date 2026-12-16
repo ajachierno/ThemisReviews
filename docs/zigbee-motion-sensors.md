@@ -2,7 +2,7 @@
 
 PIR motion and mmWave presence sensors on Zigbee, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Zigbee; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Zigbee; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-motion-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (285 reviews). A 24 GHz mmWave presence sensor with zones and a light sensor, sensitive enough to pick up breathing.
 - Best Presence Sensor: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,098 reviews). A wireless presence sensor that combines PIR and mmWave, on Zigbee or Matter over Thread. Popular, with mixed ratings.
@@ -31,7 +31,7 @@ We pulled the Zigbee motion and presence sensors selling on Amazon and scored th
 | 7 | [Aqara Presence Sensor FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.0 | 522 | 76 |  |
 | 8 | [Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB?tag=themisreviews-20&linkCode=ll1) | $48.99 | 4.6 | 422 | 71 |  |
 | 9 | [THIRDREALITY Zigbee motion sensor](https://www.amazon.com/dp/B08RRRWK6B?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.9 | 1306 | 65 |  |
-| 10 | [THIRDREALITY Motion Sensor R1](https://www.amazon.com/dp/B0DX61CQPW?tag=themisreviews-20&linkCode=ll1) | $17.99 | 3.8 | 144 | 63 |  |
+| 10 | [THIRDREALITY Motion Sensor R1](https://www.amazon.com/dp/B0DX61CQPW?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.8 | 144 | 63 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/zigbee-motion-sensors.html#B08RRRWK6B
 
 THIRDREALITY Zigbee Motion Sensor R1, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $17.99, 3.8 stars from 144 Amazon reviews, score 63. 100+ bought in past month.
+Price $29.99, 3.8 stars from 144 Amazon reviews, score 63. 100+ bought in past month.
 
 ThirdReality's newer sensor with adjustable sensitivity that isn't fooled by heat or sunlight, per the listing.
 
@@ -324,6 +324,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

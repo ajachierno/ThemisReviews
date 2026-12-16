@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Ceiling lights",
- "data_captured": "2026-12-09",
- "updated": "2026-12-09",
+ "data_captured": "2026-12-16",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-09",
-  "lead": "Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 9, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the Govee Smart Ceiling Light 12-inch at $49.98, rated 4.5 stars from 2,102 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0DD7KV38V",
-    "name": "BLNAN 13-inch Smart RGB Flush Mount",
-    "price": 38.89,
-    "rating": 4.4,
-    "reviews_count": 270,
-    "reason": "An ultra-slim fixture for low or popcorn ceilings.",
-    "amazon_url": "https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0H1J192F3",
+    "name": "SwitchBot RGBICWW Ceiling Light 12-inch",
+    "price": 29.99,
+    "rating": 4.1,
+    "reviews_count": 671,
+    "reason": "A Matter-certified light that joins Apple Home or Home Assistant without a SwitchBot hub.",
+    "amazon_url": "https://www.amazon.com/dp/B0H1J192F3?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
@@ -81,11 +81,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0DD7KV38V",
-   "name": "BLNAN 13-inch Smart RGB Flush Mount",
-   "price": 38.89,
-   "why": "Highest score (83) among the cheapest third of picks (up to $49.98 each): 4.4 stars from 270 reviews, $38.89.",
-   "amazon_url": "https://www.amazon.com/dp/B0DD7KV38V?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0H1J192F3",
+   "name": "SwitchBot RGBICWW Ceiling Light 12-inch",
+   "price": 29.99,
+   "why": "Highest score (92) among the cheapest third of picks (up to $42.99 each): 4.1 stars from 671 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0H1J192F3?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
@@ -328,12 +328,14 @@
    "name": "SwitchBot RGBICWW Ceiling Light 12 Inch, Matter Flush Mount, 2000 lm, 2700-6500K, Apple Home and Alexa",
    "brand": "SwitchBot",
    "model": "RGBICWW Ceiling Light 12-inch",
-   "price": 49.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 671,
    "score": 92,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -354,7 +356,7 @@
    "pros": [
     "Matter certified",
     "Works with Home Assistant",
-    "$49.99"
+    "$29.99"
    ],
    "cons": [
     "4.1 stars",
@@ -443,9 +445,7 @@
    "rating": 4.4,
    "reviews_count": 270,
    "score": 83,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -650,6 +650,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-16",
+   "notes": [
+    "New Best Budget: SwitchBot RGBICWW Ceiling Light 12-inch.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-09",
    "notes": [

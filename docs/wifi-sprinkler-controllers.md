@@ -2,7 +2,7 @@
 
 Wi-Fi in-ground irrigation controllers, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-sprinkler-controllers.html  
 Data (JSON): https://themisreviews.com/wifi-sprinkler-controllers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-sprinkler-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Rachio Rachio 3 (8-zone) at $186.99, rated 4.5 stars from 8,482 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Rachio Rachio 3 (8-zone) at $186.99, rated 4.5 stars from 8,482 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Rachio Rachio 3 (8-zone)](https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1), $186.99, 4.5 stars (8,482 reviews). An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.
 - Best Budget: [HiOazo 4-zone Wi-Fi controller](https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (486 reviews). A $39.99 controller with weather skips and soak cycles for small yards.
-- Best Outdoor: [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1), $96.99, 4.4 stars (6,921 reviews). A weatherproof B-hyve that can hang outside where your old controller was.
+- Best Outdoor: [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1), $112.07, 4.4 stars (6,921 reviews). A weatherproof B-hyve that can hang outside where your old controller was.
 - Best for Big Yards: [Rachio Rachio 3 (16-zone)](https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1), $199.00, 4.5 stars (3,128 reviews). The 16-zone Rachio for large yards with drip lines and many beds.
 
 We pulled the smart sprinkler controllers selling on Amazon and scored them on rating, review volume, and features: weather-based scheduling, zone count, and outdoor rating.
@@ -25,10 +25,10 @@ We pulled the smart sprinkler controllers selling on Amazon and scored them on r
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Rachio Rachio 3 (8-zone)](https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1) | $186.99 | 4.5 | 8482 | 90 | Best Overall |
 | 2 | [Rachio Rachio 3 (16-zone)](https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1) | $199.00 | 4.5 | 3128 | 90 | Best for Big Yards |
-| 3 | [Rain Bird ARC6](https://www.amazon.com/dp/B0CYN2D41N?tag=themisreviews-20&linkCode=ll1) | $84.90 | 4.1 | 476 | 82 |  |
-| 4 | [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1) | $96.99 | 4.4 | 6921 | 80 | Best Outdoor |
+| 3 | [Rain Bird ARC6](https://www.amazon.com/dp/B0CYN2D41N?tag=themisreviews-20&linkCode=ll1) | $80.97 | 4.1 | 476 | 82 |  |
+| 4 | [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1) | $112.07 | 4.4 | 6921 | 80 | Best Outdoor |
 | 5 | [HiOazo 4-zone Wi-Fi controller](https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 486 | 77 | Best Budget |
-| 6 | [Orbit B-hyve 6-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOIQ?tag=themisreviews-20&linkCode=ll1) | $101.56 | 4.5 | 9463 | 76 |  |
+| 6 | [Orbit B-hyve 6-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOIQ?tag=themisreviews-20&linkCode=ll1) | $104.20 | 4.5 | 9463 | 76 |  |
 | 7 | [HiOazo 6-zone indoor Wi-Fi controller](https://www.amazon.com/dp/B0F2HV721R?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.3 | 126 | 76 |  |
 | 8 | [Orbit B-hyve 8-zone indoor](https://www.amazon.com/dp/B07DJ628XH?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 2964 | 75 |  |
 | 9 | [Orbit B-hyve 4-zone indoor (57915)](https://www.amazon.com/dp/B07DJ2QTW9?tag=themisreviews-20&linkCode=ll1) | $61.74 | 4.5 | 3766 | 70 |  |
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-sprinkler-controllers.html#B07CZ5K355
 
 Rain Bird ARC6 Irrigation Controller, Smart WiFi, Indoor, 6-Station
 
-Price $84.90, 4.1 stars from 476 Amazon reviews, score 82. 100+ bought in past month.
+Price $80.97, 4.1 stars from 476 Amazon reviews, score 82. 100+ bought in past month.
 
 Rain Bird's Wi-Fi controller, easy to share with a landscaper.
 
@@ -121,7 +121,7 @@ Review: https://themisreviews.com/wifi-sprinkler-controllers.html#B0CYN2D41N
 
 Orbit B-hyve Smart Indoor/Outdoor Sprinkler Controller 57950, 12-Zone, App Controlled, Weatherproof
 
-Price $96.99, 4.4 stars from 6921 Amazon reviews, score 80. 400+ bought in past month.
+Price $112.07, 4.4 stars from 6921 Amazon reviews, score 80. 400+ bought in past month.
 
 A weatherproof B-hyve that can hang outside where your old controller was.
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/wifi-sprinkler-controllers.html#B0F883P8N1
 
 Orbit B-hyve Smart Sprinkler Controller, 6-Zone - 57946
 
-Price $101.56, 4.5 stars from 9463 Amazon reviews, score 76. 800+ bought in past month.
+Price $104.20, 4.5 stars from 9463 Amazon reviews, score 76. 800+ bought in past month.
 
 The 6-zone weatherproof B-hyve for average yards.
 
@@ -179,7 +179,7 @@ Pros:
 
 - Indoor or outdoor
 - 9,463 reviews at 4.5 stars
-- $101.56
+- $104.20
 
 Cons:
 
@@ -283,6 +283,7 @@ Indoor models mount in a garage. If your current controller is outside, buy an o
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

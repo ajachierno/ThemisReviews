@@ -2,7 +2,7 @@
 
 Wi-Fi bathroom scales that sync your weight automatically, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-scales.html  
 Data (JSON): https://themisreviews.com/wifi-smart-scales.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-scales.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,763 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,763 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,763 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
 - Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,522 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
@@ -27,7 +27,7 @@ We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review vol
 | 3 | [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.7 | 211522 | 91 | Best Budget |
 | 4 | [Wyze Scale Ultra BodyScan](https://www.amazon.com/dp/B0FS764RQ4?tag=themisreviews-20&linkCode=ll1) | $109.98 | 4.6 | 24690 | 90 |  |
 | 5 | [RENPHO Elis Evo](https://www.amazon.com/dp/B0FCXWLCD2?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 332 | 84 |  |
-| 6 | [Wyze Scale Ultra](https://www.amazon.com/dp/B0DHTYQ4KJ?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.4 | 1475 | 82 |  |
+| 6 | [Wyze Scale Ultra](https://www.amazon.com/dp/B0DHTYQ4KJ?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.4 | 1475 | 82 |  |
 | 7 | [Withings Body Smart](https://www.amazon.com/dp/B0C3JNJPZ7?tag=themisreviews-20&linkCode=ll1) | $129.95 | 4.2 | 39946 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -163,13 +163,13 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0FCXWLCD2
 
 Wyze Scale Ultra Smart Scale for Body Weight, BMI & Muscle Mass
 
-Price $42.48, 4.4 stars from 1475 Amazon reviews, score 82. 1K+ bought in past month.
+Price $49.98, 4.4 stars from 1475 Amazon reviews, score 82. 1K+ bought in past month.
 
 The cheapest Wi-Fi scale here, with a big display.
 
 Pros:
 
-- $42.48
+- $49.98
 - Wi-Fi and Bluetooth
 - FSA/HSA eligible
 
@@ -225,6 +225,7 @@ Most do, along with apps like Fitbit or MyFitnessPal. Check the listing for the 
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

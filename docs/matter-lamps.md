@@ -2,7 +2,7 @@
 
 Floor and table lamps that work with Apple Home, Google Home, Alexa, and SmartThings, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-lamps.html  
 Data (JSON): https://themisreviews.com/matter-lamps.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (487 reviews). A soft lantern that looks good switched off.
 - Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $63.99, 4.7 stars (2,739 reviews). The best-selling smart table lamp, with real white light and Matter.
-- Best Bright Lamp: [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1), $169.99, 4.6 stars (379 reviews). The brightest Matter lamp here, with the widest white range.
+- Best Bright Lamp: [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1), $159.99, 4.6 stars (379 reviews). The brightest Matter lamp here, with the widest white range.
 
 We pulled the smart lamps on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -23,7 +23,7 @@ We pulled the smart lamps on Amazon whose listings name Matter support and score
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 487 | 94 | Best Overall |
-| 2 | [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 379 | 93 | Best Bright Lamp |
+| 2 | [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 379 | 93 | Best Bright Lamp |
 | 3 | [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 2629 | 92 |  |
 | 4 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $63.99 | 4.7 | 2739 | 86 | Best Budget |
 | 5 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.5 | 799 | 86 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0GQTF4X6H
 
 Govee Floor Lamp 3 with Luminblend+ Technology, 1000K-10000K Standing Lamp
 
-Price $169.99, 4.6 stars from 379 Amazon reviews, score 93. 9K+ bought in past month.
+Price $159.99, 4.6 stars from 379 Amazon reviews, score 93. 9K+ bought in past month.
 
 The brightest Matter lamp here, with the widest white range.
 
@@ -81,7 +81,7 @@ Pros:
 Cons:
 
 - 2,100 lm only at cool white
-- $169.99
+- $159.99
 - Only 379 reviews
 
 Specs: style: Corner pole; brightness: 2,100 lm at 6,500K; color: LuminBlend+, 1,000K–10,000K; extras: Wider wall-wash
@@ -324,6 +324,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon. New Best Bright Lamp: Govee Floor Lamp 3.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

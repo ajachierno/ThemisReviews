@@ -2,7 +2,7 @@
 
 Zigbee relays that make any switch or appliance smart, ranked.
 
-Data captured 2026-12-11 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-relays.html  
 Data (JSON): https://themisreviews.com/zigbee-relays.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-relays.csv
 
 ## Quick answer
 
-Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.4 stars from 215 Amazon reviews (prices checked Dec 11, 2026).
+Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.4 stars from 215 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1), $23.90, 4.4 stars (215 reviews). Four dry-contact channels for gates, shutters, and blinds, with three operating modes.
 - Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.4 stars (298 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
 - Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,005 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
-- Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $34.99, 4.4 stars (120 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
+- Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $27.99, 4.4 stars (120 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
 
 We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, dry contacts, and no-neutral options.
 
@@ -26,7 +26,7 @@ We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rat
 | 1 | [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1) | $23.90 | 4.4 | 215 | 88 | Best Overall |
 | 2 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1005 | 85 | Best With Power Metering |
 | 3 | [Mic Technology 1-channel dry contact relay](https://www.amazon.com/dp/B08X218VMR?tag=themisreviews-20&linkCode=ll1) | $16.90 | 4.4 | 490 | 81 |  |
-| 4 | [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 120 | 81 | Best Multi-Channel |
+| 4 | [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 120 | 81 | Best Multi-Channel |
 | 5 | [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.4 | 298 | 76 | Best Budget |
 | 6 | [SONOFF ZBMINIL2 no-neutral (2-pack)](https://www.amazon.com/dp/B0BYNRF8GV?tag=themisreviews-20&linkCode=ll1) | $29.90 | 4.2 | 1047 | 73 |  |
 | 7 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 54 | 72 |  |
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B08X218VMR
 
 Aqara Dual Relay Module T2, Requires a Neutral Line and Aqara Zigbee3.0 Hub
 
-Price $34.99, 4.4 stars from 120 Amazon reviews, score 81. 200+ bought in past month.
+Price $27.99, 4.4 stars from 120 Amazon reviews, score 81. 200+ bought in past month.
 
 A two-channel Aqara relay that can run tubular shade motors with interlock.
 
@@ -296,6 +296,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

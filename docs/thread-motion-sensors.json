@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-14",
- "updated": "2026-12-14",
+ "data_captured": "2026-12-16",
+ "updated": "2026-12-16",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-16",
+  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 16, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0GS5F4V6R",
-    "name": "THIRDREALITY Smart Night Light-T",
-    "price": 19.99,
-    "rating": 3.7,
-    "reviews_count": 56,
-    "reason": "A night light that also works as a motion sensor and Thread repeater.",
-    "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0CT8W9NRB",
+    "name": "Aqara Motion and Light Sensor P2",
+    "price": 26.99,
+    "rating": 3.5,
+    "reviews_count": 693,
+    "reason": "A basic Thread motion sensor that also reports light level.",
+    "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -71,11 +71,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0GS5F4V6R",
-   "name": "THIRDREALITY Smart Night Light-T",
-   "price": 19.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $25.99 each): 3.7 stars from 56 reviews, $19.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0CT8W9NRB",
+   "name": "Aqara Motion and Light Sensor P2",
+   "price": 26.99,
+   "why": "Highest score (74) among the cheapest third of picks (up to $26.99 each): 3.5 stars from 693 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Every sensor here runs on Thread and, except Onvis, joins your system through Matter. You need a Thread border router such as a recent Apple TV, HomePod, Nest Hub, or Echo.",
@@ -148,7 +148,9 @@
    "rating": 3.5,
    "reviews_count": 693,
    "score": 74,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -198,14 +200,12 @@
    "name": "THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor",
    "brand": "THIRDREALITY",
    "model": "Smart Night Light-T",
-   "price": 19.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 56,
    "score": 73,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -226,7 +226,7 @@
    "pros": [
     "Night light plus motion sensor",
     "Plug-in, no batteries",
-    "$19.99"
+    "$29.99"
    ],
    "cons": [
     "3.7 stars",
@@ -374,6 +374,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-16",
+   "notes": [
+    "New Best Budget: Aqara Motion and Light Sensor P2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-14",
    "notes": [

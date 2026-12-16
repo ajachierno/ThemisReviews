@@ -2,7 +2,7 @@
 
 Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-light-strips.html  
 Data (JSON): https://themisreviews.com/wifi-light-strips.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $99.99, rated 4.4 stars from 662 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $79.99, 4.4 stars (662 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
+- Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (662 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 - Best Budget: [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1), $18.99, 4.4 stars (8,490 reviews). A long, cheap Wi-Fi strip with a remote and voice control.
 - Best for Apple Home: [Tapo L930-5 RGBWIC](https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1), $27.99, 3.8 stars (412 reviews). The strip for iPhone homes: bright white, 50 color zones, and Apple HomeKit support.
 - Best Premium: [Govee RGBIC 100 ft (2 x 50 ft)](https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1), $46.99, 4.4 stars (7,721 reviews). Multicolor RGBIC effects across 100 ft, split into two reels for two rooms or a big ceiling.
@@ -23,12 +23,12 @@ We pulled the best-selling Wi-Fi LED light strips on Amazon and scored them on r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.4 | 662 | 90 | Best Overall |
+| 1 | [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 662 | 90 | Best Overall |
 | 2 | [Govee RGBIC 100 ft (2 x 50 ft)](https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1) | $46.99 | 4.4 | 7721 | 88 | Best Premium |
 | 3 | [Govee RGBIC Neon Rope 10 ft](https://www.amazon.com/dp/B0BXNCRPS1?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 995 | 84 |  |
 | 4 | [Tapo L930-5 RGBWIC](https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1) | $27.99 | 3.8 | 412 | 84 | Best for Apple Home |
 | 5 | [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.4 | 8490 | 81 | Best Budget |
-| 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $16.98 | 4.3 | 25378 | 80 |  |
+| 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $16.47 | 4.3 | 25378 | 80 |  |
 | 7 | [hyrion 100 ft Wi-Fi strip](https://www.amazon.com/dp/B09JB9YMT2?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 11663 | 80 |  |
 | 8 | [Govee RGB strip 16.4 ft](https://www.amazon.com/dp/B07N1CMGQQ?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.5 | 62028 | 77 |  |
 | 9 | [Kasa KL400L5](https://www.amazon.com/dp/B09BG9B2JQ?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 5211 | 76 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee RGBWWIC LED Strip Light 2 Pro 16.4ft, Smart Control, APP, WiFi
 
-Price $79.99, 4.4 stars from 662 Amazon reviews, score 90. 1K+ bought in past month.
+Price $99.99, 4.4 stars from 662 Amazon reviews, score 90. 1K+ bought in past month.
 
 The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $79.99
+- $99.99
 - Only 662 reviews
 - 16.4 ft
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-light-strips.html#B0CFQRCSQ1
 
 DAYBETTER Smart Wi-Fi LED Strip Lights 100 ft, Tuya App, Alexa and Google Assistant
 
-Price $16.98, 4.3 stars from 25378 Amazon reviews, score 80. 3K+ bought in past month.
+Price $16.47, 4.3 stars from 25378 Amazon reviews, score 80. 3K+ bought in past month.
 
 The Tuya version, so it joins a Smart Life setup and Home Assistant's Tuya integration.
 
@@ -192,7 +192,7 @@ Cons:
 
 - RGB only
 - 4.3 stars
-- $16.98
+- $16.47
 
 Specs: length: 100 ft; color: RGB; control: Tuya app, Alexa, Google; extras: Music sync, no hub
 
@@ -297,6 +297,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Wi-Fi floor lamps with color effects and voice control, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-lamps.html  
 Data (JSON): https://themisreviews.com/wifi-smart-lamps.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 16, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (487 reviews). A soft glowing lantern that looks good switched off.
 - Best Budget: [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1), $34.99, 4.4 stars (291 reviews). A bright 1,500 lm color corner lamp.
@@ -30,7 +30,7 @@ We pulled the smart floor lamps on Amazon and scored them on rating, review volu
 | 6 | [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.4 | 12462 | 81 | Most Popular |
 | 7 | [YHW Smart RGB Floor Lamp (2,000 lm)](https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.2 | 2310 | 80 |  |
 | 8 | [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1) | $33.24 | 4.2 | 1259 | 79 |  |
-| 9 | [YHW Linen Shade Smart Floor Lamp](https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.3 | 440 | 75 |  |
+| 9 | [YHW Linen Shade Smart Floor Lamp](https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 440 | 75 |  |
 | 10 | [Tintlight Smart Floor Lamp with E26 Bulb](https://www.amazon.com/dp/B0BVPR7X3G?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 336 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -255,7 +255,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0DB1739S4
 
 YHW Smart Floor Lamp with White Linen Shade, Wi-Fi, Works with Alexa and Google, Color Changing, Dimmable, with Remote
 
-Price $44.99, 4.3 stars from 440 Amazon reviews, score 75.
+Price $39.99, 4.3 stars from 440 Amazon reviews, score 75.
 
 A normal-looking linen-shade lamp with smart color inside.
 
@@ -321,6 +321,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

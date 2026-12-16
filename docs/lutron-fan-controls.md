@@ -2,7 +2,7 @@
 
 Every Caseta fan speed control and fan Pico we found on Amazon, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Lutron Clear Connect; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-16 from Amazon listings; protocol: Lutron Clear Connect; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-fan-controls.html  
 Data (JSON): https://themisreviews.com/lutron-fan-controls.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/lutron-fan-controls.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Pico remote for fan control at $39.95, rated 4.8 stars from 635 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Lutron Pico remote for fan control at $39.95, rated 4.8 stars from 637 Amazon reviews (prices checked Dec 16, 2026).
 
-- Best Overall: [Lutron Pico remote for fan control](https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1), $39.95, 4.8 stars (635 reviews). Adds a second fan control anywhere, with a battery rated for about 10 years.
+- Best Overall: [Lutron Pico remote for fan control](https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1), $39.95, 4.8 stars (637 reviews). Adds a second fan control anywhere, with a battery rated for about 10 years.
 
 Lutron sells one Caseta fan control (in a few colors) and a matching Pico remote, so this page is short. We scored both on rating and review volume.
 
@@ -20,7 +20,7 @@ Lutron sells one Caseta fan control (in a few colors) and a matching Pico remote
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lutron Pico remote for fan control](https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.8 | 635 | 98 | Best Overall |
+| 1 | [Lutron Pico remote for fan control](https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.8 | 637 | 98 | Best Overall |
 | 2 | [Lutron Caseta Smart Fan Control (PD-FSQN)](https://www.amazon.com/dp/B07N1GXM38?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.7 | 1964 | 85 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -29,7 +29,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lutron Pico Remote for Caseta Smart Fan Speed Control, 3 Button Control
 
-Price $39.95, 4.8 stars from 635 Amazon reviews, score 98. 100+ bought in past month.
+Price $39.95, 4.8 stars from 637 Amazon reviews, score 98. 100+ bought in past month.
 
 Adds a second fan control anywhere, with a battery rated for about 10 years.
 
@@ -96,6 +96,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-11-26: Prices, ratings, and review counts refreshed from Amazon.
