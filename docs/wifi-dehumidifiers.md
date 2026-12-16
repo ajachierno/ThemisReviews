@@ -65,7 +65,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GL7R3RJV
 
 ### 2. Midea 50 Pint Dehumidifier (Best for Large Basements)
 
-Midea 4,500 Sq. Ft.Dehumidifier for Basement, With Reusable Air Filter 50 Pint - Ideal For Basements, Large & Medium Sized Rooms, And Bathrooms (White)
+Midea 50 Pint Dehumidifier for Basements up to 4,500 Sq. Ft., Reusable Air Filter
 
 Price $209.99, 4.4 stars from 303 Amazon reviews, score 88. 1K+ bought in past month.
 
