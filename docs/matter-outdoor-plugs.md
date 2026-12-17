@@ -14,7 +14,7 @@ Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,203 Amazon revi
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,203 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,852 reviews). A cheap single-outlet Matter plug with thousands of reviews.
-- Best for Holiday Lights: [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1), $25.99, 4.8 stars (69 reviews). A well-rated two-outlet Matter plug, sold by Amazon.
+- Best for Holiday Lights: [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1), $25.99, 4.8 stars (70 reviews). A well-rated two-outlet Matter plug, sold by Amazon.
 
 We pulled the outdoor smart plugs on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -23,8 +23,8 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1203 | 86 | Best Overall |
-| 2 | [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.8 | 69 | 80 | Best for Holiday Lights |
-| 3 | [Enbrighten Matter Outdoor Yard Stake (6 outlets)](https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 32 | 79 |  |
+| 2 | [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.8 | 70 | 80 | Best for Holiday Lights |
+| 3 | [Enbrighten Matter Outdoor Yard Stake (6 outlets)](https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 33 | 79 |  |
 | 4 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3852 | 75 | Best Budget |
 | 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B0814RVFJC?tag=themisreviews-20&linkCode=ll1) | $34.98 | 4.2 | 772 | 74 |  |
 | 6 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.3 | 21 | 72 |  |
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0CVN3CNCD
 
 Enbrighten Matter Outdoor Smart Plug, 2 Individual Grounded Outlets, Black
 
-Price $25.99, 4.8 stars from 69 Amazon reviews, score 80. 2K+ bought in past month.
+Price $25.99, 4.8 stars from 70 Amazon reviews, score 80. 2K+ bought in past month.
 
 A well-rated two-outlet Matter plug, sold by Amazon.
 
@@ -78,7 +78,7 @@ Pros:
 
 Cons:
 
-- Only 69 reviews
+- Only 70 reviews
 - Weather rating isn't in the bullets
 - $25.99
 
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0GTZWZTMK
 
 Enbrighten Matter Outdoor Smart Plug Yard Stake, 6 Grounded Outlets, Green
 
-Price $29.99, 4.6 stars from 32 Amazon reviews, score 79. 500+ bought in past month.
+Price $29.99, 4.6 stars from 33 Amazon reviews, score 79. 1K+ bought in past month.
 
 Six outlets on a stake for a holiday display, over Matter.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- Only 32 reviews
+- Only 33 reviews
 - Apple Home isn't named in the bullets
 - Outlets switch together
 
@@ -226,7 +226,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0H2VW2J1P
 
 Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack
 
-Price $26.70, 3.7 stars from 74 Amazon reviews, score 66. 100+ bought in past month.
+Price $26.70, 3.7 stars from 74 Amazon reviews, score 66. 200+ bought in past month.
 
 Legrand's two-outlet Matter plug, set up through a Matter controller.
 

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-17",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,11 +34,21 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the MUSCLEAREA Blackout shades with Matter motor at $107.99, rated 4.6 stars from 37 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
+    "asin": "B0FKGZTR9S",
+    "name": "SwitchBot Blind Tilt 3-pack + Hub Mini Matter",
+    "price": 159.99,
+    "rating": 4.6,
+    "reviews_count": 85,
+    "reason": "Three tilt motors and the Matter hub they need, in one box.",
+    "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Complete Shades",
     "asin": "B0DJNKYKJG",
     "name": "MUSCLEAREA Blackout shades with Matter motor",
     "price": 107.99,
@@ -46,16 +56,6 @@
     "reviews_count": 37,
     "reason": "Blackout shades with a hub-free Matter motor and solar charging.",
     "amazon_url": "https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Complete Shades",
-    "asin": "B0G2B2WZ7L",
-    "name": "SmartWings Motorized Roller Shades (Matter motor option)",
-    "price": 169.99,
-    "rating": 5.0,
-    "reviews_count": 1,
-    "reason": "Premium blackout shades; pick the SW301 Matter motor at checkout.",
-    "amazon_url": "https://www.amazon.com/dp/B0G2B2WZ7L?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -63,25 +63,82 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0DJNKYKJG",
-   "name": "MUSCLEAREA Blackout shades with Matter motor",
-   "price": 107.99,
-   "why": "Highest score on the page (81): 4.6 stars from 37 reviews, $107.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0FKGZTR9S",
+   "name": "SwitchBot Blind Tilt 3-pack + Hub Mini Matter",
+   "price": 159.99,
+   "why": "Highest score on the page (81): 4.6 stars from 85 reviews, $159.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Complete Shades",
-   "asin": "B0G2B2WZ7L",
-   "name": "SmartWings Motorized Roller Shades (Matter motor option)",
-   "price": 169.99,
-   "why": "Highest score of the picks that fit this award (68): 5.0 stars from 1 reviews, $169.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0G2B2WZ7L?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DJNKYKJG",
+   "name": "MUSCLEAREA Blackout shades with Matter motor",
+   "price": 107.99,
+   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 37 reviews, $107.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Thread shades need a Thread border router (HomePod mini, Apple TV, recent Nest Hub, or some Echo models).",
  "products": [
   {
    "rank": 1,
+   "asin": "B0FKGZTR9S",
+   "name": "SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri",
+   "brand": "SwitchBot",
+   "model": "Blind Tilt 3-pack + Hub Mini Matter",
+   "price": 159.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 85,
+   "score": 81,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "SwitchBot app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "Three tilt motors and the Matter hub they need, in one box.",
+   "pros": [
+    "Matter hub included",
+    "Solar charging",
+    "4.6 stars"
+   ],
+   "cons": [
+    "Tilt only, doesn't raise blinds",
+    "$159.99",
+    "Only 85 reviews"
+   ],
+   "specs": {
+    "type": "Tilt motors for horizontal blinds",
+    "radio": "Bluetooth, Matter through the included Hub Mini",
+    "power": "Solar + battery",
+    "extras": "Hub Mini also an IR remote"
+   },
+   "features": {
+    "complete": false,
+    "thread": false,
+    "rechargeable": true,
+    "no_extra": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61o3X+52WUL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-blinds.html#B0FKGZTR9S"
+  },
+  {
+   "rank": 2,
    "asin": "B0DJNKYKJG",
    "name": "Motorized Blinds,Smart Blackout Shades with Matter Motor",
    "brand": "MUSCLEAREA",
@@ -92,7 +149,7 @@
    "reviews_count": 37,
    "score": 81,
    "awards": [
-    "Best Overall"
+    "Best Complete Shades"
    ],
    "works_with": [
     "Home Assistant",
@@ -136,61 +193,6 @@
    "image": "https://m.media-amazon.com/images/I/81jK5a+Nu0L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-blinds.html#B0DJNKYKJG"
-  },
-  {
-   "rank": 2,
-   "asin": "B0FKGZTR9S",
-   "name": "SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri",
-   "brand": "SwitchBot",
-   "model": "Blind Tilt 3-pack + Hub Mini Matter",
-   "price": 159.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 84,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "SwitchBot app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "Three tilt motors and the Matter hub they need, in one box.",
-   "pros": [
-    "Matter hub included",
-    "Solar charging",
-    "4.5 stars"
-   ],
-   "cons": [
-    "Tilt only, doesn't raise blinds",
-    "$159.99",
-    "Only 84 reviews"
-   ],
-   "specs": {
-    "type": "Tilt motors for horizontal blinds",
-    "radio": "Bluetooth, Matter through the included Hub Mini",
-    "power": "Solar + battery",
-    "extras": "Hub Mini also an IR remote"
-   },
-   "features": {
-    "complete": false,
-    "thread": false,
-    "rechargeable": true,
-    "no_extra": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61o3X+52WUL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-blinds.html#B0FKGZTR9S"
   },
   {
    "rank": 3,
@@ -313,9 +315,7 @@
    "rating": 5.0,
    "reviews_count": 1,
    "score": 68,
-   "awards": [
-    "Best Complete Shades"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -486,6 +486,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

@@ -28,7 +28,7 @@ We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 
 | 2 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) | $51.99 | 4.3 | 1060 | 87 | Best 3 HP Timer Box |
 | 3 | [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 132 | 83 | Best Metal Timer Box |
 | 4 | [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) | $43.69 | 4.4 | 108 | 80 | Best Budget |
-| 5 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.8 | 2928 | 75 |  |
+| 5 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.8 | 2927 | 75 |  |
 | 6 | [DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP](https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1) | $44.59 | 4.4 | 393 | 75 |  |
 | 7 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $40.84 | 4.1 | 124 | 75 |  |
 | 8 | [SURAIELEC Wi-Fi Pool Timer 40 A (ETL)](https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1) | $44.64 | 4.3 | 658 | 74 |  |
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/wifi-240v-relays.html#B0DQL8GRD8
 
 DEWENWILS Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box - 40A 120-277V 2HP
 
-Price $56.99, 3.8 stars from 2928 Amazon reviews, score 75. 100+ bought in past month.
+Price $56.99, 3.8 stars from 2927 Amazon reviews, score 75. 100+ bought in past month.
 
 The older DEWENWILS box, which uses the ECO Plugs app instead of Smart Life.
 
@@ -291,7 +291,7 @@ No. They join 2.4 GHz Wi-Fi and run from the maker's app, usually Smart Life or 
 
 ## What changed
 
-- 2026-12-17: Published with 8 picks and 1 to avoid.
+- 2026-12-17: Published with 8 picks and 1 to avoid. Prices, ratings, and review counts refreshed from Amazon.
 
 ---
 

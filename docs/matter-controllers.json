@@ -14,7 +14,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-17",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -466,7 +466,7 @@
     "No subscription required"
    ],
    "cons": [
-    "3.9 stars",
+    "3.8 stars",
     "$219.95",
     "A Thread border router isn't listed"
    ],
@@ -495,7 +495,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 223,
+   "reviews_count": 235,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -687,6 +687,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

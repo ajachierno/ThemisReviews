@@ -30,7 +30,7 @@ We pulled the Matter hubs and controllers selling on Amazon and scored them on r
 | 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1877 | 84 |  |
 | 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 114 | 81 |  |
 | 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $219.95 | 3.8 | 421 | 77 |  |
-| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 223 | 74 |  |
+| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 235 | 74 |  |
 | 9 | [Aeotec Smart Home Hub 2 (V4)](https://www.amazon.com/dp/B0G3YCFLJT?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 53 | 74 |  |
 | 10 | [Zemismart M1 Pro](https://www.amazon.com/dp/B0GRFML6M1?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 9 | 73 |  |
 
@@ -221,7 +221,7 @@ Pros:
 
 Cons:
 
-- 3.9 stars
+- 3.8 stars
 - $219.95
 - A Thread border router isn't listed
 
@@ -234,7 +234,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0CR4G1G8M
 
 Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote
 
-Price $29.99, 4.2 stars from 223 Amazon reviews, score 74. 500+ bought in past month.
+Price $29.99, 4.2 stars from 235 Amazon reviews, score 74. 500+ bought in past month.
 
 A $29.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.
 
@@ -346,6 +346,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

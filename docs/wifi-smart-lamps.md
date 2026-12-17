@@ -2,7 +2,7 @@
 
 Wi-Fi floor lamps with color effects and voice control, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-lamps.html  
 Data (JSON): https://themisreviews.com/wifi-smart-lamps.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-smart-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 487 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (487 reviews). A soft glowing lantern that looks good switched off.
-- Best Budget: [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1), $34.99, 4.4 stars (291 reviews). A bright 1,500 lm color corner lamp.
-- Most Popular: [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1), $72.99, 4.4 stars (12,462 reviews). The best-selling color corner lamp, for mood lighting behind a TV or desk.
+- Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (508 reviews). A soft glowing lantern that looks good switched off.
+- Best Budget: [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1), $34.99, 4.3 stars (296 reviews). A bright 1,500 lm color corner lamp.
+- Most Popular: [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1), $72.99, 4.4 stars (12,560 reviews). The best-selling color corner lamp, for mood lighting behind a TV or desk.
 
 We pulled the smart floor lamps on Amazon and scored them on rating, review volume, and features: brightness, RGBIC effects, and Alexa, Google, and Matter support.
 
@@ -22,14 +22,14 @@ We pulled the smart floor lamps on Amazon and scored them on rating, review volu
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 487 | 97 | Best Overall |
-| 2 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 1609 | 96 |  |
-| 3 | [Govee Floor Lamp 3 Lite](https://www.amazon.com/dp/B0GQXN36K5?tag=themisreviews-20&linkCode=ll1) | $84.98 | 4.5 | 253 | 96 |  |
-| 4 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.5 | 799 | 90 |  |
-| 5 | [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 291 | 87 | Best Budget |
-| 6 | [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.4 | 12462 | 81 | Most Popular |
-| 7 | [YHW Smart RGB Floor Lamp (2,000 lm)](https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.2 | 2310 | 80 |  |
-| 8 | [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1) | $33.24 | 4.2 | 1259 | 79 |  |
+| 1 | [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 508 | 97 | Best Overall |
+| 2 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 1643 | 96 |  |
+| 3 | [Govee Floor Lamp 3 Lite](https://www.amazon.com/dp/B0GQXN36K5?tag=themisreviews-20&linkCode=ll1) | $84.98 | 4.5 | 269 | 96 |  |
+| 4 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.6 | 815 | 91 |  |
+| 5 | [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 296 | 86 | Best Budget |
+| 6 | [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.4 | 12560 | 81 | Most Popular |
+| 7 | [YHW Smart RGB Floor Lamp (2,000 lm)](https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1) | $53.99 | 4.2 | 2314 | 80 |  |
+| 8 | [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1) | $33.24 | 4.2 | 1268 | 79 |  |
 | 9 | [YHW Linen Shade Smart Floor Lamp](https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 440 | 75 |  |
 | 10 | [Tintlight Smart Floor Lamp with E26 Bulb](https://www.amazon.com/dp/B0BVPR7X3G?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 336 | 73 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Lantern Floor Lamp, Halo Gradient RGBIC Smart Corner Lamp for Bedroom
 
-Price $129.99, 4.7 stars from 487 Amazon reviews, score 97. 4K+ bought in past month.
+Price $129.99, 4.7 stars from 508 Amazon reviews, score 97. 4K+ bought in past month.
 
 A soft glowing lantern that looks good switched off.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- Only 487 reviews
+- Only 508 reviews
 - $129.99
 - Decor light more than reading light
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0GQTF4X6H
 
 Govee Uplighter Floor Lamp for Living Room, RGBIC Ripple Projector
 
-Price $169.99, 4.6 stars from 1609 Amazon reviews, score 96. 10K+ bought in past month.
+Price $169.99, 4.6 stars from 1643 Amazon reviews, score 96. 10K+ bought in past month.
 
 Three lights in one: a ceiling ripple projector, a color column, and a reading light.
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0F3NZ12GL
 
 Govee Floor Lamp 3 Lite, Smart RGBIC LED Corner Lamp for Living Room
 
-Price $84.98, 4.5 stars from 253 Amazon reviews, score 96. 3K+ bought in past month.
+Price $84.98, 4.5 stars from 269 Amazon reviews, score 96. 3K+ bought in past month.
 
 A corner lamp with real white LEDs, so it works as a room light too.
 
@@ -107,7 +107,7 @@ Pros:
 
 Cons:
 
-- Only 253 reviews
+- Only 269 reviews
 - 4.5 stars
 - Corner use only
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0GQXN36K5
 
 Govee Tree Floor Lamp with 3 Rotatable Lights, Compatible with Matter
 
-Price $135.99, 4.5 stars from 799 Amazon reviews, score 90. 4K+ bought in past month.
+Price $135.99, 4.6 stars from 815 Amazon reviews, score 91. 4K+ bought in past month.
 
 Aim one head at the chair and the others at the wall.
 
@@ -130,12 +130,12 @@ Pros:
 
 - 1,500 lm
 - Three aimable heads
-- 4.5 stars
+- 4.6 stars
 
 Cons:
 
 - $135.99
-- Only 799 reviews
+- Only 815 reviews
 - Takes more floor space
 
 Specs: style: Tree, 3 rotating heads; brightness: 1,500 lm (500 per head); color: 16M colors + 2,700K–6,500K; extras: Heads rotate 350°
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0F43M9KWW
 
 Corner Floor Lamp, 1500 lm RGBW, Works with Alexa and Google Assistant, Music Sync, App Control, Silver Grey
 
-Price $34.99, 4.4 stars from 291 Amazon reviews, score 87.
+Price $34.99, 4.3 stars from 296 Amazon reviews, score 86.
 
 A bright 1,500 lm color corner lamp.
 
@@ -161,7 +161,7 @@ Pros:
 
 Cons:
 
-- Only 291 reviews
+- Only 296 reviews
 - Lesser-known brand
 - No Matter
 
@@ -174,7 +174,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0DNMV22L2
 
 Govee RGBIC Floor Lamp, 1000lm LED Corner Lamp
 
-Price $72.99, 4.4 stars from 12462 Amazon reviews, score 81. 6K+ bought in past month.
+Price $72.99, 4.4 stars from 12560 Amazon reviews, score 81. 6K+ bought in past month.
 
 The best-selling color corner lamp, for mood lighting behind a TV or desk.
 
@@ -182,7 +182,7 @@ Works with: Amazon Alexa, Google Home (Govee Home app)
 
 Pros:
 
-- 12,462 reviews
+- 12,560 reviews
 - $72.99
 - Music sync
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0BLSGHRXB
 
 YHW Smart RGB LED Floor Lamp, Wi-Fi, Works with Alexa and Google Home, 2000 lm Dimmable Torchiere with Remote, Black
 
-Price $52.99, 4.2 stars from 2310 Amazon reviews, score 80. 100+ bought in past month.
+Price $53.99, 4.2 stars from 2314 Amazon reviews, score 80. 100+ bought in past month.
 
 The brightest lamp here, bright enough to light a whole room.
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B09W8WLQ19
 
 Corner Floor Lamp, Alexa Compatible, RGBICW, Music Sync
 
-Price $33.24, 4.2 stars from 1259 Amazon reviews, score 79. 200+ bought in past month.
+Price $33.24, 4.2 stars from 1268 Amazon reviews, score 79. 300+ bought in past month.
 
 A budget RGBIC corner lamp with a heavy anti-tip base.
 
@@ -238,7 +238,7 @@ Pros:
 
 - $33.24
 - Anti-tip base
-- 1,259 reviews
+- 1,268 reviews
 
 Cons:
 
@@ -255,7 +255,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0DB1739S4
 
 YHW Smart Floor Lamp with White Linen Shade, Wi-Fi, Works with Alexa and Google, Color Changing, Dimmable, with Remote
 
-Price $39.99, 4.3 stars from 440 Amazon reviews, score 75.
+Price $39.99, 4.3 stars from 440 Amazon reviews, score 75. 50+ bought in past month.
 
 A normal-looking linen-shade lamp with smart color inside.
 
@@ -282,7 +282,7 @@ Review: https://themisreviews.com/wifi-smart-lamps.html#B0C7784CT8
 
 Smart Floor Lamp, Wi-Fi, Works with Alexa and Google Home, Color Changing, Stepless Dimmable, with Remote, Black
 
-Price $49.99, 4.1 stars from 336 Amazon reviews, score 73. 50+ bought in past month.
+Price $49.99, 4.1 stars from 336 Amazon reviews, score 73.
 
 A shade lamp with a replaceable E26 smart bulb, so you can upgrade the bulb later.
 
@@ -321,6 +321,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

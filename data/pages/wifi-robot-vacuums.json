@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Robot Vacuums",
+  "title": "The Best Robot Vacuums",
   "subtitle": "Robot vacuums and mops, from budget to self-emptying, ranked from live Amazon data.",
   "intro": "We pulled the best-selling robot vacuums on Amazon and scored them on rating, review volume, and features: self-emptying docks, mopping, and mapping. The table shows which ones work with Matter.",
   "reviews_ceiling": 40000,
@@ -61,8 +61,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0FSJPFDPV",
-      "why": "Highest score on the page (94): 4.3 stars from 1,141 reviews, $602.08."
+      "asin": "B0GQSGPQZ9",
+      "why": "Highest score on the page (89): 4.5 stars from 428 reviews, $399.96."
     },
     {
       "label": "Best Mopping",
@@ -72,7 +72,7 @@
         "key": "mop"
       },
       "asin": "B0FK2HPNCB",
-      "why": "Highest score (89) among picks marked Yes for Mops: 3.8 stars from 1,019 reviews, $569.99."
+      "why": "Highest score (89) among picks marked Yes for Mops: 3.8 stars from 1,038 reviews, $569.99."
     },
     {
       "label": "Best Budget",
@@ -80,8 +80,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0G5Y3LN8M",
-      "why": "Highest score (87) among the cheapest third of picks (up to $239.99 each): 4.2 stars from 488 reviews, $239.99."
+      "asin": "B0H7QWPWGH",
+      "why": "Highest score (84) among the cheapest third of picks (up to $219.98 each): 4.0 stars from 27,422 reviews, $219.98."
     }
   ],
   "products": [
@@ -121,8 +121,8 @@
       "image": "https://m.media-amazon.com/images/I/61d52r5GPDL._AC_SL1500_.jpg",
       "price": 569.99,
       "rating": 3.8,
-      "reviews_count": 1019,
-      "bought": "2K+ bought in past month"
+      "reviews_count": 1038,
+      "bought": "3K+ bought in past month"
     },
     {
       "asin": "B0GGRSMXKN",
@@ -159,7 +159,7 @@
       "image": "https://m.media-amazon.com/images/I/615KW-IyiHL._AC_SL1500_.jpg",
       "price": 499.99,
       "rating": 4.1,
-      "reviews_count": 2329,
+      "reviews_count": 2442,
       "bought": "30K+ bought in past month"
     },
     {
@@ -187,7 +187,7 @@
       "pros": [
         "Self-emptying",
         "Alexa and Google",
-        "701 reviews, 7K+ bought in the past month"
+        "715 reviews, 7K+ bought in the past month"
       ],
       "cons": [
         "3.2 stars",
@@ -198,46 +198,8 @@
       "image": "https://m.media-amazon.com/images/I/612vfUAJhfL._AC_SL1500_.jpg",
       "price": 549.99,
       "rating": 3.2,
-      "reviews_count": 701,
+      "reviews_count": 715,
       "bought": "7K+ bought in past month"
-    },
-    {
-      "asin": "B0FSJPFDPV",
-      "brand": "dreame",
-      "model": "L40 Ultra Gen 2",
-      "systems": [
-        "alexa",
-        "google-home"
-      ],
-      "systems_label": "Dreame app",
-      "specs": {
-        "suction": "25,000 Pa",
-        "dock": "All-in-one self-cleaning dock",
-        "voice": "Alexa, Google, Siri"
-      },
-      "features": {
-        "self_empty": true,
-        "mop": true,
-        "voice": true,
-        "strong": true
-      },
-      "verdict": "The strongest suction here, with a brush and mop that extend into corners.",
-      "pros": [
-        "25,000 Pa suction",
-        "Brush and mop extend into corners",
-        "2K+ bought in the past month"
-      ],
-      "cons": [
-        "Only 1,141 reviews",
-        "$602.08",
-        "2.4 GHz Wi-Fi only"
-      ],
-      "name": "DREAME L40 Ultra Gen 2 Robot Vacuum and Mop with 25,000Pa Suction",
-      "image": "https://m.media-amazon.com/images/I/61hMADKz9DL._AC_SL1500_.jpg",
-      "price": 602.08,
-      "rating": 4.3,
-      "reviews_count": 1141,
-      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B0FBRK76L8",
@@ -270,15 +232,15 @@
         "3.6 in. tall for under furniture"
       ],
       "cons": [
-        "3.8 stars from 335 reviews",
+        "3.7 stars from 335 reviews",
         "6,000 Pa",
         "Basic mopping"
       ],
       "name": "SwitchBot K11+ Robot Vacuum & Mop with Matter, 6000Pa, 90-Day Self-Emptying, LDS Navigation",
       "image": "https://m.media-amazon.com/images/I/61ANDqWsOiL._AC_SL1500_.jpg",
       "price": 199.49,
-      "rating": 3.8,
-      "reviews_count": 345,
+      "rating": 3.7,
+      "reviews_count": 348,
       "bought": "50+ bought in past month"
     },
     {
@@ -302,7 +264,7 @@
       "pros": [
         "20,000 Pa suction",
         "Up to 120 days per dust bag",
-        "4.2 stars from 488 reviews",
+        "4.2 stars from 561 reviews",
         "$239.99"
       ],
       "cons": [
@@ -314,7 +276,7 @@
       "image": "https://m.media-amazon.com/images/I/617kvBl-umL._AC_SL1500_.jpg",
       "price": 239.99,
       "rating": 4.2,
-      "reviews_count": 488,
+      "reviews_count": 561,
       "bought": "4K+ bought in past month"
     },
     {
@@ -342,7 +304,7 @@
       "pros": [
         "Bagless base holds up to 60 days of debris",
         "LiDAR mapping and Matrix Clean grid pattern",
-        "7K+ bought in the past month, sold by Amazon",
+        "8K+ bought in the past month, sold by Amazon",
         "Official Home Assistant integration"
       ],
       "cons": [
@@ -354,8 +316,8 @@
       "image": "https://m.media-amazon.com/images/I/71n99mtBmqL._AC_SL1500_.jpg",
       "price": 269.99,
       "rating": 4.0,
-      "reviews_count": 34992,
-      "bought": "7K+ bought in past month"
+      "reviews_count": 35064,
+      "bought": "8K+ bought in past month"
     },
     {
       "asin": "B0F334DN9J",
@@ -393,8 +355,8 @@
       "name": "roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",
       "image": "https://m.media-amazon.com/images/I/61T3QADwWuL._AC_SL1500_.jpg",
       "price": 199.99,
-      "rating": 3.7,
-      "reviews_count": 1083,
+      "rating": 3.6,
+      "reviews_count": 1121,
       "bought": "10K+ bought in past month"
     },
     {
@@ -427,14 +389,14 @@
       "cons": [
         "Base doesn't empty the dustbin",
         "ToF navigation, not LiDAR",
-        "13,831 reviews"
+        "27,422 reviews"
       ],
-      "name": "Lefant M210 OMNI Robot Vacuum and Mop, 20,000Pa Suction",
+      "name": "Lefant M210 Omni Robot Vacuum and Mop, 20,000Pa Suction",
       "image": "https://m.media-amazon.com/images/I/71x72MrrUEL._AC_SL1500_.jpg",
       "price": 219.98,
       "rating": 4.0,
-      "reviews_count": 13831,
-      "bought": "7K+ bought in past month"
+      "reviews_count": 27422,
+      "bought": "8K+ bought in past month"
     },
     {
       "asin": "B0GQSGPQZ9",
@@ -461,15 +423,15 @@
         "3K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
-        "Only 360 reviews",
+        "Only 428 reviews",
         "2.4 GHz Wi-Fi only",
         "Voice assistants aren't named in the bullets"
       ],
       "name": "DREAME D30 Ultra CE Robot Vacuum and Mop, 25,000Pa Powerful Suction",
       "image": "https://m.media-amazon.com/images/I/61otbxYXZ8L._AC_SL1500_.jpg",
       "price": 399.96,
-      "rating": 4.4,
-      "reviews_count": 360,
+      "rating": 4.5,
+      "reviews_count": 428,
       "bought": "3K+ bought in past month"
     }
   ],

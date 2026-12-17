@@ -35,27 +35,27 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the Reolink Elite Floodlight Wi-Fi 4K at $269.99, rated 4.2 stars from 551 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the Wyze Floodlight Camera v2 at $74.95, rated 4.2 stars from 3,135 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0F7XHV4DZ",
-    "name": "Reolink Elite Floodlight Wi-Fi 4K",
-    "price": 269.99,
-    "rating": 4.2,
-    "reviews_count": 551,
-    "reason": "The most capable here: 4K across 180 degrees and no monthly fees.",
-    "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
     "asin": "B0C9W1K5Y8",
     "name": "Wyze Floodlight Camera v2",
     "price": 74.95,
     "rating": 4.2,
-    "reviews_count": 3117,
+    "reviews_count": 3135,
     "reason": "Bright, sharp, and records around the clock to a microSD card for free.",
     "amazon_url": "https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0FQ1ZGF98",
+    "name": "Tapo C615F Kit (solar pan-tilt floodlight)",
+    "price": 97.99,
+    "rating": 4.3,
+    "reviews_count": 729,
+    "reason": "No wiring at all: a solar pan-tilt camera with a modest floodlight.",
+    "amazon_url": "https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best High-Resolution",
@@ -63,7 +63,7 @@
     "name": "Wyze Floodlight Camera Pro",
     "price": 125.0,
     "rating": 4.2,
-    "reviews_count": 1985,
+    "reviews_count": 1998,
     "reason": "Wyze's Pro adds 2.5K video and three aimable light panels.",
     "amazon_url": "https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,26 +73,26 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0F7XHV4DZ",
-   "name": "Reolink Elite Floodlight Wi-Fi 4K",
-   "price": 269.99,
-   "why": "Highest score on the page (93): 4.2 stars from 551 reviews, $269.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Budget",
    "asin": "B0C9W1K5Y8",
    "name": "Wyze Floodlight Camera v2",
    "price": 74.95,
-   "why": "Highest score (89) among the cheapest third of picks (up to $97.99 each): 4.2 stars from 3,117 reviews, $74.95.",
+   "why": "Highest score on the page (89): 4.2 stars from 3,135 reviews, $74.95.",
    "amazon_url": "https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B0FQ1ZGF98",
+   "name": "Tapo C615F Kit (solar pan-tilt floodlight)",
+   "price": 97.99,
+   "why": "Highest score (87) among the cheapest third of picks (up to $97.99 each): 4.3 stars from 729 reviews, $97.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best High-Resolution",
    "asin": "B0B9TTCVS8",
    "name": "Wyze Floodlight Camera Pro",
    "price": 125.0,
-   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,985 reviews, $125.00.",
+   "why": "Highest score of the picks that fit this award (89): 4.2 stars from 1,998 reviews, $125.00.",
    "amazon_url": "https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -100,57 +100,6 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B0F7XHV4DZ",
-   "name": "REOLINK 4K 8MP 180° Panoramic Floodlight Camera, Adjustable 3000 Lumens",
-   "brand": "Reolink",
-   "model": "Elite Floodlight Wi-Fi 4K",
-   "price": 269.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 551,
-   "score": 93,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "Reolink app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "The most capable here: 4K across 180 degrees and no monthly fees.",
-   "pros": [
-    "4K panoramic",
-    "No subscription for AI or recording",
-    "Wi-Fi 6"
-   ],
-   "cons": [
-    "$269.99",
-    "4.2 stars",
-    "microSD sold separately"
-   ],
-   "specs": {
-    "video": "4K 8MP, 180° panoramic",
-    "light": "3,000 lumens, dimmable",
-    "storage": "microSD up to 512 GB, NVR, or Home Hub; no fees",
-    "power": "Hardwired"
-   },
-   "features": {
-    "free_recording": true,
-    "bright": true,
-    "high_res": true,
-    "wide": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51krxRZ2glL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0F7XHV4DZ"
-  },
-  {
-   "rank": 2,
    "asin": "B0C9W1K5Y8",
    "name": "WYZE Floodlight Camera v2, 2K HD Outdoor Security Camera with 2800 Lumens",
    "brand": "Wyze",
@@ -158,10 +107,10 @@
    "price": 74.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3117,
+   "reviews_count": 3135,
    "score": 89,
    "awards": [
-    "Best Budget"
+    "Best Overall"
    ],
    "works_with": [],
    "works_with_note": "Wyze app",
@@ -199,7 +148,7 @@
    "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0C9W1K5Y8"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0B9TTCVS8",
    "name": "WYZE Floodlight Camera Pro, 2.5K HD Outdoor Security Camera 3000-Lumen LEDs",
    "brand": "Wyze",
@@ -207,7 +156,7 @@
    "price": 125.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1985,
+   "reviews_count": 1998,
    "score": 89,
    "awards": [
     "Best High-Resolution"
@@ -248,6 +197,55 @@
    "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0B9TTCVS8"
   },
   {
+   "rank": 3,
+   "asin": "B0F7XHV4DZ",
+   "name": "REOLINK 4K 8MP 180° Panoramic Floodlight Camera, Adjustable 3000 Lumens",
+   "brand": "Reolink",
+   "model": "Elite Floodlight Wi-Fi 4K",
+   "price": 269.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 87,
+   "score": 88,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": "Reolink app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "The most capable here: 4K across 180 degrees and no monthly fees.",
+   "pros": [
+    "4K panoramic",
+    "No subscription for AI or recording",
+    "Wi-Fi 6"
+   ],
+   "cons": [
+    "$269.99",
+    "4.0 stars",
+    "microSD sold separately"
+   ],
+   "specs": {
+    "video": "4K 8MP, 180° panoramic",
+    "light": "3,000 lumens, dimmable",
+    "storage": "microSD up to 512 GB, NVR, or Home Hub; no fees",
+    "power": "Hardwired"
+   },
+   "features": {
+    "free_recording": true,
+    "bright": true,
+    "high_res": true,
+    "wide": true
+   },
+   "image": "https://m.media-amazon.com/images/I/51krxRZ2glL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-floodlight-cameras.html#B0F7XHV4DZ"
+  },
+  {
    "rank": 4,
    "asin": "B0FQ1ZGF98",
    "name": "Tapo 2K Outdoor Pan/Tilt Wireless Floodlight Security Camera, C615F KIT",
@@ -256,9 +254,11 @@
    "price": 97.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 715,
+   "reviews_count": 729,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -278,7 +278,7 @@
    "cons": [
     "800 lumens",
     "$97.99",
-    "Only 715 reviews"
+    "Only 729 reviews"
    ],
    "specs": {
     "video": "2K, 360° pan-tilt",
@@ -305,7 +305,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 512,
+   "reviews_count": 525,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -354,7 +354,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 831,
+   "reviews_count": 915,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -377,7 +377,7 @@
    "cons": [
     "Recordings need a Ring subscription",
     "Light output isn't in the bullets",
-    "Only 831 reviews"
+    "Only 915 reviews"
    ],
    "specs": {
     "video": "2K, up to 6x Enhanced Zoom",
@@ -404,7 +404,7 @@
    "price": 113.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1086,
+   "reviews_count": 1099,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -451,7 +451,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 545,
+   "reviews_count": 555,
    "score": 76,
    "awards": [],
    "works_with": [],
@@ -471,7 +471,7 @@
    "cons": [
     "Recordings need a subscription after the trial",
     "4.4 stars",
-    "Only 545 reviews"
+    "Only 555 reviews"
    ],
    "specs": {
     "video": "2K HDR, auto zoom",
@@ -498,7 +498,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 44836,
+   "reviews_count": 44925,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -514,7 +514,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The most-reviewed floodlight camera, deeply tied into Alexa.",
    "pros": [
-    "4.7 stars from 44,836 reviews",
+    "4.7 stars from 44,925 reviews",
     "10K+ bought in the past month",
     "Sold by Amazon"
    ],
@@ -559,7 +559,9 @@
   {
    "date": "2026-12-17",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Overall: Wyze Floodlight Camera v2.",
+    "New Best Budget: Tapo C615F Kit (solar pan-tilt floodlight)."
    ]
   },
   {

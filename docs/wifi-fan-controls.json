@@ -14,7 +14,7 @@
  },
  "product_type": "Fan controls",
  "data_captured": "2026-12-17",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,431 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,433 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Treatlife Fan + dimmer combo (2-pack)",
     "price": 61.55,
     "rating": 4.4,
-    "reviews_count": 1431,
+    "reviews_count": 1433,
     "reason": "Two Treatlife combos for two fans.",
     "amazon_url": "https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    "asin": "B086PSPP4X",
    "name": "Treatlife Fan + dimmer combo (2-pack)",
    "price": 61.55,
-   "why": "Highest score on the page (90): 4.4 stars from 1,431 reviews, $61.55.",
+   "why": "Highest score on the page (90): 4.4 stars from 1,433 reviews, $61.55.",
    "amazon_url": "https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -71,7 +71,7 @@
    "price": 61.55,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1431,
+   "reviews_count": 1433,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -91,7 +91,7 @@
    "verdict": "Two Treatlife combos for two fans.",
    "pros": [
     "2 switches",
-    "1,431 reviews",
+    "1,433 reviews",
     "Fan and light in one"
    ],
    "cons": [
@@ -124,7 +124,7 @@
    "price": 36.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 877,
+   "reviews_count": 881,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -177,7 +177,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 4755,
+   "reviews_count": 4758,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -194,7 +194,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed fan-and-light combo, for Alexa and Google homes.",
    "pros": [
-    "4,755 reviews",
+    "4,758 reviews",
     "Fan speeds and light dimming",
     "$39.99"
    ],
@@ -227,9 +227,9 @@
    "model": "iFAN04 canopy controller",
    "price": 19.9,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 188,
-   "score": 80,
+   "rating": 4.2,
+   "reviews_count": 189,
+   "score": 81,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -241,7 +241,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "Goes inside the fan canopy and adds a 433 MHz remote, so the wall switch stays as it is.",
    "pros": [
     "$19.90",
@@ -250,7 +250,7 @@
    ],
    "cons": [
     "Installs in the ceiling",
-    "4.1 stars",
+    "4.2 stars",
     "eWeLink app"
    ],
    "specs": {
@@ -277,9 +277,9 @@
    "model": "Wi-Fi fan remote kit",
    "price": 24.97,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 162,
-   "score": 76,
+   "rating": 4.4,
+   "reviews_count": 167,
+   "score": 77,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -300,7 +300,7 @@
     "$24.97"
    ],
    "cons": [
-    "Only 162 reviews",
+    "Only 167 reviews",
     "Ceiling install",
     "3 speeds"
    ],
@@ -322,6 +322,56 @@
   },
   {
    "rank": 6,
+   "asin": "B08P5D3ZKW",
+   "name": "TREATLIFE Smart 4-Speed Ceiling Fan Switch, 2.4 GHz Wi-Fi, Neutral Required, Alexa and Google Home",
+   "brand": "Treatlife",
+   "model": "4-speed fan switch",
+   "price": 38.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1400,
+   "score": 76,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A fan-only speed switch for fans without a light kit.",
+   "pros": [
+    "4 speeds",
+    "1,400 reviews",
+    "$38.99"
+   ],
+   "cons": [
+    "Fan only",
+    "Not for DC motor or remote fans",
+    "Single pole only"
+   ],
+   "specs": {
+    "speeds": "4",
+    "light": "No",
+    "install": "Wall switch",
+    "neutral": "Required"
+   },
+   "features": {
+    "light": false,
+    "speeds": true,
+    "apple": false,
+    "pack": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61+6OPjyg8L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fan-controls.html#B08P5D3ZKW"
+  },
+  {
+   "rank": 7,
    "asin": "B0F5PX38GH",
    "name": "GHome Smart Dimmer and 4-Speed Ceiling Fan Control Switch Combo, 2.4 GHz Wi-Fi, Alexa and Google Assistant",
    "brand": "GHome",
@@ -369,56 +419,6 @@
    "image": "https://m.media-amazon.com/images/I/61gWAAetPuL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-fan-controls.html#B0F5PX38GH"
-  },
-  {
-   "rank": 7,
-   "asin": "B08P5D3ZKW",
-   "name": "TREATLIFE Smart 4-Speed Ceiling Fan Switch, 2.4 GHz Wi-Fi, Neutral Required, Alexa and Google Home",
-   "brand": "Treatlife",
-   "model": "4-speed fan switch",
-   "price": 38.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1400,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A fan-only speed switch for fans without a light kit.",
-   "pros": [
-    "4 speeds",
-    "1,400 reviews",
-    "$38.99"
-   ],
-   "cons": [
-    "Fan only",
-    "Not for DC motor or remote fans",
-    "Single pole only"
-   ],
-   "specs": {
-    "speeds": "4",
-    "light": "No",
-    "install": "Wall switch",
-    "neutral": "Required"
-   },
-   "features": {
-    "light": false,
-    "speeds": true,
-    "apple": false,
-    "pack": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61+6OPjyg8L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-fan-controls.html#B08P5D3ZKW"
   },
   {
    "rank": 8,
@@ -479,9 +479,9 @@
    "model": "Decora Smart D24SF (Wi-Fi 2nd Gen)",
    "price": 49.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 165,
-   "score": 74,
+   "rating": 4.2,
+   "reviews_count": 171,
+   "score": 73,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -502,7 +502,7 @@
    ],
    "cons": [
     "Fan only",
-    "4.3 stars",
+    "4.2 stars",
     "$49.99"
    ],
    "specs": {
@@ -530,7 +530,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 142,
+   "reviews_count": 143,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -542,7 +542,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A cheap fan speed switch for Alexa-only homes.",
    "pros": [
     "$39.99",
@@ -551,7 +551,7 @@
    ],
    "cons": [
     "Alexa only",
-    "Only 142 reviews",
+    "Only 143 reviews",
     "Fan only"
    ],
    "specs": {
@@ -587,6 +587,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

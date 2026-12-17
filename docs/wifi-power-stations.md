@@ -149,7 +149,7 @@ Pros:
 
 Cons:
 
-- $1,059.99 with the panel
+- $879.99 with the panel
 - Ships in two packages
 - Anker app
 

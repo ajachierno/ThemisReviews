@@ -72,7 +72,7 @@ PAGES = {
         "Z-Wave smoke and CO alarms and listeners, ranked.",
         "Few Z-Wave smoke alarms are still sold. We scored the ones on Amazon, plus a Z-Wave listener that makes ordinary alarms smart, on rating, review volume, and features.",
         1000, SMOKE_GUIDE),
-    "wifi-robot-vacuums": _p("robot-vacuums", "Robot vacuums", "vacuum", "The 10 Best Robot Vacuums",
+    "wifi-robot-vacuums": _p("robot-vacuums", "Robot vacuums", "vacuum", "The Best Robot Vacuums",
         "Robot vacuums and mops, from budget to self-emptying, ranked from live Amazon data.",
         "We pulled the best-selling robot vacuums on Amazon and scored them on rating, review volume, and features: self-emptying docks, mopping, and mapping. The table shows which ones work with Matter.",
         40000, VACUUM_GUIDE),

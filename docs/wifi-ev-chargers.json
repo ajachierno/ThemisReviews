@@ -14,7 +14,7 @@
  },
  "product_type": "EV chargers",
  "data_captured": "2026-12-17",
- "updated": "2026-12-11",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-17",
-  "lead": "Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 238 Amazon reviews (prices checked Dec 17, 2026).",
+  "lead": "Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 254 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "IYILO 48 A hardwired",
     "price": 339.97,
     "rating": 4.6,
-    "reviews_count": 238,
+    "reviews_count": 254,
     "reason": "48 A with power sharing, so two chargers can run on one breaker.",
     "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "AIMILER 32 A Wi-Fi charger",
     "price": 189.99,
     "rating": 4.6,
-    "reviews_count": 1389,
+    "reviews_count": 1395,
     "reason": "A cheap plug-in charger with app scheduling and a touch screen.",
     "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "asin": "B0FP886BVQ",
    "name": "IYILO 48 A hardwired",
    "price": 339.97,
-   "why": "Highest score on the page (91): 4.6 stars from 238 reviews, $339.97.",
+   "why": "Highest score on the page (91): 4.6 stars from 254 reviews, $339.97.",
    "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,7 +74,7 @@
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
    "price": 189.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,389 reviews, $189.99.",
+   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,395 reviews, $189.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 339.97,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 238,
+   "reviews_count": 254,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -101,7 +101,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "48 A with power sharing, so two chargers can run on one breaker.",
    "pros": [
     "Power sharing and dynamic load balancing",
@@ -109,7 +109,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 238 reviews",
+    "Only 254 reviews",
     "Sold as EVRA Energy",
     "Needs an electrician"
    ],
@@ -137,7 +137,7 @@
    "price": 449.0,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 523,
+   "reviews_count": 524,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -150,7 +150,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A 48 A hardwired charger with a 25 ft cable, UL listed and ENERGY STAR certified, with real-time energy data and scheduled charging in the Emporia app.",
    "pros": [
-    "4.7 stars from 523 reviews",
+    "4.7 stars from 524 reviews",
     "UL listed and ENERGY STAR certified",
     "Real-time energy data and charge scheduling"
    ],
@@ -183,8 +183,8 @@
    "price": 479.0,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 153,
-   "score": 85,
+   "reviews_count": 160,
+   "score": 86,
    "awards": [],
    "works_with": [],
    "works_with_note": "Emporia app",
@@ -198,7 +198,7 @@
    "pros": [
     "NACS connector, no adapter for Tesla",
     "UL listed and ENERGY STAR certified",
-    "4.8 stars from 153 reviews"
+    "4.8 stars from 160 reviews"
    ],
    "cons": [
     "Needs an electrician",
@@ -230,7 +230,7 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1389,
+   "reviews_count": 1395,
    "score": 83,
    "awards": [
     "Best Budget"
@@ -242,7 +242,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap plug-in charger with app scheduling and a touch screen.",
    "pros": [
     "$189.99",
@@ -278,7 +278,7 @@
    "price": 429.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 238,
+   "reviews_count": 254,
    "score": 83,
    "awards": [],
    "works_with": [],
@@ -297,7 +297,7 @@
    ],
    "cons": [
     "4.6 stars",
-    "Only 238 reviews",
+    "Only 254 reviews",
     "2.4 GHz Wi-Fi"
    ],
    "specs": {
@@ -324,7 +324,7 @@
    "price": 549.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2346,
+   "reviews_count": 2352,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -334,11 +334,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "The big-name pick, with the same app you'd use at ChargePoint public stations.",
    "pros": [
     "50 A",
-    "1K+ bought in the past month",
+    "900+ bought in the past month",
     "24/7 support"
    ],
    "cons": [
@@ -369,8 +369,8 @@
    "model": "48 A hardwired",
    "price": 309.96,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 50,
+   "rating": 4.6,
+   "reviews_count": 56,
    "score": 82,
    "awards": [],
    "works_with": [],
@@ -384,11 +384,11 @@
    "verdict": "48 A with fine-grained current control.",
    "pros": [
     "Adjust in 1 A steps",
-    "4.7 stars",
+    "4.6 stars",
     "$309.96"
    ],
    "cons": [
-    "Only 50 reviews",
+    "Only 56 reviews",
     "Only 13 left at capture time",
     "Lesser-known brand"
    ],
@@ -416,7 +416,7 @@
    "price": 143.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 61,
+   "reviews_count": 63,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -437,7 +437,7 @@
    ],
    "cons": [
     "32 A max",
-    "Only 61 reviews",
+    "Only 63 reviews",
     "4.7 stars"
    ],
    "specs": {
@@ -464,7 +464,7 @@
    "price": 274.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 98,
+   "reviews_count": 100,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -483,7 +483,7 @@
    ],
    "cons": [
     "16 ft cord is shorter than the 25 ft on most picks",
-    "4.5 stars from 98 reviews",
+    "4.5 stars from 100 reviews",
     "$274.98"
    ],
    "specs": {
@@ -564,6 +564,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

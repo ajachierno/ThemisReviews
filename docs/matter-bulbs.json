@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-17",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,7 +52,7 @@
     "name": "Tapo L535E (2-pack)",
     "price": 18.99,
     "rating": 4.3,
-    "reviews_count": 1724,
+    "reviews_count": 1737,
     "reason": "A bright Matter bulb that's cheap per bulb, from a brand with a solid app.",
     "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -60,9 +60,9 @@
     "label": "Best Bright Bulb",
     "asin": "B0CW1RBHGS",
     "name": "Linkind Matter 1600 lm",
-    "price": 22.0,
+    "price": 21.99,
     "rating": 4.6,
-    "reviews_count": 179,
+    "reviews_count": 182,
     "reason": "The brightest Matter bulb here, for rooms with one main light.",
     "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
    }
@@ -83,15 +83,15 @@
    "asin": "B0CFG9SHPQ",
    "name": "Tapo L535E (2-pack)",
    "price": 18.99,
-   "why": "Highest score (81) among the cheapest third of picks (up to $9.49 each): 4.3 stars from 1,724 reviews, $18.99.",
+   "why": "Highest score (81) among the cheapest third of picks (up to $9.49 each): 4.3 stars from 1,737 reviews, $18.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Bright Bulb",
    "asin": "B0CW1RBHGS",
    "name": "Linkind Matter 1600 lm",
-   "price": 22.0,
-   "why": "Highest score of the picks that fit this award (83): 4.6 stars from 179 reviews, $22.00.",
+   "price": 21.99,
+   "why": "Highest score of the picks that fit this award (83): 4.6 stars from 182 reviews, $21.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -160,10 +160,10 @@
    "name": "Linkind Matter Smart Light Bulbs, Work with Apple Home, Alexa, Siri, Google",
    "brand": "Linkind",
    "model": "Matter 1600 lm",
-   "price": 22.0,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 179,
+   "reviews_count": 182,
    "score": 83,
    "awards": [
     "Best Bright Bulb"
@@ -191,7 +191,7 @@
     "Works without a hub through the AiDot app"
    ],
    "cons": [
-    "Only 179 reviews",
+    "Only 182 reviews",
     "Pack size isn't stated",
     "Sold by the brand"
    ],
@@ -220,7 +220,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1724,
+   "reviews_count": 1737,
    "score": 81,
    "awards": [
     "Best Budget"
@@ -240,12 +240,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A bright Matter bulb that's cheap per bulb, from a brand with a solid app.",
    "pros": [
     "1,100 lumens",
     "Matter multi-admin",
-    "1,724 reviews, 2K+ bought in the past month",
+    "1,737 reviews, 3K+ bought in the past month",
     "Sold by Amazon"
    ],
    "cons": [
@@ -277,9 +277,9 @@
    "model": "Essentials A19 (2-pack)",
    "price": 21.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1612,
-   "score": 80,
+   "rating": 4.1,
+   "reviews_count": 1619,
+   "score": 79,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -300,11 +300,11 @@
    "verdict": "Nanoleaf's Matter bulbs at 1,000 lm, with more than 1,600 reviews.",
    "pros": [
     "1,000 lumens",
-    "1,612 reviews",
+    "1,619 reviews",
     "Sold by Nanoleaf"
    ],
    "cons": [
-    "4.2 stars",
+    "4.1 stars",
     "Doesn't support 5 GHz Wi-Fi",
     "$11 per bulb"
    ],
@@ -333,7 +333,7 @@
    "price": 36.54,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 214,
+   "reviews_count": 215,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -360,7 +360,7 @@
    ],
    "cons": [
     "Brightness and color options aren't in the bullets",
-    "214 reviews",
+    "215 reviews",
     "$36.54"
    ],
    "specs": {
@@ -388,7 +388,7 @@
    "price": 29.96,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 586,
+   "reviews_count": 591,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -461,7 +461,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.",
    "pros": [
     "1,200 lumens in a BR30",
@@ -497,7 +497,7 @@
    "price": 21.57,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1543,
+   "reviews_count": 3600,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -519,7 +519,7 @@
    "verdict": "Four Matter color bulbs for about $7.50 each.",
    "pros": [
     "About $7.50 per bulb",
-    "4.4 stars from 1,543 reviews",
+    "4.4 stars from 3,600 reviews",
     "1K+ bought in the past month"
    ],
    "cons": [
@@ -551,8 +551,8 @@
    "model": "Matter A19",
    "price": 13.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 1106,
+   "rating": 4.5,
+   "reviews_count": 1118,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -574,7 +574,7 @@
    "verdict": "A well-rated single Matter bulb that works with Apple Home, Alexa, and Google.",
    "pros": [
     "$13.99",
-    "4.4 stars from 1,106 reviews",
+    "4.5 stars from 1,118 reviews",
     "1K+ bought in the past month"
    ],
    "cons": [
@@ -604,11 +604,11 @@
    "name": "Matter Smart Light Bulbs, RGBCW Color Changing Light Bulb",
    "brand": "Lightinginside",
    "model": "Matter RGBCW A19",
-   "price": 39.8,
+   "price": 39.79,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 76,
-   "score": 57,
+   "rating": 3.3,
+   "reviews_count": 79,
+   "score": 58,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -625,7 +625,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A Matter color bulb from Lightinginside. Newer, with few reviews.",
    "pros": [
     "Flicker-free, per the listing",
@@ -633,8 +633,8 @@
     "100+ bought in the past month"
    ],
    "cons": [
-    "Only 76 reviews",
-    "$39.80 with no pack size stated",
+    "Only 79 reviews",
+    "$39.79 with no pack size stated",
     "800 lm"
    ],
    "specs": {
@@ -670,6 +670,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

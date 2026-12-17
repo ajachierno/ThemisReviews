@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Fans",
- "data_captured": "2026-12-16",
- "updated": "2026-12-16",
+ "data_captured": "2026-12-17",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 513 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Levoit Smart Tower Fan (26 ft/s)",
     "price": 129.99,
     "rating": 4.6,
-    "reviews_count": 513,
+    "reviews_count": 516,
     "reason": "The only fan here that also aims air up and down.",
     "amazon_url": "https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,17 +53,27 @@
     "name": "DREO Smart Tower Fan (90°)",
     "price": 79.92,
     "rating": 4.5,
-    "reviews_count": 29996,
+    "reviews_count": 30015,
     "reason": "The cheap way into a smart fan that changes speed with the room temperature.",
     "amazon_url": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
+    "asin": "B0F8Q1GY69",
+    "name": "Della 42-inch Smart Tower Fan",
+    "price": 99.96,
+    "rating": 4.5,
+    "reviews_count": 287,
+    "reason": "The most airflow listed here at a budget price.",
+    "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Wide Oscillation",
     "asin": "B09M8PMW26",
     "name": "DREO Pilot Max Tower Fan (120°)",
     "price": 116.92,
     "rating": 4.5,
-    "reviews_count": 6922,
+    "reviews_count": 6930,
     "reason": "Sweeps 120°, so one fan covers a wide living room.",
     "amazon_url": "https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +86,7 @@
    "asin": "B0CKQNHK1H",
    "name": "Levoit Smart Tower Fan (26 ft/s)",
    "price": 129.99,
-   "why": "Highest score on the page (91): 4.6 stars from 513 reviews, $129.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 516 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,15 +94,23 @@
    "asin": "B0BRKPCJ7P",
    "name": "DREO Smart Tower Fan (90°)",
    "price": 79.92,
-   "why": "Highest score (84) among the cheapest third of picks (up to $98.95 each): 4.5 stars from 29,996 reviews, $79.92.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $98.95 each): 4.5 stars from 30,015 reviews, $79.92.",
    "amazon_url": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
+   "asin": "B0F8Q1GY69",
+   "name": "Della 42-inch Smart Tower Fan",
+   "price": 99.96,
+   "why": "Highest score (90) among the priciest third of picks: 4.5 stars from 287 reviews, $99.96.",
+   "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Wide Oscillation",
    "asin": "B09M8PMW26",
    "name": "DREO Pilot Max Tower Fan (120°)",
    "price": 116.92,
-   "why": "Highest score (88) among the priciest third of picks: 4.5 stars from 6,922 reviews, $116.92.",
+   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 6,930 reviews, $116.92.",
    "amazon_url": "https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +125,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 513,
+   "reviews_count": 516,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -159,9 +177,11 @@
    "price": 99.96,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 285,
+   "reviews_count": 287,
    "score": 90,
-   "awards": [],
+   "awards": [
+    "Best Premium"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -180,7 +200,7 @@
     "$99.96"
    ],
    "cons": [
-    "Only 285 reviews",
+    "Only 287 reviews",
     "Sold by a third party",
     "90° oscillation"
    ],
@@ -209,10 +229,10 @@
    "price": 116.92,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6922,
+   "reviews_count": 6930,
    "score": 88,
    "awards": [
-    "Best Premium"
+    "Best Wide Oscillation"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -261,7 +281,7 @@
    "price": 99.94,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 29996,
+   "reviews_count": 30015,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -274,7 +294,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": null,
    "verdict": "Tall, quiet enough for a bedroom, and it comes apart for washing without tools.",
    "pros": [
     "20 dB at its lowest",
@@ -311,7 +331,7 @@
    "price": 79.92,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 29996,
+   "reviews_count": 30015,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -326,7 +346,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The cheap way into a smart fan that changes speed with the room temperature.",
    "pros": [
     "$79.92",
@@ -357,14 +377,14 @@
   {
    "rank": 6,
    "asin": "B0DG8PNJDD",
-   "name": "DREO Smart Tower Fan for Bedroom, 90° Oscillating Bladeless Fan",
+   "name": "DREO Smart Tower Fan for Bedroom, Upgraded DC 28ft/s Velocity, 9 Speeds",
    "brand": "DREO",
    "model": "Tower Fan 519S",
    "price": 98.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 4641,
-   "score": 84,
+   "reviews_count": 175,
+   "score": 83,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -376,10 +396,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "42-inch-class airflow in a shorter body.",
    "pros": [
-    "4.6 stars from 4,641 reviews",
+    "4.6 stars from 175 reviews",
     "28 ft/s airflow",
     "DC motor"
    ],
@@ -413,7 +433,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 99035,
+   "reviews_count": 96525,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -423,10 +443,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "DREO's most-reviewed fan, with a DC motor and app control.",
    "pros": [
-    "99,035 reviews",
+    "96,525 reviews",
     "Brushless DC motor",
     "$89.99"
    ],
@@ -450,56 +470,6 @@
    "image": "https://m.media-amazon.com/images/I/71Nr3rT+LML._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0BTY58CS4?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-fans.html#B0BTY58CS4"
-  },
-  {
-   "rank": 8,
-   "asin": "B0DQQ1PX69",
-   "name": "GoveeLife 36 in. Black Tower Fan for Bedroom, 5 Modes 8 Speeds up to 25ft/s",
-   "brand": "GoveeLife",
-   "model": "36-inch Tower Fan",
-   "price": 99.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 782,
-   "score": 76,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "GoveeLife app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "A shorter GoveeLife fan for a desk or nightstand corner.",
-   "pros": [
-    "$99.99",
-    "Alexa, Google, and Siri",
-    "200+ bought in the past month"
-   ],
-   "cons": [
-    "AC motor",
-    "75° oscillation",
-    "29 dB"
-   ],
-   "specs": {
-    "height": "36 in",
-    "oscillation": "75°",
-    "noise": "29 dB",
-    "extras": "AC motor, 8 speeds"
-   },
-   "features": {
-    "dc": false,
-    "quiet": false,
-    "wide": false,
-    "voice": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61M0yziaVlL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DQQ1PX69?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-fans.html#B0DQQ1PX69"
   }
  ],
  "avoid": [],
@@ -518,6 +488,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Dropped GoveeLife 36-inch Tower Fan.",
+    "New Best Premium: Della 42-inch Smart Tower Fan.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

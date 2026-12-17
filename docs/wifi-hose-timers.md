@@ -13,9 +13,9 @@ Data (CSV): https://themisreviews.com/wifi-hose-timers.csv
 Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 67 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1), $95.99, 4.9 stars (67 reviews). Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
-- Best Budget: [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (145 reviews). A weather-smart hose timer with brass fittings and long gateway range.
-- Best Water Tracking: [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (956 reviews). A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
-- Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $79.73, 4.0 stars (1,923 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
+- Best Budget: [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (151 reviews). A weather-smart hose timer with brass fittings and long gateway range.
+- Best Water Tracking: [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (955 reviews). A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
+- Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $79.73, 4.0 stars (1,934 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
 - Skip: OlsenXF "2 Zone" Wi-Fi timer. The title says 2 zones, but the listing also calls it "this 3 zone sprinkler timer," so you can't be sure what arrives.
 
 We pulled the smart hose and faucet timers selling on Amazon and scored them on rating, review volume, and features: Wi-Fi gateways, multiple zones, and brass fittings.
@@ -25,15 +25,15 @@ We pulled the smart hose and faucet timers selling on Amazon and scored them on 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1) | $95.99 | 4.9 | 67 | 97 | Best Overall |
-| 2 | [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 956 | 89 | Best Water Tracking |
-| 3 | [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1) | $79.73 | 4.0 | 1923 | 80 | Best Multi-Zone |
+| 2 | [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 955 | 89 | Best Water Tracking |
+| 3 | [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1) | $79.73 | 4.0 | 1934 | 80 | Best Multi-Zone |
 | 4 | [RAINPOINT Wi-Fi hose timer (1 zone)](https://www.amazon.com/dp/B0D3PVJMX8?tag=themisreviews-20&linkCode=ll1) | $73.99 | 4.2 | 224 | 80 |  |
-| 5 | [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 145 | 80 | Best Budget |
-| 6 | [Orbit B-hyve XD 1-port](https://www.amazon.com/dp/B09YFWNH9Y?tag=themisreviews-20&linkCode=ll1) | $36.98 | 4.4 | 222 | 77 |  |
-| 7 | [Rachio Smart Hose Timer (1 valve + hub)](https://www.amazon.com/dp/B0BWXZWJ1C?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.0 | 1718 | 74 |  |
+| 5 | [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 151 | 80 | Best Budget |
+| 6 | [Orbit B-hyve XD 1-port](https://www.amazon.com/dp/B09YFWNH9Y?tag=themisreviews-20&linkCode=ll1) | $36.98 | 4.4 | 226 | 77 |  |
+| 7 | [Rachio Smart Hose Timer (1 valve + hub)](https://www.amazon.com/dp/B0BWXZWJ1C?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.0 | 1719 | 74 |  |
 | 8 | [OlsenXF 3-zone Wi-Fi timer](https://www.amazon.com/dp/B0DZ295PWK?tag=themisreviews-20&linkCode=ll1) | $63.64 | 4.2 | 195 | 74 |  |
-| 9 | [Insoma Wi-Fi hose timer with hub](https://www.amazon.com/dp/B0FKBG81PQ?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.4 | 64 | 73 |  |
-| 10 | [Yard Secret Brass-inlet Wi-Fi timer with hub](https://www.amazon.com/dp/B0DFWHHN53?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 83 | 69 |  |
+| 9 | [Insoma Wi-Fi hose timer with hub](https://www.amazon.com/dp/B0FKBG81PQ?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.4 | 65 | 73 |  |
+| 10 | [Yard Secret Brass-inlet Wi-Fi timer with hub](https://www.amazon.com/dp/B0DFWHHN53?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 84 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0HDS4CTKS
 
 RAINPOINT Wi-Fi Hose Timer with Wi-Fi Hub, Smart Water Timer for Garden, Alexa and App Control
 
-Price $89.99, 4.3 stars from 956 Amazon reviews, score 89.
+Price $89.99, 4.3 stars from 955 Amazon reviews, score 89.
 
 A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
 
@@ -77,7 +77,7 @@ Pros:
 - Hub included, runs up to 4 timers
 - Built-in flow meter
 - Alexa voice control
-- 956 reviews
+- 955 reviews
 
 Cons:
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B09PNND4ZQ
 
 Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634
 
-Price $79.73, 4.0 stars from 1923 Amazon reviews, score 80. 300+ bought in past month.
+Price $79.73, 4.0 stars from 1934 Amazon reviews, score 80. 300+ bought in past month.
 
 Four outlets from one faucet, with weather-based watering from Orbit.
 
@@ -102,7 +102,7 @@ Pros:
 
 - Four outlets
 - Weather and drought adjustments
-- 1,923 reviews, sold by Amazon
+- 1,934 reviews, sold by Amazon
 
 Cons:
 
@@ -144,7 +144,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0D3PVJMX8
 
 GoveeLife H5901 Smart WiFi Sprinkler Timer with Gateway, 1 Water Outlet
 
-Price $59.99, 4.2 stars from 145 Amazon reviews, score 80. 400+ bought in past month.
+Price $59.99, 4.2 stars from 151 Amazon reviews, score 80. 400+ bought in past month.
 
 A weather-smart hose timer with brass fittings and long gateway range.
 
@@ -158,7 +158,7 @@ Pros:
 Cons:
 
 - One outlet
-- Only 145 reviews
+- Only 151 reviews
 - Voice assistants aren't named
 
 Specs: zones: 1; connection: Gateway (up to 1,640 ft.) on Wi-Fi; inlet: Brass; extras: Weather adaptive, IP67, 10 schedules
@@ -168,9 +168,9 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0H11D2TS9
 
 ### 6. Orbit B-hyve XD 1-port
 
-Orbit B-hyve XD 1-Port Smart Hose Watering Timer - 24511
+Orbit B-Hyve XD 1-Outlet Bluetooth Hose Timer, Sprinkler Timer, 24511
 
-Price $36.98, 4.4 stars from 222 Amazon reviews, score 77. 100+ bought in past month.
+Price $36.98, 4.4 stars from 226 Amazon reviews, score 77. 100+ bought in past month.
 
 The single-outlet B-hyve, at a low reseller price.
 
@@ -195,7 +195,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B09YFWNH9Y
 
 Rachio Smart Hose Timer: App-Controlled Faucet Timer. 1 Valve + 1 WiFi Hub
 
-Price $99.98, 4.0 stars from 1718 Amazon reviews, score 74. 200+ bought in past month.
+Price $99.98, 4.0 stars from 1719 Amazon reviews, score 74. 200+ bought in past month.
 
 Rachio's hose timer, with the hub included and room for eight valves on it.
 
@@ -250,7 +250,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0DZ295PWK
 
 Insoma Wi-Fi Sprinkler Timer with Hub, 2.4 GHz Wi-Fi and Bluetooth, Rain Delay, Works with Alexa and Google
 
-Price $28.99, 4.4 stars from 64 Amazon reviews, score 73. 50+ bought in past month.
+Price $28.99, 4.4 stars from 65 Amazon reviews, score 73. 50+ bought in past month.
 
 The cheapest Smart Life timer, with Alexa, Google, and Bluetooth control if Wi-Fi drops.
 
@@ -265,7 +265,7 @@ Pros:
 
 Cons:
 
-- Only 64 reviews
+- Only 65 reviews
 - One outlet
 - 2.4 GHz Wi-Fi only
 
@@ -278,7 +278,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0FKBG81PQ
 
 1-Zone Wi-Fi Water Timer with Brass Inlet and Wi-Fi Hub, Rain Delay, Works with Alexa and Google Assistant
 
-Price $29.99, 4.3 stars from 83 Amazon reviews, score 69.
+Price $29.99, 4.4 stars from 84 Amazon reviews, score 70.
 
 The Smart Life timer with a brass inlet that won't crack like plastic threads.
 
@@ -288,12 +288,12 @@ Pros:
 
 - Brass swivel inlet
 - Alexa and Google
-- 4.3 stars
+- 4.4 stars
 
 Cons:
 
 - Only 1 left at capture time
-- Only 83 reviews
+- Only 84 reviews
 - One outlet
 
 Specs: zones: 1; connection: Hub on 2.4 GHz Wi-Fi, Bluetooth fallback; inlet: Brass swivel; extras: Rated to 116 PSI
