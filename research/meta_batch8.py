@@ -60,7 +60,7 @@ HOSE_GUIDE = [
 ]
 
 PAGES = {
-    "wifi-smoke-detectors": _p("smoke-detectors", "Smoke and CO detectors", "alarm", "The 10 Best Smart Smoke and CO Detectors",
+    "wifi-smoke-detectors": _p("smoke-detectors", "Smoke and CO detectors", "alarm", "The Best Smart Smoke and CO Detectors",
         "Wi-Fi smoke and carbon monoxide alarms that alert your phone, ranked from live Amazon data.",
         "We pulled the smart smoke and CO alarms selling on Amazon and scored them on rating, review volume, and features: CO detection, interconnection, and hardwired or 10-year battery power. Some kits use their own radio to a Wi-Fi base station; the table shows which.",
         5000, SMOKE_GUIDE),

@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Smart Smoke and CO Detectors",
+  "title": "The Best Smart Smoke and CO Detectors",
   "subtitle": "Wi-Fi smoke and carbon monoxide alarms that alert your phone, ranked from live Amazon data.",
   "intro": "We pulled the smart smoke and CO alarms selling on Amazon and scored them on rating, review volume, and features: CO detection, interconnection, and hardwired or 10-year battery power. Some kits use their own radio to a Wi-Fi base station; the table shows which.",
   "reviews_ceiling": 5000,
@@ -59,7 +59,7 @@
         "type": "overall"
       },
       "asin": "B0FP3MM8W4",
-      "why": "Highest score on the page (89): 4.3 stars from 589 reviews, $69.97."
+      "why": "Highest score on the page (89): 4.3 stars from 594 reviews, $69.97."
     },
     {
       "label": "Best Budget",
@@ -68,7 +68,7 @@
         "type": "budget"
       },
       "asin": "B0FP3F4GJS",
-      "why": "Highest score (79) among the cheapest third of picks (up to $54.97 each): 4.1 stars from 296 reviews, $49.98."
+      "why": "Highest score (79) among the cheapest third of picks (up to $54.97 each): 4.1 stars from 297 reviews, $49.98."
     }
   ],
   "products": [
@@ -108,7 +108,7 @@
       "image": "https://m.media-amazon.com/images/I/61Pfegyw9LL._AC_SL1500_.jpg",
       "price": 69.97,
       "rating": 4.3,
-      "reviews_count": 589,
+      "reviews_count": 594,
       "bought": "8K+ bought in past month",
       "first_available": "2026-02-18"
     },
@@ -141,54 +141,15 @@
       "cons": [
         "No CO",
         "AA batteries",
-        "Only 296 reviews"
+        "Only 297 reviews"
       ],
       "name": "Kidde Smart Smoke Detector with Ring, AA Battery, RGSDR-RW",
       "image": "https://m.media-amazon.com/images/I/61IXXfWDMmL._AC_SL1500_.jpg",
       "price": 49.98,
       "rating": 4.1,
-      "reviews_count": 296,
+      "reviews_count": 297,
       "bought": "2K+ bought in past month",
       "first_available": "2026-02-18"
-    },
-    {
-      "asin": "B0F7N7WGWY",
-      "brand": "Kidde",
-      "model": "Smart Smoke + CO with Ring, hardwired (RGCUAR)",
-      "systems": [
-        "alexa"
-      ],
-      "systems_label": "Ring app",
-      "specs": {
-        "detects": "Smoke and CO",
-        "power": "Hardwired + AA backup",
-        "connection": "Wi-Fi (Ring app)",
-        "extras": "Smart alerts for all hardwired alarms"
-      },
-      "features": {
-        "co": true,
-        "interconnect": true,
-        "no_hub": true,
-        "long_battery": false
-      },
-      "verdict": "Swap one hardwired alarm for this and you get phone alerts from every hardwired alarm in the house.",
-      "pros": [
-        "Smoke and CO",
-        "One unit makes the whole hardwired system alert your phone",
-        "3K+ bought in the past month"
-      ],
-      "cons": [
-        "Needs existing alarm wiring",
-        "4.1 stars",
-        "Monitoring is extra"
-      ],
-      "name": "Kidde Smart Smoke & CO Detector with Ring, Hardwire & AA Battery, RGCUAR-RW",
-      "image": "https://m.media-amazon.com/images/I/61ot21QFMfL._AC_SL1500_.jpg",
-      "price": 74.97,
-      "rating": 4.1,
-      "reviews_count": 530,
-      "bought": "3K+ bought in past month",
-      "first_available": "2025-10-28"
     },
     {
       "asin": "B0F7N5YS7T",
@@ -219,13 +180,13 @@
       "cons": [
         "No CO",
         "Needs alarm wiring",
-        "Only 263 reviews"
+        "Only 265 reviews"
       ],
       "name": "Kidde Smart Smoke Detector with Ring, Hardwire & AA Battery, RGSAR-RW",
       "image": "https://m.media-amazon.com/images/I/61Ue0Xcin-L._AC_SL1500_.jpg",
       "price": 54.97,
       "rating": 4.1,
-      "reviews_count": 263,
+      "reviews_count": 265,
       "bought": "500+ bought in past month",
       "first_available": "2025-10-28"
     },
@@ -329,14 +290,14 @@
       "cons": [
         "Requires a eufy HomeBase",
         "Smoke only",
-        "Only 95 reviews"
+        "Only 96 reviews"
       ],
       "name": "eufy Security Smoke Alarm E10, Smoke Detector, Ultra-Compact 70 mm Design",
       "image": "https://m.media-amazon.com/images/I/414DtUXNmAL._AC_SL1500_.jpg",
       "price": 45.98,
       "rating": 4.5,
-      "reviews_count": 95,
-      "bought": null
+      "reviews_count": 96,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0G1CRBH9K",
@@ -368,15 +329,15 @@
       ],
       "cons": [
         "No smoke detection",
-        "Only 107 reviews",
+        "Only 109 reviews",
         "Some insights need a subscription"
       ],
       "name": "Kidde Smart CO Detector + Indoor Air Quality, Plug-In & AA Battery, COPDLQW",
       "image": "https://m.media-amazon.com/images/I/61AfKcy1XNL._AC_SL1500_.jpg",
       "price": 79.97,
       "rating": 4.4,
-      "reviews_count": 107,
-      "bought": "2K+ bought in past month"
+      "reviews_count": 109,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0DS2W3794",
@@ -411,8 +372,8 @@
       "image": "https://m.media-amazon.com/images/I/41nlZGW22cL._AC_SL1500_.jpg",
       "price": 114.0,
       "rating": 2.8,
-      "reviews_count": 733,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 734,
+      "bought": null
     }
   ],
   "avoid": [
@@ -425,13 +386,13 @@
       "flag": "Discontinued alarm sold only by third parties",
       "verdict": "The Nest Protect was a great alarm, but Google stopped making it in 2025, and Amazon now has only third-party offers for it.",
       "reasons": [
-        "Amazon no longer sells it directly; at our latest check the listing had no buy box, and another seller's offer was listed at $114.00.",
+        "Amazon no longer sells it directly; at our latest check the listing had no buy box, and only other sellers' offers were listed.",
         "Google discontinued the Nest Protect in 2025 and points buyers to First Alert's SC5 instead.",
         "Smoke alarms expire after about 10 years, and the listing doesn't give a manufacture date."
       ],
       "name": "Google Nest Protect - Smoke Alarm - Smoke Detector and Carbon Monoxide Detector - Wired, White",
       "image": "https://m.media-amazon.com/images/I/81fGAWZFW+L._AC_SL1500_.jpg",
-      "price": 114.0,
+      "price": 91.0,
       "rating": 4.6,
       "reviews_count": 4629,
       "bought": null
