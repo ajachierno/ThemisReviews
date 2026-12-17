@@ -2,7 +2,7 @@
 
 Smart receptacles that replace a standard outlet, no plug-in adapter, ranked.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outlets.html  
 Data (JSON): https://themisreviews.com/wifi-outlets.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P210M at $20.99, rated 4.4 stars from 453 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the Tapo P210M at $20.99, rated 4.4 stars from 453 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (453 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
 - Best Budget: [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.3 stars (286 reviews). One of the cheapest two-socket smart outlets here, and tamper resistant.
@@ -28,7 +28,7 @@ We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, r
 | 3 | [BN-LINK In-wall outlet with USB-C](https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.4 | 473 | 81 |  |
 | 4 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 7839 | 78 |  |
 | 5 | [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) | $26.19 | 4.6 | 140 | 77 | Best for Apple Home |
-| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $18.11 | 4.4 | 1442 | 76 |  |
+| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $18.89 | 4.4 | 1442 | 76 |  |
 | 7 | [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 286 | 75 | Best Budget |
 | 8 | [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.6 | 40 | 75 | Best With Energy Monitoring |
 | 9 | [Geeni In-wall outlet (4-pack)](https://www.amazon.com/dp/B0FCZJ48JV?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 32 | 68 |  |
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0DR3BNNLM
 
 Amazon Basics Smart In-Wall Outlet, Wi-Fi, 15 A, 2 Individually Controlled Outlets, Works with Alexa
 
-Price $18.11, 4.4 stars from 1442 Amazon reviews, score 76. 500+ bought in past month.
+Price $18.89, 4.4 stars from 1442 Amazon reviews, score 76. 500+ bought in past month.
 
 Amazon's own in-wall outlet. It works with Alexa and nothing else.
 
@@ -183,7 +183,7 @@ Works with: Amazon Alexa
 
 Pros:
 
-- $18.11
+- $18.89
 - Guided install video
 - 4.4 stars from 1,442 reviews
 
@@ -295,6 +295,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

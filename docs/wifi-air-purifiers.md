@@ -2,7 +2,7 @@
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-purifiers.html  
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $80.99, 4.5 stars (758 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
 - Best Budget: [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1), $58.97, 4.7 stars (36,717 reviews). A small, quiet bedroom purifier with app and voice control.
@@ -23,7 +23,7 @@ We pulled the best-selling smart air purifiers on Amazon and scored them on rati
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.5 | 758 | 96 | Best Overall |
 | 2 | [Levoit Vital 100S-P](https://www.amazon.com/dp/B0BNDM2RNG?tag=themisreviews-20&linkCode=ll1) | $113.99 | 4.7 | 12193 | 89 |  |
-| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.7 | 1266 | 89 |  |
+| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 1266 | 89 |  |
 | 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.8 | 650 | 89 |  |
 | 5 | [Blueair Signature SP1i](https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.7 | 268 | 81 |  |
 | 6 | [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1) | $58.97 | 4.7 | 36717 | 80 | Best Budget |
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/wifi-air-purifiers.html#B0BNDM2RNG
 
 GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²
 
-Price $74.99, 4.7 stars from 1266 Amazon reviews, score 89. 4K+ bought in past month.
+Price $69.99, 4.7 stars from 1266 Amazon reviews, score 89. 4K+ bought in past month.
 
 A large-room Govee with real-time air-quality readings in the app.
 
@@ -101,7 +101,7 @@ Pros:
 
 - 4.7 stars
 - Real-time air quality in the app
-- $74.99
+- $69.99
 
 Cons:
 
@@ -199,7 +199,7 @@ GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control
 
 Price $49.99, 4.7 stars from 4039 Amazon reviews, score 80. 7K+ bought in past month.
 
-A $35 bedroom purifier with app control, Alexa, and filter reminders.
+A small bedroom purifier with app control, Alexa, and filter reminders.
 
 Works with: Amazon Alexa (Govee Home)
 
@@ -286,6 +286,7 @@ Replacement filters usually run $15 to $60 and last 6 to 12 months. Check the fi
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

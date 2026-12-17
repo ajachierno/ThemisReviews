@@ -2,7 +2,7 @@
 
 Z-Wave repeaters that strengthen a weak mesh, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Z-Wave; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Z-Wave; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-range-extenders.html  
 Data (JSON): https://themisreviews.com/z-wave-range-extenders.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-range-extenders.csv
 
 ## Quick answer
 
-Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1), $28.99, 4.6 stars (516 reviews). A cheap 800 Series plug sold as a repeater and range extender.
 - Best Long Range Plug: [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (82 reviews). A Long Range smart plug that strengthens the mesh while it switches a lamp.

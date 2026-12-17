@@ -2,7 +2,7 @@
 
 Portable air conditioners with Wi-Fi app and voice control, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-portable-air-conditioners.html  
 Data (JSON): https://themisreviews.com/wifi-portable-air-conditioners.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-portable-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $499.99, rated 4.6 stars from 94 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $399.99, rated 4.6 stars from 94 Amazon reviews (prices checked Dec 17, 2026).
 
-- Best Overall: [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1), $499.99, 4.6 stars (94 reviews). Self-evaporating, so you rarely drain it.
-- Best Budget: [BLACK+DECKER BPACT12WT 12,000 BTU](https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1), $399.99, 4.1 stars (7,509 reviews). The mid-size BLACK+DECKER for bedrooms and offices.
+- Best Overall: [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1), $399.99, 4.6 stars (94 reviews). Self-evaporating, so you rarely drain it.
+- Best Budget: [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1), $395.00, 3.9 stars (9,201 reviews). A popular big portable AC whose remote acts as the thermostat.
 - Best for Big Rooms: [Temprium 14,000 BTU Smart Portable AC](https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1), $409.99, 4.3 stars (384 reviews). The quietest big portable AC here.
 
 We pulled the portable air conditioners on Amazon with Wi-Fi control and scored them on rating, review volume, and features: quiet modes, self-evaporation, heat mode, and voice control.
@@ -22,12 +22,12 @@ We pulled the portable air conditioners on Amazon with Wi-Fi control and scored 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1) | $499.99 | 4.6 | 94 | 90 | Best Overall |
+| 1 | [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.6 | 94 | 90 | Best Overall |
 | 2 | [Temprium 14,000 BTU Smart Portable AC](https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1) | $409.99 | 4.3 | 384 | 87 | Best for Big Rooms |
-| 3 | [BLACK+DECKER BPACT12WT 12,000 BTU](https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.1 | 7509 | 79 | Best Budget |
-| 4 | [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1) | $469.99 | 3.9 | 9201 | 78 |  |
+| 3 | [BLACK+DECKER BPACT12WT 12,000 BTU](https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.1 | 7509 | 79 |  |
+| 4 | [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1) | $395.00 | 3.9 | 9201 | 78 | Best Budget |
 | 5 | [BLACK+DECKER 14,000 BTU with Heat](https://www.amazon.com/dp/B01DLPUWJ4?tag=themisreviews-20&linkCode=ll1) | $499.99 | 3.9 | 6097 | 78 |  |
-| 6 | [SereneLife 8,000 BTU Portable AC with WiFi](https://www.amazon.com/dp/B0H1YF1LCT?tag=themisreviews-20&linkCode=ll1) | $299.90 | 3.6 | 23 | 50 |  |
+| 6 | [SereneLife 8,000 BTU Portable AC with WiFi](https://www.amazon.com/dp/B0H1YF1LCT?tag=themisreviews-20&linkCode=ll1) | $329.90 | 3.6 | 23 | 50 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -35,7 +35,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 14,000 BTU Smart WiFi Portable Air Conditioner, Cools up to 650 Sq.Ft, Auto-Evaporation, Voice & Remote Control, Light White
 
-Price $499.99, 4.6 stars from 94 Amazon reviews, score 90.
+Price $399.99, 4.6 stars from 94 Amazon reviews, score 90.
 
 Self-evaporating, so you rarely drain it.
 
@@ -49,7 +49,7 @@ Cons:
 
 - Voice assistants aren't named
 - Only 94 reviews
-- $499.99
+- $399.99
 
 Specs: btu: 14,000 BTU ASHRAE; room: Up to 700 sq ft; modes: Cool, dry, fan; extras: 72-hour auto-evaporation, 42 dB sleep mode
 
@@ -83,7 +83,7 @@ Specs: btu: 14,000 BTU; room: Not stated in bullets; modes: Cool, dry, fan, dehu
 Buy on Amazon: https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-portable-air-conditioners.html#B0GMGR4BJV
 
-### 3. BLACK+DECKER BPACT12WT 12,000 BTU (Best Budget)
+### 3. BLACK+DECKER BPACT12WT 12,000 BTU
 
 BLACK+DECKER Smart Portable Air Conditioner, 12,000 BTU, BPACT12WT, White
 
@@ -110,11 +110,11 @@ Specs: btu: 12,000 BTU (8,350 SACC); room: Up to 550 sq ft; modes: Cool, dehumid
 Buy on Amazon: https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-portable-air-conditioners.html#B01DLPUWGW
 
-### 4. BLACK+DECKER BPACT14WT 14,000 BTU
+### 4. BLACK+DECKER BPACT14WT 14,000 BTU (Best Budget)
 
 BLACK+DECKER Smart Portable Air Conditioner, 14,000 BTU, BPACT14WT, White
 
-Price $469.99, 3.9 stars from 9201 Amazon reviews, score 78. 100+ bought in past month.
+Price $395.00, 3.9 stars from 9201 Amazon reviews, score 78. 100+ bought in past month.
 
 A popular big portable AC whose remote acts as the thermostat.
 
@@ -130,7 +130,7 @@ Cons:
 
 - 3.9 stars
 - Single hose
-- $469.99
+- $395.00
 
 Specs: btu: 14,000 BTU ASHRAE (10,200 SACC); room: Up to 700 sq ft; modes: Cool, dehumidify, fan; extras: Follow Me remote
 
@@ -168,13 +168,13 @@ Review: https://themisreviews.com/wifi-portable-air-conditioners.html#B01DLPUWJ4
 
 SereneLife 8,000 BTU 3-in-1 Portable Air Conditioner with Wi-Fi
 
-Price $299.90, 3.6 stars from 23 Amazon reviews, score 50.
+Price $329.90, 3.6 stars from 23 Amazon reviews, score 50.
 
 The cheapest Wi-Fi portable AC here, for a small bedroom.
 
 Pros:
 
-- $299.90
+- $329.90
 - Sold by Amazon
 
 Cons:
@@ -204,6 +204,7 @@ Cool the room before you get home, schedules, and Alexa or Google voice control.
 
 ## What changed
 
+- 2026-12-17: New Best Budget: BLACK+DECKER BPACT14WT 14,000 BTU. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

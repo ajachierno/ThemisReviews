@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 - Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.1 stars (409 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.

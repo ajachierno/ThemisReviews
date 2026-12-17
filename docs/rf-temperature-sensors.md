@@ -2,7 +2,7 @@
 
 Indoor-outdoor thermometers and replacement sensors on the 433 MHz band.
 
-Data captured 2026-12-16 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/rf-temperature-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/rf-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the TempPro TempAir 500 FT (3 sensors) at $33.99, rated 4.2 stars from 112 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the TempPro TempAir 500 FT (3 sensors) at $33.99, rated 4.2 stars from 112 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $33.99, 4.2 stars (112 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
-- Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $25.64, 4.3 stars (2,885 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
+- Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $23.99, 4.3 stars (2,885 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
 
 We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored them on rating, review volume, and features. These are standalone sensors and displays; the guide below explains how hobbyists read them in Home Assistant.
 
@@ -22,7 +22,7 @@ We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.2 | 112 | 90 | Best Overall |
-| 2 | [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) | $25.64 | 4.3 | 2885 | 89 | Best Multi-Room Kit |
+| 2 | [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.3 | 2885 | 89 | Best Multi-Room Kit |
 | 3 | [TempPro TempAir 500 FT](https://www.amazon.com/dp/B06XKH666P?tag=themisreviews-20&linkCode=ll1) | $18.98 | 4.2 | 36367 | 85 |  |
 | 4 | [La Crosse TX141TH-BV4](https://www.amazon.com/dp/B0BLX7RQRG?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.3 | 2410 | 81 |  |
 | 5 | [AcuRite 06002M / 592TXR sensor](https://www.amazon.com/dp/B00T0K8NXC?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 12162 | 79 |  |
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B0DQPT4BP1
 
 Geevon Wireless Indoor Outdoor Thermometer with 3 Remote Sensors, Hygrometer, 200 ft Range
 
-Price $25.64, 4.3 stars from 2885 Amazon reviews, score 89. 500+ bought in past month.
+Price $23.99, 4.3 stars from 2885 Amazon reviews, score 89. 500+ bought in past month.
 
 A 433 MHz display kit that shows four locations at once, with max/min and alarms.
 
@@ -172,6 +172,7 @@ In the shade, out of direct sun and rain, and a few feet off the ground. A senso
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: TempPro TempAir 500 FT (3 sensors). New Best Multi-Room Kit: Geevon Indoor/outdoor thermometer (3 sensors).
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

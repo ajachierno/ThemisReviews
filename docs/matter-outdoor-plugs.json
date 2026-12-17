@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-16",
- "updated": "2026-12-16",
+ "data_captured": "2026-12-17",
+ "updated": "2026-12-17",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,203 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,203 Amazon reviews (prices checked Dec 17, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -380,6 +380,61 @@
   },
   {
    "rank": 6,
+   "asin": "B0HC79KN8J",
+   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
+   "brand": "Onvis",
+   "model": "Outdoor Smart Plug (Thread)",
+   "price": 35.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 21,
+   "score": 72,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "The only Thread outdoor plug here, with energy monitoring.",
+   "pros": [
+    "Thread, so it strengthens your Thread mesh",
+    "Energy monitoring",
+    "IP65"
+   ],
+   "cons": [
+    "Only 13 reviews",
+    "Needs a Thread border router",
+    "$35.99"
+   ],
+   "specs": {
+    "outlets": "1",
+    "weather": "IP65",
+    "radio": "Thread (Matter)",
+    "extras": "Energy monitoring"
+   },
+   "features": {
+    "multi": false,
+    "rated": true,
+    "extra": true,
+    "thread": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0HC79KN8J"
+  },
+  {
+   "rank": 7,
    "asin": "B0H2VW2J1P",
    "name": "Linkind Matter Outdoor Smart Plug, Works with Alexa, Apple Home,Google Home",
    "brand": "Linkind",
@@ -434,67 +489,12 @@
    "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0H2VW2J1P"
   },
   {
-   "rank": 7,
-   "asin": "B0HC79KN8J",
-   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
-   "brand": "Onvis",
-   "model": "Outdoor Smart Plug (Thread)",
-   "price": 30.59,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 18,
-   "score": 70,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "The only Thread outdoor plug here, with energy monitoring.",
-   "pros": [
-    "Thread, so it strengthens your Thread mesh",
-    "Energy monitoring",
-    "IP65"
-   ],
-   "cons": [
-    "Only 13 reviews",
-    "Needs a Thread border router",
-    "$30.59"
-   ],
-   "specs": {
-    "outlets": "1",
-    "weather": "IP65",
-    "radio": "Thread (Matter)",
-    "extras": "Energy monitoring"
-   },
-   "features": {
-    "multi": false,
-    "rated": true,
-    "extra": true,
-    "thread": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0HC79KN8J"
-  },
-  {
    "rank": 8,
    "asin": "B0CP83JY1M",
    "name": "Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack",
    "brand": "Legrand",
    "model": "Radiant Wi-Fi Matter Dual Outdoor Plug",
-   "price": 26.6,
+   "price": 26.7,
    "currency": "USD",
    "rating": 3.7,
    "reviews_count": 74,
@@ -520,7 +520,7 @@
    "pros": [
     "Two outlets",
     "Sold by Amazon",
-    "$26.60"
+    "$26.70"
    ],
    "cons": [
     "3.7 stars",
@@ -560,6 +560,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

@@ -2,7 +2,7 @@
 
 Zigbee USB coordinators and standalone hubs, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-coordinators.html  
 Data (JSON): https://themisreviews.com/zigbee-coordinators.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-coordinators.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.3 stars (805 reviews). A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
 - Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $35.90, 4.6 stars (879 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.

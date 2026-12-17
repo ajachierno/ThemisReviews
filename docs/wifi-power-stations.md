@@ -2,7 +2,7 @@
 
 Battery power stations with app control for outages, camping, and backup, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-stations.html  
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 - Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (748 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.
-- Best for Home Backup: [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1), $899.00, 4.6 stars (716 reviews). Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
+- Best for Home Backup: [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1), $949.00, 4.6 stars (716 reviews). Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
 
 We pulled the portable power stations on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, output, fast charging, and UPS switchover.
 
@@ -23,7 +23,7 @@ We pulled the portable power stations on Amazon with Wi-Fi app control and score
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1) | $510.98 | 4.7 | 1482 | 97 | Best Overall |
-| 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $899.00 | 4.6 | 716 | 96 | Best for Home Backup |
+| 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $949.00 | 4.6 | 716 | 96 | Best for Home Backup |
 | 3 | [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1) | $498.99 | 4.4 | 748 | 95 | Best Budget |
 | 4 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.5 | 1958 | 89 |  |
 | 5 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $879.99 | 4.5 | 34 | 89 |  |
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0FQVC4RF5
 
 EF ECOFLOW DELTA 3 Max Portable Power Station, 2048Wh LFP Battery, 2400W
 
-Price $899.00, 4.6 stars from 716 Amazon reviews, score 96. 3K+ bought in past month.
+Price $949.00, 4.6 stars from 716 Amazon reviews, score 96. 3K+ bought in past month.
 
 Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
 
@@ -74,7 +74,7 @@ Pros:
 
 Cons:
 
-- $899.00
+- $949.00
 - Heavy
 - Only 716 reviews
 
@@ -249,6 +249,7 @@ Only larger systems with a transfer switch or smart panel, sold separately. Most
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: New Best Budget: BLUETTI Elite 100 V2. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: New Best for Home Backup: EcoFlow DELTA 3 Max. Prices, ratings, and review counts refreshed from Amazon.

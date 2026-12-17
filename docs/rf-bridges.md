@@ -2,7 +2,7 @@
 
 Devices that bring 433 MHz remotes and sensors into a smart home.
 
-Data captured 2026-12-16 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-bridges.html  
 Data (JSON): https://themisreviews.com/rf-bridges.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-bridges.csv
 
 ## Quick answer
 
-Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 357 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 357 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best SDR Receiver: [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1), $47.95, 4.3 stars (357 reviews). A tiny SDR for a Raspberry Pi or mini PC with crowded ports.
 - Best Budget SDR: [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1), $37.95, 4.6 stars (3,152 reviews). The V3 dongle by itself, for when you already have an antenna.

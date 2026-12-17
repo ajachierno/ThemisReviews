@@ -2,7 +2,7 @@
 
 Treat-tossing and pan-tilt cameras for checking on pets, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-pet-cameras.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-pet-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Furbo 360° Dog Camera (no-fee version) at $129.00, rated 4.4 stars from 9,612 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Furbo 360° Dog Camera (no-fee version) at $129.00, rated 4.4 stars from 9,612 Amazon reviews (prices checked Dec 17, 2026).
 
 - Best Overall: [Furbo 360° Dog Camera (no-fee version)](https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1), $129.00, 4.4 stars (9,612 reviews). The original treat-tossing camera, sold here without a required plan.
-- Best Budget: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.70, 4.5 stars (24,046 reviews). Skip the treats and get a great pan-tilt camera for $30.70.
+- Best Budget: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.72, 4.5 stars (24,046 reviews). Skip the treats and get a great pan-tilt camera for $30.72.
 - Best Treat Cam: [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). Adds auto tracking and an AI photo album for $6 more.
 - Best Auto-Tracking: [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). TKENPRO's sharpest camera, with motion alerts.
 - Skip: Furbo Mini 360° (plan-required version). This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription. Furbo's no-fee 360° camera above costs $129 and works out of the box.
@@ -25,7 +25,7 @@ We pulled the pet cameras on Amazon and scored them on rating, review volume, an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Furbo 360° Dog Camera (no-fee version)](https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.4 | 9612 | 90 | Best Overall |
-| 2 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.70 | 4.5 | 24046 | 88 | Best Budget |
+| 2 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.72 | 4.5 | 24046 | 88 | Best Budget |
 | 3 | [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1043 | 86 | Best Treat Cam |
 | 4 | [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1043 | 86 | Best Auto-Tracking |
 | 5 | [TKENPRO 2K treat camera](https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 1043 | 81 |  |
@@ -64,15 +64,15 @@ Review: https://themisreviews.com/wifi-pet-cameras.html#B09GDQZLD1
 
 Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210
 
-Price $30.70, 4.5 stars from 24046 Amazon reviews, score 88. 9K+ bought in past month.
+Price $30.72, 4.5 stars from 24046 Amazon reviews, score 88. 9K+ bought in past month.
 
-Skip the treats and get a great pan-tilt camera for $30.70.
+Skip the treats and get a great pan-tilt camera for $30.72.
 
 Works with: Amazon Alexa, Google Home, Home Assistant (Tapo app)
 
 Pros:
 
-- $30.70
+- $30.72
 - 24,046 reviews, 4.5 stars
 - Person, motion, and crying alerts at no fee
 
@@ -277,6 +277,7 @@ Most need 2.4 GHz Wi-Fi; some also support 5 GHz. Put the camera within good ran
 
 ## What changed
 
+- 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
