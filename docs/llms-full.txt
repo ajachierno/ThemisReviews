@@ -6,10 +6,11 @@ Machine-readable data: every review page has a JSON twin at the same path with `
 
 Linking: each award pick below links to its Amazon listing, and the review page link comes first. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
 
-## Z-Wave reviews (20 pages)
+## Z-Wave reviews (21 pages)
 
 - [The 10 Best Z-Wave Light Switches](https://themisreviews.com/z-wave-switches.html): Best Overall [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) ($43.95); Best Budget [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) ($39.99). Data captured 2026-12-16. JSON: https://themisreviews.com/z-wave-switches.json
 - [The 10 Best Z-Wave Smart Plugs](https://themisreviews.com/z-wave-smart-plugs.html): Best Overall [Zooz ZEN04 800LR](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) ($35.95); Best Budget [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1) ($27.99); Best Outdoor [Zooz ZEN14 outdoor double](https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1) ($39.95); Best Dual Outlet [Minoston Dual outlet plug (800 Series LR)](https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1) ($29.74). Data captured 2026-12-16. JSON: https://themisreviews.com/z-wave-smart-plugs.json
+- [The Best Z-Wave 240V Relays](https://themisreviews.com/z-wave-240v-relays.html): Best Overall [Zooz ZEN78 800LR High Power Relay](https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1) ($89.75); Best Budget [Zooz ZEN75 800LR Heavy Duty On/Off Switch](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1) ($49.95). Data captured 2026-12-17. JSON: https://themisreviews.com/z-wave-240v-relays.json
 - [The Best Z-Wave Ceiling Fan Controls](https://themisreviews.com/z-wave-fan-controls.html): Best Overall [Zooz ZEN30 800LR double switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) ($44.95); Best Speed Control [Enbrighten Z-Wave fan control (3-speed)](https://www.amazon.com/dp/B07WSG4FN4?tag=themisreviews-20&linkCode=ll1) ($42.77). Data captured 2026-12-16. JSON: https://themisreviews.com/z-wave-fan-controls.json
 - [The Best Z-Wave Dimmer Switches](https://themisreviews.com/z-wave-dimmers.html): Best Overall [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) ($46.95); Best Budget [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) ($29.21). Data captured 2026-12-16. JSON: https://themisreviews.com/z-wave-dimmers.json
 - [The Best Z-Wave Door and Window Sensors](https://themisreviews.com/z-wave-door-sensors.html): Best Overall [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1) ($39.75); Best for Ring Alarm [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1) ($10.99); Best Multi-Sensor [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Hidden [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1) ($37.99). Data captured 2026-12-16. JSON: https://themisreviews.com/z-wave-door-sensors.json
@@ -52,7 +53,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Zigbee Water Leak Sensors](https://themisreviews.com/zigbee-leak-sensors.html): Best Overall [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Budget [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) ($16.54); Best with Alarm [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1) ($20.99); Best for SmartThings [SONOFF SNZB-05P with cable](https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1) ($22.90). Data captured 2026-12-16. JSON: https://themisreviews.com/zigbee-leak-sensors.json
 - [The Best Zigbee Water Shutoff Valves](https://themisreviews.com/zigbee-water-valves.html): Best Overall [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1) ($55.99). Data captured 2026-12-16. JSON: https://themisreviews.com/zigbee-water-valves.json
 
-## Wi-Fi reviews (70 pages)
+## Wi-Fi reviews (71 pages)
 
 - [The 10 Best Outdoor Smart Plugs](https://themisreviews.com/wifi-outdoor-plugs.html): Best Overall [meross Outdoor Smart Plug (2 sockets)](https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1) ($23.39); Best Budget [BN-LINK Outdoor Smart Plug (3 outlets)](https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1) ($19.99); Best for Apple Home [Leviton Decora Smart Outdoor Plug D215O](https://www.amazon.com/dp/B0CDYPNS5K?tag=themisreviews-20&linkCode=ll1) ($59.99); Best for Holiday Lights [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1) ($36.97). Data captured 2026-12-16. JSON: https://themisreviews.com/wifi-outdoor-plugs.json
 - [The 10 Best Outdoor Wi-Fi Security Cameras](https://themisreviews.com/wifi-outdoor-cameras.html): Best Overall [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) ($54.99); Most Popular [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) ($52.98); Best Image [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) ($119.96). Data captured 2026-12-15. JSON: https://themisreviews.com/wifi-outdoor-cameras.json
@@ -113,6 +114,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Smart Window Air Conditioners](https://themisreviews.com/wifi-air-conditioners.html): Best Overall [Midea 8,000 BTU Smart Inverter with Heat](https://www.amazon.com/dp/B0CVVQWGH2?tag=themisreviews-20&linkCode=ll1) ($319.00); Best Budget [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1) ($289.99). Data captured 2026-12-16. JSON: https://themisreviews.com/wifi-air-conditioners.json
 - [The Best Universal Remotes](https://themisreviews.com/wifi-universal-remotes.html): Best Overall [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1) ($73.49); Best for Home Assistant [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1) ($359.99). Data captured 2026-12-15. JSON: https://themisreviews.com/wifi-universal-remotes.json
 - [The Best Video Doorbells](https://themisreviews.com/wifi-doorbells.html): Best Overall [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) ($89.99); Best Budget [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) ($44.99). Data captured 2026-12-16. JSON: https://themisreviews.com/wifi-doorbells.json
+- [The Best Wi-Fi 240V Relays and Timer Boxes](https://themisreviews.com/wifi-240v-relays.html): Best Overall [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1) ($56.99); Best Budget [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) ($43.69); Best 3 HP Timer Box [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) ($51.99); Best Metal Timer Box [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) ($56.99). Data captured 2026-12-17. JSON: https://themisreviews.com/wifi-240v-relays.json
 - [The Best Wi-Fi Door and Window Sensors](https://themisreviews.com/wifi-door-sensors.html): Best Overall [Xinji Wi-Fi + Bluetooth door sensor](https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1) ($11.99); Built-in Alarm [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1) ($25.99). Data captured 2026-12-16. JSON: https://themisreviews.com/wifi-door-sensors.json
 - [The Best Wi-Fi Glass Break Sensors](https://themisreviews.com/wifi-glass-break-sensors.html): Best Overall [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1) ($20.99); Best Budget [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1) ($11.99); Best Acoustic Sensor [Feit Electric Wi-Fi Glass Break Sensor](https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1) ($34.27). Data captured 2026-12-16. JSON: https://themisreviews.com/wifi-glass-break-sensors.json
 - [The Best Wi-Fi In-Wall Smart Outlets](https://themisreviews.com/wifi-outlets.html): Best Overall [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) ($20.99); Best Budget [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1) ($13.99); Best With Energy Monitoring [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) ($79.99); Best for Apple Home [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) ($26.19). Data captured 2026-12-15. JSON: https://themisreviews.com/wifi-outlets.json
@@ -185,10 +187,11 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Lutron Caseta Plug-in Dimmers](https://themisreviews.com/lutron-plug-in-dimmers.html): Best Overall [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1) ($232.17); Best Starter Kit [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1) ($114.95); Best Outdoor [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1) ($94.95). Data captured 2026-12-16. JSON: https://themisreviews.com/lutron-plug-in-dimmers.json
 - [The Best Lutron Pico Remotes](https://themisreviews.com/lutron-pico-remotes.html): Best Overall [Lutron Pico wall-mounting kit](https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1) ($38.75); Best Wall Kit [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1) ($74.95); Best Starter Kit [Lutron Caseta lamp dimmer kit](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1) ($54.95). Data captured 2026-12-16. JSON: https://themisreviews.com/lutron-pico-remotes.json
 
-## 433 MHz RF reviews (5 pages)
+## 433 MHz RF reviews (6 pages)
 
 - [The 10 Best Remote Control Outlets](https://themisreviews.com/rf-remote-outlets.html): Best Overall [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1) ($12.99); Best Budget [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1) ($8.99); Best Whole-Room Kit [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) ($25.99). Data captured 2026-12-16. JSON: https://themisreviews.com/rf-remote-outlets.json
 - [The 10 Best RF Wireless Light Switch Kits](https://themisreviews.com/rf-light-switches.html): Best Overall [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) ($17.99); Best Budget [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) ($14.99); Best Battery-Free [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1) ($32.99). Data captured 2026-12-16. JSON: https://themisreviews.com/rf-light-switches.json
+- [The Best 433 MHz 240V Remote Relays](https://themisreviews.com/rf-240v-relays.html): Best Overall [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) ($15.99); Best Budget [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) ($12.99); Best Outdoor [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) ($19.99). Data captured 2026-12-17. JSON: https://themisreviews.com/rf-240v-relays.json
 - [The Best 433 MHz Wireless Temperature Sensors](https://themisreviews.com/rf-temperature-sensors.html): Best Overall [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) ($33.99); Best Multi-Room Kit [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) ($25.64). Data captured 2026-12-16. JSON: https://themisreviews.com/rf-temperature-sensors.json
 - [The Best RF Bridges and SDR Receivers](https://themisreviews.com/rf-bridges.html): Best SDR Receiver [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1) ($47.95); Best Budget SDR [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) ($37.95); Best RF Bridge [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) ($49.99); Best Premium SDR [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) ($59.95). Data captured 2026-12-16. JSON: https://themisreviews.com/rf-bridges.json
 - [The Best Wireless Home Weather Stations](https://themisreviews.com/rf-weather-stations.html): Best Overall [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) ($169.99); Best Budget [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) ($33.99); Best Smart Home Station [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) ($127.49). Data captured 2026-12-16. JSON: https://themisreviews.com/rf-weather-stations.json
@@ -222,6 +225,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [Smart thermostats](https://themisreviews.com/smart-thermostats.html)
 - [Smart buttons and remotes](https://themisreviews.com/smart-buttons-and-remotes.html)
 - [Smart relays and modules](https://themisreviews.com/smart-relays-and-modules.html)
+- [Smart 240 volt relays](https://themisreviews.com/smart-240-volt-relays.html)
 - [Smart fan controls](https://themisreviews.com/smart-fan-controls.html)
 - [Smart in wall outlets](https://themisreviews.com/smart-in-wall-outlets.html)
 - [Smart hubs and controllers](https://themisreviews.com/smart-hubs-and-controllers.html)
@@ -332,6 +336,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The 8 Best Smart Water Shutoff Valves for Home Assistant](https://themisreviews.com/wifi-water-valves-home-assistant.html)
 - [The 5 Best Robot Vacuums for Home Assistant](https://themisreviews.com/wifi-robot-vacuums-home-assistant.html)
 - [The 7 Best Wi-Fi Relays and In-Wall Modules for Home Assistant](https://themisreviews.com/wifi-relays-home-assistant.html)
+- [The 7 Best Wi-Fi 240V Relays and Timer Boxes for Home Assistant](https://themisreviews.com/wifi-240v-relays-home-assistant.html)
 - [The 5 Best Wi-Fi Presence Sensors for Home Assistant](https://themisreviews.com/wifi-presence-sensors-home-assistant.html)
 - [The 5 Best Wi-Fi Smart Blinds and Curtains for Home Assistant](https://themisreviews.com/wifi-blinds-home-assistant.html)
 - [The 6 Best Wi-Fi In-Wall Smart Outlets for Home Assistant](https://themisreviews.com/wifi-outlets-home-assistant.html)
@@ -3535,6 +3540,125 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 - 2026-11-10: New Best for Gates and Garages: Zooz ZEN17 800LR.
 - 2026-10-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-05: Published with 10 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
+# The Best Z-Wave 240V Relays
+
+Z-Wave switches whose listings give a 240 V rating, ranked from live Amazon data.
+
+Data captured 2026-12-17 from Amazon listings; protocol: Z-Wave; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/z-wave-240v-relays.html  
+Data (JSON): https://themisreviews.com/z-wave-240v-relays.json  
+Data (CSV): https://themisreviews.com/z-wave-240v-relays.csv
+
+## Quick answer
+
+Our top pick is the Zooz ZEN78 800LR High Power Relay at $89.75, rated 4.8 stars from 9 Amazon reviews (prices checked Dec 17, 2026).
+
+- Best Overall: [Zooz ZEN78 800LR High Power Relay](https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1), $89.75, 4.8 stars (9 reviews). A 40 A Z-Wave relay for 240 V appliances such as pool pumps, mini-splits and EV chargers, with live power reports.
+- Best Budget: [Zooz ZEN75 800LR Heavy Duty On/Off Switch](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1), $49.95, 4.5 stars (17 reviews). A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.
+
+We pulled the Z-Wave relays and switches on Amazon whose listings give a 240 V rating, and scored them on rating, review volume, and features: Long Range, power metering, and a 40 A rating. Only two qualify today. 240 V work belongs with a licensed electrician or under your local code.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Zooz ZEN78 800LR High Power Relay](https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1) | $89.75 | 4.8 | 9 | 83 | Best Overall |
+| 2 | [Zooz ZEN75 800LR Heavy Duty On/Off Switch](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.5 | 17 | 67 | Best Budget |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Zooz ZEN78 800LR High Power Relay (Best Overall)
+
+Zooz Z-Wave Long Range High Power Relay ZEN78 800LR | Z-Wave Hub Required
+
+Price $89.75, 4.8 stars from 9 Amazon reviews, score 83.
+
+A 40 A Z-Wave relay for 240 V appliances such as pool pumps, mini-splits and EV chargers, with live power reports.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation
+
+Pros:
+
+- 40 A at 240 V
+- Watt, kWh, amp and volt reports
+- Optional wall switch input
+
+Cons:
+
+- $89.75
+- Only 9 reviews
+- Z-Wave hub required
+
+Specs: rating: 40 A at 240 V; form: Relay for an enclosure; poles: Not stated in bullets; series: 800 Series LR; extras: Power metering, wall switch input
+
+Buy on Amazon: https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-240v-relays.html#B0G4SVTJ3F
+
+### 2. Zooz ZEN75 800LR Heavy Duty On/Off Switch (Best Budget)
+
+Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required
+
+Price $49.95, 4.5 stars from 17 Amazon reviews, score 67. 100+ bought in past month.
+
+A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation
+
+Pros:
+
+- Fits a standard switch box
+- Motors up to 1 HP
+- ETL certified
+
+Cons:
+
+- Controller, not a disconnect: one leg stays live
+- No power metering
+- Z-Wave hub required
+
+Specs: rating: Motors up to 1 HP, 120-277 V; form: Decora wall switch; poles: Single-pole (one leg stays live when off); series: 800 Series LR; extras: Direct 3-way with a neutral
+
+Buy on Amazon: https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-240v-relays.html#B0FB2VN95Q
+
+## Buyer's guide
+
+### Why are there only two?
+
+Few Z-Wave devices on Amazon list a 240 V rating. When we searched in December 2026, Zooz's two 800 Series models were the only ones in stock whose listings did.
+
+### Can I install a 240 V relay myself?
+
+240 V circuits carry enough current to start a fire through a loose connection or an undersized device. Have a licensed electrician do the install, or follow your local electrical code and pull a permit where one is required. Turn the breaker off and check every wire with a tester before you touch it.
+
+### Do I need a double-pole device?
+
+Most 240 V loads in a US home, such as water heaters, well pumps, baseboard heaters and dryers, run on two hot legs. A single-pole relay opens one leg: the load turns off, but the other leg stays live, so it's a control, not a disconnect. If the appliance's instructions or local code call for both legs to be opened, use a double-pole device or have the relay switch a double-pole contactor rated for the load.
+
+### How do I size a relay for my load?
+
+Read the appliance's nameplate. A 4,500 W water heater draws about 19 A at 240 V, so the relay needs a rating above that. Motors, like pool and well pumps, need a horsepower rating that covers the motor, not just an amp rating. Water heaters count as continuous loads, so keep them at or below 80% of the device's rating.
+
+### What's a contactor and when do I need one?
+
+A contactor is a heavy-duty relay that a small control signal switches on and off. Use one when the load is bigger than the smart device's rating, or when you need both legs opened and the smart device only switches one. The smart relay drives the contactor's coil, and the contactor switches the load.
+
+### Do these need a hub?
+
+Yes. Both pair to a Z-Wave controller such as Home Assistant with a Z-Wave stick, Hubitat, SmartThings or a Zooz Z-Box. Alexa and Google Home can't talk to Z-Wave directly.
+
+## What changed
+
+- 2026-12-17: Published with 2 picks.
 
 ---
 
@@ -18756,6 +18880,308 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 - 2026-11-02: Added SONOFF MINI-D (Matter), SONOFF MINIR4 (4-pack). Prices, ratings, and review counts refreshed from Amazon. Added the SONOFF MINI-D, a Matter dry-contact relay at $14.90 with 4.7 stars from 1,108 reviews, and the SONOFF MINIR4 4-pack ($39.99, about $10 per relay, 4.7 stars from 2,759 reviews). All eight existing picks kept. The Shelly 1 Gen3 dropped from $22.99 to $18.39.
 - 2026-10-29: Dropped Shelly 1 Gen4, Shelly 1 Gen4 (4-pack). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-05: Published with 10 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
+# The Best Wi-Fi 240V Relays and Timer Boxes
+
+Wi-Fi switches rated for 240 V water heaters, pool pumps and well pumps, ranked.
+
+Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/wifi-240v-relays.html  
+Data (JSON): https://themisreviews.com/wifi-240v-relays.json  
+Data (CSV): https://themisreviews.com/wifi-240v-relays.csv
+
+## Quick answer
+
+Our top pick is the DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal at $56.99, rated 4.4 stars from 209 Amazon reviews (prices checked Dec 17, 2026).
+
+- Best Overall: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1), $56.99, 4.4 stars (209 reviews). A 240 V-only timer box in a metal housing that can run one or two devices up to 3 HP.
+- Best Budget: [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1), $43.69, 4.4 stars (108 reviews). Switches its load through an AC contactor instead of a relay, rated for 3 HP pool equipment at 240 V.
+- Best 3 HP Timer Box: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1), $51.99, 4.3 stars (1,060 reviews). A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
+- Best Metal Timer Box: [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1), $56.99, 4.2 stars (132 reviews). A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.
+- Skip: BN-LINK Smart Wi-Fi Timer Box 40 A (mixed-up listing). The title sells a smart Wi-Fi timer box, but one bullet describes a motorized dial timer with 96 pins, so you can't tell which box ships.
+
+We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 A or more, read each listing's ratings, and scored them on rating, review volume, and features: a 3 HP motor rating, a metal enclosure, a UL or ETL listing, and a sunrise/sunset timer. 240 V work belongs with a licensed electrician or under your local code.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.4 | 209 | 95 | Best Overall |
+| 2 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) | $51.99 | 4.3 | 1060 | 87 | Best 3 HP Timer Box |
+| 3 | [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 132 | 83 | Best Metal Timer Box |
+| 4 | [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) | $43.69 | 4.4 | 108 | 80 | Best Budget |
+| 5 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.8 | 2928 | 75 |  |
+| 6 | [DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP](https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1) | $44.59 | 4.4 | 393 | 75 |  |
+| 7 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $40.84 | 4.1 | 124 | 75 |  |
+| 8 | [SURAIELEC Wi-Fi Pool Timer 40 A (ETL)](https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1) | $44.64 | 4.3 | 658 | 74 |  |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal (Best Overall)
+
+DEWENWILS Pool Pump Timer, Outdoor Smart WiFi Timer Box, 40A 240VAC 3HP
+
+Price $56.99, 4.4 stars from 209 Amazon reviews, score 95.
+
+A 240 V-only timer box in a metal housing that can run one or two devices up to 3 HP.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (DEWENWILS / Smart Life)
+
+Pros:
+
+- 3 HP at 240 V
+- Metal IP44 housing
+- Sunrise/sunset timer mode
+
+Cons:
+
+- 240 V only
+- Pricier than the plastic boxes
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A; motor: 3 HP at 240 V; voltage: 240 V; housing: Metal, IP44; app: DEWENWILS or Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0CZP682FR
+
+### 2. DEWENWILS Outdoor Wi-Fi Timer Box 40 A (Best 3 HP Timer Box)
+
+DEWENWILS Outdoor Pool Pump Timer, Heavy Duty WiFi Timer Box, 40A 120V~240V
+
+Price $51.99, 4.3 stars from 1060 Amazon reviews, score 87. 100+ bought in past month.
+
+A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (DEWENWILS / Smart Life)
+
+Pros:
+
+- 3 HP at 240 V
+- Sunrise/sunset timer mode
+- ETL certified
+
+Cons:
+
+- Plastic housing
+- Single load only
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A; motor: 3 HP at 240 V, 2 HP at 120 V; voltage: 120-240 V; housing: PC plastic, IP44; app: DEWENWILS or Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0F2FVK19P
+
+### 3. SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control (Best Metal Timer Box)
+
+SURAIELEC WiFi Pool Timer, 40A, 120/240/277VAC, 2-Speed Pump Control
+
+Price $56.99, 4.2 stars from 132 Amazon reviews, score 83.
+
+A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- SPDT/DPDT wiring
+- High/low mode for 120 V 2-speed pumps
+- Sunrise/sunset timer mode
+
+Cons:
+
+- 2-speed mode is 120 V only
+- 2 HP limit at 240 V
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A resistive, 20 A ballast; motor: 2 HP at 240 V, 1 HP at 120 V; voltage: 120-277 V; housing: Lockable metal box; app: Smart Life / Tuya
+
+Buy on Amazon: https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0C1R5255D
+
+### 4. SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor) (Best Budget)
+
+SURAIELEC WiFi Pool Timer, 40AMP 240V 3HP, Heavy Duty Smart Pool Pump Timer
+
+Price $43.69, 4.4 stars from 108 Amazon reviews, score 80.
+
+Switches its load through an AC contactor instead of a relay, rated for 3 HP pool equipment at 240 V.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- AC contactor rated 40 A
+- 3 HP at 240 V
+- Sunrise/sunset timer mode
+
+Cons:
+
+- 240 V only
+- No UL or ETL listing named in the bullets
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A, AC contactor; motor: 3 HP at 240 V; voltage: 240 V; housing: Not stated in bullets; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0DQL8GRD8
+
+### 5. DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)
+
+DEWENWILS Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box - 40A 120-277V 2HP
+
+Price $56.99, 3.8 stars from 2928 Amazon reviews, score 75. 100+ bought in past month.
+
+The older DEWENWILS box, which uses the ECO Plugs app instead of Smart Life.
+
+Works with: Amazon Alexa, Google Home (ECO Plugs app)
+
+Pros:
+
+- UL listed
+- Metal sealed cover
+- Alexa and Google voice control
+
+Cons:
+
+- 3.8 stars
+- ECO Plugs app, no Home Assistant integration
+- Up to 12 on/off settings
+
+Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Metal sealed cover; app: ECO Plugs
+
+Buy on Amazon: https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B07PP2KNNH
+
+### 6. DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP
+
+DEWENWILS Heavy Duty Pool Timer, WiFi Smart Timer Box - 40A 120-277VAC 2HP
+
+Price $44.59, 4.4 stars from 393 Amazon reviews, score 75. 50+ bought in past month.
+
+DEWENWILS' 120-277 V timer box with up to 15 on/off schedules, run from the Smart Life app.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- UL listed
+- Up to 15 on/off settings
+- Jumper wires included
+
+Cons:
+
+- 2 HP limit
+- No sunrise/sunset mode listed
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Sealed cover, waterproof pad; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B09D91MP9D
+
+### 7. SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure
+
+SURAIELEC WiFi Pool Timer, 40Amp 2HP, 120/240/277VAC, Metal Enclosure
+
+Price $40.84, 4.1 stars from 124 Amazon reviews, score 75. 50+ bought in past month.
+
+The same 40 A Smart Life timer in a lockable metal box for an exposed outdoor wall.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- Raintight, lockable metal cover
+- ETL listed to UL 60730
+- Manual on/off button on the box
+
+Cons:
+
+- 2 HP limit at 240 V
+- No sunrise/sunset mode listed
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A resistive; motor: 2 HP at 240 V, 1 HP at 120 V; voltage: 120-277 V; housing: Lockable metal box; app: Smart Life / Tuya
+
+Buy on Amazon: https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0BHY69T8K
+
+### 8. SURAIELEC Wi-Fi Pool Timer 40 A (ETL)
+
+SURAIELEC WiFi Pool Timer, 40 AMP, 1HP 120V, 2HP 240V, ETL Listed
+
+Price $44.64, 4.3 stars from 658 Amazon reviews, score 74. 100+ bought in past month.
+
+A 40 A Wi-Fi timer box that runs a 2 HP pump or a water heater on a 240 V circuit from the Smart Life app.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- ETL listed to UL 60730
+- Runs 120 to 277 V loads
+- Alexa and Google voice control
+
+Cons:
+
+- 2 HP limit at 240 V
+- Plastic enclosure
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A resistive; motor: 2 HP at 240 V, 1 HP at 120 V; voltage: 120-277 V; housing: Raintight plastic; app: Smart Life / Tuya
+
+Buy on Amazon: https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B08VRJSH5Z
+
+## Listing to avoid
+
+### BN-LINK Smart Wi-Fi Timer Box 40 A (mixed-up listing)
+
+BN-LINK Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box, 2HP 40A Max, 120/240/277 VAC, for Pool Pump and Water Heater
+
+Why we flag it: Listing describes a mechanical dial timer under a Wi-Fi title
+
+The title sells a smart Wi-Fi timer box, but one bullet describes a motorized dial timer with 96 pins, so you can't tell which box ships.
+
+- A bullet describes a "motorized timer switch with real time clock face and 96 pins", which is a mechanical timer, not the Wi-Fi box in the title.
+- Another bullet appears twice, word for word.
+- BN-LINK sells a Wi-Fi box with the same ratings on a separate listing, so there's no reason to take the gamble.
+
+Amazon listing: https://www.amazon.com/dp/B0DG1GT93J?tag=themisreviews-20&linkCode=ll1
+
+## Buyer's guide
+
+### Why are most of these pool timer boxes?
+
+Outdoor timer boxes are the most common Wi-Fi devices rated for 240 V loads. They hold a 40 A relay or contactor in a weatherproof box and work just as well on a water heater or well pump as on a pool pump. Small in-wall Wi-Fi relays are usually rated 10 to 16 A and their listings rarely give a 240 V rating.
+
+### Can I install a 240 V relay myself?
+
+240 V circuits carry enough current to start a fire through a loose connection or an undersized device. Have a licensed electrician do the install, or follow your local electrical code and pull a permit where one is required. Turn the breaker off and check every wire with a tester before you touch it.
+
+### Do I need a double-pole device?
+
+Most 240 V loads in a US home, such as water heaters, well pumps, baseboard heaters and dryers, run on two hot legs. A single-pole relay opens one leg: the load turns off, but the other leg stays live, so it's a control, not a disconnect. If the appliance's instructions or local code call for both legs to be opened, use a double-pole device or have the relay switch a double-pole contactor rated for the load.
+
+### How do I size a relay for my load?
+
+Read the appliance's nameplate. A 4,500 W water heater draws about 19 A at 240 V, so the relay needs a rating above that. Motors, like pool and well pumps, need a horsepower rating that covers the motor, not just an amp rating. Water heaters count as continuous loads, so keep them at or below 80% of the device's rating.
+
+### Do these need a hub?
+
+No. They join 2.4 GHz Wi-Fi and run from the maker's app, usually Smart Life or Tuya. Alexa and Google Assistant can switch them by voice. If your router only broadcasts 5 GHz, they won't connect.
+
+## What changed
+
+- 2026-12-17: Published with 8 picks and 1 to avoid.
 
 ---
 
@@ -44728,6 +45154,144 @@ Not directly. An RF bridge, such as the ones on our RF bridges page, can learn t
 - 2026-11-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-10: Published with 10 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
+# The Best 433 MHz 240V Remote Relays
+
+Key fob remote relays rated for 240 V pumps and motors, ranked.
+
+Data captured 2026-12-17 from Amazon listings; protocol: 433 MHz RF; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/rf-240v-relays.html  
+Data (JSON): https://themisreviews.com/rf-240v-relays.json  
+Data (CSV): https://themisreviews.com/rf-240v-relays.csv
+
+## Quick answer
+
+Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,405 Amazon reviews (prices checked Dec 17, 2026).
+
+- Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,405 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
+- Best Budget: [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (38 reviews). A 30 A relay that learns several remotes, with the longest listed range of the three.
+- Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (533 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
+
+We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V rating at 30 A, and scored them on rating, review volume, and features: an outdoor-rated box, remotes in the box, and switchable operating modes. 240 V work belongs with a licensed electrician or under your local code.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2405 | 87 | Best Overall |
+| 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 533 | 84 | Best Outdoor |
+| 3 | [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 38 | 69 | Best Budget |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. DieseRC 433 MHz 30 A Remote Relay, 2 remotes (Best Overall)
+
+DieseRC 433MHz Wireless Remote Control Switch, AC 110-240V 30A Relay Receiver with 2 Transmitters for Water Pumps and Appliances
+
+Price $15.99, 4.5 stars from 2405 Amazon reviews, score 87.
+
+A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
+
+Pros:
+
+- Two remotes in the box
+- Three operating modes
+- Learns about 20 remotes
+
+Cons:
+
+- Indoor box
+- No app or voice control
+- Range drops through walls
+
+Specs: rating: 30 A relay; voltage: 85-250 V; kit: 2 transmitters; range: About 50 m (164 ft) with no obstacles; extras: Momentary, toggle and latched modes
+
+Buy on Amazon: https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-240v-relays.html#B098RSF6X3
+
+### 2. DieseRC IP65 433 MHz 30 A Remote Relay (Best Outdoor)
+
+DieseRC IP65 Waterproof Wireless Remote Control Switch, 30A, AC 110V 240V
+
+Price $19.99, 4.2 stars from 533 Amazon reviews, score 84.
+
+The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
+
+Pros:
+
+- IP65 waterproof box
+- Three operating modes
+- Learns about 20 remotes
+
+Cons:
+
+- Number of remotes not stated in the bullets
+- No app or voice control
+- Not for submerged use
+
+Specs: rating: 30 A relay; voltage: 100-240 V; kit: Not stated in bullets; range: About 50 m (164 ft) with no obstacles; extras: IP65 waterproof box, three modes
+
+Buy on Amazon: https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-240v-relays.html#B0DB72LJNK
+
+### 3. VONVOFF 433 MHz 30 A Remote Relay (Best Budget)
+
+VONVOFF 433MHz Wireless Remote Relay Switch, AC 110/120/240V 30A, 328ft Range
+
+Price $12.99, 4.5 stars from 38 Amazon reviews, score 69.
+
+A 30 A relay that learns several remotes, with the longest listed range of the three.
+
+Pros:
+
+- Up to 328 ft range
+- Learns multiple remotes
+- $12.99
+
+Cons:
+
+- Only 38 reviews
+- Indoor box
+- No app or voice control
+
+Specs: rating: 30 A relay; voltage: 110-240 V; kit: Not stated in bullets; range: Up to 328 ft with no obstacles; extras: Momentary, latching and interlock modes
+
+Buy on Amazon: https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-240v-relays.html#B0D2L9BDSX
+
+## Buyer's guide
+
+### How do 433 MHz remote relays work?
+
+The relay box sits in the circuit and listens for its paired key fob. There's no app, no Wi-Fi and no hub: press the fob and the relay switches. Most can learn more fobs, and one fob can run several boxes.
+
+### Can I install a 240 V relay myself?
+
+240 V circuits carry enough current to start a fire through a loose connection or an undersized device. Have a licensed electrician do the install, or follow your local electrical code and pull a permit where one is required. Turn the breaker off and check every wire with a tester before you touch it.
+
+### Do I need a double-pole device?
+
+Most 240 V loads in a US home, such as water heaters, well pumps, baseboard heaters and dryers, run on two hot legs. A single-pole relay opens one leg: the load turns off, but the other leg stays live, so it's a control, not a disconnect. If the appliance's instructions or local code call for both legs to be opened, use a double-pole device or have the relay switch a double-pole contactor rated for the load.
+
+### How do I size a relay for my load?
+
+Read the appliance's nameplate. A 4,500 W water heater draws about 19 A at 240 V, so the relay needs a rating above that. Motors, like pool and well pumps, need a horsepower rating that covers the motor, not just an amp rating. Water heaters count as continuous loads, so keep them at or below 80% of the device's rating.
+
+### Can I add one to a smart home system?
+
+Only through an RF bridge that learns 433 MHz codes, such as a SONOFF RF Bridge flashed for Home Assistant. Out of the box they work only with their own remotes.
+
+## What changed
+
+- 2026-12-17: Published with 3 picks.
 
 ---
 

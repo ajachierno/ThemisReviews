@@ -1,0 +1,46 @@
+{
+ "feature_weights": {"outdoor": 0.35, "remotes": 0.35, "modes": 0.3},
+ "systems_note": "These kits pair the relay box with its own 433 MHz key fobs. There's no app or hub; a smart home system can only reach them through an RF bridge that learns their codes.",
+ "spec_fields": [
+  {"key": "rating", "label": "Load rating"},
+  {"key": "voltage", "label": "Voltage"},
+  {"key": "kit", "label": "Remotes"},
+  {"key": "range", "label": "Range"},
+  {"key": "extras", "label": "Extras"}
+ ],
+ "table_columns": [
+  {"key": "rating", "label": "Load"},
+  {"key": "kit", "label": "Remotes"},
+  {"key": "range", "label": "Range"}
+ ],
+ "awards": [
+  {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
+  {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
+  {"label": "Best Outdoor", "kind": "special", "rule": {"type": "feature", "key": "outdoor"}}
+ ],
+ "products": [
+  {"asin": "B098RSF6X3", "brand": "DieseRC", "model": "433 MHz 30 A Remote Relay, 2 remotes",
+   "name": "DieseRC 433MHz Wireless Remote Control Switch, AC 110-240V 30A Relay Receiver with 2 Transmitters for Water Pumps and Appliances",
+   "systems": [],
+   "specs": {"rating": "30 A relay", "voltage": "85-250 V", "kit": "2 transmitters", "range": "About 50 m (164 ft) with no obstacles", "extras": "Momentary, toggle and latched modes"},
+   "features": {"outdoor": false, "remotes": true, "modes": true},
+   "verdict": "A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.",
+   "pros": ["Two remotes in the box", "Three operating modes", "Learns about 20 remotes"],
+   "cons": ["Indoor box", "No app or voice control", "Range drops through walls"]},
+  {"asin": "B0DB72LJNK", "brand": "DieseRC", "model": "IP65 433 MHz 30 A Remote Relay",
+   "systems": [],
+   "specs": {"rating": "30 A relay", "voltage": "100-240 V", "kit": "Not stated in bullets", "range": "About 50 m (164 ft) with no obstacles", "extras": "IP65 waterproof box, three modes"},
+   "features": {"outdoor": true, "remotes": false, "modes": true},
+   "verdict": "The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.",
+   "pros": ["IP65 waterproof box", "Three operating modes", "Learns about 20 remotes"],
+   "cons": ["Number of remotes not stated in the bullets", "No app or voice control", "Not for submerged use"]},
+  {"asin": "B0D2L9BDSX", "name": "VONVOFF 433MHz Wireless Remote Relay Switch, AC 110/120/240V 30A, 328ft Range", "brand": "VONVOFF", "model": "433 MHz 30 A Remote Relay",
+   "systems": [],
+   "specs": {"rating": "30 A relay", "voltage": "110-240 V", "kit": "Not stated in bullets", "range": "Up to 328 ft with no obstacles", "extras": "Momentary, latching and interlock modes"},
+   "features": {"outdoor": false, "remotes": false, "modes": true},
+   "verdict": "A 30 A relay that learns several remotes, with the longest listed range of the three.",
+   "pros": ["Up to 328 ft range", "Learns multiple remotes", "$12.99"],
+   "cons": ["Only 38 reviews", "Indoor box", "No app or voice control"]}
+ ],
+ "avoid": []
+}

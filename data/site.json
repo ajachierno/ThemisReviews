@@ -130,6 +130,12 @@
           "ready": true
         },
         {
+          "slug": "z-wave-240v-relays",
+          "title": "240-volt relays",
+          "family": "240v-relays",
+          "ready": true
+        },
+        {
           "slug": "z-wave-fan-controls",
           "title": "Z-Wave fan controls",
           "family": "fan-controls",
@@ -502,6 +508,12 @@
           "slug": "wifi-relays",
           "title": "Wi-Fi relays and modules",
           "family": "relays",
+          "ready": true
+        },
+        {
+          "slug": "wifi-240v-relays",
+          "title": "240-volt relays and timer boxes",
+          "family": "240v-relays",
           "ready": true
         },
         {
@@ -1232,6 +1244,12 @@
           "slug": "rf-remote-outlets",
           "title": "Remote control outlets",
           "family": "smart-plugs",
+          "ready": true
+        },
+        {
+          "slug": "rf-240v-relays",
+          "title": "240-volt remote relays",
+          "family": "240v-relays",
           "ready": true
         }
       ]

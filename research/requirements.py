@@ -26,7 +26,7 @@ SCRAPE = load_scrape()
 OVR = HERE / "editorial" / "requirements-overrides.json"
 OVERRIDES = json.loads(OVR.read_text(encoding="utf-8")) if OVR.exists() else {}
 
-WIRED_FAMILIES = {"light-switches", "dimmers", "fan-controls", "outlets", "relays"}
+WIRED_FAMILIES = {"light-switches", "dimmers", "fan-controls", "outlets", "relays", "240v-relays"}
 # pages whose products are hubs, bridges, or network gear: "needs a hub" doesn't apply
 HUB_PAGE = re.compile(r"controllers|coordinators|border-routers|bridges|proxies|mesh-routers|smart-displays|smart-speakers")
 

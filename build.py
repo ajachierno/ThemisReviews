@@ -835,7 +835,7 @@ def render_picker(site):
   <script src="assets/picker.js?v={PICKER_VERSION}" defer></script>"""
 
 
-WIRED_FAMILIES = {"light-switches", "dimmers", "fan-controls", "outlets", "relays"}
+WIRED_FAMILIES = {"light-switches", "dimmers", "fan-controls", "outlets", "relays", "240v-relays"}
 
 
 def render_request_form(site):
@@ -1098,6 +1098,10 @@ def render_sibling_links(proto, cat):
   </section>"""
 
 
+# Families that link to each other's all-protocols page from their review pages (relays <-> 240 V relays).
+RELATED_FAMILIES = {"relays": ("240v-relays",), "240v-relays": ("relays",)}
+
+
 def render_family_links(site, cat):
     """Links to the same product type on the other protocols (e.g. every light-switch page),
     plus the all-protocols product-type page."""
@@ -1105,6 +1109,10 @@ def render_family_links(site, cat):
     if cat.get("family_title"):
         links.append(f'<a class="sub-link fam-all" href="{esc(family_slug(cat["family_title"]))}.html">Compare all '
                      f'{esc(family_display(cat["family_title"]).lower())} on one page <span class="arrow">&rarr;</span></a>')
+    for fam, title, slug, _m in family_index(site):
+        if fam in RELATED_FAMILIES.get(cat.get("family"), ()):
+            links.append(f'<a class="sub-link fam-all" href="{esc(slug)}.html">Compare all '
+                         f'{esc(title.lower())} on one page <span class="arrow">&rarr;</span></a>')
     for proto in site["protocols"]:
         for s in proto["subs"]:
             if s.get("ready") and s.get("family") == cat.get("family") and s["slug"] != cat["slug"]:

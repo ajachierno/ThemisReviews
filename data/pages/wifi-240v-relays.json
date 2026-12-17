@@ -1,0 +1,475 @@
+{
+  "slug": "wifi-240v-relays",
+  "family": "240v-relays",
+  "family_title": "240-volt relays",
+  "noun": "relay",
+  "data_captured": "2026-10-04",
+  "weights": {
+    "rating": 0.45,
+    "reviews": 0.3,
+    "features": 0.25
+  },
+  "title": "The Best Wi-Fi 240V Relays and Timer Boxes",
+  "subtitle": "Wi-Fi switches rated for 240 V water heaters, pool pumps and well pumps, ranked.",
+  "intro": "We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 A or more, read each listing's ratings, and scored them on rating, review volume, and features: a 3 HP motor rating, a metal enclosure, a UL or ETL listing, and a sunrise/sunset timer. 240 V work belongs with a licensed electrician or under your local code.",
+  "reviews_ceiling": 500,
+  "feature_weights": {
+    "hp3": 0.3,
+    "metal": 0.25,
+    "listed": 0.2,
+    "astro": 0.25
+  },
+  "systems_note": "These boxes join 2.4 GHz Wi-Fi with no hub and run from the maker's app (Smart Life, Tuya, DEWENWILS or ECO Plugs). Alexa and Google Assistant can switch them by voice; Smart Life and Tuya models also work with Home Assistant's Tuya integration.",
+  "spec_fields": [
+    {
+      "key": "rating",
+      "label": "Load rating"
+    },
+    {
+      "key": "motor",
+      "label": "Motor rating"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage"
+    },
+    {
+      "key": "housing",
+      "label": "Enclosure"
+    },
+    {
+      "key": "app",
+      "label": "App"
+    }
+  ],
+  "table_columns": [
+    {
+      "key": "rating",
+      "label": "Load"
+    },
+    {
+      "key": "motor",
+      "label": "Motor"
+    },
+    {
+      "key": "housing",
+      "label": "Enclosure"
+    }
+  ],
+  "awards": [
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      },
+      "asin": "B0CZP682FR",
+      "why": "Highest score on the page (95): 4.4 stars from 209 reviews, $56.99."
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      },
+      "asin": "B0DQL8GRD8",
+      "why": "Highest score (81) among the cheapest third of picks (up to $44.59 each): 4.4 stars from 108 reviews, $43.69."
+    },
+    {
+      "label": "Best 3 HP Timer Box",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "hp3"
+      },
+      "asin": "B0F2FVK19P",
+      "why": "Highest score of the picks that fit this award (87): 4.3 stars from 1,060 reviews, $51.99."
+    },
+    {
+      "label": "Best Metal Timer Box",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "metal"
+      },
+      "asin": "B0C1R5255D",
+      "why": "Highest score of the picks that fit this award (83): 4.2 stars from 132 reviews, $56.99."
+    }
+  ],
+  "products": [
+    {
+      "asin": "B08VRJSH5Z",
+      "brand": "SURAIELEC",
+      "model": "Wi-Fi Pool Timer 40 A (ETL)",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Tuya Smart Life",
+      "specs": {
+        "rating": "40 A resistive",
+        "motor": "2 HP at 240 V, 1 HP at 120 V",
+        "voltage": "120-277 V",
+        "housing": "Raintight plastic",
+        "app": "Smart Life / Tuya"
+      },
+      "features": {
+        "hp3": false,
+        "metal": false,
+        "listed": true,
+        "astro": false
+      },
+      "verdict": "A 40 A Wi-Fi timer box that runs a 2 HP pump or a water heater on a 240 V circuit from the Smart Life app.",
+      "pros": [
+        "ETL listed to UL 60730",
+        "Runs 120 to 277 V loads",
+        "Alexa and Google voice control"
+      ],
+      "cons": [
+        "2 HP limit at 240 V",
+        "Plastic enclosure",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "SURAIELEC WiFi Pool Timer, 40 AMP, 1HP 120V, 2HP 240V, ETL Listed",
+      "image": "https://m.media-amazon.com/images/I/719q-ITx2lS._AC_SL1500_.jpg",
+      "price": 44.64,
+      "rating": 4.3,
+      "reviews_count": 658,
+      "bought": "100+ bought in past month"
+    },
+    {
+      "asin": "B0BHY69T8K",
+      "brand": "SURAIELEC",
+      "model": "Wi-Fi Pool Timer 40 A, metal enclosure",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Tuya Smart Life",
+      "specs": {
+        "rating": "40 A resistive",
+        "motor": "2 HP at 240 V, 1 HP at 120 V",
+        "voltage": "120-277 V",
+        "housing": "Lockable metal box",
+        "app": "Smart Life / Tuya"
+      },
+      "features": {
+        "hp3": false,
+        "metal": true,
+        "listed": true,
+        "astro": false
+      },
+      "verdict": "The same 40 A Smart Life timer in a lockable metal box for an exposed outdoor wall.",
+      "pros": [
+        "Raintight, lockable metal cover",
+        "ETL listed to UL 60730",
+        "Manual on/off button on the box"
+      ],
+      "cons": [
+        "2 HP limit at 240 V",
+        "No sunrise/sunset mode listed",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "SURAIELEC WiFi Pool Timer, 40Amp 2HP, 120/240/277VAC, Metal Enclosure",
+      "image": "https://m.media-amazon.com/images/I/61+Q+8LWwML._AC_SL1500_.jpg",
+      "price": 40.84,
+      "rating": 4.1,
+      "reviews_count": 124,
+      "bought": "50+ bought in past month"
+    },
+    {
+      "asin": "B0DQL8GRD8",
+      "brand": "SURAIELEC",
+      "model": "Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Tuya Smart Life",
+      "specs": {
+        "rating": "40 A, AC contactor",
+        "motor": "3 HP at 240 V",
+        "voltage": "240 V",
+        "housing": "Not stated in bullets",
+        "app": "Smart Life"
+      },
+      "features": {
+        "hp3": true,
+        "metal": false,
+        "listed": false,
+        "astro": true
+      },
+      "verdict": "Switches its load through an AC contactor instead of a relay, rated for 3 HP pool equipment at 240 V.",
+      "pros": [
+        "AC contactor rated 40 A",
+        "3 HP at 240 V",
+        "Sunrise/sunset timer mode"
+      ],
+      "cons": [
+        "240 V only",
+        "No UL or ETL listing named in the bullets",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "SURAIELEC WiFi Pool Timer, 40AMP 240V 3HP, Heavy Duty Smart Pool Pump Timer",
+      "image": "https://m.media-amazon.com/images/I/71NMBBckiqL._AC_SL1500_.jpg",
+      "price": 43.69,
+      "rating": 4.4,
+      "reviews_count": 108,
+      "bought": null
+    },
+    {
+      "asin": "B0C1R5255D",
+      "brand": "SURAIELEC",
+      "model": "Wi-Fi Pool Timer 40 A, 2-speed pump control",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Tuya Smart Life",
+      "specs": {
+        "rating": "40 A resistive, 20 A ballast",
+        "motor": "2 HP at 240 V, 1 HP at 120 V",
+        "voltage": "120-277 V",
+        "housing": "Lockable metal box",
+        "app": "Smart Life / Tuya"
+      },
+      "features": {
+        "hp3": false,
+        "metal": true,
+        "listed": true,
+        "astro": true
+      },
+      "verdict": "A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.",
+      "pros": [
+        "SPDT/DPDT wiring",
+        "High/low mode for 120 V 2-speed pumps",
+        "Sunrise/sunset timer mode"
+      ],
+      "cons": [
+        "2-speed mode is 120 V only",
+        "2 HP limit at 240 V",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "SURAIELEC WiFi Pool Timer, 40A, 120/240/277VAC, 2-Speed Pump Control",
+      "image": "https://m.media-amazon.com/images/I/71mU7knDl8L._AC_SL1500_.jpg",
+      "price": 56.99,
+      "rating": 4.2,
+      "reviews_count": 132,
+      "bought": null
+    },
+    {
+      "asin": "B0F2FVK19P",
+      "brand": "DEWENWILS",
+      "model": "Outdoor Wi-Fi Timer Box 40 A",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "DEWENWILS / Smart Life",
+      "specs": {
+        "rating": "40 A",
+        "motor": "3 HP at 240 V, 2 HP at 120 V",
+        "voltage": "120-240 V",
+        "housing": "PC plastic, IP44",
+        "app": "DEWENWILS or Smart Life"
+      },
+      "features": {
+        "hp3": true,
+        "metal": false,
+        "listed": true,
+        "astro": true
+      },
+      "verdict": "A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.",
+      "pros": [
+        "3 HP at 240 V",
+        "Sunrise/sunset timer mode",
+        "ETL certified"
+      ],
+      "cons": [
+        "Plastic housing",
+        "Single load only",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "DEWENWILS Outdoor Pool Pump Timer, Heavy Duty WiFi Timer Box, 40A 120V~240V",
+      "image": "https://m.media-amazon.com/images/I/71SGoLRkaFL._AC_SL1500_.jpg",
+      "price": 51.99,
+      "rating": 4.3,
+      "reviews_count": 1060,
+      "bought": "100+ bought in past month"
+    },
+    {
+      "asin": "B09D91MP9D",
+      "brand": "DEWENWILS",
+      "model": "Heavy Duty Wi-Fi Timer Box 40 A 2 HP",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "Tuya Smart Life",
+      "specs": {
+        "rating": "40 A",
+        "motor": "2 HP",
+        "voltage": "120-277 V",
+        "housing": "Sealed cover, waterproof pad",
+        "app": "Smart Life"
+      },
+      "features": {
+        "hp3": false,
+        "metal": false,
+        "listed": true,
+        "astro": false
+      },
+      "verdict": "DEWENWILS' 120-277 V timer box with up to 15 on/off schedules, run from the Smart Life app.",
+      "pros": [
+        "UL listed",
+        "Up to 15 on/off settings",
+        "Jumper wires included"
+      ],
+      "cons": [
+        "2 HP limit",
+        "No sunrise/sunset mode listed",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "DEWENWILS Heavy Duty Pool Timer, WiFi Smart Timer Box - 40A 120-277VAC 2HP",
+      "image": "https://m.media-amazon.com/images/I/71Do7LxixQL._AC_SL1500_.jpg",
+      "price": 44.59,
+      "rating": 4.4,
+      "reviews_count": 393,
+      "bought": "50+ bought in past month"
+    },
+    {
+      "asin": "B0CZP682FR",
+      "brand": "DEWENWILS",
+      "model": "Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal",
+      "systems": [
+        "home-assistant",
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "DEWENWILS / Smart Life",
+      "specs": {
+        "rating": "40 A",
+        "motor": "3 HP at 240 V",
+        "voltage": "240 V",
+        "housing": "Metal, IP44",
+        "app": "DEWENWILS or Smart Life"
+      },
+      "features": {
+        "hp3": true,
+        "metal": true,
+        "listed": true,
+        "astro": true
+      },
+      "verdict": "A 240 V-only timer box in a metal housing that can run one or two devices up to 3 HP.",
+      "pros": [
+        "3 HP at 240 V",
+        "Metal IP44 housing",
+        "Sunrise/sunset timer mode"
+      ],
+      "cons": [
+        "240 V only",
+        "Pricier than the plastic boxes",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "DEWENWILS Pool Pump Timer, Outdoor Smart WiFi Timer Box, 40A 240VAC 3HP",
+      "image": "https://m.media-amazon.com/images/I/71ZfoDRcOjL._AC_SL1500_.jpg",
+      "price": 56.99,
+      "rating": 4.4,
+      "reviews_count": 209,
+      "bought": null
+    },
+    {
+      "asin": "B07PP2KNNH",
+      "brand": "DEWENWILS",
+      "model": "Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)",
+      "systems": [
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "ECO Plugs app",
+      "specs": {
+        "rating": "40 A",
+        "motor": "2 HP",
+        "voltage": "120-277 V",
+        "housing": "Metal sealed cover",
+        "app": "ECO Plugs"
+      },
+      "features": {
+        "hp3": false,
+        "metal": true,
+        "listed": true,
+        "astro": false
+      },
+      "verdict": "The older DEWENWILS box, which uses the ECO Plugs app instead of Smart Life.",
+      "pros": [
+        "UL listed",
+        "Metal sealed cover",
+        "Alexa and Google voice control"
+      ],
+      "cons": [
+        "3.8 stars",
+        "ECO Plugs app, no Home Assistant integration",
+        "Up to 12 on/off settings"
+      ],
+      "name": "DEWENWILS Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box - 40A 120-277V 2HP",
+      "image": "https://m.media-amazon.com/images/I/71j2XwfZH9L._AC_SL1500_.jpg",
+      "price": 56.99,
+      "rating": 3.8,
+      "reviews_count": 2928,
+      "bought": "100+ bought in past month"
+    }
+  ],
+  "avoid": [
+    {
+      "asin": "B0DG1GT93J",
+      "brand": "BN-LINK",
+      "model": "Smart Wi-Fi Timer Box 40 A (mixed-up listing)",
+      "systems": [
+        "alexa",
+        "google-home"
+      ],
+      "systems_label": "BN-LINK app",
+      "flag": "Listing describes a mechanical dial timer under a Wi-Fi title",
+      "verdict": "The title sells a smart Wi-Fi timer box, but one bullet describes a motorized dial timer with 96 pins, so you can't tell which box ships.",
+      "reasons": [
+        "A bullet describes a \"motorized timer switch with real time clock face and 96 pins\", which is a mechanical timer, not the Wi-Fi box in the title.",
+        "Another bullet appears twice, word for word.",
+        "BN-LINK sells a Wi-Fi box with the same ratings on a separate listing, so there's no reason to take the gamble."
+      ],
+      "name": "BN-LINK Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box, 2HP 40A Max, 120/240/277 VAC, for Pool Pump and Water Heater",
+      "image": "https://m.media-amazon.com/images/I/71s4n8fLGiL._AC_SL1500_.jpg",
+      "price": 46.54,
+      "rating": 4.2,
+      "reviews_count": 44,
+      "bought": null
+    }
+  ],
+  "buyers_guide": [
+    {
+      "q": "Why are most of these pool timer boxes?",
+      "a": "Outdoor timer boxes are the most common Wi-Fi devices rated for 240 V loads. They hold a 40 A relay or contactor in a weatherproof box and work just as well on a water heater or well pump as on a pool pump. Small in-wall Wi-Fi relays are usually rated 10 to 16 A and their listings rarely give a 240 V rating."
+    },
+    {
+      "q": "Can I install a 240 V relay myself?",
+      "a": "240 V circuits carry enough current to start a fire through a loose connection or an undersized device. Have a licensed electrician do the install, or follow your local electrical code and pull a permit where one is required. Turn the breaker off and check every wire with a tester before you touch it."
+    },
+    {
+      "q": "Do I need a double-pole device?",
+      "a": "Most 240 V loads in a US home, such as water heaters, well pumps, baseboard heaters and dryers, run on two hot legs. A single-pole relay opens one leg: the load turns off, but the other leg stays live, so it's a control, not a disconnect. If the appliance's instructions or local code call for both legs to be opened, use a double-pole device or have the relay switch a double-pole contactor rated for the load."
+    },
+    {
+      "q": "How do I size a relay for my load?",
+      "a": "Read the appliance's nameplate. A 4,500 W water heater draws about 19 A at 240 V, so the relay needs a rating above that. Motors, like pool and well pumps, need a horsepower rating that covers the motor, not just an amp rating. Water heaters count as continuous loads, so keep them at or below 80% of the device's rating."
+    },
+    {
+      "q": "Do these need a hub?",
+      "a": "No. They join 2.4 GHz Wi-Fi and run from the maker's app, usually Smart Life or Tuya. Alexa and Google Assistant can switch them by voice. If your router only broadcasts 5 GHz, they won't connect."
+    }
+  ]
+}

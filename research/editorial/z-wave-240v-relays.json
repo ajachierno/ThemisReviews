@@ -1,0 +1,36 @@
+{
+ "feature_weights": {"long_range": 0.3, "power_meter": 0.35, "high_amp": 0.35},
+ "spec_fields": [
+  {"key": "rating", "label": "Load rating"},
+  {"key": "form", "label": "Form"},
+  {"key": "poles", "label": "Poles"},
+  {"key": "series", "label": "Z-Wave chip"},
+  {"key": "extras", "label": "Extras"}
+ ],
+ "table_columns": [
+  {"key": "rating", "label": "Load"},
+  {"key": "form", "label": "Form"},
+  {"key": "series", "label": "Chip"}
+ ],
+ "awards": [
+  {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
+  {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+ ],
+ "products": [
+  {"asin": "B0G4SVTJ3F", "brand": "Zooz", "model": "ZEN78 800LR High Power Relay",
+   "systems": ["home-assistant", "smartthings", "hubitat"],
+   "specs": {"rating": "40 A at 240 V", "form": "Relay for an enclosure", "poles": "Not stated in bullets", "series": "800 Series LR", "extras": "Power metering, wall switch input"},
+   "features": {"long_range": true, "power_meter": true, "high_amp": true},
+   "verdict": "A 40 A Z-Wave relay for 240 V appliances such as pool pumps, mini-splits and EV chargers, with live power reports.",
+   "pros": ["40 A at 240 V", "Watt, kWh, amp and volt reports", "Optional wall switch input"],
+   "cons": ["$89.75", "Only 9 reviews", "Z-Wave hub required"]},
+  {"asin": "B0FB2VN95Q", "brand": "Zooz", "model": "ZEN75 800LR Heavy Duty On/Off Switch",
+   "systems": ["home-assistant", "smartthings", "hubitat"],
+   "specs": {"rating": "Motors up to 1 HP, 120-277 V", "form": "Decora wall switch", "poles": "Single-pole (one leg stays live when off)", "series": "800 Series LR", "extras": "Direct 3-way with a neutral"},
+   "features": {"long_range": true, "power_meter": false, "high_amp": false},
+   "verdict": "A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.",
+   "pros": ["Fits a standard switch box", "Motors up to 1 HP", "ETL certified"],
+   "cons": ["Controller, not a disconnect: one leg stays live", "No power metering", "Z-Wave hub required"]}
+ ],
+ "avoid": []
+}

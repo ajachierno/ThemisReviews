@@ -1,0 +1,281 @@
+{
+ "site": "ThemisReviews",
+ "page_url": "https://themisreviews.com/rf-240v-relays.html",
+ "json_url": "https://themisreviews.com/rf-240v-relays.json",
+ "csv_url": "https://themisreviews.com/rf-240v-relays.csv",
+ "slug": "rf-240v-relays",
+ "title": "The Best 433 MHz 240V Remote Relays",
+ "subtitle": "Key fob remote relays rated for 240 V pumps and motors, ranked.",
+ "intro": "We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V rating at 30 A, and scored them on rating, review volume, and features: an outdoor-rated box, remotes in the box, and switchable operating modes. 240 V work belongs with a licensed electrician or under your local code.",
+ "protocol": {
+  "slug": "433-mhz-rf",
+  "name": "433 MHz RF",
+  "url": "https://themisreviews.com/#433-mhz-rf"
+ },
+ "product_type": "240-volt relays",
+ "data_captured": "2026-12-17",
+ "updated": "2026-12-17",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.3,
+   "features": 0.25
+  },
+  "feature_weights": {
+   "outdoor": 0.35,
+   "remotes": 0.35,
+   "modes": 0.3
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "method_url": "https://themisreviews.com/how-we-rank.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-17",
+  "lead": "Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,405 Amazon reviews (prices checked Dec 17, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B098RSF6X3",
+    "name": "DieseRC 433 MHz 30 A Remote Relay, 2 remotes",
+    "price": 15.99,
+    "rating": 4.5,
+    "reviews_count": 2405,
+    "reason": "A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.",
+    "amazon_url": "https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B0D2L9BDSX",
+    "name": "VONVOFF 433 MHz 30 A Remote Relay",
+    "price": 12.99,
+    "rating": 4.5,
+    "reviews_count": 38,
+    "reason": "A 30 A relay that learns several remotes, with the longest listed range of the three.",
+    "amazon_url": "https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Outdoor",
+    "asin": "B0DB72LJNK",
+    "name": "DieseRC IP65 433 MHz 30 A Remote Relay",
+    "price": 19.99,
+    "rating": 4.2,
+    "reviews_count": 533,
+    "reason": "The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.",
+    "amazon_url": "https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
+ "awards": [
+  {
+   "label": "Best Overall",
+   "asin": "B098RSF6X3",
+   "name": "DieseRC 433 MHz 30 A Remote Relay, 2 remotes",
+   "price": 15.99,
+   "why": "Highest score on the page (87): 4.5 stars from 2,405 reviews, $15.99.",
+   "amazon_url": "https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B0D2L9BDSX",
+   "name": "VONVOFF 433 MHz 30 A Remote Relay",
+   "price": 12.99,
+   "why": "Highest score (69) among the cheapest third of picks (up to $12.99 each): 4.5 stars from 38 reviews, $12.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Outdoor",
+   "asin": "B0DB72LJNK",
+   "name": "DieseRC IP65 433 MHz 30 A Remote Relay",
+   "price": 19.99,
+   "why": "Highest score of the picks that fit this award (84): 4.2 stars from 533 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1"
+  }
+ ],
+ "systems_note": "These kits pair the relay box with its own 433 MHz key fobs. There's no app or hub; a smart home system can only reach them through an RF bridge that learns their codes.",
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B098RSF6X3",
+   "name": "DieseRC 433MHz Wireless Remote Control Switch, AC 110-240V 30A Relay Receiver with 2 Transmitters for Water Pumps and Appliances",
+   "brand": "DieseRC",
+   "model": "433 MHz 30 A Remote Relay, 2 remotes",
+   "price": 15.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 2405,
+   "score": 87,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.",
+   "pros": [
+    "Two remotes in the box",
+    "Three operating modes",
+    "Learns about 20 remotes"
+   ],
+   "cons": [
+    "Indoor box",
+    "No app or voice control",
+    "Range drops through walls"
+   ],
+   "specs": {
+    "rating": "30 A relay",
+    "voltage": "85-250 V",
+    "kit": "2 transmitters",
+    "range": "About 50 m (164 ft) with no obstacles",
+    "extras": "Momentary, toggle and latched modes"
+   },
+   "features": {
+    "outdoor": false,
+    "remotes": true,
+    "modes": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61rV7+9TDaL._AC_SL1456_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-240v-relays.html#B098RSF6X3"
+  },
+  {
+   "rank": 2,
+   "asin": "B0DB72LJNK",
+   "name": "DieseRC IP65 Waterproof Wireless Remote Control Switch, 30A, AC 110V 240V",
+   "brand": "DieseRC",
+   "model": "IP65 433 MHz 30 A Remote Relay",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 533,
+   "score": 84,
+   "awards": [
+    "Best Outdoor"
+   ],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.",
+   "pros": [
+    "IP65 waterproof box",
+    "Three operating modes",
+    "Learns about 20 remotes"
+   ],
+   "cons": [
+    "Number of remotes not stated in the bullets",
+    "No app or voice control",
+    "Not for submerged use"
+   ],
+   "specs": {
+    "rating": "30 A relay",
+    "voltage": "100-240 V",
+    "kit": "Not stated in bullets",
+    "range": "About 50 m (164 ft) with no obstacles",
+    "extras": "IP65 waterproof box, three modes"
+   },
+   "features": {
+    "outdoor": true,
+    "remotes": false,
+    "modes": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71ZSMc9XvnL._AC_SL1475_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-240v-relays.html#B0DB72LJNK"
+  },
+  {
+   "rank": 3,
+   "asin": "B0D2L9BDSX",
+   "name": "VONVOFF 433MHz Wireless Remote Relay Switch, AC 110/120/240V 30A, 328ft Range",
+   "brand": "VONVOFF",
+   "model": "433 MHz 30 A Remote Relay",
+   "price": 12.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 38,
+   "score": 69,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A 30 A relay that learns several remotes, with the longest listed range of the three.",
+   "pros": [
+    "Up to 328 ft range",
+    "Learns multiple remotes",
+    "$12.99"
+   ],
+   "cons": [
+    "Only 38 reviews",
+    "Indoor box",
+    "No app or voice control"
+   ],
+   "specs": {
+    "rating": "30 A relay",
+    "voltage": "110-240 V",
+    "kit": "Not stated in bullets",
+    "range": "Up to 328 ft with no obstacles",
+    "extras": "Momentary, latching and interlock modes"
+   },
+   "features": {
+    "outdoor": false,
+    "remotes": false,
+    "modes": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71apOSVsoXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-240v-relays.html#B0D2L9BDSX"
+  }
+ ],
+ "avoid": [],
+ "buyers_guide": [
+  {
+   "q": "How do 433 MHz remote relays work?",
+   "a": "The relay box sits in the circuit and listens for its paired key fob. There's no app, no Wi-Fi and no hub: press the fob and the relay switches. Most can learn more fobs, and one fob can run several boxes."
+  },
+  {
+   "q": "Can I install a 240 V relay myself?",
+   "a": "240 V circuits carry enough current to start a fire through a loose connection or an undersized device. Have a licensed electrician do the install, or follow your local electrical code and pull a permit where one is required. Turn the breaker off and check every wire with a tester before you touch it."
+  },
+  {
+   "q": "Do I need a double-pole device?",
+   "a": "Most 240 V loads in a US home, such as water heaters, well pumps, baseboard heaters and dryers, run on two hot legs. A single-pole relay opens one leg: the load turns off, but the other leg stays live, so it's a control, not a disconnect. If the appliance's instructions or local code call for both legs to be opened, use a double-pole device or have the relay switch a double-pole contactor rated for the load."
+  },
+  {
+   "q": "How do I size a relay for my load?",
+   "a": "Read the appliance's nameplate. A 4,500 W water heater draws about 19 A at 240 V, so the relay needs a rating above that. Motors, like pool and well pumps, need a horsepower rating that covers the motor, not just an amp rating. Water heaters count as continuous loads, so keep them at or below 80% of the device's rating."
+  },
+  {
+   "q": "Can I add one to a smart home system?",
+   "a": "Only through an RF bridge that learns 433 MHz codes, such as a SONOFF RF Bridge flashed for Home Assistant. Out of the box they work only with their own remotes."
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-17",
+   "notes": [
+    "Published with 3 picks."
+   ]
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}

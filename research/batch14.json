@@ -1,0 +1,15 @@
+{
+  "wifi-240v-relays": {"proto": "wifi", "title": "240-volt relays and timer boxes", "family": "240v-relays",
+    "q": ["240v wifi smart switch water heater", "wifi smart relay 240v 30a double pole", "wifi water heater timer switch 240v", "smart water heater switch 40a wifi", "30a wifi smart switch high power", "sonoff pow elite", "sonoff thr320d", "shelly pro 2pm", "shelly pro 1pm", "shelly 1pm gen4", "tuya wifi smart circuit breaker 2p din rail", "leviton decora smart high current 50a", "aeotec heavy duty smart switch"]},
+  "z-wave-240v-relays": {"proto": "z-wave", "title": "240-volt relays", "family": "240v-relays",
+    "q": ["z-wave heavy duty switch 240v 40a", "z-wave water heater switch", "z-wave water heater controller", "zooz heavy duty relay 240v", "intermatic z-wave 240v", "enbrighten z-wave heavy duty outdoor switch", "aeotec heavy duty smart switch"]},
+  "rf-240v-relays": {"proto": "433-mhz-rf", "title": "240-volt remote relays", "family": "240v-relays",
+    "q": ["433mhz rf remote switch 220v 30a", "wireless remote control switch 240v 30a water pump"]},
+  "_skipped": {
+    "zigbee": ["zigbee 240v load controller water heater", "zigbee relay 30a 240v", "sinope zigbee load controller", "sinope rm3250zb", "sinope zigbee water heater load controller", "zigbee 40a water heater switch", "zigbee 30a smart switch high power"],
+    "matter": ["matter smart relay 240v", "matter water heater switch 240v", "matter 30a smart switch high power", "shelly 1pm gen4"],
+    "thread": ["thread 240v relay switch"],
+    "lutron": ["lutron caseta 240v switch", "lutron 240v water heater switch"],
+    "bluetooth": ["bluetooth 240v relay switch", "bluetooth water heater switch 40a"]
+  }
+}

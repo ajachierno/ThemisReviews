@@ -1317,6 +1317,23 @@
    "sub": false
   }
  },
+ "rf-240v-relays": {
+  "B098RSF6X3": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0DB72LJNK": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0D2L9BDSX": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  }
+ },
  "rf-bridges": {
   "B0BMKZCKTF": {
    "neutral": "na",
@@ -1832,6 +1849,53 @@
   "B0DB8TJ2HH": {
    "neutral": "na",
    "hub": true,
+   "sub": false
+  }
+ },
+ "wifi-240v-relays": {
+  "B08VRJSH5Z": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0BHY69T8K": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0DQL8GRD8": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0C1R5255D": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0F2FVK19P": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B09D91MP9D": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0CZP682FR": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B07PP2KNNH": {
+   "neutral": "?",
+   "hub": false,
+   "sub": false
+  },
+  "B0DG1GT93J": {
+   "neutral": "?",
+   "hub": false,
    "sub": false
   }
  },
@@ -4952,6 +5016,18 @@
   "B0FM3CVKNL": {
    "neutral": "na",
    "hub": false,
+   "sub": false
+  }
+ },
+ "z-wave-240v-relays": {
+  "B0G4SVTJ3F": {
+   "neutral": "?",
+   "hub": true,
+   "sub": false
+  },
+  "B0FB2VN95Q": {
+   "neutral": "?",
+   "hub": true,
    "sub": false
   }
  },
