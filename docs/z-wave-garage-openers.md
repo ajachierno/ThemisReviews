@@ -2,7 +2,7 @@
 
 Z-Wave controllers that make an existing garage door opener smart, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Z-Wave; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Z-Wave; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-garage-openers.html  
 Data (JSON): https://themisreviews.com/z-wave-garage-openers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). The favorite DIY garage controller: one module for up to three doors.
 - Best All-in-One: [GoControl GD00Z-7 Smart Garage Door Controller](https://www.amazon.com/dp/B0FXYWJ47K?tag=themisreviews-20&linkCode=ll1), $65.00, 4.5 stars (2 reviews). Everything for one door in the box, including the tilt sensor.
@@ -141,6 +141,7 @@ Z-Wave controllers need a Z-Wave hub. Matter controllers work with Apple Home, G
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

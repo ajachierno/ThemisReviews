@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 - Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.1 stars (409 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
@@ -26,7 +26,7 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Overall |
 | 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 79 | 89 | Best Multi-Sensor |
-| 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.3 | 116 | 86 |  |
+| 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $14.31 | 4.3 | 116 | 86 |  |
 | 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.1 | 409 | 84 | Best Budget |
 | 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 802 | 81 |  |
 | 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 208 | 81 |  |
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6
 
 SONOFF SNZB-04PR1 Zigbee Door and Window Sensor
 
-Price $15.90, 4.3 stars from 116 Amazon reviews, score 86. 200+ bought in past month.
+Price $14.31, 4.3 stars from 116 Amazon reviews, score 86. 200+ bought in past month.
 
 A sibling of the PR2 with tamper detection and local Zigbee automations.
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

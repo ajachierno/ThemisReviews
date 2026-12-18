@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -71,7 +71,7 @@
     "label": "Best for Home Assistant",
     "asin": "B0FMJH4DPN",
     "name": "SONOFF Dongle Max (Dongle-M)",
-    "price": 42.9,
+    "price": 39.98,
     "rating": 4.3,
     "reviews_count": 805,
     "reason": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
@@ -116,8 +116,8 @@
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 42.9,
-   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 805 reviews, $42.90.",
+   "price": 39.98,
+   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 805 reviews, $39.98.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -401,7 +401,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 42.9,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 805,
@@ -427,7 +427,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$42.90",
+    "$39.98",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -452,7 +452,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 35.9,
+   "price": 33.38,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 879,
@@ -537,6 +537,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

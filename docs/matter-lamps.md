@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- Only 447 reviews
+- Only 508 reviews
 - $129.99
 - Decor more than reading
 

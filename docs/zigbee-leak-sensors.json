@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Leak sensors",
- "data_captured": "2026-12-17",
- "updated": "2026-12-17",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 531 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 531 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0DFVY6HS9",
-    "name": "SONOFF SNZB-05P",
-    "price": 16.4,
-    "rating": 4.5,
-    "reviews_count": 473,
-    "reason": "A well-rated Zigbee leak sensor with long battery life, and it catches drips.",
-    "amazon_url": "https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0GK19F6Z2",
+    "name": "THIRDREALITY WL2",
+    "price": 17.99,
+    "rating": 4.1,
+    "reviews_count": 49,
+    "reason": "ThirdReality's newer, cheaper sensor with a 3-year battery.",
+    "amazon_url": "https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best with Alarm",
@@ -68,13 +68,13 @@
    },
    {
     "label": "Best for SmartThings",
-    "asin": "B0DFVYCBK2",
-    "name": "SONOFF SNZB-05P with cable",
-    "price": 22.9,
-    "rating": 4.4,
-    "reviews_count": 258,
-    "reason": "The same sensor with a detection cable for covering a long stretch, like behind a water heater.",
-    "amazon_url": "https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0DFVY6HS9",
+    "name": "SONOFF SNZB-05P",
+    "price": 24.99,
+    "rating": 4.5,
+    "reviews_count": 473,
+    "reason": "A well-rated Zigbee leak sensor with long battery life, and it catches drips.",
+    "amazon_url": "https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -90,11 +90,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0DFVY6HS9",
-   "name": "SONOFF SNZB-05P",
-   "price": 16.4,
-   "why": "Highest score (87) among the cheapest third of picks (up to $16.40 each): 4.5 stars from 473 reviews, $16.40.",
-   "amazon_url": "https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GK19F6Z2",
+   "name": "THIRDREALITY WL2",
+   "price": 17.99,
+   "why": "Highest score (79) among the cheapest third of picks (up to $17.99 each): 4.1 stars from 49 reviews, $17.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best with Alarm",
@@ -106,11 +106,11 @@
   },
   {
    "label": "Best for SmartThings",
-   "asin": "B0DFVYCBK2",
-   "name": "SONOFF SNZB-05P with cable",
-   "price": 22.9,
-   "why": "Highest score (86) among picks that work with SmartThings: 4.4 stars from 258 reviews, $22.90.",
-   "amazon_url": "https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DFVY6HS9",
+   "name": "SONOFF SNZB-05P",
+   "price": 24.99,
+   "why": "Highest score (87) among picks that work with SmartThings: 4.5 stars from 473 reviews, $24.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -175,13 +175,13 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor for Alarm System and Smart Home Automation, Wireless Mini Flood Detector for Kitchen Bathroom Basement 1Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P",
-   "price": 16.4,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 473,
    "score": 87,
    "awards": [
-    "Best Budget"
+    "Best for SmartThings"
    ],
    "works_with": [
     "Home Assistant",
@@ -230,14 +230,12 @@
    "name": "SONOFF SNZB-05P Zigbee Water Leak Sensor with Detection Cable, 1-Pack",
    "brand": "SONOFF",
    "model": "SNZB-05P with cable",
-   "price": 22.9,
+   "price": 27.45,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 258,
    "score": 86,
-   "awards": [
-    "Best for SmartThings"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -256,7 +254,7 @@
    "pros": [
     "Sensing cable covers more floor",
     "5-year battery",
-    "$22.90"
+    "$27.45"
    ],
    "cons": [
     "No built-in siren",
@@ -344,7 +342,9 @@
    "rating": 4.1,
    "reviews_count": 49,
    "score": 79,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -391,7 +391,7 @@
    "name": "Centralite by Ezlo Zigbee Smart Water Sensor, Water Leak Detector",
    "brand": "Centralite",
    "model": "Water Sensor",
-   "price": 14.95,
+   "price": 9.72,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 150,
@@ -414,7 +414,7 @@
    "verdict": "A simple leak sensor with pull-tab pairing. Works on any non-conductive floor.",
    "pros": [
     "Pull-tab pairing",
-    "$14.95",
+    "$9.72",
     "Battery pre-installed"
    ],
    "cons": [
@@ -560,6 +560,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "New Best Budget: THIRDREALITY WL2.",
+    "New Best for SmartThings: SONOFF SNZB-05P.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

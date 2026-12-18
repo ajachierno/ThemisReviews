@@ -2,7 +2,7 @@
 
 Panel-mounted monitors that show what your home and each circuit use, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-energy-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-energy-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-energy-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 241 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 241 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (241 reviews). Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
 - Best Budget: [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.5 stars (251 reviews). Whole-home totals for $99.99, with room to add circuit sensors later.

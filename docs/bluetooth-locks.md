@@ -2,7 +2,7 @@
 
 App-controlled locks that talk to your phone directly.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-locks.html  
 Data (JSON): https://themisreviews.com/bluetooth-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-locks.csv
 
 ## Quick answer
 
-Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,401 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,401 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (4,401 reviews). A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
 - Skip: Yale Digital Keypad Deadbolt. It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.
@@ -22,13 +22,13 @@ We pulled the Bluetooth smart locks selling on Amazon and scored them on rating,
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 4401 | 95 | Best Overall |
-| 2 | [Ulecoce U68 with knob](https://www.amazon.com/dp/B0D6B4JZCT?tag=themisreviews-20&linkCode=ll1) | $52.98 | 4.3 | 843 | 94 |  |
-| 3 | [Yamiry Fingerprint handle lock](https://www.amazon.com/dp/B0C66NCTXX?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.3 | 3793 | 86 |  |
-| 4 | [Yamiry Fingerprint keypad knob](https://www.amazon.com/dp/B0DGQ8HCVB?tag=themisreviews-20&linkCode=ll1) | $64.50 | 4.4 | 2403 | 86 |  |
+| 2 | [Ulecoce U68 with knob](https://www.amazon.com/dp/B0D6B4JZCT?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.3 | 843 | 94 |  |
+| 3 | [Yamiry Fingerprint handle lock](https://www.amazon.com/dp/B0C66NCTXX?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.3 | 3793 | 86 |  |
+| 4 | [Yamiry Fingerprint keypad knob](https://www.amazon.com/dp/B0DGQ8HCVB?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.4 | 2403 | 86 |  |
 | 5 | [Veise VE017](https://www.amazon.com/dp/B0DCJYTLFX?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 1577 | 86 |  |
 | 6 | [DESLOC B200](https://www.amazon.com/dp/B0D9JX1Y9Z?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 1776 | 85 |  |
-| 7 | [Yamiry Fingerprint keypad deadbolt](https://www.amazon.com/dp/B0FMY3JLDR?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.2 | 443 | 84 |  |
-| 8 | [Yale Bluetooth keypad deadbolt](https://www.amazon.com/dp/B0B9HY417C?tag=themisreviews-20&linkCode=ll1) | $126.00 | 4.2 | 290 | 75 |  |
+| 7 | [Yamiry Fingerprint keypad deadbolt](https://www.amazon.com/dp/B0FMY3JLDR?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 443 | 84 |  |
+| 8 | [Yale Bluetooth keypad deadbolt](https://www.amazon.com/dp/B0B9HY417C?tag=themisreviews-20&linkCode=ll1) | $140.00 | 4.2 | 290 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B08D29XQS7
 
 U68 Fingerprint Keypad Deadbolt with Knob Set, Matte Black
 
-Price $52.98, 4.3 stars from 843 Amazon reviews, score 94. 2K+ bought in past month.
+Price $52.99, 4.3 stars from 843 Amazon reviews, score 94. 2K+ bought in past month.
 
 A deadbolt and knob set with a big fingerprint memory and auto-lock.
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0D6B4JZCT
 
 Smart Door Handle Lock with Keypad, Yamiry Fingerprint Knob for Front Door
 
-Price $64.99, 4.3 stars from 3793 Amazon reviews, score 86. 3K+ bought in past month.
+Price $87.98, 4.3 stars from 3793 Amazon reviews, score 86. 3K+ bought in past month.
 
 A fingerprint door handle that's selling 3K+ a month.
 
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0C66NCTXX
 
 Keypad Smart Door Knob Lock, Yamiry Fingerprint Keyless Entry Handle Lock
 
-Price $64.50, 4.4 stars from 2403 Amazon reviews, score 86. 3K+ bought in past month.
+Price $87.98, 4.4 stars from 2403 Amazon reviews, score 86. 3K+ bought in past month.
 
 A fingerprint door knob for interior or side doors, with auto lock.
 
@@ -197,7 +197,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0D9JX1Y9Z
 
 Yamiry Smart Deadbolt Lock with Keypad,Fingerprint Keyless Entry Door Lock
 
-Price $52.99, 4.2 stars from 443 Amazon reviews, score 84. 500+ bought in past month.
+Price $59.99, 4.2 stars from 443 Amazon reviews, score 84. 500+ bought in past month.
 
 Yamiry's deadbolt version, with five ways in and auto-lock.
 
@@ -209,7 +209,7 @@ Pros:
 
 Cons:
 
-- $52.99
+- $59.99
 - Only 443 reviews
 - Remote access needs a gateway sold separately
 
@@ -222,7 +222,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0FMY3JLDR
 
 Yale Bluetooth Smart Lock Deadbolt with Keypad, Keyless Entry
 
-Price $126.00, 4.2 stars from 290 Amazon reviews, score 75. 100+ bought in past month.
+Price $140.00, 4.2 stars from 290 Amazon reviews, score 75. 100+ bought in past month.
 
 Yale's Bluetooth deadbolt with Auto-Unlock as you arrive and Apple Watch unlocking.
 
@@ -234,7 +234,7 @@ Pros:
 
 Cons:
 
-- $126.00
+- $140.00
 - No fingerprint reader
 - The listing doesn't cover remote access or voice assistants
 
@@ -276,6 +276,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

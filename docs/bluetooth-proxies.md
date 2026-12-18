@@ -2,7 +2,7 @@
 
 ESP32 boards that extend Home Assistant's Bluetooth range, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-proxies.html  
 Data (JSON): https://themisreviews.com/bluetooth-proxies.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-proxies.csv
 
 ## Quick answer
 
-Our top pick is the M5Stack ATOM Lite at $15.09, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the M5Stack ATOM Lite at $15.09, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1), $15.09, 4.5 stars (86 reviews). A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.
 - Best Budget: [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1), $17.99, 4.7 stars (595 reviews). Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.

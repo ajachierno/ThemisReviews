@@ -2,7 +2,7 @@
 
 Cheap Bluetooth thermometer-hygrometers you can read on your phone, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/bluetooth-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Govee H5075 at $11.69, rated 4.5 stars from 48,930 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Govee H5075 at $11.69, rated 4.5 stars from 48,930 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $11.69, 4.5 stars (48,930 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
@@ -27,8 +27,8 @@ We pulled the Bluetooth temperature and humidity sensors selling on Amazon and s
 | 5 | [SensorPush HT.w](https://www.amazon.com/dp/B08PKWPKM2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.6 | 1692 | 84 |  |
 | 6 | [SensorPush HTP.xw](https://www.amazon.com/dp/B08PKVRJJX?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.6 | 1033 | 84 |  |
 | 7 | [Inkbird IBS-TH1 Plus](https://www.amazon.com/dp/B07DQNFJVL?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.8 | 351 | 83 |  |
-| 8 | [TempPro TempAir (backlit)](https://www.amazon.com/dp/B0CQLD3TXR?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 1958 | 80 |  |
-| 9 | [TempPro TempAir](https://www.amazon.com/dp/B0DFWJSYLM?tag=themisreviews-20&linkCode=ll1) | $10.99 | 4.3 | 982 | 80 |  |
+| 8 | [TempPro TempAir (backlit)](https://www.amazon.com/dp/B0CQLD3TXR?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 1958 | 80 |  |
+| 9 | [TempPro TempAir](https://www.amazon.com/dp/B0DFWJSYLM?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 982 | 80 |  |
 | 10 | [Elitech GSP-6 dual probe](https://www.amazon.com/dp/B01H3669T4?tag=themisreviews-20&linkCode=ll1) | $35.09 | 4.1 | 393 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B07DQNFJVL
 
 TempPro TempAir Bluetooth Hygrometer Thermometer for Greenhouse Up to 260ft
 
-Price $13.99, 4.3 stars from 1958 Amazon reviews, score 80. 5K+ bought in past month.
+Price $14.99, 4.3 stars from 1958 Amazon reviews, score 80. 5K+ bought in past month.
 
 A backlit sensor whose app stores two years of data and doesn't need an account.
 
@@ -256,13 +256,13 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B0CQLD3TXR
 
 TempPro TempAir Bluetooth Thermometer Hygrometer, 260 ft Temperature Sensor
 
-Price $10.99, 4.3 stars from 982 Amazon reviews, score 80. 900+ bought in past month.
+Price $12.99, 4.3 stars from 982 Amazon reviews, score 80. 900+ bought in past month.
 
 A cheap, accurate sensor with two years of data logging.
 
 Pros:
 
-- $10.99
+- $12.99
 - ±0.5°F, ±2% RH
 - Auto-connects, 900+ bought in the past month
 
@@ -318,6 +318,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

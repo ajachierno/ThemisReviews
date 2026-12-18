@@ -2,7 +2,7 @@
 
 Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-doorbells.html  
 Data (JSON): https://themisreviews.com/wifi-doorbells.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
 ## Quick answer
 
-Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $89.99, 4.4 stars (2,423 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 - Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $44.99, 4.3 stars (2,245 reviews). A no-subscription battery doorbell with 8 GB of local storage.
@@ -31,7 +31,7 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 | 7 | [Ring Battery Doorbell 2K (newest)](https://www.amazon.com/dp/B0G2D1R15Q?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 11515 | 77 |  |
 | 8 | [Ring Wired Doorbell 2K (newest)](https://www.amazon.com/dp/B0FJJ66YZ1?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 3978 | 77 |  |
 | 9 | [Ring Wired Doorbell 4K Pro](https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.3 | 2193 | 77 |  |
-| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 2213 | 76 |  |
+| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $48.99 | 4.1 | 2213 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0F151GFYR
 
 Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam
 
-Price $49.99, 4.1 stars from 2213 Amazon reviews, score 76. 9K+ bought in past month.
+Price $48.99, 4.1 stars from 2213 Amazon reviews, score 76. 9K+ bought in past month.
 
 A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.
 
@@ -295,7 +295,7 @@ Pros:
 
 - Wired or battery
 - Apple Home, Alexa, and Google
-- $49.99, 9K+ bought last month
+- $48.99, 9K+ bought last month
 
 Cons:
 
@@ -338,6 +338,7 @@ Many cameras store clips in the cloud only with a monthly plan. Others record to
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Arlo Video Doorbell 2K (2nd gen) is now sold by a third-party seller at $49.99 (was $48.09); a con says so. Prices and ratings re-checked.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

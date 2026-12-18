@@ -2,7 +2,7 @@
 
 No-hub contact sensors that connect straight to your router.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-door-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 312 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 312 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Xinji Wi-Fi + Bluetooth door sensor](https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1), $11.99, 4.0 stars (312 reviews). The same idea with Bluetooth added for easier pairing, and a history log of every open and close.
 - Built-in Alarm: [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1), $25.99, 4.5 stars (1,085 reviews). The best-reviewed Wi-Fi door alarm here: a sensor that sounds on its own and sends Tuya app alerts, with three alarm or chime modes.
@@ -28,7 +28,7 @@ We pulled the Wi-Fi door and window sensors selling on Amazon and scored them on
 | 5 | [Gaoducash Wi-Fi door sensor](https://www.amazon.com/dp/B0CLTSX9DC?tag=themisreviews-20&linkCode=ll1) | $12.99 | 3.8 | 276 | 77 |  |
 | 6 | [KINGWANT Wi-Fi door chime with sensor](https://www.amazon.com/dp/B0GPW2KHRX?tag=themisreviews-20&linkCode=ll1) | $29.98 | 4.4 | 936 | 76 |  |
 | 7 | [Gaoducash Wi-Fi door sensor (2-pack)](https://www.amazon.com/dp/B0B76PR3X8?tag=themisreviews-20&linkCode=ll1) | $20.89 | 4.0 | 66 | 72 |  |
-| 8 | [SONOFF DW2 Wi-Fi](https://www.amazon.com/dp/B08P41B5JH?tag=themisreviews-20&linkCode=ll1) | $12.90 | 3.8 | 167 | 63 |  |
+| 8 | [SONOFF DW2 Wi-Fi](https://www.amazon.com/dp/B08P41B5JH?tag=themisreviews-20&linkCode=ll1) | $11.61 | 3.8 | 167 | 63 |  |
 | 9 | [XFOX Wi-Fi door and window sensor](https://www.amazon.com/dp/B0DSGWF7SR?tag=themisreviews-20&linkCode=ll1) | $28.99 | 3.7 | 13 | 61 |  |
 | 10 | [PGST Wi-Fi door alarm with siren](https://www.amazon.com/dp/B0G1H9MBDR?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.4 | 12 | 51 |  |
 
@@ -227,7 +227,7 @@ Review: https://themisreviews.com/wifi-door-sensors.html#B0B76PR3X8
 
 SONOFF DW2 Wi-Fi Wireless Door and Window Sensor, App Alerts, No Gateway Required, IFTTT
 
-Price $12.90, 3.8 stars from 167 Amazon reviews, score 63.
+Price $11.61, 3.8 stars from 167 Amazon reviews, score 63.
 
 SONOFF's no-gateway Wi-Fi sensor, which can grab a camera snapshot when a door opens.
 
@@ -318,6 +318,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices and ratings re-checked. The Xinji Wi-Fi + Bluetooth sensor is now sold by SENCKIT at the same $11.99. No new Wi-Fi sensor beat the current picks on rating and reviews.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

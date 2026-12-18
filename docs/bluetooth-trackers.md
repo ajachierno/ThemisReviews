@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $15.99, rated 4.5 stars from 774 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 774 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (774 reviews). An MFi-certified Find My four-pack with replaceable batteries for $15.99.
+- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (774 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 - Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,606 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
 - Best for Mixed Households: [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1), $33.15, 4.3 stars (787 reviews). A rechargeable tracker that works on either Apple's or Google's network, so it fits any phone.
 
@@ -25,8 +25,8 @@ We pulled the Bluetooth item trackers selling on Amazon and scored them on ratin
 | 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12606 | 90 | Best for Samsung |
 | 2 | [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1) | $33.15 | 4.3 | 787 | 87 | Best for Mixed Households |
 | 3 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.0 | 565 | 85 |  |
-| 4 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 774 | 84 | Best Budget |
-| 5 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.4 | 6515 | 83 |  |
+| 4 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 774 | 84 | Best Budget |
+| 5 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 6515 | 83 |  |
 | 6 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $24.65 | 4.0 | 1502 | 78 |  |
 | 7 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $19.98 | 4.2 | 17385 | 75 |  |
 | 8 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 17509 | 73 |  |
@@ -116,15 +116,15 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FVYDTHZ3
 
 Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67
 
-Price $15.99, 4.5 stars from 774 Amazon reviews, score 84. 1K+ bought in past month.
+Price $14.39, 4.5 stars from 774 Amazon reviews, score 84. 1K+ bought in past month.
 
-An MFi-certified Find My four-pack with replaceable batteries for $15.99.
+An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 
 Pros:
 
 - MFi certified
 - Replaceable battery
-- $15.99 for 4
+- $14.39 for 4
 
 Cons:
 
@@ -141,13 +141,13 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FSKPVR91
 
 UGREEN FineTrack Air Tracker Tags (iOS Only), 4-Pack, Works with Apple Find My
 
-Price $20.99, 4.4 stars from 6515 Amazon reviews, score 83. 10K+ bought in past month.
+Price $23.99, 4.4 stars from 6515 Amazon reviews, score 83. 10K+ bought in past month.
 
-Four Find My tags with longer battery life than an AirTag, for $20.99.
+Four Find My tags with longer battery life than an AirTag, for $23.99.
 
 Pros:
 
-- $20.99 for 4
+- $23.99 for 4
 - Replaceable battery up to 2 years
 - Built-in keyring hole
 - 10K+ bought in the past month
@@ -256,6 +256,7 @@ Mostly no. Trackers report to their phone network, not to Apple Home, Alexa, or 
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Ultrbeka Air Tracker Tag (4-pack).

@@ -2,7 +2,7 @@
 
 Wi-Fi security cameras with built-in floodlights for driveways and backyards, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-floodlight-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-floodlight-cameras.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-floodlight-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Floodlight Camera v2 at $74.95, rated 4.2 stars from 3,135 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Wyze Floodlight Camera v2 at $74.95, rated 4.2 stars from 3,135 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1), $74.95, 4.2 stars (3,135 reviews). Bright, sharp, and records around the clock to a microSD card for free.
 - Best Budget: [Tapo C615F Kit (solar pan-tilt floodlight)](https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1), $97.99, 4.3 stars (729 reviews). No wiring at all: a solar pan-tilt camera with a modest floodlight.
-- Best High-Resolution: [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1), $125.00, 4.2 stars (1,998 reviews). Wyze's Pro adds 2.5K video and three aimable light panels.
+- Best High-Resolution: [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1), $149.98, 4.2 stars (1,998 reviews). Wyze's Pro adds 2.5K video and three aimable light panels.
 
 We pulled the floodlight cameras on Amazon and scored them on rating, review volume, and features: video resolution, light brightness, local storage, and whether recordings need a subscription.
 
@@ -23,7 +23,7 @@ We pulled the floodlight cameras on Amazon and scored them on rating, review vol
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.2 | 3135 | 89 | Best Overall |
-| 2 | [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1) | $125.00 | 4.2 | 1998 | 89 | Best High-Resolution |
+| 2 | [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1) | $149.98 | 4.2 | 1998 | 89 | Best High-Resolution |
 | 3 | [Reolink Elite Floodlight Wi-Fi 4K](https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.0 | 87 | 88 |  |
 | 4 | [Tapo C615F Kit (solar pan-tilt floodlight)](https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1) | $97.99 | 4.3 | 729 | 87 | Best Budget |
 | 5 | [Reolink Solar Floodlight Camera](https://www.amazon.com/dp/B0GVSSP9JC?tag=themisreviews-20&linkCode=ll1) | $169.99 | 3.8 | 525 | 79 |  |
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-floodlight-cameras.html#B0C9W1K5Y8
 
 WYZE Floodlight Camera Pro, 2.5K HD Outdoor Security Camera 3000-Lumen LEDs
 
-Price $125.00, 4.2 stars from 1998 Amazon reviews, score 89. 1K+ bought in past month.
+Price $149.98, 4.2 stars from 1998 Amazon reviews, score 89. 1K+ bought in past month.
 
 Wyze's Pro adds 2.5K video and three aimable light panels.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $125.00
+- $149.98
 - 4.2 stars
 - Wyze app only
 
@@ -285,6 +285,7 @@ It depends on the brand. Ring and Arlo keep recorded video behind a plan; eufy, 
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Wyze Floodlight Camera v2. New Best Budget: Tapo C615F Kit (solar pan-tilt floodlight).
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

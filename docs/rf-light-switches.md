@@ -2,7 +2,7 @@
 
 Stick-on RF switches and receivers that add a light switch without running wires.
 
-Data captured 2026-12-16 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-light-switches.html  
 Data (JSON): https://themisreviews.com/rf-light-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/rf-light-switches.csv
 
 ## Quick answer
 
-Our top pick is the SURAIELEC Wireless light switch kit at $17.99, rated 4.5 stars from 1,437 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the SURAIELEC Wireless light switch kit at $17.99, rated 4.5 stars from 1,437 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,437 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
-- Best Budget: [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1), $14.99, 4.6 stars (2,510 reviews). DEWENWILS' higher-capacity kit, with a 15 A receiver for bigger fixtures.
+- Best Budget: [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1), $12.99, 4.6 stars (2,510 reviews). DEWENWILS' higher-capacity kit, with a 15 A receiver for bigger fixtures.
 - Best Battery-Free: [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1), $32.99, 4.6 stars (22 reviews). The press itself powers the switch, so there's no battery to replace. Good for bathrooms and spots you'll forget about.
 - Skip: Sunmerit Wireless dimmer switch kit. The listing can't keep its story straight about how this kit connects, and its own spec table rates it far below the loads it advertises.
 
@@ -24,10 +24,10 @@ These kits pair a battery or self-powered wall switch with a receiver wired in a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.5 | 1437 | 90 | Best Overall |
-| 2 | [SURAIELEC 3-way wireless switch kit](https://www.amazon.com/dp/B0CKMTSTQ5?tag=themisreviews-20&linkCode=ll1) | $24.69 | 4.3 | 301 | 82 |  |
+| 2 | [SURAIELEC 3-way wireless switch kit](https://www.amazon.com/dp/B0CKMTSTQ5?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.3 | 301 | 82 |  |
 | 3 | [treewell Wireless switch kit, decorator rocker](https://www.amazon.com/dp/B0FHKR3MFG?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.7 | 224 | 80 |  |
 | 4 | [treewell 3-way wireless switch kit](https://www.amazon.com/dp/B0FHJLT9RH?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.7 | 224 | 80 |  |
-| 5 | [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.6 | 2510 | 79 | Best Budget |
+| 5 | [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.6 | 2510 | 79 | Best Budget |
 | 6 | [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.8 | 224 | 79 |  |
 | 7 | [Thinkbee Wireless light switch kit](https://www.amazon.com/dp/B08SJKLCMZ?tag=themisreviews-20&linkCode=ll1) | $18.04 | 4.6 | 4007 | 78 |  |
 | 8 | [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.6 | 22 | 70 | Best Battery-Free |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/rf-light-switches.html#B09YHBHP8T
 
 3 Way Wireless Remote Light Switch Kit, No Wall Wiring
 
-Price $24.69, 4.3 stars from 301 Amazon reviews, score 82. 300+ bought in past month.
+Price $25.99, 4.3 stars from 301 Amazon reviews, score 82. 300+ bought in past month.
 
 The neatest way to add a second switch location. The receiver replaces your existing wall switch, and the wireless switch goes wherever you want the second one.
 
@@ -80,7 +80,7 @@ Pros:
 Cons:
 
 - Needs a neutral in the switch box
-- $24.69, the priciest battery kit here
+- $25.99, the priciest battery kit here
 - Frequency isn't listed
 
 Specs: in box: Rocker receiver + wireless switch; range: 100 ft; load: 15 A / 1,875 W; frequency: Not listed; power: Battery; neutral: Required
@@ -143,7 +143,7 @@ Review: https://themisreviews.com/rf-light-switches.html#B0FHJLT9RH
 
 DEWENWILS Wireless Light Switch Kit, No Wiring, 10A/1000W
 
-Price $14.99, 4.6 stars from 2510 Amazon reviews, score 79.
+Price $12.99, 4.6 stars from 2510 Amazon reviews, score 79.
 
 DEWENWILS' higher-capacity kit, with a 15 A receiver for bigger fixtures.
 
@@ -330,6 +330,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: New Best Budget: DEWENWILS 15A wireless switch kit. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Indoor-outdoor weather stations with wireless sensors, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: 433 MHz RF; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-weather-stations.html  
 Data (JSON): https://themisreviews.com/rf-weather-stations.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
 - Best Budget: [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (3,163 reviews). A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
-- Best Smart Home Station: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $127.49, 4.2 stars (580 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
+- Best Smart Home Station: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (580 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 
 We pulled the wireless home weather stations selling on Amazon and scored them on rating, review volume, and features: wind and rain sensing, color displays, and Wi-Fi uploads. Most use 433 MHz or 915 MHz sensors; the table shows what each listing states.
 
@@ -23,7 +23,7 @@ We pulled the wireless home weather stations selling on Amazon and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 13212 | 90 | Best Overall |
-| 2 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $127.49 | 4.2 | 580 | 88 | Best Smart Home Station |
+| 2 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 580 | 88 | Best Smart Home Station |
 | 3 | [AcuRite Iris 5-in-1 (01512MCB)](https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1) | $153.49 | 4.4 | 7170 | 83 |  |
 | 4 | [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.4 | 3163 | 80 | Best Budget |
 | 5 | [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 28915 | 79 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/rf-weather-stations.html#B01N5TEHLI
 
 Ambient Weather WS-1965 Wi-Fi Weather Station
 
-Price $127.49, 4.2 stars from 580 Amazon reviews, score 88. 500+ bought in past month.
+Price $119.99, 4.2 stars from 580 Amazon reviews, score 88. 500+ bought in past month.
 
 A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 
@@ -81,7 +81,7 @@ Pros:
 
 Cons:
 
-- $127.49
+- $119.99
 - 4.2 stars
 - Some features depend on Ambient Weather Network
 
@@ -283,6 +283,7 @@ The number of measurements the outdoor sensor takes: usually temperature, humidi
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon. Added Ambient Weather WS-2902, La Crosse Technology C85845-INT. Dropped Sainlogic Wi-Fi weather station (newer). New Best Overall: Ambient Weather WS-2902. New Best Smart Home Station: Ambient Weather WS-1965. Replaced the newer Sainlogic Wi-Fi station, whose review count fell from 66 to 29 and which ranked #63 in search, with the Ambient Weather WS-2902 ($169.99, 4.4 stars from 13,211 reviews). Added the La Crosse C85845 color forecast station ($68.91, 4.4 stars from 22,244 reviews, sold by Amazon). Other picks kept; prices and ratings re-checked.

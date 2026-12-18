@@ -2,7 +2,7 @@
 
 Garage door controllers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Matter; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-garage-openers.html  
 Data (JSON): https://themisreviews.com/matter-garage-openers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $40.16, rated 4.0 stars from 87 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $40.16, rated 4.0 stars from 87 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [SwitchBot Smart Garage Door Opener with Remote (Matter)](https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1), $40.16, 4.0 stars (87 reviews). The same controller plus a handheld remote for family members.
 - Best No-Wiring Install: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). Installs with your existing remote, so there's nothing to wire to the opener.

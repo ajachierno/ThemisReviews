@@ -2,7 +2,7 @@
 
 Hubs that run Matter devices, many with a Thread border router built in.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Matter; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-controllers.html  
 Data (JSON): https://themisreviews.com/matter-controllers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,777 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $119.99, 4.1 stars (1,777 reviews). The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.
 - Best Budget: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $59.49, 4.1 stars (453 reviews). An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.

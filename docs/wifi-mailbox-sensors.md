@@ -2,7 +2,7 @@
 
 Sensors that alert your phone when the mail arrives, ranked.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mailbox-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-mailbox-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-mailbox-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1), $32.99, 4.3 stars (729 reviews). Three kinds of alerts so nobody misses the mail.
 - Best Long-Range: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.98, 4.3 stars (1,587 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-17",
- "updated": "2026-12-13",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $42.90, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.98, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FMJH4DPN",
     "name": "SONOFF Dongle Max (Dongle-M)",
-    "price": 42.9,
+    "price": 39.98,
     "rating": 4.3,
     "reviews_count": 805,
     "reason": "A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.",
@@ -51,7 +51,7 @@
     "label": "Best Zigbee + Thread",
     "asin": "B0FMJD288B",
     "name": "SONOFF Dongle Plus MG24",
-    "price": 35.9,
+    "price": 33.38,
     "rating": 4.6,
     "reviews_count": 879,
     "reason": "SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.",
@@ -61,7 +61,7 @@
     "label": "Best No-Computer Hub",
     "asin": "B016H0QZ7I",
     "name": "Philips Hue Bridge",
-    "price": 55.0,
+    "price": 44.2,
     "rating": 4.5,
     "reviews_count": 11457,
     "reason": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
@@ -82,24 +82,24 @@
    "label": "Best Overall",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 42.9,
-   "why": "Highest score on the page (86): 4.3 stars from 805 reviews, $42.90.",
+   "price": 39.98,
+   "why": "Highest score on the page (86): 4.3 stars from 805 reviews, $39.98.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Zigbee + Thread",
    "asin": "B0FMJD288B",
    "name": "SONOFF Dongle Plus MG24",
-   "price": 35.9,
-   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 879 reviews, $35.90.",
+   "price": 33.38,
+   "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 879 reviews, $33.38.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best No-Computer Hub",
    "asin": "B016H0QZ7I",
    "name": "Philips Hue Bridge",
-   "price": 55.0,
-   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,457 reviews, $55.00.",
+   "price": 44.2,
+   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,457 reviews, $44.20.",
    "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -111,7 +111,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 42.9,
+   "price": 39.98,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 805,
@@ -138,7 +138,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$42.90",
+    "$39.98",
     "Network setup takes more work than a USB stick"
    ],
    "specs": {
@@ -164,7 +164,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 35.9,
+   "price": 33.38,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 879,
@@ -190,7 +190,7 @@
     "2K+ bought in the past month"
    ],
    "cons": [
-    "$35.90",
+    "$33.38",
     "Runs Zigbee or Thread, one at a time",
     "Needs a computer running hub software"
    ],
@@ -217,7 +217,7 @@
    "name": "Philips Hue Bridge, Smart Lighting Hub with Multi-Room and Out-of-Home Control, Matter-Compatible",
    "brand": "Philips Hue",
    "model": "Bridge",
-   "price": 55.0,
+   "price": 44.2,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 11457,
@@ -251,7 +251,7 @@
    "cons": [
     "Built for Hue lights and accessories, not a general Zigbee hub",
     "Up to 50 lights and accessories",
-    "$55.00"
+    "$44.20"
    ],
    "specs": {
     "type": "Hub",
@@ -481,7 +481,7 @@
    "name": "SONOFF Zigbee Bridge Pro Hub, ZigBee 3.0 Smart Gateway, APP Control and Multi-Device Management, Compatible with SONOFF Zigbee Devices",
    "brand": "SONOFF",
    "model": "Zigbee Bridge Pro",
-   "price": 24.9,
+   "price": 22.41,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 2823,
@@ -497,7 +497,7 @@
    "bought_last_month": "300+ bought in past month",
    "verdict": "A cheap app hub for SONOFF's own Zigbee devices, with local scenes and up to 128 devices.",
    "pros": [
-    "$24.90",
+    "$22.41",
     "Up to 128 devices",
     "Local scenes keep running when the internet is down",
     "2,823 reviews"
@@ -565,6 +565,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

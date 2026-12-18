@@ -2,7 +2,7 @@
 
 Motion and presence sensors that work with every major platform.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-motion-sensors.html  
 Data (JSON): https://themisreviews.com/matter-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.8 stars (204 reviews). A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
 - Best Budget: [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1), $26.99, 3.5 stars (693 reviews). Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.

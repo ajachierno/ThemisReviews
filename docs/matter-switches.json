@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-17",
- "updated": "2026-12-17",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 639 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 639 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0C2B6RSDX",
-    "name": "Tapo S505",
-    "price": 17.99,
+    "asin": "B0CC8NP7ZD",
+    "name": "Kasa KS205",
+    "price": 17.68,
     "rating": 4.6,
-    "reviews_count": 611,
-    "reason": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
-    "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 1230,
+    "reason": "Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.",
+    "amazon_url": "https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -77,11 +77,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0C2B6RSDX",
-   "name": "Tapo S505",
-   "price": 17.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $17.99 each): 4.6 stars from 611 reviews, $17.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0CC8NP7ZD",
+   "name": "Kasa KS205",
+   "price": 17.68,
+   "why": "Highest score (71) among the cheapest third of picks (up to $17.68 each): 4.6 stars from 1,230 reviews, $17.68.",
+   "amazon_url": "https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -262,12 +262,14 @@
    "name": "Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire",
    "brand": "Kasa",
    "model": "KS205",
-   "price": 21.58,
+   "price": 17.68,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1230,
    "score": 71,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -323,9 +325,7 @@
    "rating": 4.6,
    "reviews_count": 611,
    "score": 71,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -711,6 +711,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "New Best Budget: Kasa KS205.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [
