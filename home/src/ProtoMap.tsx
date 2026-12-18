@@ -38,34 +38,63 @@ export function ProtoMap({ active, setActive, system }: { active: string; setAct
   const lit = useMemo(() => new Set(pages.map((p) => p.type)), [pages])
   const inHouse = useMemo(() => [...lit].filter((t) => HOUSE_TYPES.has(t)).length, [lit])
 
+  // Attempt 0 lets three.js pick WebGPU; attempt 1 forces WebGL 2 on a fresh canvas (a canvas can't
+  // switch context types). Each attempt has a time limit, so a GPU that never answers can't leave
+  // the map on "Loading" forever.
+  const [attempt, setAttempt] = useState(0)
+
   // Load three.js only when the section gets close to the screen.
   useEffect(() => {
     const el = canvas.current
     if (!el) return
     let gone = false
-    const io = new IntersectionObserver(async ([e]) => {
-      if (!e.isIntersecting) return
-      io.disconnect()
+    const log = (msg: string) => console.info(`[protomap] ${msg} (${Math.round(performance.now())} ms)`)
+    const start = async () => {
       setState('loading')
-      try {
+      const forceWebGL = attempt > 0
+      log(`start, ${forceWebGL ? 'WebGL 2' : 'WebGPU if available'}`)
+      let timer = 0
+      const late = new Promise<never>((_, no) => { timer = window.setTimeout(() => no(new Error('timed out')), 7000) })
+      const made = (async () => {
         const { createScene } = await import('./protomap/scene.js')
-        const mobile = matchMedia('(max-width: 760px)').matches
-        const s = await createScene(el, labels.current!, {
-          mobile,
+        log('three.js loaded')
+        return createScene(el, labels.current!, {
+          mobile: matchMedia('(max-width: 760px)').matches,
           reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
           bg: 0x110f26,
+          forceWebGL,
           onPick: (t) => setPicked(t),
         })
+      })()
+      // If this attempt is abandoned (timed out, or the section unmounted) and the scene turns up
+      // later, shut it down so two renderers never run at once.
+      let stale = false
+      made.then((s) => { if (gone || stale) { log('late scene disposed'); s.dispose() } }, () => {})
+      try {
+        const s = await Promise.race([made, late])
         if (gone) return
         api.current = s
+        log(`ready on ${s.backend}`)
         setState('ready')
-      } catch {
-        setState('none') // no WebGPU or WebGL 2: the chips and cards below still work
+      } catch (err) {
+        if (gone) return
+        stale = true
+        log(`failed: ${(err as Error)?.message ?? err}`)
+        if (attempt === 0) setAttempt(1)
+        else setState('none') // no working WebGPU or WebGL 2: the chips and cards below still work
+      } finally {
+        clearTimeout(timer)
       }
-    }, { rootMargin: '400px' })
+    }
+    if (attempt > 0) { start(); return () => { gone = true } }
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return
+      io.disconnect()
+      start()
+    }, { rootMargin: '600px' })
     io.observe(el)
     return () => { gone = true; io.disconnect() }
-  }, [])
+  }, [attempt])
 
   useEffect(() => {
     api.current?.setProtocol(slug(active), lit)
@@ -87,7 +116,7 @@ export function ProtoMap({ active, setActive, system }: { active: string; setAct
         ))}
       </div>
       <div className={`pmap-stage ${state}`}>
-        <canvas ref={canvas} aria-hidden="true" />
+        <canvas key={attempt} ref={canvas} aria-hidden="true" />
         <div ref={labels} className="pmap-labels" aria-hidden="true" />
         <div className="pmap-info">
           <div className="pmap-info-h"><b>{active}</b><span>{how.shape} network</span></div>

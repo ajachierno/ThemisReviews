@@ -57,7 +57,8 @@ export const DEVICES = [
 
 export async function createScene(canvas, labelHost, opts) {
   const { mobile, reducedMotion, onPick, onHover } = opts
-  const renderer = new THREE.WebGPURenderer({ canvas, antialias: !mobile, alpha: true })
+  // forceWebGL: the second attempt, when WebGPU failed or never finished starting on this device
+  const renderer = new THREE.WebGPURenderer({ canvas, antialias: !mobile, alpha: true, forceWebGL: !!opts.forceWebGL })
   await renderer.init()
   const dpr = Math.min(window.devicePixelRatio || 1, mobile ? 1.5 : 2)
   renderer.setPixelRatio(dpr)
@@ -452,5 +453,9 @@ export async function createScene(canvas, labelHost, opts) {
     setProtocol,
     setType,
     backend: renderer.backend.isWebGPUBackend ? 'WebGPU' : 'WebGL 2',
+    dispose() {
+      renderer.setAnimationLoop(null)
+      renderer.dispose()
+    },
   }
 }

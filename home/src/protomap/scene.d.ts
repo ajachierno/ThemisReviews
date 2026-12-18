@@ -5,9 +5,10 @@ export interface SceneApi {
   setProtocol(proto: string | null, lit: Set<string>): void
   setType(type: string | null): void
   backend: string
+  dispose(): void
 }
 export function createScene(
   canvas: HTMLCanvasElement,
   labelHost: HTMLElement,
-  opts: { mobile: boolean; reducedMotion: boolean; bg?: number; onPick: (t: string) => void; onHover?: (t: string | null) => void },
+  opts: { mobile: boolean; reducedMotion: boolean; bg?: number; forceWebGL?: boolean; onPick: (t: string) => void; onHover?: (t: string | null) => void },
 ): Promise<SceneApi>
