@@ -141,6 +141,47 @@ const radiosFor = directProtocols
    classic home used), and to ./#compare for the protocol section. */
 export const protoSlug = (name: string) => name.toLowerCase().replace(/^wi-fi$/, 'wifi').replace(/[^a-z0-9]+/g, '-')
 
+/* The controller each protocol needs, from that protocol's hubs page (top 3
+   award picks). Wi-Fi has no entry: Wi-Fi devices join the router directly. */
+const CONTROLLERS: Record<string, { slug: string; note: string }> = {
+  'Z-Wave': { slug: 'z-wave-controllers', note: 'Z-Wave needs a controller: a hub, or a USB stick plugged into a Home Assistant box.' },
+  'Zigbee': { slug: 'zigbee-coordinators', note: 'Zigbee needs a coordinator: a hub like the Hue Bridge, or a USB dongle for Home Assistant or Zigbee2MQTT.' },
+  'Matter': { slug: 'matter-controllers', note: 'Matter needs a controller. A recent Apple, Google or Amazon speaker can do it, and a hub adds local control. Thread-based Matter devices also need a Thread border router.' },
+  'Thread': { slug: 'thread-border-routers', note: 'Thread devices reach your network through a border router. Some HomePod, Nest and Echo models already are one.' },
+  'Bluetooth': { slug: 'bluetooth-proxies', note: 'Bluetooth devices pair with a phone. To reach them from Home Assistant across the house, add an ESPHome Bluetooth proxy.' },
+  'Lutron Clear Connect': { slug: 'lutron-bridges', note: 'Caseta needs a Lutron Smart Bridge for the app, schedules and voice control. Pico remotes pair to dimmers without one.' },
+  '433 MHz RF': { slug: 'rf-bridges', note: '433 MHz devices pair with their own remote. To use them from a hub, add an RF bridge. SDR receivers only listen, so they read sensors but can\'t send.' },
+}
+const amazonUrl = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=themisreviews-20&linkCode=ll1`
+
+function Controllers({ name, system }: { name: string; system: string }) {
+  const c = CONTROLLERS[name]
+  const page = c && pageBySlug.get(c.slug)
+  if (!c || !page || !page.top.length) return null
+  return (
+    <div className="ctl">
+      <h4>Controllers</h4>
+      <p className="ctl-note">{c.note}</p>
+      <ul className="ctl-list">
+        {page.top.map((p) => (
+          <li key={p.asin}>
+            <a href={amazonUrl(p.asin)} target="_blank" rel="sponsored nofollow noopener">
+              <img src={p.image} alt={`${p.brand} ${p.model}`} loading="lazy" />
+              <span className="ctl-txt">
+                {p.awards?.[0] && <span className="ctl-award">{p.awards[0]}</span>}
+                <b>{p.brand} {p.model}</b>
+                <span className="ctl-meta"><span aria-hidden="true">★</span> {p.rating.toFixed(1)} ({p.reviews_count.toLocaleString()}) · {money(p.price)}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a className="ctl-all" href={rankUrl(c.slug, system)}>All {page.count} in our {name} {page.type.toLowerCase()} ranking →</a>
+      <p className="ctl-disclose">{ASSOCIATE} Prices are Amazon's as of {fmtDate(page.data_captured ?? data.captured)}.</p>
+    </div>
+  )
+}
+
 export function ProtocolDecision({ system }: { system: string }) {
   const [open, setOpen] = useState<string | null>(null)
   useEffect(() => {
@@ -191,6 +232,7 @@ export function ProtocolDecision({ system }: { system: string }) {
                   {row.slice(1).map((c, i) => <div key={i}><dt>{glanceHead[i + 1]}</dt><dd>{c}</dd></div>)}
                 </dl>
               )}
+              <Controllers name={name} system={system} />
               <button className="more-btn" aria-expanded={isOpen} aria-controls={`proto-body-${name.replace(/\W+/g, '-')}`} onClick={() => setOpen(isOpen ? null : name)}>{isOpen ? 'Hide' : 'Show'} what's good, what to watch, and all {n} rankings</button>
               {d && (
                 <div className="proto-body" id={`proto-body-${name.replace(/\W+/g, '-')}`} hidden={!isOpen}>
