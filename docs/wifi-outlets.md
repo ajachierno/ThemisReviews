@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P210M at $20.99, rated 4.4 stars from 453 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Tapo P210M at $20.99, rated 4.5 stars from 459 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (453 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
+- Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.5 stars (459 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
 - Best Budget: [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.3 stars (286 reviews). One of the cheapest two-socket smart outlets here, and tamper resistant.
-- Best With Energy Monitoring: [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1), $79.99, 4.6 stars (40 reviews). Six energy-monitoring outlets for about $13 each, without Matter.
-- Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $34.99, 4.6 stars (140 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
+- Best With Energy Monitoring: [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1), $79.99, 4.6 stars (41 reviews). Six energy-monitoring outlets for about $13 each, without Matter.
+- Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $34.99, 4.6 stars (144 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
 
 We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, review volume, and features: individually controlled sockets, USB ports, and tamper resistance.
 
@@ -23,15 +23,15 @@ We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.4 | 453 | 90 | Best Overall |
+| 1 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 459 | 90 | Best Overall |
 | 2 | [MOES In-wall outlet with USB-A and USB-C](https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 343 | 82 |  |
 | 3 | [BN-LINK In-wall outlet with USB-C](https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.4 | 473 | 81 |  |
-| 4 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 7839 | 78 |  |
-| 5 | [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 140 | 77 | Best for Apple Home |
-| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $18.89 | 4.4 | 1442 | 76 |  |
+| 4 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 7847 | 78 |  |
+| 5 | [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 144 | 77 | Best for Apple Home |
+| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $18.89 | 4.4 | 1445 | 76 |  |
 | 7 | [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 286 | 75 | Best Budget |
-| 8 | [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.6 | 40 | 75 | Best With Energy Monitoring |
-| 9 | [Geeni In-wall outlet (4-pack)](https://www.amazon.com/dp/B0FCZJ48JV?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 32 | 68 |  |
+| 8 | [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.6 | 41 | 75 | Best With Energy Monitoring |
+| 9 | [Geeni In-wall outlet (4-pack)](https://www.amazon.com/dp/B0FCZJ48JV?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 34 | 69 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Smart Plug, Wi-Fi in-Wall Outlet, P210M, Matter Compatible
 
-Price $20.99, 4.4 stars from 453 Amazon reviews, score 90. 2K+ bought in past month.
+Price $20.99, 4.5 stars from 459 Amazon reviews, score 90. 2K+ bought in past month.
 
 Energy monitoring and Matter in an in-wall outlet for $20.99.
 
@@ -54,8 +54,8 @@ Pros:
 Cons:
 
 - Neutral required
-- Only 453 reviews
-- 4.4 stars
+- Only 459 reviews
+- 4.5 stars
 
 Specs: controlled: 2, individually; extras: Energy monitoring; radio: 2.4 GHz Wi-Fi, Matter
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0DLLQR3K7
 
 MOES Smart in-Wall Outlet, USB-A, 15A, 2.4GHz WiFi, No Hub Required
 
-Price $20.99, 4.5 stars from 343 Amazon reviews, score 82. 50+ bought in past month.
+Price $20.99, 4.5 stars from 343 Amazon reviews, score 82.
 
 Smart sockets plus USB-A and USB-C ports you can switch from the app.
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B07KZSG2CT
 
 Kasa Smart Plug KP200, In-Wall Smart Home Wi-Fi Outlet
 
-Price $24.99, 4.6 stars from 7839 Amazon reviews, score 78. 4K+ bought in past month.
+Price $24.99, 4.6 stars from 7847 Amazon reviews, score 78.
 
 The proven in-wall outlet: two sockets you can name and control separately.
 
@@ -129,7 +129,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 Pros:
 
 - Each socket controlled separately
-- 4.6 stars from 7,839 reviews
+- 4.6 stars from 7,847 reviews
 - Away mode
 - Home Assistant integration
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B07N3CK3MM
 
 Leviton Decora Smart Outlet, 15A, Wi-Fi 2nd Gen, D215R-1RW, White
 
-Price $34.99, 4.6 stars from 140 Amazon reviews, score 77. 1K+ bought in past month.
+Price $34.99, 4.6 stars from 144 Amazon reviews, score 77. 1K+ bought in past month.
 
 A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
 
@@ -163,7 +163,7 @@ Pros:
 Cons:
 
 - One switched socket
-- Only 140 reviews
+- Only 144 reviews
 - Sold by a reseller
 
 Specs: controlled: 1 switched; extras: Sunrise/sunset schedules, vacation mode, Anywhere companion; radio: Wi-Fi
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0DR3BNNLM
 
 Amazon Basics Smart In-Wall Outlet, Wi-Fi, 15 A, 2 Individually Controlled Outlets, Works with Alexa
 
-Price $18.89, 4.4 stars from 1442 Amazon reviews, score 76. 500+ bought in past month.
+Price $18.89, 4.4 stars from 1445 Amazon reviews, score 76. 500+ bought in past month.
 
 Amazon's own in-wall outlet. It works with Alexa and nothing else.
 
@@ -185,7 +185,7 @@ Pros:
 
 - $18.89
 - Guided install video
-- 4.4 stars from 1,442 reviews
+- 4.4 stars from 1,445 reviews
 
 Cons:
 
@@ -229,7 +229,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0C741MSY2
 
 ELEGRP Smart In-Wall Wi-Fi Outlet with Energy Monitoring, UL Listed, Alexa and Google Assistant, 6-Pack
 
-Price $79.99, 4.6 stars from 40 Amazon reviews, score 75.
+Price $79.99, 4.6 stars from 41 Amazon reviews, score 75.
 
 Six energy-monitoring outlets for about $13 each, without Matter.
 
@@ -244,7 +244,7 @@ Pros:
 Cons:
 
 - Sold only as a 6-pack
-- Only 40 reviews
+- Only 41 reviews
 - Alexa and Google only
 
 Specs: controlled: 2, individually; extras: Energy monitoring, UL and cUL, 6-pack; radio: 2.4 GHz Wi-Fi
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0CBBN4K7Y
 
 Geeni Smart Wi-Fi in-Wall Outlet, Tamper & Fire Resistant, White, 4-Pack
 
-Price $59.99, 4.5 stars from 32 Amazon reviews, score 68. 100+ bought in past month.
+Price $59.99, 4.5 stars from 34 Amazon reviews, score 69. 100+ bought in past month.
 
 Four tamper-resistant smart outlets for $59.99, about $15 each.
 
@@ -270,7 +270,7 @@ Pros:
 
 Cons:
 
-- Only 32 reviews
+- Only 34 reviews
 - Neutral required
 - Geeni app
 

@@ -14,7 +14,7 @@
  },
  "product_type": "Smart locks",
  "data_captured": "2026-12-18",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,682 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,712 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Wyze Lock Bolt v2",
     "price": 64.98,
     "rating": 4.5,
-    "reviews_count": 1682,
+    "reviews_count": 1712,
     "reason": "A fast fingerprint lock with auto-lock and a USB-C emergency port, for $64.98.",
     "amazon_url": "https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Veise VE012W",
     "price": 53.98,
     "rating": 4.3,
-    "reviews_count": 903,
+    "reviews_count": 912,
     "reason": "The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.",
     "amazon_url": "https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Tapo DL110",
     "price": 109.93,
     "rating": 4.5,
-    "reviews_count": 897,
+    "reviews_count": 909,
     "reason": "A 4.5-star lock with a fast fingerprint reader and a rechargeable battery.",
     "amazon_url": "https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1"
    },
@@ -72,7 +72,7 @@
     "name": "Schlage Encode Plus",
     "price": 285.21,
     "rating": 4.0,
-    "reviews_count": 936,
+    "reviews_count": 940,
     "reason": "The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.",
     "amazon_url": "https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1"
    }
@@ -85,7 +85,7 @@
    "asin": "B0FD3WMV2T",
    "name": "Wyze Lock Bolt v2",
    "price": 64.98,
-   "why": "Highest score on the page (87): 4.5 stars from 1,682 reviews, $64.98.",
+   "why": "Highest score on the page (87): 4.5 stars from 1,712 reviews, $64.98.",
    "amazon_url": "https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -93,7 +93,7 @@
    "asin": "B0F6N86ZTM",
    "name": "Veise VE012W",
    "price": 53.98,
-   "why": "Highest score (85) among the cheapest third of picks (up to $79.97 each): 4.3 stars from 903 reviews, $53.98.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $79.97 each): 4.3 stars from 912 reviews, $53.98.",
    "amazon_url": "https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,7 +101,7 @@
    "asin": "B0DKQQ6Z7Q",
    "name": "Tapo DL110",
    "price": 109.93,
-   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 897 reviews, $109.93.",
+   "why": "Highest score (79) among picks marked Yes for Fingerprint reader: 4.5 stars from 909 reviews, $109.93.",
    "amazon_url": "https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B09RS1Z1ZN",
    "name": "Schlage Encode Plus",
    "price": 285.21,
-   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 936 reviews, $285.21.",
+   "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 940 reviews, $285.21.",
    "amazon_url": "https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -124,7 +124,7 @@
    "price": 64.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1682,
+   "reviews_count": 1712,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -147,7 +147,7 @@
    "cons": [
     "The listing doesn't mention Alexa or Google",
     "8 AA batteries last about 8 months",
-    "Only 1,682 reviews"
+    "Only 1,712 reviews"
    ],
    "specs": {
     "entry": "Fingerprint, app, code",
@@ -173,7 +173,7 @@
    "price": 53.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 903,
+   "reviews_count": 912,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -188,13 +188,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.",
    "pros": [
     "$53.98",
     "Fingerprint, 100 PINs, unlimited one-time codes",
     "Auto-lock",
-    "500+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "BHMA Grade 3",
@@ -225,7 +225,7 @@
    "price": 109.93,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 897,
+   "reviews_count": 909,
    "score": 79,
    "awards": [
     "Best Fingerprint"
@@ -237,10 +237,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A 4.5-star lock with a fast fingerprint reader and a rechargeable battery.",
    "pros": [
-    "4.5 stars from 897 reviews",
+    "4.5 stars from 909 reviews",
     "0.42-second fingerprint unlock, 100 prints",
     "Rechargeable battery rated for about a year"
    ],
@@ -273,7 +273,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4282,
+   "reviews_count": 4325,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -286,12 +286,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "7K+ bought in past month",
+   "bought_last_month": "6K+ bought in past month",
    "verdict": "A fingerprint lock with six ways in, for $89.99.",
    "pros": [
     "Fingerprint unlock in under a second",
     "Six unlock methods including Apple Watch",
-    "4,282 reviews, 7K+ bought in the past month"
+    "4,325 reviews, 6K+ bought in the past month"
    ],
    "cons": [
     "8 AA batteries last about 8 months",
@@ -322,7 +322,7 @@
    "price": 79.97,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1379,
+   "reviews_count": 1389,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -371,7 +371,7 @@
    "price": 285.21,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 936,
+   "reviews_count": 940,
    "score": 75,
    "awards": [
     "Best for iPhone"
@@ -424,7 +424,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 1568,
+   "reviews_count": 1581,
    "score": 71,
    "awards": [],
    "works_with": [],
@@ -470,8 +470,8 @@
    "model": "DL100",
    "price": 59.49,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 725,
+   "rating": 4.4,
+   "reviews_count": 740,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -488,7 +488,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "One of the cheapest Wi-Fi deadbolts here, with tactile buttons and SmartThings support.",
    "pros": [
-    "$59.49 with 4.5 stars",
+    "$59.49 with 4.4 stars",
     "Works with Alexa, Google, and SmartThings",
     "Voice unlock requires a PIN",
     "1K+ bought in the past month"
@@ -522,7 +522,7 @@
    "price": 229.31,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 16784,
+   "reviews_count": 16794,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -536,10 +536,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The best-selling Wi-Fi lock for good reason: tough, well rated, and no hub needed.",
    "pros": [
-    "16,784 reviews, 3K+ bought in the past month",
+    "16,794 reviews, 2K+ bought in the past month",
     "Highest residential BHMA rating for security, durability, and finish, per the listing",
     "Up to 100 access codes and a built-in alarm",
     "Sold by Amazon"
@@ -573,7 +573,7 @@
    "price": 120.77,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 5353,
+   "reviews_count": 5356,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -591,7 +591,7 @@
    "pros": [
     "Up to 250 access codes",
     "Geofence auto-unlock as you arrive",
-    "5,353 reviews, sold by Amazon"
+    "5,356 reviews, sold by Amazon"
    ],
    "cons": [
     "3.9 stars",
@@ -630,6 +630,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

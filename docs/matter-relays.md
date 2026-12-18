@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-relays.csv
 
 ## Quick answer
 
-Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,005 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,034 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,005 reviews). Two metered channels on Matter, with the most reviews of any multi-channel relay here.
-- Best With Power Metering: [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1), $9.44, 4.4 stars (617 reviews). A metered Matter relay that also extends SwitchBot's Bluetooth range.
-- Best Dry Contact: [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1), $27.99, 4.4 stars (54 reviews). A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
+- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,034 reviews). Two metered channels on Matter, with the most reviews of any multi-channel relay here.
+- Best With Power Metering: [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1), $9.44, 4.4 stars (554 reviews). A metered Matter relay that also extends SwitchBot's Bluetooth range.
+- Best Dry Contact: [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1), $27.99, 4.5 stars (59 reviews). A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
 
 We pulled the relays and in-wall modules on Amazon whose listings name Matter and scored them on rating, review volume, and features.
 
@@ -22,11 +22,11 @@ We pulled the relays and in-wall modules on Amazon whose listings name Matter an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1005 | 91 | Best Overall |
-| 2 | [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1) | $9.44 | 4.4 | 617 | 85 | Best With Power Metering |
-| 3 | [SONOFF MINIR4M](https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1) | $12.90 | 4.6 | 575 | 79 |  |
-| 4 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 54 | 79 | Best Dry Contact |
-| 5 | [SwitchBot Relay Switch (Matter via hub)](https://www.amazon.com/dp/B0DNQ7QB16?tag=themisreviews-20&linkCode=ll1) | $8.39 | 4.4 | 251 | 77 |  |
+| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1034 | 91 | Best Overall |
+| 2 | [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1) | $9.44 | 4.4 | 554 | 85 | Best With Power Metering |
+| 3 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 59 | 80 | Best Dry Contact |
+| 4 | [SONOFF MINIR4M](https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1) | $12.90 | 4.6 | 593 | 79 |  |
+| 5 | [SwitchBot Relay Switch (Matter via hub)](https://www.amazon.com/dp/B0DNQ7QB16?tag=themisreviews-20&linkCode=ll1) | $8.39 | 4.4 | 252 | 77 |  |
 | 6 | [RODOT Matter mini relay (2-pack)](https://www.amazon.com/dp/B0CNCHW258?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.0 | 29 | 63 |  |
 | 7 | [TALTBREX Matter relay module](https://www.amazon.com/dp/B0CLZGLY8Q?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 14 | 62 |  |
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel
 
-Price $38.99, 4.6 stars from 1005 Amazon reviews, score 91. 100+ bought in past month.
+Price $38.99, 4.6 stars from 1034 Amazon reviews, score 91. 100+ bought in past month.
 
 Two metered channels on Matter, with the most reviews of any multi-channel relay here.
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/matter-relays.html#B0DZJ1W814
 
 SwitchBot Relay Switch 1PM, Wi-Fi and Bluetooth, Power-Measuring Relay Module, 16 A
 
-Price $9.44, 4.4 stars from 617 Amazon reviews, score 85. 50+ bought in past month.
+Price $9.44, 4.4 stars from 554 Amazon reviews, score 85. 50+ bought in past month.
 
 A metered Matter relay that also extends SwitchBot's Bluetooth range.
 
@@ -77,7 +77,7 @@ Pros:
 
 Cons:
 
-- Only 617 reviews
+- Only 554 reviews
 - Load rating isn't in the bullets
 - Sold by SwitchBot
 
@@ -86,39 +86,11 @@ Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi, Bluetooth, Mat
 Buy on Amazon: https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0DNQ9DKBV
 
-### 3. SONOFF MINIR4M
-
-SONOFF MINIR4M Matter Smart Switch Module, Wi-Fi, Neutral Required, 1-Pack
-
-Price $12.90, 4.6 stars from 575 Amazon reviews, score 79.
-
-One of the cheapest Matter relays here, with a detached mode for smart bulbs behind a wall switch.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Matter certified
-- Detach mode keeps smart bulbs powered
-- Works with momentary, latching, and SPDT switches
-- $12.90
-
-Cons:
-
-- Load rating isn't in the bullets
-- Neutral required
-- Only 575 reviews
-
-Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi (Matter certified); extras: Detach relay mode, many switch types
-
-Buy on Amazon: https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-relays.html#B0DF1T9V3G
-
-### 4. Shelly 1 Gen4 (Best Dry Contact)
+### 3. Shelly 1 Gen4 (Best Dry Contact)
 
 Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact
 
-Price $27.99, 4.4 stars from 54 Amazon reviews, score 79. 2K+ bought in past month.
+Price $27.99, 4.5 stars from 59 Amazon reviews, score 80. 2K+ bought in past month.
 
 A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
 
@@ -141,11 +113,39 @@ Specs: channels: 1; rating: 15 A dry contact; radios: Matter, Wi-Fi, Zigbee; ext
 Buy on Amazon: https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0H8YW595V
 
+### 4. SONOFF MINIR4M
+
+SONOFF MINIR4M Matter Smart Switch Module, Wi-Fi, Neutral Required, 1-Pack
+
+Price $12.90, 4.6 stars from 593 Amazon reviews, score 79. 50+ bought in past month.
+
+One of the cheapest Matter relays here, with a detached mode for smart bulbs behind a wall switch.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Matter certified
+- Detach mode keeps smart bulbs powered
+- Works with momentary, latching, and SPDT switches
+- $12.90
+
+Cons:
+
+- Load rating isn't in the bullets
+- Neutral required
+- Only 593 reviews
+
+Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi (Matter certified); extras: Detach relay mode, many switch types
+
+Buy on Amazon: https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-relays.html#B0DF1T9V3G
+
 ### 5. SwitchBot Relay Switch (Matter via hub)
 
 SwitchBot Wi-Fi Relay Switch with Dry Contact, Power Measuring, Matter via Hub, 16 A
 
-Price $8.39, 4.4 stars from 251 Amazon reviews, score 77. 50+ bought in past month.
+Price $8.39, 4.4 stars from 252 Amazon reviews, score 77. 50+ bought in past month.
 
 A cheaper SwitchBot relay; Wi-Fi works alone, but Matter needs a SwitchBot hub.
 
@@ -160,7 +160,7 @@ Pros:
 Cons:
 
 - Matter needs a SwitchBot hub, per the title
-- Only 251 reviews
+- Only 252 reviews
 - 4.4 stars
 
 Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi, Bluetooth; Matter through a SwitchBot hub; extras: Power measuring
@@ -238,6 +238,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

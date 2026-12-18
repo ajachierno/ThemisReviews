@@ -14,7 +14,7 @@
  },
  "product_type": "Mailbox sensors",
  "data_captured": "2026-12-18",
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 729 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 730 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Bistee WiFi Mail Chime",
     "price": 32.99,
     "rating": 4.3,
-    "reviews_count": 729,
+    "reviews_count": 730,
     "reason": "Three kinds of alerts so nobody misses the mail.",
     "amazon_url": "https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "X-Sense Smart Mailbox Alarm",
     "price": 29.98,
     "rating": 4.3,
-    "reviews_count": 1587,
+    "reviews_count": 1595,
     "reason": "The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.",
     "amazon_url": "https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "asin": "B0H25CFN1Y",
    "name": "Bistee WiFi Mail Chime",
    "price": 32.99,
-   "why": "Highest score on the page (87): 4.3 stars from 729 reviews, $32.99.",
+   "why": "Highest score on the page (87): 4.3 stars from 730 reviews, $32.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,7 +74,7 @@
    "asin": "B0CPLQ16K7",
    "name": "X-Sense Smart Mailbox Alarm",
    "price": 29.98,
-   "why": "Highest score (76) among picks marked Yes for Range: 4.3 stars from 1,587 reviews, $29.98.",
+   "why": "Highest score (76) among picks marked Yes for Range: 4.3 stars from 1,595 reviews, $29.98.",
    "amazon_url": "https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 729,
+   "reviews_count": 730,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -106,7 +106,7 @@
    "pros": [
     "App, light, and sound alerts",
     "IP65",
-    "729 reviews"
+    "730 reviews"
    ],
    "cons": [
     "4.3 stars",
@@ -138,7 +138,7 @@
    "price": 29.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1587,
+   "reviews_count": 1595,
    "score": 76,
    "awards": [
     "Best Long-Range"
@@ -150,10 +150,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.",
    "pros": [
-    "1,587 reviews",
+    "1,595 reviews",
     "Base station included",
     "$29.98"
    ],
@@ -233,9 +233,9 @@
    "model": "WiFi Mailbox Alert with LoRa",
    "price": 38.99,
    "currency": "USD",
-   "rating": 2.9,
-   "reviews_count": 34,
-   "score": 64,
+   "rating": 3.0,
+   "reviews_count": 35,
+   "score": 65,
    "awards": [],
    "works_with": [],
    "works_with_note": "Companion app",
@@ -252,8 +252,8 @@
     "Adjustable chime volume"
    ],
    "cons": [
-    "2.9 stars",
-    "Only 34 reviews",
+    "3.0 stars",
+    "Only 35 reviews",
     "$38.99"
    ],
    "specs": {
@@ -336,6 +336,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

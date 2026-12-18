@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,505 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -58,14 +58,7 @@
     "amazon_url": "https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1"
    }
   ],
-  "avoid": [
-   {
-    "asin": "B0D817K9TL",
-    "name": "Eve Weather (Matter), reseller listing",
-    "reason": "This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.",
-    "amazon_url": "https://www.amazon.com/dp/B0D817K9TL?tag=themisreviews-20&linkCode=ll1"
-   }
-  ]
+  "avoid": []
  },
  "awards": [
   {
@@ -173,7 +166,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": null,
    "verdict": "An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.",
    "pros": [
     "Outdoor rated",
@@ -291,7 +284,7 @@
     "LCD display"
    ],
    "cons": [
-    "Only 32 reviews",
+    "Only 33 reviews",
     "Unknown brand",
     "Indoor only"
    ],
@@ -366,38 +359,7 @@
    "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0DB8TJ2HH"
   }
  ],
- "avoid": [
-  {
-   "asin": "B0D817K9TL",
-   "name": "Eve Weather (Matter) - weather station connected with temperature, humidity, weather trend, IPX4 water resistance, voice command access with Google/Alexa/Siri, requires hub",
-   "brand": "Eve",
-   "model": "Weather (Matter), reseller listing",
-   "price": 140.85,
-   "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 161,
-   "flag": "Same sensor, about $69 more",
-   "verdict": "This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.",
-   "reasons": [
-    "Listed at $104.98; the other Eve Weather (Matter) listing was $64.95 on the same day.",
-    "Sold by a third-party reseller.",
-    "3.6 stars from 161 reviews."
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "bought_last_month": null,
-   "image": "https://m.media-amazon.com/images/I/71IPHw5UH2L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D817K9TL?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-temperature-sensors.html#avoid-B0D817K9TL"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "Why a Matter temperature sensor?",
@@ -413,6 +375,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Removed Eve Weather (Matter), reseller listing from the avoid list."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

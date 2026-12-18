@@ -39,10 +39,36 @@
     }
   ],
   "awards": [
-    {"label": "Best SDR Receiver", "kind": "overall", "rule": {"type": "feature", "key": "antenna"}},
-    {"label": "Best Budget SDR", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best RF Bridge", "kind": "special", "rule": {"type": "feature", "key": "sends"}},
-    {"label": "Best Premium SDR", "kind": "premium", "rule": {"type": "premium"}}
+    {
+      "label": "Best SDR Receiver",
+      "kind": "overall",
+      "rule": {
+        "type": "feature",
+        "key": "antenna"
+      }
+    },
+    {
+      "label": "Best Budget SDR",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best RF Bridge",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "sends"
+      }
+    },
+    {
+      "label": "Best Premium SDR",
+      "kind": "premium",
+      "rule": {
+        "type": "premium"
+      }
+    }
   ],
   "products": [
     {
@@ -66,7 +92,7 @@
       "verdict": "The V3 dongle by itself, for when you already have an antenna.",
       "pros": [
         "$37.95",
-        "4.6 stars, 500+ bought in the past month",
+        "4.6 stars, 400+ bought in the past month",
         "Aluminum case"
       ],
       "cons": [
@@ -193,7 +219,7 @@
         "Telescopic antenna included"
       ],
       "cons": [
-        "Only 357 reviews",
+        "Only 358 reviews",
         "MCX antenna connector",
         "$47.95"
       ]

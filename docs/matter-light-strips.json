@@ -14,7 +14,7 @@
  },
  "product_type": "Light strips",
  "data_captured": "2026-12-18",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 101 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 116 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Govee COB Strip Lights 2 32.8 ft",
     "price": 134.99,
     "rating": 4.5,
-    "reviews_count": 101,
+    "reviews_count": 116,
     "reason": "Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.",
     "amazon_url": "https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "SwitchBot LED Strip Light 16.4 ft (Matter)",
     "price": 29.99,
     "rating": 4.4,
-    "reviews_count": 329,
+    "reviews_count": 331,
     "reason": "A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.",
     "amazon_url": "https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Govee RGBIC Neon 32.8 ft (Matter)",
     "price": 105.99,
     "rating": 4.6,
-    "reviews_count": 1366,
+    "reviews_count": 1374,
     "reason": "A long Matter strip with smooth neon light and plenty of effects.",
     "amazon_url": "https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0H6MDZC4R",
    "name": "Govee COB Strip Lights 2 32.8 ft",
    "price": 134.99,
-   "why": "Highest score on the page (96): 4.5 stars from 101 reviews, $134.99.",
+   "why": "Highest score on the page (96): 4.5 stars from 116 reviews, $134.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0FQ5GXB6H",
    "name": "SwitchBot LED Strip Light 16.4 ft (Matter)",
    "price": 29.99,
-   "why": "Highest score (90) among the cheapest third of picks (up to $39.98 each): 4.4 stars from 329 reviews, $29.99.",
+   "why": "Highest score (90) among the cheapest third of picks (up to $39.98 each): 4.4 stars from 331 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0DL9G5F5R",
    "name": "Govee RGBIC Neon 32.8 ft (Matter)",
    "price": 105.99,
-   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,366 reviews, $105.99.",
+   "why": "Highest score (89) among the priciest third of picks: 4.6 stars from 1,374 reviews, $105.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 134.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 101,
+   "reviews_count": 116,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -137,7 +137,7 @@
    ],
    "cons": [
     "$134.99",
-    "Only 101 reviews",
+    "Only 116 reviews",
     "New model"
    ],
    "specs": {
@@ -164,7 +164,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 329,
+   "reviews_count": 331,
    "score": 90,
    "awards": [
     "Best Budget"
@@ -192,7 +192,7 @@
     "$29.99"
    ],
    "cons": [
-    "Only 329 reviews",
+    "Only 331 reviews",
     "Matter control needs a hub such as an Apple TV or Nest"
    ],
    "specs": {
@@ -219,7 +219,7 @@
    "price": 105.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1366,
+   "reviews_count": 1374,
    "score": 89,
    "awards": [
     "Best Premium"
@@ -245,7 +245,7 @@
     "Matter, Alexa, and Google",
     "32.8 ft of soft neon",
     "64 preset effects",
-    "4.6 stars from 1,366 reviews"
+    "4.6 stars from 1,374 reviews"
    ],
    "cons": [
     "$105.99",
@@ -276,7 +276,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 662,
+   "reviews_count": 666,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -303,7 +303,7 @@
    ],
    "cons": [
     "6.56 ft",
-    "Only 662 reviews",
+    "Only 666 reviews",
     "Exposed LEDs, no diffuser"
    ],
    "specs": {
@@ -329,9 +329,9 @@
    "model": "Lightstrip 20 ft",
    "price": 39.98,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 60,
-   "score": 75,
+   "rating": 3.8,
+   "reviews_count": 65,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -356,8 +356,8 @@
     "Sold by LIFX"
    ],
    "cons": [
-    "Only 60 reviews",
-    "3.9 stars",
+    "Only 65 reviews",
+    "3.8 stars",
     "One color at a time"
    ],
    "specs": {
@@ -392,6 +392,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/matter-power-strips.csv
 Our top pick is the Tapo P316M at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [Tapo P316M](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (388 reviews). The clear pick: six smart outlets that each report their own energy use.
-- Best for Charging: [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1), $35.99, 3.9 stars (71 reviews). A basic four-outlet Matter strip with USB-C.
+- Best for Charging: [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1), $35.99, 3.9 stars (72 reviews). A basic four-outlet Matter strip with USB-C.
 
 We pulled the smart power strips on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ We pulled the smart power strips on Amazon whose listings name Matter support an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P316M](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 388 | 90 | Best Overall |
-| 2 | [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.9 | 71 | 65 | Best for Charging |
+| 2 | [UseeLink Matter Smart Power Strip](https://www.amazon.com/dp/B0DYD7FKKB?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.9 | 72 | 65 | Best for Charging |
 | 3 | [Jinvoo Matter Smart Power Strip](https://www.amazon.com/dp/B0H8Q1KJ13?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 8 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -41,7 +41,7 @@ Pros:
 
 - Per-outlet energy monitoring
 - Sold by Amazon
-- 4.5 stars
+- 4.6 stars
 
 Cons:
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/matter-power-strips.html#B0F5LNYTR7
 
 Matter Smart Power Strip with 4 Individually Controlled Outlets, Apple HomeKit, Alexa, Google Assistant
 
-Price $35.99, 3.9 stars from 71 Amazon reviews, score 65. 50+ bought in past month.
+Price $35.99, 3.9 stars from 72 Amazon reviews, score 65. 50+ bought in past month.
 
 A basic four-outlet Matter strip with USB-C.
 
@@ -73,7 +73,7 @@ Pros:
 Cons:
 
 - 3.9 stars
-- Only 71 reviews
+- Only 72 reviews
 - Surge protection isn't in the bullets
 
 Specs: outlets: 4, individually controlled; usb: 2 USB + 2 USB-C; energy: Not stated in bullets; extras: Flat extension cord
@@ -124,6 +124,7 @@ On most smart strips, yes: each outlet appears as its own switch in the app and 
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

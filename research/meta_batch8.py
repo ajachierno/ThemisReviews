@@ -88,7 +88,7 @@ PAGES = {
         "Wi-Fi monitors for PM2.5, CO2, VOCs, and radon, ranked from live Amazon data.",
         "We pulled the smart indoor air quality monitors selling on Amazon and scored them on rating, review volume, and features: real NDIR CO2 sensors, PM2.5, radon, and smart home support.",
         5000, AIR_GUIDE),
-    "wifi-water-valves": _p("water-valves", "Water shutoff valves", "valve", "The 10 Best Smart Water Shutoff Valves",
+    "wifi-water-valves": _p("water-valves", "Water shutoff valves", "valve", "The Best Smart Water Shutoff Valves",
         "Automatic main water shutoffs and valve robots, ranked from live Amazon data.",
         "We pulled the smart water shutoff valves selling on Amazon and scored them on rating, review volume, and features: leak sensors in the box, flow monitoring, and DIY installation. Some kits use their own long-range radio to a Wi-Fi hub; the table shows which.",
         2500, VALVE_GUIDE),

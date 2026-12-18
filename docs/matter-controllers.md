@@ -221,7 +221,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars
+- 3.9 stars
 - $219.95
 - A Thread border router isn't listed
 

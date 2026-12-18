@@ -2,7 +2,7 @@
 
 Z-Wave deadbolts for hub-based smart homes, ranked from live Amazon data.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-locks.html  
 Data (JSON): https://themisreviews.com/z-wave-door-locks.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/z-wave-door-locks.csv
 
 ## Quick answer
 
-Our top pick is the Kwikset HomeConnect 620 at $114.00, rated 4.1 stars from 388 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the Kwikset HomeConnect 918 at $213.00, rated 4.1 stars from 91 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1), $114.00, 4.1 stars (388 reviews). The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
-- Best Budget: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $139.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
-- Best Long Range: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $213.00, 4.0 stars (90 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
-- Best Fingerprint: [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1), $229.99, 3.4 stars (57 reviews). Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
+- Best Overall: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $213.00, 4.1 stars (91 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
+- Best Budget: [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1), $114.00, 4.1 stars (393 reviews). The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
+- Best Long Range: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $139.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
+- Best Fingerprint: [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1), $229.99, 3.5 stars (60 reviews). Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
 
 We pulled the Z-Wave smart locks selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, fingerprint readers, and touchscreens. Z-Wave locks need a Z-Wave hub.
 
@@ -23,22 +23,49 @@ We pulled the Z-Wave smart locks selling on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1) | $114.00 | 4.1 | 388 | 74 | Best Overall |
-| 2 | [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1) | $213.00 | 4.0 | 90 | 74 | Best Long Range |
-| 3 | [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 64 | 74 | Best Budget |
-| 4 | [Yale Assure Lock Touchscreen (Z-Wave)](https://www.amazon.com/dp/B07XHNZH2W?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 225 | 73 |  |
-| 5 | [Schlage Connect (Camelot trim)](https://www.amazon.com/dp/B07KQPQMXS?tag=themisreviews-20&linkCode=ll1) | $174.99 | 4.1 | 5477 | 72 |  |
+| 1 | [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1) | $213.00 | 4.1 | 91 | 75 | Best Overall |
+| 2 | [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1) | $114.00 | 4.1 | 393 | 74 | Best Budget |
+| 3 | [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 64 | 74 | Best Long Range |
+| 4 | [Yale Assure Lock Touchscreen (Z-Wave)](https://www.amazon.com/dp/B07XHNZH2W?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 226 | 73 |  |
+| 5 | [Schlage Connect (Camelot trim)](https://www.amazon.com/dp/B07KQPQMXS?tag=themisreviews-20&linkCode=ll1) | $213.00 | 4.1 | 5477 | 72 |  |
 | 6 | [Yale Assure Lock 2 Touchscreen (Z-Wave)](https://www.amazon.com/dp/B0BMSVX3Z2?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 38 | 70 |  |
-| 7 | [Kwikset SmartCode 912](https://www.amazon.com/dp/B07DXK99YS?tag=themisreviews-20&linkCode=ll1) | $193.33 | 4.3 | 663 | 69 |  |
-| 8 | [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1) | $229.99 | 3.4 | 57 | 66 | Best Fingerprint |
+| 7 | [Kwikset SmartCode 912](https://www.amazon.com/dp/B07DXK99YS?tag=themisreviews-20&linkCode=ll1) | $193.33 | 4.3 | 661 | 69 |  |
+| 8 | [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1) | $229.99 | 3.5 | 60 | 67 | Best Fingerprint |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Kwikset HomeConnect 620 (Best Overall)
+### 1. Kwikset HomeConnect 918 (Best Overall)
+
+Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black
+
+Price $213.00, 4.1 stars from 91 Amazon reviews, score 75. 200+ bought in past month.
+
+Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Touchscreen keypad
+- Z-Wave Long Range
+- 200+ bought in the past month, sold by Amazon
+
+Cons:
+
+- $213.00
+- Only 91 reviews
+- Needs a Z-Wave hub
+
+Specs: series: 700 Series; entry: Touchscreen; key: Not stated in bullets; extras: Contemporary design
+
+Buy on Amazon: https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-door-locks.html#B0DTBJJ8KR
+
+### 2. Kwikset HomeConnect 620 (Best Budget)
 
 Kwikset HomeConnect 620 Z-Wave Long Range Keypad Smart Lock, Ring Alarm Compatible, Satin Nickel
 
-Price $114.00, 4.1 stars from 388 Amazon reviews, score 74.
+Price $114.00, 4.1 stars from 393 Amazon reviews, score 74.
 
 The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
 
@@ -60,34 +87,7 @@ Specs: series: 700 Series; entry: Keypad; key: Not stated in bullets; extras: Cu
 Buy on Amazon: https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-door-locks.html#B0DWGXFS8H
 
-### 2. Kwikset HomeConnect 918 (Best Long Range)
-
-Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black
-
-Price $213.00, 4.0 stars from 90 Amazon reviews, score 74. 200+ bought in past month.
-
-Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Touchscreen keypad
-- Z-Wave Long Range
-- 200+ bought in the past month, sold by Amazon
-
-Cons:
-
-- $213.00
-- Only 90 reviews
-- Needs a Z-Wave hub
-
-Specs: series: 700 Series; entry: Touchscreen; key: Not stated in bullets; extras: Contemporary design
-
-Buy on Amazon: https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-door-locks.html#B0DTBJJ8KR
-
-### 3. ULTRALOQ Bolt Z-Wave (Best Budget)
+### 3. ULTRALOQ Bolt Z-Wave (Best Long Range)
 
 ULTRALOQ Bolt Z-Wave Deadbolt Smart Lock with 800 Series Z-Wave Long Range
 
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/z-wave-door-locks.html#B0GT9NHTNB
 
 Yale Assure Lock Touchscreen Deadbolt with Z-Wave, Black Suede
 
-Price $229.99, 4.2 stars from 225 Amazon reviews, score 73. 50+ bought in past month.
+Price $229.99, 4.2 stars from 226 Amazon reviews, score 73. 50+ bought in past month.
 
 Yale's original Assure touchscreen with Z-Wave, guaranteed to fit standard doors.
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/z-wave-door-locks.html#B07XHNZH2W
 
 Schlage Connect Smart Deadbolt Lock with Camelot Trim, Satin Nickel
 
-Price $174.99, 4.1 stars from 5477 Amazon reviews, score 72.
+Price $213.00, 4.1 stars from 5477 Amazon reviews, score 72.
 
 The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.
 
@@ -160,7 +160,7 @@ Pros:
 
 Cons:
 
-- $174.99
+- $213.00
 - No Long Range
 - Only 4 left in stock at capture time
 
@@ -200,7 +200,7 @@ Review: https://themisreviews.com/z-wave-door-locks.html#B0BMSVX3Z2
 
 Kwikset SmartCode 912 Z-Wave Plus Keypad Lever Deadbolt Lock with SmartKey Security, Satin Nickel
 
-Price $193.33, 4.3 stars from 663 Amazon reviews, score 69. 50+ bought in past month.
+Price $193.33, 4.3 stars from 661 Amazon reviews, score 69. 100+ bought in past month.
 
 A keypad deadbolt that comes with a matching lever handle, for doors where you want the set to match.
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/z-wave-door-locks.html#B07DXK99YS
 
 Yale Assure Lock 2 Touch Z-Wave Deadbolt Smart Lock, Keyless Fingerprint
 
-Price $229.99, 3.4 stars from 57 Amazon reviews, score 66. 50+ bought in past month.
+Price $229.99, 3.5 stars from 60 Amazon reviews, score 67. 50+ bought in past month.
 
 Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
 
@@ -242,9 +242,9 @@ Pros:
 
 Cons:
 
-- 3.4 stars
+- 3.5 stars
 - $229.99
-- Only 57 reviews
+- Only 60 reviews
 
 Specs: series: Z-Wave; entry: Fingerprint, keypad, Auto-Unlock; key: Not stated in bullets; extras: Scheduled and expiring codes
 
@@ -267,6 +267,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

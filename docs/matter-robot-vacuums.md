@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 69 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 70 Amazon reviews (prices checked Dec 18, 2026).
 
-- Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (69 reviews). The K11+ with twice the suction, for pet hair in small apartments.
+- Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (70 reviews). The K11+ with twice the suction, for pet hair in small apartments.
 - Best High-Suction: [ECOVACS DEEBOT T50 MAX PRO OMNI](https://www.amazon.com/dp/B0DR8W5H74?tag=themisreviews-20&linkCode=ll1), $349.00, 3.6 stars (190 reviews). The only non-SwitchBot robot vacuum here whose listing names Matter, with a full self-cleaning dock.
 
 We pulled the robot vacuums on Amazon whose listings name Matter support and scored them on rating, review volume, and features: mopping, self-emptying bases, LiDAR navigation, and suction.
@@ -21,7 +21,7 @@ We pulled the robot vacuums on Amazon whose listings name Matter support and sco
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.2 | 69 | 91 | Best Overall |
+| 1 | [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.2 | 70 | 91 | Best Overall |
 | 2 | [ECOVACS DEEBOT T50 MAX PRO OMNI](https://www.amazon.com/dp/B0DR8W5H74?tag=themisreviews-20&linkCode=ll1) | $349.00 | 3.6 | 190 | 87 | Best High-Suction |
 | 3 | [SwitchBot K11+](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $199.49 | 3.7 | 348 | 83 |  |
 | 4 | [SwitchBot S20](https://www.amazon.com/dp/B0F6CJ6G2Z?tag=themisreviews-20&linkCode=ll1) | $359.99 | 3.0 | 82 | 74 |  |
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot K11+ Pro Compact Robot Vacuum and Mop, 12,000Pa, LiDAR Navigation, 90-Day Self-Emptying, Matter-Compatible
 
-Price $269.99, 4.2 stars from 69 Amazon reviews, score 91. 200+ bought in past month.
+Price $269.99, 4.2 stars from 70 Amazon reviews, score 91. 200+ bought in past month.
 
 The K11+ with twice the suction, for pet hair in small apartments.
 
@@ -46,7 +46,7 @@ Pros:
 
 Cons:
 
-- Only 69 reviews
+- Only 70 reviews
 - $269.99
 - Small bin for big homes
 

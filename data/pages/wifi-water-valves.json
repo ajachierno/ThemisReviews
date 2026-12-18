@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Smart Water Shutoff Valves",
+  "title": "The Best Smart Water Shutoff Valves",
   "subtitle": "Automatic main water shutoffs and valve robots, ranked from live Amazon data.",
   "intro": "We pulled the smart water shutoff valves selling on Amazon and scored them on rating, review volume, and features: leak sensors in the box, flow monitoring, and DIY installation. Some kits use their own long-range radio to a Wi-Fi hub; the table shows which.",
   "reviews_ceiling": 2500,
@@ -68,8 +68,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0F2MYNQS2",
-      "why": "Highest score (84) among the cheapest third of picks (up to $259.99 each): 4.7 stars from 102 reviews, $259.99."
+      "asin": "B0CNGM4WD9",
+      "why": "Highest score (75) among the cheapest third of picks (up to $215.00 each): 4.6 stars from 91 reviews, $129.99."
     },
     {
       "label": "Best Flow Monitor",
@@ -78,8 +78,8 @@
         "type": "feature",
         "key": "flow_monitor"
       },
-      "asin": "B0GJRQMPGM",
-      "why": "Highest score of the picks that fit this award (86): 4.4 stars from 48 reviews, $529.99."
+      "asin": "B0DSKG73XB",
+      "why": "Highest score of the picks that fit this award (84): 4.5 stars from 415 reviews, $279.98."
     }
   ],
   "products": [
@@ -229,13 +229,13 @@
       "cons": [
         "No sensors or hub included",
         "Has to be plumbed in",
-        "Only 88 reviews"
+        "Only 91 reviews"
       ],
       "name": "YoLink Water Shutoff Kit: 0.75\" Brass Ball Valve + Valve Controller",
       "image": "https://m.media-amazon.com/images/I/61Cd+FazHLL._AC_SL1500_.jpg",
       "price": 129.99,
       "rating": 4.6,
-      "reviews_count": 88,
+      "reviews_count": 91,
       "bought": "50+ bought in past month"
     },
     {
@@ -272,44 +272,8 @@
       "image": "https://m.media-amazon.com/images/I/71OrU8sWVTL._AC_SL1500_.jpg",
       "price": 279.98,
       "rating": 4.5,
-      "reviews_count": 413,
+      "reviews_count": 415,
       "bought": "100+ bought in past month"
-    },
-    {
-      "asin": "B0GJRQMPGM",
-      "brand": "Frizzlife",
-      "model": "LPG365 with 3 leak sensors",
-      "systems": [],
-      "systems_label": "Frizzlife app",
-      "specs": {
-        "type": "Flow monitor + shutoff valve",
-        "detects": "Ultrasonic flow + 3 LoRa leak sensors",
-        "install": "Plumbed into the main line",
-        "connection": "Wi-Fi (2.4/5 GHz)"
-      },
-      "features": {
-        "auto_shutoff": true,
-        "sensors_included": true,
-        "flow_monitor": true,
-        "diy": false
-      },
-      "verdict": "Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.",
-      "pros": [
-        "Flow monitoring and leak sensors together",
-        "App, SMS, and phone call alerts",
-        "4.4 stars"
-      ],
-      "cons": [
-        "Only 48 reviews",
-        "$529.99",
-        "Plumber install"
-      ],
-      "name": "Frizzlife LPG365 Smart Water Auto Shutoff Valve with 3 Leak Sensors, Ultrasonic Micro Leak Detection, Flow and Temp Monitor, Fits 3/4\" and 1\"",
-      "image": "https://m.media-amazon.com/images/I/71L7BVo00JL._AC_SL1500_.jpg",
-      "price": 529.99,
-      "rating": 4.4,
-      "reviews_count": 48,
-      "bought": null
     },
     {
       "asin": "B00C03D01Q",
@@ -335,7 +299,7 @@
       "pros": [
         "Daily MicroLeak test",
         "Learns your household water use",
-        "2,363 reviews"
+        "2,366 reviews"
       ],
       "cons": [
         "Sold by a reseller, only 12 left at capture time",
@@ -346,7 +310,7 @@
       "image": "https://m.media-amazon.com/images/I/71HYxYwnHsL._AC_SL1500_.jpg",
       "price": 559.0,
       "rating": 3.9,
-      "reviews_count": 2363,
+      "reviews_count": 2366,
       "bought": "500+ bought in past month"
     },
     {
@@ -429,7 +393,7 @@
       "image": "https://m.media-amazon.com/images/I/516H0Tth1dL._AC_SL1000_.jpg",
       "price": 36.99,
       "rating": 3.9,
-      "reviews_count": 299,
+      "reviews_count": 300,
       "bought": "100+ bought in past month"
     },
     {
@@ -456,18 +420,18 @@
       "pros": [
         "Learns household use, then auto-shuts off",
         "Freeze and burst-pipe alerts",
-        "4.6 stars"
+        "4.7 stars"
       ],
       "cons": [
-        "Only 23 reviews",
+        "Only 25 reviews",
         "$329.99",
         "Plumber install"
       ],
       "name": "Ai Smart Water Valve, Automatic Water Leak Detector & Shutoff, 3/4\"",
       "image": "https://m.media-amazon.com/images/I/61s4JpdQSZL._AC_SL1200_.jpg",
       "price": 329.99,
-      "rating": 4.6,
-      "reviews_count": 23,
+      "rating": 4.7,
+      "reviews_count": 25,
       "bought": null
     }
   ],

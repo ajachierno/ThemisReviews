@@ -14,7 +14,7 @@
  },
  "product_type": "Smart bulbs",
  "data_captured": "2026-12-18",
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,7 +33,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Aqara LED Light Bulb T2 (Color) at $23.99, rated 4.1 stars from 246 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Aqara LED Light Bulb T2 (Color) at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,7 +41,7 @@
     "name": "Aqara LED Light Bulb T2 (Color)",
     "price": 23.99,
     "rating": 4.1,
-    "reviews_count": 246,
+    "reviews_count": 247,
     "reason": "One of the few Thread bulbs on Amazon, and it can switch to Zigbee if you change systems.",
     "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -50,8 +50,8 @@
     "asin": "B0DN1542G5",
     "name": "Aqara LED Light Bulb T2 (Tunable White)",
     "price": 16.99,
-    "rating": 3.6,
-    "reviews_count": 127,
+    "rating": 3.7,
+    "reviews_count": 129,
     "reason": "A bright white Thread bulb for lamps and fixtures that don't need color.",
     "amazon_url": "https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1"
    }
@@ -64,7 +64,7 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Light Bulb T2 (Color)",
    "price": 23.99,
-   "why": "Highest score on the page (79): 4.1 stars from 246 reviews, $23.99.",
+   "why": "Highest score on the page (79): 4.1 stars from 247 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -72,7 +72,7 @@
    "asin": "B0DN1542G5",
    "name": "Aqara LED Light Bulb T2 (Tunable White)",
    "price": 16.99,
-   "why": "Highest score of the picks that fit this award (72): 3.6 stars from 127 reviews, $16.99.",
+   "why": "Highest score of the picks that fit this award (73): 3.7 stars from 129 reviews, $16.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -87,7 +87,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 246,
+   "reviews_count": 247,
    "score": 79,
    "awards": [
     "Best Overall"
@@ -141,9 +141,9 @@
    "model": "LED Light Bulb T2 (Tunable White)",
    "price": 16.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 127,
-   "score": 72,
+   "rating": 3.7,
+   "reviews_count": 129,
+   "score": 73,
    "awards": [
     "Best White Bulb"
    ],
@@ -171,7 +171,7 @@
    ],
    "cons": [
     "White only",
-    "3.6 stars",
+    "3.7 stars",
     "Thread border router needed"
    ],
    "specs": {
@@ -209,6 +209,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

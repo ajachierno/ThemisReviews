@@ -1,8 +1,8 @@
-# The 10 Best Smart Water Shutoff Valves
+# The Best Smart Water Shutoff Valves
 
 Automatic main water shutoffs and valve robots, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-water-valves.html  
 Data (JSON): https://themisreviews.com/wifi-water-valves.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-water-valves.csv
 
 ## Quick answer
 
-Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $287.10, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $287.10, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 18, 2026).
 
 - Best Overall: [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1), $287.10, 4.4 stars (169 reviews). YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
-- Best Budget: [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1), $259.99, 4.7 stars (102 reviews). A replacement 1 in. stainless valve with sensors, for when a valve robot won't fit your old valve.
-- Best Flow Monitor: [Frizzlife LPG365 with 3 leak sensors](https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1), $529.99, 4.4 stars (48 reviews). Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.
+- Best Budget: [YoLink 0.75 in. brass valve + controller](https://www.amazon.com/dp/B0CNGM4WD9?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (91 reviews). A brass motorized valve with battery backup, for adding to an existing YoLink system.
+- Best Flow Monitor: [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1), $279.98, 4.5 stars (415 reviews). A whole-home flow monitor that catches tiny leaks anywhere in the house and shuts the water off.
 
 We pulled the smart water shutoff valves selling on Amazon and scored them on rating, review volume, and features: leak sensors in the box, flow monitoring, and DIY installation. Some kits use their own long-range radio to a Wi-Fi hub; the table shows which.
 
@@ -24,14 +24,13 @@ We pulled the smart water shutoff valves selling on Amazon and scored them on ra
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1) | $287.10 | 4.4 | 169 | 87 | Best Overall |
 | 2 | [YoLink X3 + EVO valve kit (4 sensors + hub)](https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.9 | 56 | 86 |  |
-| 3 | [Frizzlife LPG365 with 3 leak sensors](https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1) | $529.99 | 4.4 | 48 | 86 | Best Flow Monitor |
-| 4 | [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1) | $279.98 | 4.5 | 413 | 84 |  |
-| 5 | [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.7 | 102 | 83 | Best Budget |
-| 6 | [Moen Flo Smart Shutoff (900-001)](https://www.amazon.com/dp/B00C03D01Q?tag=themisreviews-20&linkCode=ll1) | $559.00 | 3.9 | 2363 | 79 |  |
-| 7 | [YoLink 0.75 in. brass valve + controller](https://www.amazon.com/dp/B0CNGM4WD9?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.6 | 88 | 74 |  |
-| 8 | [GreenVation Ai Smart Water Valve (3/4 in.)](https://www.amazon.com/dp/B0H1ZQVFS2?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.6 | 23 | 73 |  |
-| 9 | [Tokatuker Wi-Fi valve actuator](https://www.amazon.com/dp/B0851DYWBH?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.9 | 299 | 70 |  |
-| 10 | [EcoNet Bulldog Matter Wi-Fi (EVC400)](https://www.amazon.com/dp/B0GYGCDL8H?tag=themisreviews-20&linkCode=ll1) | $215.00 | 4.2 | 4 | 66 |  |
+| 3 | [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1) | $279.98 | 4.5 | 415 | 84 | Best Flow Monitor |
+| 4 | [YoLink X3 1 in. stainless valve kit](https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.7 | 102 | 83 |  |
+| 5 | [Moen Flo Smart Shutoff (900-001)](https://www.amazon.com/dp/B00C03D01Q?tag=themisreviews-20&linkCode=ll1) | $559.00 | 3.9 | 2366 | 79 |  |
+| 6 | [YoLink 0.75 in. brass valve + controller](https://www.amazon.com/dp/B0CNGM4WD9?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.6 | 91 | 75 | Best Budget |
+| 7 | [GreenVation Ai Smart Water Valve (3/4 in.)](https://www.amazon.com/dp/B0H1ZQVFS2?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.7 | 25 | 74 |  |
+| 8 | [Tokatuker Wi-Fi valve actuator](https://www.amazon.com/dp/B0851DYWBH?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.9 | 300 | 70 |  |
+| 9 | [EcoNet Bulldog Matter Wi-Fi (EVC400)](https://www.amazon.com/dp/B0GYGCDL8H?tag=themisreviews-20&linkCode=ll1) | $215.00 | 4.2 | 4 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -91,36 +90,11 @@ Specs: type: Valve robot kit; detects: 4 leak sensors; install: DIY, on existing
 Buy on Amazon: https://www.amazon.com/dp/B0DTP7J9Z7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0DTP7J9Z7
 
-### 3. Frizzlife LPG365 with 3 leak sensors (Best Flow Monitor)
-
-Frizzlife LPG365 Smart Water Auto Shutoff Valve with 3 Leak Sensors, Ultrasonic Micro Leak Detection, Flow and Temp Monitor, Fits 3/4" and 1"
-
-Price $529.99, 4.4 stars from 48 Amazon reviews, score 86.
-
-Flow monitoring plus leak sensors, so it catches both slow leaks and sudden floods.
-
-Pros:
-
-- Flow monitoring and leak sensors together
-- App, SMS, and phone call alerts
-- 4.4 stars
-
-Cons:
-
-- Only 48 reviews
-- $529.99
-- Plumber install
-
-Specs: type: Flow monitor + shutoff valve; detects: Ultrasonic flow + 3 LoRa leak sensors; install: Plumbed into the main line; connection: Wi-Fi (2.4/5 GHz)
-
-Buy on Amazon: https://www.amazon.com/dp/B0GJRQMPGM?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-water-valves.html#B0GJRQMPGM
-
-### 4. Frizzlife LP365
+### 3. Frizzlife LP365 (Best Flow Monitor)
 
 Frizzlife LP365 Smart Water Monitor and Automatic Shutoff Valve, 0.01 GPM Ultrasonic Leak Detection, Wi-Fi App, 3/4 in. and 1 in.
 
-Price $279.98, 4.5 stars from 413 Amazon reviews, score 84. 100+ bought in past month.
+Price $279.98, 4.5 stars from 415 Amazon reviews, score 84. 100+ bought in past month.
 
 A whole-home flow monitor that catches tiny leaks anywhere in the house and shuts the water off.
 
@@ -142,7 +116,7 @@ Specs: type: Flow monitor + shutoff valve; detects: Ultrasonic flow (0.01 GPM); 
 Buy on Amazon: https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0DSKG73XB
 
-### 5. YoLink X3 1 in. stainless valve kit (Best Budget)
+### 4. YoLink X3 1 in. stainless valve kit
 
 YoLink X3 Water Shutoff Kit: 1" Stainless Ball Valve + 3-Pack Sensors + Hub
 
@@ -170,11 +144,11 @@ Specs: type: Motorized valve kit; detects: 3 leak sensors; install: Plumbed into
 Buy on Amazon: https://www.amazon.com/dp/B0F2MYNQS2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0F2MYNQS2
 
-### 6. Moen Flo Smart Shutoff (900-001)
+### 5. Moen Flo Smart Shutoff (900-001)
 
 Moen Flo Shutoff, 3/4" Automatic Water Leak Detector & Shutoff, 900-001
 
-Price $559.00, 3.9 stars from 2363 Amazon reviews, score 79. 500+ bought in past month.
+Price $559.00, 3.9 stars from 2366 Amazon reviews, score 79. 500+ bought in past month.
 
 The best-known whole-home shutoff, with a daily leak test, but this listing is a reseller at $559.00.
 
@@ -184,7 +158,7 @@ Pros:
 
 - Daily MicroLeak test
 - Learns your household water use
-- 2,363 reviews
+- 2,366 reviews
 
 Cons:
 
@@ -197,11 +171,11 @@ Specs: type: Flow monitor + shutoff valve; detects: Flow, pressure, and temperat
 Buy on Amazon: https://www.amazon.com/dp/B00C03D01Q?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B00C03D01Q
 
-### 7. YoLink 0.75 in. brass valve + controller
+### 6. YoLink 0.75 in. brass valve + controller (Best Budget)
 
 YoLink Water Shutoff Kit: 0.75" Brass Ball Valve + Valve Controller
 
-Price $129.99, 4.6 stars from 88 Amazon reviews, score 74. 50+ bought in past month.
+Price $129.99, 4.6 stars from 91 Amazon reviews, score 75. 50+ bought in past month.
 
 A brass motorized valve with battery backup, for adding to an existing YoLink system.
 
@@ -217,18 +191,18 @@ Cons:
 
 - No sensors or hub included
 - Has to be plumbed in
-- Only 88 reviews
+- Only 91 reviews
 
 Specs: type: Motorized valve; detects: Pairs with YoLink sensors (sold separately); install: Plumbed into the line; connection: LoRa to hub
 
 Buy on Amazon: https://www.amazon.com/dp/B0CNGM4WD9?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0CNGM4WD9
 
-### 8. GreenVation Ai Smart Water Valve (3/4 in.)
+### 7. GreenVation Ai Smart Water Valve (3/4 in.)
 
 Ai Smart Water Valve, Automatic Water Leak Detector & Shutoff, 3/4"
 
-Price $329.99, 4.6 stars from 23 Amazon reviews, score 73.
+Price $329.99, 4.7 stars from 25 Amazon reviews, score 74.
 
 A Smart Life flow monitor that learns your water use and also warns about frozen and burst pipes.
 
@@ -238,11 +212,11 @@ Pros:
 
 - Learns household use, then auto-shuts off
 - Freeze and burst-pipe alerts
-- 4.6 stars
+- 4.7 stars
 
 Cons:
 
-- Only 23 reviews
+- Only 25 reviews
 - $329.99
 - Plumber install
 
@@ -251,11 +225,11 @@ Specs: type: Flow monitor + shutoff valve; detects: Learns usage; flow, pressure
 Buy on Amazon: https://www.amazon.com/dp/B0H1ZQVFS2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0H1ZQVFS2
 
-### 9. Tokatuker Wi-Fi valve actuator
+### 8. Tokatuker Wi-Fi valve actuator
 
 Motorized Smart Valve Actuator (Valve Sold Separately), Wi-Fi and Bluetooth Water Shutoff Robot, Tuya/Smart Life, Works with Alexa
 
-Price $36.99, 3.9 stars from 299 Amazon reviews, score 70. 100+ bought in past month.
+Price $36.99, 3.9 stars from 300 Amazon reviews, score 70. 100+ bought in past month.
 
 A cheap Smart Life valve robot for remote shutoff from your phone or voice assistant.
 
@@ -278,7 +252,7 @@ Specs: type: Valve robot; detects: Pairs with Smart Life sensors (sold separatel
 Buy on Amazon: https://www.amazon.com/dp/B0851DYWBH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-water-valves.html#B0851DYWBH
 
-### 10. EcoNet Bulldog Matter Wi-Fi (EVC400)
+### 9. EcoNet Bulldog Matter Wi-Fi (EVC400)
 
 Bulldog EVC400-MW-WLS1M Matter Wi-Fi Valve Robot with Wired Leak Sensor, Smart Water Shutoff, No Hub, Fits up to 1.5 in. Valves
 
@@ -321,6 +295,7 @@ Robots fit most quarter-turn ball valves, but not gate valves with round handles
 
 ## What changed
 
+- 2026-12-18: Dropped Frizzlife LPG365 with 3 leak sensors. New Best Budget: YoLink 0.75 in. brass valve + controller. New Best Flow Monitor: Frizzlife LP365. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: New Best Overall: YoLink Controller + Bulldog kit (3 sensors + hub). Removed UseeLink Wi-Fi valve robot from the avoid list. Prices, ratings, and review counts refreshed from Amazon.

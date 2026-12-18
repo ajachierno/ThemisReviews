@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-10",
- "updated": "2026-12-10",
+ "data_captured": "2026-12-18",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-10",
-  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,005 Amazon reviews (prices checked Dec 10, 2026).",
+  "as_of": "2026-12-18",
+  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,034 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Shelly 2PM Gen4",
     "price": 38.99,
     "rating": 4.6,
-    "reviews_count": 1005,
+    "reviews_count": 1034,
     "reason": "Two metered channels for two lights, shades, or appliances.",
     "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "SONOFF MINI-D (Matter)",
     "price": 14.9,
     "rating": 4.7,
-    "reviews_count": 1225,
+    "reviews_count": 1254,
     "reason": "A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.",
     "amazon_url": "https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,8 +62,8 @@
     "asin": "B0F9LJYSQS",
     "name": "Shelly 1PM Mini Gen4 (2-pack)",
     "price": 54.86,
-    "rating": 4.6,
-    "reviews_count": 508,
+    "rating": 4.7,
+    "reviews_count": 520,
     "reason": "Two small metered relays to track what lights and gadgets use.",
     "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,9 +71,9 @@
     "label": "Best for Low-Voltage DIY",
     "asin": "B0D8YPW46Y",
     "name": "Shelly 1 Gen3",
-    "price": 17.99,
+    "price": 19.99,
     "rating": 4.6,
-    "reviews_count": 1535,
+    "reviews_count": 1566,
     "reason": "An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.",
     "amazon_url": "https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score on the page (90): 4.6 stars from 1,005 reviews, $38.99.",
+   "why": "Highest score on the page (90): 4.6 stars from 1,034 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,7 +94,7 @@
    "asin": "B0DGXMZ9GD",
    "name": "SONOFF MINI-D (Matter)",
    "price": 14.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,225 reviews, $14.90.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,254 reviews, $14.90.",
    "amazon_url": "https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -102,15 +102,15 @@
    "asin": "B0F9LJYSQS",
    "name": "Shelly 1PM Mini Gen4 (2-pack)",
    "price": 54.86,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 508 reviews, $54.86.",
+   "why": "Highest score of the picks that fit this award (85): 4.7 stars from 520 reviews, $54.86.",
    "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Low-Voltage DIY",
    "asin": "B0D8YPW46Y",
    "name": "Shelly 1 Gen3",
-   "price": 17.99,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,535 reviews, $17.99.",
+   "price": 19.99,
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 1,566 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1005,
+   "reviews_count": 1034,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -182,7 +182,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1225,
+   "reviews_count": 1254,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -208,7 +208,7 @@
     "Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant",
     "Normally open and normally closed outputs",
     "Takes AC or DC input",
-    "4.7 stars from 1,225 reviews"
+    "4.7 stars from 1,254 reviews"
    ],
    "cons": [
     "Outputs aren't for AC loads; DC motors and valves up to 8 W only",
@@ -232,14 +232,71 @@
   },
   {
    "rank": 3,
+   "asin": "B0F9LJYSQS",
+   "name": "Shelly 1PM Mini Gen4 Smart Switch Wi-Fi Matter Zigbee 1-Channel 8A, 2 Pack",
+   "brand": "Shelly",
+   "model": "1PM Mini Gen4 (2-pack)",
+   "price": 54.86,
+   "currency": "USD",
+   "rating": 4.7,
+   "reviews_count": 520,
+   "score": 85,
+   "awards": [
+    "Best With Power Metering"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "Two small metered relays to track what lights and gadgets use.",
+   "pros": [
+    "Power metering",
+    "2-pack",
+    "4.7 stars"
+   ],
+   "cons": [
+    "8 A",
+    "$54.86",
+    "Not dry contact"
+   ],
+   "specs": {
+    "channels": "1 each, 2 relays",
+    "rating": "8 A",
+    "radios": "Wi-Fi, Zigbee, Matter",
+    "extras": "Power metering, 8 MB memory"
+   },
+   "features": {
+    "power_meter": true,
+    "dry_contact": false,
+    "matter": true,
+    "multi_channel": false
+   },
+   "image": "https://m.media-amazon.com/images/I/816YHVCt63L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-relays.html#B0F9LJYSQS"
+  },
+  {
+   "rank": 4,
    "asin": "B0D8YPW46Y",
    "name": "Shelly 1 Gen3 Relay Switch, WiFi Matter, Dry Contacts, No hub Required",
    "brand": "Shelly",
    "model": "1 Gen3",
-   "price": 17.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1535,
+   "reviews_count": 1566,
    "score": 84,
    "awards": [
     "Best for Low-Voltage DIY"
@@ -265,7 +322,7 @@
     "16 A dry contacts",
     "Matter plus Alexa, Google, SmartThings, and Home Assistant",
     "Runs on low-voltage DC for garage doors",
-    "4.6 stars from 1,535 reviews"
+    "4.6 stars from 1,566 reviews"
    ],
    "cons": [
     "Sold by a reseller",
@@ -287,63 +344,6 @@
    "image": "https://m.media-amazon.com/images/I/81tVH2RktPL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-relays.html#B0D8YPW46Y"
-  },
-  {
-   "rank": 4,
-   "asin": "B0F9LJYSQS",
-   "name": "Shelly 1PM Mini Gen4 Smart Switch Wi-Fi Matter Zigbee 1-Channel 8A, 2 Pack",
-   "brand": "Shelly",
-   "model": "1PM Mini Gen4 (2-pack)",
-   "price": 54.86,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 508,
-   "score": 84,
-   "awards": [
-    "Best With Power Metering"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "Two small metered relays to track what lights and gadgets use.",
-   "pros": [
-    "Power metering",
-    "2-pack",
-    "4.6 stars"
-   ],
-   "cons": [
-    "8 A",
-    "$54.86",
-    "Not dry contact"
-   ],
-   "specs": {
-    "channels": "1 each, 2 relays",
-    "rating": "8 A",
-    "radios": "Wi-Fi, Zigbee, Matter",
-    "extras": "Power metering, 8 MB memory"
-   },
-   "features": {
-    "power_meter": true,
-    "dry_contact": false,
-    "matter": true,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/816YHVCt63L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-relays.html#B0F9LJYSQS"
   },
   {
    "rank": 5,
@@ -405,7 +405,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 702,
+   "reviews_count": 709,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -456,9 +456,9 @@
    "model": "1 Gen4 UL",
    "price": 27.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 54,
-   "score": 79,
+   "rating": 4.5,
+   "reviews_count": 59,
+   "score": 80,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -562,7 +562,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 2933,
+   "reviews_count": 2978,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -581,7 +581,7 @@
     "About $10 per relay",
     "Detach relay mode keeps smart bulbs powered",
     "Takes momentary, latching, and SPDT wall switches",
-    "4.6 stars from 2,933 reviews"
+    "4.6 stars from 2,978 reviews"
    ],
    "cons": [
     "No Matter; eWeLink app with Alexa and Google",
@@ -621,6 +621,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-10",
    "notes": [

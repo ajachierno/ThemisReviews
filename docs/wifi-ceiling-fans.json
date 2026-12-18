@@ -14,7 +14,7 @@
  },
  "product_type": "Ceiling fans",
  "data_captured": "2026-12-18",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 210 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 213 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
     "price": 127.99,
     "rating": 4.4,
-    "reviews_count": 210,
+    "reviews_count": 213,
     "reason": "A flush-mount Matter fan with a reversible DC motor.",
     "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0GR3WJL89",
     "name": "Linkind Matter Smart Ceiling Fan 52 in.",
     "price": 129.99,
-    "rating": 4.7,
-    "reviews_count": 38,
+    "rating": 4.6,
+    "reviews_count": 43,
     "reason": "A highly rated Matter fan, though new to the market.",
     "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "asin": "B0F1MVQ4HT",
    "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
    "price": 127.99,
-   "why": "Highest score on the page (95): 4.4 stars from 210 reviews, $127.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 213 reviews, $127.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,7 +74,7 @@
    "asin": "B0GR3WJL89",
    "name": "Linkind Matter Smart Ceiling Fan 52 in.",
    "price": 129.99,
-   "why": "Highest score (92) among picks that work with Apple Home: 4.7 stars from 38 reviews, $129.99.",
+   "why": "Highest score (92) among picks that work with Apple Home: 4.6 stars from 43 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 127.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 210,
+   "reviews_count": 213,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -109,7 +109,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A flush-mount Matter fan with a reversible DC motor.",
    "pros": [
     "Matter",
@@ -118,7 +118,7 @@
    ],
    "cons": [
     "4.4 stars",
-    "Only 210 reviews",
+    "Only 213 reviews",
     "$127.99"
    ],
    "specs": {
@@ -145,8 +145,8 @@
    "model": "Matter Smart Ceiling Fan 52 in.",
    "price": 129.99,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 38,
+   "rating": 4.6,
+   "reviews_count": 43,
    "score": 92,
    "awards": [
     "Best for Apple Home"
@@ -170,11 +170,11 @@
    "verdict": "A highly rated Matter fan, though new to the market.",
    "pros": [
     "Matter",
-    "4.7 stars",
+    "4.6 stars",
     "Remote included"
    ],
    "cons": [
-    "Only 38 reviews",
+    "Only 43 reviews",
     "$129.99",
     "Mount style isn't in the bullets"
    ],
@@ -203,7 +203,7 @@
    "price": 197.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 691,
+   "reviews_count": 697,
    "score": 89,
    "awards": [],
    "works_with": [
@@ -252,7 +252,7 @@
    "price": 168.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1667,
+   "reviews_count": 1675,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -270,7 +270,7 @@
    "pros": [
     "Alexa and Google",
     "Reversible",
-    "1,667 reviews"
+    "1,675 reviews"
    ],
    "cons": [
     "4.4 stars",
@@ -302,7 +302,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1057,
+   "reviews_count": 1061,
    "score": 88,
    "awards": [],
    "works_with": [
@@ -314,10 +314,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A popular flush-mount fan for low ceilings.",
    "pros": [
-    "1,057 reviews",
+    "1,061 reviews",
     "Reversible DC motor",
     "$169.99"
    ],
@@ -350,8 +350,8 @@
    "model": "52 in. Smart Ceiling Fan with RGB Light",
    "price": 85.49,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 191,
+   "rating": 4.3,
+   "reviews_count": 196,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -372,7 +372,7 @@
     "Reversible 6-speed DC motor"
    ],
    "cons": [
-    "Only 191 reviews",
+    "Only 196 reviews",
     "The listing doesn't name its app",
     "Sold by the brand, not Amazon"
    ],
@@ -400,9 +400,9 @@
    "model": "Ceiling Fan 44 in. (flush mount)",
    "price": 169.99,
    "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 598,
-   "score": 85,
+   "rating": 4.6,
+   "reviews_count": 606,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -418,7 +418,7 @@
    "verdict": "A smaller flush-mount Dreo for bedrooms and offices.",
    "pros": [
     "44 in. for smaller rooms",
-    "4.7 stars",
+    "4.6 stars",
     "Alexa and Google"
    ],
    "cons": [
@@ -451,7 +451,7 @@
    "price": 189.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1168,
+   "reviews_count": 1172,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -501,7 +501,7 @@
    "price": 142.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1088,
+   "reviews_count": 1089,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -518,7 +518,7 @@
    "verdict": "A wood-blade flush mount with Alexa and Google.",
    "pros": [
     "Wood finish",
-    "1,088 reviews",
+    "1,089 reviews",
     "Alexa and Google"
    ],
    "cons": [
@@ -551,7 +551,7 @@
    "price": 98.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 478,
+   "reviews_count": 483,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -564,7 +564,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The cheapest Dreo fan, sized for bedrooms.",
    "pros": [
     "$98.95",
@@ -574,7 +574,7 @@
    "cons": [
     "42 in.",
     "Motor type isn't in the bullets",
-    "Only 478 reviews"
+    "Only 483 reviews"
    ],
    "specs": {
     "size": "42 in.",
@@ -609,6 +609,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-18",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

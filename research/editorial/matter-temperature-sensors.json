@@ -200,7 +200,7 @@
         "LCD display"
       ],
       "cons": [
-        "Only 32 reviews",
+        "Only 33 reviews",
         "Unknown brand",
         "Indoor only"
       ]
@@ -242,27 +242,5 @@
       ]
     }
   ],
-  "avoid": [
-    {
-      "asin": "B0D817K9TL",
-      "brand": "Eve",
-      "model": "Weather (Matter), reseller listing",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "flag": "Same sensor, about $69 more",
-      "verdict": "This is the same Eve Weather (Matter) sold above, from a different reseller at $104.98 instead of $64.95.",
-      "reasons": [
-        "Listed at $104.98; the other Eve Weather (Matter) listing was $64.95 on the same day.",
-        "Sold by a third-party reseller.",
-        "3.6 stars from 161 reviews."
-      ]
-    }
-  ]
+  "avoid": []
 }
