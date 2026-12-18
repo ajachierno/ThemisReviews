@@ -15,6 +15,7 @@ export default defineConfig(({ isSsrBuild }) => ({
           output: {
             codeSplitting: {
               groups: [
+                { name: 'three', test: /node_modules[\\/]three[\\/]/, priority: 2 },
                 { name: 'vendor', test: /node_modules/ },
                 { name: 'data', test: /[\\/]src[\\/]data[\\/]/ },
               ],
