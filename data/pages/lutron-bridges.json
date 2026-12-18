@@ -75,7 +75,7 @@
         }
       },
       "asin": "B00XPW67ZM",
-      "why": "Highest score of the picks that fit this award (80): 4.6 stars from 1,977 reviews, $89.95."
+      "why": "Highest score of the picks that fit this award (80): 4.6 stars from 1,979 reviews, $89.95."
     },
     {
       "label": "Best Starter Kit",
@@ -169,7 +169,7 @@
       "image": "https://m.media-amazon.com/images/I/51vU5wLPWUL._SL1000_.jpg",
       "price": 89.95,
       "rating": 4.6,
-      "reviews_count": 1977,
+      "reviews_count": 1979,
       "bought": "1K+ bought in past month"
     },
     {
@@ -202,13 +202,13 @@
         "4.7 stars, 1K+ bought in the past month"
       ],
       "cons": [
-        "$124.96",
+        "$153.38",
         "Only 354 reviews",
         "One dimmer"
       ],
       "name": "Lutron Caseta Diva Smart Dimmer Starter Kit; Dimmer, Hub, Remote, & More",
       "image": "https://m.media-amazon.com/images/I/71C3ivPypOL._SL1500_.jpg",
-      "price": 124.96,
+      "price": 153.38,
       "rating": 4.7,
       "reviews_count": 354,
       "bought": "1K+ bought in past month"
@@ -245,7 +245,7 @@
       "cons": [
         "Neutral wire required",
         "No Pico remote",
-        "4.5 stars from 293 reviews"
+        "4.5 stars from 294 reviews"
       ],
       "name": "Lutron Caseta Smart Switch Starter Kit; Smart Light Switch, Hub & Wallplate",
       "image": "https://m.media-amazon.com/images/I/51uHO02lZdL._SL1000_.jpg",
@@ -280,7 +280,7 @@
       "verdict": "Two dimmers and two Picos with the hub, enough for two rooms.",
       "pros": [
         "Two dimmers and two Pico remotes",
-        "4.7 stars from 2,589 reviews",
+        "4.7 stars from 2,588 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -292,7 +292,7 @@
       "image": "https://m.media-amazon.com/images/I/51swqnRssZL._SL1000_.jpg",
       "price": 269.99,
       "rating": 4.7,
-      "reviews_count": 2589,
+      "reviews_count": 2588,
       "bought": "500+ bought in past month"
     },
     {
@@ -409,15 +409,57 @@
       ],
       "cons": [
         "Needs the standard Smart Hub (L-BDG2-WH)",
-        "$79.95",
+        "$75.52",
         "Not a bridge on its own"
       ],
       "name": "Lutron Caseta Smart Hub Repeater, Expands The Range of Caseta Up to 60 Feet",
       "image": "https://m.media-amazon.com/images/I/51uUufUl3qL._SL1000_.jpg",
-      "price": 79.95,
+      "price": 75.52,
       "rating": 4.7,
       "reviews_count": 452,
       "bought": "500+ bought in past month"
+    },
+    {
+      "asin": "B0777TC8QZ",
+      "brand": "Lutron",
+      "model": "Caseta Smart Lamp Dimmer Starter Kit",
+      "systems": [
+        "alexa",
+        "apple-home",
+        "google-home",
+        "smartthings",
+        "home-assistant"
+      ],
+      "specs": {
+        "bridge": "Smart Hub",
+        "controls": "1 plug-in lamp dimmer",
+        "pico": true,
+        "extras": "Plug-in dimmer handles up to 2 lamps"
+      },
+      "features": {
+        "hub": true,
+        "switch": true,
+        "pico": true,
+        "pro": false
+      },
+      "verdict": "A Caseta starter kit for renters or anyone who wants to start with lamps: the dimmer plugs into an outlet, so there is no wiring.",
+      "pros": [
+        "Hub, plug-in lamp dimmer, and Pico remote in one box",
+        "No wall wiring: the dimmer plugs into a standard outlet",
+        "4.6 stars from 147 reviews, sold by Amazon",
+        "Hub works without Wi-Fi"
+      ],
+      "cons": [
+        "Controls plug-in lamps only, up to 2 per dimmer",
+        "Standard hub, no integration port",
+        "$114.95, about $25 more than the hub alone"
+      ],
+      "name": "Lutron Caseta Smart Lamp Dimmer Starter Kit: Lamp Dimmer, Smart Hub, Remote",
+      "image": "https://m.media-amazon.com/images/I/51cjpgfs3DS._AC_SL1000_.jpg",
+      "price": 114.95,
+      "rating": 4.6,
+      "reviews_count": 147,
+      "bought": "100+ bought in past month"
     }
   ],
   "avoid": [],

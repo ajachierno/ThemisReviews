@@ -178,7 +178,7 @@
         "4.7 stars, 1K+ bought in the past month"
       ],
       "cons": [
-        "$124.96",
+        "$153.38",
         "Only 354 reviews",
         "One dimmer"
       ]
@@ -215,7 +215,7 @@
       "cons": [
         "Neutral wire required",
         "No Pico remote",
-        "4.5 stars from 293 reviews"
+        "4.5 stars from 294 reviews"
       ]
     },
     {
@@ -244,7 +244,7 @@
       "verdict": "Two dimmers and two Picos with the hub, enough for two rooms.",
       "pros": [
         "Two dimmers and two Pico remotes",
-        "4.7 stars from 2,589 reviews",
+        "4.7 stars from 2,588 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -355,8 +355,44 @@
       ],
       "cons": [
         "Needs the standard Smart Hub (L-BDG2-WH)",
-        "$79.95",
+        "$75.52",
         "Not a bridge on its own"
+      ]
+    },
+    {
+      "asin": "B0777TC8QZ",
+      "brand": "Lutron",
+      "model": "Caseta Smart Lamp Dimmer Starter Kit",
+      "systems": [
+        "alexa",
+        "apple-home",
+        "google-home",
+        "smartthings",
+        "home-assistant"
+      ],
+      "specs": {
+        "bridge": "Smart Hub",
+        "controls": "1 plug-in lamp dimmer",
+        "pico": true,
+        "extras": "Plug-in dimmer handles up to 2 lamps"
+      },
+      "features": {
+        "hub": true,
+        "switch": true,
+        "pico": true,
+        "pro": false
+      },
+      "verdict": "A Caseta starter kit for renters or anyone who wants to start with lamps: the dimmer plugs into an outlet, so there is no wiring.",
+      "pros": [
+        "Hub, plug-in lamp dimmer, and Pico remote in one box",
+        "No wall wiring: the dimmer plugs into a standard outlet",
+        "4.6 stars from 147 reviews, sold by Amazon",
+        "Hub works without Wi-Fi"
+      ],
+      "cons": [
+        "Controls plug-in lamps only, up to 2 per dimmer",
+        "Standard hub, no integration port",
+        "$114.95, about $25 more than the hub alone"
       ]
     }
   ],

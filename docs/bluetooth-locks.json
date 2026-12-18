@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/bluetooth-locks.json",
  "csv_url": "https://themisreviews.com/bluetooth-locks.csv",
  "slug": "bluetooth-locks",
- "title": "The 8 Best Bluetooth Smart Locks",
+ "title": "The 9 Best Bluetooth Smart Locks",
  "subtitle": "App-controlled locks that talk to your phone directly.",
  "intro": "We pulled the Bluetooth smart locks selling on Amazon and scored them on rating, review volume, and features: fingerprint readers, keypads, and handles. Bluetooth locks work when you're nearby; remote access needs a separate Wi-Fi gateway.",
  "protocol": {
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-18",
-  "lead": "Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,401 Amazon reviews (prices checked Dec 18, 2026).",
+  "lead": "Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,400 Amazon reviews (prices checked Dec 18, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Sifely Fingerprint lock with handle",
     "price": 69.99,
     "rating": 4.4,
-    "reviews_count": 4401,
+    "reviews_count": 4400,
     "reason": "A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.",
     "amazon_url": "https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1"
    }
@@ -62,7 +62,7 @@
    "asin": "B08D29XQS7",
    "name": "Sifely Fingerprint lock with handle",
    "price": 69.99,
-   "why": "Highest score on the page (95): 4.4 stars from 4,401 reviews, $69.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 4,400 reviews, $69.99.",
    "amazon_url": "https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -77,7 +77,7 @@
    "price": 69.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 4401,
+   "reviews_count": 4400,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -92,10 +92,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.",
    "pros": [
-    "4.4 stars from 4,401 reviews",
+    "4.4 stars from 4,400 reviews",
     "Auto-lock",
     "Time-limited codes for guests and cleaners"
    ],
@@ -129,7 +129,7 @@
    "price": 52.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 843,
+   "reviews_count": 853,
    "score": 94,
    "awards": [],
    "works_with": [
@@ -172,6 +172,54 @@
   },
   {
    "rank": 3,
+   "asin": "B09R38VVXF",
+   "name": "Wyze Auto-Lock Bolt, Fingerprint Keyless Entry Door Smart Bluetooth Deadbolt Replacement, Backlit Keypad, IPX5 Weatherproof, in-App History and Scheduled Access, BHMA, UL 20-Min Fire Rated",
+   "brand": "Wyze",
+   "model": "Auto-Lock Bolt",
+   "price": 68.98,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 3255,
+   "score": 87,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Wyze app only",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "A fingerprint deadbolt that locks itself, with a backlit keypad and scheduled guest access in the Wyze app.",
+   "pros": [
+    "Auto-lock built in",
+    "4.5 stars from 3,255 reviews",
+    "IPX5 weatherproof, BHMA and UL 20-minute fire rated",
+    "Sold by Wyze Labs"
+   ],
+   "cons": [
+    "Bluetooth only: no remote access or voice control named on the listing",
+    "Wyze app only, no smart home system integration",
+    "The listing's bullets give almost no detail beyond the title"
+   ],
+   "specs": {
+    "type": "Deadbolt",
+    "entry": "Fingerprint, keypad, app",
+    "app": "Wyze",
+    "remote": "Not stated in bullets",
+    "extras": "IPX5, BHMA certified, UL 20-minute fire rating, scheduled access"
+   },
+   "features": {
+    "fingerprint": true,
+    "auto_lock": true,
+    "voice_gateway": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71YEc7umwoL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B09R38VVXF?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-locks.html#B09R38VVXF"
+  },
+  {
+   "rank": 4,
    "asin": "B0C66NCTXX",
    "name": "Smart Door Handle Lock with Keypad, Yamiry Fingerprint Knob for Front Door",
    "brand": "Yamiry",
@@ -179,7 +227,7 @@
    "price": 87.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3793,
+   "reviews_count": 3798,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -195,7 +243,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "A fingerprint door handle that's selling 3K+ a month.",
    "pros": [
-    "3,793 reviews, 3K+ bought in the past month",
+    "3,798 reviews, 3K+ bought in the past month",
     "Six unlock methods",
     "10-minute install"
    ],
@@ -221,16 +269,67 @@
    "page_url": "https://themisreviews.com/bluetooth-locks.html#B0C66NCTXX"
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "asin": "B0DCJYTLFX",
+   "name": "Veise VE017 Fingerprint Smart Door Lock with App Control, Matte Black",
+   "brand": "Veise",
+   "model": "VE017",
+   "price": 49.98,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 1585,
+   "score": 86,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "3K+ bought in past month",
+   "verdict": "The best value in Bluetooth fingerprint deadbolts: cheap, popular, and well rated.",
+   "pros": [
+    "$49.98 with 4.3 stars from 1,585 reviews",
+    "Swedish FPC fingerprint sensor",
+    "USB-C emergency power",
+    "3K+ bought in the past month, sold by Amazon"
+   ],
+   "cons": [
+    "Remote access and voice need the G1 gateway",
+    "KK Home app",
+    "BHMA grade isn't spelled out"
+   ],
+   "specs": {
+    "type": "Deadbolt",
+    "entry": "Fingerprint, app, fob, code, voice",
+    "app": "KK Home",
+    "remote": "With G1 gateway",
+    "extras": "USB-C backup, multi-tenant management"
+   },
+   "features": {
+    "fingerprint": true,
+    "auto_lock": false,
+    "voice_gateway": true
+   },
+   "image": "https://m.media-amazon.com/images/I/711jiBQR6nL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DCJYTLFX?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-locks.html#B0DCJYTLFX"
+  },
+  {
+   "rank": 6,
    "asin": "B0DGQ8HCVB",
    "name": "Keypad Smart Door Knob Lock, Yamiry Fingerprint Keyless Entry Handle Lock",
    "brand": "Yamiry",
    "model": "Fingerprint keypad knob",
    "price": 87.98,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 2403,
-   "score": 86,
+   "rating": 4.3,
+   "reviews_count": 2412,
+   "score": 85,
    "awards": [],
    "works_with": [],
    "works_with_note": "Yamiry app (Bluetooth)",
@@ -268,66 +367,15 @@
    "page_url": "https://themisreviews.com/bluetooth-locks.html#B0DGQ8HCVB"
   },
   {
-   "rank": 5,
-   "asin": "B0DCJYTLFX",
-   "name": "Veise VE017 Fingerprint Smart Door Lock with App Control, Matte Black",
-   "brand": "Veise",
-   "model": "VE017",
-   "price": 49.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1577,
-   "score": 86,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "3K+ bought in past month",
-   "verdict": "The best value in Bluetooth fingerprint deadbolts: cheap, popular, and well rated.",
-   "pros": [
-    "$49.99 with 4.3 stars from 1,577 reviews",
-    "Swedish FPC fingerprint sensor",
-    "USB-C emergency power",
-    "3K+ bought in the past month, sold by Amazon"
-   ],
-   "cons": [
-    "Remote access and voice need the G1 gateway",
-    "KK Home app",
-    "BHMA grade isn't spelled out"
-   ],
-   "specs": {
-    "type": "Deadbolt",
-    "entry": "Fingerprint, app, fob, code, voice",
-    "app": "KK Home",
-    "remote": "With G1 gateway",
-    "extras": "USB-C backup, multi-tenant management"
-   },
-   "features": {
-    "fingerprint": true,
-    "auto_lock": false,
-    "voice_gateway": true
-   },
-   "image": "https://m.media-amazon.com/images/I/711jiBQR6nL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DCJYTLFX?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-locks.html#B0DCJYTLFX"
-  },
-  {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0D9JX1Y9Z",
-   "name": "DESLOC B200 Fingerprint Smart Door Lock with App Control, Matte Black",
+   "name": "DESLOC B200 Fingerprint Smart Lock with Keypad, App Control, Auto Lock",
    "brand": "DESLOC",
    "model": "B200",
    "price": 59.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1776,
+   "reviews_count": 1783,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -343,7 +391,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A $59.99 fingerprint deadbolt with eight ways in and a fast reader.",
    "pros": [
-    "$59.99 with 1,776 reviews",
+    "$59.99 with 1,783 reviews",
     "Fingerprint unlock in under 0.3 seconds",
     "USB-C emergency power"
    ],
@@ -369,16 +417,16 @@
    "page_url": "https://themisreviews.com/bluetooth-locks.html#B0D9JX1Y9Z"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0FMY3JLDR",
    "name": "Yamiry Smart Deadbolt Lock with Keypad,Fingerprint Keyless Entry Door Lock",
    "brand": "Yamiry",
    "model": "Fingerprint keypad deadbolt",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 443,
-   "score": 84,
+   "rating": 4.3,
+   "reviews_count": 448,
+   "score": 85,
    "awards": [],
    "works_with": [],
    "works_with_note": "NICE DIGI app",
@@ -396,7 +444,7 @@
    ],
    "cons": [
     "$59.99",
-    "Only 443 reviews",
+    "Only 448 reviews",
     "Remote access needs a gateway sold separately"
    ],
    "specs": {
@@ -416,7 +464,7 @@
    "page_url": "https://themisreviews.com/bluetooth-locks.html#B0FMY3JLDR"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B0B9HY417C",
    "name": "Yale Bluetooth Smart Lock Deadbolt with Keypad, Keyless Entry",
    "brand": "Yale",
@@ -424,7 +472,7 @@
    "price": 140.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 290,
+   "reviews_count": 294,
    "score": 75,
    "awards": [],
    "works_with": [],
@@ -472,7 +520,7 @@
    "price": 78.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 416,
+   "reviews_count": 421,
    "flag": "Shows up as a smart lock, has no app, Bluetooth, or Wi-Fi",
    "verdict": "It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.",
    "reasons": [
@@ -506,7 +554,9 @@
   {
    "date": "2026-12-18",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Wyze Auto-Lock Bolt.",
+    "Added the Wyze Auto-Lock Bolt ($68.98, 4.5 stars from 3,255 reviews), a Bluetooth fingerprint deadbolt that locks itself. The Veise VE017 is sold by Amazon again after showing a third-party seller earlier this week. All other picks kept, and the Yale Digital Keypad Deadbolt stays as the one to avoid."
    ]
   },
   {
