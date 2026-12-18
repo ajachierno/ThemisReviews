@@ -3,7 +3,6 @@ import { data, PROTOCOL_ORDER, SYSTEMS, pagesByProtocol, pageBySlug, rankUrl, mo
 import { systems, glance, glanceHead, protocolDetail, footerLinks, notAffiliated } from './home'
 import { Note } from './notes'
 import { directProtocols } from './Router'
-import { ProtoMap } from './ProtoMap'
 
 const ext = { target: '_blank', rel: 'noreferrer' } as const
 export const REQUEST_ENDPOINT = siteLive.request_endpoint
@@ -144,9 +143,6 @@ export const protoSlug = (name: string) => name.toLowerCase().replace(/^wi-fi$/,
 
 export function ProtocolDecision({ system }: { system: string }) {
   const [open, setOpen] = useState<string | null>(null)
-  // The 3D map follows the card you open, and starts on your system's first direct protocol.
-  const [mapProto, setMapProto] = useState<string>('Z-Wave')
-  useEffect(() => { if (open) setMapProto(open) }, [open])
   useEffect(() => {
     const fromHash = () => {
       const h = decodeURIComponent(location.hash.slice(1))
@@ -164,8 +160,6 @@ export function ProtocolDecision({ system }: { system: string }) {
   const sysLabel = SYSTEMS.find((s) => s.id === system)?.label ?? ''
   const { text, direct } = system === 'any' ? { text: '', direct: [] as string[] } : radiosFor(system)
   const order = [...direct, ...PROTOCOL_ORDER.filter((p) => !direct.includes(p))]
-  const firstDirect = direct[0]
-  useEffect(() => { if (firstDirect) setMapProto(firstDirect) }, [firstDirect])
   return (
     <section id="protocols" aria-labelledby="proto-h">
       <span id="compare" className="anchor" aria-hidden="true" />
@@ -177,7 +171,6 @@ export function ProtocolDecision({ system }: { system: string }) {
             : `${sysLabel} radios, from our system comparison: ${text}${text.endsWith('.') ? '' : '.'}${direct.length ? ` Shown first: ${direct.join(', ')}.` : ''}`}
         </p>
       </Note>
-      <ProtoMap active={mapProto} setActive={setMapProto} system={system} />
       <ul className="decide-grid">
         {order.map((name) => {
           const d = protocolDetail.get(name)
