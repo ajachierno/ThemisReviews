@@ -1,6 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { PROTOCOL_ORDER, SHORT, pagesByProtocol, rankUrl } from './data'
 import type { SceneApi } from './protomap/scene'
+// Stills of the map (Z-Wave view) shown until the 3D scene is ready. They live in public/home-assets/
+// (copied as-is to docs/home-assets/), so the prerendered HTML and the app use the same URL.
+// Regenerate with protomap/make_posters.py against a local build of docs/, then bump ?v=.
+const posterWide = 'home-assets/protomap-poster-wide.webp?v=1'
+const posterTall = 'home-assets/protomap-poster-tall.webp?v=1'
 
 // Kept here (not imported from scene.js) so the chips render before the 3D bundle loads.
 const COLOR: Record<string, string> = {
@@ -53,19 +58,25 @@ export function ProtoMap({ active, setActive, system }: { active: string; setAct
       setState('loading')
       const forceWebGL = attempt > 0
       log(`start, ${forceWebGL ? 'WebGL 2' : 'WebGPU if available'}`)
+      // The download gets as long as it needs (slow phone connections); only the GPU start is timed.
+      let createScene: typeof import('./protomap/scene.js').createScene
+      try {
+        ({ createScene } = await import('./protomap/scene.js'))
+      } catch (err) {
+        if (!gone) { log(`three.js failed to load: ${(err as Error)?.message ?? err}`); setState('none') }
+        return
+      }
+      if (gone) return
+      log('three.js loaded')
       let timer = 0
       const late = new Promise<never>((_, no) => { timer = window.setTimeout(() => no(new Error('timed out')), 7000) })
-      const made = (async () => {
-        const { createScene } = await import('./protomap/scene.js')
-        log('three.js loaded')
-        return createScene(el, labels.current!, {
-          mobile: matchMedia('(max-width: 760px)').matches,
-          reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
-          bg: 0x110f26,
-          forceWebGL,
-          onPick: (t) => setPicked(t),
-        })
-      })()
+      const made = createScene(el, labels.current!, {
+        mobile: matchMedia('(max-width: 760px)').matches,
+        reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+        bg: 0x110f26,
+        forceWebGL,
+        onPick: (t) => setPicked(t),
+      })
       // If this attempt is abandoned (timed out, or the section unmounted) and the scene turns up
       // later, shut it down so two renderers never run at once.
       let stale = false
@@ -116,6 +127,10 @@ export function ProtoMap({ active, setActive, system }: { active: string; setAct
         ))}
       </div>
       <div className={`pmap-stage ${state}`}>
+        <picture className="pmap-poster" aria-hidden="true">
+          <source media="(max-width: 760px)" srcSet={posterTall} />
+          <img src={posterWide} alt="" decoding="async" />
+        </picture>
         <canvas key={attempt} ref={canvas} aria-hidden="true" />
         <div ref={labels} className="pmap-labels" aria-hidden="true" />
         <div className="pmap-info">
@@ -132,7 +147,7 @@ export function ProtoMap({ active, setActive, system }: { active: string; setAct
             <button type="button" className="icon-btn" aria-label="Close" onClick={() => setPicked(null)}>✕</button>
           </div>
         )}
-        {state === 'loading' && <p className="pmap-hint">Loading the map…</p>}
+        {(state === 'idle' || state === 'loading') && <p className="pmap-hint pmap-loading"><span className="pulse" />Loading the 3D map…</p>}
         {state === 'ready' && !picked && <p className="pmap-hint"><span className="mouse">Click a glowing device · drag to turn</span><span className="touch">Tap a glowing device</span></p>}
         {state === 'none' && <p className="pmap-hint">This browser can't draw the 3D map. The comparison below has everything.</p>}
       </div>
