@@ -89,7 +89,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0D6B4JZCT
 
 ### 3. Wyze Auto-Lock Bolt
 
-Wyze Auto-Lock Bolt, Fingerprint Keyless Entry Door Smart Bluetooth Deadbolt Replacement, Backlit Keypad, IPX5 Weatherproof, in-App History and Scheduled Access, BHMA, UL 20-Min Fire Rated
+Wyze Auto-Lock Bolt Fingerprint Bluetooth Smart Deadbolt with Backlit Keypad, IPX5
 
 Price $68.98, 4.5 stars from 3255 Amazon reviews, score 87. 300+ bought in past month.
 
