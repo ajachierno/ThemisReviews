@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-11",
- "updated": "2026-12-11",
+ "data_captured": "2026-12-19",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-11",
-  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 11, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best for Home Assistant",
-    "asin": "B0H2QYVWZ7",
-    "name": "Akamatis Litos v3",
+    "asin": "B0DYC9235W",
+    "name": "meross MS600",
     "price": 26.99,
-    "rating": 4.4,
-    "reviews_count": 47,
-    "reason": "Akamatis's newer sensor adds a proper ambient light sensor.",
-    "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
+    "rating": 3.9,
+    "reviews_count": 205,
+    "reason": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
+    "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -70,11 +70,11 @@
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0H2QYVWZ7",
-   "name": "Akamatis Litos v3",
+   "asin": "B0DYC9235W",
+   "name": "meross MS600",
    "price": 26.99,
-   "why": "Highest score (83) among picks that work with Home Assistant: 4.4 stars from 47 reviews, $26.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1"
+   "why": "Highest score (83) among picks that work with Home Assistant: 3.9 stars from 205 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "The Akamatis sensors run ESPHome and work only with Home Assistant. SwitchBot's sensor is Bluetooth and reaches Wi-Fi through a SwitchBot hub. GoveeLife's listing says it doesn't support Home Assistant.",
@@ -131,66 +131,18 @@
   },
   {
    "rank": 2,
-   "asin": "B0H2QYVWZ7",
-   "name": "Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
-   "brand": "Akamatis",
-   "model": "Litos v3",
-   "price": 26.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 47,
-   "score": 83,
-   "awards": [
-    "Best for Home Assistant"
-   ],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "ESPHome",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Akamatis's newer sensor adds a proper ambient light sensor.",
-   "pros": [
-    "Light sensor for dark-only automations",
-    "Fully local",
-    "4.4 stars"
-   ],
-   "cons": [
-    "Home Assistant only",
-    "Only 47 reviews",
-    "$26.99"
-   ],
-   "specs": {
-    "radar": "24 GHz (HLK-LD2401)",
-    "power": "USB",
-    "extras": "Light (VEML7700)",
-    "hub": "Home Assistant"
-   },
-   "features": {
-    "zones": false,
-    "local": true,
-    "consumer": true
-   },
-   "image": "https://m.media-amazon.com/images/I/31Qnm10TMhL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0H2QYVWZ7"
-  },
-  {
-   "rank": 3,
    "asin": "B0DYC9235W",
    "name": "meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor",
    "brand": "meross",
    "model": "MS600",
    "price": 26.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 204,
-   "score": 82,
-   "awards": [],
+   "rating": 3.9,
+   "reviews_count": 205,
+   "score": 83,
+   "awards": [
+    "Best for Home Assistant"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -206,7 +158,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
    "pros": [
     "Matter over Wi-Fi with local control",
@@ -215,7 +167,7 @@
     "$26.99"
    ],
    "cons": [
-    "3.8 stars from 199 reviews",
+    "3.9 stars from 199 reviews",
     "Needs constant power",
     "No detection zones"
    ],
@@ -235,6 +187,54 @@
    "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0DYC9235W"
   },
   {
+   "rank": 3,
+   "asin": "B0H2QYVWZ7",
+   "name": "Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
+   "brand": "Akamatis",
+   "model": "Litos v3",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 48,
+   "score": 81,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": "ESPHome",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Akamatis's newer sensor adds a proper ambient light sensor.",
+   "pros": [
+    "Light sensor for dark-only automations",
+    "Fully local",
+    "4.2 stars"
+   ],
+   "cons": [
+    "Home Assistant only",
+    "Only 48 reviews",
+    "$26.99"
+   ],
+   "specs": {
+    "radar": "24 GHz (HLK-LD2401)",
+    "power": "USB",
+    "extras": "Light (VEML7700)",
+    "hub": "Home Assistant"
+   },
+   "features": {
+    "zones": false,
+    "local": true,
+    "consumer": true
+   },
+   "image": "https://m.media-amazon.com/images/I/31Qnm10TMhL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0H2QYVWZ7"
+  },
+  {
    "rank": 4,
    "asin": "B0BXWZMQJ3",
    "name": "Aqara Presence Sensor FP2, mmWave Radar Wired Smart Motion Sensor",
@@ -243,7 +243,7 @@
    "price": 57.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 2566,
+   "reviews_count": 2572,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -264,7 +264,7 @@
     "Multiple detection zones",
     "Tracks up to 5 people",
     "Fall detection",
-    "2,566 reviews"
+    "2,572 reviews"
    ],
    "cons": [
     "3.6 stars",
@@ -294,9 +294,9 @@
    "model": "mmWave Radar Motion Sensor",
    "price": 17.99,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 483,
-   "score": 79,
+   "rating": 3.4,
+   "reviews_count": 492,
+   "score": 78,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -310,7 +310,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A battery presence sensor with zones, for SwitchBot homes.",
    "pros": [
     "Battery up to 2 years",
@@ -318,7 +318,7 @@
     "Magnetic mount"
    ],
    "cons": [
-    "3.5 stars",
+    "3.4 stars",
     "Bluetooth; needs a SwitchBot hub for remote use",
     "Duplicate bullets in the listing"
    ],
@@ -346,7 +346,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 271,
+   "reviews_count": 272,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -368,7 +368,7 @@
    ],
    "cons": [
     "The listing says it doesn't support Home Assistant",
-    "4.0 stars from 271 reviews",
+    "4.0 stars from 272 reviews",
     "$39.99"
    ],
    "specs": {
@@ -403,6 +403,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "New Best for Home Assistant: meross MS600.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-11",
    "notes": [

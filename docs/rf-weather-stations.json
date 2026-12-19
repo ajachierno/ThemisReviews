@@ -14,7 +14,7 @@
  },
  "product_type": "Weather stations",
  "data_captured": "2026-12-19",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,211 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Ambient Weather WS-2902",
     "price": 169.99,
     "rating": 4.4,
-    "reviews_count": 13212,
+    "reviews_count": 13211,
     "reason": "A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.",
     "amazon_url": "https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Ambient Weather WS-1965",
     "price": 119.99,
     "rating": 4.2,
-    "reviews_count": 580,
+    "reviews_count": 581,
     "reason": "A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.",
     "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B01N5TEHLI",
    "name": "Ambient Weather WS-2902",
    "price": 169.99,
-   "why": "Highest score on the page (90): 4.4 stars from 13,212 reviews, $169.99.",
+   "why": "Highest score on the page (90): 4.4 stars from 13,211 reviews, $169.99.",
    "amazon_url": "https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
    "price": 119.99,
-   "why": "Highest score of the picks that fit this award (88): 4.2 stars from 580 reviews, $119.99.",
+   "why": "Highest score of the picks that fit this award (88): 4.2 stars from 581 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 13212,
+   "reviews_count": 13211,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -162,7 +162,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 580,
+   "reviews_count": 581,
    "score": 88,
    "awards": [
     "Best Smart Home Station"
@@ -178,7 +178,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "600+ bought in past month",
    "verdict": "A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.",
    "pros": [
     "All-in-one sensor array",
@@ -565,6 +565,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

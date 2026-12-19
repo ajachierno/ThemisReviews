@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 188 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (188 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
-- Best for Home Assistant: [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1), $39.95, 4.4 stars (100 reviews). An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
-- Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $209.95, 3.8 stars (421 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
+- Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (192 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
+- Best for Home Assistant: [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1), $39.95, 4.4 stars (101 reviews). An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
+- Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $209.95, 3.9 stars (424 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
 
 We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them on rating, review volume, and features: 800 Series chips with Long Range, all-in-one hubs that need no extra computer, and extra radios. The table shows whether each is a stick or a hub.
 
@@ -22,10 +22,10 @@ We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.8 | 421 | 85 | Best Multi-Radio |
-| 2 | [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 188 | 84 | Best Overall |
-| 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 76 | 77 |  |
-| 4 | [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.4 | 100 | 74 | Best for Home Assistant |
+| 1 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.9 | 424 | 86 | Best Multi-Radio |
+| 2 | [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 192 | 84 | Best Overall |
+| 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 79 | 77 |  |
+| 4 | [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.4 | 101 | 75 | Best for Home Assistant |
 | 5 | [Aeotec Z-Stick 7 Plus](https://www.amazon.com/dp/B094NW5B68?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 256 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter
 
-Price $209.95, 3.8 stars from 421 Amazon reviews, score 85. 400+ bought in past month.
+Price $209.95, 3.9 stars from 424 Amazon reviews, score 86. 400+ bought in past month.
 
 A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
 
@@ -49,7 +49,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars
+- 3.9 stars
 - $209.95
 - Steeper learning curve than SmartThings
 
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/z-wave-controllers.html#B0CR4G1G8M
 
 Aeotec Z-Stick 10 Pro, Zigbee 3.0 and Z-Wave 800 Series Long Range USB Adapter for Home Assistant
 
-Price $59.99, 4.5 stars from 188 Amazon reviews, score 84. 500+ bought in past month.
+Price $59.99, 4.5 stars from 192 Amazon reviews, score 84. 500+ bought in past month.
 
 Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/z-wave-controllers.html#B0DV9RFSR9
 
 Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter and Thread
 
-Price $449.00, 4.0 stars from 76 Amazon reviews, score 77. 100+ bought in past month.
+Price $449.00, 4.0 stars from 79 Amazon reviews, score 77. 100+ bought in past month.
 
 The hub with the most radios: Z-Wave, Zigbee, Thread, Matter, Bluetooth, infrared, and Wi-Fi in one box.
 
@@ -105,7 +105,7 @@ Pros:
 Cons:
 
 - $471
-- 4.0 stars from 76 reviews
+- 4.0 stars from 79 reviews
 - Z-Wave Plus, Long Range isn't listed
 
 Specs: type: Hub; series: Z-Wave Plus; long range: False; radios: Zigbee, Wi-Fi, BLE, IR, Matter, Thread; needs: Nothing else
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/z-wave-controllers.html#B0G52DX5M3
 
 Z-Wave USB Interface/Radio/Dongle (SmartStick G8), 800 Series Mesh & Long Range Z-Wave Technology, Compatible with HomeSeer, Home Assistant, OpenHAB
 
-Price $39.95, 4.4 stars from 100 Amazon reviews, score 74. 100+ bought in past month.
+Price $39.95, 4.4 stars from 101 Amazon reviews, score 75. 200+ bought in past month.
 
 An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
 
@@ -131,7 +131,7 @@ Pros:
 
 Cons:
 
-- Only 100 reviews
+- Only 101 reviews
 - 4.4 stars
 - Not a standalone hub
 

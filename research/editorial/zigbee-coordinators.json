@@ -83,72 +83,6 @@
   ],
   "products": [
     {
-      "asin": "B0B6P22YJC",
-      "brand": "SONOFF",
-      "model": "ZBDongle-E",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "EFR32MG21",
-        "thread": false,
-        "connection": "USB",
-        "needs": "Home Assistant, Zigbee2MQTT, or openHAB"
-      },
-      "features": {
-        "standalone": false,
-        "thread": false,
-        "antenna": true,
-        "network": false
-      },
-      "verdict": "A Zigbee stick for Home Assistant setups: cheap, highly rated, and ready out of the box.",
-      "pros": [
-        "4.7 stars from 3,905 reviews",
-        "External antenna, +20 dBm output",
-        "Pre-flashed coordinator firmware",
-        "$24.90, 1K+ bought in the past month"
-      ],
-      "cons": [
-        "Needs a computer running hub software",
-        "Thread isn't mentioned in this listing",
-        "No extension cable listed"
-      ]
-    },
-    {
-      "asin": "B09KXTCMSC",
-      "name": "SONOFF Zigbee 3.0 USB Dongle Plus Gateway with Antenna for Home Assistant (1 Pack)",
-      "brand": "SONOFF",
-      "model": "ZBDongle-P",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "TI CC2652P",
-        "thread": false,
-        "connection": "USB",
-        "needs": "Home Assistant (ZHA) or Zigbee2MQTT"
-      },
-      "features": {
-        "standalone": false,
-        "thread": false,
-        "antenna": true,
-        "network": false
-      },
-      "verdict": "The classic TI-based Zigbee stick, with the most reviews of any USB dongle here.",
-      "pros": [
-        "5,832 reviews at 4.6 stars",
-        "Works with ZHA and Zigbee2MQTT",
-        "External SMA antenna and aluminum case"
-      ],
-      "cons": [
-        "Sold by Amazon Germany at capture time",
-        "$39.99, more than the newer ZBDongle-E",
-        "Zigbee only"
-      ]
-    },
-    {
       "asin": "B0FMJD288B",
       "brand": "SONOFF",
       "model": "Dongle Plus MG24",
@@ -275,7 +209,7 @@
       },
       "verdict": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
       "pros": [
-        "11,457 reviews at 4.5 stars",
+        "11,461 reviews at 4.5 stars",
         "Lights keep working when Wi-Fi is down",
         "Matter support",
         "Sold by Amazon"
@@ -283,7 +217,7 @@
       "cons": [
         "Built for Hue lights and accessories, not a general Zigbee hub",
         "Up to 50 lights and accessories",
-        "$52.99"
+        "$59.97"
       ]
     },
     {
@@ -317,7 +251,7 @@
         "4.3 stars"
       ],
       "cons": [
-        "Only 114 reviews",
+        "Only 118 reviews",
         "Home Assistant support is through MQTT",
         "$59.90"
       ]
@@ -346,12 +280,45 @@
         "$22.41",
         "Up to 128 devices",
         "Local scenes keep running when the internet is down",
-        "2,823 reviews"
+        "2,845 reviews"
       ],
       "cons": [
         "The listing names only SONOFF Zigbee devices",
         "4.0 stars",
         "Voice assistants aren't named in the bullets"
+      ]
+    },
+    {
+      "asin": "B0CLCGV1RZ",
+      "brand": "SMLIGHT",
+      "model": "SLZB-06M",
+      "systems": [
+        "home-assistant"
+      ],
+      "specs": {
+        "type": "Network adapter (Ethernet, Wi-Fi or USB)",
+        "chip": "EFR32MG21",
+        "thread": false,
+        "connection": "Ethernet with PoE, Wi-Fi or USB",
+        "needs": "Home Assistant (ZHA) or Zigbee2MQTT"
+      },
+      "features": {
+        "standalone": false,
+        "thread": false,
+        "antenna": true,
+        "network": true
+      },
+      "verdict": "A pre-flashed Zigbee coordinator that sits on your network instead of a USB port, so it can live in the middle of the house while Home Assistant runs in a closet.",
+      "pros": [
+        "Runs over Ethernet with PoE, Wi-Fi or USB",
+        "+20 dB gain and a 5 dB antenna",
+        "Firmware updates over the network",
+        "4.4 stars from 130 reviews"
+      ],
+      "cons": [
+        "Sold by a reseller, not SMLIGHT",
+        "Costs more than any USB stick here",
+        "No Thread claim in the listing"
       ]
     }
   ],

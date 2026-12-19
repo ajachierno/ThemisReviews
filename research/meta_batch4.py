@@ -73,7 +73,7 @@ PAGES = {
         "Every Z-Wave thermostat we found on Amazon, ranked.",
         "Z-Wave thermostats are rare now; most makers moved to Wi-Fi. We scored the ones on Amazon on rating, review volume, and features. Two are built mainly for security panels.",
         800, THERMO_GUIDE),
-    "wifi-thermostats": _p("thermostats", "Thermostats", "thermostat", "The 10 Best Wi-Fi Smart Thermostats",
+    "wifi-thermostats": _p("thermostats", "Thermostats", "thermostat", "The Best Wi-Fi Smart Thermostats",
         "Smart thermostats that connect to your router, ranked from live Amazon data.",
         "We pulled the best-selling Wi-Fi smart thermostats on Amazon and scored them on rating, review volume, and features: remote sensors, Apple Home support, and C-wire flexibility. Thermostats with Matter are on our Matter page.",
         30000, THERMO_GUIDE),

@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,507 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
-- Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (748 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.
-- Best for Home Backup: [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1), $949.00, 4.6 stars (716 reviews). Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
+- Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,507 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
+- Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (759 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.
+- Best for Home Backup: [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1), $949.00, 4.6 stars (720 reviews). Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
 
 We pulled the portable power stations on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, output, fast charging, and UPS switchover.
 
@@ -22,14 +22,14 @@ We pulled the portable power stations on Amazon with Wi-Fi app control and score
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1) | $510.98 | 4.7 | 1482 | 97 | Best Overall |
-| 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $949.00 | 4.6 | 716 | 96 | Best for Home Backup |
-| 3 | [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1) | $498.99 | 4.4 | 748 | 95 | Best Budget |
-| 4 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.5 | 1958 | 89 |  |
-| 5 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $879.99 | 4.5 | 34 | 89 |  |
-| 6 | [Jackery Explorer 1000 v2](https://www.amazon.com/dp/B0D7PPG25F?tag=themisreviews-20&linkCode=ll1) | $559.00 | 4.7 | 3793 | 86 |  |
-| 7 | [OUPES Mega 1 Lite](https://www.amazon.com/dp/B0GTQ7BHVL?tag=themisreviews-20&linkCode=ll1) | $489.00 | 4.5 | 81 | 83 |  |
-| 8 | [BLUETTI Elite 100 mini](https://www.amazon.com/dp/B0HD6GN86Q?tag=themisreviews-20&linkCode=ll1) | $399.98 | 4.0 | 20 | 72 |  |
+| 1 | [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1) | $510.98 | 4.7 | 1507 | 97 | Best Overall |
+| 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $949.00 | 4.6 | 720 | 96 | Best for Home Backup |
+| 3 | [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1) | $498.99 | 4.4 | 759 | 95 | Best Budget |
+| 4 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $879.99 | 4.6 | 33 | 90 |  |
+| 5 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.5 | 1970 | 89 |  |
+| 6 | [Jackery Explorer 1000 v2](https://www.amazon.com/dp/B0D7PPG25F?tag=themisreviews-20&linkCode=ll1) | $559.00 | 4.7 | 3809 | 86 |  |
+| 7 | [OUPES Mega 1 Lite](https://www.amazon.com/dp/B0GTQ7BHVL?tag=themisreviews-20&linkCode=ll1) | $489.00 | 4.6 | 89 | 85 |  |
+| 8 | [BLUETTI Elite 100 mini](https://www.amazon.com/dp/B0HD6GN86Q?tag=themisreviews-20&linkCode=ll1) | $399.98 | 4.4 | 53 | 85 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 EF ECOFLOW Portable Power Station Delta 3 Classic, 1024Wh 1800W AC
 
-Price $510.98, 4.7 stars from 1482 Amazon reviews, score 97. 8K+ bought in past month.
+Price $510.98, 4.7 stars from 1507 Amazon reviews, score 97. 7K+ bought in past month.
 
 EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 
@@ -51,7 +51,7 @@ Cons:
 
 - $510.98
 - EcoFlow app
-- 1,482 reviews
+- 1,507 reviews
 
 Specs: capacity: 1,024 Wh; output: 1,800 W; ups: Under 10 ms; extras: Charging schedules in the app
 
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0FQVC4RF5
 
 EF ECOFLOW DELTA 3 Max Portable Power Station, 2048Wh LFP Battery, 2400W
 
-Price $949.00, 4.6 stars from 716 Amazon reviews, score 96. 3K+ bought in past month.
+Price $949.00, 4.6 stars from 720 Amazon reviews, score 96. 2K+ bought in past month.
 
 Twice the capacity of the 1 kWh units, enough for a fridge through a long outage.
 
@@ -76,7 +76,7 @@ Cons:
 
 - $949.00
 - Heavy
-- Only 716 reviews
+- Only 720 reviews
 
 Specs: capacity: 2,048 Wh; output: 2,400 W; ups: 10 ms; extras: 0–80% in 1.13 hours, 5-year service
 
@@ -87,14 +87,14 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0FQV6LMVX
 
 BLUETTI Elite 100 V2 Portable Power Station for Camping 1024Wh 1800W
 
-Price $498.99, 4.4 stars from 748 Amazon reviews, score 95. 800+ bought in past month.
+Price $498.99, 4.4 stars from 759 Amazon reviews, score 95. 300+ bought in past month.
 
 A quiet 1 kWh unit that doubles as a UPS for your router and PC.
 
 Pros:
 
 - 10 ms UPS
-- 4.4 stars from 748 reviews
+- 4.4 stars from 759 reviews
 - Remote control from the app
 
 Cons:
@@ -108,36 +108,11 @@ Specs: capacity: 1,024 Wh; output: 1,800 W; ups: 10 ms; extras: 80% in about 45 
 Buy on Amazon: https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-power-stations.html#B0F42CSQWG
 
-### 4. BLUETTI AC180
-
-BLUETTI AC180 Portable Power Station, 1152Wh LiFePO4, 1800W (2700W Peak) AC Outlets, 0-80% in 45 Min
-
-Price $499.00, 4.5 stars from 1958 Amazon reviews, score 89. 900+ bought in past month.
-
-A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.
-
-Pros:
-
-- 1,958 reviews
-- Sold by Amazon
-- 2,700 W boost mode
-
-Cons:
-
-- Older model
-- UPS isn't in the bullets
-- $499.00
-
-Specs: capacity: 1,152 Wh; output: 1,800 W (2,700 W boost from the app); ups: Not stated in bullets; extras: LiFePO4, 0–80% in 45 minutes
-
-Buy on Amazon: https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-power-stations.html#B0C1SMJTDT
-
-### 5. Anker SOLIX C1000 Gen 2 with 200 W Solar Panel
+### 4. Anker SOLIX C1000 Gen 2 with 200 W Solar Panel
 
 Anker SOLIX C1000 Gen 2 Solar Powered Generator with 200W Solar Panel
 
-Price $879.99, 4.5 stars from 34 Amazon reviews, score 89. 3K+ bought in past month.
+Price $879.99, 4.6 stars from 33 Amazon reviews, score 90. 2K+ bought in past month.
 
 A complete solar kit that can charge off-peak to save on your power bill.
 
@@ -158,19 +133,44 @@ Specs: capacity: 1,024 Wh; output: 2,000 W (3,000 W peak); ups: Under 10 ms; ext
 Buy on Amazon: https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-power-stations.html#B0GWGSKN54
 
+### 5. BLUETTI AC180
+
+BLUETTI AC180 Portable Power Station, 1152Wh LiFePO4, 1800W (2700W Peak) AC Outlets, 0-80% in 45 Min
+
+Price $499.00, 4.5 stars from 1970 Amazon reviews, score 89. 900+ bought in past month.
+
+A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.
+
+Pros:
+
+- 1,970 reviews
+- Sold by Amazon
+- 2,700 W boost mode
+
+Cons:
+
+- Older model
+- UPS isn't in the bullets
+- $499.00
+
+Specs: capacity: 1,152 Wh; output: 1,800 W (2,700 W boost from the app); ups: Not stated in bullets; extras: LiFePO4, 0–80% in 45 minutes
+
+Buy on Amazon: https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-power-stations.html#B0C1SMJTDT
+
 ### 6. Jackery Explorer 1000 v2
 
 Jackery Explorer 1000 v2 Portable Power Station, 1024Wh LiFePO4 Battery
 
-Price $559.00, 4.7 stars from 3793 Amazon reviews, score 86. 3K+ bought in past month.
+Price $559.00, 4.7 stars from 3809 Amazon reviews, score 86. 2K+ bought in past month.
 
 The most-reviewed 1 kWh station, with charging modes you pick in the app.
 
 Pros:
 
-- 4.7 stars from 3,793 reviews
+- 4.7 stars from 3,809 reviews
 - Full charge in about an hour
-- 3K+ bought in the past month
+- 2K+ bought in the past month
 
 Cons:
 
@@ -187,19 +187,19 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0D7PPG25F
 
 OUPES Mega 1 Lite Portable Power Station 1024Wh 2000W (4500W Surge)
 
-Price $489.00, 4.5 stars from 81 Amazon reviews, score 83. 200+ bought in past month.
+Price $489.00, 4.6 stars from 89 Amazon reviews, score 85. 200+ bought in past month.
 
 The most output per dollar here.
 
 Pros:
 
 - 2,000 W for $489.00
-- 4.5 stars
+- 4.6 stars
 - App monitoring
 
 Cons:
 
-- Only 81 reviews
+- Only 89 reviews
 - 20 ms UPS is slower than rivals
 - Lesser-known brand
 
@@ -212,7 +212,7 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0GTQ7BHVL
 
 BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP
 
-Price $399.98, 4.0 stars from 20 Amazon reviews, score 72. 4K+ bought in past month.
+Price $399.98, 4.4 stars from 53 Amazon reviews, score 85. 4K+ bought in past month.
 
 1 kWh in a small vertical box, ideal for keeping a CPAP or network running.
 
@@ -249,6 +249,7 @@ Only larger systems with a transfer switch or smart panel, sold separately. Most
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: New Best Budget: BLUETTI Elite 100 V2. Prices, ratings, and review counts refreshed from Amazon.

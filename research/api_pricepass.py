@@ -22,7 +22,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 import creators_api  # noqa: E402
-from scrape_data import load_scrape  # noqa: E402
+
 import sales_rank  # noqa: E402
 import sellers  # noqa: E402
 
@@ -30,6 +30,33 @@ RANKS = HERE.parent / "data" / "sales-rank.json"
 SELLERS = HERE.parent / "data" / "sellers.json"
 
 TODAY = dt.date.today().isoformat()
+
+
+def rating_date(v, fname=""):
+    """When this capture's rating and review count were read: rating_captured on an API copy,
+    otherwise the capture date (or the file's date)."""
+    d = str(v.get("rating_captured") or v.get("captured") or fname[:10] or "")[:10]
+    return d if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else ""
+
+
+def load_freshest():
+    """{asin: capture} like load_scrape(), but each listing's base is the capture with the newest
+    ratings, not the last file by name. Added 2026-12-19: shared listings flipped between two
+    review counts (Hubitat C-8 Pro 3.9/424 vs 3.8/421 on alternate days) because an API copy on
+    z-wave-controllers, carrying 12-11 ratings, sorted after a fresh scrape on matter-controllers."""
+    from scrape_data import BASE, REFRESH_DIR
+    files = [HERE / f for f in BASE] + sorted(REFRESH_DIR.glob("*.json"))
+    out, when = {}, {}
+    for f in files:
+        if not f.exists():
+            continue
+        for k, v in json.loads(f.read_text(encoding="utf-8")).items():
+            if not (v and v.get("title")):
+                continue
+            d = rating_date(v, f.name)
+            if d >= when.get(k, ""):
+                out[k], when[k] = v, d
+    return out
 
 
 def words(s):
@@ -70,7 +97,7 @@ def seller_flags(products, brands, recs, today, path=None):
 
 
 def main(slugs):
-    last = load_scrape()
+    last = load_freshest()
     pages, products, brands = {}, {}, {}
     for s in slugs:
         d = json.loads((HERE.parent / "data" / "pages" / f"{s}.json").read_text(encoding="utf-8"))

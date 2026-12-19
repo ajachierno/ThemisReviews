@@ -14,7 +14,7 @@
  },
  "product_type": "Motion sensors",
  "data_captured": "2026-12-19",
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,098 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,102 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Presence Sensor FP300",
     "price": 39.99,
     "rating": 3.6,
-    "reviews_count": 1098,
+    "reviews_count": 1102,
     "reason": "Knows you're still in the room, not just that you walked in, without a power cord.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 39.99,
-   "why": "Highest score on the page (82): 3.6 stars from 1,098 reviews, $39.99.",
+   "why": "Highest score on the page (82): 3.6 stars from 1,102 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1098,
+   "reviews_count": 1102,
    "score": 82,
    "awards": [
     "Best Overall"
@@ -374,6 +374,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

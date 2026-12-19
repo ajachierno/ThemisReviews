@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0GXZWRZXX",
-      "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 311 reviews, $14.16."
+      "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 313 reviews, $14.16."
     },
     {
       "label": "Best With Power Metering",
@@ -79,7 +79,7 @@
         "key": "power_meter"
       },
       "asin": "B0DZJ1W814",
-      "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,034 reviews, $38.99."
+      "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,040 reviews, $38.99."
     },
     {
       "label": "Best Multi-Channel",
@@ -96,7 +96,7 @@
     {
       "asin": "B0DFLR468J",
       "brand": "SONOFF",
-      "model": "ZBMINIR2 (4-pack)",
+      "model": "ZBMINIR2",
       "systems": [
         "home-assistant",
         "alexa",
@@ -106,7 +106,7 @@
         "homey"
       ],
       "specs": {
-        "channels": "1 each, 4 relays",
+        "channels": "1",
         "rating": "Not stated in bullets",
         "extras": "Works with rocker or push-button switches",
         "neutral": "Required (per the title)"
@@ -117,24 +117,23 @@
         "power_meter": false,
         "multi_channel": false
       },
-      "verdict": "The best value way to make several existing switches smart: four relays for $45.90.",
+      "verdict": "A tiny relay that makes one existing switch smart, for $12.90.",
       "pros": [
-        "4 relays in the pack",
         "Works with rocker or push-button switches",
         "Tiny enough for crowded boxes",
-        "4.6 stars from 1,712 reviews"
+        "4.6 stars from 1,766 reviews"
       ],
       "cons": [
         "Needs a neutral wire (one bullet says otherwise, but the title says required)",
         "Needs a Zigbee hub",
         "Load rating isn't in the bullets"
       ],
-      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
+      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module (Zigbee Hub and Neutral Required)",
       "image": "https://m.media-amazon.com/images/I/51RRv7oiogL._SL1500_.jpg",
-      "price": 45.9,
+      "price": 12.9,
       "rating": 4.6,
-      "reviews_count": 1712,
-      "bought": "300+ bought in past month"
+      "reviews_count": 1766,
+      "bought": "400+ bought in past month"
     },
     {
       "asin": "B0GXZWRZXX",
@@ -170,13 +169,13 @@
       "cons": [
         "Motor loads limited to 8 W",
         "4.4 stars",
-        "Only 311 reviews"
+        "Only 313 reviews"
       ],
       "name": "SONOFF MINI-ZBD Zigbee 3.0 Dry Contact Relay, AC/DC Input, Zigbee Hub Required",
       "image": "https://m.media-amazon.com/images/I/61liXbfwLYL._AC_SL1500_.jpg",
       "price": 14.16,
       "rating": 4.4,
-      "reviews_count": 311,
+      "reviews_count": 313,
       "bought": "400+ bought in past month"
     },
     {
@@ -249,7 +248,7 @@
       "pros": [
         "Power metering per channel",
         "Zigbee, Wi-Fi, or Matter",
-        "4.6 stars from 1,034 reviews"
+        "4.6 stars from 1,040 reviews"
       ],
       "cons": [
         "$38.99",
@@ -260,7 +259,7 @@
       "image": "https://m.media-amazon.com/images/I/81zHxzmkBdL._SL1500_.jpg",
       "price": 38.99,
       "rating": 4.6,
-      "reviews_count": 1034,
+      "reviews_count": 1040,
       "bought": "100+ bought in past month"
     },
     {
@@ -453,7 +452,7 @@
       "pros": [
         "No neutral wire needed",
         "Two relays for $29.90",
-        "1,067 reviews, 400+ bought last month"
+        "1,069 reviews, 400+ bought last month"
       ],
       "cons": [
         "Zigbee end device, so it doesn't repeat signal",
@@ -464,7 +463,7 @@
       "image": "https://m.media-amazon.com/images/I/51JpA8wTLWL._SL1500_.jpg",
       "price": 29.9,
       "rating": 4.2,
-      "reviews_count": 1067,
+      "reviews_count": 1069,
       "bought": "400+ bought in past month"
     }
   ],

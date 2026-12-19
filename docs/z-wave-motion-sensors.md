@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.7 stars (129 reviews). A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.
@@ -23,7 +23,7 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.7 | 129 | 86 | Best Multi-Sensor |
 | 2 | [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.1 | 272 | 83 | Best Overall |
-| 3 | [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.3 | 578 | 77 |  |
+| 3 | [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.2 | 579 | 77 |  |
 | 4 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 66 | 77 |  |
 | 5 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
 | 6 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B07FHL7J11
 
 Enbrighten Z-Wave Smart Motion Sensor Light Switch, Vacancy/Occupancy, White and Almond, 26931
 
-Price $57.99, 4.3 stars from 578 Amazon reviews, score 77. 50+ bought in past month.
+Price $57.99, 4.2 stars from 579 Amazon reviews, score 77. 50+ bought in past month.
 
 A wall switch with a built-in motion sensor, for lights that should switch themselves on and off.
 
@@ -268,6 +268,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

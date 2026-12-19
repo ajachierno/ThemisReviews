@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $73.49, rated 4.2 stars from 5,377 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $73.49, rated 4.2 stars from 5,386 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SwitchBot Universal Remote with Hub Mini (Matter)",
     "price": 73.49,
     "rating": 4.2,
-    "reviews_count": 5377,
+    "reviews_count": 5386,
     "reason": "A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.",
     "amazon_url": "https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0CXJC5ZZT",
    "name": "SwitchBot Universal Remote with Hub Mini (Matter)",
    "price": 73.49,
-   "why": "Highest score on the page (87): 4.2 stars from 5,377 reviews, $73.49.",
+   "why": "Highest score on the page (87): 4.2 stars from 5,386 reviews, $73.49.",
    "amazon_url": "https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "price": 73.49,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5377,
+   "reviews_count": 5386,
    "score": 87,
    "awards": [
     "Best Overall"
@@ -112,7 +112,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.",
    "pros": [
-    "5,377 reviews",
+    "5,386 reviews",
     "Matter through the hub",
     "$73.49"
    ],
@@ -190,65 +190,15 @@
   },
   {
    "rank": 3,
-   "asin": "B0CTH5HGGT",
-   "name": "SofaBaton X1S Universal Remote with Hub & Customize APP",
-   "brand": "SofaBaton",
-   "model": "X1S",
-   "price": 199.99,
-   "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 486,
-   "score": 69,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "SofaBaton app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Starts the TV, soundbar, and streamer together with one button or one voice command.",
-   "pros": [
-    "Activities across devices",
-    "Alexa and Google",
-    "IR, Bluetooth, and Wi-Fi devices"
-   ],
-   "cons": [
-    "3.6 stars",
-    "$199.99",
-    "No touchscreen"
-   ],
-   "specs": {
-    "hub": "X1S hub with 2 wired IR transmitters",
-    "devices": "500,000+ devices",
-    "screen": "No",
-    "extras": "One-touch activities, raise to wake"
-   },
-   "features": {
-    "matter": false,
-    "ha": false,
-    "voice": true,
-    "screen": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61R86Jqr0bL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CTH5HGGT?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0CTH5HGGT"
-  },
-  {
-   "rank": 4,
    "asin": "B0FT3F7ZGZ",
    "name": "SwitchBot Universal Remote with Hub 3, Controls 25 IR/Bluetooth Devices and 10 Scenes",
    "brand": "SwitchBot",
    "model": "Universal Remote with Hub 3",
    "price": 142.49,
    "currency": "USD",
-   "rating": 3.3,
-   "reviews_count": 29,
-   "score": 68,
+   "rating": 3.1,
+   "reviews_count": 31,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -265,15 +215,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "The same remote bundled with the bigger Hub 3.",
    "pros": [
     "Hub 3 included",
     "Matter and Apple Home",
-    "29 reviews"
+    "31 reviews"
    ],
    "cons": [
-    "3.3 stars",
+    "3.1 stars",
     "$142.49",
     "Check compatibility first"
    ],
@@ -292,6 +242,56 @@
    "image": "https://m.media-amazon.com/images/I/61gwD+eBUrL._AC_SL1402_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FT3F7ZGZ?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0FT3F7ZGZ"
+  },
+  {
+   "rank": 4,
+   "asin": "B0CTH5HGGT",
+   "name": "SofaBaton X1S Universal Remote with Hub & Customize APP",
+   "brand": "SofaBaton",
+   "model": "X1S",
+   "price": 159.99,
+   "currency": "USD",
+   "rating": 3.6,
+   "reviews_count": 488,
+   "score": 69,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "SofaBaton app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "Starts the TV, soundbar, and streamer together with one button or one voice command.",
+   "pros": [
+    "Activities across devices",
+    "Alexa and Google",
+    "IR, Bluetooth, and Wi-Fi devices"
+   ],
+   "cons": [
+    "3.6 stars",
+    "$159.99",
+    "No touchscreen"
+   ],
+   "specs": {
+    "hub": "X1S hub with 2 wired IR transmitters",
+    "devices": "500,000+ devices",
+    "screen": "No",
+    "extras": "One-touch activities, raise to wake"
+   },
+   "features": {
+    "matter": false,
+    "ha": false,
+    "voice": true,
+    "screen": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61R86Jqr0bL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CTH5HGGT?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-universal-remotes.html#B0CTH5HGGT"
   }
  ],
  "avoid": [],

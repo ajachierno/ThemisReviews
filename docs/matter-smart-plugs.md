@@ -14,7 +14,7 @@ Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,203 Ama
 
 - Best Overall: [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,203 reviews). The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
 - Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $23.82, 4.4 stars (810 reviews). Tapo's energy-monitoring Matter plug, two for $23.82.
-- Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,852 reviews). A cheaper single-outlet outdoor Matter plug with 3,852 reviews.
+- Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,853 reviews). A cheaper single-outlet outdoor Matter plug with 3,853 reviews.
 - Skip: JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack). The listing never says how much power the plug can handle, and it's unclear who actually makes it.
 
 We pulled the Matter smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring and outdoor ratings. These run Matter over Wi-Fi; Thread plugs have their own page.
@@ -27,7 +27,7 @@ We pulled the Matter smart plugs selling on Amazon and scored them on rating, re
 | 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $23.82 | 4.4 | 810 | 82 | Best Energy Monitoring |
 | 3 | [meross Matter plug with energy monitoring](https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.4 | 198 | 82 |  |
 | 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 2394 | 81 |  |
-| 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3852 | 75 | Best Outdoor |
+| 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3853 | 75 | Best Outdoor |
 | 6 | [Tapo P125M](https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.4 | 3194 | 70 |  |
 | 7 | [Linkind Matter smart plug](https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 3185 | 70 |  |
 | 8 | [GE Cync Indoor smart plug](https://www.amazon.com/dp/B0DLYLR52Q?tag=themisreviews-20&linkCode=ll1) | $9.96 | 4.3 | 478 | 69 |  |
@@ -147,16 +147,16 @@ Review: https://themisreviews.com/matter-smart-plugs.html#B0BYGRLRS1
 
 Matter Outdoor Smart Plug MP22M, IP65 Waterproof, Works with Alexa, Apple Home, SmartThings and Google Home, 15A, Black
 
-Price $19.99, 4.3 stars from 3852 Amazon reviews, score 75. 2K+ bought in past month.
+Price $19.99, 4.3 stars from 3853 Amazon reviews, score 75. 2K+ bought in past month.
 
-A cheaper single-outlet outdoor Matter plug with 3,852 reviews.
+A cheaper single-outlet outdoor Matter plug with 3,853 reviews.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
 - IP65 weatherproof
-- 3,852 reviews
+- 3,853 reviews
 - $19.99
 
 Cons:

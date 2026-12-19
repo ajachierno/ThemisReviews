@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 210 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 218 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1), $66.99, 4.6 stars (210 reviews). Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
-- Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (588 reviews). The best value here: three accurate sensors and a long-range base station for about $36.
-- Best Multi-Sensor Kit: [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1), $55.98, 4.6 stars (516 reviews). A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
+- Best Overall: [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1), $66.99, 4.6 stars (218 reviews). Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
+- Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (595 reviews). The best value here: three accurate sensors and a long-range base station for about $36.
+- Best Multi-Sensor Kit: [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1), $55.98, 4.6 stars (519 reviews). A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
 - Skip: Thermote Wireless remote temperature sensor. At $138 it's one of the priciest sensors we found, and its five bullets are a few words each with no specs.
 
 We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scored them on rating, review volume, and features: alerts, data history, and probes. Several popular kits use Bluetooth or their own radio to a Wi-Fi gateway; the table shows which.
@@ -23,16 +23,16 @@ We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.6 | 210 | 96 | Best Overall |
-| 2 | [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1) | $55.98 | 4.6 | 516 | 90 | Best Multi-Sensor Kit |
-| 3 | [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 588 | 89 | Best Budget |
-| 4 | [Govee H5103 (E-Ink)](https://www.amazon.com/dp/B0B5KF2J34?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2018 | 87 |  |
-| 5 | [GoveeLife 2.0 Gateway + 3 mini sensors](https://www.amazon.com/dp/B0DQ88P15G?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.3 | 802 | 87 |  |
-| 6 | [YoLink Freezer thermometer kit (3 + hub)](https://www.amazon.com/dp/B0F245PNYH?tag=themisreviews-20&linkCode=ll1) | $79.59 | 4.7 | 1065 | 85 |  |
-| 7 | [Govee H5179](https://www.amazon.com/dp/B0872ZWV8X?tag=themisreviews-20&linkCode=ll1) | $31.98 | 4.3 | 7981 | 81 |  |
-| 8 | [SwitchBot 4 outdoor sensors + Hub 2](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10505 | 80 |  |
-| 9 | [Temp Stick Remote Wi-Fi sensor](https://www.amazon.com/dp/B01HH7YD2Y?tag=themisreviews-20&linkCode=ll1) | $149.00 | 4.4 | 3976 | 76 |  |
-| 10 | [Gaoducash Tuya Wi-Fi sensor](https://www.amazon.com/dp/B0B58VSJDG?tag=themisreviews-20&linkCode=ll1) | $12.34 | 3.8 | 803 | 70 |  |
+| 1 | [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.6 | 218 | 96 | Best Overall |
+| 2 | [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1) | $55.98 | 4.6 | 519 | 90 | Best Multi-Sensor Kit |
+| 3 | [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 595 | 89 | Best Budget |
+| 4 | [Govee H5103 (E-Ink)](https://www.amazon.com/dp/B0B5KF2J34?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2023 | 87 |  |
+| 5 | [GoveeLife 2.0 Gateway + 3 mini sensors](https://www.amazon.com/dp/B0DQ88P15G?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.3 | 811 | 87 |  |
+| 6 | [YoLink Freezer thermometer kit (3 + hub)](https://www.amazon.com/dp/B0F245PNYH?tag=themisreviews-20&linkCode=ll1) | $79.59 | 4.7 | 1079 | 85 |  |
+| 7 | [Govee H5179](https://www.amazon.com/dp/B0872ZWV8X?tag=themisreviews-20&linkCode=ll1) | $31.98 | 4.3 | 7986 | 81 |  |
+| 8 | [SwitchBot 4 outdoor sensors + Hub 2](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10557 | 80 |  |
+| 9 | [Temp Stick Remote Wi-Fi sensor](https://www.amazon.com/dp/B01HH7YD2Y?tag=themisreviews-20&linkCode=ll1) | $149.00 | 4.4 | 3977 | 76 |  |
+| 10 | [Gaoducash Tuya Wi-Fi sensor](https://www.amazon.com/dp/B0B58VSJDG?tag=themisreviews-20&linkCode=ll1) | $12.34 | 3.8 | 805 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 GoveeLife WiFi Thermometer Hygrometer 5-in-1, Large LCD 3-Pack with Gateway
 
-Price $66.99, 4.6 stars from 210 Amazon reviews, score 96. 2K+ bought in past month.
+Price $66.99, 4.6 stars from 218 Amazon reviews, score 96. 2K+ bought in past month.
 
 Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - $66.99
-- Only 210 reviews
+- Only 218 reviews
 - Weather forecast needs the gateway
 
 Specs: connection: Gateway on Wi-Fi; accuracy: ±0.36°F, ±2% RH; display: 3.7 in. LCD; pack: 3 sensors + gateway; extras: Weather forecast, 1,640 ft. range
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0GTV1R5JY
 
 MOCREO WiFi Freezer Thermometer Alarm with Hub and 2 Remote Sensors, No Subscription
 
-Price $55.98, 4.6 stars from 516 Amazon reviews, score 90. 500+ bought in past month.
+Price $55.98, 4.6 stars from 519 Amazon reviews, score 90. 500+ bought in past month.
 
 A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0CZ8ZSP67
 
 X-Sense Smart Wi-Fi Thermometer Hygrometer, 3 Sensors & Base Station
 
-Price $38.99, 4.5 stars from 588 Amazon reviews, score 89. 200+ bought in past month.
+Price $38.99, 4.5 stars from 595 Amazon reviews, score 89. 200+ bought in past month.
 
 The best value here: three accurate sensors and a long-range base station for about $36.
 
@@ -107,7 +107,7 @@ Cons:
 
 - Up to 1 year on AAA batteries
 - Voice assistants aren't named
-- Only 588 reviews
+- Only 595 reviews
 
 Specs: connection: Base station on Wi-Fi; accuracy: ±0.36°F, ±2% RH; display: Not stated in bullets; pack: 3 sensors + base; extras: Dew point and VPD, 1,700 ft. range
 
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0G7VC5D3F
 
 Govee WiFi Thermometer Hygrometer H5103 with Electronic Ink Display
 
-Price $49.99, 4.3 stars from 2018 Amazon reviews, score 87. 3K+ bought in past month.
+Price $49.99, 4.3 stars from 2023 Amazon reviews, score 87. 3K+ bought in past month.
 
 The Wi-Fi Govee with an E-Ink screen you can read at a glance.
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0B5KF2J34
 
 GoveeLife 2.0 WiFi Hygrometer Thermometer with Gateway, Mini Sensor 3-Pack
 
-Price $49.98, 4.3 stars from 802 Amazon reviews, score 87. 3K+ bought in past month.
+Price $49.98, 4.3 stars from 811 Amazon reviews, score 87. 3K+ bought in past month.
 
 Three small sensors and a gateway, with app and email alerts.
 
@@ -170,7 +170,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0DQ88P15G
 
 YoLink Freezer Thermometer Hygrometer Kit: 3-Pack + Hub
 
-Price $79.59, 4.7 stars from 1065 Amazon reviews, score 85. 1K+ bought in past month.
+Price $79.59, 4.7 stars from 1079 Amazon reviews, score 85. 2K+ bought in past month.
 
 Long-range LoRa sensors that reach detached garages and freezers, with years of battery life.
 
@@ -181,7 +181,7 @@ Pros:
 - LoRa reaches farther than Wi-Fi
 - Up to 5 years on AA batteries
 - Text, email, and push alerts
-- 4.7 stars, 1K+ bought in the past month
+- 4.7 stars, 2K+ bought in the past month
 
 Cons:
 
@@ -198,7 +198,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0F245PNYH
 
 Govee WiFi Thermometer Hygrometer H5179 with App Notification Alert
 
-Price $31.98, 4.3 stars from 7981 Amazon reviews, score 81. 5K+ bought in past month.
+Price $31.98, 4.3 stars from 7986 Amazon reviews, score 81. 5K+ bought in past month.
 
 The best-selling Wi-Fi sensor: no gateway, accurate, and cheap.
 
@@ -208,7 +208,7 @@ Pros:
 
 - Connects straight to Wi-Fi, no gateway
 - ±0.54°F and ±3% RH
-- 7,981 reviews, 5K+ bought in the past month
+- 7,986 reviews, 5K+ bought in the past month
 - Export up to 2 years of data
 
 Cons:
@@ -226,7 +226,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0872ZWV8X
 
 SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer
 
-Price $79.55, 4.2 stars from 10505 Amazon reviews, score 80. 50+ bought in past month.
+Price $79.55, 4.2 stars from 10557 Amazon reviews, score 80. 100+ bought in past month.
 
 Four IP65 indoor-outdoor sensors and a Matter hub that shares them with every major platform.
 
@@ -236,7 +236,7 @@ Pros:
 
 - IP65 for indoors or out
 - Hub 2 bridges the sensors to Matter
-- 10,505 reviews
+- 10,557 reviews
 
 Cons:
 
@@ -253,7 +253,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0CCP6HLN5
 
 Temp Stick Remote WiFi Temperature & Humidity Sensor, No Subscription, Text/App/Email Alerts
 
-Price $149.00, 4.4 stars from 3976 Amazon reviews, score 76. 800+ bought in past month.
+Price $149.00, 4.4 stars from 3977 Amazon reviews, score 76. 700+ bought in past month.
 
 Built for cabins and vacation homes: unlimited text alerts, no subscription, and it stores data while offline.
 
@@ -262,7 +262,7 @@ Pros:
 - Unlimited text, app, and email alerts
 - No subscription
 - Uploads up to a month of data after an outage
-- Made in the USA, 3,976 reviews
+- Made in the USA, 3,977 reviews
 
 Cons:
 
@@ -279,7 +279,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B01HH7YD2Y
 
 WiFi Temperature Humidity Sensor, Indoor Thermometer Hygrometer with App Alerts (Tuya)
 
-Price $12.34, 3.8 stars from 803 Amazon reviews, score 70. 100+ bought in past month.
+Price $12.34, 3.8 stars from 805 Amazon reviews, score 70. 100+ bought in past month.
 
 The cheapest direct-Wi-Fi sensor, and it can trigger other Smart Life devices.
 
@@ -334,6 +334,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

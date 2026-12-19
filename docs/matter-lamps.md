@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/matter-lamps.csv
 Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (508 reviews). A soft lantern that looks good switched off.
-- Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $79.99, 4.7 stars (2,759 reviews). The best-selling smart table lamp, with real white light and Matter.
+- Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $79.99, 4.7 stars (2,765 reviews). The best-selling smart table lamp, with real white light and Matter.
 - Best Bright Lamp: [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1), $159.99, 4.6 stars (380 reviews). The brightest Matter lamp here, with the widest white range.
 
 We pulled the smart lamps on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
@@ -25,10 +25,10 @@ We pulled the smart lamps on Amazon whose listings name Matter support and score
 | 1 | [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 508 | 94 | Best Overall |
 | 2 | [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 380 | 93 | Best Bright Lamp |
 | 3 | [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 2630 | 92 |  |
-| 4 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.7 | 2759 | 86 | Best Budget |
+| 4 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.7 | 2765 | 86 | Best Budget |
 | 5 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.6 | 815 | 86 |  |
 | 6 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 1643 | 85 |  |
-| 7 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 233 | 84 |  |
+| 7 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 234 | 84 |  |
 | 8 | [SwitchBot Floor Lamp with Matter](https://www.amazon.com/dp/B0DZNVXQ94?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.2 | 442 | 82 |  |
 | 9 | [Nanoleaf Matter Smart Floor Lamp](https://www.amazon.com/dp/B0DQSB2B5H?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 106 | 78 |  |
 | 10 | [Govee Torchiere Floor Lamp](https://www.amazon.com/dp/B0F4JZGBRZ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 289 | 76 |  |
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0CTH2QF23
 
 Govee RGBIC Smart Table Lamp 2, Touch Bedside Small Table Lamp (Corded)
 
-Price $79.99, 4.7 stars from 2759 Amazon reviews, score 86. 10K+ bought in past month.
+Price $79.99, 4.7 stars from 2765 Amazon reviews, score 86. 10K+ bought in past month.
 
 The best-selling smart table lamp, with real white light and Matter.
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0F3NZ12GL
 
 Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp
 
-Price $79.99, 4.1 stars from 233 Amazon reviews, score 84. 3K+ bought in past month.
+Price $79.99, 4.1 stars from 234 Amazon reviews, score 84. 3K+ bought in past month.
 
 Carry it to the patio or dinner table; it charges over USB-C.
 

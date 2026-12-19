@@ -10,13 +10,13 @@ Data (CSV): https://themisreviews.com/wifi-pet-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Furbo 360° Dog Camera (no-fee version) at $129.00, rated 4.4 stars from 9,612 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Tapo C210 at $30.80, rated 4.5 stars from 24,210 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Furbo 360° Dog Camera (no-fee version)](https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1), $129.00, 4.4 stars (9,612 reviews). The original treat-tossing camera, sold here without a required plan.
-- Best Budget: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.80, 4.5 stars (24,046 reviews). Skip the treats and get a great pan-tilt camera for $30.80.
-- Best Treat Cam: [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). Adds auto tracking and an AI photo album for $6 more.
-- Best Auto-Tracking: [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,043 reviews). TKENPRO's sharpest camera, with motion alerts.
-- Skip: Furbo Mini 360° (plan-required version). This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription. Furbo's no-fee 360° camera above costs $129 and works out of the box.
+- Best Overall: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.80, 4.5 stars (24,210 reviews). Skip the treats and get a great pan-tilt camera for $30.80.
+- Best Budget: [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1), $67.99, 4.0 stars (1,569 reviews). A treat-tossing camera from Petcube that can fling treats short, medium, or long distance and dispense them on a schedule.
+- Best Treat Cam: [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,051 reviews). Adds auto tracking and an AI photo album for $6 more.
+- Best Auto-Tracking: [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,051 reviews). TKENPRO's sharpest camera, with motion alerts.
+- Skip: Furbo Mini 360° (plan-required version). This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription.
 
 We pulled the pet cameras on Amazon and scored them on rating, review volume, and features: treat tossing, 360-degree view, and whether core features need a subscription.
 
@@ -24,47 +24,21 @@ We pulled the pet cameras on Amazon and scored them on rating, review volume, an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Furbo 360° Dog Camera (no-fee version)](https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.4 | 9612 | 90 | Best Overall |
-| 2 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.80 | 4.5 | 24046 | 88 | Best Budget |
-| 3 | [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1043 | 86 | Best Treat Cam |
-| 4 | [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1043 | 86 | Best Auto-Tracking |
-| 5 | [TKENPRO 2K treat camera](https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 1043 | 81 |  |
-| 6 | [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.0 | 1566 | 78 |  |
-| 7 | [Anona 4K indoor camera (2-pack)](https://www.amazon.com/dp/B0FDX4YGKG?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.4 | 2660 | 75 |  |
-| 8 | [Enabot EBO Air 2](https://www.amazon.com/dp/B0DZHDF7MD?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.0 | 447 | 71 |  |
+| 1 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.80 | 4.5 | 24210 | 88 | Best Overall |
+| 2 | [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1051 | 86 | Best Treat Cam |
+| 3 | [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1051 | 86 | Best Auto-Tracking |
+| 4 | [TKENPRO 2K treat camera](https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 1051 | 81 |  |
+| 5 | [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.0 | 1569 | 78 | Best Budget |
+| 6 | [Anona 4K indoor camera (2-pack)](https://www.amazon.com/dp/B0FDX4YGKG?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.5 | 2715 | 76 |  |
+| 7 | [Enabot EBO Air 2](https://www.amazon.com/dp/B0DZHDF7MD?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.0 | 450 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Furbo 360° Dog Camera (no-fee version) (Best Overall)
-
-Furbo 360° Dog Camera [Core Features, No Ongoing Cost]
-
-Price $129.00, 4.4 stars from 9612 Amazon reviews, score 90. 1K+ bought in past month.
-
-The original treat-tossing camera, sold here without a required plan.
-
-Pros:
-
-- No subscription needed for core features
-- Barking alerts
-- 9,612 reviews
-
-Cons:
-
-- $129.00
-- Advanced alerts need Furbo Nanny
-- 2.4 GHz only
-
-Specs: video: 1080p, 360°, color night vision; treats: Yes; fees: Core features free
-
-Buy on Amazon: https://www.amazon.com/dp/B09GDQZLD1?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-pet-cameras.html#B09GDQZLD1
-
-### 2. Tapo C210 (Best Budget)
+### 1. Tapo C210 (Best Overall)
 
 Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210
 
-Price $30.80, 4.5 stars from 24046 Amazon reviews, score 88. 9K+ bought in past month.
+Price $30.80, 4.5 stars from 24210 Amazon reviews, score 88. 7K+ bought in past month.
 
 Skip the treats and get a great pan-tilt camera for $30.80.
 
@@ -73,7 +47,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (Tapo app)
 Pros:
 
 - $30.80
-- 24,046 reviews, 4.5 stars
+- 24,210 reviews, 4.5 stars
 - Person, motion, and crying alerts at no fee
 
 Cons:
@@ -87,11 +61,11 @@ Specs: video: 2K, pan and tilt; treats: No; fees: Free alerts
 Buy on Amazon: https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B09Y8TLP25
 
-### 3. TKENPRO 2K treat camera with auto tracking (Best Treat Cam)
+### 2. TKENPRO 2K treat camera with auto tracking (Best Treat Cam)
 
 2K Pet Camera Treat Dispenser with 360-Degree Auto Tracking, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing
 
-Price $79.99, 4.3 stars from 1043 Amazon reviews, score 86. 500+ bought in past month.
+Price $79.99, 4.3 stars from 1051 Amazon reviews, score 86. 500+ bought in past month.
 
 Adds auto tracking and an AI photo album for $6 more.
 
@@ -114,11 +88,11 @@ Specs: video: 2K, 360° auto tracking; treats: Yes, 0.5 L; fees: Not stated in b
 Buy on Amazon: https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B0DZ6NMTY9
 
-### 4. TKENPRO 5MP treat camera (Best Auto-Tracking)
+### 3. TKENPRO 5MP treat camera (Best Auto-Tracking)
 
 2K Pet Camera Treat Dispenser with 360-Degree Auto Tracking, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing
 
-Price $79.99, 4.3 stars from 1043 Amazon reviews, score 86. 500+ bought in past month.
+Price $79.99, 4.3 stars from 1051 Amazon reviews, score 86. 500+ bought in past month.
 
 TKENPRO's sharpest camera, with motion alerts.
 
@@ -141,11 +115,11 @@ Specs: video: 5MP, 360° auto tracking; treats: Yes, 0.5 L; fees: Not stated in 
 Buy on Amazon: https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B0GGGPRRSF
 
-### 5. TKENPRO 2K treat camera
+### 4. TKENPRO 2K treat camera
 
 2K Pet Camera Treat Dispenser, 360-Degree View, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing, Auto Tracking
 
-Price $69.99, 4.3 stars from 1043 Amazon reviews, score 81. 1K+ bought in past month.
+Price $69.99, 4.3 stars from 1051 Amazon reviews, score 81. 2K+ bought in past month.
 
 Most of a Furbo for well under half the price, with Alexa and Google.
 
@@ -168,11 +142,11 @@ Specs: video: 2K, 360°; treats: Yes, 0.5 L; fees: Not stated in bullets
 Buy on Amazon: https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B0CF5B94X2
 
-### 6. Petcube Bites 2 Lite
+### 5. Petcube Bites 2 Lite (Best Budget)
 
 Petcube Bites 2 Lite - WiFi Pet Camera with Treat Dispenser & App
 
-Price $67.99, 4.0 stars from 1566 Amazon reviews, score 78. 200+ bought in past month.
+Price $67.99, 4.0 stars from 1569 Amazon reviews, score 78. 300+ bought in past month.
 
 A treat-tossing camera from Petcube that can fling treats short, medium, or long distance and dispense them on a schedule.
 
@@ -182,7 +156,7 @@ Pros:
 
 - Treat toss at three distances, or on a schedule
 - Large 1.5 lb treat container, dishwasher safe
-- 4.0 stars from 1,566 reviews, sold by Petcube
+- 4.0 stars from 1,569 reviews, sold by Petcube
 
 Cons:
 
@@ -195,11 +169,11 @@ Specs: video: 1080p, 110°; treats: Yes, 1.5 lb container; fees: Optional Petcub
 Buy on Amazon: https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B08XXKJGKH
 
-### 7. Anona 4K indoor camera (2-pack)
+### 6. Anona 4K indoor camera (2-pack)
 
 Anona 4K Indoor Pet Camera 2-Pack, 360-Degree Pan-Tilt, Dual-Band Wi-Fi 6, Auto-Tracking, Two-Way Audio
 
-Price $75.99, 4.4 stars from 2660 Amazon reviews, score 75. 5K+ bought in past month.
+Price $75.99, 4.5 stars from 2715 Amazon reviews, score 76. 6K+ bought in past month.
 
 4K with auto tracking and pet detection on Wi-Fi 6.
 
@@ -207,7 +181,7 @@ Pros:
 
 - 4K
 - Wi-Fi 6, dual-band
-- 5K+ bought in the past month
+- 6K+ bought in the past month
 
 Cons:
 
@@ -220,11 +194,11 @@ Specs: video: 4K, 8x zoom, 360° pan-tilt; treats: No; fees: Not stated in bulle
 Buy on Amazon: https://www.amazon.com/dp/B0FDX4YGKG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-cameras.html#B0FDX4YGKG
 
-### 8. Enabot EBO Air 2
+### 7. Enabot EBO Air 2
 
 Enabot EBO Air 2 Mobile Pet Camera Robot: 2K Camera with Two-Way Talk
 
-Price $149.99, 4.0 stars from 447 Amazon reviews, score 71. 400+ bought in past month.
+Price $149.99, 4.0 stars from 450 Amazon reviews, score 71. 400+ bought in past month.
 
 A rolling camera that can follow your pet from room to room.
 
@@ -253,7 +227,7 @@ Furbo Mini 360° Pet Camera w/AI Alerts & Cloud Recording, Subscription Req
 
 Why we flag it: Does nothing until you pay for a plan
 
-This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription. Furbo's no-fee 360° camera above costs $129 and works out of the box.
+This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription.
 
 - Bullet: "A paid plan is required to activate your camera."
 - Bullet: "No features are available before activation."
@@ -277,7 +251,7 @@ Most need 2.4 GHz Wi-Fi; some also support 5 GHz. Put the camera within good ran
 
 ## What changed
 
-- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon. Dropped Furbo 360° Dog Camera (no-fee version). New Best Overall: Tapo C210. New Best Budget: Petcube Bites 2 Lite.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

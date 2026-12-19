@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,211 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). The best-known home weather station, and a Home Assistant favorite.
-- Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (580 reviews). A cheaper Ambient station with wind and rain.
+- Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,211 reviews). The best-known home weather station, and a Home Assistant favorite.
+- Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (581 reviews). A cheaper Ambient station with wind and rain.
 
 We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review volume, and features: wind and rain sensors, an indoor display, and Weather Underground or Home Assistant support.
 
@@ -21,9 +21,9 @@ We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 13212 | 95 | Best Overall |
+| 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 13211 | 95 | Best Overall |
 | 2 | [Ambient Weather WS-2000](https://www.amazon.com/dp/B07GRBY9NP?tag=themisreviews-20&linkCode=ll1) | $254.99 | 4.4 | 3016 | 95 |  |
-| 3 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 580 | 88 | Best Budget |
+| 3 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 581 | 88 | Best Budget |
 | 4 | [Tempest Weather System](https://www.amazon.com/dp/B0868WY7NY?tag=themisreviews-20&linkCode=ll1) | $296.65 | 4.2 | 2249 | 87 |  |
 | 5 | [AcuRite Iris 5-in-1 with Wi-Fi](https://www.amazon.com/dp/B07D9D6CXW?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.0 | 3020 | 86 |  |
 | 6 | [VEVOR 7-in-1 Wi-Fi Weather Station](https://www.amazon.com/dp/B0FM3CVKNL?tag=themisreviews-20&linkCode=ll1) | $100.90 | 4.1 | 401 | 84 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Ambient Weather WS-2902 Wi-Fi Smart Weather Station
 
-Price $169.99, 4.4 stars from 13212 Amazon reviews, score 95. 6K+ bought in past month.
+Price $169.99, 4.4 stars from 13211 Amazon reviews, score 95. 6K+ bought in past month.
 
 The best-known home weather station, and a Home Assistant favorite.
 
@@ -45,7 +45,7 @@ Works with: Amazon Alexa, Home Assistant (Ambient Weather Network)
 
 Pros:
 
-- 13,212 reviews
+- 13,211 reviews
 - Full wind and rain sensors
 - Home Assistant integration
 
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B07GRBY9NP
 
 Ambient Weather WS-1965 Wi-Fi Weather Station
 
-Price $119.99, 4.2 stars from 580 Amazon reviews, score 88. 500+ bought in past month.
+Price $119.99, 4.2 stars from 581 Amazon reviews, score 88. 600+ bought in past month.
 
 A cheaper Ambient station with wind and rain.
 
@@ -106,7 +106,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- Only 580 reviews
+- Only 581 reviews
 - No UV or solar sensor listed
 
 Specs: sensors: Wind, rain, temperature, humidity; display: Console; online: Ambient Weather Network; power: Not stated in bullets
@@ -283,6 +283,7 @@ Most use an indoor display or small gateway that receives the outdoor sensor by 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

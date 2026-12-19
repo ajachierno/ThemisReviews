@@ -70,7 +70,7 @@
         "type": "overall"
       },
       "asin": "B0FMJH4DPN",
-      "why": "Highest score on the page (86): 4.3 stars from 805 reviews, $39.98."
+      "why": "Highest score on the page (86): 4.3 stars from 830 reviews, $39.98."
     },
     {
       "label": "Best Zigbee + Thread",
@@ -80,7 +80,7 @@
         "key": "thread"
       },
       "asin": "B0FMJD288B",
-      "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 879 reviews, $37.25."
+      "why": "Highest score (84) among picks marked Yes for Can run Thread: 4.6 stars from 891 reviews, $37.25."
     },
     {
       "label": "Best No-Computer Hub",
@@ -90,87 +90,20 @@
         "key": "standalone"
       },
       "asin": "B016H0QZ7I",
-      "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,457 reviews, $52.99."
+      "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,461 reviews, $59.97."
+    },
+    {
+      "label": "Best Network Coordinator",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "network"
+      },
+      "asin": "B0CLCGV1RZ",
+      "why": "Highest score of the picks that fit this award (78): 4.4 stars from 130 reviews, $72.99."
     }
   ],
   "products": [
-    {
-      "asin": "B0B6P22YJC",
-      "brand": "SONOFF",
-      "model": "ZBDongle-E",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "EFR32MG21",
-        "thread": false,
-        "connection": "USB",
-        "needs": "Home Assistant, Zigbee2MQTT, or openHAB"
-      },
-      "features": {
-        "standalone": false,
-        "thread": false,
-        "antenna": true,
-        "network": false
-      },
-      "verdict": "A Zigbee stick for Home Assistant setups: cheap, highly rated, and ready out of the box.",
-      "pros": [
-        "4.7 stars from 3,905 reviews",
-        "External antenna, +20 dBm output",
-        "Pre-flashed coordinator firmware",
-        "$24.90, 1K+ bought in the past month"
-      ],
-      "cons": [
-        "Needs a computer running hub software",
-        "Thread isn't mentioned in this listing",
-        "No extension cable listed"
-      ],
-      "name": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
-      "image": "https://m.media-amazon.com/images/I/51vzBbZYh+L._AC_SL1252_.jpg",
-      "price": 24.9,
-      "rating": 4.7,
-      "reviews_count": 3905,
-      "bought": "1K+ bought in past month"
-    },
-    {
-      "asin": "B09KXTCMSC",
-      "brand": "SONOFF",
-      "model": "ZBDongle-P",
-      "systems": [
-        "home-assistant"
-      ],
-      "specs": {
-        "type": "USB stick",
-        "chip": "TI CC2652P",
-        "thread": false,
-        "connection": "USB",
-        "needs": "Home Assistant (ZHA) or Zigbee2MQTT"
-      },
-      "features": {
-        "standalone": false,
-        "thread": false,
-        "antenna": true,
-        "network": false
-      },
-      "verdict": "The classic TI-based Zigbee stick, with the most reviews of any USB dongle here.",
-      "pros": [
-        "5,832 reviews at 4.6 stars",
-        "Works with ZHA and Zigbee2MQTT",
-        "External SMA antenna and aluminum case"
-      ],
-      "cons": [
-        "Sold by Amazon Germany at capture time",
-        "$39.99, more than the newer ZBDongle-E",
-        "Zigbee only"
-      ],
-      "name": "SONOFF Zigbee 3.0 USB Dongle Plus Gateway with Antenna for Home Assistant (1 Pack)",
-      "image": "https://m.media-amazon.com/images/I/61ThWRIpPcL._AC_SL1330_.jpg",
-      "price": 39.99,
-      "rating": 4.6,
-      "reviews_count": 5832,
-      "bought": "500+ bought in past month"
-    },
     {
       "asin": "B0FMJD288B",
       "brand": "SONOFF",
@@ -207,7 +140,7 @@
       "image": "https://m.media-amazon.com/images/I/41cndlAw3bL._AC_SL1500_.jpg",
       "price": 37.25,
       "rating": 4.6,
-      "reviews_count": 879,
+      "reviews_count": 891,
       "bought": "2K+ bought in past month"
     },
     {
@@ -246,7 +179,7 @@
       "image": "https://m.media-amazon.com/images/I/51U8HrjXTDL._AC_SL1500_.jpg",
       "price": 39.98,
       "rating": 4.3,
-      "reviews_count": 805,
+      "reviews_count": 830,
       "bought": "1K+ bought in past month"
     },
     {
@@ -315,7 +248,7 @@
       },
       "verdict": "The hub for Hue lights: no computer needed, and Matter connects it to every major platform.",
       "pros": [
-        "11,457 reviews at 4.5 stars",
+        "11,461 reviews at 4.5 stars",
         "Lights keep working when Wi-Fi is down",
         "Matter support",
         "Sold by Amazon"
@@ -323,13 +256,13 @@
       "cons": [
         "Built for Hue lights and accessories, not a general Zigbee hub",
         "Up to 50 lights and accessories",
-        "$52.99"
+        "$59.97"
       ],
       "name": "Philips Hue Bridge, Smart Lighting Hub with Multi-Room and Out-of-Home Control, Matter-Compatible",
       "image": "https://m.media-amazon.com/images/I/61Uh-VU8muL._AC_SL1500_.jpg",
-      "price": 52.99,
+      "price": 59.97,
       "rating": 4.5,
-      "reviews_count": 11457,
+      "reviews_count": 11461,
       "bought": "3K+ bought in past month",
       "first_available": "2015-12-22"
     },
@@ -364,7 +297,7 @@
         "4.3 stars"
       ],
       "cons": [
-        "Only 114 reviews",
+        "Only 118 reviews",
         "Home Assistant support is through MQTT",
         "$59.90"
       ],
@@ -372,7 +305,7 @@
       "image": "https://m.media-amazon.com/images/I/61FrhekpztL._AC_SL1500_.jpg",
       "price": 59.9,
       "rating": 4.3,
-      "reviews_count": 114,
+      "reviews_count": 119,
       "bought": "200+ bought in past month"
     },
     {
@@ -399,7 +332,7 @@
         "$22.41",
         "Up to 128 devices",
         "Local scenes keep running when the internet is down",
-        "2,823 reviews"
+        "2,845 reviews"
       ],
       "cons": [
         "The listing names only SONOFF Zigbee devices",
@@ -410,9 +343,48 @@
       "image": "https://m.media-amazon.com/images/I/41BLJCsSf6L._AC_SL1000_.jpg",
       "price": 22.41,
       "rating": 4.0,
-      "reviews_count": 2823,
+      "reviews_count": 2845,
       "bought": "300+ bought in past month",
       "first_available": "2022-05-30"
+    },
+    {
+      "asin": "B0CLCGV1RZ",
+      "brand": "SMLIGHT",
+      "model": "SLZB-06M",
+      "systems": [
+        "home-assistant"
+      ],
+      "specs": {
+        "type": "Network adapter (Ethernet, Wi-Fi or USB)",
+        "chip": "EFR32MG21",
+        "thread": false,
+        "connection": "Ethernet with PoE, Wi-Fi or USB",
+        "needs": "Home Assistant (ZHA) or Zigbee2MQTT"
+      },
+      "features": {
+        "standalone": false,
+        "thread": false,
+        "antenna": true,
+        "network": true
+      },
+      "verdict": "A pre-flashed Zigbee coordinator that sits on your network instead of a USB port, so it can live in the middle of the house while Home Assistant runs in a closet.",
+      "pros": [
+        "Runs over Ethernet with PoE, Wi-Fi or USB",
+        "+20 dB gain and a 5 dB antenna",
+        "Firmware updates over the network",
+        "4.4 stars from 130 reviews"
+      ],
+      "cons": [
+        "Sold by a reseller, not SMLIGHT",
+        "Costs more than any USB stick here",
+        "No Thread claim in the listing"
+      ],
+      "name": "SMLIGHT SLZB-06M – A Zigbee 3.0 to Ethernet, USB, and WiFi Adapter with PoE Support, Works with Zigbee2MQTT, Home Assistant, ZHA",
+      "image": "https://m.media-amazon.com/images/I/513fqXZaO9L._AC_SL1000_.jpg",
+      "price": 72.99,
+      "rating": 4.4,
+      "reviews_count": 130,
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [

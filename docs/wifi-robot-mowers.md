@@ -23,7 +23,7 @@ We pulled the robot lawn mowers on Amazon and scored them on rating, review volu
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $899.00 | 4.6 | 10 | 74 | Best Overall |
 | 2 | [Roborock RockMow X115H](https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1) | $1,399.98 | 4.5 | 20 | 69 | Best for Hills |
-| 3 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 82 | 63 |  |
+| 3 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 84 | 63 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -81,7 +81,7 @@ Review: https://themisreviews.com/wifi-robot-mowers.html#B0GS1933S1
 
 ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre
 
-Price $999.99, 3.8 stars from 82 Amazon reviews, score 63. 50+ bought in past month.
+Price $999.99, 3.8 stars from 84 Amazon reviews, score 63. 50+ bought in past month.
 
 A quarter-acre RTK mower from ECOVACS.
 

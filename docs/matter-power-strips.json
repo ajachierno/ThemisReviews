@@ -14,7 +14,7 @@
  },
  "product_type": "Smart power strips",
  "data_captured": "2026-12-19",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,15 +35,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Tapo P316M at $44.99, rated 4.5 stars from 388 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Tapo P316M at $44.99, rated 4.6 stars from 391 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0F5LNYTR7",
     "name": "Tapo P316M",
     "price": 44.99,
-    "rating": 4.5,
-    "reviews_count": 388,
+    "rating": 4.6,
+    "reviews_count": 391,
     "reason": "The clear pick: six smart outlets that each report their own energy use.",
     "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0F5LNYTR7",
    "name": "Tapo P316M",
    "price": 44.99,
-   "why": "Highest score on the page (90): 4.5 stars from 388 reviews, $44.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 391 reviews, $44.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -88,9 +88,9 @@
    "model": "P316M",
    "price": 44.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 388,
-   "score": 90,
+   "rating": 4.6,
+   "reviews_count": 391,
+   "score": 91,
    "awards": [
     "Best Overall"
    ],
@@ -266,6 +266,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

@@ -14,7 +14,7 @@
  },
  "product_type": "Pool cleaners",
  "data_captured": "2026-12-19",
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-19",
-  "lead": "Our top pick is the Beatbot Sora 10 at $499.00, rated 4.4 stars from 615 Amazon reviews (prices checked Dec 19, 2026).",
+  "lead": "Our top pick is the Beatbot Sora 10 at $499.00, rated 4.4 stars from 641 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Beatbot Sora 10",
     "price": 499.0,
     "rating": 4.4,
-    "reviews_count": 615,
+    "reviews_count": 641,
     "reason": "The longest runtime here, enough for pools up to 3,229 sq ft.",
     "amazon_url": "https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0GSVTQK33",
    "name": "Beatbot Sora 10",
    "price": 499.0,
-   "why": "Highest score on the page (95): 4.4 stars from 615 reviews, $499.00.",
+   "why": "Highest score on the page (95): 4.4 stars from 641 reviews, $499.00.",
    "amazon_url": "https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "price": 499.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 615,
+   "reviews_count": 641,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -186,7 +186,7 @@
    "price": 599.0,
    "currency": "USD",
    "rating": 3.4,
-   "reviews_count": 78,
+   "reviews_count": 79,
    "score": 73,
    "awards": [],
    "works_with": [],
@@ -206,7 +206,7 @@
    "cons": [
     "3.4 stars",
     "$599.00",
-    "Only 78 reviews"
+    "Only 79 reviews"
    ],
    "specs": {
     "power": "Cordless",
@@ -241,6 +241,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

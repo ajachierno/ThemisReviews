@@ -140,7 +140,6 @@ Cons:
 
 - Single-pole only
 - Needs a neutral wire
-- Costs $6 more than the Tapo S505
 
 Specs: radio: Wi-Fi; neutral: Required; three way text: No (single pole); style: Paddle; extras: Away mode
 

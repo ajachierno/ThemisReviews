@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-desk-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee RGBIC Smart Table Lamp 2 at $79.99, rated 4.7 stars from 2,759 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Govee RGBIC Smart Table Lamp 2 at $79.99, rated 4.7 stars from 2,765 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $79.99, 4.7 stars (2,759 reviews). The best-selling smart table lamp, with real white light and Matter.
+- Best Overall: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $79.99, 4.7 stars (2,765 reviews). The best-selling smart table lamp, with real white light and Matter.
 - Best Budget: [meross Smart Table Lamp](https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1), $35.98, 4.3 stars (1,785 reviews). The cheapest way to get a lamp into Apple Home, and it keeps schedules even offline.
-- Best Cordless: [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1), $79.99, 4.1 stars (233 reviews). Carry it to the patio or dinner table; it charges over USB-C.
+- Best Cordless: [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1), $79.99, 4.1 stars (234 reviews). Carry it to the patio or dinner table; it charges over USB-C.
 
 We pulled the smart desk and table lamps on Amazon and scored them on rating, review volume, and features: tunable white, color, brightness, and voice control.
 
@@ -22,8 +22,8 @@ We pulled the smart desk and table lamps on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.7 | 2759 | 86 | Best Overall |
-| 2 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 233 | 86 | Best Cordless |
+| 1 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.7 | 2765 | 86 | Best Overall |
+| 2 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 234 | 86 | Best Cordless |
 | 3 | [Govee Table Lamp 2 Pro x Sound by JBL](https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.0 | 596 | 77 |  |
 | 4 | [meross Smart Table Lamp](https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1) | $35.98 | 4.3 | 1785 | 76 | Best Budget |
 | 5 | [Hifree Smart Table Lamp](https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.3 | 1529 | 76 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee RGBIC Smart Table Lamp 2, Touch Bedside Small Table Lamp (Corded)
 
-Price $79.99, 4.7 stars from 2759 Amazon reviews, score 86. 10K+ bought in past month.
+Price $79.99, 4.7 stars from 2765 Amazon reviews, score 86. 10K+ bought in past month.
 
 The best-selling smart table lamp, with real white light and Matter.
 
@@ -46,7 +46,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 4.7 stars from 2,759 reviews
+- 4.7 stars from 2,765 reviews
 - 10K+ bought in the past month
 - Matter, so it works in Apple Home
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/wifi-desk-lamps.html#B0D41XL87F
 
 Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp
 
-Price $79.99, 4.1 stars from 233 Amazon reviews, score 86. 3K+ bought in past month.
+Price $79.99, 4.1 stars from 234 Amazon reviews, score 86. 3K+ bought in past month.
 
 Carry it to the patio or dinner table; it charges over USB-C.
 
@@ -81,7 +81,7 @@ Cons:
 
 - Power adapter not included
 - Dims itself on battery
-- Only 233 reviews
+- Only 234 reviews
 
 Specs: style: Cordless table lamp; brightness: 500 lm; color: RGBIC+WW, 2,700K–6,500K; extras: 4,800 mAh battery, 5–30 hours
 

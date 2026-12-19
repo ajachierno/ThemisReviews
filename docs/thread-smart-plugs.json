@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-17",
- "updated": "2026-12-17",
+ "data_captured": "2026-12-19",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 785 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the Eve Energy (Matter) at $32.94, rated 4.1 stars from 785 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -60,8 +60,8 @@
     "asin": "B0HC79KN8J",
     "name": "Onvis Outdoor Thread plug",
     "price": 35.99,
-    "rating": 4.3,
-    "reviews_count": 21,
+    "rating": 4.4,
+    "reviews_count": 23,
     "reason": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
     "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1"
    }
@@ -81,7 +81,7 @@
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter)",
    "price": 32.94,
-   "why": "Highest score on the page (82): 4.1 stars from 785 reviews, $32.94.",
+   "why": "Highest score (82) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 785 reviews, $32.94.",
    "amazon_url": "https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -97,7 +97,7 @@
    "asin": "B0HC79KN8J",
    "name": "Onvis Outdoor Thread plug",
    "price": 35.99,
-   "why": "Highest score of the picks that fit this award (81): 4.3 stars from 21 reviews, $35.99.",
+   "why": "Highest score of the picks that fit this award (83): 4.4 stars from 23 reviews, $35.99.",
    "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -105,6 +105,62 @@
  "products": [
   {
    "rank": 1,
+   "asin": "B0HC79KN8J",
+   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
+   "brand": "Onvis",
+   "model": "Outdoor Thread plug",
+   "price": 35.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 23,
+   "score": 83,
+   "awards": [
+    "Best Outdoor"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "300+ bought in past month",
+   "verdict": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
+   "pros": [
+    "IP65 weather resistance",
+    "Energy monitoring",
+    "Extends Thread coverage outdoors"
+   ],
+   "cons": [
+    "Only 23 reviews",
+    "Load rating isn't in the bullets",
+    "Needs a Thread router in range"
+   ],
+   "specs": {
+    "location": "Outdoor (IP65)",
+    "load": "Not listed",
+    "pack": "1 plug",
+    "app": "Onvis",
+    "extras": "Weather-resistant"
+   },
+   "features": {
+    "energy": true,
+    "outdoor": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J"
+  },
+  {
+   "rank": 2,
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter) - Smart Plug, App and Voice Control, 100% Privacy, Matter Over Thread, Works with Apple Home, Alexa, Google Home, SmartThings",
    "brand": "Eve",
@@ -161,7 +217,7 @@
    "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0BZBGD87V"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "asin": "B0C1CL2MV3",
    "name": "Eve Energy (Matter) 2-Pack - Smart Plug & Power Meter",
    "brand": "Eve",
@@ -213,62 +269,6 @@
    "image": "https://m.media-amazon.com/images/I/41qHMQXosrL._SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0C1CL2MV3?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0C1CL2MV3"
-  },
-  {
-   "rank": 3,
-   "asin": "B0HC79KN8J",
-   "name": "Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65",
-   "brand": "Onvis",
-   "model": "Outdoor Thread plug",
-   "price": 35.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 21,
-   "score": 81,
-   "awards": [
-    "Best Outdoor"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "An outdoor Thread plug with energy monitoring. New, with very few reviews.",
-   "pros": [
-    "IP65 weather resistance",
-    "Energy monitoring",
-    "Extends Thread coverage outdoors"
-   ],
-   "cons": [
-    "Only 21 reviews",
-    "Load rating isn't in the bullets",
-    "Needs a Thread router in range"
-   ],
-   "specs": {
-    "location": "Outdoor (IP65)",
-    "load": "Not listed",
-    "pack": "1 plug",
-    "app": "Onvis",
-    "extras": "Weather-resistant"
-   },
-   "features": {
-    "energy": true,
-    "outdoor": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71-5ME57jzL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-smart-plugs.html#B0HC79KN8J"
   },
   {
    "rank": 4,
@@ -481,6 +481,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

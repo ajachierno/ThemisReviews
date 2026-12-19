@@ -73,9 +73,9 @@
   "products": [
     {
       "asin": "B0DFLR468J",
-      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
+      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module (Zigbee Hub and Neutral Required)",
       "brand": "SONOFF",
-      "model": "ZBMINIR2 (4-pack)",
+      "model": "ZBMINIR2",
       "systems": [
         "home-assistant",
         "alexa",
@@ -85,7 +85,7 @@
         "homey"
       ],
       "specs": {
-        "channels": "1 each, 4 relays",
+        "channels": "1",
         "rating": "Not stated in bullets",
         "extras": "Works with rocker or push-button switches",
         "neutral": "Required (per the title)"
@@ -96,12 +96,11 @@
         "power_meter": false,
         "multi_channel": false
       },
-      "verdict": "The best value way to make several existing switches smart: four relays for $45.90.",
+      "verdict": "A tiny relay that makes one existing switch smart, for $12.90.",
       "pros": [
-        "4 relays in the pack",
         "Works with rocker or push-button switches",
         "Tiny enough for crowded boxes",
-        "4.6 stars from 1,712 reviews"
+        "4.6 stars from 1,766 reviews"
       ],
       "cons": [
         "Needs a neutral wire (one bullet says otherwise, but the title says required)",
@@ -144,7 +143,7 @@
       "cons": [
         "Motor loads limited to 8 W",
         "4.4 stars",
-        "Only 311 reviews"
+        "Only 313 reviews"
       ]
     },
     {
@@ -211,7 +210,7 @@
       "pros": [
         "Power metering per channel",
         "Zigbee, Wi-Fi, or Matter",
-        "4.6 stars from 1,034 reviews"
+        "4.6 stars from 1,040 reviews"
       ],
       "cons": [
         "$38.99",
@@ -388,7 +387,7 @@
       "pros": [
         "No neutral wire needed",
         "Two relays for $29.90",
-        "1,067 reviews, 400+ bought last month"
+        "1,069 reviews, 400+ bought last month"
       ],
       "cons": [
         "Zigbee end device, so it doesn't repeat signal",

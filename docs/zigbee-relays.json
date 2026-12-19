@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-18",
- "updated": "2026-12-18",
+ "data_captured": "2026-12-19",
+ "updated": "2026-12-19",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-18",
-  "lead": "Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 18, 2026).",
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 19, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -53,7 +53,7 @@
     "name": "SONOFF MINI-ZBD dry contact",
     "price": 14.16,
     "rating": 4.4,
-    "reviews_count": 311,
+    "reviews_count": 313,
     "reason": "A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.",
     "amazon_url": "https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Shelly 2PM Gen4",
     "price": 38.99,
     "rating": 4.6,
-    "reviews_count": 1034,
+    "reviews_count": 1040,
     "reason": "Two metered channels on any of three radios, for lights, shades, or appliances.",
     "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
    },
@@ -94,7 +94,7 @@
    "asin": "B0GXZWRZXX",
    "name": "SONOFF MINI-ZBD dry contact",
    "price": 14.16,
-   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 311 reviews, $14.16.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $14.95 each): 4.4 stars from 313 reviews, $14.16.",
    "amazon_url": "https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -102,7 +102,7 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,034 reviews, $38.99.",
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,040 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -178,7 +178,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1034,
+   "reviews_count": 1040,
    "score": 85,
    "awards": [
     "Best With Power Metering"
@@ -203,7 +203,7 @@
    "pros": [
     "Power metering per channel",
     "Zigbee, Wi-Fi, or Matter",
-    "4.6 stars from 1,034 reviews"
+    "4.6 stars from 1,040 reviews"
    ],
    "cons": [
     "$38.99",
@@ -339,7 +339,7 @@
    "price": 14.16,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 311,
+   "reviews_count": 313,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -369,7 +369,7 @@
    "cons": [
     "Motor loads limited to 8 W",
     "4.4 stars",
-    "Only 311 reviews"
+    "Only 313 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -451,7 +451,7 @@
    "price": 29.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1067,
+   "reviews_count": 1069,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -473,7 +473,7 @@
    "pros": [
     "No neutral wire needed",
     "Two relays for $29.90",
-    "1,067 reviews, 400+ bought last month"
+    "1,069 reviews, 400+ bought last month"
    ],
    "cons": [
     "Zigbee end device, so it doesn't repeat signal",
@@ -499,13 +499,13 @@
   {
    "rank": 8,
    "asin": "B0DFLR468J",
-   "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
+   "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module (Zigbee Hub and Neutral Required)",
    "brand": "SONOFF",
-   "model": "ZBMINIR2 (4-pack)",
-   "price": 45.9,
+   "model": "ZBMINIR2",
+   "price": 12.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1712,
+   "reviews_count": 1766,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -522,13 +522,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "The best value way to make several existing switches smart: four relays for $45.90.",
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "A tiny relay that makes one existing switch smart, for $12.90.",
    "pros": [
-    "4 relays in the pack",
     "Works with rocker or push-button switches",
     "Tiny enough for crowded boxes",
-    "4.6 stars from 1,712 reviews"
+    "4.6 stars from 1,766 reviews"
    ],
    "cons": [
     "Needs a neutral wire (one bullet says otherwise, but the title says required)",
@@ -536,7 +535,7 @@
     "Load rating isn't in the bullets"
    ],
    "specs": {
-    "channels": "1 each, 4 relays",
+    "channels": "1",
     "rating": "Not stated in bullets",
     "extras": "Works with rocker or push-button switches",
     "neutral": "Required (per the title)"
@@ -621,6 +620,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

@@ -35,41 +35,38 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best Treat Cam", "kind": "special", "rule": {"type": "feature", "key": "treats"}},
-    {"label": "Best Auto-Tracking", "kind": "premium", "rule": {"type": "feature", "key": "tracking"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best Treat Cam",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "treats"
+      }
+    },
+    {
+      "label": "Best Auto-Tracking",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "tracking"
+      }
+    }
   ],
   "products": [
-    {
-      "asin": "B09GDQZLD1",
-      "brand": "Furbo",
-      "model": "360° Dog Camera (no-fee version)",
-      "systems": [],
-      "systems_label": "Furbo app",
-      "specs": {
-        "video": "1080p, 360°, color night vision",
-        "treats": "Yes",
-        "fees": "Core features free"
-      },
-      "features": {
-        "treats": true,
-        "no_fee": true,
-        "voice": false,
-        "tracking": true
-      },
-      "verdict": "The original treat-tossing camera, sold here without a required plan.",
-      "pros": [
-        "No subscription needed for core features",
-        "Barking alerts",
-        "9,612 reviews"
-      ],
-      "cons": [
-        "$129.00",
-        "Advanced alerts need Furbo Nanny",
-        "2.4 GHz only"
-      ]
-    },
     {
       "name": "2K Pet Camera Treat Dispenser, 360-Degree View, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing, Auto Tracking",
       "asin": "B0CF5B94X2",
@@ -193,7 +190,7 @@
       "verdict": "Skip the treats and get a great pan-tilt camera for $30.80.",
       "pros": [
         "$30.80",
-        "24,046 reviews, 4.5 stars",
+        "24,210 reviews, 4.5 stars",
         "Person, motion, and crying alerts at no fee"
       ],
       "cons": [
@@ -224,7 +221,7 @@
       "pros": [
         "4K",
         "Wi-Fi 6, dual-band",
-        "5K+ bought in the past month"
+        "6K+ bought in the past month"
       ],
       "cons": [
         "No treat tossing",
@@ -284,7 +281,7 @@
       "pros": [
         "Treat toss at three distances, or on a schedule",
         "Large 1.5 lb treat container, dishwasher safe",
-        "4.0 stars from 1,566 reviews, sold by Petcube"
+        "4.0 stars from 1,569 reviews, sold by Petcube"
       ],
       "cons": [
         "Motion and sound alerts need the Petcube Care subscription",
@@ -300,7 +297,7 @@
       "model": "Mini 360° (plan-required version)",
       "systems": [],
       "flag": "Does nothing until you pay for a plan",
-      "verdict": "This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription. Furbo's no-fee 360° camera above costs $129 and works out of the box.",
+      "verdict": "This $25 listing looks like a bargain, but it's locked until you start a Furbo Nanny subscription.",
       "reasons": [
         "Bullet: \"A paid plan is required to activate your camera.\"",
         "Bullet: \"No features are available before activation.\"",
