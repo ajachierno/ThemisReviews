@@ -188,6 +188,12 @@
           "title": "Z-Wave smoke and CO detectors",
           "family": "smoke-detectors",
           "ready": true
+        },
+        {
+          "slug": "z-wave-fireplace-controls",
+          "title": "Fireplace controls",
+          "family": "fireplace-controls",
+          "ready": true
         }
       ]
     },
@@ -791,6 +797,12 @@
           "title": "Glass break sensors",
           "family": "glass-break-sensors",
           "ready": true
+        },
+        {
+          "slug": "wifi-fireplace-controls",
+          "title": "Fireplace controls",
+          "family": "fireplace-controls",
+          "ready": true
         }
       ]
     },
@@ -1250,6 +1262,12 @@
           "slug": "rf-240v-relays",
           "title": "240-volt remote relays",
           "family": "240v-relays",
+          "ready": true
+        },
+        {
+          "slug": "rf-fireplace-controls",
+          "title": "Fireplace remotes",
+          "family": "fireplace-controls",
           "ready": true
         }
       ]

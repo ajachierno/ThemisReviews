@@ -56,7 +56,7 @@
  "openapi": "https://themisreviews.com/openapi.json",
  "page_markdown": "Every review page also has a markdown twin with .md in place of .html.",
  "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.",
- "page_count": 166,
+ "page_count": 169,
  "pages": [
   {
    "slug": "z-wave-switches",
@@ -728,6 +728,35 @@
      "price": 44.95,
      "why": "Highest score on the page (86): 4.9 stars from 63 reviews, $44.95.",
      "amazon_url": "https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1"
+    }
+   ]
+  },
+  {
+   "slug": "z-wave-fireplace-controls",
+   "title": "The Best Z-Wave Gas Fireplace Controllers",
+   "url": "https://themisreviews.com/z-wave-fireplace-controls.html",
+   "json": "https://themisreviews.com/z-wave-fireplace-controls.json",
+   "protocol": "Z-Wave",
+   "product_type": "Fireplace controls",
+   "data_captured": "2026-12-19",
+   "updated": "2026-12-19",
+   "products": 2,
+   "awards": [
+    {
+     "label": "Best Overall",
+     "asin": "B096LLL1C6",
+     "name": "Zooz ZEN17 800LR Relay",
+     "price": 45.75,
+     "why": "Highest score on the page (85): 4.5 stars from 191 reviews, $45.75.",
+     "amazon_url": "https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Budget",
+     "asin": "B0846DZJD8",
+     "name": "Zooz ZEN16 800LR MultiRelay",
+     "price": 42.95,
+     "why": "Highest score (81) among the cheapest third of picks (up to $42.95 each): 4.6 stars from 508 reviews, $42.95.",
+     "amazon_url": "https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -4051,6 +4080,51 @@
    ]
   },
   {
+   "slug": "wifi-fireplace-controls",
+   "title": "The Best Wi-Fi Gas Fireplace Controllers",
+   "url": "https://themisreviews.com/wifi-fireplace-controls.html",
+   "json": "https://themisreviews.com/wifi-fireplace-controls.json",
+   "protocol": "Wi-Fi",
+   "product_type": "Fireplace controls",
+   "data_captured": "2026-12-19",
+   "updated": "2026-12-19",
+   "products": 8,
+   "awards": [
+    {
+     "label": "Best Overall",
+     "asin": "B0C745GDKB",
+     "name": "Durablow SH3002D-RH",
+     "price": 69.95,
+     "why": "Highest score on the page (81): 4.3 stars from 59 reviews, $69.95.",
+     "amazon_url": "https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Budget",
+     "asin": "B07WJSYBMK",
+     "name": "Durablow SH3001-RH",
+     "price": 54.95,
+     "why": "Highest score (76) among the cheapest third of picks (up to $54.95 each): 4.5 stars from 165 reviews, $54.95.",
+     "amazon_url": "https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best with Thermostat",
+     "asin": "B07WHQF18C",
+     "name": "Durablow SH3002-RH",
+     "price": 64.95,
+     "why": "Highest score (80) among picks marked Yes for Thermostat: 4.0 stars from 199 reviews, $64.95.",
+     "amazon_url": "https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best with Blower Control",
+     "asin": "B0BN1K67CT",
+     "name": "Durablow SH4001D",
+     "price": 89.95,
+     "why": "Highest score of the picks that fit this award (66): 4.8 stars from 7 reviews, $89.95.",
+     "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1"
+    }
+   ]
+  },
+  {
    "slug": "bluetooth-switches",
    "title": "The Best Bluetooth Light Switches",
    "url": "https://themisreviews.com/bluetooth-switches.html",
@@ -5815,6 +5889,35 @@
      "amazon_url": "https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1"
     }
    ]
+  },
+  {
+   "slug": "rf-fireplace-controls",
+   "title": "The Best RF Gas Fireplace Remotes",
+   "url": "https://themisreviews.com/rf-fireplace-controls.html",
+   "json": "https://themisreviews.com/rf-fireplace-controls.json",
+   "protocol": "433 MHz RF",
+   "product_type": "Fireplace controls",
+   "data_captured": "2026-12-19",
+   "updated": "2026-12-19",
+   "products": 3,
+   "awards": [
+    {
+     "label": "Best Overall",
+     "asin": "B004A207E8",
+     "name": "Skytech SKY-3002 Timer/Thermostat Remote",
+     "price": 154.99,
+     "why": "Highest score on the page (88): 4.6 stars from 366 reviews, $154.99.",
+     "amazon_url": "https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Budget",
+     "asin": "B07CH1FVYP",
+     "name": "Durablow TR2001 On/Off Remote Kit",
+     "price": 49.95,
+     "why": "Highest score (77) among the cheapest third of picks (up to $49.95 each): 4.5 stars from 134 reviews, $49.95.",
+     "amazon_url": "https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1"
+    }
+   ]
   }
  ],
  "other_pages": [
@@ -5901,6 +6004,10 @@
   {
    "title": "Smart smoke and co detectors",
    "url": "https://themisreviews.com/smart-smoke-and-co-detectors.html"
+  },
+  {
+   "title": "Smart fireplace controls",
+   "url": "https://themisreviews.com/smart-fireplace-controls.html"
   },
   {
    "title": "Smart bulbs",
@@ -6341,6 +6448,10 @@
   {
    "title": "The 6 Best Smart Flush Mount Ceiling Lights for Home Assistant",
    "url": "https://themisreviews.com/wifi-flush-mount-lights-home-assistant.html"
+  },
+  {
+   "title": "The 7 Best Wi-Fi Gas Fireplace Controllers for Home Assistant",
+   "url": "https://themisreviews.com/wifi-fireplace-controls-home-assistant.html"
   },
   {
    "title": "The 7 Best Bluetooth Temperature and Humidity Sensors for Home Assistant",

@@ -1,0 +1,208 @@
+{
+  "slug": "rf-fireplace-controls",
+  "family": "fireplace-controls",
+  "family_title": "Fireplace controls",
+  "noun": "remote",
+  "data_captured": "2026-10-04",
+  "weights": {
+    "rating": 0.45,
+    "reviews": 0.3,
+    "features": 0.25
+  },
+  "title": "The Best RF Gas Fireplace Remotes",
+  "subtitle": "Handheld radio remote kits for gas fireplaces, ranked.",
+  "intro": "We pulled the gas fireplace remote kits on Amazon whose listings say they use RF (radio frequency), and scored them on rating, review volume, and features: a thermostat, a timer, and a plug-in receiver that doesn't run on batteries. Many popular kits only say \"wireless\" and are left off.",
+  "reviews_ceiling": 1000,
+  "feature_weights": {
+    "thermostat": 0.4,
+    "timer": 0.25,
+    "plug_in": 0.35
+  },
+  "systems_note": "These kits pair a receiver at the fireplace with its own RF handheld remote. There's no app or hub; a smart home system can only reach them through a bridge that learns the remote, such as BOND.",
+  "spec_fields": [
+    {
+      "key": "controls",
+      "label": "Controls"
+    },
+    {
+      "key": "receiver",
+      "label": "Receiver power"
+    },
+    {
+      "key": "range",
+      "label": "Range"
+    },
+    {
+      "key": "valves",
+      "label": "Works with"
+    },
+    {
+      "key": "extras",
+      "label": "Extras"
+    }
+  ],
+  "table_columns": [
+    {
+      "key": "controls",
+      "label": "Controls"
+    },
+    {
+      "key": "receiver",
+      "label": "Receiver"
+    },
+    {
+      "key": "range",
+      "label": "Range"
+    }
+  ],
+  "awards": [
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      },
+      "asin": "B004A207E8",
+      "why": "Highest score on the page (88): 4.6 stars from 366 reviews, $154.99."
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      },
+      "asin": "B07CH1FVYP",
+      "why": "Highest score (77) among the cheapest third of picks (up to $49.95 each): 4.5 stars from 134 reviews, $49.95."
+    }
+  ],
+  "products": [
+    {
+      "asin": "B004A207E8",
+      "brand": "Skytech",
+      "model": "SKY-3002 Timer/Thermostat Remote",
+      "systems": [],
+      "specs": {
+        "controls": "On/off, thermostat, timer",
+        "receiver": "4 AA batteries",
+        "range": "Not stated in bullets",
+        "valves": "Millivolt gas valves",
+        "extras": "Thermostat swing of 1, 2 or 3 °F; wall plate"
+      },
+      "features": {
+        "thermostat": true,
+        "timer": true,
+        "plug_in": false
+      },
+      "verdict": "Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.",
+      "pros": [
+        "Thermostat and timer",
+        "1,048,576 security codes",
+        "Batteries included"
+      ],
+      "cons": [
+        "Receiver runs on batteries",
+        "$154.99",
+        "Range not stated in bullets"
+      ],
+      "name": "Skytech 9800323 SKY-3002 Fireplace Remote Control with Timer/Thermostat",
+      "image": "https://m.media-amazon.com/images/I/71zwEDsLV9L._AC_SL1500_.jpg",
+      "price": 154.99,
+      "rating": 4.6,
+      "reviews_count": 366,
+      "bought": "100+ bought in past month"
+    },
+    {
+      "asin": "B0839NCJPM",
+      "brand": "Skytech",
+      "model": "1420 On/Off Remote",
+      "systems": [],
+      "specs": {
+        "controls": "On/off",
+        "receiver": "110 V AC",
+        "range": "Not stated in bullets",
+        "valves": "Millivolt gas valves only",
+        "extras": "Replaces SKY-1410-A; on/remote/off slider"
+      },
+      "features": {
+        "thermostat": false,
+        "timer": false,
+        "plug_in": true
+      },
+      "verdict": "A two-button Skytech remote with a plug-in receiver, so there are no receiver batteries to change.",
+      "pros": [
+        "Plug-in receiver, no receiver batteries",
+        "1,048,576 security codes",
+        "Batteries for the remote included"
+      ],
+      "cons": [
+        "On/off only",
+        "Millivolt valves only",
+        "$98.39 from a third-party seller"
+      ],
+      "name": "Skytech 1420 On/Off Fireplace Remote Control (Replaces SKY-1410-A)",
+      "image": "https://m.media-amazon.com/images/I/41jIjENHrCL._AC_SL1000_.jpg",
+      "price": 98.39,
+      "rating": 4.6,
+      "reviews_count": 210,
+      "bought": "200+ bought in past month"
+    },
+    {
+      "asin": "B07CH1FVYP",
+      "brand": "Durablow",
+      "model": "TR2001 On/Off Remote Kit",
+      "systems": [],
+      "specs": {
+        "controls": "On/off",
+        "receiver": "100-240 V AC",
+        "range": "20 ft",
+        "valves": "Millivolt valves, electronic ignition modules",
+        "extras": "Replaces SKY-1410-A, 1001-A and others"
+      },
+      "features": {
+        "thermostat": false,
+        "timer": false,
+        "plug_in": true
+      },
+      "verdict": "A simple on/off remote with a plug-in receiver for half the price of Skytech's.",
+      "pros": [
+        "$49.95",
+        "Plug-in receiver, no receiver batteries",
+        "Lists electronic ignition modules"
+      ],
+      "cons": [
+        "On/off only",
+        "20 ft range",
+        "Remote batteries not included"
+      ],
+      "name": "Durablow TR2001 Gas Fireplace On/Off Remote Control Kit for Millivolt Valve or Electronic Ignition Module, Plug-in Design Receiver Box with 100-240VAC Input, Wireless Fireplace Remote Control",
+      "image": "https://m.media-amazon.com/images/I/61kYFmWgcyL._AC_SL1500_.jpg",
+      "price": 49.95,
+      "rating": 4.5,
+      "reviews_count": 134,
+      "bought": null
+    }
+  ],
+  "avoid": [],
+  "buyers_guide": [
+    {
+      "q": "How do RF fireplace remotes work?",
+      "a": "A receiver box wires to the fireplace's valve and listens for its paired handheld remote. There's no app and no Wi-Fi. Skytech lists 1,048,576 security codes on these kits, so a neighbor's remote won't trigger yours."
+    },
+    {
+      "q": "Will one of these work with my fireplace?",
+      "a": "Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate."
+    },
+    {
+      "q": "How does a controller turn the fireplace on?",
+      "a": "It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that."
+    },
+    {
+      "q": "Can I add one to a smart home system?",
+      "a": "Through a bridge that learns the remote's signal, such as BOND, which lists gas fireplaces among the remotes it can learn. Or skip the remote and use a Wi-Fi or Z-Wave controller wired to the same terminals."
+    },
+    {
+      "q": "Is it safe to run a gas fireplace remotely?",
+      "a": "Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that."
+    }
+  ]
+}

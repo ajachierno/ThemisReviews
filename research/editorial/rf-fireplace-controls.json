@@ -1,0 +1,45 @@
+{
+ "feature_weights": {"thermostat": 0.4, "timer": 0.25, "plug_in": 0.35},
+ "systems_note": "These kits pair a receiver at the fireplace with its own RF handheld remote. There's no app or hub; a smart home system can only reach them through a bridge that learns the remote, such as BOND.",
+ "spec_fields": [
+  {"key": "controls", "label": "Controls"},
+  {"key": "receiver", "label": "Receiver power"},
+  {"key": "range", "label": "Range"},
+  {"key": "valves", "label": "Works with"},
+  {"key": "extras", "label": "Extras"}
+ ],
+ "table_columns": [
+  {"key": "controls", "label": "Controls"},
+  {"key": "receiver", "label": "Receiver"},
+  {"key": "range", "label": "Range"}
+ ],
+ "awards": [
+  {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
+  {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
+  {"label": "Best with Thermostat", "kind": "special", "rule": {"type": "feature", "key": "thermostat"}}
+ ],
+ "products": [
+  {"asin": "B004A207E8", "brand": "Skytech", "model": "SKY-3002 Timer/Thermostat Remote",
+   "systems": [],
+   "specs": {"controls": "On/off, thermostat, timer", "receiver": "4 AA batteries", "range": "Not stated in bullets", "valves": "Millivolt gas valves", "extras": "Thermostat swing of 1, 2 or 3 °F; wall plate"},
+   "features": {"thermostat": true, "timer": true, "plug_in": false},
+   "verdict": "Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.",
+   "pros": ["Thermostat and timer", "1,048,576 security codes", "Batteries included"],
+   "cons": ["Receiver runs on batteries", "$154.99", "Range not stated in bullets"]},
+  {"asin": "B0839NCJPM", "brand": "Skytech", "model": "1420 On/Off Remote",
+   "systems": [],
+   "specs": {"controls": "On/off", "receiver": "110 V AC", "range": "Not stated in bullets", "valves": "Millivolt gas valves only", "extras": "Replaces SKY-1410-A; on/remote/off slider"},
+   "features": {"thermostat": false, "timer": false, "plug_in": true},
+   "verdict": "A two-button Skytech remote with a plug-in receiver, so there are no receiver batteries to change.",
+   "pros": ["Plug-in receiver, no receiver batteries", "1,048,576 security codes", "Batteries for the remote included"],
+   "cons": ["On/off only", "Millivolt valves only", "$98.39 from a third-party seller"]},
+  {"asin": "B07CH1FVYP", "brand": "Durablow", "model": "TR2001 On/Off Remote Kit",
+   "systems": [],
+   "specs": {"controls": "On/off", "receiver": "100-240 V AC", "range": "20 ft", "valves": "Millivolt valves, electronic ignition modules", "extras": "Replaces SKY-1410-A, 1001-A and others"},
+   "features": {"thermostat": false, "timer": false, "plug_in": true},
+   "verdict": "A simple on/off remote with a plug-in receiver for half the price of Skytech's.",
+   "pros": ["$49.95", "Plug-in receiver, no receiver batteries", "Lists electronic ignition modules"],
+   "cons": ["On/off only", "20 ft range", "Remote batteries not included"]}
+ ],
+ "avoid": []
+}

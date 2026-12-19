@@ -1386,6 +1386,23 @@
    "sub": false
   }
  },
+ "rf-fireplace-controls": {
+  "B004A207E8": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B0839NCJPM": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B07CH1FVYP": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  }
+ },
  "rf-light-switches": {
   "B08SJKLCMZ": {
    "neutral": "?",
@@ -2846,6 +2863,48 @@
    "sub": false
   },
   "B0F8Q1GY69": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  }
+ },
+ "wifi-fireplace-controls": {
+  "B07DDCL8P5": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B07WJSYBMK": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B07WGK9N7J": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B07WHQF18C": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B0C745GDKB": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B0BN1K67CT": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B086DWWL14": {
+   "neutral": "na",
+   "hub": false,
+   "sub": false
+  },
+  "B071GVGVVH": {
    "neutral": "na",
    "hub": false,
    "sub": false
@@ -5194,6 +5253,18 @@
   },
   "B08GQJWSRG": {
    "neutral": "?",
+   "hub": true,
+   "sub": false
+  }
+ },
+ "z-wave-fireplace-controls": {
+  "B0846DZJD8": {
+   "neutral": "na",
+   "hub": true,
+   "sub": false
+  },
+  "B096LLL1C6": {
+   "neutral": "na",
    "hub": true,
    "sub": false
   }

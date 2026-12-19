@@ -6,7 +6,7 @@ Machine-readable data: every review page has a JSON twin at the same path with `
 
 Linking: each award pick below links to its Amazon listing, and the review page link comes first. To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
 
-## Z-Wave reviews (21 pages)
+## Z-Wave reviews (22 pages)
 
 - [The 10 Best Z-Wave Light Switches](https://themisreviews.com/z-wave-switches.html): Best Overall [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) ($43.95); Best Budget [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) ($39.99). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-switches.json
 - [The 10 Best Z-Wave Smart Plugs](https://themisreviews.com/z-wave-smart-plugs.html): Best Overall [Zooz ZEN04 800LR](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) ($35.95); Best Budget [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1) ($27.99); Best Outdoor [Zooz ZEN14 outdoor double](https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1) ($39.95); Best Dual Outlet [Minoston Dual outlet plug (800 Series LR)](https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1) ($29.74). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-smart-plugs.json
@@ -15,6 +15,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Z-Wave Dimmer Switches](https://themisreviews.com/z-wave-dimmers.html): Best Overall [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) ($46.95); Best Budget [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) ($29.50). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-dimmers.json
 - [The Best Z-Wave Door and Window Sensors](https://themisreviews.com/z-wave-door-sensors.html): Best Overall [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1) ($39.75); Best for Ring Alarm [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1) ($10.99); Best Multi-Sensor [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Hidden [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1) ($37.99). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-door-sensors.json
 - [The Best Z-Wave Garage Door Controllers](https://themisreviews.com/z-wave-garage-openers.html): Best Overall [Zooz ZEN16 MultiRelay 800LR](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) ($42.95); Best All-in-One [GoControl GD00Z-7 Smart Garage Door Controller](https://www.amazon.com/dp/B0FXYWJ47K?tag=themisreviews-20&linkCode=ll1) ($65.00). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-garage-openers.json
+- [The Best Z-Wave Gas Fireplace Controllers](https://themisreviews.com/z-wave-fireplace-controls.html): Best Overall [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) ($45.75); Best Budget [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) ($42.95). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-fireplace-controls.json
 - [The Best Z-Wave Hubs and USB Controllers](https://themisreviews.com/z-wave-controllers.html): Best Overall [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) ($59.99); Best for Home Assistant [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1) ($39.95); Best Multi-Radio [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) ($209.95). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-controllers.json
 - [The Best Z-Wave In-Wall Smart Outlets](https://themisreviews.com/z-wave-outlets.html): Best Overall [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1) ($26.81). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-outlets.json
 - [The Best Z-Wave Motion Sensors](https://themisreviews.com/z-wave-motion-sensors.html): Best Overall [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1) ($37.95); Best Multi-Sensor [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) ($46.95). Data captured 2026-12-19. JSON: https://themisreviews.com/z-wave-motion-sensors.json
@@ -53,7 +54,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Zigbee Water Leak Sensors](https://themisreviews.com/zigbee-leak-sensors.html): Best Overall [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Budget [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1) ($17.99); Best with Alarm [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1) ($20.99); Best for SmartThings [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) ($18.51). Data captured 2026-12-19. JSON: https://themisreviews.com/zigbee-leak-sensors.json
 - [The Best Zigbee Water Shutoff Valves](https://themisreviews.com/zigbee-water-valves.html): Best Overall [Aqara Valve Controller T1](https://www.amazon.com/dp/B0DB8KS8Q3?tag=themisreviews-20&linkCode=ll1) ($55.99). Data captured 2026-12-19. JSON: https://themisreviews.com/zigbee-water-valves.json
 
-## Wi-Fi reviews (71 pages)
+## Wi-Fi reviews (72 pages)
 
 - [The 10 Best Outdoor Smart Plugs](https://themisreviews.com/wifi-outdoor-plugs.html): Best Overall [meross Outdoor Smart Plug (2 sockets)](https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1) ($23.39); Best Budget [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1) ($19.80); Best for Apple Home [Leviton Decora Smart Outdoor Plug D215O](https://www.amazon.com/dp/B0CDYPNS5K?tag=themisreviews-20&linkCode=ll1) ($59.99); Best for Holiday Lights [Amazon Basics Outdoor Smart Plug](https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1) ($20.87). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-outdoor-plugs.json
 - [The 10 Best Outdoor Wi-Fi Security Cameras](https://themisreviews.com/wifi-outdoor-cameras.html): Best Overall [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) ($54.99); Most Popular [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) ($52.98); Best Image [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) ($119.96). Data captured 2026-12-18. JSON: https://themisreviews.com/wifi-outdoor-cameras.json
@@ -115,6 +116,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Video Doorbells](https://themisreviews.com/wifi-doorbells.html): Best Overall [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) ($89.99); Best Budget [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) ($44.99). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-doorbells.json
 - [The Best Wi-Fi 240V Relays and Timer Boxes](https://themisreviews.com/wifi-240v-relays.html): Best Overall [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1) ($56.99); Best Budget [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) ($43.69); Best 3 HP Timer Box [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) ($51.99); Best Metal Timer Box [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) ($56.99). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-240v-relays.json
 - [The Best Wi-Fi Door and Window Sensors](https://themisreviews.com/wifi-door-sensors.html): Best Overall [Xinji Wi-Fi + Bluetooth door sensor](https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1) ($11.99); Built-in Alarm [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1) ($25.99). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-door-sensors.json
+- [The Best Wi-Fi Gas Fireplace Controllers](https://themisreviews.com/wifi-fireplace-controls.html): Best Overall [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1) ($69.95); Best Budget [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) ($54.95); Best with Thermostat [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1) ($64.95); Best with Blower Control [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) ($89.95). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-fireplace-controls.json
 - [The Best Wi-Fi Glass Break Sensors](https://themisreviews.com/wifi-glass-break-sensors.html): Best Overall [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1) ($20.99); Best Budget [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1) ($11.99); Best Acoustic Sensor [Feit Electric Wi-Fi Glass Break Sensor](https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1) ($35.57). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-glass-break-sensors.json
 - [The Best Wi-Fi In-Wall Smart Outlets](https://themisreviews.com/wifi-outlets.html): Best Overall [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) ($20.99); Best Budget [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1) ($13.99); Best With Energy Monitoring [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) ($79.99); Best for Apple Home [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) ($34.99). Data captured 2026-12-18. JSON: https://themisreviews.com/wifi-outlets.json
 - [The Best Wi-Fi Motion Sensors](https://themisreviews.com/wifi-motion-sensors.html): Best Overall [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) ($39.99); Best Budget [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1) ($13.99); Best Presence Sensor [Akamatis Litos v3](https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1) ($26.99); Best for Home Assistant [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1) ($39.99). Data captured 2026-12-19. JSON: https://themisreviews.com/wifi-motion-sensors.json
@@ -187,13 +189,14 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The Best Lutron Caseta Plug-in Dimmers](https://themisreviews.com/lutron-plug-in-dimmers.html): Best Overall [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1) ($232.17); Best Starter Kit [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1) ($114.95); Best Outdoor [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1) ($94.95). Data captured 2026-12-19. JSON: https://themisreviews.com/lutron-plug-in-dimmers.json
 - [The Best Lutron Pico Remotes](https://themisreviews.com/lutron-pico-remotes.html): Best Overall [Lutron Pico wall-mounting kit](https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1) ($38.75); Best Wall Kit [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1) ($74.95); Best Starter Kit [Lutron Caseta lamp dimmer kit](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1) ($54.95). Data captured 2026-12-19. JSON: https://themisreviews.com/lutron-pico-remotes.json
 
-## 433 MHz RF reviews (6 pages)
+## 433 MHz RF reviews (7 pages)
 
 - [The 10 Best Remote Control Outlets](https://themisreviews.com/rf-remote-outlets.html): Best Overall [HBN Outdoor Remote Control Outlets](https://www.amazon.com/dp/B082TX3CV1?tag=themisreviews-20&linkCode=ll1) ($14.99); Best Budget [DEWENWILS Indoor Remote Outlet 15 A](https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1) ($8.99); Best Whole-Room Kit [BN-LINK Remote Outlet Kit (5 outlets + 2 remotes)](https://www.amazon.com/dp/B01N23GRYD?tag=themisreviews-20&linkCode=ll1) ($26.99). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-remote-outlets.json
 - [The 10 Best RF Wireless Light Switch Kits](https://themisreviews.com/rf-light-switches.html): Best Overall [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) ($17.99); Best Budget [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) ($12.99); Best Battery-Free [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1) ($32.99). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-light-switches.json
 - [The Best 433 MHz 240V Remote Relays](https://themisreviews.com/rf-240v-relays.html): Best Overall [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) ($15.99); Best Budget [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) ($12.99); Best Outdoor [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) ($19.99). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-240v-relays.json
 - [The Best 433 MHz Wireless Temperature Sensors](https://themisreviews.com/rf-temperature-sensors.html): Best Overall [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) ($29.99); Best Multi-Room Kit [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) ($23.99). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-temperature-sensors.json
 - [The Best RF Bridges and SDR Receivers](https://themisreviews.com/rf-bridges.html): Best SDR Receiver [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1) ($47.95); Best Budget SDR [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) ($37.95); Best RF Bridge [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) ($49.99); Best Premium SDR [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) ($59.95). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-bridges.json
+- [The Best RF Gas Fireplace Remotes](https://themisreviews.com/rf-fireplace-controls.html): Best Overall [Skytech SKY-3002 Timer/Thermostat Remote](https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1) ($154.99); Best Budget [Durablow TR2001 On/Off Remote Kit](https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1) ($49.95). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-fireplace-controls.json
 - [The Best Wireless Home Weather Stations](https://themisreviews.com/rf-weather-stations.html): Best Overall [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) ($169.99); Best Budget [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) ($33.99); Best Smart Home Station [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) ($119.99). Data captured 2026-12-19. JSON: https://themisreviews.com/rf-weather-stations.json
 
 ## MCP server
@@ -235,6 +238,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [Smart garage door openers](https://themisreviews.com/smart-garage-door-openers.html)
 - [Smart water shutoff valves](https://themisreviews.com/smart-water-shutoff-valves.html)
 - [Smart smoke and co detectors](https://themisreviews.com/smart-smoke-and-co-detectors.html)
+- [Smart fireplace controls](https://themisreviews.com/smart-fireplace-controls.html)
 - [Smart bulbs](https://themisreviews.com/smart-bulbs.html)
 - [Smart sprinklers and timers](https://themisreviews.com/smart-sprinklers-and-timers.html)
 - [Smart light strips](https://themisreviews.com/smart-light-strips.html)
@@ -345,6 +349,7 @@ Linking: each award pick below links to its Amazon listing, and the review page 
 - [The 5 Best Outdoor Smart Plugs for Home Assistant](https://themisreviews.com/wifi-outdoor-plugs-home-assistant.html)
 - [The 5 Best Security Camera Systems for Home Assistant](https://themisreviews.com/wifi-camera-systems-home-assistant.html)
 - [The 6 Best Smart Flush Mount Ceiling Lights for Home Assistant](https://themisreviews.com/wifi-flush-mount-lights-home-assistant.html)
+- [The 7 Best Wi-Fi Gas Fireplace Controllers for Home Assistant](https://themisreviews.com/wifi-fireplace-controls-home-assistant.html)
 - [The 7 Best Bluetooth Temperature and Humidity Sensors for Home Assistant](https://themisreviews.com/bluetooth-temperature-sensors-home-assistant.html)
 - [The 9 Best Smart Curtain and Blind Robots for Home Assistant](https://themisreviews.com/bluetooth-blinds-home-assistant.html)
 - [The 5 Best Thread Light Switches for Home Assistant](https://themisreviews.com/thread-switches-home-assistant.html)
@@ -5151,6 +5156,121 @@ Combination alarms detect both, which saves ceiling space. Install CO alarms nea
 - 2026-11-07: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-10-10: Published with 2 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
+# The Best Z-Wave Gas Fireplace Controllers
+
+Z-Wave dry contact relays whose listings name gas fireplaces, ranked from live Amazon data.
+
+Data captured 2026-12-19 from Amazon listings; protocol: Z-Wave; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/z-wave-fireplace-controls.html  
+Data (JSON): https://themisreviews.com/z-wave-fireplace-controls.json  
+Data (CSV): https://themisreviews.com/z-wave-fireplace-controls.csv
+
+## Quick answer
+
+Our top pick is the Zooz ZEN17 800LR Relay at $45.75, rated 4.5 stars from 191 Amazon reviews (prices checked Dec 19, 2026).
+
+- Best Overall: [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1), $45.75, 4.5 stars (191 reviews). Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
+- Best Budget: [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). Three independent dry contact relays, with gas fireplaces named on the listing; one box can run the fireplace and two other devices.
+
+Nobody sells a Z-Wave box made only for fireplaces, so we pulled the Z-Wave relays whose Amazon listings name gas fireplaces as a use, and scored them on rating, review volume, and features: the number of relays and the extra sensor inputs. Only two qualify today.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) | $45.75 | 4.5 | 191 | 85 | Best Overall |
+| 2 | [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) | $42.95 | 4.6 | 508 | 81 | Best Budget |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Zooz ZEN17 800LR Relay (Best Overall)
+
+Zooz Z-Wave Long Range Relay ZEN17 800LR for Awnings, Garage Doors, Sprinklers, and More | 2 x NO-C-NC Relays (20A, 10A) | Hub Required (Compatible with Z-Box, Home Assistant, and Hubitat)
+
+Price $45.75, 4.5 stars from 191 Amazon reviews, score 85. 100+ bought in past month.
+
+Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation
+
+Pros:
+
+- Two separate sensor inputs
+- Normally closed contacts available
+- USB-C cable included
+
+Cons:
+
+- Two relays, not three
+- Power supply sold separately
+- Z-Wave hub required
+
+Specs: relays: 2 NO-C-NC dry contact; rating: 20 A normally open, 10 A normally closed; inputs: 2 inputs, 12-24 V or dry contact; power: 12-24 V AC/DC or USB-C (cable included); series: 800 Series LR
+
+Buy on Amazon: https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-fireplace-controls.html#B096LLL1C6
+
+### 2. Zooz ZEN16 800LR MultiRelay (Best Budget)
+
+Zooz Z-Wave Long Range MultiRelay ZEN16 800LR for Garage Doors, Sprinklers, Gas Fireplace; 3 Dry Contact Relays (15A, 15A, 20A); 12-24 V AC/DC or USB C Power; Signal Repeater; Hub Required
+
+Price $42.95, 4.6 stars from 508 Amazon reviews, score 81. 50+ bought in past month.
+
+Three independent dry contact relays, with gas fireplaces named on the listing; one box can run the fireplace and two other devices.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation
+
+Pros:
+
+- Gas fireplace named in the title
+- Three relays in one box
+- Optional wall switch input
+
+Cons:
+
+- Power adapter not included
+- Custom driver needed on SmartThings
+- Z-Wave hub required
+
+Specs: relays: 3 dry contact; rating: 15 A, 15 A, 20 A; inputs: Wall switch inputs (dry contact); power: 5 V USB-C or 12-24 V AC/DC, adapter not included; series: 800 Series LR
+
+Buy on Amazon: https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-fireplace-controls.html#B0846DZJD8
+
+## Buyer's guide
+
+### Why relays and not a fireplace controller?
+
+Nobody sells a Z-Wave box made only for fireplaces. Zooz's dry contact relays list gas fireplaces as a use: the relay's contacts take the place of the wall switch, and your hub turns them on and off.
+
+### Will one of these work with my fireplace?
+
+Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate.
+
+### How does a controller turn the fireplace on?
+
+It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that.
+
+### Do these need a hub?
+
+Yes. Both pair to a Z-Wave controller such as Home Assistant with a Z-Wave stick, Hubitat or a Zooz Z-Box. Alexa and Google Home can't talk to Z-Wave directly. Neither comes with a power adapter: Zooz says to use a 5 V USB supply or a 12-24 V source, never 110 V.
+
+### Is it safe to run a gas fireplace remotely?
+
+Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that.
+
+## What changed
+
+- 2026-12-19: Published with 2 picks.
 
 ---
 
@@ -32032,6 +32152,291 @@ Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commiss
 To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
 
 
+# The Best Wi-Fi Gas Fireplace Controllers
+
+Wi-Fi controllers that put a gas fireplace on your phone and voice assistant, ranked.
+
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/wifi-fireplace-controls.html  
+Data (JSON): https://themisreviews.com/wifi-fireplace-controls.json  
+Data (CSV): https://themisreviews.com/wifi-fireplace-controls.csv
+
+## Quick answer
+
+Our top pick is the Durablow SH3002D-RH at $69.95, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 19, 2026).
+
+- Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $69.95, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
+- Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (165 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
+- Best with Thermostat: [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1), $64.95, 4.0 stars (199 reviews). The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
+- Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $89.95, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
+
+We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's ratings, and scored them on rating, review volume, and features: a built-in thermostat, a handheld remote in the box, 5 GHz Wi-Fi support, and blower fan control. Each needs a millivolt valve or a compatible ignition module, so check your fireplace before you buy.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.3 | 59 | 81 | Best Overall |
+| 2 | [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1) | $64.95 | 4.0 | 199 | 80 | Best with Thermostat |
+| 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.5 | 165 | 76 | Best Budget |
+| 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 205 | 75 |  |
+| 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4133 | 74 |  |
+| 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.6 | 498 | 71 |  |
+| 7 | [TV xStream Fireplace Wi-Fi Smart Switch](https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.2 | 208 | 68 |  |
+| 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $89.95 | 4.8 | 7 | 66 | Best with Blower Control |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Durablow SH3002D-RH (Best Overall)
+
+Durablow SH3002D-RH Dual Wi-Fi (2.4G+5G) Smart Gas Fireplace Remote Control for Millivolt Valve/IPI
+
+Price $69.95, 4.3 stars from 59 Amazon reviews, score 81. 50+ bought in past month.
+
+Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- Connects on 2.4 or 5 GHz
+- Thermostat plus handheld remote
+- Lists IPI ignition modules
+
+Cons:
+
+- 59 reviews
+- $15 more than the SH3001-RH
+- $69.95
+
+Specs: wifi: 2.4 and 5 GHz; thermostat: Yes, sensor on a 6 ft wire; handset: Transmitter; valves: Millivolt valves, IPI, electronic spark ignition; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B0C745GDKB
+
+### 2. Durablow SH3002-RH (Best with Thermostat)
+
+Durablow SH3002-RH On/Off Wi-Fi Gas Fireplace Remote Control for Millivolt Valve
+
+Price $64.95, 4.0 stars from 199 Amazon reviews, score 80. 50+ bought in past month.
+
+The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- Thermostat plus handheld remote
+- Detachable sensor on a 6 ft wire
+- No hub needed
+
+Cons:
+
+- 4.0 stars, the lowest here
+- 2.4 GHz Wi-Fi only
+- Costs within $5 of the dual-band SH3002D-RH
+
+Specs: wifi: 2.4 GHz only; thermostat: Yes, sensor on a 6 ft wire; handset: On/off transmitter; valves: Millivolt valves, electronic spark ignition; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WHQF18C
+
+### 3. Durablow SH3001-RH (Best Budget)
+
+Durablow SH3001-RH Gas Fireplace Wi-Fi Smart Home Remote Control
+
+Price $54.95, 4.5 stars from 165 Amazon reviews, score 76. 100+ bought in past month.
+
+The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- Handheld remote in the box
+- No hub needed
+- Alexa, Google Home and SmartThings
+
+Cons:
+
+- No thermostat
+- 2.4 GHz Wi-Fi only
+- $5 more than the SH3001
+
+Specs: wifi: 2.4 GHz only; thermostat: No; handset: On/off transmitter; valves: Millivolt valves, electronic spark ignition; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WJSYBMK
+
+### 4. Durablow SH3002
+
+Durablow SH3002 Gas Fireplace Wi-Fi Smart Home Remote Control for Millivolt Valve
+
+Price $59.95, 4.2 stars from 205 Amazon reviews, score 75. 50+ bought in past month.
+
+Adds a thermostat sensor and weekly schedules to Durablow's Wi-Fi box, so the fireplace can hold a room temperature.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- Thermostat and programmable schedules
+- No hub needed
+- Plug-in power
+
+Cons:
+
+- No handheld remote
+- 2.4 GHz Wi-Fi only
+- 4.2 stars, lower than the SH3001
+
+Specs: wifi: 2.4 GHz only; thermostat: Yes, wired sensor; handset: No; valves: Millivolt valves, electronic spark ignition; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WGK9N7J
+
+### 5. BOND BOND Bridge
+
+BOND Bridge: Add Wi-Fi to Ceiling Fans, Fireplaces or Motorized Shades
+
+Price $129.00, 4.2 stars from 4133 Amazon reviews, score 74. 1K+ bought in past month.
+
+No wiring at all: BOND learns your fireplace's existing remote and sends its signal from the app or a voice command.
+
+Works with: Home Assistant, Amazon Alexa, Google Home
+
+Pros:
+
+- No wiring at the valve
+- Also runs ceiling fans and shades
+- 4,133 reviews
+
+Cons:
+
+- Only works if the fireplace already has a remote
+- $129.00
+- Doesn't wire to the valve, so no fireplace status
+
+Specs: wifi: Not stated in bullets; thermostat: No; handset: Uses your existing remote; valves: Electric and gas fireplaces that have an RF or IR remote; app: BOND
+
+Buy on Amazon: https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B071GVGVVH
+
+### 6. Durablow SH3001
+
+Durablow SH3001 On/Off Wi-Fi Smart Gas Fireplace Remote Control + Timer
+
+Price $49.95, 4.6 stars from 498 Amazon reviews, score 71. 50+ bought in past month.
+
+A plain on/off Wi-Fi box that puts a millivolt gas fireplace on your phone, with timers and voice control.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- No hub needed
+- Plug-in power, no batteries
+- Alexa, Google Home and SmartThings
+
+Cons:
+
+- No thermostat
+- No handheld remote
+- 2.4 GHz Wi-Fi only
+
+Specs: wifi: 2.4 GHz only; thermostat: No; handset: No; valves: Millivolt valves, electronic spark ignition; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B07DDCL8P5
+
+### 7. TV xStream Fireplace Wi-Fi Smart Switch
+
+TV xStream Fireplace Wi-Fi Smart Switch for Millivolt Gas Valves and Electronic Spark Ignition
+
+Price $28.94, 4.2 stars from 208 Amazon reviews, score 68.
+
+The cheapest way to put a gas fireplace on Wi-Fi: a small switch in a heat box that runs from the eWeLink app.
+
+Works with: Amazon Alexa, Google Home
+
+Pros:
+
+- Under $30
+- Heat box rated to 180 °F
+- Power adapter and wiring adapters included
+
+Cons:
+
+- eWeLink app only
+- Pairing instructions are on the maker's website
+- No thermostat or remote
+
+Specs: wifi: 2.4 GHz only; thermostat: No; handset: No; valves: Millivolt valves, electronic spark ignition; app: eWeLink
+
+Buy on Amazon: https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B086DWWL14
+
+### 8. Durablow SH4001D (Best with Blower Control)
+
+Durablow SH4001D On/Off Dual Wi-Fi (2.4G+5G) Gas Fireplace Valve + Blower Remote Control
+
+Price $89.95, 4.8 stars from 7 Amazon reviews, score 66.
+
+Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
+
+Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings (Tuya Smart Life)
+
+Pros:
+
+- Blower fan speed control
+- Connects on 2.4 or 5 GHz
+- Lists Dexen and SIT IPI modules
+
+Cons:
+
+- Only 7 reviews
+- No thermostat
+- Needs an outlet near the fireplace
+
+Specs: wifi: 2.4 and 5 GHz; thermostat: No; handset: No; valves: Millivolt valves, Dexen or SIT IPI modules, 120 V blowers; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-fireplace-controls.html#B0BN1K67CT
+
+## Buyer's guide
+
+### Will one of these work with my fireplace?
+
+Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate.
+
+### How does a controller turn the fireplace on?
+
+It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that.
+
+### Do these need a hub?
+
+The controller boxes join Wi-Fi directly and run from an app: Smart Life for Durablow, eWeLink for TV xStream. BOND is different: it learns the signal of the fireplace's existing RF remote and sends it for you, so it only works if your fireplace already has one.
+
+### Can I use them with Alexa or Google Home?
+
+Yes. Every pick here lists Alexa and Google voice control. Smart Life devices also work with Home Assistant's Tuya integration, and BOND has its own Home Assistant integration.
+
+### Is it safe to run a gas fireplace remotely?
+
+Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that.
+
+## What changed
+
+- 2026-12-19: Published with 8 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
 # The Best Bluetooth Light Switches
 
 The few in-wall switches that use Bluetooth, ranked from live Amazon data.
@@ -45336,6 +45741,143 @@ Only through an RF bridge that learns 433 MHz codes, such as a SONOFF RF Bridge 
 ## What changed
 
 - 2026-12-17: Published with 3 picks.
+
+---
+
+Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.
+
+To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url.
+
+
+# The Best RF Gas Fireplace Remotes
+
+Handheld radio remote kits for gas fireplaces, ranked.
+
+Data captured 2026-12-19 from Amazon listings; protocol: 433 MHz RF; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+
+Web page: https://themisreviews.com/rf-fireplace-controls.html  
+Data (JSON): https://themisreviews.com/rf-fireplace-controls.json  
+Data (CSV): https://themisreviews.com/rf-fireplace-controls.csv
+
+## Quick answer
+
+Our top pick is the Skytech SKY-3002 Timer/Thermostat Remote at $154.99, rated 4.6 stars from 366 Amazon reviews (prices checked Dec 19, 2026).
+
+- Best Overall: [Skytech SKY-3002 Timer/Thermostat Remote](https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1), $154.99, 4.6 stars (366 reviews). Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.
+- Best Budget: [Durablow TR2001 On/Off Remote Kit](https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1), $49.95, 4.5 stars (134 reviews). A simple on/off remote with a plug-in receiver for half the price of Skytech's.
+
+We pulled the gas fireplace remote kits on Amazon whose listings say they use RF (radio frequency), and scored them on rating, review volume, and features: a thermostat, a timer, and a plug-in receiver that doesn't run on batteries. Many popular kits only say "wireless" and are left off.
+
+## Ranking
+
+| Rank | Product | Price | Rating | Reviews | Score | Award |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | [Skytech SKY-3002 Timer/Thermostat Remote](https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.6 | 366 | 88 | Best Overall |
+| 2 | [Skytech 1420 On/Off Remote](https://www.amazon.com/dp/B0839NCJPM?tag=themisreviews-20&linkCode=ll1) | $98.39 | 4.6 | 210 | 80 |  |
+| 3 | [Durablow TR2001 On/Off Remote Kit](https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.5 | 134 | 77 | Best Budget |
+
+Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
+
+### 1. Skytech SKY-3002 Timer/Thermostat Remote (Best Overall)
+
+Skytech 9800323 SKY-3002 Fireplace Remote Control with Timer/Thermostat
+
+Price $154.99, 4.6 stars from 366 Amazon reviews, score 88. 100+ bought in past month.
+
+Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.
+
+Pros:
+
+- Thermostat and timer
+- 1,048,576 security codes
+- Batteries included
+
+Cons:
+
+- Receiver runs on batteries
+- $154.99
+- Range not stated in bullets
+
+Specs: controls: On/off, thermostat, timer; receiver: 4 AA batteries; range: Not stated in bullets; valves: Millivolt gas valves; extras: Thermostat swing of 1, 2 or 3 °F; wall plate
+
+Buy on Amazon: https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-fireplace-controls.html#B004A207E8
+
+### 2. Skytech 1420 On/Off Remote
+
+Skytech 1420 On/Off Fireplace Remote Control (Replaces SKY-1410-A)
+
+Price $98.39, 4.6 stars from 210 Amazon reviews, score 80. 200+ bought in past month.
+
+A two-button Skytech remote with a plug-in receiver, so there are no receiver batteries to change.
+
+Pros:
+
+- Plug-in receiver, no receiver batteries
+- 1,048,576 security codes
+- Batteries for the remote included
+
+Cons:
+
+- On/off only
+- Millivolt valves only
+- $98.39 from a third-party seller
+
+Specs: controls: On/off; receiver: 110 V AC; range: Not stated in bullets; valves: Millivolt gas valves only; extras: Replaces SKY-1410-A; on/remote/off slider
+
+Buy on Amazon: https://www.amazon.com/dp/B0839NCJPM?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-fireplace-controls.html#B0839NCJPM
+
+### 3. Durablow TR2001 On/Off Remote Kit (Best Budget)
+
+Durablow TR2001 Gas Fireplace On/Off Remote Control Kit for Millivolt Valve or Electronic Ignition Module, Plug-in Design Receiver Box with 100-240VAC Input, Wireless Fireplace Remote Control
+
+Price $49.95, 4.5 stars from 134 Amazon reviews, score 77.
+
+A simple on/off remote with a plug-in receiver for half the price of Skytech's.
+
+Pros:
+
+- $49.95
+- Plug-in receiver, no receiver batteries
+- Lists electronic ignition modules
+
+Cons:
+
+- On/off only
+- 20 ft range
+- Remote batteries not included
+
+Specs: controls: On/off; receiver: 100-240 V AC; range: 20 ft; valves: Millivolt valves, electronic ignition modules; extras: Replaces SKY-1410-A, 1001-A and others
+
+Buy on Amazon: https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-fireplace-controls.html#B07CH1FVYP
+
+## Buyer's guide
+
+### How do RF fireplace remotes work?
+
+A receiver box wires to the fireplace's valve and listens for its paired handheld remote. There's no app and no Wi-Fi. Skytech lists 1,048,576 security codes on these kits, so a neighbor's remote won't trigger yours.
+
+### Will one of these work with my fireplace?
+
+Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate.
+
+### How does a controller turn the fireplace on?
+
+It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that.
+
+### Can I add one to a smart home system?
+
+Through a bridge that learns the remote's signal, such as BOND, which lists gas fireplaces among the remotes it can learn. Or skip the remote and use a Wi-Fi or Z-Wave controller wired to the same terminals.
+
+### Is it safe to run a gas fireplace remotely?
+
+Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that.
+
+## What changed
+
+- 2026-12-19: Published with 3 picks.
 
 ---
 

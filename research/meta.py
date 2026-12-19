@@ -198,3 +198,6 @@ PAGES.update(_B13)
 
 from meta_batch14 import PAGES as _B14  # noqa: E402
 PAGES.update(_B14)
+
+from meta_batch15 import PAGES as _B15  # noqa: E402
+PAGES.update(_B15)

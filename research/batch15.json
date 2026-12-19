@@ -1,0 +1,15 @@
+{
+  "wifi-fireplace-controls": {"proto": "wifi", "title": "Fireplace controls", "family": "fireplace-controls",
+    "q": ["wifi fireplace remote control", "smart fireplace wifi controller", "skytech wifi fireplace", "proflame wifi fireplace", "mertik wifi fireplace module", "smart fireplace switch millivolt"]},
+  "z-wave-fireplace-controls": {"proto": "z-wave", "title": "Fireplace controls", "family": "fireplace-controls",
+    "q": ["z-wave fireplace controller"]},
+  "rf-fireplace-controls": {"proto": "433-mhz-rf", "title": "Fireplace remotes", "family": "fireplace-controls",
+    "q": ["fireplace remote control gas", "skytech fireplace remote", "dexen fireplace remote"]},
+  "_skipped": {
+    "zigbee": ["zigbee fireplace"],
+    "matter": ["matter fireplace controller"],
+    "thread": [],
+    "lutron": ["lutron fireplace"],
+    "bluetooth": ["bluetooth fireplace remote"]
+  }
+}

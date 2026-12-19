@@ -1,0 +1,582 @@
+{
+ "site": "ThemisReviews",
+ "page_url": "https://themisreviews.com/wifi-fireplace-controls.html",
+ "json_url": "https://themisreviews.com/wifi-fireplace-controls.json",
+ "csv_url": "https://themisreviews.com/wifi-fireplace-controls.csv",
+ "slug": "wifi-fireplace-controls",
+ "title": "The Best Wi-Fi Gas Fireplace Controllers",
+ "subtitle": "Wi-Fi controllers that put a gas fireplace on your phone and voice assistant, ranked.",
+ "intro": "We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's ratings, and scored them on rating, review volume, and features: a built-in thermostat, a handheld remote in the box, 5 GHz Wi-Fi support, and blower fan control. Each needs a millivolt valve or a compatible ignition module, so check your fireplace before you buy.",
+ "protocol": {
+  "slug": "wifi",
+  "name": "Wi-Fi",
+  "url": "https://themisreviews.com/#wifi"
+ },
+ "product_type": "Fireplace controls",
+ "data_captured": "2026-12-19",
+ "updated": "2026-12-19",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.3,
+   "features": 0.25
+  },
+  "feature_weights": {
+   "thermostat": 0.3,
+   "handset": 0.25,
+   "dual_band": 0.2,
+   "blower": 0.25
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "method_url": "https://themisreviews.com/how-we-rank.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the Durablow SH3002D-RH at $69.95, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 19, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B0C745GDKB",
+    "name": "Durablow SH3002D-RH",
+    "price": 69.95,
+    "rating": 4.3,
+    "reviews_count": 59,
+    "reason": "Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.",
+    "amazon_url": "https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07WJSYBMK",
+    "name": "Durablow SH3001-RH",
+    "price": 54.95,
+    "rating": 4.5,
+    "reviews_count": 165,
+    "reason": "The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.",
+    "amazon_url": "https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best with Thermostat",
+    "asin": "B07WHQF18C",
+    "name": "Durablow SH3002-RH",
+    "price": 64.95,
+    "rating": 4.0,
+    "reviews_count": 199,
+    "reason": "The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.",
+    "amazon_url": "https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best with Blower Control",
+    "asin": "B0BN1K67CT",
+    "name": "Durablow SH4001D",
+    "price": 89.95,
+    "rating": 4.8,
+    "reviews_count": 7,
+    "reason": "Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.",
+    "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
+ "awards": [
+  {
+   "label": "Best Overall",
+   "asin": "B0C745GDKB",
+   "name": "Durablow SH3002D-RH",
+   "price": 69.95,
+   "why": "Highest score on the page (81): 4.3 stars from 59 reviews, $69.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B07WJSYBMK",
+   "name": "Durablow SH3001-RH",
+   "price": 54.95,
+   "why": "Highest score (76) among the cheapest third of picks (up to $54.95 each): 4.5 stars from 165 reviews, $54.95.",
+   "amazon_url": "https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best with Thermostat",
+   "asin": "B07WHQF18C",
+   "name": "Durablow SH3002-RH",
+   "price": 64.95,
+   "why": "Highest score (80) among picks marked Yes for Thermostat: 4.0 stars from 199 reviews, $64.95.",
+   "amazon_url": "https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best with Blower Control",
+   "asin": "B0BN1K67CT",
+   "name": "Durablow SH4001D",
+   "price": 89.95,
+   "why": "Highest score of the picks that fit this award (66): 4.8 stars from 7 reviews, $89.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1"
+  }
+ ],
+ "systems_note": "The Durablow boxes join Wi-Fi with no hub and run from the Smart Life app; Alexa, Google Home and SmartThings can switch them, and Home Assistant reaches them through its Tuya integration. TV xStream's switch uses the eWeLink app. BOND learns your fireplace's existing RF remote and has its own Home Assistant integration.",
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B0C745GDKB",
+   "name": "Durablow SH3002D-RH Dual Wi-Fi (2.4G+5G) Smart Gas Fireplace Remote Control for Millivolt Valve/IPI",
+   "brand": "Durablow",
+   "model": "SH3002D-RH",
+   "price": 69.95,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 59,
+   "score": 81,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.",
+   "pros": [
+    "Connects on 2.4 or 5 GHz",
+    "Thermostat plus handheld remote",
+    "Lists IPI ignition modules"
+   ],
+   "cons": [
+    "59 reviews",
+    "$15 more than the SH3001-RH",
+    "$69.95"
+   ],
+   "specs": {
+    "wifi": "2.4 and 5 GHz",
+    "thermostat": "Yes, sensor on a 6 ft wire",
+    "handset": "Transmitter",
+    "valves": "Millivolt valves, IPI, electronic spark ignition",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": true,
+    "handset": true,
+    "dual_band": true,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61MW-osuakL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B0C745GDKB"
+  },
+  {
+   "rank": 2,
+   "asin": "B07WHQF18C",
+   "name": "Durablow SH3002-RH On/Off Wi-Fi Gas Fireplace Remote Control for Millivolt Valve",
+   "brand": "Durablow",
+   "model": "SH3002-RH",
+   "price": 64.95,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 199,
+   "score": 80,
+   "awards": [
+    "Best with Thermostat"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.",
+   "pros": [
+    "Thermostat plus handheld remote",
+    "Detachable sensor on a 6 ft wire",
+    "No hub needed"
+   ],
+   "cons": [
+    "4.0 stars, the lowest here",
+    "2.4 GHz Wi-Fi only",
+    "Costs within $5 of the dual-band SH3002D-RH"
+   ],
+   "specs": {
+    "wifi": "2.4 GHz only",
+    "thermostat": "Yes, sensor on a 6 ft wire",
+    "handset": "On/off transmitter",
+    "valves": "Millivolt valves, electronic spark ignition",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": true,
+    "handset": true,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61HSUNth-rL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B07WHQF18C"
+  },
+  {
+   "rank": 3,
+   "asin": "B07WJSYBMK",
+   "name": "Durablow SH3001-RH Gas Fireplace Wi-Fi Smart Home Remote Control",
+   "brand": "Durablow",
+   "model": "SH3001-RH",
+   "price": 54.95,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 165,
+   "score": 76,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.",
+   "pros": [
+    "Handheld remote in the box",
+    "No hub needed",
+    "Alexa, Google Home and SmartThings"
+   ],
+   "cons": [
+    "No thermostat",
+    "2.4 GHz Wi-Fi only",
+    "$5 more than the SH3001"
+   ],
+   "specs": {
+    "wifi": "2.4 GHz only",
+    "thermostat": "No",
+    "handset": "On/off transmitter",
+    "valves": "Millivolt valves, electronic spark ignition",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": false,
+    "handset": true,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61qghe8WdEL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B07WJSYBMK"
+  },
+  {
+   "rank": 4,
+   "asin": "B07WGK9N7J",
+   "name": "Durablow SH3002 Gas Fireplace Wi-Fi Smart Home Remote Control for Millivolt Valve",
+   "brand": "Durablow",
+   "model": "SH3002",
+   "price": 59.95,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 205,
+   "score": 75,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Adds a thermostat sensor and weekly schedules to Durablow's Wi-Fi box, so the fireplace can hold a room temperature.",
+   "pros": [
+    "Thermostat and programmable schedules",
+    "No hub needed",
+    "Plug-in power"
+   ],
+   "cons": [
+    "No handheld remote",
+    "2.4 GHz Wi-Fi only",
+    "4.2 stars, lower than the SH3001"
+   ],
+   "specs": {
+    "wifi": "2.4 GHz only",
+    "thermostat": "Yes, wired sensor",
+    "handset": "No",
+    "valves": "Millivolt valves, electronic spark ignition",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": true,
+    "handset": false,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61O480u0KIL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B07WGK9N7J"
+  },
+  {
+   "rank": 5,
+   "asin": "B071GVGVVH",
+   "name": "BOND Bridge: Add Wi-Fi to Ceiling Fans, Fireplaces or Motorized Shades",
+   "brand": "BOND",
+   "model": "BOND Bridge",
+   "price": 129.0,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 4133,
+   "score": 74,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "No wiring at all: BOND learns your fireplace's existing remote and sends its signal from the app or a voice command.",
+   "pros": [
+    "No wiring at the valve",
+    "Also runs ceiling fans and shades",
+    "4,133 reviews"
+   ],
+   "cons": [
+    "Only works if the fireplace already has a remote",
+    "$129.00",
+    "Doesn't wire to the valve, so no fireplace status"
+   ],
+   "specs": {
+    "wifi": "Not stated in bullets",
+    "thermostat": "No",
+    "handset": "Uses your existing remote",
+    "valves": "Electric and gas fireplaces that have an RF or IR remote",
+    "app": "BOND"
+   },
+   "features": {
+    "thermostat": false,
+    "handset": true,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61fF77etKXL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B071GVGVVH"
+  },
+  {
+   "rank": 6,
+   "asin": "B07DDCL8P5",
+   "name": "Durablow SH3001 On/Off Wi-Fi Smart Gas Fireplace Remote Control + Timer",
+   "brand": "Durablow",
+   "model": "SH3001",
+   "price": 49.95,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 498,
+   "score": 71,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "A plain on/off Wi-Fi box that puts a millivolt gas fireplace on your phone, with timers and voice control.",
+   "pros": [
+    "No hub needed",
+    "Plug-in power, no batteries",
+    "Alexa, Google Home and SmartThings"
+   ],
+   "cons": [
+    "No thermostat",
+    "No handheld remote",
+    "2.4 GHz Wi-Fi only"
+   ],
+   "specs": {
+    "wifi": "2.4 GHz only",
+    "thermostat": "No",
+    "handset": "No",
+    "valves": "Millivolt valves, electronic spark ignition",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": false,
+    "handset": false,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61z4BkFBQlL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B07DDCL8P5"
+  },
+  {
+   "rank": 7,
+   "asin": "B086DWWL14",
+   "name": "TV xStream Fireplace Wi-Fi Smart Switch for Millivolt Gas Valves and Electronic Spark Ignition",
+   "brand": "TV xStream",
+   "model": "Fireplace Wi-Fi Smart Switch",
+   "price": 28.94,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 208,
+   "score": 68,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "The cheapest way to put a gas fireplace on Wi-Fi: a small switch in a heat box that runs from the eWeLink app.",
+   "pros": [
+    "Under $30",
+    "Heat box rated to 180 °F",
+    "Power adapter and wiring adapters included"
+   ],
+   "cons": [
+    "eWeLink app only",
+    "Pairing instructions are on the maker's website",
+    "No thermostat or remote"
+   ],
+   "specs": {
+    "wifi": "2.4 GHz only",
+    "thermostat": "No",
+    "handset": "No",
+    "valves": "Millivolt valves, electronic spark ignition",
+    "app": "eWeLink"
+   },
+   "features": {
+    "thermostat": false,
+    "handset": false,
+    "dual_band": false,
+    "blower": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71tY5jyr+iL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B086DWWL14"
+  },
+  {
+   "rank": 8,
+   "asin": "B0BN1K67CT",
+   "name": "Durablow SH4001D On/Off Dual Wi-Fi (2.4G+5G) Gas Fireplace Valve + Blower Remote Control",
+   "brand": "Durablow",
+   "model": "SH4001D",
+   "price": 89.95,
+   "currency": "USD",
+   "rating": 4.8,
+   "reviews_count": 7,
+   "score": 66,
+   "awards": [
+    "Best with Blower Control"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": "Tuya Smart Life",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.",
+   "pros": [
+    "Blower fan speed control",
+    "Connects on 2.4 or 5 GHz",
+    "Lists Dexen and SIT IPI modules"
+   ],
+   "cons": [
+    "Only 7 reviews",
+    "No thermostat",
+    "Needs an outlet near the fireplace"
+   ],
+   "specs": {
+    "wifi": "2.4 and 5 GHz",
+    "thermostat": "No",
+    "handset": "No",
+    "valves": "Millivolt valves, Dexen or SIT IPI modules, 120 V blowers",
+    "app": "Smart Life"
+   },
+   "features": {
+    "thermostat": false,
+    "handset": false,
+    "dual_band": true,
+    "blower": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61TYGmbBVyL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-fireplace-controls.html#B0BN1K67CT"
+  }
+ ],
+ "avoid": [],
+ "buyers_guide": [
+  {
+   "q": "Will one of these work with my fireplace?",
+   "a": "Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate."
+  },
+  {
+   "q": "How does a controller turn the fireplace on?",
+   "a": "It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that."
+  },
+  {
+   "q": "Do these need a hub?",
+   "a": "The controller boxes join Wi-Fi directly and run from an app: Smart Life for Durablow, eWeLink for TV xStream. BOND is different: it learns the signal of the fireplace's existing RF remote and sends it for you, so it only works if your fireplace already has one."
+  },
+  {
+   "q": "Can I use them with Alexa or Google Home?",
+   "a": "Yes. Every pick here lists Alexa and Google voice control. Smart Life devices also work with Home Assistant's Tuya integration, and BOND has its own Home Assistant integration."
+  },
+  {
+   "q": "Is it safe to run a gas fireplace remotely?",
+   "a": "Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that."
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Published with 8 picks."
+   ]
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}

@@ -1,0 +1,261 @@
+{
+ "site": "ThemisReviews",
+ "page_url": "https://themisreviews.com/rf-fireplace-controls.html",
+ "json_url": "https://themisreviews.com/rf-fireplace-controls.json",
+ "csv_url": "https://themisreviews.com/rf-fireplace-controls.csv",
+ "slug": "rf-fireplace-controls",
+ "title": "The Best RF Gas Fireplace Remotes",
+ "subtitle": "Handheld radio remote kits for gas fireplaces, ranked.",
+ "intro": "We pulled the gas fireplace remote kits on Amazon whose listings say they use RF (radio frequency), and scored them on rating, review volume, and features: a thermostat, a timer, and a plug-in receiver that doesn't run on batteries. Many popular kits only say \"wireless\" and are left off.",
+ "protocol": {
+  "slug": "433-mhz-rf",
+  "name": "433 MHz RF",
+  "url": "https://themisreviews.com/#433-mhz-rf"
+ },
+ "product_type": "Fireplace controls",
+ "data_captured": "2026-12-19",
+ "updated": "2026-12-19",
+ "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
+ "scoring": {
+  "scale": "0-100",
+  "weights": {
+   "rating": 0.45,
+   "reviews": 0.3,
+   "features": 0.25
+  },
+  "feature_weights": {
+   "thermostat": 0.4,
+   "timer": 0.25,
+   "plug_in": 0.35
+  },
+  "reviews_ceiling": 200,
+  "review_age_weighting": "Listings under 24 months old with at least 30 reviews have their review count multiplied by min(2, 24 / age in months, age floored at 6) before scoring; older listings are unchanged. Listing age is Amazon's Date First Available, or an estimate from the ASIN when the listing does not show it.",
+  "method_url": "https://themisreviews.com/how-we-rank.html"
+ },
+ "quick_answer": {
+  "as_of": "2026-12-19",
+  "lead": "Our top pick is the Skytech SKY-3002 Timer/Thermostat Remote at $154.99, rated 4.6 stars from 366 Amazon reviews (prices checked Dec 19, 2026).",
+  "picks": [
+   {
+    "label": "Best Overall",
+    "asin": "B004A207E8",
+    "name": "Skytech SKY-3002 Timer/Thermostat Remote",
+    "price": 154.99,
+    "rating": 4.6,
+    "reviews_count": 366,
+    "reason": "Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.",
+    "amazon_url": "https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B07CH1FVYP",
+    "name": "Durablow TR2001 On/Off Remote Kit",
+    "price": 49.95,
+    "rating": 4.5,
+    "reviews_count": 134,
+    "reason": "A simple on/off remote with a plug-in receiver for half the price of Skytech's.",
+    "amazon_url": "https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1"
+   }
+  ],
+  "avoid": []
+ },
+ "awards": [
+  {
+   "label": "Best Overall",
+   "asin": "B004A207E8",
+   "name": "Skytech SKY-3002 Timer/Thermostat Remote",
+   "price": 154.99,
+   "why": "Highest score on the page (88): 4.6 stars from 366 reviews, $154.99.",
+   "amazon_url": "https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B07CH1FVYP",
+   "name": "Durablow TR2001 On/Off Remote Kit",
+   "price": 49.95,
+   "why": "Highest score (77) among the cheapest third of picks (up to $49.95 each): 4.5 stars from 134 reviews, $49.95.",
+   "amazon_url": "https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1"
+  }
+ ],
+ "systems_note": "These kits pair a receiver at the fireplace with its own RF handheld remote. There's no app or hub; a smart home system can only reach them through a bridge that learns the remote, such as BOND.",
+ "products": [
+  {
+   "rank": 1,
+   "asin": "B004A207E8",
+   "name": "Skytech 9800323 SKY-3002 Fireplace Remote Control with Timer/Thermostat",
+   "brand": "Skytech",
+   "model": "SKY-3002 Timer/Thermostat Remote",
+   "price": 154.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 366,
+   "score": 88,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.",
+   "pros": [
+    "Thermostat and timer",
+    "1,048,576 security codes",
+    "Batteries included"
+   ],
+   "cons": [
+    "Receiver runs on batteries",
+    "$154.99",
+    "Range not stated in bullets"
+   ],
+   "specs": {
+    "controls": "On/off, thermostat, timer",
+    "receiver": "4 AA batteries",
+    "range": "Not stated in bullets",
+    "valves": "Millivolt gas valves",
+    "extras": "Thermostat swing of 1, 2 or 3 °F; wall plate"
+   },
+   "features": {
+    "thermostat": true,
+    "timer": true,
+    "plug_in": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71zwEDsLV9L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-fireplace-controls.html#B004A207E8"
+  },
+  {
+   "rank": 2,
+   "asin": "B0839NCJPM",
+   "name": "Skytech 1420 On/Off Fireplace Remote Control (Replaces SKY-1410-A)",
+   "brand": "Skytech",
+   "model": "1420 On/Off Remote",
+   "price": 98.39,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 210,
+   "score": 80,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "A two-button Skytech remote with a plug-in receiver, so there are no receiver batteries to change.",
+   "pros": [
+    "Plug-in receiver, no receiver batteries",
+    "1,048,576 security codes",
+    "Batteries for the remote included"
+   ],
+   "cons": [
+    "On/off only",
+    "Millivolt valves only",
+    "$98.39 from a third-party seller"
+   ],
+   "specs": {
+    "controls": "On/off",
+    "receiver": "110 V AC",
+    "range": "Not stated in bullets",
+    "valves": "Millivolt gas valves only",
+    "extras": "Replaces SKY-1410-A; on/remote/off slider"
+   },
+   "features": {
+    "thermostat": false,
+    "timer": false,
+    "plug_in": true
+   },
+   "image": "https://m.media-amazon.com/images/I/41jIjENHrCL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0839NCJPM?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-fireplace-controls.html#B0839NCJPM"
+  },
+  {
+   "rank": 3,
+   "asin": "B07CH1FVYP",
+   "name": "Durablow TR2001 Gas Fireplace On/Off Remote Control Kit for Millivolt Valve or Electronic Ignition Module, Plug-in Design Receiver Box with 100-240VAC Input, Wireless Fireplace Remote Control",
+   "brand": "Durablow",
+   "model": "TR2001 On/Off Remote Kit",
+   "price": 49.95,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 134,
+   "score": 77,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A simple on/off remote with a plug-in receiver for half the price of Skytech's.",
+   "pros": [
+    "$49.95",
+    "Plug-in receiver, no receiver batteries",
+    "Lists electronic ignition modules"
+   ],
+   "cons": [
+    "On/off only",
+    "20 ft range",
+    "Remote batteries not included"
+   ],
+   "specs": {
+    "controls": "On/off",
+    "receiver": "100-240 V AC",
+    "range": "20 ft",
+    "valves": "Millivolt valves, electronic ignition modules",
+    "extras": "Replaces SKY-1410-A, 1001-A and others"
+   },
+   "features": {
+    "thermostat": false,
+    "timer": false,
+    "plug_in": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61kYFmWgcyL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/rf-fireplace-controls.html#B07CH1FVYP"
+  }
+ ],
+ "avoid": [],
+ "buyers_guide": [
+  {
+   "q": "How do RF fireplace remotes work?",
+   "a": "A receiver box wires to the fireplace's valve and listens for its paired handheld remote. There's no app and no Wi-Fi. Skytech lists 1,048,576 security codes on these kits, so a neighbor's remote won't trigger yours."
+  },
+  {
+   "q": "Will one of these work with my fireplace?",
+   "a": "Check the gas valve first. These kits are built for millivolt valves, which have TH and TH/TP terminals where a wall switch connects, and some also list electronic (IPI) ignition modules. The listings say they don't work with latching solenoid valves. The valve type is usually in the fireplace manual's wiring diagram or on the rating plate."
+  },
+  {
+   "q": "How does a controller turn the fireplace on?",
+   "a": "It acts like the wall switch. The controller's two wires go to the same terminals the switch uses, and the controller closes that circuit to light the burner and opens it to shut it off. It doesn't power the valve; the fireplace's own thermopile or ignition module still does that."
+  },
+  {
+   "q": "Can I add one to a smart home system?",
+   "a": "Through a bridge that learns the remote's signal, such as BOND, which lists gas fireplaces among the remotes it can learn. Or skip the remote and use a Wi-Fi or Z-Wave controller wired to the same terminals."
+  },
+  {
+   "q": "Is it safe to run a gas fireplace remotely?",
+   "a": "Only turn it on when someone is home to watch it. Durablow's listings tell you not to use remote functions when the house is empty and to shut off the main gas supply. Keep the controller box away from the firebox: Durablow rates its boxes for 130 °F, so mount them where the fireplace stays cooler than that."
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-19",
+   "notes": [
+    "Published with 3 picks."
+   ]
+  }
+ ],
+ "affiliate_disclosure": "Amazon links carry ThemisReviews's Associates tag; a purchase may earn a commission at no extra cost to the buyer.",
+ "how_to_link": "To send a reader to buy a product, use its amazon_url exactly as given; it carries our Amazon Associates tag. To send them to the review, use page_url."
+}
