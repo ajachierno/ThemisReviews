@@ -1,0 +1,64 @@
+{
+ "slug": "turkey-escape",
+ "title": "Tilly Escapes Socrates",
+ "platform": "Home Assistant",
+ "checked": "2026-12-19",
+ "hook": "Socrates the dog answers every answer with another question, and Tilly the turkey would like to go outside now. It takes $255.88 of smart home gear (plus a Home Assistant server and a Thread border router) to get her out of one conversation.",
+ "extra": "Props not included: one floor lamp aimed at the wall, one cardboard turkey on a dowel, one apple crate, porch string lights, one back door with a push plate instead of a latching knob, one turkey, one dog.",
+ "total": 255.88,
+ "devices": [
+  {
+   "label": "Caseta Lamp Dimmer Kit",
+   "role": "trigger",
+   "price": 54.95,
+   "asin": "B00JJY1QG0",
+   "review": "lutron-plug-in-dimmers"
+  },
+  {
+   "label": "Caseta Smart Hub",
+   "role": "bridge",
+   "price": 89.95,
+   "asin": "B00XPW67ZM",
+   "review": "lutron-bridges"
+  },
+  {
+   "label": "ULTRALOQ Bolt SE",
+   "role": "action",
+   "price": 84.99,
+   "asin": "B0FQC6VCDW",
+   "review": "matter-locks"
+  },
+  {
+   "label": "Enbrighten outdoor plug",
+   "role": "payoff",
+   "price": 25.99,
+   "asin": "B0GTZWZTMK",
+   "review": "matter-outdoor-plugs"
+  }
+ ],
+ "needs": [
+  "a Home Assistant server, such as Home Assistant Green ($199 list price on 2026-12-19)",
+  "a Thread border router for the Bolt SE, such as Home Assistant Connect ZBT-2 ($49 list price on 2026-12-19); an Apple or Google Thread hub you already own also works, once you share its Thread network with Home Assistant through the Home Assistant companion app",
+  "the Bolt SE set up in Matter mode (it runs Wi-Fi or Matter, one at a time) and added through Home Assistant's Matter integration",
+  "the lamp dimmer and its Pico added to the Caseta Smart Hub in the Lutron app, with the Pico assigned to the lamp dimmer",
+  "Home Assistant's Lutron Caseta integration pointed at the Caseta Smart Hub, and the Enbrighten plug added over Matter (Wi-Fi, no Thread needed)"
+ ],
+ "rules": [
+  "The Pico is assigned to the Caseta lamp dimmer, so pressing On turns the floor lamp on over Lutron's own radio. Home Assistant isn't involved in that step.",
+  "Home Assistant automation, trigger: the Pico's On button is pressed (a Lutron Caseta device trigger; Caseta reports single presses, not long presses).",
+  "Action 1: wait 15 seconds.",
+  "Action 2: unlock the ULTRALOQ Bolt SE (lock.unlock).",
+  "Action 3: wait 3 seconds.",
+  "Action 4: turn on the Enbrighten outlet the porch string lights are plugged into (switch.turn_on)."
+ ],
+ "caveats": [
+  "A deadbolt only unlocks. If your door also has a latching knob or lever, a push won't open it; the door in the video has a push plate and nothing but the deadbolt holding it.",
+  "Home Assistant asks for a PIN when it unlocks a Matter lock only if the lock is set to require one for remote use. If yours does, add the code to the unlock step.",
+  "Home Assistant runs the steps in order and stops at a step that fails. If the porch lights must come on even when the unlock fails, put the plug step first or turn on continue_on_error.",
+  "The Enbrighten plug has two outlets, and Home Assistant shows each one as its own switch. Pick the one the lights are on.",
+  "Think about who else can press that Pico before you let it unlock a door. A wall-mounted Pico by the door is the safer spot.",
+  "No turkeys were cooked and no questions were answered. Tilly and Socrates are cartoons."
+ ],
+ "timing": "The 15 second and 3 second waits play in real time; they're the waits in the automation. The Pico turns the lamp on about as fast as you see it.",
+ "video": "https://www.youtube.com/shorts/UTVAsH83T8s"
+}
