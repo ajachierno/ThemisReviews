@@ -1,0 +1,59 @@
+{
+ "slug": "bear-hibernate",
+ "title": "Bruno Hibernates on Schedule",
+ "platform": "SmartThings",
+ "checked": "2026-12-18",
+ "hook": "Bruno the bear hibernates in the garage, and he wants the garage to tuck him in. It takes $127.00 of smart home gear (plus a SmartThings hub) to turn off one light bulb once he finally holds still.",
+ "extra": "Props not included: one honey cupboard, one camp cot and sleeping bag, one paper lantern moon on two guide strings, one bear.",
+ "total": 127.0,
+ "devices": [
+  {
+   "label": "THIRDREALITY contact sensor",
+   "role": "trigger",
+   "price": 19.99,
+   "asin": "B08R9PH4JT",
+   "review": "zigbee-door-sensors"
+  },
+  {
+   "label": "THIRDREALITY ZL1 bulb",
+   "role": "action",
+   "price": 11.99,
+   "asin": "B0DHCJ67XX",
+   "review": "zigbee-bulbs"
+  },
+  {
+   "label": "SwitchBot Air Purifier",
+   "role": "action",
+   "price": 80.99,
+   "asin": "B0DG5QLWP6",
+   "review": "matter-air-purifiers"
+  },
+  {
+   "label": "SONOFF SNZB-03P",
+   "role": "payoff",
+   "price": 14.03,
+   "asin": "B0C1GB4DVR",
+   "review": "zigbee-motion-sensors"
+  }
+ ],
+ "needs": [
+  "a SmartThings hub with Zigbee and Matter, such as the Aeotec Smart Home Hub 2 (V4, no Z-Wave, $129.99 on Amazon on 2026-12-18)",
+  "the THIRDREALITY contact sensor and ZL1 bulb paired straight to the hub over Zigbee (Add device, Scan nearby)",
+  "SONOFF's SmartThings Edge driver for the SNZB-03P, installed from SONOFF's driver invite link before you pair it",
+  "the SwitchBot Air Purifier on firmware 2.2 or later, added to SmartThings over Matter (Wi-Fi); no SwitchBot hub needed"
+ ],
+ "rules": [
+  "Routine 1: IF the honey cupboard's contact sensor is closed, THEN set the ZL1 bulb to orange at 15% and turn on the SwitchBot Air Purifier.",
+  "Routine 2: IF the SNZB-03P reports no motion and stays that way for 1 minute, THEN turn the ZL1 bulb off.",
+  "Routine 3: IF the SNZB-03P detects motion, THEN turn the ZL1 bulb on."
+ ],
+ "caveats": [
+  "On SmartThings the SNZB-03P's no-motion delay is fixed at about 60 seconds. The adjustable 5 to 60 second setting only works in eWeLink and Zigbee2MQTT.",
+  "The purifier only gets turned on here. Its fan modes over Matter in SmartThings aren't something we checked, so set the mode you want in the SwitchBot app.",
+  "The SwitchBot Air Purifier pulls air in through its 360-degree side grille and blows it straight up out of the top. A light paper lantern on guide strings is the prop; real results depend on the paper and the fan level.",
+  "A PIR sensor needs a warm body moving in view. A small twitch under a thick sleeping bag may not register; aim the sensor at the pillow end.",
+  "No bears were woken. Bruno is a cartoon."
+ ],
+ "timing": "The waits are sped up for the video. On SmartThings the SONOFF sensor reports no motion about 60 seconds after the last movement, and the Routine's own timer starts after that, so lights out comes about 2 minutes after he stops moving.",
+ "video": "https://www.youtube.com/shorts/QDrdKJNm3gQ"
+}
