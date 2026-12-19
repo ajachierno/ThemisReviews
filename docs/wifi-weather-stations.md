@@ -2,7 +2,7 @@
 
 Backyard weather stations that upload to the internet and your phone, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Weather stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-weather-stations.html  
 Data (JSON): https://themisreviews.com/wifi-weather-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,212 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,212 reviews). The best-known home weather station, and a Home Assistant favorite.
 - Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (580 reviews). A cheaper Ambient station with wind and rain.

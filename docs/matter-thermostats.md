@@ -2,7 +2,7 @@
 
 Thermostats that work with every major smart home platform.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-thermostats.html  
 Data (JSON): https://themisreviews.com/matter-thermostats.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Thermostat W200 at $119.99, rated 4.2 stars from 306 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Aqara Smart Thermostat W200 at $119.99, rated 4.2 stars from 306 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (306 reviews). A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.
 - Best Budget: [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1), $74.99, 4.2 stars (143 reviews). A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.
@@ -26,9 +26,9 @@ We pulled the Matter smart thermostats selling on Amazon and scored them on rati
 | 2 | [Google Nest Learning Thermostat (4th gen)](https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.4 | 2773 | 80 | Most Capable |
 | 3 | [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.2 | 143 | 75 | Best Budget |
 | 4 | [Google Nest Thermostat](https://www.amazon.com/dp/B08HRWWCTR?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 29948 | 67 |  |
-| 5 | [Honeywell Home X7B](https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.2 | 88 | 67 |  |
-| 6 | [Honeywell Home X2S](https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1) | $61.97 | 4.1 | 152 | 66 |  |
-| 7 | [meross Matter smart thermostat](https://www.amazon.com/dp/B0D8SW5B2G?tag=themisreviews-20&linkCode=ll1) | $55.99 | 3.9 | 811 | 65 |  |
+| 5 | [Honeywell Home X7B](https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1) | $145.99 | 4.2 | 88 | 67 |  |
+| 6 | [meross Matter smart thermostat](https://www.amazon.com/dp/B0D8SW5B2G?tag=themisreviews-20&linkCode=ll1) | $55.99 | 3.9 | 811 | 65 |  |
+| 7 | [Honeywell Home X2S](https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1) | $61.97 | 4.1 | 152 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B08HRWWCTR
 
 Honeywell Home X7B Smart Wi-Fi Programmable Thermostat
 
-Price $149.99, 4.2 stars from 88 Amazon reviews, score 67. 300+ bought in past month.
+Price $145.99, 4.2 stars from 88 Amazon reviews, score 67. 300+ bought in past month.
 
 Honeywell's higher-end Matter thermostat. Newer, with mixed reviews.
 
@@ -161,7 +161,7 @@ Pros:
 Cons:
 
 - 4.2 stars from 88 reviews
-- $149.99
+- $145.99
 - Sold by a third-party seller
 
 Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: Energy Star
@@ -169,34 +169,7 @@ Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: 
 Buy on Amazon: https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-thermostats.html#B0GQCTS6PH
 
-### 6. Honeywell Home X2S
-
-Honeywell Home X2S Smart Wi-Fi Thermostat, White
-
-Price $61.97, 4.1 stars from 152 Amazon reviews, score 66. 1K+ bought in past month.
-
-A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- $61.97
-- Matter plus Apple Home, Alexa, and Google
-- 4.1 stars
-
-Cons:
-
-- Only 152 reviews
-- Sold by a third-party seller
-- Not for electric baseboard heat
-
-Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: Energy Star
-
-Buy on Amazon: https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-thermostats.html#B0DSGGCGG4
-
-### 7. meross Matter smart thermostat
+### 6. meross Matter smart thermostat
 
 meross Matter Smart Thermostat for Home, Programmble WiFi Thermostat
 
@@ -223,6 +196,33 @@ Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: 
 Buy on Amazon: https://www.amazon.com/dp/B0D8SW5B2G?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-thermostats.html#B0D8SW5B2G
 
+### 7. Honeywell Home X2S
+
+Honeywell Home X2S Smart Wi-Fi Thermostat, White
+
+Price $61.97, 4.1 stars from 152 Amazon reviews, score 65. 1K+ bought in past month.
+
+A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- $61.97
+- Matter plus Apple Home, Alexa, and Google
+- 4.1 stars
+
+Cons:
+
+- Only 152 reviews
+- Sold by a third-party seller
+- Not for electric baseboard heat
+
+Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: Energy Star
+
+Buy on Amazon: https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-thermostats.html#B0DSGGCGG4
+
 ## Buyer's guide
 
 ### Do I need a C-wire?
@@ -239,6 +239,7 @@ If some rooms run hotter or colder than where the thermostat hangs, yes. Remote 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

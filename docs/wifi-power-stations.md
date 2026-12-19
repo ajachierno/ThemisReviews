@@ -2,7 +2,7 @@
 
 Battery power stations with app control for outages, camping, and backup, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-stations.html  
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,482 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,482 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 - Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (748 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.

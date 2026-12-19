@@ -2,7 +2,7 @@
 
 Air purifiers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Matter; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-air-purifiers.html  
 Data (JSON): https://themisreviews.com/matter-air-purifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier Table at $161.99, rated 4.4 stars from 359 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the SwitchBot Air Purifier Table at $161.99, rated 4.4 stars from 359 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1), $161.99, 4.4 stars (359 reviews). Same purifier, built into a side table with a lamp and wireless charger.
 

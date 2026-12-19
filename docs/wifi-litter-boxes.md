@@ -2,7 +2,7 @@
 
 App-connected self-cleaning litter boxes that track every visit, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-litter-boxes.html  
 Data (JSON): https://themisreviews.com/wifi-litter-boxes.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-litter-boxes.csv
 
 ## Quick answer
 
-Our top pick is the PETKIT PuraMax 2 at $299.99, rated 4.2 stars from 2,816 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the PETKIT PuraMax 2 at $299.99, rated 4.2 stars from 2,816 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $299.99, 4.2 stars (2,816 reviews). The best-known smart litter box, with odor control and health tracking.
 - Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $169.00, 4.1 stars (321 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.

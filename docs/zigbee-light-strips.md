@@ -2,7 +2,7 @@
 
 Philips Hue lightstrips and Zigbee LED strip controllers, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-light-strips.html  
 Data (JSON): https://themisreviews.com/zigbee-light-strips.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Philips Hue Flux 16 ft](https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1), $109.99, 4.4 stars (106 reviews). Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.
 - Best Budget: [Philips Hue Outdoor Lightstrip 7 ft](https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1), $78.75, 4.6 stars (400 reviews). The weatherproof Hue strip for outdoor railings, steps, and landscaping.
-- Best Premium: [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1), $125.99, 4.5 stars (196 reviews). Hue's premium micro-LED strip, which shows an even line of light with no visible dots.
+- Best Premium: [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1), $127.47, 4.5 stars (196 reviews). Hue's premium micro-LED strip, which shows an even line of light with no visible dots.
 - Skip: XXK "LM052" Zigbee controller. It's sold as an LM052 controller, but the bullets describe "our LM053 controller," so you can't be sure what ships.
 
 We pulled the Zigbee light strips and LED strip controllers on Amazon, mostly Philips Hue plus controllers that turn any strip into a Zigbee light, and scored them on rating, review volume, and features.
@@ -24,9 +24,9 @@ We pulled the Zigbee light strips and LED strip controllers on Amazon, mostly Ph
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Philips Hue Flux 16 ft](https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.4 | 106 | 95 | Best Overall |
-| 2 | [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1) | $125.99 | 4.5 | 196 | 89 | Best Premium |
+| 2 | [Philips Hue OmniGlow 9.8 ft](https://www.amazon.com/dp/B0FQLNRJCG?tag=themisreviews-20&linkCode=ll1) | $127.47 | 4.5 | 196 | 89 | Best Premium |
 | 3 | [Philips Hue Flux 10 ft](https://www.amazon.com/dp/B0GNTM6WK1?tag=themisreviews-20&linkCode=ll1) | $78.99 | 4.4 | 106 | 88 |  |
-| 4 | [Philips Hue Gradient Lightstrip 6 ft](https://www.amazon.com/dp/B09BDK76R2?tag=themisreviews-20&linkCode=ll1) | $87.00 | 4.3 | 639 | 84 |  |
+| 4 | [Philips Hue Gradient Lightstrip 6 ft](https://www.amazon.com/dp/B09BDK76R2?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 639 | 84 |  |
 | 5 | [Philips Hue Solo Lightstrip 16 ft](https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1) | $78.95 | 4.3 | 1248 | 82 |  |
 | 6 | [Philips Hue Outdoor Lightstrip 7 ft](https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1) | $78.75 | 4.6 | 400 | 79 | Best Budget |
 | 7 | [Philips Hue Essential Flex 16 ft](https://www.amazon.com/dp/B0GLT1W392?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 46 | 76 |  |
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/zigbee-light-strips.html#B0GNTQR5S1
 
 Philips Hue OmniGlow Micro LED Strip Light, 9.8ft, 1-Pack
 
-Price $125.99, 4.5 stars from 196 Amazon reviews, score 89. 1K+ bought in past month.
+Price $127.47, 4.5 stars from 196 Amazon reviews, score 89. 1K+ bought in past month.
 
 Hue's premium micro-LED strip, which shows an even line of light with no visible dots.
 
@@ -82,7 +82,7 @@ Pros:
 
 Cons:
 
-- $125.99
+- $127.47
 - 9.8 ft
 - Only 196 reviews
 
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-light-strips.html#B0GNTM6WK1
 
 Philips Hue Indoor 6-Foot Smart LED Light Strip Base Kit with Plug, Flowing Multicolor Effect, Works with Alexa, Google and Apple HomeKit
 
-Price $87.00, 4.3 stars from 639 Amazon reviews, score 84.
+Price $89.99, 4.3 stars from 639 Amazon reviews, score 84.
 
 Hue's gradient strip that blends several colors at once behind a milky diffuser.
 
@@ -136,7 +136,7 @@ Pros:
 
 Cons:
 
-- $87.00 for 6 ft
+- $89.99 for 6 ft
 - Sold by a reseller
 - 4.3 stars
 
@@ -340,6 +340,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: New Best Budget: Philips Hue Outdoor Lightstrip 7 ft. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Zigbee deadbolts and conversion kits, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Zigbee; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-locks.html  
 Data (JSON): https://themisreviews.com/zigbee-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-locks.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,630 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,630 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1), $124.99, 4.1 stars (2,630 reviews). The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
 - Best Retrofit: [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1), $95.00, 3.7 stars (53 reviews). Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
@@ -23,7 +23,7 @@ Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks.
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1) | $124.99 | 4.1 | 2630 | 84 | Best Overall |
 | 2 | [Kwikset 914 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B09HZB4D71?tag=themisreviews-20&linkCode=ll1) | $170.37 | 3.8 | 108 | 70 |  |
-| 3 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $214.99 | 4.0 | 139 | 64 |  |
+| 3 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $214.33 | 4.0 | 139 | 64 |  |
 | 4 | [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1) | $95.00 | 3.7 | 53 | 63 | Best Retrofit |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/zigbee-locks.html#B09HZB4D71
 
 Kwikset 916 Touchscreen SmartCode Deadbolt with SmartKey and Zigbee 3.0, Satin Nickel
 
-Price $214.99, 4.0 stars from 139 Amazon reviews, score 64.
+Price $214.33, 4.0 stars from 139 Amazon reviews, score 64.
 
 Kwikset's touchscreen deadbolt on Zigbee 3.0, BHMA Grade 2, with the broadest hub list here.
 
@@ -101,7 +101,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- $214.99
+- $214.33
 - Up to 30 user codes
 
 Specs: type: Deadbolt; entry: Touchscreen, key; hub: Echo, SmartThings, Tuya, Abode, others; rating: Grade 2; extras: SmartKey
@@ -152,6 +152,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

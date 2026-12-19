@@ -2,7 +2,7 @@
 
 ESP32 boards that extend Home Assistant's Bluetooth range, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-proxies.html  
 Data (JSON): https://themisreviews.com/bluetooth-proxies.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-proxies.csv
 
 ## Quick answer
 
-Our top pick is the M5Stack ATOM Lite at $15.09, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the M5Stack ATOM Lite at $15.10, rated 4.5 stars from 86 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1), $15.09, 4.5 stars (86 reviews). A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.
+- Best Overall: [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1), $15.10, 4.5 stars (86 reviews). A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.
 - Best Budget: [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1), $17.99, 4.7 stars (595 reviews). Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.
 - Best Ethernet (PoE): [UeeKKoo ESP32-S3 PoE Ethernet board](https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1), $30.71, 4.6 stars (51 reviews). An ESP32-S3 with wired Ethernet and a PoE option, so Bluetooth gets the radio to itself.
 
@@ -22,7 +22,7 @@ We pulled the ESP32 boards on Amazon that work as ESPHome Bluetooth proxies and 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1) | $15.09 | 4.5 | 86 | 85 | Best Overall |
+| 1 | [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1) | $15.10 | 4.5 | 86 | 85 | Best Overall |
 | 2 | [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.7 | 595 | 84 | Best Budget |
 | 3 | [Aitrip ESP-WROOM-32 board](https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.4 | 1299 | 77 |  |
 | 4 | [M5Stack ATOMS3 Lite](https://www.amazon.com/dp/B0D6S1LD1G?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.9 | 48 | 77 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey
 
-Price $15.09, 4.5 stars from 86 Amazon reviews, score 85. 500+ bought in past month.
+Price $15.10, 4.5 stars from 86 Amazon reviews, score 85. 500+ bought in past month.
 
 A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.
 
@@ -49,7 +49,7 @@ Pros:
 
 - 24 x 24 mm with a case
 - Supported by ESPHome's ready-made Bluetooth proxy
-- $15.09, 500+ bought in the past month
+- $15.10, 500+ bought in the past month
 
 Cons:
 
@@ -323,6 +323,7 @@ Ethernet is more reliable because the ESP32 uses the same 2.4 GHz radio for Wi-F
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: New Best Overall: M5Stack ATOM Lite. New Best Budget: ELEGOO ESP-32 dev boards (3-pack). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

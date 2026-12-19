@@ -2,7 +2,7 @@
 
 Wi-Fi monitors for PM2.5, CO2, VOCs, and radon, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-quality-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-air-quality-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-quality-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,020 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,020 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $329.99, 4.0 stars (2,020 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
 - Best for Alexa: [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1), $67.99, 4.4 stars (293 reviews). A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.

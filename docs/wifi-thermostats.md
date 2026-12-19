@@ -2,7 +2,7 @@
 
 Smart thermostats that connect to your router, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-thermostats.html  
 Data (JSON): https://themisreviews.com/wifi-thermostats.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the ecobee Smart Thermostat Premium at $229.99, rated 4.3 stars from 4,264 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the ecobee Smart Thermostat Premium at $229.99, rated 4.3 stars from 4,264 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [ecobee Smart Thermostat Premium](https://www.amazon.com/dp/B09XXS48P8?tag=themisreviews-20&linkCode=ll1), $229.99, 4.3 stars (4,264 reviews). ecobee's top model doubles as a smart speaker and includes a room sensor.
 - Best Budget: [Sensi ST55](https://www.amazon.com/dp/B01NB1OB0I?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (23,253 reviews). A straightforward, well-rated thermostat that's easy to install yourself.
@@ -29,9 +29,9 @@ We pulled the best-selling Wi-Fi smart thermostats on Amazon and scored them on 
 | 5 | [Sensi ST55](https://www.amazon.com/dp/B01NB1OB0I?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 23253 | 70 | Best Budget |
 | 6 | [Honeywell Home RTH9585WF](https://www.amazon.com/dp/B075BF6V58?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.3 | 20226 | 69 |  |
 | 7 | [Honeywell Home RTH9600WF](https://www.amazon.com/dp/B09TBGGLQB?tag=themisreviews-20&linkCode=ll1) | $140.00 | 4.3 | 20226 | 69 |  |
-| 8 | [Honeywell Home T5](https://www.amazon.com/dp/B09X69FSMB?tag=themisreviews-20&linkCode=ll1) | $81.99 | 4.2 | 1589 | 68 |  |
+| 8 | [Honeywell Home T5](https://www.amazon.com/dp/B09X69FSMB?tag=themisreviews-20&linkCode=ll1) | $77.99 | 4.2 | 1589 | 68 |  |
 | 9 | [Amazon Smart Thermostat](https://www.amazon.com/dp/B08J4C8871?tag=themisreviews-20&linkCode=ll1) | $60.99 | 4.0 | 25785 | 66 |  |
-| 10 | [Sensi Lite (ST25)](https://www.amazon.com/dp/B0BXZ6KXGG?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.0 | 2477 | 66 |  |
+| 10 | [Sensi Lite (ST25)](https://www.amazon.com/dp/B0BXZ6KXGG?tag=themisreviews-20&linkCode=ll1) | $62.00 | 4.0 | 2477 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -230,13 +230,13 @@ Review: https://themisreviews.com/wifi-thermostats.html#B09TBGGLQB
 
 Honeywell Home T5 Smart Wi-Fi Thermostat
 
-Price $81.99, 4.2 stars from 1589 Amazon reviews, score 68. 1K+ bought in past month.
+Price $77.99, 4.2 stars from 1589 Amazon reviews, score 68. 1K+ bought in past month.
 
-A simpler Honeywell smart thermostat for $81.99.
+A simpler Honeywell smart thermostat for $77.99.
 
 Pros:
 
-- $81.99
+- $77.99
 - 1K+ bought in the past month
 - Energy Star
 
@@ -283,7 +283,7 @@ Review: https://themisreviews.com/wifi-thermostats.html#B08J4C8871
 
 Sensi Lite Smart Thermostat, WiFi, Alexa, DIY, Energy Star Certified, ST25
 
-Price $66.99, 4.0 stars from 2477 Amazon reviews, score 66. 1K+ bought in past month.
+Price $62.00, 4.0 stars from 2477 Amazon reviews, score 66. 1K+ bought in past month.
 
 Sensi's cheapest model, for simple systems.
 
@@ -291,7 +291,7 @@ Works with: Amazon Alexa
 
 Pros:
 
-- $66.99
+- $62.00
 - 2,477 reviews
 - DIY install
 
@@ -322,6 +322,7 @@ If some rooms run hotter or colder than where the thermostat hangs, yes. Remote 
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

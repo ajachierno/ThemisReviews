@@ -2,7 +2,7 @@
 
 In-wall dimmers for Z-Wave hubs, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Z-Wave; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Z-Wave; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-dimmers.html  
 Data (JSON): https://themisreviews.com/z-wave-dimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Zooz ZEN77 800LR at $46.95, rated 4.4 stars from 171 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1), $46.95, 4.4 stars (171 reviews). Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.
-- Best Budget: [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1), $27.09, 3.9 stars (49 reviews). An 800 Series Long Range dimmer with flying leads for easy wiring.
+- Best Budget: [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1), $29.50, 3.9 stars (49 reviews). An 800 Series Long Range dimmer with flying leads for easy wiring.
 - Skip: GoControl ZWAVE SMRT 3WY DIMMR. The listing tells you almost nothing about what you're buying. Three of its four bullets are filler, and none give a load rating or wiring requirements.
 
 We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, and scored them on rating, review volume, and features: 800 Series Long Range radios, 3-way support without add-on switches, and adjustable dimming. On/off switches are on our Z-Wave light switches page.
@@ -23,8 +23,8 @@ We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) | $46.95 | 4.4 | 171 | 94 | Best Overall |
-| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $27.09 | 3.9 | 49 | 81 | Best Budget |
-| 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $38.33 | 4.1 | 31 | 80 |  |
+| 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $29.50 | 3.9 | 49 | 81 | Best Budget |
+| 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $38.34 | 4.1 | 31 | 80 |  |
 | 4 | [Enbrighten 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0GTRJT4GK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 29 | 77 |  |
 | 5 | [Leviton ZW6HD-1RW](https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.3 | 111 | 70 |  |
 | 6 | [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 27 | 61 |  |
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0921T7L2V
 
 UltraPro Z-Wave Long Range Dimmer Switch, 800 Series, Paddle, 1 Pack
 
-Price $27.09, 3.9 stars from 49 Amazon reviews, score 81.
+Price $29.50, 3.9 stars from 49 Amazon reviews, score 81.
 
 An 800 Series Long Range dimmer with flying leads for easy wiring.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0FX36Z8VN
 
 Enbrighten Z-Wave Long Range Dimmer Switch, 800 Series, Toggle
 
-Price $38.33, 4.1 stars from 31 Amazon reviews, score 80. 200+ bought in past month.
+Price $38.34, 4.1 stars from 31 Amazon reviews, score 80. 200+ bought in past month.
 
 The same Long Range dimmer as a lit toggle.
 
@@ -333,6 +333,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

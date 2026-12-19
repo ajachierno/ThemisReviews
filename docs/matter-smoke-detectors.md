@@ -2,7 +2,7 @@
 
 Matter-over-Thread smoke and CO alarms for any smart home platform.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Matter; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-smoke-detectors.html  
 Data (JSON): https://themisreviews.com/matter-smoke-detectors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Heiman S1-TM at $43.59, rated 4.1 stars from 32 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Heiman S1-TM at $49.98, rated 4.1 stars from 32 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1), $43.59, 4.1 stars (32 reviews). A Matter smoke alarm that doubles as a temperature and humidity sensor.
-- Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $37.99, 3.5 stars (94 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
-- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $45.59, 3.7 stars (29 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
+- Best Overall: [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1), $49.98, 4.1 stars (32 reviews). A Matter smoke alarm that doubles as a temperature and humidity sensor.
+- Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $39.99, 3.5 stars (94 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
+- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $49.99, 3.7 stars (29 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
 
 Matter smoke alarms are brand new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -22,9 +22,9 @@ Matter smoke alarms are brand new, so this list is short. We scored the ones on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1) | $43.59 | 4.1 | 32 | 69 | Best Overall |
-| 2 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $45.59 | 3.7 | 29 | 69 | Best CO Alarm |
-| 3 | [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.5 | 94 | 61 | Best Budget |
+| 1 | [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.1 | 32 | 69 | Best Overall |
+| 2 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 29 | 69 | Best CO Alarm |
+| 3 | [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.5 | 94 | 61 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Heiman Smoke Detector, Matter Over Thread Fire Alarm,S1-TM
 
-Price $43.59, 4.1 stars from 32 Amazon reviews, score 69. 300+ bought in past month.
+Price $49.98, 4.1 stars from 32 Amazon reviews, score 69. 300+ bought in past month.
 
 A Matter smoke alarm that doubles as a temperature and humidity sensor.
 
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/matter-smoke-detectors.html#B0GV4CWB6D
 
 Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M
 
-Price $45.59, 3.7 stars from 29 Amazon reviews, score 69. 200+ bought in past month.
+Price $49.99, 3.7 stars from 29 Amazon reviews, score 69. 200+ bought in past month.
 
 A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
 
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/matter-smoke-detectors.html#B0G135MZJY
 
 Heiman Smart Smoke Detector, Matter Over Thread Fire Alarm,Real-Time Alerts
 
-Price $37.99, 3.5 stars from 94 Amazon reviews, score 61. 100+ bought in past month.
+Price $39.99, 3.5 stars from 94 Amazon reviews, score 61. 100+ bought in past month.
 
 The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
 
@@ -94,7 +94,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings
 
 Pros:
 
-- $37.99
+- $39.99
 - UL 217 10th edition
 - Triggers local automations without Wi-Fi
 
@@ -125,6 +125,7 @@ If your home has hardwired alarms, replace them with hardwired smart alarms so t
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: New Best Overall: Heiman S1-TM. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-01: Prices, ratings, and review counts refreshed from Amazon.

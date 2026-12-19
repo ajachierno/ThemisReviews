@@ -2,7 +2,7 @@
 
 Matter relays that work with every major smart home platform, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Matter; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-relays.html  
 Data (JSON): https://themisreviews.com/matter-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-relays.csv
 
 ## Quick answer
 
-Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,034 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,034 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,034 reviews). Two metered channels on Matter, with the most reviews of any multi-channel relay here.
 - Best With Power Metering: [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1), $9.44, 4.4 stars (554 reviews). A metered Matter relay that also extends SwitchBot's Bluetooth range.

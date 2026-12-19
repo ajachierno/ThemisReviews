@@ -2,7 +2,7 @@
 
 mmWave presence sensors that know when you're sitting still, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Zigbee; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-presence-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-presence-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 19, 2026).
 
-- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (285 reviews). Detects breathing-level movement and lets you set up to seven zones.
+- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $22.41, 4.0 stars (285 reviews). Detects breathing-level movement and lets you set up to seven zones.
 - Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,098 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
 - Best for Aqara Homes: [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (522 reviews). Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
 
@@ -22,7 +22,7 @@ We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.0 | 285 | 86 | Best Overall |
+| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $22.41 | 4.0 | 285 | 86 | Best Overall |
 | 2 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1098 | 81 | Best Battery-Powered |
 | 3 | [SONOFF SNZB-06P](https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1) | $16.11 | 4.0 | 548 | 80 |  |
 | 4 | [Haozee Zigbee presence sensor](https://www.amazon.com/dp/B0GY3ZBWFL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.8 | 63 | 75 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF SNZB-06P24 Zigbee Presence Sensor, 24GHz mmWave and Light Sensor, Zone Positioning, USB-C Powered, Hub Required
 
-Price $24.90, 4.0 stars from 285 Amazon reviews, score 86. 400+ bought in past month.
+Price $22.41, 4.0 stars from 285 Amazon reviews, score 86. 400+ bought in past month.
 
 Detects breathing-level movement and lets you set up to seven zones.
 
@@ -324,6 +324,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

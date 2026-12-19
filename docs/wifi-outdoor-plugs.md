@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi plugs for holiday lights, pumps, and patio lights, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the meross Outdoor Smart Plug (2 sockets) at $23.39, rated 4.4 stars from 3,979 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the meross Outdoor Smart Plug (2 sockets) at $23.39, rated 4.4 stars from 3,979 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [meross Outdoor Smart Plug (2 sockets)](https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1), $23.39, 4.4 stars (3,979 reviews). Two outlets with HomeKit, Alexa, Google, and SmartThings.
 - Best Budget: [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1), $19.80, 4.4 stars (3,706 reviews). The only outdoor plug here that tracks energy use.
@@ -32,7 +32,7 @@ We pulled the outdoor smart plugs on Amazon and scored them on rating, review vo
 | 7 | [Kasa Outdoor Smart Dimmer Plug](https://www.amazon.com/dp/B09DT173R1?tag=themisreviews-20&linkCode=ll1) | $20.69 | 4.3 | 5932 | 80 |  |
 | 8 | [HBN Smart Outdoor Power Stake (6 outlets)](https://www.amazon.com/dp/B08D4RQR1T?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 2484 | 80 |  |
 | 9 | [Kasa EP40 Outdoor Smart Plug](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 17678 | 78 |  |
-| 10 | [Kasa KP401 Outdoor Smart Plug](https://www.amazon.com/dp/B099KLNM24?tag=themisreviews-20&linkCode=ll1) | $18.54 | 4.5 | 7039 | 77 |  |
+| 10 | [Kasa KP401 Outdoor Smart Plug](https://www.amazon.com/dp/B099KLNM24?tag=themisreviews-20&linkCode=ll1) | $18.49 | 4.5 | 7039 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -284,7 +284,7 @@ Review: https://themisreviews.com/wifi-outdoor-plugs.html#B091FXH2FR
 
 Kasa Outdoor Smart Plug KP401, Smart Home Wi-Fi Outlet Timer
 
-Price $18.54, 4.5 stars from 7039 Amazon reviews, score 77. 10K+ bought in past month.
+Price $18.49, 4.5 stars from 7039 Amazon reviews, score 77. 10K+ bought in past month.
 
 A cheap single outdoor plug with long Wi-Fi range.
 
@@ -292,7 +292,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 
 Pros:
 
-- $18.54
+- $18.49
 - IP64
 - 10K+ bought in the past month
 
@@ -323,6 +323,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: New Best Budget: Wyze Plug Outdoor. New Best for Holiday Lights: Amazon Basics Outdoor Smart Plug. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices, ratings and reviews re-checked; the Kasa EP40 is back down to $18.99, and the Kasa outdoor dimmer plug is sold new by Amazon again at $20.69.

@@ -2,7 +2,7 @@
 
 Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-light-strips.html  
 Data (JSON): https://themisreviews.com/wifi-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $79.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $79.99, 4.4 stars (666 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 - Best Budget: [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1), $18.99, 4.4 stars (8,492 reviews). A long, cheap Wi-Fi strip with a remote and voice control.

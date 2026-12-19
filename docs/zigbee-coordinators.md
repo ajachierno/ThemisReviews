@@ -2,7 +2,7 @@
 
 Zigbee USB coordinators and standalone hubs, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-coordinators.html  
 Data (JSON): https://themisreviews.com/zigbee-coordinators.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-coordinators.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.98, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the SONOFF Dongle Max (Dongle-M) at $39.98, rated 4.3 stars from 805 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $39.98, 4.3 stars (805 reviews). A Zigbee or Thread radio that sits on your network, so it can go in the middle of the house.
-- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $33.38, 4.6 stars (879 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
-- Best No-Computer Hub: [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1), $44.20, 4.5 stars (11,457 reviews). The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
+- Best Zigbee + Thread: [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1), $37.25, 4.6 stars (879 reviews). SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
+- Best No-Computer Hub: [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1), $52.99, 4.5 stars (11,457 reviews). The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
 - Skip: Tuya Smart Multi-Mode Gateway. The listing contradicts itself: it says there's "no fear of disconnecting from the Ethernet" on a Wi-Fi gateway with no Ethernet port listed, and it sends device data to the cloud.
 
 We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, Thread support on the same radio, and network (Ethernet or PoE) connections. The table shows whether each is a stick or a hub.
@@ -24,8 +24,8 @@ We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $39.98 | 4.3 | 805 | 86 | Best Overall |
-| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $33.38 | 4.6 | 879 | 84 | Best Zigbee + Thread |
-| 3 | [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1) | $44.20 | 4.5 | 11457 | 83 | Best No-Computer Hub |
+| 2 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $37.25 | 4.6 | 879 | 84 | Best Zigbee + Thread |
+| 3 | [Philips Hue Bridge](https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.5 | 11457 | 83 | Best No-Computer Hub |
 | 4 | [SMLIGHT SLZB-07](https://www.amazon.com/dp/B0D737SJ5G?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.4 | 147 | 80 |  |
 | 5 | [SONOFF ZBDongle-E](https://www.amazon.com/dp/B0B6P22YJC?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.7 | 3905 | 79 |  |
 | 6 | [SONOFF ZBDongle-P](https://www.amazon.com/dp/B09KXTCMSC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 5832 | 78 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0FMJH4DPN
 
 SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)
 
-Price $33.38, 4.6 stars from 879 Amazon reviews, score 84. 2K+ bought in past month.
+Price $37.25, 4.6 stars from 879 Amazon reviews, score 84. 2K+ bought in past month.
 
 SONOFF's newest stick, with a faster chip and firmware that switches between Zigbee and Thread.
 
@@ -81,7 +81,7 @@ Pros:
 
 Cons:
 
-- $33.38
+- $37.25
 - Runs Zigbee or Thread, one at a time
 - Needs a computer running hub software
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/zigbee-coordinators.html#B0FMJD288B
 
 Philips Hue Bridge, Smart Lighting Hub with Multi-Room and Out-of-Home Control, Matter-Compatible
 
-Price $44.20, 4.5 stars from 11457 Amazon reviews, score 83. 3K+ bought in past month.
+Price $52.99, 4.5 stars from 11457 Amazon reviews, score 83. 3K+ bought in past month.
 
 The hub for Hue lights: no computer needed, and Matter connects it to every major platform.
 
@@ -111,7 +111,7 @@ Cons:
 
 - Built for Hue lights and accessories, not a general Zigbee hub
 - Up to 50 lights and accessories
-- $44.20
+- $52.99
 
 Specs: type: Hub; chip: Not listed; thread: False; connection: Ethernet; needs: Hue app
 
@@ -287,6 +287,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

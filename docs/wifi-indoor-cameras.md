@@ -2,7 +2,7 @@
 
 Indoor cameras for home security, pets, and babies, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-indoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-indoor-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-indoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,157 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,157 Amazon reviews (prices checked Dec 19, 2026).
 
 - Best Overall: [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (24,157 reviews). The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
 - Best Budget: [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (34,644 reviews). A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
