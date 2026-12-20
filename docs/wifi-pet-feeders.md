@@ -2,7 +2,7 @@
 
 Wi-Fi automatic feeders for cats and dogs, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-feeders.html  
 Data (JSON): https://themisreviews.com/wifi-pet-feeders.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-pet-feeders.csv
 
 ## Quick answer
 
-Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $53.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $59.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1), $53.99, 4.3 stars (5,485 reviews). A $53.99 two-bowl feeder that splits every portion evenly between two pets, with 5,485 reviews at 4.3 stars.
+- Best Overall: [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1), $59.99, 4.3 stars (5,485 reviews). A $59.99 two-bowl feeder that splits every portion evenly between two pets, with 5,485 reviews at 4.3 stars.
 - Best Budget: [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1), $59.99, 4.4 stars (2,827 reviews). The best value camera feeder: 2K video and dual-band Wi-Fi for $59.99.
 - Best for Two Pets: [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1), $123.49, 4.5 stars (497 reviews). Two hoppers on separate schedules, for two pets or two foods.
 - Most Popular: [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1), $104.49, 4.1 stars (12,115 reviews). The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.
@@ -23,7 +23,7 @@ We pulled the Wi-Fi automatic pet feeders on Amazon and scored them on rating, r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1) | $53.99 | 4.3 | 5485 | 85 | Best Overall |
+| 1 | [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 5485 | 85 | Best Overall |
 | 2 | [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 2827 | 85 | Best Budget |
 | 3 | [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 626 | 85 |  |
 | 4 | [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1) | $123.49 | 4.5 | 497 | 84 | Best for Two Pets |
@@ -40,9 +40,9 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 HoneyGuaridan S303D Automatic Cat Feeder for 2 Cats, 2.4/5G Wi-Fi, Stainless Steel Bowls, Dual Power
 
-Price $53.99, 4.3 stars from 5485 Amazon reviews, score 85. 500+ bought in past month.
+Price $59.99, 4.3 stars from 5485 Amazon reviews, score 85. 500+ bought in past month.
 
-A $53.99 two-bowl feeder that splits every portion evenly between two pets, with 5,485 reviews at 4.3 stars.
+A $59.99 two-bowl feeder that splits every portion evenly between two pets, with 5,485 reviews at 4.3 stars.
 
 Pros:
 
@@ -302,6 +302,7 @@ A camera lets you watch your pet eat and confirms the food actually dropped. If 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: New Best Budget: Frienhund Feeder with 2K camera (7 L). Prices, ratings, and review counts refreshed from Amazon.

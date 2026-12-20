@@ -2,7 +2,7 @@
 
 Zigbee bulbs for Hue bridges, Echo hubs, and open Zigbee hubs, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Zigbee; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-bulbs.html  
 Data (JSON): https://themisreviews.com/zigbee-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (247 reviews). A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.
 - Best Budget: [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (690 reviews). Four ZL1 bulbs for about $7.50 each, selling 2K+ a month.

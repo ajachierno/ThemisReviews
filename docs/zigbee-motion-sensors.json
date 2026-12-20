@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-20",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 295 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "SONOFF SNZB-06P24",
     "price": 22.41,
     "rating": 4.0,
-    "reviews_count": 285,
+    "reviews_count": 295,
     "reason": "A 24 GHz mmWave presence sensor with zones and a light sensor, sensitive enough to pick up breathing.",
     "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Aqara Presence Sensor FP300",
     "price": 39.99,
     "rating": 3.6,
-    "reviews_count": 1102,
+    "reviews_count": 1122,
     "reason": "A wireless presence sensor that combines PIR and mmWave, on Zigbee or Matter over Thread. Popular, with mixed ratings.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "SONOFF SNZB-06P",
     "price": 16.11,
     "rating": 4.0,
-    "reviews_count": 548,
+    "reviews_count": 556,
     "reason": "Cheap presence detection. It sees people sitting still, so lights don't switch off on you mid-book.",
     "amazon_url": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 22.41,
-   "why": "Highest score on the page (84): 4.0 stars from 285 reviews, $22.41.",
+   "why": "Highest score on the page (84): 4.0 stars from 295 reviews, $22.41.",
    "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,7 +83,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 39.99,
-   "why": "Highest score (80) among picks marked Yes for Detects still people: 3.6 stars from 1,102 reviews, $39.99.",
+   "why": "Highest score (80) among picks marked Yes for Detects still people: 3.6 stars from 1,122 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0CNGKFG9Y",
    "name": "SONOFF SNZB-06P",
    "price": 16.11,
-   "why": "Most of this page's scored features: 4.0 stars from 548 reviews, $16.11.",
+   "why": "Most of this page's scored features: 4.0 stars from 556 reviews, $16.11.",
    "amazon_url": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,7 +106,7 @@
    "price": 22.41,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 285,
+   "reviews_count": 295,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -161,7 +161,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1102,
+   "reviews_count": 1122,
    "score": 80,
    "awards": [
     "Best Presence Sensor"
@@ -320,7 +320,7 @@
    "name": "Aqara Zigbee Motion Sensor P1, Compatible with HomeKit Alexa Home Assistant",
    "brand": "Aqara",
    "model": "Motion Sensor P1",
-   "price": 19.99,
+   "price": 22.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 905,
@@ -347,7 +347,7 @@
    "cons": [
     "Needs an Aqara hub; not compatible with other Zigbee hubs, per the listing",
     "No light sensor listed",
-    "$19.99"
+    "$22.99"
    ],
    "specs": {
     "type": "PIR motion",
@@ -373,7 +373,7 @@
    "price": 16.11,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 548,
+   "reviews_count": 556,
    "score": 76,
    "awards": [
     "Most Capable"
@@ -646,6 +646,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

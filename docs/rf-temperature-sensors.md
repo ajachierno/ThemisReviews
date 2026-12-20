@@ -2,7 +2,7 @@
 
 Indoor-outdoor thermometers and replacement sensors on the 433 MHz band.
 
-Data captured 2026-12-19 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/rf-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 112 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 112 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (112 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
 - Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $23.99, 4.3 stars (2,885 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.

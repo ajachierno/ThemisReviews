@@ -2,7 +2,7 @@
 
 Make a mini-split, window, or portable AC smart, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: AC controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ac-controllers.html  
 Data (JSON): https://themisreviews.com/wifi-ac-controllers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ac-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Cielo Breez Max at $114.37, rated 4.6 stars from 1,125 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Cielo Breez Max at $109.45, rated 4.6 stars from 1,125 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $114.37, 4.6 stars (1,125 reviews). The most connected AC controller, and it can group units into zones.
+- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $109.45, 4.6 stars (1,125 reviews). The most connected AC controller, and it can group units into zones.
 - Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $68.00, 4.5 stars (744 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.
 - Best for Apple Home: [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1), $89.00, 4.2 stars (6,074 reviews). The most-reviewed AC controller, with HomeKit support.
 
@@ -22,13 +22,13 @@ We pulled the smart AC controllers on Amazon and scored them on rating, review v
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $114.37 | 4.6 | 1125 | 96 | Best Overall |
+| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $109.45 | 4.6 | 1125 | 96 | Best Overall |
 | 2 | [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1) | $89.00 | 4.2 | 6074 | 93 | Best for Apple Home |
 | 3 | [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1) | $68.00 | 4.5 | 744 | 88 | Best Budget |
 | 4 | [Sensibo Air](https://www.amazon.com/dp/B08T9XXFRW?tag=themisreviews-20&linkCode=ll1) | $109.00 | 4.1 | 1386 | 83 |  |
 | 5 | [WOOX Smart AC controller](https://www.amazon.com/dp/B0CZ6F1BV9?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 84 | 75 |  |
 | 6 | [Cielo Breez Eco](https://www.amazon.com/dp/B08RB2Q88Y?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 1869 | 70 |  |
-| 7 | [MrCool SmartHVAC Wi-Fi kit](https://www.amazon.com/dp/B07QD28C5S?tag=themisreviews-20&linkCode=ll1) | $73.34 | 4.5 | 65 | 64 |  |
+| 7 | [MrCool SmartHVAC Wi-Fi kit](https://www.amazon.com/dp/B07QD28C5S?tag=themisreviews-20&linkCode=ll1) | $56.35 | 4.5 | 65 | 64 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Breez Max Smart WiFi Thermostat for Mini-Split, Window, Portable AC (White)
 
-Price $114.37, 4.6 stars from 1125 Amazon reviews, score 96. 500+ bought in past month.
+Price $109.45, 4.6 stars from 1125 Amazon reviews, score 96. 500+ bought in past month.
 
 The most connected AC controller, and it can group units into zones.
 
@@ -50,7 +50,7 @@ Pros:
 
 Cons:
 
-- $114.37
+- $109.45
 - 2.4 GHz Wi-Fi
 - IR line of sight needed
 
@@ -198,7 +198,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B08RB2Q88Y
 
 MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System
 
-Price $73.34, 4.5 stars from 65 Amazon reviews, score 64.
+Price $56.35, 4.5 stars from 65 Amazon reviews, score 64.
 
 The official Wi-Fi add-on for MrCool mini-splits.
 
@@ -206,7 +206,7 @@ Pros:
 
 - Made for MrCool units
 - 4.5 stars
-- $73.34
+- $56.35
 
 Cons:
 
@@ -235,6 +235,7 @@ For mini-splits, yes: the controller reads the room temperature and adjusts the 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

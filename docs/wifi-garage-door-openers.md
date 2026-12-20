@@ -2,7 +2,7 @@
 
 Full garage door openers with Wi-Fi built in, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Garage door opener units. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Garage door opener units. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-door-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-door-openers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-garage-door-openers.csv
 
 ## Quick answer
 
-Our top pick is the Genie StealthDrive Connect 7155-TKV at $337.72, rated 4.4 stars from 5,121 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Genie StealthDrive Connect 7155-TKV at $337.72, rated 4.4 stars from 5,121 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1), $337.72, 4.4 stars (5,121 reviews). The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
 - Best Budget: [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1), $255.59, 4.3 stars (332 reviews). A camera in the opener lets you check the garage from the myQ app.

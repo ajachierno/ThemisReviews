@@ -2,7 +2,7 @@
 
 Z-Wave dry contact relays whose listings name gas fireplaces, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Z-Wave; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Z-Wave; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/z-wave-fireplace-controls.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN17 800LR Relay at $45.75, rated 4.5 stars from 191 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Zooz ZEN17 800LR Relay at $45.75, rated 4.6 stars from 193 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1), $45.75, 4.5 stars (191 reviews). Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
+- Best Overall: [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1), $45.75, 4.6 stars (193 reviews). Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
 - Best Budget: [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). Three independent dry contact relays, with gas fireplaces named on the listing; one box can run the fireplace and two other devices.
 
 Nobody sells a Z-Wave box made only for fireplaces, so we pulled the Z-Wave relays whose Amazon listings name gas fireplaces as a use, and scored them on rating, review volume, and features: the number of relays and the extra sensor inputs. Only two qualify today.
@@ -21,7 +21,7 @@ Nobody sells a Z-Wave box made only for fireplaces, so we pulled the Z-Wave rela
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) | $45.75 | 4.5 | 191 | 85 | Best Overall |
+| 1 | [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1) | $45.75 | 4.6 | 193 | 86 | Best Overall |
 | 2 | [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1) | $42.95 | 4.6 | 508 | 81 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz Z-Wave Long Range Relay ZEN17 800LR for Awnings, Garage Doors, Sprinklers, and More | 2 x NO-C-NC Relays (20A, 10A) | Hub Required (Compatible with Z-Box, Home Assistant, and Hubitat)
 
-Price $45.75, 4.5 stars from 191 Amazon reviews, score 85. 100+ bought in past month.
+Price $45.75, 4.6 stars from 193 Amazon reviews, score 86. 100+ bought in past month.
 
 Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
 
@@ -104,6 +104,7 @@ Only turn it on when someone is home to watch it. Durablow's listings tell you n
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Published with 2 picks.
 
 ---

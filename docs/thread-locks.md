@@ -2,7 +2,7 @@
 
 Smart locks that run on Thread for fast, low-power control through Matter, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-locks.html  
 Data (JSON): https://themisreviews.com/thread-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/thread-locks.csv
 
 ## Quick answer
 
-Our top pick is the ULTRALOQ Bolt SE at $84.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the ULTRALOQ Bolt SE at $84.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $84.99, 4.3 stars (10,409 reviews). The best-selling Thread lock, with every unlock method and no separate bridge.
 - Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $219.99, 4.1 stars (521 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
@@ -25,7 +25,7 @@ We pulled the smart locks on Amazon whose listings name Thread and scored them o
 | 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 10409 | 81 | Best Overall |
 | 2 | [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.1 | 521 | 79 | Best Hands-Free |
 | 3 | [Philips Smart Lock (Matter over Thread)](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 52 | 77 |  |
-| 4 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $149.00 | 3.6 | 98 | 75 |  |
+| 4 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $132.87 | 3.6 | 98 | 75 |  |
 | 5 | [ULTRALOQ Bolt Mission (UWB)](https://www.amazon.com/dp/B0H1LG78QW?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.2 | 1353 | 74 |  |
 | 6 | [Schlage Sense Pro (UWB)](https://www.amazon.com/dp/B0GZWVC674?tag=themisreviews-20&linkCode=ll1) | $338.74 | 3.4 | 78 | 72 |  |
 | 7 | [Aqara Smart Lock with Handle U300](https://www.amazon.com/dp/B0FXWGYDQW?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.9 | 94 | 71 |  |
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/thread-locks.html#B0FXM1QCVT
 
 Kwikset Aura Reach Smart Lock, Matter over Thread and Bluetooth Keyless Entry Deadbolt, Satin Nickel
 
-Price $149.00, 3.6 stars from 98 Amazon reviews, score 75. 100+ bought in past month.
+Price $132.87, 3.6 stars from 98 Amazon reviews, score 75. 100+ bought in past month.
 
 A BHMA-certified Kwikset that wakes as you approach and can unlock by geofence.
 
@@ -135,7 +135,7 @@ Cons:
 
 - 3.6 stars
 - Only 98 reviews
-- $149.00
+- $132.87
 
 Specs: type: Keypad deadbolt; unlock: Code, app, geofence auto-unlock; extras: Thread and Bluetooth, BHMA certified
 
@@ -324,6 +324,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Sensors and kits that send alerts to your phone, no smart home hub needed.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 218 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $66.99, rated 4.6 stars from 218 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1), $66.99, 4.6 stars (218 reviews). Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
 - Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (595 reviews). The best value here: three accurate sensors and a long-range base station for about $36.

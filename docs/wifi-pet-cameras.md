@@ -2,7 +2,7 @@
 
 Treat-tossing and pan-tilt cameras for checking on pets, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-pet-cameras.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-pet-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo C210 at $30.80, rated 4.5 stars from 24,210 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Tapo C210 at $30.75, rated 4.5 stars from 24,210 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.80, 4.5 stars (24,210 reviews). Skip the treats and get a great pan-tilt camera for $30.80.
+- Best Overall: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $30.75, 4.5 stars (24,210 reviews). Skip the treats and get a great pan-tilt camera for $30.75.
 - Best Budget: [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1), $67.99, 4.0 stars (1,569 reviews). A treat-tossing camera from Petcube that can fling treats short, medium, or long distance and dispense them on a schedule.
 - Best Treat Cam: [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,051 reviews). Adds auto tracking and an AI photo album for $6 more.
 - Best Auto-Tracking: [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (1,051 reviews). TKENPRO's sharpest camera, with motion alerts.
@@ -24,7 +24,7 @@ We pulled the pet cameras on Amazon and scored them on rating, review volume, an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.80 | 4.5 | 24210 | 88 | Best Overall |
+| 1 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $30.75 | 4.5 | 24210 | 88 | Best Overall |
 | 2 | [TKENPRO 2K treat camera with auto tracking](https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1051 | 86 | Best Treat Cam |
 | 3 | [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1051 | 86 | Best Auto-Tracking |
 | 4 | [TKENPRO 2K treat camera](https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 1051 | 81 |  |
@@ -38,15 +38,15 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210
 
-Price $30.80, 4.5 stars from 24210 Amazon reviews, score 88. 7K+ bought in past month.
+Price $30.75, 4.5 stars from 24210 Amazon reviews, score 88. 7K+ bought in past month.
 
-Skip the treats and get a great pan-tilt camera for $30.80.
+Skip the treats and get a great pan-tilt camera for $30.75.
 
 Works with: Amazon Alexa, Google Home, Home Assistant (Tapo app)
 
 Pros:
 
-- $30.80
+- $30.75
 - 24,210 reviews, 4.5 stars
 - Person, motion, and crying alerts at no fee
 
@@ -251,6 +251,7 @@ Most need 2.4 GHz Wi-Fi; some also support 5 GHz. Put the camera within good ran
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon. Dropped Furbo 360° Dog Camera (no-fee version). New Best Overall: Tapo C210. New Best Budget: Petcube Bites 2 Lite.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

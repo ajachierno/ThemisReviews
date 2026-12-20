@@ -2,7 +2,7 @@
 
 Permanent roofline lights and smart string lights you control from your phone, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-lights.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,680 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,680 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $399.99, 4.2 stars (2,680 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
 - Best Budget: [Linkind HP5 Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1), $116.99, 4.2 stars (406 reviews). Tunable-white permanent lights for $40 less than Govee's.
@@ -31,7 +31,7 @@ We pulled the best-selling smart outdoor lights on Amazon, from permanent eave l
 | 7 | [Govee S14 Bulb Outdoor String Lights 2 (96 ft)](https://www.amazon.com/dp/B0F21SVF9R?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 1504 | 82 |  |
 | 8 | [Govee Smart Outdoor String Lights 2 (144 ft)](https://www.amazon.com/dp/B0CT4ZR4Y9?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.0 | 1981 | 78 |  |
 | 9 | [XMCOSY+ Smart Patio Lights (50 ft, 25 G40 bulbs)](https://www.amazon.com/dp/B093DFSHN8?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 2315 | 77 |  |
-| 10 | [Cync GE Dynamic Effects Smart Cafe Lights (48 ft)](https://www.amazon.com/dp/B0DT7LMJJN?tag=themisreviews-20&linkCode=ll1) | $48.99 | 4.2 | 211 | 68 |  |
+| 10 | [Cync GE Dynamic Effects Smart Cafe Lights (48 ft)](https://www.amazon.com/dp/B0DT7LMJJN?tag=themisreviews-20&linkCode=ll1) | $44.09 | 4.2 | 211 | 68 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -282,7 +282,7 @@ Review: https://themisreviews.com/wifi-outdoor-lights.html#B093DFSHN8
 
 Cync GE Dynamic Effects Smart Cafe Lights, Color Changing, 48ft
 
-Price $48.99, 4.2 stars from 211 Amazon reviews, score 68. 500+ bought in past month.
+Price $44.09, 4.2 stars from 211 Amazon reviews, score 68. 500+ bought in past month.
 
 Color-changing cafe lights from GE's Cync line, sold by Amazon.
 
@@ -321,6 +321,7 @@ Most outdoor light kits connect over Wi-Fi with Bluetooth for setup, so no hub. 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: New Best Premium: ASAHOM S107B Permanent Outdoor Lights (100 ft). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: New Best Premium: Enbrighten Eternity Permanent Outdoor Lights (100 ft). Prices, ratings, and review counts refreshed from Amazon.

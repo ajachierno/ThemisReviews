@@ -2,7 +2,7 @@
 
 Alarm kits with sensors, keypads, and sirens you install yourself, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-security-systems.html  
 Data (JSON): https://themisreviews.com/wifi-security-systems.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 
 ## Quick answer
 
-Our top pick is the SimpliSafe 8-Piece System at $191.16, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $191.16, 4.5 stars (2,717 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
+- Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,717 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
 - Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,192 reviews). A cheap starter alarm for apartments, with 4,192 reviews.
 - Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (32 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
 - Skip: ADT Blu Starter Kit. Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.
@@ -23,7 +23,7 @@ We pulled the DIY home security kits on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $191.16 | 4.5 | 2717 | 90 | Best Overall |
+| 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $167.99 | 4.5 | 2717 | 90 | Best Overall |
 | 2 | [Ring Alarm 14-Piece Kit](https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.6 | 6478 | 85 |  |
 | 3 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4192 | 82 | Best Budget |
 | 4 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SimpliSafe 8-Piece Wireless Home Security System, Optional 24/7 Professional Monitoring, No Contract, Alexa and Google Assistant, White
 
-Price $191.16, 4.5 stars from 2717 Amazon reviews, score 90. 1K+ bought in past month.
+Price $167.99, 4.5 stars from 2717 Amazon reviews, score 90. 1K+ bought in past month.
 
 A cheaper whole-home kit that works with Alexa and Google, with no contract.
 
@@ -44,7 +44,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 
 Pros:
 
-- $191.16 for 8 pieces
+- $167.99 for 8 pieces
 - Alexa and Google
 - No contract
 - Secret Alerts on entry sensors
@@ -225,6 +225,7 @@ The base station's siren still works. Some systems include a cellular backup tha
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Dropped Ring Alarm Pro (eero Wi-Fi 6 router built in). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

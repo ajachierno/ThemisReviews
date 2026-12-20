@@ -2,7 +2,7 @@
 
 Wi-Fi sensors that alert your phone when someone breaks a window, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Glass break sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Glass break sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-glass-break-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-glass-break-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-glass-break-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 92 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 92 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1), $20.99, 3.8 stars (92 reviews). A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.
 - Best Budget: [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1), $11.99, 3.7 stars (206 reviews). The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.

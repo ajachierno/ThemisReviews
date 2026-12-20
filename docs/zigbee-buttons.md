@@ -2,7 +2,7 @@
 
 Zigbee buttons, remotes, and dimmer switches for scenes and shortcuts.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Zigbee; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Zigbee; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-buttons.html  
 Data (JSON): https://themisreviews.com/zigbee-buttons.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-buttons.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,272 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1), $27.98, 4.7 stars (4,272 reviews). The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.
-- Best Budget: [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1), $19.90, 4.2 stars (476 reviews). Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
+- Best Budget: [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1), $17.91, 4.2 stars (476 reviews). Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
 - Best for Home Assistant: [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1), $49.99, 4.6 stars (987 reviews). Four scene buttons and a dial for smooth dimming, for Hue homes.
 - Best Premium: [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1), $32.99, 4.7 stars (4,272 reviews). A one-button Hue remote that sets the right light for the time of day.
 
@@ -25,7 +25,7 @@ We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Philips Hue Dimmer Switch V2](https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1) | $27.98 | 4.7 | 4272 | 97 | Best Overall |
 | 2 | [Philips Hue Tap Dial Switch](https://www.amazon.com/dp/B0B6LDPZ5M?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.6 | 987 | 96 | Best for Home Assistant |
-| 3 | [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.2 | 476 | 93 | Best Budget |
+| 3 | [SONOFF Fusion SNZB-01M](https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1) | $17.91 | 4.2 | 476 | 93 | Best Budget |
 | 4 | [Philips Hue Smart Button](https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.7 | 4272 | 91 | Best Premium |
 | 5 | [Blindsmart 4-way Zigbee scene controller](https://www.amazon.com/dp/B0F1CJ6DHT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 147 | 87 |  |
 | 6 | [SONOFF SNZB-01P](https://www.amazon.com/dp/B0CL9JTMWF?tag=themisreviews-20&linkCode=ll1) | $15.21 | 4.2 | 1261 | 82 |  |
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/zigbee-buttons.html#B0B6LDPZ5M
 
 SONOFF Fusion Zigbee Smart Scene Button SNZB-01M, wireless switch
 
-Price $19.90, 4.2 stars from 476 Amazon reviews, score 93. 1K+ bought in past month.
+Price $17.91, 4.2 stars from 476 Amazon reviews, score 93. 1K+ bought in past month.
 
 Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.
 
@@ -112,7 +112,7 @@ Cons:
 
 - 4.2 stars
 - Only 476 reviews
-- $19.90
+- $17.91
 
 Specs: buttons: 4; actions: Single, double, triple, long (16 total); hub: Any Zigbee 3.0 hub; extras: Zigbee binding, TouchLink dimming
 
@@ -324,6 +324,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

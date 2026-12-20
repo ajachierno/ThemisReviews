@@ -2,7 +2,7 @@
 
 Wi-Fi bathroom scales that sync your weight automatically, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-scales.html  
 Data (JSON): https://themisreviews.com/wifi-smart-scales.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-smart-scales.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,763 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,763 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,763 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
-- Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $71.04, 4.7 stars (211,522 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
+- Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,522 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
 - Best Body Composition: [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1), $159.99, 4.5 stars (7,131 reviews). The handle display puts your results at eye level.
 
 We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review volume, and features: automatic Wi-Fi sync, body composition, multiple users, and health app support.
@@ -24,7 +24,7 @@ We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review vol
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.7 | 137763 | 97 | Best Overall |
 | 2 | [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 7131 | 96 | Best Body Composition |
-| 3 | [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1) | $71.04 | 4.7 | 211522 | 91 | Best Budget |
+| 3 | [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.7 | 211522 | 91 | Best Budget |
 | 4 | [Wyze Scale Ultra BodyScan](https://www.amazon.com/dp/B0FS764RQ4?tag=themisreviews-20&linkCode=ll1) | $109.98 | 4.6 | 24690 | 90 |  |
 | 5 | [RENPHO Elis Evo](https://www.amazon.com/dp/B0FCXWLCD2?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 332 | 84 |  |
 | 6 | [Wyze Scale Ultra](https://www.amazon.com/dp/B0DHTYQ4KJ?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.4 | 1475 | 82 |  |
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0GYP37RZW
 
 Etekcity Smart Scale for Body Weight and Fat, BMI, FSA Eligible, Black
 
-Price $71.04, 4.7 stars from 211522 Amazon reviews, score 91. 2K+ bought in past month.
+Price $59.99, 4.7 stars from 211522 Amazon reviews, score 91. 2K+ bought in past month.
 
 A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
 
@@ -101,7 +101,7 @@ Pros:
 Cons:
 
 - Foot electrodes only
-- $71.04
+- $59.99
 - VeSync app
 
 Specs: display: Color TFT; metrics: Up to 9 on the display; sync: Apple Health, Google Fit, Fitbit, MyFitnessPal, Samsung Health; extras: Ask Alexa for your progress
@@ -225,6 +225,7 @@ Most do, along with apps like Fitbit or MyFitnessPal. Check the listing for the 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

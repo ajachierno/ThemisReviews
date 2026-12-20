@@ -2,7 +2,7 @@
 
 Wi-Fi home EV chargers with scheduling and charging history, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ev-chargers.html  
 Data (JSON): https://themisreviews.com/wifi-ev-chargers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ev-chargers.csv
 
 ## Quick answer
 
-Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 254 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 254 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $339.97, 4.6 stars (254 reviews). 48 A with power sharing, so two chargers can run on one breaker.
+- Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $399.99, 4.6 stars (254 reviews). 48 A with power sharing, so two chargers can run on one breaker.
 - Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $189.99, 4.6 stars (1,395 reviews). A cheap plug-in charger with app scheduling and a touch screen.
 
 We pulled the Level 2 home EV chargers on Amazon and scored them on rating, review volume, and features: amperage, safety certification, and Wi-Fi app control.
@@ -21,7 +21,7 @@ We pulled the Level 2 home EV chargers on Amazon and scored them on rating, revi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1) | $339.97 | 4.6 | 254 | 91 | Best Overall |
+| 1 | [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.6 | 254 | 91 | Best Overall |
 | 2 | [Emporia 48 A hardwired](https://www.amazon.com/dp/B0CKKPTDPK?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.7 | 524 | 86 |  |
 | 3 | [Emporia 48 A hardwired (NACS)](https://www.amazon.com/dp/B0CKKPBRDS?tag=themisreviews-20&linkCode=ll1) | $479.00 | 4.8 | 160 | 86 |  |
 | 4 | [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.6 | 1395 | 83 | Best Budget |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Level 2 EV Charger, 48Amp/11.5KW/240V, UL 2594, ETL & Energy Star
 
-Price $339.97, 4.6 stars from 254 Amazon reviews, score 91. 300+ bought in past month.
+Price $399.99, 4.6 stars from 254 Amazon reviews, score 91. 300+ bought in past month.
 
 48 A with power sharing, so two chargers can run on one breaker.
 
@@ -303,6 +303,7 @@ Scheduling for cheap off-peak electricity, charging history, and sometimes utili
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

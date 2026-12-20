@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-19",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-20",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,28 +33,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the meross MS600 at $26.99, rated 3.8 stars from 204 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the meross MS600 at $26.99, rated 3.9 stars from 205 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DYC9235W",
     "name": "meross MS600",
     "price": 26.99,
-    "rating": 3.8,
-    "reviews_count": 204,
+    "rating": 3.9,
+    "reviews_count": 205,
     "reason": "A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.",
     "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B0CT8W9NRB",
-    "name": "Aqara Motion and Light Sensor P2",
-    "price": 26.99,
-    "rating": 3.5,
-    "reviews_count": 693,
-    "reason": "Aqara's native Matter motion sensor with a wide 170° view. Popular, with mixed ratings.",
-    "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Presence Sensor",
@@ -75,16 +65,8 @@
    "asin": "B0DYC9235W",
    "name": "meross MS600",
    "price": 26.99,
-   "why": "Highest score on the page (82): 3.8 stars from 204 reviews, $26.99.",
+   "why": "Highest score on the page (83): 3.9 stars from 205 reviews, $26.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Budget",
-   "asin": "B0CT8W9NRB",
-   "name": "Aqara Motion and Light Sensor P2",
-   "price": 26.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $26.99 each): 3.5 stars from 693 reviews, $26.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Presence Sensor",
@@ -105,9 +87,9 @@
    "model": "MS600",
    "price": 26.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 204,
-   "score": 82,
+   "rating": 3.9,
+   "reviews_count": 205,
+   "score": 83,
    "awards": [
     "Best Overall"
    ],
@@ -126,7 +108,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.",
    "pros": [
     "Radar, PIR, and light in one",
@@ -135,7 +117,7 @@
    ],
    "cons": [
     "Needs continuous power",
-    "3.8 stars",
+    "3.9 stars",
     "1.5 m cord limits placement"
    ],
    "specs": {
@@ -160,14 +142,12 @@
    "name": "Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor",
    "brand": "Aqara",
    "model": "Motion and Light Sensor P2",
-   "price": 26.99,
+   "price": 33.99,
    "currency": "USD",
    "rating": 3.5,
    "reviews_count": 693,
    "score": 76,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -285,6 +265,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [
