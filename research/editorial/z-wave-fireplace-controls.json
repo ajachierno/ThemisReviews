@@ -18,7 +18,7 @@
   {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
  ],
  "products": [
-  {"asin": "B0846DZJD8", "brand": "Zooz", "model": "ZEN16 800LR MultiRelay",
+  {"asin": "B0846DZJD8", "name": "Zooz Z-Wave Long Range MultiRelay ZEN16 800LR, 3 Dry Contact Relays, for Garage Doors and Gas Fireplaces", "brand": "Zooz", "model": "ZEN16 800LR MultiRelay",
    "systems": ["home-assistant", "smartthings", "hubitat"],
    "specs": {"relays": "3 dry contact", "rating": "15 A, 15 A, 20 A", "inputs": "Wall switch inputs (dry contact)", "power": "5 V USB-C or 12-24 V AC/DC, adapter not included", "series": "800 Series LR"},
    "features": {"multi": true, "inputs": false, "nc": false},

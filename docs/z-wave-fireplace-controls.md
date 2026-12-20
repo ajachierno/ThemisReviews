@@ -55,7 +55,7 @@ Review: https://themisreviews.com/z-wave-fireplace-controls.html#B096LLL1C6
 
 ### 2. Zooz ZEN16 800LR MultiRelay (Best Budget)
 
-Zooz Z-Wave Long Range MultiRelay ZEN16 800LR for Garage Doors, Sprinklers, Gas Fireplace; 3 Dry Contact Relays (15A, 15A, 20A); 12-24 V AC/DC or USB C Power; Signal Repeater; Hub Required
+Zooz Z-Wave Long Range MultiRelay ZEN16 800LR, 3 Dry Contact Relays, for Garage Doors and Gas Fireplaces
 
 Price $42.95, 4.6 stars from 508 Amazon reviews, score 81. 50+ bought in past month.
 
