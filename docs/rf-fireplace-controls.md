@@ -79,7 +79,7 @@ Review: https://themisreviews.com/rf-fireplace-controls.html#B0839NCJPM
 
 ### 3. Durablow TR2001 On/Off Remote Kit (Best Budget)
 
-Durablow TR2001 Gas Fireplace On/Off Remote Control Kit for Millivolt Valve or Electronic Ignition Module, Plug-in Design Receiver Box with 100-240VAC Input, Wireless Fireplace Remote Control
+Durablow TR2001 Gas Fireplace On/Off Remote Control Kit for Millivolt Valves
 
 Price $49.95, 4.5 stars from 134 Amazon reviews, score 77.
 

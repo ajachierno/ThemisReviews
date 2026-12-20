@@ -14,7 +14,7 @@
  },
  "product_type": "Tank monitors",
  "data_captured": "2026-12-20",
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the Mopeka Pro Check at $59.39, rated 4.3 stars from 2,877 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the Mopeka Pro Check at $59.39, rated 4.3 stars from 2,889 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Mopeka Pro Check",
     "price": 59.39,
     "rating": 4.3,
-    "reviews_count": 2877,
+    "reviews_count": 2889,
     "reason": "The standard for grill and RV tanks: it reads the level through the steel.",
     "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    "asin": "B09J6MXJKT",
    "name": "Mopeka Pro Check",
    "price": 59.39,
-   "why": "Highest score on the page (80): 4.3 stars from 2,877 reviews, $59.39.",
+   "why": "Highest score on the page (80): 4.3 stars from 2,889 reviews, $59.39.",
    "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -71,7 +71,7 @@
    "price": 59.39,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2877,
+   "reviews_count": 2889,
    "score": 80,
    "awards": [
     "Best Overall"
@@ -83,10 +83,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "The standard for grill and RV tanks: it reads the level through the steel.",
    "pros": [
-    "2,877 reviews",
+    "2,889 reviews",
     "No tools to install",
     "Works with Mopeka's Wi-Fi bridge"
    ],
@@ -120,7 +120,7 @@
    "price": 65.69,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1036,
+   "reviews_count": 1040,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -222,6 +222,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

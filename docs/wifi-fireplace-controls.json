@@ -14,7 +14,7 @@
  },
  "product_type": "Fireplace controls",
  "data_captured": "2026-12-20",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -395,7 +395,7 @@
    "price": 49.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 498,
+   "reviews_count": 499,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -570,6 +570,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/matter-motion-sensors.csv
 Our top pick is the meross MS600 at $26.99, rated 3.9 stars from 205 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (205 reviews). A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
-- Best Presence Sensor: [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1), $39.99, 3.1 stars (151 reviews). The earlier GL presence sensor, splashproof for bathrooms.
+- Best Presence Sensor: [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1), $39.99, 3.1 stars (154 reviews). The earlier GL presence sensor, splashproof for bathrooms.
 
 We pulled the Matter motion and presence sensors selling on Amazon and scored them on rating, review volume, and features. Most run Matter over Thread and need a Thread border router; the table shows which.
 
@@ -23,7 +23,7 @@ We pulled the Matter motion and presence sensors selling on Amazon and scored th
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 205 | 83 | Best Overall |
 | 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.5 | 693 | 76 |  |
-| 3 | [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.1 | 151 | 75 | Best Presence Sensor |
+| 3 | [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.1 | 154 | 75 | Best Presence Sensor |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/matter-motion-sensors.html#B0CT8W9NRB
 
 GL Technologies LWR01 mmWave Presence Sensor, Battery-Powered, Matter over Thread
 
-Price $39.99, 3.1 stars from 151 Amazon reviews, score 75. 100+ bought in past month.
+Price $39.99, 3.1 stars from 154 Amazon reviews, score 75. 100+ bought in past month.
 
 The earlier GL presence sensor, splashproof for bathrooms.
 

@@ -28,7 +28,7 @@ We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's rat
 | 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.5 | 165 | 76 | Best Budget |
 | 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 205 | 75 |  |
 | 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4133 | 74 |  |
-| 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.6 | 498 | 71 |  |
+| 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.6 | 499 | 71 |  |
 | 7 | [TV xStream Fireplace Wi-Fi Smart Switch](https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.2 | 208 | 68 |  |
 | 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $89.95 | 4.8 | 7 | 66 | Best with Blower Control |
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B071GVGVVH
 
 Durablow SH3001 On/Off Wi-Fi Smart Gas Fireplace Remote Control + Timer
 
-Price $49.95, 4.6 stars from 498 Amazon reviews, score 71. 50+ bought in past month.
+Price $49.95, 4.6 stars from 499 Amazon reviews, score 71. 50+ bought in past month.
 
 A plain on/off Wi-Fi box that puts a millivolt gas fireplace on your phone, with timers and voice control.
 
@@ -274,6 +274,7 @@ Only turn it on when someone is home to watch it. Durablow's listings tell you n
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Published with 8 picks.
 
 ---

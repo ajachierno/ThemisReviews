@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-20",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 82 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 83 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZEN04 800LR",
     "price": 35.95,
     "rating": 4.8,
-    "reviews_count": 82,
+    "reviews_count": 83,
     "reason": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
     "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Zooz ZEN14 outdoor double",
     "price": 39.95,
     "rating": 4.3,
-    "reviews_count": 110,
+    "reviews_count": 114,
     "reason": "Two outdoor outlets controlled separately, in an IP65 housing.",
     "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1"
    },
@@ -72,8 +72,8 @@
     "asin": "B0CRL5F1QY",
     "name": "Minoston Dual outlet plug (800 Series LR)",
     "price": 29.74,
-    "rating": 4.4,
-    "reviews_count": 60,
+    "rating": 4.5,
+    "reviews_count": 61,
     "reason": "Two independently controlled outlets in one plug, with Long Range.",
     "amazon_url": "https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B0BHL9MBRZ",
    "name": "Zooz ZEN04 800LR",
    "price": 35.95,
-   "why": "Highest score on the page (86): 4.8 stars from 82 reviews, $35.95.",
+   "why": "Highest score on the page (86): 4.8 stars from 83 reviews, $35.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -102,7 +102,7 @@
    "asin": "B0BHC73DLB",
    "name": "Zooz ZEN14 outdoor double",
    "price": 39.95,
-   "why": "Highest score of the picks that fit this award (82): 4.3 stars from 110 reviews, $39.95.",
+   "why": "Highest score of the picks that fit this award (82): 4.3 stars from 114 reviews, $39.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,7 +110,7 @@
    "asin": "B0CRL5F1QY",
    "name": "Minoston Dual outlet plug (800 Series LR)",
    "price": 29.74,
-   "why": "Highest score of the picks that fit this award (75): 4.4 stars from 60 reviews, $29.74.",
+   "why": "Highest score of the picks that fit this award (76): 4.5 stars from 61 reviews, $29.74.",
    "amazon_url": "https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 35.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 82,
+   "reviews_count": 83,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -142,10 +142,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.",
    "pros": [
-    "4.8 stars, 400+ bought in the past month",
+    "4.8 stars, 300+ bought in the past month",
     "800 Series Long Range with S2 and SmartStart",
     "Real-time energy monitoring"
    ],
@@ -179,7 +179,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 110,
+   "reviews_count": 114,
    "score": 82,
    "awards": [
     "Best Outdoor"
@@ -339,9 +339,9 @@
    "model": "Dual outlet plug (800 Series LR)",
    "price": 29.74,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 60,
-   "score": 75,
+   "rating": 4.5,
+   "reviews_count": 61,
+   "score": 76,
    "awards": [
     "Best Dual Outlet"
    ],
@@ -366,7 +366,7 @@
    ],
    "cons": [
     "No energy monitoring",
-    "60 reviews",
+    "61 reviews",
     "Covers both sockets of a duplex outlet"
    ],
    "specs": {
@@ -462,7 +462,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A weatherproof Long Range plug for outdoor lights and pumps.",
    "pros": [
     "IP65 weatherproof",
@@ -496,7 +496,7 @@
    "name": "Z-Wave Smart Plug with Energy Monitoring, Z-Wave Hub required",
    "brand": "Ezlo",
    "model": "Energy monitoring plug (LR)",
-   "price": 25.95,
+   "price": 22.06,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 24,
@@ -551,7 +551,7 @@
    "price": 28.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 516,
+   "reviews_count": 517,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -567,11 +567,11 @@
     "subscription": true
    },
    "bought_last_month": "100+ bought in past month",
-   "verdict": "A compact 800 Series plug that leaves the second outlet free, with 516 reviews.",
+   "verdict": "A compact 800 Series plug that leaves the second outlet free, with 517 reviews.",
    "pros": [
     "Mini size leaves the other outlet usable",
     "800 Series with S2 and SmartStart",
-    "516 reviews at 4.6 stars"
+    "517 reviews at 4.6 stars"
    ],
    "cons": [
     "Long Range isn't mentioned in the listing",
@@ -603,7 +603,7 @@
    "price": 32.8,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 736,
+   "reviews_count": 737,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -621,7 +621,7 @@
    "bought_last_month": "200+ bought in past month",
    "verdict": "A long-running name-brand Z-Wave plug with the second-most reviews here.",
    "pros": [
-    "736 reviews at 4.5 stars",
+    "737 reviews at 4.5 stars",
     "15 A grounded receptacle",
     "Repeats Z-Wave signal"
    ],
@@ -667,6 +667,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

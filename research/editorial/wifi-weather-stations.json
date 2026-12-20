@@ -35,8 +35,20 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
     {
@@ -62,7 +74,7 @@
       },
       "verdict": "The best-known home weather station, and a Home Assistant favorite.",
       "pros": [
-        "13,211 reviews",
+        "13,221 reviews",
         "Full wind and rain sensors",
         "Home Assistant integration"
       ],
@@ -95,7 +107,7 @@
       "verdict": "The step-up Ambient with a larger, more detailed console.",
       "pros": [
         "Bigger console",
-        "3,016 reviews",
+        "3,018 reviews",
         "Home Assistant integration"
       ],
       "cons": [
@@ -133,7 +145,7 @@
       ],
       "cons": [
         "4.2 stars",
-        "Only 581 reviews",
+        "Only 584 reviews",
         "No UV or solar sensor listed"
       ]
     },
@@ -190,7 +202,7 @@
       },
       "verdict": "A full wind and rain station that connects over 5 GHz or 2.4 GHz Wi-Fi and stores two years of data on the device.",
       "pros": [
-        "4.3 stars from 1,087 reviews",
+        "4.3 stars from 1,081 reviews",
         "5 GHz or 2.4 GHz Wi-Fi",
         "Two years of local data with Excel export",
         "Phone alerts for temperature, humidity, and pressure"
@@ -222,17 +234,18 @@
       "verdict": "Works on 5 GHz Wi-Fi as well as 2.4 GHz.",
       "pros": [
         "Dual-band Wi-Fi",
-        "4.3 stars",
+        "4.2 stars",
         "AI forecasts"
       ],
       "cons": [
         "$179.99",
-        "Only 518 reviews",
+        "Only 521 reviews",
         "Forecast service details aren't in the bullets"
       ]
     },
     {
-      "asin": "B07D9D6CXW", "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)",
+      "asin": "B07D9D6CXW",
+      "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)",
       "brand": "AcuRite",
       "model": "Iris 5-in-1 with Wi-Fi",
       "systems": [],
@@ -252,7 +265,7 @@
       "verdict": "AcuRite's popular 5-in-1, connected to Weather Underground.",
       "pros": [
         "Weather Underground",
-        "3,020 reviews",
+        "3,028 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -262,7 +275,8 @@
       ]
     },
     {
-      "asin": "B0BL53M5HR", "name": "La Crosse Technology Professional Smart Wi-Fi Weather Station, Wind and Rain Gauges, 400 ft Range",
+      "asin": "B0BL53M5HR",
+      "name": "La Crosse Technology Professional Smart Wi-Fi Weather Station, Wind and Rain Gauges, 400 ft Range",
       "brand": "La Crosse Technology",
       "model": "Professional Smart Wi-Fi Weather Station",
       "systems": [],
@@ -282,43 +296,13 @@
       "verdict": "A 400-foot-range station with remote monitoring in La Crosse's app.",
       "pros": [
         "400 ft range",
-        "1,417 reviews",
+        "1,420 reviews",
         "Sold by Amazon"
       ],
       "cons": [
         "4.2 stars",
         "$211.99",
         "No Weather Underground listed"
-      ]
-    },
-    {
-      "asin": "B0FM3CVKNL", "name": "VEVOR 7-in-1 Wi-Fi Weather Station, 7.5-Inch Display, Solar Outdoor Sensor, Rain Gauge",
-      "brand": "VEVOR",
-      "model": "7-in-1 Wi-Fi Weather Station",
-      "systems": [],
-      "systems_label": "VEVOR app",
-      "specs": {
-        "sensors": "7 readings incl. wind and rain",
-        "display": "7.5 in. VA display",
-        "online": "App",
-        "power": "Solar"
-      },
-      "features": {
-        "wind_rain": true,
-        "solar": true,
-        "integrations": false,
-        "display": true
-      },
-      "verdict": "The cheapest full station with wind, rain, and a solar sensor.",
-      "pros": [
-        "$100.90",
-        "Solar outdoor sensor",
-        "Big display"
-      ],
-      "cons": [
-        "4.1 stars",
-        "Only 401 reviews",
-        "Fewer integrations"
       ]
     }
   ],

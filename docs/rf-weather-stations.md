@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-weather-stations.csv
 
 ## Quick answer
 
-Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,211 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Ambient Weather WS-2902 at $169.99, rated 4.4 stars from 13,221 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,211 reviews). A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
-- Best Budget: [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1), $33.99, 4.4 stars (3,163 reviews). A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
-- Best Smart Home Station: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (581 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
+- Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (13,221 reviews). A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
+- Best Budget: [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (28,941 reviews). The most-reviewed station here, with an atomic clock and up to 3 sensors.
+- Best Smart Home Station: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (584 reviews). A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 
 We pulled the wireless home weather stations selling on Amazon and scored them on rating, review volume, and features: wind and rain sensing, color displays, and Wi-Fi uploads. Most use 433 MHz or 915 MHz sensors; the table shows what each listing states.
 
@@ -22,15 +22,15 @@ We pulled the wireless home weather stations selling on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 13211 | 90 | Best Overall |
-| 2 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 581 | 88 | Best Smart Home Station |
-| 3 | [AcuRite Iris 5-in-1 (01512MCB)](https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1) | $153.49 | 4.4 | 7170 | 83 |  |
-| 4 | [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.4 | 3163 | 80 | Best Budget |
-| 5 | [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 28915 | 79 |  |
-| 6 | [AcuRite Iris 5-in-1 sensor (06004M)](https://www.amazon.com/dp/B00T0K8MNI?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 1716 | 79 |  |
+| 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 13221 | 90 | Best Overall |
+| 2 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 584 | 88 | Best Smart Home Station |
+| 3 | [AcuRite Iris 5-in-1 (01512MCB)](https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1) | $153.49 | 4.4 | 7173 | 83 |  |
+| 4 | [Newentor Color weather station](https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 28941 | 79 | Best Budget |
+| 5 | [DreamSky Atomic clock weather station](https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.3 | 3177 | 79 |  |
+| 6 | [AcuRite Iris 5-in-1 sensor (06004M)](https://www.amazon.com/dp/B00T0K8MNI?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 1719 | 79 |  |
 | 7 | [La Crosse V11-TH Wi-Fi station](https://www.amazon.com/dp/B0B9HMYR9T?tag=themisreviews-20&linkCode=ll1) | $84.43 | 3.9 | 84 | 77 |  |
-| 8 | [La Crosse Technology C85845-INT](https://www.amazon.com/dp/B071VKV4HJ?tag=themisreviews-20&linkCode=ll1) | $68.91 | 4.4 | 22244 | 75 |  |
-| 9 | [AcuRite 02077M color station](https://www.amazon.com/dp/B016BERUKQ?tag=themisreviews-20&linkCode=ll1) | $58.47 | 4.3 | 6600 | 74 |  |
+| 8 | [La Crosse Technology C85845-INT](https://www.amazon.com/dp/B071VKV4HJ?tag=themisreviews-20&linkCode=ll1) | $68.91 | 4.4 | 22241 | 75 |  |
+| 9 | [AcuRite 02077M color station](https://www.amazon.com/dp/B016BERUKQ?tag=themisreviews-20&linkCode=ll1) | $58.47 | 4.3 | 6612 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Ambient Weather WS-2902 Wi-Fi Smart Weather Station
 
-Price $169.99, 4.4 stars from 13211 Amazon reviews, score 90. 6K+ bought in past month.
+Price $169.99, 4.4 stars from 13221 Amazon reviews, score 90. 8K+ bought in past month.
 
 A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.
 
@@ -47,7 +47,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 Pros:
 
 - Wind, rain, UV, and solar radiation from one array
-- 13,211 reviews, 6K+ bought in the past month
+- 13,221 reviews, 8K+ bought in the past month
 - Alexa, Google Home, and IFTTT
 - Official Home Assistant integration
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/rf-weather-stations.html#B01N5TEHLI
 
 Ambient Weather WS-1965 Wi-Fi Weather Station
 
-Price $119.99, 4.2 stars from 581 Amazon reviews, score 88. 600+ bought in past month.
+Price $119.99, 4.2 stars from 584 Amazon reviews, score 88. 800+ bought in past month.
 
 A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/rf-weather-stations.html#B0BBH688XG
 
 AcuRite Iris (01512MCB) Indoor/Outdoor Wireless Weather Station, Color Screen
 
-Price $153.49, 4.4 stars from 7170 Amazon reviews, score 83. 3K+ bought in past month.
+Price $153.49, 4.4 stars from 7173 Amazon reviews, score 83. 4K+ bought in past month.
 
 The most popular full weather station: wind, rain, and a personalized forecast on a color screen.
 
@@ -102,7 +102,7 @@ Pros:
 
 - Wind speed, direction, and rainfall
 - Color display with dimmer
-- 7,170 reviews, sold by Amazon
+- 7,173 reviews, sold by Amazon
 
 Cons:
 
@@ -115,43 +115,17 @@ Specs: measures: Temp, humidity, wind, rain; display: Color LCD; connection: No;
 Buy on Amazon: https://www.amazon.com/dp/B00N1XCA9M?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/rf-weather-stations.html#B00N1XCA9M
 
-### 4. DreamSky Atomic clock weather station (Best Budget)
-
-DreamSky Weather Station Indoor Outdoor Thermometer Wireless, Atomic Clock
-
-Price $33.99, 4.4 stars from 3163 Amazon reviews, score 80. 3K+ bought in past month.
-
-A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
-
-Pros:
-
-- $33.99
-- High/low temperature alerts
-- WWVB atomic clock with auto DST
-- 4.4 stars
-
-Cons:
-
-- No wind or rain
-- No Wi-Fi
-- Extra sensors sold separately
-
-Specs: measures: Temp, humidity; display: Color LCD; connection: No; frequency: Not stated in listing; range: Not stated
-
-Buy on Amazon: https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/rf-weather-stations.html#B0CWL7ST6S
-
-### 5. Newentor Color weather station
+### 4. Newentor Color weather station (Best Budget)
 
 Newentor Weather Station Wireless Indoor Outdoor Thermometer,Black,1Sensor
 
-Price $39.99, 4.3 stars from 28915 Amazon reviews, score 79. 10K+ bought in past month.
+Price $39.99, 4.3 stars from 28941 Amazon reviews, score 79. 10K+ bought in past month.
 
 The most-reviewed station here, with an atomic clock and up to 3 sensors.
 
 Pros:
 
-- 28,915 reviews, 10K+ bought in the past month
+- 28,941 reviews, 10K+ bought in the past month
 - Supports 3 sensors
 - Always-on display with included adapter
 
@@ -166,11 +140,37 @@ Specs: measures: Temp, humidity; display: Color LCD; connection: No; frequency: 
 Buy on Amazon: https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/rf-weather-stations.html#B0836CM7KY
 
+### 5. DreamSky Atomic clock weather station
+
+DreamSky Weather Station Indoor Outdoor Thermometer Wireless, Atomic Clock
+
+Price $33.99, 4.3 stars from 3177 Amazon reviews, score 79. 3K+ bought in past month.
+
+A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.
+
+Pros:
+
+- $33.99
+- High/low temperature alerts
+- WWVB atomic clock with auto DST
+- 4.3 stars
+
+Cons:
+
+- No wind or rain
+- No Wi-Fi
+- Extra sensors sold separately
+
+Specs: measures: Temp, humidity; display: Color LCD; connection: No; frequency: Not stated in listing; range: Not stated
+
+Buy on Amazon: https://www.amazon.com/dp/B0CWL7ST6S?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/rf-weather-stations.html#B0CWL7ST6S
+
 ### 6. AcuRite Iris 5-in-1 sensor (06004M)
 
 AcuRite Iris (5-in-1) Weather Sensor with Rain Gauge, Wind Speed, Wind Direction, Temperature and Humidity (06004M)
 
-Price $89.99, 4.5 stars from 1716 Amazon reviews, score 79. 300+ bought in past month.
+Price $89.99, 4.5 stars from 1719 Amazon reviews, score 79. 400+ bought in past month.
 
 The 5-in-1 sensor on its own, to replace a broken one or pair with an AcuRite display.
 
@@ -220,13 +220,13 @@ Review: https://themisreviews.com/rf-weather-stations.html#B0B9HMYR9T
 
 La Crosse Technology C85845-INT Color Wireless Weather Station with Forecast, Alerts and Atomic Clock
 
-Price $68.91, 4.4 stars from 22244 Amazon reviews, score 75. 2K+ bought in past month.
+Price $68.91, 4.4 stars from 22241 Amazon reviews, score 75. 3K+ bought in past month.
 
 A plug-in color forecast station with an atomic clock, custom high/low alerts, and dew point and heat index readings.
 
 Pros:
 
-- 22,244 reviews, 2K+ bought in the past month
+- 22,241 reviews, 3K+ bought in the past month
 - High/low alerts for temperature and humidity
 - Atomic clock with automatic daylight saving
 - Sold by Amazon
@@ -246,14 +246,14 @@ Review: https://themisreviews.com/rf-weather-stations.html#B071VKV4HJ
 
 AcuRite Wireless Home Weather Station with Color Display, Indoor Outdoor Thermometer and Temperature Sensor (02077M)
 
-Price $58.47, 4.3 stars from 6600 Amazon reviews, score 74. 4K+ bought in past month.
+Price $58.47, 4.3 stars from 6612 Amazon reviews, score 74. 5K+ bought in past month.
 
 A cheap color station with a 12-hour forecast and moon phase.
 
 Pros:
 
 - $58.47
-- 6,600 reviews, sold by Amazon
+- 6,612 reviews, sold by Amazon
 - 433 MHz stated
 
 Cons:
@@ -283,6 +283,7 @@ The number of measurements the outdoor sensor takes: usually temperature, humidi
 
 ## What changed
 
+- 2026-12-20: New Best Budget: Newentor Color weather station. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

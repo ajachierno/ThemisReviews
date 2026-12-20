@@ -2,7 +2,7 @@
 
 Every in-wall Thread switch we could find on Amazon, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-switches.html  
 Data (JSON): https://themisreviews.com/thread-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/thread-switches.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 20, 2026).
 
 - Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (68 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
 - Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $44.99, 3.8 stars (89 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F3JD2SK3
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.8 stars from 77 Amazon reviews, score 76. 400+ bought in past month.
+Price $49.99, 3.8 stars from 77 Amazon reviews, score 76. 300+ bought in past month.
 
 Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F2N68K3C
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 89 Amazon reviews, score 68. 300+ bought in past month.
+Price $44.99, 3.8 stars from 89 Amazon reviews, score 68.
 
 The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
 
@@ -208,6 +208,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.

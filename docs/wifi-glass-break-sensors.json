@@ -14,7 +14,7 @@
  },
  "product_type": "Glass break sensors",
  "data_captured": "2026-12-20",
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 92 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 93 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Xinji WiFi Window Vibration Alarm",
     "price": 20.99,
     "rating": 3.8,
-    "reviews_count": 92,
+    "reviews_count": 93,
     "reason": "A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.",
     "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "SENCKIT Smart Vibration Sensor",
     "price": 11.99,
     "rating": 3.7,
-    "reviews_count": 206,
+    "reviews_count": 210,
     "reason": "The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.",
     "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B09NDC39TB",
    "name": "Xinji WiFi Window Vibration Alarm",
    "price": 20.99,
-   "why": "Highest score on the page (77): 3.8 stars from 92 reviews, $20.99.",
+   "why": "Highest score on the page (77): 3.8 stars from 93 reviews, $20.99.",
    "amazon_url": "https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0DYMH829Y",
    "name": "SENCKIT Smart Vibration Sensor",
    "price": 11.99,
-   "why": "Highest score (70) among the cheapest third of picks (up to $14.99 each): 3.7 stars from 206 reviews, $11.99.",
+   "why": "Highest score (70) among the cheapest third of picks (up to $14.99 each): 3.7 stars from 210 reviews, $11.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -114,7 +114,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 92,
+   "reviews_count": 93,
    "score": 77,
    "awards": [
     "Best Overall"
@@ -166,7 +166,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 206,
+   "reviews_count": 210,
    "score": 70,
    "awards": [
     "Best Budget"
@@ -406,11 +406,11 @@
    "price": 37.96,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 206,
+   "reviews_count": 210,
    "flag": "Same sensor as the SENCKIT pick, about three times the price",
    "verdict": "This listing shares its title, bullets and ratings with the SENCKIT sensor above but costs $37.96 instead of $11.99.",
    "reasons": [
-    "Title, bullets and the 206 ratings match the SENCKIT listing word for word.",
+    "Title, bullets and the 210 ratings match the SENCKIT listing word for word.",
     "It costs $37.96; the SENCKIT listing sells the same sensor for $11.99.",
     "The listing showed only 6 left in stock when we checked."
    ],
@@ -440,6 +440,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-20",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.65, rated 4.6 stars from 332 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.66, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BVKYKKRK",
     "name": "Leviton D26HD-1RW (2nd gen)",
-    "price": 56.65,
+    "price": 56.66,
     "rating": 4.6,
-    "reviews_count": 332,
+    "reviews_count": 333,
     "reason": "The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.",
     "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Kasa KS225",
     "price": 18.9,
     "rating": 4.6,
-    "reviews_count": 1092,
+    "reviews_count": 1108,
     "reason": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
     "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
    },
@@ -82,8 +82,8 @@
    "label": "Best Overall",
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
-   "price": 56.65,
-   "why": "Highest score on the page (85): 4.6 stars from 332 reviews, $56.65.",
+   "price": 56.66,
+   "why": "Highest score on the page (85): 4.6 stars from 333 reviews, $56.66.",
    "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0CC8KRB2N",
    "name": "Kasa KS225",
    "price": 18.9,
-   "why": "Highest score (71) among the cheapest third of picks (up to $19.47 each): 4.6 stars from 1,092 reviews, $18.90.",
+   "why": "Highest score (71) among the cheapest third of picks (up to $19.47 each): 4.6 stars from 1,108 reviews, $18.90.",
    "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -111,10 +111,10 @@
    "name": "Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW",
    "brand": "Leviton",
    "model": "D26HD-1RW (2nd gen)",
-   "price": 56.65,
+   "price": 56.66,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 332,
+   "reviews_count": 333,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -287,7 +287,7 @@
    "price": 18.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1092,
+   "reviews_count": 1108,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -307,10 +307,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": null,
    "verdict": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
    "pros": [
-    "4.6 stars from 1,092 reviews",
+    "4.6 stars from 1,108 reviews",
     "Local control over your network when the internet is down",
     "1% to 100% dimming",
     "Sold by Amazon"
@@ -345,7 +345,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 867,
+   "reviews_count": 852,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -366,7 +366,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "One of the cheapest well-reviewed Matter dimmers, with fade on and off.",
    "pros": [
-    "$18.99 with 4.6 stars from 867 reviews",
+    "$18.99 with 4.6 stars from 852 reviews",
     "Fade on and off",
     "Away mode and schedules",
     "Sold by Amazon"
@@ -401,7 +401,7 @@
    "price": 30.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 867,
+   "reviews_count": 852,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -733,6 +733,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

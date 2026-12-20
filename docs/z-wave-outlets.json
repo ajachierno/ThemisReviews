@@ -14,7 +14,7 @@
  },
  "product_type": "In-wall outlets",
  "data_captured": "2026-12-20",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the Enbrighten Z-Wave duplex outlet at $26.81, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the Enbrighten Z-Wave duplex outlet at $26.81, rated 4.4 stars from 107 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Enbrighten Z-Wave duplex outlet",
     "price": 26.81,
     "rating": 4.4,
-    "reviews_count": 106,
+    "reviews_count": 107,
     "reason": "The best-rated Z-Wave outlet, and it strengthens your mesh.",
     "amazon_url": "https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1"
    }
@@ -55,7 +55,7 @@
    "asin": "B0CQKPYZM9",
    "name": "Enbrighten Z-Wave duplex outlet",
    "price": 26.81,
-   "why": "Highest score on the page (91): 4.4 stars from 106 reviews, $26.81.",
+   "why": "Highest score on the page (91): 4.4 stars from 107 reviews, $26.81.",
    "amazon_url": "https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 26.81,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 106,
+   "reviews_count": 107,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -95,7 +95,7 @@
     "4.4 stars, sold by Amazon"
    ],
    "cons": [
-    "Only 106 reviews",
+    "Only 107 reviews",
     "Z-Wave hub required",
     "Wiring required"
    ],
@@ -189,7 +189,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "One switched socket and one always-on, with Alexa and Google through a hub.",
    "pros": [
     "One controlled, one always-on socket",
@@ -282,6 +282,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

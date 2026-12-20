@@ -14,7 +14,7 @@
  },
  "product_type": "Leak sensors",
  "data_captured": "2026-12-20",
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-20",
-  "lead": "Our top pick is the X-Sense SWS54 kit at $37.99, rated 4.5 stars from 2,335 Amazon reviews (prices checked Dec 20, 2026).",
+  "lead": "Our top pick is the X-Sense SWS54 kit at $37.99, rated 4.5 stars from 2,339 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "X-Sense SWS54 kit",
     "price": 37.99,
     "rating": 4.5,
-    "reviews_count": 2335,
+    "reviews_count": 2339,
     "reason": "The best-value kit: three sensors and a base, both sounding 120 dB alarms.",
     "amazon_url": "https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,19 +52,19 @@
     "name": "X-Sense SWS0A41 ultra-slim kit",
     "price": 49.96,
     "rating": 4.5,
-    "reviews_count": 2335,
+    "reviews_count": 2339,
     "reason": "Four slim sensors that fit under low appliances, with a base that sounds the alarm.",
     "amazon_url": "https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Direct Wi-Fi Sensor",
-    "asin": "B0CRRMD559",
-    "name": "SwitchBot Wi-Fi water leak detector",
-    "price": 16.99,
+    "asin": "B0F947BJVQ",
+    "name": "TECKNET Wi-Fi water leak detector",
+    "price": 24.69,
     "rating": 4.4,
-    "reviews_count": 2033,
-    "reason": "A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.",
-    "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 434,
+    "reason": "A rugged IP67 Tuya sensor with an adjustable 120 dB alarm.",
+    "amazon_url": "https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -75,7 +75,7 @@
    "asin": "B0BDF94TMV",
    "name": "X-Sense SWS54 kit",
    "price": 37.99,
-   "why": "Highest score on the page (88): 4.5 stars from 2,335 reviews, $37.99.",
+   "why": "Highest score on the page (88): 4.5 stars from 2,339 reviews, $37.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,16 +83,16 @@
    "asin": "B0DFCMJH5L",
    "name": "X-Sense SWS0A41 ultra-slim kit",
    "price": 49.96,
-   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,335 reviews, $49.96.",
+   "why": "Highest score of the picks that fit this award (88): 4.5 stars from 2,339 reviews, $49.96.",
    "amazon_url": "https://www.amazon.com/dp/B0DFCMJH5L?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Direct Wi-Fi Sensor",
-   "asin": "B0CRRMD559",
-   "name": "SwitchBot Wi-Fi water leak detector",
-   "price": 16.99,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 2,033 reviews, $16.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0F947BJVQ",
+   "name": "TECKNET Wi-Fi water leak detector",
+   "price": 24.69,
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 434 reviews, $24.69.",
+   "amazon_url": "https://www.amazon.com/dp/B0F947BJVQ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tuya-based sensors work with Home Assistant through its official Tuya integration; YoLink has an official Home Assistant integration.",
@@ -106,7 +106,7 @@
    "price": 37.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2335,
+   "reviews_count": 2339,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -118,13 +118,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The best-value kit: three sensors and a base, both sounding 120 dB alarms.",
    "pros": [
     "Three sensors plus base for $37.99",
     "Sensor and base both sound alarms",
     "Long sensor range",
-    "2,335 reviews, 500+ bought in the past month"
+    "2,339 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "No voice assistant or smart home integration named",
@@ -144,7 +144,7 @@
     "direct_wifi": false,
     "multi": true
    },
-   "image": "https://m.media-amazon.com/images/I/61dZMUIcfRL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/61wqFhnq0ML._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0BDF94TMV?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0BDF94TMV"
   },
@@ -157,7 +157,7 @@
    "price": 49.96,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 2335,
+   "reviews_count": 2339,
    "score": 88,
    "awards": [
     "Best Kit"
@@ -207,7 +207,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1986,
+   "reviews_count": 1991,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -251,61 +251,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0CRRMD559",
-   "name": "SwitchBot WiFi Water Leak Detector for Home, Water Leak Sensor, 1m Cable",
-   "brand": "SwitchBot",
-   "model": "Wi-Fi water leak detector",
-   "price": 16.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 2033,
-   "score": 86,
-   "awards": [
-    "Best Direct Wi-Fi Sensor"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "SmartThings"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.",
-   "pros": [
-    "No hub needed",
-    "1 m probe also watches water levels in tubs or tanks",
-    "Alexa, Google, SmartThings, and IFTTT",
-    "2,033 reviews"
-   ],
-   "cons": [
-    "Wi-Fi limits battery life to about 2 years",
-    "4.4 stars",
-    "One sensor per purchase"
-   ],
-   "specs": {
-    "connection": "Direct Wi-Fi",
-    "siren": "100 dB",
-    "pack": "1 sensor",
-    "power": "Up to 2 years",
-    "app": "SwitchBot",
-    "extras": "1 m water-level probe"
-   },
-   "features": {
-    "siren": true,
-    "direct_wifi": true,
-    "multi": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51kEm+WCBFL._AC_SL1254_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0CRRMD559"
-  },
-  {
-   "rank": 5,
    "asin": "B0F947BJVQ",
    "name": "TECKNET WiFi Water Leak Detector, Smart Leak Sensor with App Alerts",
    "brand": "TECKNET",
@@ -313,9 +258,11 @@
    "price": 24.69,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 430,
+   "reviews_count": 434,
    "score": 86,
-   "awards": [],
+   "awards": [
+    "Best Direct Wi-Fi Sensor"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -355,7 +302,7 @@
    "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0F947BJVQ"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0DQLDBXWF",
    "name": "GoveeLife Smart Water Leak Detector 1s with High Alarm, 3 Sensors + Gateway",
    "brand": "GoveeLife",
@@ -363,7 +310,7 @@
    "price": 54.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3135,
+   "reviews_count": 3176,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -402,6 +349,59 @@
    "image": "https://m.media-amazon.com/images/I/611tOn+Is2L._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DQLDBXWF?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0DQLDBXWF"
+  },
+  {
+   "rank": 6,
+   "asin": "B0CRRMD559",
+   "name": "SwitchBot WiFi Water Leak Detector for Home, Water Leak Sensor, 1m Cable",
+   "brand": "SwitchBot",
+   "model": "Wi-Fi water leak detector",
+   "price": 16.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 2061,
+   "score": 85,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "SmartThings"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "A no-hub leak sensor with direct Wi-Fi, a long probe, and a loud alarm.",
+   "pros": [
+    "No hub needed",
+    "1 m probe also watches water levels in tubs or tanks",
+    "Alexa, Google, SmartThings, and IFTTT",
+    "2,061 reviews"
+   ],
+   "cons": [
+    "Wi-Fi limits battery life to about 2 years",
+    "4.3 stars",
+    "One sensor per purchase"
+   ],
+   "specs": {
+    "connection": "Direct Wi-Fi",
+    "siren": "100 dB",
+    "pack": "1 sensor",
+    "power": "Up to 2 years",
+    "app": "SwitchBot",
+    "extras": "1 m water-level probe"
+   },
+   "features": {
+    "siren": true,
+    "direct_wifi": true,
+    "multi": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51kEm+WCBFL._AC_SL1254_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CRRMD559?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-leak-sensors.html#B0CRRMD559"
   },
   {
    "rank": 7,
@@ -512,7 +512,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 577,
+   "reviews_count": 582,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -560,7 +560,7 @@
    "price": 49.49,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 5152,
+   "reviews_count": 5167,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -578,7 +578,7 @@
     "Hub included, unlike the 3-pack above",
     "LoRa reaches up to 2,034 ft in open air",
     "Can trigger YoLink shutoff valves directly, without internet",
-    "4.6 stars from 5,152 reviews"
+    "4.6 stars from 5,167 reviews"
    ],
    "cons": [
     "No siren on the sensors",
@@ -623,6 +623,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "New Best Direct Wi-Fi Sensor: TECKNET Wi-Fi water leak detector.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-20",
+ "updated": "2026-12-20",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-20",
+  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 20, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -62,8 +62,8 @@
     "asin": "B096LLL1C6",
     "name": "Zooz ZEN17 800LR",
     "price": 45.75,
-    "rating": 4.5,
-    "reviews_count": 191,
+    "rating": 4.6,
+    "reviews_count": 193,
     "reason": "Two relays plus two sensor inputs, ideal for a garage door with its own position sensor.",
     "amazon_url": "https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1"
    }
@@ -92,7 +92,7 @@
    "asin": "B096LLL1C6",
    "name": "Zooz ZEN17 800LR",
    "price": 45.75,
-   "why": "Highest score of the picks that fit this award (90): 4.5 stars from 191 reviews, $45.75.",
+   "why": "Highest score of the picks that fit this award (91): 4.6 stars from 193 reviews, $45.75.",
    "amazon_url": "https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -161,9 +161,9 @@
    "model": "ZEN17 800LR",
    "price": 45.75,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 191,
-   "score": 90,
+   "rating": 4.6,
+   "reviews_count": 193,
+   "score": 91,
    "awards": [
     "Best for Gates and Garages"
    ],
@@ -183,7 +183,7 @@
    "pros": [
     "2 relays and 2 inputs",
     "NO and NC contacts",
-    "4.5 stars, 100+ bought in the past month"
+    "4.6 stars, 100+ bought in the past month"
    ],
    "cons": [
     "Power supply sold separately",
@@ -216,7 +216,7 @@
    "price": 37.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 137,
+   "reviews_count": 138,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -230,7 +230,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Keeps your favorite switch and adds Z-Wave behind it, even in 3-way setups.",
    "pros": [
     "Works with your existing switch style",
@@ -240,7 +240,7 @@
    "cons": [
     "4.3 stars",
     "Mechanical or momentary switches only",
-    "Only 137 reviews"
+    "Only 138 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -648,6 +648,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

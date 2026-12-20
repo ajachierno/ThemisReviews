@@ -52,10 +52,37 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best for Ring Alarm", "kind": "budget", "rule": {"type": "brand", "key": "Ring"}},
-    {"label": "Best Multi-Sensor", "kind": "premium", "rule": {"type": "feature", "key": "extra_sensors"}},
-    {"label": "Best Hidden", "kind": "special", "rule": {"type": "feature", "key": "recessed"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best for Ring Alarm",
+      "kind": "budget",
+      "rule": {
+        "type": "brand",
+        "key": "Ring"
+      }
+    },
+    {
+      "label": "Best Multi-Sensor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "extra_sensors"
+      }
+    },
+    {
+      "label": "Best Hidden",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "recessed"
+      }
+    }
   ],
   "products": [
     {
@@ -86,7 +113,7 @@
         "Extra small, fits most frames",
         "800 Series Long Range",
         "Rubber-coated against splashes; outdoor case sold separately",
-        "100+ bought in the past month"
+        "200+ bought in the past month"
       ],
       "cons": [
         "No extra sensors",
@@ -289,7 +316,7 @@
       },
       "verdict": "The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.",
       "pros": [
-        "4.7 stars from 29,715 reviews",
+        "4.7 stars from 29,724 reviews",
         "$10.99, about 3-year battery",
         "Tool-free installation",
         "Sold by Amazon"

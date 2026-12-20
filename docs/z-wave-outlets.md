@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Enbrighten Z-Wave duplex outlet at $26.81, rated 4.4 stars from 106 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Enbrighten Z-Wave duplex outlet at $26.81, rated 4.4 stars from 107 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1), $26.81, 4.4 stars (106 reviews). The best-rated Z-Wave outlet, and it strengthens your mesh.
+- Best Overall: [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1), $26.81, 4.4 stars (107 reviews). The best-rated Z-Wave outlet, and it strengthens your mesh.
 
 Z-Wave in-wall outlets are a small category. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -20,7 +20,7 @@ Z-Wave in-wall outlets are a small category. We scored the ones on Amazon on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1) | $26.81 | 4.4 | 106 | 91 | Best Overall |
+| 1 | [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1) | $26.81 | 4.4 | 107 | 91 | Best Overall |
 | 2 | [Leviton Decora Smart ZW15R](https://www.amazon.com/dp/B08GQLBXTX?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 120 | 68 |  |
 | 3 | [Enbrighten Z-Wave duplex outlet (newer listing)](https://www.amazon.com/dp/B0CNDCMN5T?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 37 | 64 |  |
 | 4 | [J Cross Z-Wave Plus duplex receptacle](https://www.amazon.com/dp/B07NLYX72X?tag=themisreviews-20&linkCode=ll1) | $20.76 | 4.0 | 15 | 52 |  |
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Enbrighten Z-Wave Duplex Outlet, Tamper Resistant, White & Light Almond
 
-Price $26.81, 4.4 stars from 106 Amazon reviews, score 91. 200+ bought in past month.
+Price $26.81, 4.4 stars from 107 Amazon reviews, score 91. 200+ bought in past month.
 
 The best-rated Z-Wave outlet, and it strengthens your mesh.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- Only 106 reviews
+- Only 107 reviews
 - Z-Wave hub required
 - Wiring required
 
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/z-wave-outlets.html#B08GQLBXTX
 
 Enbrighten Z-Wave Duplex Outlet, Tamper Resistant, White & Light Almond
 
-Price $44.99, 3.9 stars from 37 Amazon reviews, score 64. 50+ bought in past month.
+Price $44.99, 3.9 stars from 37 Amazon reviews, score 64. 100+ bought in past month.
 
 One switched socket and one always-on, with Alexa and Google through a hub.
 
@@ -151,6 +151,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
