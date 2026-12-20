@@ -25,7 +25,7 @@
    "verdict": "Three independent dry contact relays, with gas fireplaces named on the listing; one box can run the fireplace and two other devices.",
    "pros": ["Gas fireplace named in the title", "Three relays in one box", "Optional wall switch input"],
    "cons": ["Power adapter not included", "Custom driver needed on SmartThings", "Z-Wave hub required"]},
-  {"asin": "B096LLL1C6", "brand": "Zooz", "model": "ZEN17 800LR Relay",
+  {"asin": "B096LLL1C6", "name": "Zooz Z-Wave Long Range Relay ZEN17 800LR, 2 Relays, for Awnings, Garage Doors and Gas Fireplaces", "brand": "Zooz", "model": "ZEN17 800LR Relay",
    "systems": ["home-assistant", "smartthings", "hubitat"],
    "specs": {"relays": "2 NO-C-NC dry contact", "rating": "20 A normally open, 10 A normally closed", "inputs": "2 inputs, 12-24 V or dry contact", "power": "12-24 V AC/DC or USB-C (cable included)", "series": "800 Series LR"},
    "features": {"multi": false, "inputs": true, "nc": true},
