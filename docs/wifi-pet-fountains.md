@@ -2,7 +2,7 @@
 
 Wi-Fi pet fountains with low-water and filter alerts, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-fountains.html  
 Data (JSON): https://themisreviews.com/wifi-pet-fountains.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-pet-fountains.csv
 
 ## Quick answer
 
-Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,709 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,362 Amazon reviews (prices checked Dec 20, 2026).
 
-- Best Overall: [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (4,709 reviews). The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
+- Best Overall: [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (4,362 reviews). The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
 - Best Budget: [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1), $61.35, 3.9 stars (181 reviews). A 10 L fountain for big dogs or multi-pet homes.
 - Best Cordless: [PETKIT Eversweet Max 2 Cordless (3 L)](https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1), $84.99, 4.1 stars (192 reviews). A cordless fountain whose parts are dishwasher safe, except the battery pack.
 - Best Premium: [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1), $249.99, 4.2 stars (183 reviews). Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.
@@ -23,14 +23,14 @@ We pulled the smart pet water fountains on Amazon and scored them on rating, rev
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.2 | 4709 | 88 | Best Overall |
+| 1 | [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.2 | 4362 | 88 | Best Overall |
 | 2 | [PETKIT Eversweet Max 2 Cordless (3 L)](https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.1 | 192 | 87 | Best Cordless |
 | 3 | [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.2 | 183 | 87 | Best Premium |
 | 4 | [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1) | $61.35 | 3.9 | 181 | 85 | Best Budget |
-| 5 | [PETLIBRO Dockstream 2 (3 L, plug-in)](https://www.amazon.com/dp/B0FDKQGRCK?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.3 | 18843 | 82 |  |
-| 6 | [PETLIBRO Dog Water Fountain (3 L)](https://www.amazon.com/dp/B0GQ9MV5R4?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 398 | 82 |  |
+| 5 | [PETLIBRO Dockstream 2 (3 L, plug-in)](https://www.amazon.com/dp/B0FDKQGRCK?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.3 | 19502 | 82 |  |
+| 6 | [PETLIBRO Dog Water Fountain (3 L)](https://www.amazon.com/dp/B0GQ9MV5R4?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 404 | 82 |  |
 | 7 | [PETLIBRO Dockstream (2.5 L)](https://www.amazon.com/dp/B0GX5JWR3P?tag=themisreviews-20&linkCode=ll1) | $55.97 | 4.1 | 108 | 76 |  |
-| 8 | [PETGUGU AI Cat Water Fountain](https://www.amazon.com/dp/B0GXZ1RX3G?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 73 | 71 |  |
+| 8 | [PETGUGU AI Cat Water Fountain](https://www.amazon.com/dp/B0GXZ1RX3G?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 59 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 PETLIBRO Dockstream 2 Cordless Cat Water Fountain, Battery Operated, 3L, App Monitoring, 5GHz Wi-Fi
 
-Price $76.49, 4.2 stars from 4709 Amazon reviews, score 88. 2K+ bought in past month.
+Price $76.49, 4.2 stars from 4362 Amazon reviews, score 88. 2K+ bought in past month.
 
 The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
 
@@ -46,7 +46,7 @@ Pros:
 
 - Up to a month per charge
 - 5 GHz Wi-Fi
-- 4,709 reviews
+- 4,362 reviews
 
 Cons:
 
@@ -138,7 +138,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0G52BXW5H
 
 PETLIBRO Dockstream 2 Cat Water Fountain, 3L, Stainless Steel Tray, App Monitoring, 5G Wi-Fi
 
-Price $67.99, 4.3 stars from 18843 Amazon reviews, score 82. 6K+ bought in past month.
+Price $67.99, 4.3 stars from 19502 Amazon reviews, score 82. 6K+ bought in past month.
 
 The plug-in Dockstream 2, with a scale that measures how much your cat drinks.
 
@@ -150,7 +150,7 @@ Pros:
 
 Cons:
 
-- 4.3 stars from 18,843 reviews
+- 4.3 stars from 19,502 reviews
 - Filters to replace
 - Plug-in only
 - $67.99
@@ -164,7 +164,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0FDKQGRCK
 
 PETLIBRO Quiet Dog Water Fountain, 3L, Stainless Steel Tray, App Monitoring
 
-Price $79.99, 4.2 stars from 398 Amazon reviews, score 82. 400+ bought in past month.
+Price $79.99, 4.2 stars from 404 Amazon reviews, score 82. 400+ bought in past month.
 
 PETLIBRO's tracking fountain with a wider tray for small dogs.
 
@@ -177,7 +177,7 @@ Pros:
 Cons:
 
 - Small dogs only at 3 L
-- Only 398 reviews
+- Only 404 reviews
 - $79.99
 
 Specs: capacity: 3 L; power: Plug-in, pump-free design; filter: Multi-layer filter; tracking: Daily intake and habits
@@ -214,7 +214,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0GX5JWR3P
 
 PETGUGU AI Cat Water Fountain with App Monitoring, Wireless Pump, 8-Layer Filtration, 2.4G Wi-Fi
 
-Price $39.99, 3.8 stars from 73 Amazon reviews, score 71.
+Price $39.99, 3.8 stars from 59 Amazon reviews, score 70.
 
 A tracking fountain with an 8-layer filter and a wireless pump.
 
@@ -227,7 +227,7 @@ Pros:
 Cons:
 
 - Sold by a third-party seller
-- Only 73 reviews
+- Only 59 reviews
 - 2.4 GHz Wi-Fi only
 
 Specs: capacity: 2 L; power: Plug-in, wireless pump; filter: 8-layer filter; tracking: Daily intake and trends
@@ -251,6 +251,7 @@ Usually every two to four weeks, depending on how many pets drink from it. The a
 
 ## What changed
 
+- 2026-12-20: Prices, ratings, and review counts refreshed from Amazon. All picks kept. The PETLIBRO Dockstream 2 Cordless listing shows its rating again (4.2 stars from 4,362 reviews). Prices and ratings re-checked.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

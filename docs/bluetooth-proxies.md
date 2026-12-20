@@ -145,7 +145,7 @@ Review: https://themisreviews.com/bluetooth-proxies.html#B08D5ZD528
 
 ### 5. Seeed Studio XIAO ESP32C3 (pre-soldered)
 
-Seeed Studio XIAO ESP32C3 - Tiny MCU Board with Wi-Fi and BLE for IoT Controlling Scenarios. Microcontroller with Battery Charge, Power Efficient, and Rich Interface for Tiny Machine Learning. …
+Seeed Studio XIAO ESP32C3 Mini Board with Wi-Fi and BLE, Pre-Soldered Headers
 
 Price $9.90, 4.7 stars from 425 Amazon reviews, score 76. 500+ bought in past month.
 
