@@ -2,7 +2,7 @@
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-purifiers.html  
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $80.99, 4.5 stars (758 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
-- Best Budget: [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1), $58.97, 4.7 stars (36,717 reviews). A small, quiet bedroom purifier with app and voice control.
+- Best Budget: [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.7 stars (4,039 reviews). A small bedroom purifier with app control, Alexa, and filter reminders.
 
 We pulled the best-selling smart air purifiers on Amazon and scored them on rating, review volume, and features: room coverage, a built-in air quality sensor, and smart home support.
 
@@ -23,11 +23,11 @@ We pulled the best-selling smart air purifiers on Amazon and scored them on rati
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.5 | 758 | 96 | Best Overall |
 | 2 | [Levoit Vital 100S-P](https://www.amazon.com/dp/B0BNDM2RNG?tag=themisreviews-20&linkCode=ll1) | $113.99 | 4.7 | 12193 | 89 |  |
-| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.7 | 1266 | 89 |  |
+| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.7 | 1266 | 89 |  |
 | 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.8 | 650 | 89 |  |
 | 5 | [Blueair Signature SP1i](https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.7 | 268 | 81 |  |
-| 6 | [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1) | $58.97 | 4.7 | 36717 | 80 | Best Budget |
-| 7 | [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.7 | 4039 | 80 |  |
+| 6 | [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.7 | 36717 | 80 |  |
+| 7 | [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.7 | 4039 | 80 | Best Budget |
 | 8 | [Blueair Blue Pure 311i Max](https://www.amazon.com/dp/B0BN2LZ9JH?tag=themisreviews-20&linkCode=ll1) | $195.49 | 4.5 | 2682 | 79 |  |
 | 9 | [SereneLife Smart HEPA purifier](https://www.amazon.com/dp/B0DW9P73CF?tag=themisreviews-20&linkCode=ll1) | $49.90 | 4.5 | 246 | 70 |  |
 
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/wifi-air-purifiers.html#B0BNDM2RNG
 
 GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²
 
-Price $74.99, 4.7 stars from 1266 Amazon reviews, score 89. 4K+ bought in past month.
+Price $99.99, 4.7 stars from 1266 Amazon reviews, score 89. 4K+ bought in past month.
 
 A large-room Govee with real-time air-quality readings in the app.
 
@@ -101,7 +101,7 @@ Pros:
 
 - 4.7 stars
 - Real-time air quality in the app
-- $74.99
+- $99.99
 
 Cons:
 
@@ -166,11 +166,11 @@ Specs: coverage: 248 sq. ft. in 12.5 min, 1,190 sq. ft. per hour; filter: 7-stag
 Buy on Amazon: https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-purifiers.html#B0GSX69MTH
 
-### 6. Levoit Core 200S-P (Best Budget)
+### 6. Levoit Core 200S-P
 
 Levoit Core 200S-P Smart Air Purifier with Voice Control, 3-in-1 HEPA Filter, White
 
-Price $58.97, 4.7 stars from 36717 Amazon reviews, score 80. 10K+ bought in past month.
+Price $89.99, 4.7 stars from 36717 Amazon reviews, score 80. 10K+ bought in past month.
 
 A small, quiet bedroom purifier with app and voice control.
 
@@ -180,7 +180,7 @@ Pros:
 
 - 36,717 reviews, 4.7 stars
 - 27 dB
-- $58.97
+- $89.99
 
 Cons:
 
@@ -193,11 +193,11 @@ Specs: coverage: Bedroom-size; filter: HEPA; app: VeSync
 Buy on Amazon: https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-purifiers.html#B08FJ678YK
 
-### 7. GoveeLife Smart Mini Air Purifier
+### 7. GoveeLife Smart Mini Air Purifier (Best Budget)
 
 GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control
 
-Price $34.99, 4.7 stars from 4039 Amazon reviews, score 80. 7K+ bought in past month.
+Price $49.99, 4.7 stars from 4039 Amazon reviews, score 80. 7K+ bought in past month.
 
 A small bedroom purifier with app control, Alexa, and filter reminders.
 
@@ -205,7 +205,7 @@ Works with: Amazon Alexa (Govee Home)
 
 Pros:
 
-- $34.99
+- $49.99
 - 4.7 stars from 4,039 reviews
 - Energy Star
 
@@ -286,6 +286,7 @@ Replacement filters usually run $15 to $60 and last 6 to 12 months. Check the fi
 
 ## What changed
 
+- 2026-12-21: New Best Budget: GoveeLife Smart Mini Air Purifier. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

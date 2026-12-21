@@ -2,7 +2,7 @@
 
 Z-Wave deadbolts for hub-based smart homes, ranked from live Amazon data.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-locks.html  
 Data (JSON): https://themisreviews.com/z-wave-door-locks.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-door-locks.csv
 
 ## Quick answer
 
-Our top pick is the Kwikset HomeConnect 918 at $213.00, rated 4.1 stars from 91 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Kwikset HomeConnect 918 at $247.85, rated 4.1 stars from 91 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $213.00, 4.1 stars (91 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
+- Best Overall: [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1), $247.85, 4.1 stars (91 reviews). Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
 - Best Budget: [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1), $114.00, 4.1 stars (393 reviews). The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.
 - Best Long Range: [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1), $139.99, 4.3 stars (64 reviews). A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.
 - Best Fingerprint: [Yale Z-Wave fingerprint deadbolt](https://www.amazon.com/dp/B0D97134GL?tag=themisreviews-20&linkCode=ll1), $229.99, 3.5 stars (60 reviews). Yale's fingerprint lock with Z-Wave, plus scheduled and expiring codes for guests.
@@ -23,7 +23,7 @@ We pulled the Z-Wave smart locks selling on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1) | $213.00 | 4.1 | 91 | 75 | Best Overall |
+| 1 | [Kwikset HomeConnect 918](https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1) | $247.85 | 4.1 | 91 | 75 | Best Overall |
 | 2 | [Kwikset HomeConnect 620](https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1) | $114.00 | 4.1 | 393 | 74 | Best Budget |
 | 3 | [ULTRALOQ Bolt Z-Wave](https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 64 | 74 | Best Long Range |
 | 4 | [Yale Assure Lock Touchscreen (Z-Wave)](https://www.amazon.com/dp/B07XHNZH2W?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 226 | 73 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black
 
-Price $213.00, 4.1 stars from 91 Amazon reviews, score 75. 200+ bought in past month.
+Price $247.85, 4.1 stars from 91 Amazon reviews, score 75. 200+ bought in past month.
 
 Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.
 
@@ -52,7 +52,7 @@ Pros:
 
 Cons:
 
-- $213.00
+- $247.85
 - Only 91 reviews
 - Needs a Z-Wave hub
 
@@ -160,7 +160,7 @@ Pros:
 
 Cons:
 
-- $213.00
+- $247.85
 - No Long Range
 - Only 4 left in stock at capture time
 
@@ -267,6 +267,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

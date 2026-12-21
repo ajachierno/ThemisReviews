@@ -2,7 +2,7 @@
 
 LED strips that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Matter; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Matter; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-light-strips.html  
 Data (JSON): https://themisreviews.com/matter-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 116 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Govee COB Strip Lights 2 32.8 ft at $134.99, rated 4.5 stars from 116 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1), $134.99, 4.5 stars (116 reviews). Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
 - Best Budget: [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1), $29.99, 4.4 stars (331 reviews). A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.

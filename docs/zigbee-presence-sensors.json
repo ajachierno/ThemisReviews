@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 285 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 295 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF SNZB-06P24",
     "price": 22.41,
     "rating": 4.0,
-    "reviews_count": 285,
+    "reviews_count": 295,
     "reason": "Detects breathing-level movement and lets you set up to seven zones.",
     "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara FP300",
     "price": 39.99,
     "rating": 3.6,
-    "reviews_count": 1102,
+    "reviews_count": 1122,
     "reason": "A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -76,7 +76,7 @@
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 22.41,
-   "why": "Highest score on the page (86): 4.0 stars from 285 reviews, $22.41.",
+   "why": "Highest score on the page (86): 4.0 stars from 295 reviews, $22.41.",
    "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,102 reviews, $39.99.",
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,122 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 22.41,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 285,
+   "reviews_count": 295,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -163,7 +163,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1102,
+   "reviews_count": 1122,
    "score": 81,
    "awards": [
     "Best Battery-Powered"
@@ -221,7 +221,7 @@
    "price": 16.11,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 548,
+   "reviews_count": 556,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -322,7 +322,7 @@
    "name": "THIRDREALITY Smart Presence Sensor R3, 60GHz mmWave Radar, USB-C Powered, RGB Light, Illumination Sensor, Zigbee Repeater",
    "brand": "THIRDREALITY",
    "model": "Presence Sensor R3",
-   "price": 49.99,
+   "price": 37.99,
    "currency": "USD",
    "rating": 3.3,
    "reviews_count": 75,
@@ -351,7 +351,7 @@
    "cons": [
     "3.3 stars",
     "Only 75 reviews",
-    "$49.99"
+    "$37.99"
    ],
    "specs": {
     "radar": "60 GHz mmWave",
@@ -477,7 +477,7 @@
    "name": "THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings",
    "brand": "THIRDREALITY",
    "model": "Presence Sensor R2",
-   "price": 39.99,
+   "price": 31.99,
    "currency": "USD",
    "rating": 3.3,
    "reviews_count": 25,
@@ -506,7 +506,7 @@
    "cons": [
     "3.3 stars from 25 reviews",
     "No light sensor",
-    "$39.99"
+    "$31.99"
    ],
    "specs": {
     "radar": "24 GHz mmWave",
@@ -643,6 +643,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

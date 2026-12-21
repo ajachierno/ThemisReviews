@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,783 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,783 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,7 +51,7 @@
     "label": "Best Budget",
     "asin": "B0DWK8318H",
     "name": "Aqara Hub M100",
-    "price": 49.99,
+    "price": 29.99,
     "rating": 3.8,
     "reviews_count": 1124,
     "reason": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
@@ -61,7 +61,7 @@
     "label": "Best Standalone Hub",
     "asin": "B0FLXXF4YW",
     "name": "Aqara Hub M200",
-    "price": 59.45,
+    "price": 59.49,
     "rating": 4.1,
     "reviews_count": 457,
     "reason": "A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.",
@@ -100,16 +100,16 @@
    "label": "Best Budget",
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
-   "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,124 reviews, $49.99.",
+   "price": 29.99,
+   "why": "Highest score (85) among the cheapest third of picks (up to $37.32 each): 3.8 stars from 1,124 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
-   "price": 59.45,
-   "why": "Highest score of the picks that fit this award (92): 4.1 stars from 457 reviews, $59.45.",
+   "price": 59.49,
+   "why": "Highest score of the picks that fit this award (92): 4.1 stars from 457 reviews, $59.49.",
    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -187,7 +187,7 @@
    "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
    "brand": "Aqara",
    "model": "Hub M200",
-   "price": 59.45,
+   "price": 59.49,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 457,
@@ -344,7 +344,7 @@
    "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
    "brand": "Aqara",
    "model": "Hub M100",
-   "price": 49.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 1124,
@@ -370,7 +370,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
    "pros": [
-    "$49.99",
+    "$29.99",
     "Thread border router and Matter bridge",
     "500+ bought in the past month"
    ],
@@ -537,6 +537,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

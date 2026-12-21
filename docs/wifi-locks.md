@@ -2,7 +2,7 @@
 
 Smart deadbolts with built-in Wi-Fi, no hub needed.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-locks.html  
 Data (JSON): https://themisreviews.com/wifi-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-locks.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,712 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,712 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Wyze Lock Bolt v2](https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1), $64.98, 4.5 stars (1,712 reviews). A fast fingerprint lock with auto-lock and a USB-C emergency port, for $64.98.
 - Best Budget: [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1), $53.98, 4.3 stars (912 reviews). The cheapest fingerprint Wi-Fi lock here, with auto-lock and unlimited one-time codes.
@@ -27,11 +27,11 @@ We pulled the best-selling Wi-Fi smart locks on Amazon and scored them on rating
 | 2 | [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1) | $53.98 | 4.3 | 912 | 85 | Best Budget |
 | 3 | [Tapo DL110](https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1) | $109.93 | 4.5 | 909 | 79 | Best Fingerprint |
 | 4 | [eufy Smart Lock C220](https://www.amazon.com/dp/B0C7C69FPS?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 4325 | 77 |  |
-| 5 | [Philips Wi-Fi smart deadbolt](https://www.amazon.com/dp/B0F5QKCD3S?tag=themisreviews-20&linkCode=ll1) | $79.97 | 4.3 | 1389 | 77 |  |
+| 5 | [Philips Wi-Fi smart deadbolt](https://www.amazon.com/dp/B0F5QKCD3S?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1389 | 77 |  |
 | 6 | [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1) | $285.21 | 4.0 | 940 | 75 | Best for iPhone |
 | 7 | [Yale Wi-Fi smart deadbolt (keypad)](https://www.amazon.com/dp/B0B9HWYMV5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 3.7 | 1581 | 71 |  |
 | 8 | [Tapo DL100](https://www.amazon.com/dp/B0F5BH3HDV?tag=themisreviews-20&linkCode=ll1) | $59.49 | 4.4 | 740 | 70 |  |
-| 9 | [Schlage Encode (Century trim)](https://www.amazon.com/dp/B07HXMLCBT?tag=themisreviews-20&linkCode=ll1) | $229.31 | 4.3 | 16794 | 69 |  |
+| 9 | [Schlage Encode (Century trim)](https://www.amazon.com/dp/B07HXMLCBT?tag=themisreviews-20&linkCode=ll1) | $231.80 | 4.3 | 16794 | 69 |  |
 | 10 | [Kwikset Halo (keypad)](https://www.amazon.com/dp/B081FYNZ7N?tag=themisreviews-20&linkCode=ll1) | $120.77 | 3.9 | 5356 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -146,9 +146,9 @@ Review: https://themisreviews.com/wifi-locks.html#B0C7C69FPS
 
 Philips Wi-Fi Smart Deadbolt Lock, Keyless Entry Door Locks for Front Door
 
-Price $79.97, 4.3 stars from 1389 Amazon reviews, score 77. 3K+ bought in past month.
+Price $79.99, 4.3 stars from 1389 Amazon reviews, score 77. 3K+ bought in past month.
 
-A fingerprint Wi-Fi deadbolt for $79.97 with Alexa and Google voice control.
+A fingerprint Wi-Fi deadbolt for $79.99 with Alexa and Google voice control.
 
 Works with: Amazon Alexa, Google Home
 
@@ -254,7 +254,7 @@ Review: https://themisreviews.com/wifi-locks.html#B0F5BH3HDV
 
 Schlage Encode Smart WiFi Deadbolt Lock with Century Trim, Matte Black
 
-Price $229.31, 4.3 stars from 16794 Amazon reviews, score 69. 2K+ bought in past month.
+Price $231.80, 4.3 stars from 16794 Amazon reviews, score 69. 2K+ bought in past month.
 
 The best-selling Wi-Fi lock for good reason: tough, well rated, and no hub needed.
 
@@ -269,7 +269,7 @@ Pros:
 
 Cons:
 
-- $229.31
+- $231.80
 - No fingerprint reader
 - No Apple Home on this model
 
@@ -321,6 +321,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

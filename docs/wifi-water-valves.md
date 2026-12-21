@@ -2,7 +2,7 @@
 
 Automatic main water shutoffs and valve robots, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Water shutoff valves. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-water-valves.html  
 Data (JSON): https://themisreviews.com/wifi-water-valves.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-water-valves.csv
 
 ## Quick answer
 
-Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $287.10, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the YoLink Controller + Bulldog kit (3 sensors + hub) at $287.10, rated 4.4 stars from 169 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [YoLink Controller + Bulldog kit (3 sensors + hub)](https://www.amazon.com/dp/B0BRXL12FH?tag=themisreviews-20&linkCode=ll1), $287.10, 4.4 stars (169 reviews). YoLink's kit with the heavy-duty Bulldog valve robot, for stiff or large main valves.
 - Best Budget: [YoLink 0.75 in. brass valve + controller](https://www.amazon.com/dp/B0CNGM4WD9?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (91 reviews). A brass motorized valve with battery backup, for adding to an existing YoLink system.

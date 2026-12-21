@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
-- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $12.51, 4.1 stars (409 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.1 stars (409 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 - Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $15.29, 4.4 stars (7,811 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
 - Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (79 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
 - Skip: Visonic / Xfinity MCT-350 (XHS2). It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.
@@ -27,9 +27,9 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 | 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Overall |
 | 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 79 | 89 | Best Multi-Sensor |
 | 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $14.31 | 4.3 | 116 | 86 |  |
-| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $12.51 | 4.1 | 409 | 84 | Best Budget |
-| 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 802 | 81 |  |
-| 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 208 | 81 |  |
+| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.1 | 409 | 84 | Best Budget |
+| 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 802 | 81 |  |
+| 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 208 | 81 |  |
 | 7 | [Haozee Door and window sensor](https://www.amazon.com/dp/B0FHH6WTD6?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 71 | 77 |  |
 | 8 | [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1) | $15.29 | 4.4 | 7811 | 70 | Best for Aqara Homes |
 | 9 | [Aqara Door and Window Sensor (3-pack)](https://www.amazon.com/dp/B09TP7VMKB?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 7811 | 70 |  |
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1
 
 SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack
 
-Price $12.51, 4.1 stars from 409 Amazon reviews, score 84. 500+ bought in past month.
+Price $13.90, 4.1 stars from 409 Amazon reviews, score 84. 500+ bought in past month.
 
 A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 
@@ -130,7 +130,7 @@ Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey 
 
 Pros:
 
-- $12.51
+- $13.90
 - Tamper alert
 - 500+ bought in the past month
 
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0GKFB3XCL
 
 THIRDREALITY Zigbee Contact Sensor, Door and Window Monitor, Works with Home Assistant, SmartThings, Homey, Hubitat or Echo Zigbee Hub, Hub Required
 
-Price $19.99, 4.4 stars from 802 Amazon reviews, score 81. 500+ bought in past month.
+Price $14.99, 4.4 stars from 802 Amazon reviews, score 81. 500+ bought in past month.
 
 The most flexible Zigbee door sensor: it pairs to Echo hubs and every major open Zigbee platform.
 
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B08R9PH4JT
 
 THIRDREALITY Zigbee Contact Sensor 2 Pack, Door and Window Monitor, Works with Home Assistant, SmartThings, Homey, Hubitat or Echo Zigbee Hub
 
-Price $37.99, 4.4 stars from 208 Amazon reviews, score 81. 500+ bought in past month.
+Price $27.99, 4.4 stars from 208 Amazon reviews, score 81. 500+ bought in past month.
 
 The same ThirdReality sensor in a two-pack, for a front and back door.
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

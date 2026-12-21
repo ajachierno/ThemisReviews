@@ -2,7 +2,7 @@
 
 Robot vacuums and mops, from budget to self-emptying, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-vacuums.html  
 Data (JSON): https://themisreviews.com/wifi-robot-vacuums.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the dreame D30 Ultra CE at $399.96, rated 4.5 stars from 428 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the dreame D30 Ultra CE at $399.96, rated 4.5 stars from 428 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [dreame D30 Ultra CE](https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1), $399.96, 4.5 stars (428 reviews). A full self-maintaining dock and 25,000 Pa suction for $399.96, sold by Amazon.
 - Best Mopping: [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1), $569.99, 3.8 stars (1,038 reviews). eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.
-- Best Budget: [Lefant M210 OMNI](https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1), $219.98, 4.0 stars (27,422 reviews). A roller-mop robot with a washing and drying base for about $220.
+- Best Budget: [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1), $239.99, 4.2 stars (561 reviews). A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.
 
 We pulled the best-selling robot vacuums on Amazon and scored them on rating, review volume, and features: self-emptying docks, mopping, and mapping. The table shows which ones work with Matter.
 
@@ -24,13 +24,13 @@ We pulled the best-selling robot vacuums on Amazon and scored them on rating, re
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1) | $569.99 | 3.8 | 1038 | 89 | Best Mopping |
 | 2 | [dreame D30 Ultra CE](https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1) | $399.96 | 4.5 | 428 | 89 | Best Overall |
-| 3 | [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.2 | 561 | 87 |  |
-| 4 | [roborock Qrevo S Pro](https://www.amazon.com/dp/B0GGRSMXKN?tag=themisreviews-20&linkCode=ll1) | $499.99 | 4.1 | 2442 | 86 |  |
-| 5 | [Lefant M210 OMNI](https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1) | $219.98 | 4.0 | 27422 | 84 | Best Budget |
+| 3 | [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.2 | 561 | 87 | Best Budget |
+| 4 | [roborock Qrevo S Pro](https://www.amazon.com/dp/B0GGRSMXKN?tag=themisreviews-20&linkCode=ll1) | $549.99 | 4.1 | 2442 | 86 |  |
+| 5 | [Lefant M210 OMNI](https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1) | $219.98 | 4.0 | 27422 | 84 |  |
 | 6 | [SwitchBot K11+ (Matter)](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $199.49 | 3.7 | 348 | 83 |  |
-| 7 | [Shark AI Ultra (AV2511AE)](https://www.amazon.com/dp/B09T4YZGQR?tag=themisreviews-20&linkCode=ll1) | $440.98 | 4.0 | 35064 | 80 |  |
+| 7 | [Shark AI Ultra (AV2511AE)](https://www.amazon.com/dp/B09T4YZGQR?tag=themisreviews-20&linkCode=ll1) | $439.97 | 4.0 | 35064 | 80 |  |
 | 8 | [roborock Q10 S5+](https://www.amazon.com/dp/B0DWXF15GF?tag=themisreviews-20&linkCode=ll1) | $549.99 | 3.2 | 715 | 79 |  |
-| 9 | [Roborock Q7 L5](https://www.amazon.com/dp/B0F334DN9J?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.6 | 1121 | 75 |  |
+| 9 | [Roborock Q7 L5](https://www.amazon.com/dp/B0F334DN9J?tag=themisreviews-20&linkCode=ll1) | $249.99 | 3.6 | 1121 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -88,7 +88,7 @@ Specs: suction: 25,000 Pa; dock: Empties (3.2 L bag), washes mop pads; voice: No
 Buy on Amazon: https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-robot-vacuums.html#B0GQSGPQZ9
 
-### 3. dreame D20 Air Plus
+### 3. dreame D20 Air Plus (Best Budget)
 
 DREAME D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction
 
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-robot-vacuums.html#B0G5Y3LN8M
 
 roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction
 
-Price $499.99, 4.1 stars from 2442 Amazon reviews, score 86. 30K+ bought in past month.
+Price $549.99, 4.1 stars from 2442 Amazon reviews, score 86. 30K+ bought in past month.
 
 A popular all-in-one Roborock with strong suction and anti-tangle brushes for pet homes.
 
@@ -135,14 +135,14 @@ Cons:
 
 - 4.1 stars
 - Voice assistants aren't named in the bullets
-- $499.99
+- $549.99
 
 Specs: suction: 18,500 Pa; dock: All-in-one, sealed bag; voice: Not listed in bullets
 
 Buy on Amazon: https://www.amazon.com/dp/B0GGRSMXKN?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-robot-vacuums.html#B0GGRSMXKN
 
-### 5. Lefant M210 OMNI (Best Budget)
+### 5. Lefant M210 OMNI
 
 Lefant M210 Omni Robot Vacuum and Mop, 20,000Pa Suction
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/wifi-robot-vacuums.html#B0FBRK76L8
 
 Shark AI Ultra AV2511AE Robot Vacuum with Bagless XL Self-Empty Base, LiDAR Mapping, Wi-Fi, Black/Silver
 
-Price $440.98, 4.0 stars from 35064 Amazon reviews, score 80. 8K+ bought in past month.
+Price $439.97, 4.0 stars from 35064 Amazon reviews, score 80. 8K+ bought in past month.
 
 A bagless self-emptying Shark with LiDAR mapping that cleans in a grid pattern, sold by Amazon.
 
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/wifi-robot-vacuums.html#B0DWXF15GF
 
 roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction
 
-Price $199.99, 3.6 stars from 1121 Amazon reviews, score 75. 10K+ bought in past month.
+Price $249.99, 3.6 stars from 1121 Amazon reviews, score 75. 10K+ bought in past month.
 
 A low-cost Roborock with LiDAR mapping, a basic mop, and Alexa and Google control.
 
@@ -264,7 +264,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (Roborock app)
 
 Pros:
 
-- $199.99
+- $249.99
 - LiDAR mapping with multi-floor maps
 - Anti-tangle main and side brushes
 - 10K+ bought in the past month
@@ -296,6 +296,7 @@ Most robot vacuums use their maker's Wi-Fi app with Alexa and Google voice comma
 
 ## What changed
 
+- 2026-12-21: New Best Budget: dreame D20 Air Plus. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon. Dropped dreame L40 Ultra Gen 2. New Best Overall: dreame D30 Ultra CE. New Best Budget: Lefant M210 OMNI.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

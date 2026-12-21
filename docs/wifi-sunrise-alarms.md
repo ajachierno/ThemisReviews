@@ -2,7 +2,7 @@
 
 Sunrise alarm clocks with app control and sleep sounds, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-sunrise-alarms.html  
 Data (JSON): https://themisreviews.com/wifi-sunrise-alarms.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-sunrise-alarms.csv
 
 ## Quick answer
 
-Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 67 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1), $32.99, 4.0 stars (67 reviews). A sleep trainer with personalized plans and surround color lighting.
 - Best Budget: [ANJANK App Smart Sunrise Alarm Clock](https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1), $31.99, 3.7 stars (38 reviews). Separate weekday and weekend alarms, set from anywhere.
 - Best Voice Control: [NEEWER NF03 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H3NSFQ5K?tag=themisreviews-20&linkCode=ll1), $56.99, 3.7 stars (64 reviews). A wake-up light that doubles as a creative RGB lamp.
-- Best Premium: [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1), $99.99, 4.5 stars (26 reviews). A bedside hub that charges your phone and plays music too.
+- Best Premium: [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1), $129.99, 4.5 stars (26 reviews). A bedside hub that charges your phone and plays music too.
 
 We pulled the sunrise alarm clocks on Amazon with app control and scored them on rating, review volume, and features: sunrise light, sound machine, and app schedules.
 
@@ -25,7 +25,7 @@ We pulled the sunrise alarm clocks on Amazon with app control and scored them on
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [NEEWER NF03 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H3NSFQ5K?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.7 | 64 | 86 | Best Voice Control |
 | 2 | [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.0 | 67 | 83 | Best Overall |
-| 3 | [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 26 | 78 | Best Premium |
+| 3 | [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.5 | 26 | 78 | Best Premium |
 | 4 | [REACHER Smart Sunrise Alarm Clock (R7)](https://www.amazon.com/dp/B0FNMM6X65?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.0 | 78 | 76 |  |
 | 5 | [ANJANK App Smart Sunrise Alarm Clock](https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1) | $31.99 | 3.7 | 38 | 75 | Best Budget |
 
@@ -87,7 +87,7 @@ Review: https://themisreviews.com/wifi-sunrise-alarms.html#B0H1QWLZTD
 
 Dekala Arches Sunrise Alarm Clock with Wireless Charging, White Noise, App/Touch Control, 2.4G Wi-Fi
 
-Price $99.99, 4.5 stars from 26 Amazon reviews, score 78. 100+ bought in past month.
+Price $129.99, 4.5 stars from 26 Amazon reviews, score 78. 100+ bought in past month.
 
 A bedside hub that charges your phone and plays music too.
 
@@ -99,7 +99,7 @@ Pros:
 
 Cons:
 
-- $99.99
+- $129.99
 - Only 26 reviews
 - Bulky
 
@@ -174,6 +174,7 @@ Yes. Many double as a sound machine and a stay-in-bed light that turns green whe
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

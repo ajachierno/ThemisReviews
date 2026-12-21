@@ -2,7 +2,7 @@
 
 Thread temperature and humidity sensors for Apple Home, Google Home, Alexa, and more, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Thread; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Thread; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/thread-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/thread-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 33 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 33 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (33 reviews). A simple, accurate display sensor for any Matter system.
 

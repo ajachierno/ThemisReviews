@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-20",
- "updated": "2026-12-18",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the JaeJaes Smart roller shades 23\" x 72\" at $119.99, rated 4.2 stars from 97 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the JaeJaes Smart roller shades 23\" x 72\" at $119.99, rated 4.2 stars from 97 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -58,13 +58,13 @@
    },
    {
     "label": "Best Premium",
-    "asin": "B09STSWQCB",
-    "name": "THIRDREALITY ZigBee Smart Blind (honeycomb)",
-    "price": 158.99,
-    "rating": 4.0,
-    "reviews_count": 108,
-    "reason": "A complete blind, not a kit, that names more Zigbee hubs than anything else here.",
-    "amazon_url": "https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B07TDHMCLB",
+    "name": "Graywind Motorized blackout roller shades",
+    "price": 148.99,
+    "rating": 4.3,
+    "reviews_count": 69,
+    "reason": "Blackout roller shades with a 15-channel remote and a Zigbee motor option.",
+    "amazon_url": "https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -88,11 +88,11 @@
   },
   {
    "label": "Best Premium",
-   "asin": "B09STSWQCB",
-   "name": "THIRDREALITY ZigBee Smart Blind (honeycomb)",
-   "price": 158.99,
-   "why": "Highest score (80) among the priciest third of picks: 4.0 stars from 108 reviews, $158.99.",
-   "amazon_url": "https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B07TDHMCLB",
+   "name": "Graywind Motorized blackout roller shades",
+   "price": 148.99,
+   "why": "Highest score (80) among the priciest third of picks: 4.3 stars from 69 reviews, $148.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tuya Zigbee motors need a Tuya / Smart Life Zigbee gateway and work with Home Assistant through the Tuya integration or Zigbee2MQTT. Graywind and Yoolax sell several motor types on one listing; pick the Zigbee option.",
@@ -209,14 +209,12 @@
    "name": "THIRDREALITY ZigBee Smart Blind, Motorized Blackout Cordless Honeycomb Shade with Remote, AA Battery Powered, 29 in. x 72 in., Beige/White",
    "brand": "THIRDREALITY",
    "model": "ZigBee Smart Blind (honeycomb)",
-   "price": 158.99,
+   "price": 118.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 108,
    "score": 80,
-   "awards": [
-    "Best Premium"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -240,7 +238,7 @@
    "cons": [
     "4.0 stars",
     "Only 8 left at capture time",
-    "$158.99"
+    "$118.99"
    ],
    "specs": {
     "type": "Cordless blackout honeycomb blind",
@@ -267,7 +265,9 @@
    "rating": 4.3,
    "reviews_count": 69,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Premium"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant",
@@ -511,7 +511,7 @@
    "name": "AM25 Zigbee Smart Blinds Motor for 1.5 in. Shade Tube, Type-C Rechargeable, 10 lb Load, Works with Alexa and Google Home",
    "brand": "TeFei",
    "model": "AM25 Zigbee motor kit (1.5\")",
-   "price": 97.88,
+   "price": 96.88,
    "currency": "USD",
    "rating": 3.4,
    "reviews_count": 11,
@@ -560,7 +560,7 @@
    "name": "AM25 Zigbee Smart Blinds Motor Only for 1.5 in. Roller Tube, Rechargeable, Works with Alexa and Google Home (No Brackets/Remote)",
    "brand": "TeFei",
    "model": "AM25 Zigbee motor only",
-   "price": 89.88,
+   "price": 88.88,
    "currency": "USD",
    "rating": 3.4,
    "reviews_count": 11,
@@ -581,7 +581,7 @@
    "verdict": "A drop-in replacement for a failed AM25 shade motor.",
    "pros": [
     "Reuse your existing fittings",
-    "$89.88",
+    "$88.88",
     "Fits AM25 series"
    ],
    "cons": [
@@ -620,6 +620,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "New Best Premium: Graywind Motorized blackout roller shades.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

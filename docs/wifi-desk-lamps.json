@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Lamps",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Govee RGBIC Smart Table Lamp 2 at $69.99, rated 4.7 stars from 2,765 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Govee RGBIC Smart Table Lamp 2 at $69.99, rated 4.7 stars from 2,765 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,19 +49,19 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08CKGXVL3",
-    "name": "meross Smart Table Lamp",
-    "price": 35.98,
+    "asin": "B099MV5XMX",
+    "name": "Hifree Smart Table Lamp",
+    "price": 26.99,
     "rating": 4.3,
-    "reviews_count": 1785,
-    "reason": "The cheapest way to get a lamp into Apple Home, and it keeps schedules even offline.",
-    "amazon_url": "https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 1529,
+    "reason": "A simple night lamp for a kid's room, controlled by touch, voice, or app.",
+    "amazon_url": "https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Cordless",
     "asin": "B0GLM9BBQT",
     "name": "Govee Cordless Table Lamp Classic",
-    "price": 79.99,
+    "price": 59.99,
     "rating": 4.1,
     "reviews_count": 234,
     "reason": "Carry it to the patio or dinner table; it charges over USB-C.",
@@ -81,18 +81,18 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B08CKGXVL3",
-   "name": "meross Smart Table Lamp",
-   "price": 35.98,
-   "why": "Highest score (76) among the cheapest third of picks (up to $35.98 each): 4.3 stars from 1,785 reviews, $35.98.",
-   "amazon_url": "https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B099MV5XMX",
+   "name": "Hifree Smart Table Lamp",
+   "price": 26.99,
+   "why": "Highest score (76) among the cheapest third of picks (up to $44.99 each): 4.3 stars from 1,529 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Cordless",
    "asin": "B0GLM9BBQT",
    "name": "Govee Cordless Table Lamp Classic",
-   "price": 79.99,
-   "why": "Highest score of the picks that fit this award (86): 4.1 stars from 234 reviews, $79.99.",
+   "price": 59.99,
+   "why": "Highest score of the picks that fit this award (86): 4.1 stars from 234 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -162,7 +162,7 @@
    "name": "Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp",
    "brand": "Govee",
    "model": "Cordless Table Lamp Classic",
-   "price": 79.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 234,
@@ -220,7 +220,7 @@
    "name": "Govee Table Lamp 2 Pro x Sound by JBL, Cordless Table Lamp with Speaker",
    "brand": "Govee",
    "model": "Table Lamp 2 Pro x Sound by JBL",
-   "price": 119.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 596,
@@ -250,7 +250,7 @@
    ],
    "cons": [
     "4.0 stars",
-    "$119.99",
+    "$179.99",
     "Needs a firmware update before touch controls work properly"
    ],
    "specs": {
@@ -275,14 +275,12 @@
    "name": "meross Smart Table Lamp, Compatible with Apple HomeKit and Amazon Alexa",
    "brand": "meross",
    "model": "Smart Table Lamp",
-   "price": 35.98,
+   "price": 46.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 1785,
    "score": 76,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Apple Home",
     "Amazon Alexa",
@@ -333,7 +331,9 @@
    "rating": 4.3,
    "reviews_count": 1529,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -589,6 +589,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "New Best Budget: Hifree Smart Table Lamp.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

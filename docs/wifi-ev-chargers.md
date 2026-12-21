@@ -2,7 +2,7 @@
 
 Wi-Fi home EV chargers with scheduling and charging history, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ev-chargers.html  
 Data (JSON): https://themisreviews.com/wifi-ev-chargers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-ev-chargers.csv
 
 ## Quick answer
 
-Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 254 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 254 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $399.99, 4.6 stars (254 reviews). 48 A with power sharing, so two chargers can run on one breaker.
-- Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $189.99, 4.6 stars (1,395 reviews). A cheap plug-in charger with app scheduling and a touch screen.
+- Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $229.99, 4.6 stars (1,395 reviews). A cheap plug-in charger with app scheduling and a touch screen.
 
 We pulled the Level 2 home EV chargers on Amazon and scored them on rating, review volume, and features: amperage, safety certification, and Wi-Fi app control.
 
@@ -24,7 +24,7 @@ We pulled the Level 2 home EV chargers on Amazon and scored them on rating, revi
 | 1 | [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.6 | 254 | 91 | Best Overall |
 | 2 | [Emporia 48 A hardwired](https://www.amazon.com/dp/B0CKKPTDPK?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.7 | 524 | 86 |  |
 | 3 | [Emporia 48 A hardwired (NACS)](https://www.amazon.com/dp/B0CKKPBRDS?tag=themisreviews-20&linkCode=ll1) | $479.00 | 4.8 | 160 | 86 |  |
-| 4 | [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.6 | 1395 | 83 | Best Budget |
+| 4 | [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.6 | 1395 | 83 | Best Budget |
 | 5 | [IYILO 40 A NEMA 14-50](https://www.amazon.com/dp/B0FP4LH8KM?tag=themisreviews-20&linkCode=ll1) | $429.99 | 4.6 | 254 | 83 |  |
 | 6 | [ChargePoint HomeFlex 50 A](https://www.amazon.com/dp/B0C6YMS4KH?tag=themisreviews-20&linkCode=ll1) | $549.00 | 4.2 | 2352 | 82 |  |
 | 7 | [Grasside 48 A hardwired](https://www.amazon.com/dp/B0H5CKVDWK?tag=themisreviews-20&linkCode=ll1) | $379.99 | 4.6 | 56 | 82 |  |
@@ -114,13 +114,13 @@ Review: https://themisreviews.com/wifi-ev-chargers.html#B0CKKPBRDS
 
 Level 2 EV Charger, 32 A, Wi-Fi App, 25 ft Cable, NEMA 14-50P Plug, J1772, ETL Certified
 
-Price $189.99, 4.6 stars from 1395 Amazon reviews, score 83. 100+ bought in past month.
+Price $229.99, 4.6 stars from 1395 Amazon reviews, score 83. 100+ bought in past month.
 
 A cheap plug-in charger with app scheduling and a touch screen.
 
 Pros:
 
-- $189.99
+- $229.99
 - 4.6 stars from 1,364 reviews
 - NEMA Type 4 rated
 
@@ -303,6 +303,7 @@ Scheduling for cheap off-peak electricity, charging history, and sometimes utili
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

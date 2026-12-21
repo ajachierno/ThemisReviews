@@ -2,7 +2,7 @@
 
 Every in-wall Zigbee dimmer we could find on Amazon, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Zigbee; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-dimmers.html  
 Data (JSON): https://themisreviews.com/zigbee-dimmers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 316 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 316 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1), $44.99, 3.9 stars (316 reviews). The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.
 - Skip: GLEDOPTO Triac touch dimmer. The listing has no product bullets at all, so there's no load rating, wiring requirement, or box size to check before you buy.
@@ -22,7 +22,7 @@ In-wall Zigbee dimmers are uncommon in the US, so this list is short. It covers 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 316 | 81 | Best Overall |
-| 2 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 68 | 75 |  |
+| 2 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/zigbee-dimmers.html#B08428GDS8
 
 Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol
 
-Price $49.99, 3.8 stars from 68 Amazon reviews, score 75. 400+ bought in past month.
+Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 400+ bought in past month.
 
 A Zigbee or Thread dimmer that works without a neutral and lets you cap brightness to stop LED flicker.
 
@@ -127,6 +127,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-03: Prices, ratings, and review counts refreshed from Amazon.

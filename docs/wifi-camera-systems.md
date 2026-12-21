@@ -2,7 +2,7 @@
 
 Multi-camera NVR systems that record 24/7 without a subscription, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-camera-systems.html  
 Data (JSON): https://themisreviews.com/wifi-camera-systems.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-camera-systems.csv
 
 ## Quick answer
 
-Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,593 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,069.99, 4.4 stars (1,593 reviews). A large-property system with room to double the cameras.
 - Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (563 reviews). Six pan-tilt cameras that follow people, for $349.99.

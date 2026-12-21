@@ -2,7 +2,7 @@
 
 No-hub smart plugs that connect straight to your router.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-smart-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Kasa KP115 at $19.99, rated 4.4 stars from 17,806 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Kasa KP115 at $19.99, rated 4.4 stars from 17,806 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (17,806 reviews). A mini plug with real-time and historical energy monitoring, for barely more than the plain version.
 - Best Energy Monitoring: [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,489 reviews). Two energy-monitoring plugs for about $10 each, with bill estimates and an auto-shutoff for devices that draw too much power.
@@ -30,7 +30,7 @@ We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating
 | 5 | [Kasa EP10 Ultra Mini](https://www.amazon.com/dp/B091699Z3W?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.5 | 18597 | 70 |  |
 | 6 | [Govee Smart plug](https://www.amazon.com/dp/B08X448XHR?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 14305 | 70 |  |
 | 7 | [EIGHTREE Smart plug (4-pack)](https://www.amazon.com/dp/B0B62LPR5Z?tag=themisreviews-20&linkCode=ll1) | $22.49 | 4.5 | 10144 | 70 |  |
-| 8 | [GHome Smart plug](https://www.amazon.com/dp/B0D7ZXYPRL?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 5227 | 70 |  |
+| 8 | [GHome Smart plug](https://www.amazon.com/dp/B0D7ZXYPRL?tag=themisreviews-20&linkCode=ll1) | $10.99 | 4.4 | 5227 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-smart-plugs.html#B0B62LPR5Z
 
 GHome Smart Plug, WiFi Smart Plugs that Work with Alexa and Google Home
 
-Price $9.99, 4.4 stars from 5227 Amazon reviews, score 70. 10K+ bought in past month.
+Price $10.99, 4.4 stars from 5227 Amazon reviews, score 70. 10K+ bought in past month.
 
 About $10 for a single plug, with Bluetooth-assisted setup and 6K+ sales a month.
 
@@ -236,7 +236,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- $9.99
+- $10.99
 - Wi-Fi plus Bluetooth setup
 - 10K+ bought in the past month
 
@@ -288,6 +288,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon. Dropped Kasa HS103P2 (2-pack).
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

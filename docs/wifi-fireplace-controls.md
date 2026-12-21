@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that put a gas fireplace on your phone and voice assistant, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/wifi-fireplace-controls.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Durablow SH3002D-RH at $69.95, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Durablow SH3002D-RH at $69.95, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $69.95, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
 - Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (165 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.

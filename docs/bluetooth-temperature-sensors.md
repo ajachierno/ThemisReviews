@@ -2,7 +2,7 @@
 
 Cheap Bluetooth thermometer-hygrometers you can read on your phone, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/bluetooth-temperature-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Govee H5075 at $11.69, rated 4.5 stars from 48,930 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 48,930 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $11.69, 4.5 stars (48,930 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
+- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (48,930 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
 We pulled the Bluetooth temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: displays, range, and how easily Home Assistant can read them with a Bluetooth adapter or proxy.
 
@@ -20,8 +20,8 @@ We pulled the Bluetooth temperature and humidity sensors selling on Amazon and s
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $11.69 | 4.5 | 48930 | 96 | Best Overall |
-| 2 | [Govee H5100 (3-pack)](https://www.amazon.com/dp/B09DPCW47P?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 1071 | 95 |  |
+| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 48930 | 96 | Best Overall |
+| 2 | [Govee H5100 (3-pack)](https://www.amazon.com/dp/B09DPCW47P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 1071 | 95 |  |
 | 3 | [Govee H5074](https://www.amazon.com/dp/B07R586J37?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 13402 | 87 |  |
 | 4 | [SwitchBot Indoor/Outdoor Thermo-Hygrometer (3-pack)](https://www.amazon.com/dp/B0BVZC9Q31?tag=themisreviews-20&linkCode=ll1) | $27.29 | 4.2 | 10520 | 87 |  |
 | 5 | [SensorPush HT.w](https://www.amazon.com/dp/B08PKWPKM2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.6 | 1692 | 84 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control
 
-Price $11.69, 4.5 stars from 48930 Amazon reviews, score 96. 10K+ bought in past month.
+Price $12.99, 4.5 stars from 48930 Amazon reviews, score 96. 10K+ bought in past month.
 
 The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
@@ -45,7 +45,7 @@ Works with: Home Assistant (Govee Home app)
 
 Pros:
 
-- $11.69
+- $12.99
 - 48,930 reviews, 10K+ bought in the past month
 - 3 in. LCD with min/max and comfort indicator
 - Official Home Assistant support
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B07Y36FWTT
 
 Govee Hygrometer Thermometer 3 Pack H5100, Mini Bluetooth Humidity Sensor
 
-Price $39.99, 4.4 stars from 1071 Amazon reviews, score 95. 600+ bought in past month.
+Price $31.99, 4.4 stars from 1071 Amazon reviews, score 95. 600+ bought in past month.
 
 Three palm-sized sensors that can go online later with Govee's Wi-Fi gateway.
 
@@ -73,7 +73,7 @@ Works with: Home Assistant (Govee Home app)
 
 Pros:
 
-- 3 sensors for $39.99
+- 3 sensors for $31.99
 - Add the H5151 gateway for Wi-Fi alerts
 - 4.4 stars
 
@@ -318,6 +318,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

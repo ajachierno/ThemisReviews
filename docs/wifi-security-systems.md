@@ -2,7 +2,7 @@
 
 Alarm kits with sensors, keypads, and sirens you install yourself, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-security-systems.html  
 Data (JSON): https://themisreviews.com/wifi-security-systems.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 
 ## Quick answer
 
-Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,717 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
 - Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,192 reviews). A cheap starter alarm for apartments, with 4,192 reviews.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-20",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,783 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,783 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,7 +51,7 @@
     "label": "Best Budget",
     "asin": "B0FLXXF4YW",
     "name": "Aqara Hub M200",
-    "price": 59.45,
+    "price": 59.49,
     "rating": 4.1,
     "reviews_count": 457,
     "reason": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
@@ -90,8 +90,8 @@
    "label": "Best Budget",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
-   "price": 59.45,
-   "why": "Highest score (88) among the cheapest third of picks (up to $59.90 each): 4.1 stars from 457 reviews, $59.45.",
+   "price": 59.49,
+   "why": "Highest score (88) among the cheapest third of picks (up to $59.90 each): 4.1 stars from 457 reviews, $59.49.",
    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -169,7 +169,7 @@
    "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
    "brand": "Aqara",
    "model": "Hub M200",
-   "price": 59.45,
+   "price": 59.49,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 457,
@@ -195,7 +195,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
    "pros": [
-    "$59.45",
+    "$59.49",
     "Thread border router plus Zigbee and IR",
     "Wi-Fi at 2.4 and 5 GHz, or PoE Ethernet",
     "Local automations for Zigbee and Matter devices",
@@ -282,7 +282,7 @@
    "name": "Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi",
    "brand": "Aqara",
    "model": "Hub M100",
-   "price": 49.99,
+   "price": 29.99,
    "currency": "USD",
    "rating": 3.8,
    "reviews_count": 1124,
@@ -306,7 +306,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.",
    "pros": [
-    "$49.99",
+    "$29.99",
     "Thread border router",
     "Local automations for Zigbee and Matter devices",
     "500+ bought in the past month"
@@ -687,6 +687,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 774 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 774 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (774 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 - Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,606 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
@@ -24,10 +24,10 @@ We pulled the Bluetooth item trackers selling on Amazon and scored them on ratin
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12606 | 90 | Best for Samsung |
 | 2 | [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1) | $33.15 | 4.3 | 787 | 87 | Best for Mixed Households |
-| 3 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.0 | 565 | 85 |  |
+| 3 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.0 | 565 | 85 |  |
 | 4 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 774 | 84 | Best Budget |
 | 5 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 6515 | 83 |  |
-| 6 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $24.65 | 4.0 | 1502 | 78 |  |
+| 6 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $29.00 | 4.0 | 1502 | 78 |  |
 | 7 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 17385 | 75 |  |
 | 8 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 17509 | 73 |  |
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FLKG9NWT
 
 Pebblebee Card 5, Bluetooth Wallet Tracker | Alt to Air Tag, 18-Mo Battery
 
-Price $33.99, 4.0 stars from 565 Amazon reviews, score 85. 7K+ bought in past month.
+Price $39.99, 4.0 stars from 565 Amazon reviews, score 85. 7K+ bought in past month.
 
 A credit-card tracker for wallets and passports that charges wirelessly.
 
@@ -104,7 +104,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- $33.99
+- $39.99
 - One network at a time
 
 Specs: network: Apple Find My or Google Find Hub; phones: iPhone or Android; battery: Wireless charging, up to 18 months; extras: Wallet card, phone finder; pack: 1
@@ -167,7 +167,7 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0F82HR8QZ
 
 Chipolo POP Tracking Tag – Bluetooth key finder, luggage tracker
 
-Price $24.65, 4.0 stars from 1502 Amazon reviews, score 78. 400+ bought in past month.
+Price $29.00, 4.0 stars from 1502 Amazon reviews, score 78. 400+ bought in past month.
 
 A colorful tracker for iPhone or Android with a keyring hole and a 120 dB ring.
 
@@ -256,6 +256,7 @@ Mostly no. Trackers report to their phone network, not to Apple Home, Alexa, or 
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Wi-Fi space heaters with thermostats, schedules, and safety cutoffs, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-space-heaters.html  
 Data (JSON): https://themisreviews.com/wifi-space-heaters.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-space-heaters.csv
 
 ## Quick answer
 
-Our top pick is the FLANUR Smart Space Heater 1500W at $56.99, rated 4.4 stars from 972 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the FLANUR Smart Space Heater 1500W at $56.99, rated 4.4 stars from 972 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $56.99, 4.4 stars (972 reviews). The best value: thermostat, ETL, and both voice assistants for $56.99.
-- Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $57.99, 4.1 stars (243 reviews). A cheap thermostat heater with voice control.
+- Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $58.99, 4.1 stars (243 reviews). A cheap thermostat heater with voice control.
 
 We pulled the space heaters on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: thermostat control, tip-over protection, and voice control.
 
@@ -22,13 +22,13 @@ We pulled the space heaters on Amazon with Wi-Fi app control and scored them on 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.4 | 972 | 90 | Best Overall |
-| 2 | [Ballu Mica Infrared Panel Heater](https://www.amazon.com/dp/B0FJF36X7D?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.3 | 429 | 89 |  |
+| 2 | [Ballu Mica Infrared Panel Heater](https://www.amazon.com/dp/B0FJF36X7D?tag=themisreviews-20&linkCode=ll1) | $164.99 | 4.3 | 429 | 89 |  |
 | 3 | [GiveBest Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CDQ1Y78W?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 2260 | 87 |  |
 | 4 | [Dreo Smart Electric Wall Heater (large room)](https://www.amazon.com/dp/B0D819MVKF?tag=themisreviews-20&linkCode=ll1) | $88.74 | 4.5 | 3491 | 83 |  |
 | 5 | [Heat Storm HS-1500-PHX-WIFI Infrared](https://www.amazon.com/dp/B07JXRWJ8D?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 14008 | 82 |  |
-| 6 | [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.1 | 243 | 81 | Best Budget |
+| 6 | [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1) | $58.99 | 4.1 | 243 | 81 | Best Budget |
 | 7 | [SereneLife Smart Space Heater 1500W](https://www.amazon.com/dp/B0FQ5WKDXK?tag=themisreviews-20&linkCode=ll1) | $44.15 | 4.2 | 110 | 80 |  |
-| 8 | [Dreo Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CBBR4TLX?tag=themisreviews-20&linkCode=ll1) | $116.94 | 4.4 | 4055 | 76 |  |
+| 8 | [Dreo Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CBBR4TLX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.4 | 4055 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-space-heaters.html#B0H93JB64R
 
 Ballu Mica Infrared Smart Panel Heater, Programmable Thermostat, Wi-Fi App Control, Stand or Wall Mount, Alexa
 
-Price $189.99, 4.3 stars from 429 Amazon reviews, score 89. 2K+ bought in past month.
+Price $164.99, 4.3 stars from 429 Amazon reviews, score 89. 2K+ bought in past month.
 
 A slim mica panel heater for large rooms, with a programmable thermostat.
 
@@ -77,7 +77,7 @@ Pros:
 
 Cons:
 
-- $189.99
+- $164.99
 - Only 429 reviews
 - Google isn't named in the bullets
 
@@ -167,7 +167,7 @@ Review: https://themisreviews.com/wifi-space-heaters.html#B07JXRWJ8D
 
 MORENTO Smart Space Heater, 1500W, Wi-Fi and Voice Control, Thermostat, 12H Timer (Black)
 
-Price $57.99, 4.1 stars from 243 Amazon reviews, score 81. 100+ bought in past month.
+Price $58.99, 4.1 stars from 243 Amazon reviews, score 81. 100+ bought in past month.
 
 A cheap thermostat heater with voice control.
 
@@ -175,7 +175,7 @@ Works with: Amazon Alexa, Google Home (Companion app)
 
 Pros:
 
-- $57.99
+- $58.99
 - Alexa and Google
 - Thermostat
 
@@ -219,7 +219,7 @@ Review: https://themisreviews.com/wifi-space-heaters.html#B0FQ5WKDXK
 
 DREO Smart Wall Heater, 1500W Space Heater for Bedroom, White, Standard
 
-Price $116.94, 4.4 stars from 4055 Amazon reviews, score 76. 8K+ bought in past month.
+Price $129.99, 4.4 stars from 4055 Amazon reviews, score 76. 8K+ bought in past month.
 
 The most popular smart heater with both voice assistants.
 
@@ -233,7 +233,7 @@ Pros:
 
 Cons:
 
-- $116.94
+- $129.99
 - Safety listings aren't in the bullets
 - Thermostat isn't named in the bullets
 
@@ -258,6 +258,7 @@ A 1,500 W heater on high uses 1.5 kWh an hour, about 25 cents at the US average 
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

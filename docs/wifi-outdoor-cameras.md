@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,966 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,966 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $54.99, 4.2 stars (3,966 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
 - Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $52.98, 4.3 stars (34,039 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
-- Best Image: [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1), $119.96, 4.2 stars (1,558 reviews). 4K solar camera with on-device facial recognition and local storage.
+- Best Image: [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (1,558 reviews). 4K solar camera with on-device facial recognition and local storage.
 
 We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: local storage, solar or battery power, and resolution.
 
@@ -23,8 +23,8 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.2 | 3966 | 93 | Best Overall |
-| 2 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $119.96 | 4.2 | 1558 | 93 | Best Image |
-| 3 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 6998 | 92 |  |
+| 2 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 1558 | 93 | Best Image |
+| 3 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 6998 | 92 |  |
 | 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $67.95 | 4.3 | 6680 | 86 |  |
 | 5 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 343 | 86 |  |
 | 6 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.2 | 2026 | 85 |  |
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0CHSK6M21
 
 eufy Security SoloCam E42, 4K Solar Security Camera, AI Facial Recognition
 
-Price $119.96, 4.2 stars from 1558 Amazon reviews, score 93. 3K+ bought in past month.
+Price $99.99, 4.2 stars from 1558 Amazon reviews, score 93. 3K+ bought in past month.
 
 4K solar camera with on-device facial recognition and local storage.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $119.96
+- $99.99
 - The listing doesn't name voice assistants
 - 4.2 stars
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0FP2FKZ5Z
 
 eufy Security SoloCam S340, 3K Dual-Lens Solar Security Camera
 
-Price $139.99, 4.1 stars from 6998 Amazon reviews, score 92. 9K+ bought in past month.
+Price $119.99, 4.1 stars from 6998 Amazon reviews, score 92. 9K+ bought in past month.
 
 A solar dual-lens camera that pans and zooms, with free local storage.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $139.99
+- $119.99
 - The listing doesn't name voice assistants
 - 4.1 stars
 
@@ -317,6 +317,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

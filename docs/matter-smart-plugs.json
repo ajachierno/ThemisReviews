@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,203 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,206 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Tapo P400M outdoor",
     "price": 23.39,
     "rating": 4.5,
-    "reviews_count": 1203,
+    "reviews_count": 1206,
     "reason": "The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.",
     "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
    },
@@ -50,10 +50,10 @@
     "label": "Best Energy Monitoring",
     "asin": "B0DKGBP38V",
     "name": "Tapo P110M (2-pack)",
-    "price": 23.88,
+    "price": 23.95,
     "rating": 4.4,
     "reviews_count": 810,
-    "reason": "Tapo's energy-monitoring Matter plug, two for $23.88.",
+    "reason": "Tapo's energy-monitoring Matter plug, two for $23.95.",
     "amazon_url": "https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1"
    },
    {
@@ -82,15 +82,15 @@
    "asin": "B0CVN3CNCD",
    "name": "Tapo P400M outdoor",
    "price": 23.39,
-   "why": "Highest score on the page (83): 4.5 stars from 1,203 reviews, $23.39.",
+   "why": "Highest score on the page (83): 4.5 stars from 1,206 reviews, $23.39.",
    "amazon_url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Energy Monitoring",
    "asin": "B0DKGBP38V",
    "name": "Tapo P110M (2-pack)",
-   "price": 23.88,
-   "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 810 reviews, $23.88.",
+   "price": 23.95,
+   "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 810 reviews, $23.95.",
    "amazon_url": "https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -113,7 +113,7 @@
    "price": 23.39,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1203,
+   "reviews_count": 1206,
    "score": 83,
    "awards": [
     "Best Overall"
@@ -167,7 +167,7 @@
    "name": "Tapo Smart Plug, Matter Compatible, Energy Monitoring, P110M(2-Pack), 15A",
    "brand": "Tapo",
    "model": "P110M (2-pack)",
-   "price": 23.88,
+   "price": 23.95,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 810,
@@ -191,7 +191,7 @@
     "subscription": true
    },
    "bought_last_month": "1K+ bought in past month",
-   "verdict": "Tapo's energy-monitoring Matter plug, two for $23.88.",
+   "verdict": "Tapo's energy-monitoring Matter plug, two for $23.95.",
    "pros": [
     "Detailed energy statistics",
     "About $11 per plug",
@@ -224,7 +224,7 @@
    "name": "meross Matter Smart Plug, Energy Monitoring, Standby Killer, FFS Easy Setup",
    "brand": "meross",
    "model": "Matter plug with energy monitoring",
-   "price": 48.12,
+   "price": 40.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 198,
@@ -253,7 +253,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$48.12, and the listing doesn't say how many plugs are included",
+    "$40.99, and the listing doesn't say how many plugs are included",
     "Load rating isn't in the bullets",
     "198 reviews"
    ],
@@ -279,7 +279,7 @@
    "name": "Kasa Matter Smart Plug with Energy Monitoring, KP125MP2, 15A/1800W Max",
    "brand": "Kasa",
    "model": "KP125M (2-pack)",
-   "price": 29.99,
+   "price": 28.93,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2394,
@@ -659,6 +659,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

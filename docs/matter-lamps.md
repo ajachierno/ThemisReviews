@@ -2,7 +2,7 @@
 
 Floor and table lamps that work with Apple Home, Google Home, Alexa, and SmartThings, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-lamps.html  
 Data (JSON): https://themisreviews.com/matter-lamps.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (508 reviews). A soft lantern that looks good switched off.
 - Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $69.99, 4.7 stars (2,765 reviews). The best-selling smart table lamp, with real white light and Matter.
@@ -26,12 +26,12 @@ We pulled the smart lamps on Amazon whose listings name Matter support and score
 | 2 | [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 380 | 93 | Best Bright Lamp |
 | 3 | [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 2630 | 92 |  |
 | 4 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 2765 | 86 | Best Budget |
-| 5 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.6 | 815 | 86 |  |
+| 5 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 815 | 86 |  |
 | 6 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 1643 | 85 |  |
-| 7 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 234 | 84 |  |
+| 7 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.1 | 234 | 84 |  |
 | 8 | [SwitchBot Floor Lamp with Matter](https://www.amazon.com/dp/B0DZNVXQ94?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.2 | 442 | 82 |  |
 | 9 | [Nanoleaf Matter Smart Floor Lamp](https://www.amazon.com/dp/B0DQSB2B5H?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 106 | 78 |  |
-| 10 | [Govee Torchiere Floor Lamp](https://www.amazon.com/dp/B0F4JZGBRZ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 289 | 76 |  |
+| 10 | [Govee Torchiere Floor Lamp](https://www.amazon.com/dp/B0F4JZGBRZ?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.4 | 289 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0D41XL87F
 
 Govee Tree Floor Lamp with 3 Rotatable Lights, Compatible with Matter
 
-Price $135.99, 4.6 stars from 815 Amazon reviews, score 86. 4K+ bought in past month.
+Price $169.99, 4.6 stars from 815 Amazon reviews, score 86. 4K+ bought in past month.
 
 Three aimable heads for reading and accent light at once.
 
@@ -161,7 +161,7 @@ Pros:
 
 Cons:
 
-- $135.99
+- $169.99
 - Only 767 reviews
 - Takes floor space
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0F3NZ12GL
 
 Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp
 
-Price $79.99, 4.1 stars from 234 Amazon reviews, score 84. 3K+ bought in past month.
+Price $59.99, 4.1 stars from 234 Amazon reviews, score 84. 3K+ bought in past month.
 
 Carry it to the patio or dinner table; it charges over USB-C.
 
@@ -281,7 +281,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0DQSB2B5H
 
 Govee Torchiere Floor Lamp Work with Matter, Alexa, RGBIC Standing Lamp
 
-Price $89.99, 4.4 stars from 289 Amazon reviews, score 76. 500+ bought in past month.
+Price $109.99, 4.4 stars from 289 Amazon reviews, score 76. 500+ bought in past month.
 
 A classic torchiere shape with three separately controlled light zones.
 
@@ -291,7 +291,7 @@ Pros:
 
 - 3 light zones
 - Matter certified
-- $89.99
+- $109.99
 
 Cons:
 
@@ -324,6 +324,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

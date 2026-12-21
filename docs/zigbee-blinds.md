@@ -2,7 +2,7 @@
 
 Zigbee shade motors and motorized blinds, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Zigbee; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-blinds.html  
 Data (JSON): https://themisreviews.com/zigbee-blinds.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-blinds.csv
 
 ## Quick answer
 
-Our top pick is the JaeJaes Smart roller shades 23" x 72" at $119.99, rated 4.2 stars from 97 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the JaeJaes Smart roller shades 23" x 72" at $119.99, rated 4.2 stars from 97 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (97 reviews). A ready-made roller shade that pairs to an Echo with no extra gateway.
 - Best Custom Shades: [Yoolax Motorized blackout shades (custom size)](https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1), $119.00, 4.4 stars (1,226 reviews). The most-reviewed custom shades here; choose the Zigbee motor at checkout.
-- Best Premium: [THIRDREALITY ZigBee Smart Blind (honeycomb)](https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1), $158.99, 4.0 stars (108 reviews). A complete blind, not a kit, that names more Zigbee hubs than anything else here.
+- Best Premium: [Graywind Motorized blackout roller shades](https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1), $148.99, 4.3 stars (69 reviews). Blackout roller shades with a 15-channel remote and a Zigbee motor option.
 
 We pulled the Zigbee blinds and roller shade motors on Amazon and scored them on rating, review volume, and features: retrofit fit, battery life, and remotes.
 
@@ -24,14 +24,14 @@ We pulled the Zigbee blinds and roller shade motors on Amazon and scored them on
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 97 | 91 | Best Overall |
 | 2 | [Yoolax Motorized blackout shades (custom size)](https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1) | $119.00 | 4.4 | 1226 | 87 | Best Custom Shades |
-| 3 | [THIRDREALITY ZigBee Smart Blind (honeycomb)](https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1) | $158.99 | 4.0 | 108 | 80 | Best Premium |
-| 4 | [Graywind Motorized blackout roller shades](https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1) | $148.99 | 4.3 | 69 | 80 |  |
+| 3 | [THIRDREALITY ZigBee Smart Blind (honeycomb)](https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1) | $118.99 | 4.0 | 108 | 80 |  |
+| 4 | [Graywind Motorized blackout roller shades](https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1) | $148.99 | 4.3 | 69 | 80 | Best Premium |
 | 5 | [SmartWings Z-Wave/Zigbee roller shades](https://www.amazon.com/dp/B0DCNTCKTK?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.9 | 11 | 76 |  |
 | 6 | [Sortfle 1.5" Zigbee blinds motor](https://www.amazon.com/dp/B0C6KP9SDR?tag=themisreviews-20&linkCode=ll1) | $99.79 | 4.4 | 44 | 69 |  |
 | 7 | [Rollerhouse AM22 Zigbee motor (32 mm)](https://www.amazon.com/dp/B0FRS2HHRV?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 9 | 59 |  |
 | 8 | [Sortfle AM22 Zigbee motor kit (1.25")](https://www.amazon.com/dp/B0DDCCVG3F?tag=themisreviews-20&linkCode=ll1) | $97.89 | 4.3 | 7 | 58 |  |
-| 9 | [TeFei AM25 Zigbee motor kit (1.5")](https://www.amazon.com/dp/B0FKBBWQPC?tag=themisreviews-20&linkCode=ll1) | $97.88 | 3.4 | 11 | 52 |  |
-| 10 | [TeFei AM25 Zigbee motor only](https://www.amazon.com/dp/B0GSR8294G?tag=themisreviews-20&linkCode=ll1) | $89.88 | 3.4 | 11 | 52 |  |
+| 9 | [TeFei AM25 Zigbee motor kit (1.5")](https://www.amazon.com/dp/B0FKBBWQPC?tag=themisreviews-20&linkCode=ll1) | $96.88 | 3.4 | 11 | 52 |  |
+| 10 | [TeFei AM25 Zigbee motor only](https://www.amazon.com/dp/B0GSR8294G?tag=themisreviews-20&linkCode=ll1) | $88.88 | 3.4 | 11 | 52 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -89,11 +89,11 @@ Specs: type: Custom-size blackout roller shade; power: Not stated in bullets; hu
 Buy on Amazon: https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-blinds.html#B07F817HJT
 
-### 3. THIRDREALITY ZigBee Smart Blind (honeycomb) (Best Premium)
+### 3. THIRDREALITY ZigBee Smart Blind (honeycomb)
 
 THIRDREALITY ZigBee Smart Blind, Motorized Blackout Cordless Honeycomb Shade with Remote, AA Battery Powered, 29 in. x 72 in., Beige/White
 
-Price $158.99, 4.0 stars from 108 Amazon reviews, score 80.
+Price $118.99, 4.0 stars from 108 Amazon reviews, score 80.
 
 A complete blind, not a kit, that names more Zigbee hubs than anything else here.
 
@@ -109,14 +109,14 @@ Cons:
 
 - 4.0 stars
 - Only 8 left at capture time
-- $158.99
+- $118.99
 
 Specs: type: Cordless blackout honeycomb blind; power: AA batteries; hub: Echo with Zigbee or any Zigbee 3.0 hub
 
 Buy on Amazon: https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-blinds.html#B09STSWQCB
 
-### 4. Graywind Motorized blackout roller shades
+### 4. Graywind Motorized blackout roller shades (Best Premium)
 
 Graywind Motorized Roller Shades, 100% Blackout, Cordless with Remote and Valance, Customized Size, Linen Beige
 
@@ -255,7 +255,7 @@ Review: https://themisreviews.com/zigbee-blinds.html#B0DDCCVG3F
 
 AM25 Zigbee Smart Blinds Motor for 1.5 in. Shade Tube, Type-C Rechargeable, 10 lb Load, Works with Alexa and Google Home
 
-Price $97.88, 3.4 stars from 11 Amazon reviews, score 52.
+Price $96.88, 3.4 stars from 11 Amazon reviews, score 52.
 
 A USB-C rechargeable AM25 motor for 1.5-inch roller, zebra, and Roman shades.
 
@@ -282,7 +282,7 @@ Review: https://themisreviews.com/zigbee-blinds.html#B0FKBBWQPC
 
 AM25 Zigbee Smart Blinds Motor Only for 1.5 in. Roller Tube, Rechargeable, Works with Alexa and Google Home (No Brackets/Remote)
 
-Price $89.88, 3.4 stars from 11 Amazon reviews, score 52.
+Price $88.88, 3.4 stars from 11 Amazon reviews, score 52.
 
 A drop-in replacement for a failed AM25 shade motor.
 
@@ -291,7 +291,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (Smart Life (Tuya Zigbee g
 Pros:
 
 - Reuse your existing fittings
-- $89.88
+- $88.88
 - Fits AM25 series
 
 Cons:
@@ -321,6 +321,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-21: New Best Premium: Graywind Motorized blackout roller shades. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

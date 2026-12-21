@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air purifiers",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08FJ678YK",
-    "name": "Levoit Core 200S-P",
-    "price": 58.97,
+    "asin": "B0C3QQMMRJ",
+    "name": "GoveeLife Smart Mini Air Purifier",
+    "price": 49.99,
     "rating": 4.7,
-    "reviews_count": 36717,
-    "reason": "A small, quiet bedroom purifier with app and voice control.",
-    "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 4039,
+    "reason": "A small bedroom purifier with app control, Alexa, and filter reminders.",
+    "amazon_url": "https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -70,11 +70,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B08FJ678YK",
-   "name": "Levoit Core 200S-P",
-   "price": 58.97,
-   "why": "Highest score (80) among the cheapest third of picks (up to $58.97 each): 4.7 stars from 36,717 reviews, $58.97.",
-   "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0C3QQMMRJ",
+   "name": "GoveeLife Smart Mini Air Purifier",
+   "price": 49.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $80.99 each): 4.7 stars from 4,039 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
@@ -189,7 +189,7 @@
    "name": "GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²",
    "brand": "GoveeLife",
    "model": "Smart Air Purifier (1046 sq. ft.)",
-   "price": 74.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 1266,
@@ -209,7 +209,7 @@
    "pros": [
     "4.7 stars",
     "Real-time air quality in the app",
-    "$74.99"
+    "$99.99"
    ],
    "cons": [
     "Alexa only",
@@ -329,14 +329,12 @@
    "name": "Levoit Core 200S-P Smart Air Purifier with Voice Control, 3-in-1 HEPA Filter, White",
    "brand": "Levoit",
    "model": "Core 200S-P",
-   "price": 58.97,
+   "price": 89.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 36717,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -353,7 +351,7 @@
    "pros": [
     "36,717 reviews, 4.7 stars",
     "27 dB",
-    "$58.97"
+    "$89.99"
    ],
    "cons": [
     "Small rooms",
@@ -380,12 +378,14 @@
    "name": "GoveeLife Smart Mini Air Purifier for Bedroom, with App & Alexa Control",
    "brand": "GoveeLife",
    "model": "Smart Mini Air Purifier",
-   "price": 34.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 4039,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -398,7 +398,7 @@
    "bought_last_month": "7K+ bought in past month",
    "verdict": "A small bedroom purifier with app control, Alexa, and filter reminders.",
    "pros": [
-    "$34.99",
+    "$49.99",
     "4.7 stars from 4,039 reviews",
     "Energy Star"
    ],
@@ -528,6 +528,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "New Best Budget: GoveeLife Smart Mini Air Purifier.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

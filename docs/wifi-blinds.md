@@ -2,7 +2,7 @@
 
 Motorized shades, blind kits, and curtain tracks with app and voice control, ranked.
 
-Data captured 2026-12-16 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-blinds.html  
 Data (JSON): https://themisreviews.com/wifi-blinds.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $139.99, rated 4.4 stars from 838 Amazon reviews (prices checked Dec 16, 2026).
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $139.99, rated 4.4 stars from 838 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (838 reviews). The easiest way to automate the horizontal blinds you already own.
 - Best Budget Motor: [Sortfle Wi-Fi tubular motor (1.5")](https://www.amazon.com/dp/B0CSFCCQC6?tag=themisreviews-20&linkCode=ll1), $79.88, 5.0 stars (9 reviews). A Wi-Fi roller motor that also takes a 433 MHz remote.
@@ -22,7 +22,7 @@ We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.4 | 838 | 85 | Best Overall |
-| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $116.77 | 4.2 | 76 | 84 |  |
+| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $260.99 | 4.2 | 76 | 84 |  |
 | 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.5 | 45 | 84 |  |
 | 4 | [Sortfle Wi-Fi tubular motor (1.5")](https://www.amazon.com/dp/B0CSFCCQC6?tag=themisreviews-20&linkCode=ll1) | $79.88 | 5.0 | 9 | 76 | Best Budget Motor |
 | 5 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.6 | 34 | 74 |  |
@@ -60,7 +60,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0BNHQJ95L
 
 Remac M1 Motorized Smart Electric Curtain Track with Remote 66"-114"
 
-Price $116.77, 4.2 stars from 76 Amazon reviews, score 84. 200+ bought in past month.
+Price $260.99, 4.2 stars from 76 Amazon reviews, score 84. 200+ bought in past month.
 
 A Matter curtain track that adds straight to Apple Home, Alexa, or Google.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $116.77
+- $260.99
 - Only 76 reviews
 - Replaces your curtain rod
 
@@ -181,6 +181,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: New Best Budget Motor: Sortfle Wi-Fi tubular motor (1.5"). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
