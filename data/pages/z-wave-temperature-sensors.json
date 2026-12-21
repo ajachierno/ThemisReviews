@@ -65,7 +65,7 @@
         "type": "overall"
       },
       "asin": "B0B3G9Z4LJ",
-      "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 136 reviews, $44.95."
+      "why": "Highest score on the page (80): 4.0 stars from 136 reviews, $44.95."
     },
     {
       "label": "Best Budget",
@@ -83,8 +83,8 @@
         "type": "feature",
         "key": "multi"
       },
-      "asin": "B09GDL6BGY",
-      "why": "Highest score of the picks that fit this award (86): 3.7 stars from 129 reviews, $46.95."
+      "asin": "B08XHZP7NV",
+      "why": "Highest score of the picks that fit this award (79): 3.8 stars from 115 reviews, $69.99."
     }
   ],
   "products": [
@@ -289,45 +289,6 @@
       "bought": "50+ bought in past month"
     },
     {
-      "asin": "B09GDL6BGY",
-      "brand": "Zooz",
-      "model": "Q Sensor ZSE11 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "long_range": true,
-        "measures": "Temperature, humidity, motion, light",
-        "power": "Batteries included or micro USB"
-      },
-      "features": {
-        "humidity": true,
-        "long_range": true,
-        "multi": true,
-        "usb_power": true
-      },
-      "verdict": "A four-in-one motion and climate sensor with Long Range and optional USB power.",
-      "pros": [
-        "Motion, temperature, humidity, and light",
-        "Batteries or micro USB",
-        "Adjustable mounting bracket"
-      ],
-      "cons": [
-        "3.7 stars",
-        "Many basic hubs can't display multisensors, per Zooz",
-        "Sold by a reseller"
-      ],
-      "name": "Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)",
-      "image": "https://m.media-amazon.com/images/I/41xURZEyPGL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-      "price": 46.95,
-      "rating": 3.7,
-      "reviews_count": 129,
-      "bought": null
-    },
-    {
       "asin": "B0DCL43CS2",
       "brand": "Zooz",
       "model": "ZSE70 Outdoor Motion Sensor",
@@ -363,7 +324,7 @@
       "image": "https://m.media-amazon.com/images/I/51IR72uL6bL._AC_SL1170_.jpg",
       "price": 47.95,
       "rating": 4.0,
-      "reviews_count": 66,
+      "reviews_count": 69,
       "bought": "100+ bought in past month"
     },
     {
@@ -404,7 +365,7 @@
       "price": 39.99,
       "rating": 3.8,
       "reviews_count": 41,
-      "bought": null
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [

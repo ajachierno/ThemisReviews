@@ -87,7 +87,7 @@
       "pros": [
         "Fingerprint reader, up to 50 prints",
         "Apple Home Key tap to unlock",
-        "2,630 reviews, 1K+ bought in the past month"
+        "2,638 reviews, 1K+ bought in the past month"
       ],
       "cons": [
         "Remote and voice features need an Aqara Zigbee hub",
@@ -131,41 +131,6 @@
       ]
     },
     {
-      "asin": "B09HZB4D71",
-      "brand": "Kwikset",
-      "model": "914 SmartCode (Zigbee 3.0)",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "type": "Deadbolt",
-        "entry": "Keypad, key",
-        "hub": "Any Zigbee panel or hub",
-        "rating": "Not listed",
-        "extras": "30-second auto lock, SmartKey"
-      },
-      "features": {
-        "auto_lock": true,
-        "retrofit": false,
-        "home_key": false
-      },
-      "verdict": "A keypad deadbolt with auto lock and SmartKey re-keying, on Zigbee 3.0.",
-      "pros": [
-        "30-second auto lock",
-        "Up to 30 user codes",
-        "SmartKey security, re-key it yourself"
-      ],
-      "cons": [
-        "3.8 stars",
-        "$170.37",
-        "Only 30 codes"
-      ]
-    },
-    {
       "asin": "B08XXVND8V",
       "name": "Kwikset 916 Touchscreen SmartCode Deadbolt with SmartKey and Zigbee 3.0, Satin Nickel",
       "brand": "Kwikset",
@@ -197,7 +162,7 @@
       ],
       "cons": [
         "4.0 stars",
-        "$214.11",
+        "$219.00",
         "Up to 30 user codes"
       ]
     }

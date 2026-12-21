@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Multisensors",
- "data_captured": "2026-12-14",
- "updated": "2026-12-13",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,18 +34,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the Zooz ZSE11 Q Sensor 800LR at $46.95, rated 3.7 stars from 129 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Aeotec MultiSensor 7 at $69.99, rated 3.8 stars from 115 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B09GDL6BGY",
-    "name": "Zooz ZSE11 Q Sensor 800LR",
-    "price": 46.95,
-    "rating": 3.7,
-    "reviews_count": 129,
-    "reason": "A Long Range 4-in-1 with an adjustable bracket.",
-    "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B08XHZP7NV",
+    "name": "Aeotec MultiSensor 7",
+    "price": 69.99,
+    "rating": 3.8,
+    "reviews_count": 115,
+    "reason": "The most readings in one Z-Wave sensor, and small enough for a ceiling light fitting.",
+    "amazon_url": "https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -53,70 +53,17 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B09GDL6BGY",
-   "name": "Zooz ZSE11 Q Sensor 800LR",
-   "price": 46.95,
-   "why": "Highest score on the page (81): 3.7 stars from 129 reviews, $46.95.",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B08XHZP7NV",
+   "name": "Aeotec MultiSensor 7",
+   "price": 69.99,
+   "why": "Highest score on the page (76): 3.8 stars from 115 reviews, $69.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
-   "asin": "B09GDL6BGY",
-   "name": "Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)",
-   "brand": "Zooz",
-   "model": "ZSE11 Q Sensor 800LR",
-   "price": 46.95,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 129,
-   "score": 81,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A Long Range 4-in-1 with an adjustable bracket.",
-   "pros": [
-    "800 Series Long Range",
-    "Battery or USB",
-    "Adjustable mount"
-   ],
-   "cons": [
-    "3.7 stars",
-    "Some basic hubs don't show all readings",
-    "$46.95"
-   ],
-   "specs": {
-    "senses": "Motion, temperature, humidity, light",
-    "power": "Batteries (included) or micro USB",
-    "series": "800 Series, Long Range"
-   },
-   "features": {
-    "readings": true,
-    "usb": true,
-    "lr": true,
-    "repeater": false
-   },
-   "image": "https://m.media-amazon.com/images/I/41xURZEyPGL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-multisensors.html#B09GDL6BGY"
-  },
-  {
-   "rank": 2,
    "asin": "B08XHZP7NV",
    "name": "Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor: Motion, Temperature, Light, Humidity, UV, Vibration",
    "brand": "Aeotec",
@@ -126,7 +73,9 @@
    "rating": 3.8,
    "reviews_count": 115,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -167,7 +116,7 @@
    "page_url": "https://themisreviews.com/z-wave-multisensors.html#B08XHZP7NV"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B00Q59PBZE",
    "name": "HomeSeer HSM200 Z-Wave Plus Motion, Temperature & Light Sensor, AC Powered, RGB LED Indicator",
    "brand": "HomeSeer",
@@ -218,7 +167,7 @@
    "page_url": "https://themisreviews.com/z-wave-multisensors.html#B00Q59PBZE"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0D47WR1S2",
    "name": "Aeotec TriSensor 8, 800 Series Z-Wave Motion, Temperature and Light Sensor, Long Range Capable",
    "brand": "Aeotec",
@@ -241,7 +190,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A cheaper 3-in-1 with Long Range for far corners of the house.",
    "pros": [
     "800 Series Long Range",
@@ -285,6 +234,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Dropped Zooz ZSE11 Q Sensor 800LR.",
+    "New Best Overall: Aeotec MultiSensor 7."
+   ]
+  },
   {
    "date": "2026-12-13",
    "notes": [

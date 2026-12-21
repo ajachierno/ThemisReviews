@@ -2,7 +2,7 @@
 
 The few in-wall switches that use Bluetooth, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Bluetooth; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Bluetooth; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-switches.html  
 Data (JSON): https://themisreviews.com/bluetooth-switches.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-switches.csv
 
 ## Quick answer
 
-Our top pick is the Avatar Controls Wi-Fi switch with Bluetooth remote at $22.99, rated 4.1 stars from 136 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Avatar Controls Wi-Fi switch with Bluetooth remote at $22.99, rated 4.1 stars from 135 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Avatar Controls Wi-Fi switch with Bluetooth remote](https://www.amazon.com/dp/B0DX7762RF?tag=themisreviews-20&linkCode=ll1), $22.99, 4.1 stars (136 reviews). A Wi-Fi switch with a Bluetooth fallback, so you can still control it from your phone when Wi-Fi is down.
+- Best Overall: [Avatar Controls Wi-Fi switch with Bluetooth remote](https://www.amazon.com/dp/B0DX7762RF?tag=themisreviews-20&linkCode=ll1), $22.99, 4.1 stars (135 reviews). A Wi-Fi switch with a Bluetooth fallback, so you can still control it from your phone when Wi-Fi is down.
 - Best Local-Only: [HAUZA BLE 2-button touch switch](https://www.amazon.com/dp/B0FBDR3HCC?tag=themisreviews-20&linkCode=ll1), $20.99, 4.1 stars (10 reviews). The only true Bluetooth wall switch we found. It controls two circuits locally and adds remote and voice features with Hauza's hub.
 
 Pure Bluetooth wall switches are rare. Most switches that list Bluetooth use it for setup or for a mesh alongside Wi-Fi. We pulled what's selling on Amazon and scored it on rating, review volume, and features. The list is short because the market is.
@@ -21,7 +21,7 @@ Pure Bluetooth wall switches are rare. Most switches that list Bluetooth use it 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Avatar Controls Wi-Fi switch with Bluetooth remote](https://www.amazon.com/dp/B0DX7762RF?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.1 | 136 | 83 | Best Overall |
+| 1 | [Avatar Controls Wi-Fi switch with Bluetooth remote](https://www.amazon.com/dp/B0DX7762RF?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.1 | 135 | 83 | Best Overall |
 | 2 | [GE Cync Smart paddle switch](https://www.amazon.com/dp/B07NWBD7YB?tag=themisreviews-20&linkCode=ll1) | $20.69 | 4.2 | 288 | 75 |  |
 | 3 | [HAUZA BLE 2-button touch switch](https://www.amazon.com/dp/B0FBDR3HCC?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.1 | 10 | 68 | Best Local-Only |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Avatar Controls Wi-Fi Smart Light Switch with Bluetooth Remote, Single Pole, Neutral Wire Required
 
-Price $22.99, 4.1 stars from 136 Amazon reviews, score 83. 200+ bought in past month.
+Price $22.99, 4.1 stars from 135 Amazon reviews, score 83. 200+ bought in past month.
 
 A Wi-Fi switch with a Bluetooth fallback, so you can still control it from your phone when Wi-Fi is down.
 
@@ -131,6 +131,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

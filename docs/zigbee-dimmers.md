@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 316 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Enbrighten Zigbee in-wall dimmer at $44.99, rated 3.9 stars from 315 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1), $44.99, 3.9 stars (316 reviews). The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.
+- Best Overall: [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1), $44.99, 3.9 stars (315 reviews). The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.
 - Skip: GLEDOPTO Triac touch dimmer. The listing has no product bullets at all, so there's no load rating, wiring requirement, or box size to check before you buy.
 
 In-wall Zigbee dimmers are uncommon in the US, so this list is short. It covers wall dimmers and dimmer modules that wire in behind an existing switch; we left out 0-10 V controllers. We scored them on rating, review volume, and features.
@@ -21,7 +21,7 @@ In-wall Zigbee dimmers are uncommon in the US, so this list is short. It covers 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 316 | 81 | Best Overall |
+| 1 | [Enbrighten Zigbee in-wall dimmer](https://www.amazon.com/dp/B08428GDS8?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 315 | 81 | Best Overall |
 | 2 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Enbrighten Zigbee In-Wall Smart Dimmer, Paddle, White or Light Almond
 
-Price $44.99, 3.9 stars from 316 Amazon reviews, score 81. 100+ bought in past month.
+Price $44.99, 3.9 stars from 315 Amazon reviews, score 81. 100+ bought in past month.
 
 The most-reviewed Zigbee dimmer we found. It pairs directly with Echo devices that have a Zigbee hub built in.
 
@@ -39,7 +39,7 @@ Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey 
 Pros:
 
 - Pairs with Echo Studio, Echo Show 10, and Echo Plus with no extra hub
-- 316 reviews, sold by Amazon
+- 315 reviews, sold by Amazon
 - Auto-detecting line and load terminals
 - Zigbee 3.0 without well-known network keys
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/zigbee-dimmers.html#B08428GDS8
 
 Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol
 
-Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 400+ bought in past month.
+Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 300+ bought in past month.
 
 A Zigbee or Thread dimmer that works without a neutral and lets you cap brightness to stop LED flicker.
 

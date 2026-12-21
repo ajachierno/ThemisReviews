@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-switches.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 217 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 219 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (217 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
+- Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (219 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
 - Best Budget: [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1), $39.99, 4.2 stars (70 reviews). Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.
 - Skip: Ecolink STLS2-ZWAVE5. Despite "Smart Switch" in the title, this isn't an in-wall switch. It's a battery-powered motor that clips over your existing toggle and flips it.
 
@@ -22,14 +22,14 @@ We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each lis
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) | $43.95 | 4.4 | 217 | 95 | Best Overall |
+| 1 | [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) | $43.95 | 4.4 | 219 | 95 | Best Overall |
 | 2 | [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 70 | 87 | Best Budget |
-| 3 | [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 99 | 86 |  |
-| 4 | [Enbrighten 800 Series LR toggle](https://www.amazon.com/dp/B0G1N7R29W?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 50 | 85 |  |
+| 3 | [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 101 | 86 |  |
+| 4 | [Enbrighten 800 Series LR toggle](https://www.amazon.com/dp/B0G1N7R29W?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 51 | 86 |  |
 | 5 | [Zooz ZEN75 800LR](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.5 | 18 | 82 |  |
 | 6 | [Zooz ZEN30 800LR Double Switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 335 | 81 |  |
-| 7 | [Leviton ZW15S-1RW](https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1) | $39.90 | 4.4 | 165 | 69 |  |
-| 8 | [Enbrighten On/Off toggle (Z-Wave Plus)](https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 245 | 67 |  |
+| 7 | [Leviton ZW15S-1RW](https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1) | $39.90 | 4.5 | 169 | 70 |  |
+| 8 | [Enbrighten On/Off toggle (Z-Wave Plus)](https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 246 | 67 |  |
 | 9 | [Eaton RF9601DW](https://www.amazon.com/dp/B07NLVFL2Q?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.6 | 89 | 67 |  |
 | 10 | [HomeSeer WS300](https://www.amazon.com/dp/B0FQPKFWNH?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.6 | 18 | 65 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz ZEN76 800LR Z-Wave Long Range S2 On/Off Switch, White, Works with Regular 3-Way Switches
 
-Price $43.95, 4.4 stars from 217 Amazon reviews, score 95. 400+ bought in past month.
+Price $43.95, 4.4 stars from 219 Amazon reviews, score 95. 400+ bought in past month.
 
 The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
 
@@ -97,7 +97,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0GHZN4M22
 
 UltraPro Z-Wave Long Range On/Off Switch, 800 Series, Paddle, 1 Pack
 
-Price $24.99, 3.9 stars from 99 Amazon reviews, score 86. 100+ bought in past month.
+Price $24.99, 3.9 stars from 101 Amazon reviews, score 86. 100+ bought in past month.
 
 The cheapest way into 800 Series Long Range. Flying leads make it easy to connect with wire nuts.
 
@@ -125,7 +125,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0FX3CTLW2
 
 Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Toggle
 
-Price $39.99, 4.2 stars from 50 Amazon reviews, score 85. 400+ bought in past month.
+Price $39.99, 4.3 stars from 51 Amazon reviews, score 86. 400+ bought in past month.
 
 The same Long Range switch in a toggle, for rooms where a paddle would look out of place.
 
@@ -212,7 +212,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0846CJTRN
 
 Leviton Decora Smart Switch, Z-Wave 800 Series, ZW15S-1RW, White
 
-Price $39.90, 4.4 stars from 165 Amazon reviews, score 69. 500+ bought in past month.
+Price $39.90, 4.5 stars from 169 Amazon reviews, score 70. 500+ bought in past month.
 
 A solid, name-brand 800 Series switch that's rated for fans and motors as well as lights. It's sold and shipped by Amazon.
 
@@ -240,7 +240,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0D2DRSXC1
 
 Enbrighten Z-Wave On/Off Switch, Toggle, Light Almond, 1 Pack
 
-Price $19.99, 4.1 stars from 245 Amazon reviews, score 67.
+Price $19.99, 4.1 stars from 246 Amazon reviews, score 67. 50+ bought in past month.
 
 An older, cheaper Z-Wave Plus switch that still repeats signal and works with every Z-Wave hub. Fine for a basic single-pole circuit.
 

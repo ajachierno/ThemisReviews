@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,630 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,638 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Aqara Smart Lock U100",
     "price": 124.99,
     "rating": 4.1,
-    "reviews_count": 2630,
+    "reviews_count": 2638,
     "reason": "The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.",
     "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B0BZSD2L1W",
    "name": "Aqara Smart Lock U100",
    "price": 124.99,
-   "why": "Highest score on the page (84): 4.1 stars from 2,630 reviews, $124.99.",
+   "why": "Highest score on the page (84): 4.1 stars from 2,638 reviews, $124.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -88,7 +88,7 @@
    "price": 124.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2630,
+   "reviews_count": 2638,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -109,7 +109,7 @@
    "pros": [
     "Fingerprint reader, up to 50 prints",
     "Apple Home Key tap to unlock",
-    "2,630 reviews, 1K+ bought in the past month"
+    "2,638 reviews, 1K+ bought in the past month"
    ],
    "cons": [
     "Remote and voice features need an Aqara Zigbee hub",
@@ -134,64 +134,11 @@
   },
   {
    "rank": 2,
-   "asin": "B09HZB4D71",
-   "name": "Kwikset 914 Contemporary Keypad SmartCode Electronic Deadbolt Smart Lock featuring SmartKey Security and ZigBee 3.0 Technology in Matte Black",
-   "brand": "Kwikset",
-   "model": "914 SmartCode (Zigbee 3.0)",
-   "price": 170.37,
-   "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 108,
-   "score": 70,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A keypad deadbolt with auto lock and SmartKey re-keying, on Zigbee 3.0.",
-   "pros": [
-    "30-second auto lock",
-    "Up to 30 user codes",
-    "SmartKey security, re-key it yourself"
-   ],
-   "cons": [
-    "3.8 stars",
-    "$170.37",
-    "Only 30 codes"
-   ],
-   "specs": {
-    "type": "Deadbolt",
-    "entry": "Keypad, key",
-    "hub": "Any Zigbee panel or hub",
-    "rating": "Not listed",
-    "extras": "30-second auto lock, SmartKey"
-   },
-   "features": {
-    "auto_lock": true,
-    "retrofit": false,
-    "home_key": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51ErYJww9zL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09HZB4D71?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-locks.html#B09HZB4D71"
-  },
-  {
-   "rank": 3,
    "asin": "B08XXVND8V",
    "name": "Kwikset 916 Touchscreen SmartCode Deadbolt with SmartKey and Zigbee 3.0, Satin Nickel",
    "brand": "Kwikset",
    "model": "916 SmartCode (Zigbee 3.0)",
-   "price": 214.11,
+   "price": 219.0,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 139,
@@ -219,7 +166,7 @@
    ],
    "cons": [
     "4.0 stars",
-    "$214.11",
+    "$219.00",
     "Up to 30 user codes"
    ],
    "specs": {
@@ -239,7 +186,7 @@
    "page_url": "https://themisreviews.com/zigbee-locks.html#B08XXVND8V"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B09HYYZH6R",
    "name": "Kwikset Convert Zigbee 3.0 Electronic Smart Lock Conversion Kit in Satin Nickel",
    "brand": "Kwikset",
@@ -313,7 +260,8 @@
   {
    "date": "2026-12-21",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Kwikset 914 SmartCode (Zigbee 3.0)."
    ]
   },
   {

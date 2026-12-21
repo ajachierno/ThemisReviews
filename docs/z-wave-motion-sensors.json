@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best Multi-Sensor",
-    "asin": "B09GDL6BGY",
-    "name": "Zooz ZSE11 Q Sensor 800LR",
-    "price": 46.95,
-    "rating": 3.7,
-    "reviews_count": 129,
-    "reason": "A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.",
-    "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0DCL43CS2",
+    "name": "Zooz ZSE70 outdoor/indoor",
+    "price": 47.95,
+    "rating": 4.0,
+    "reviews_count": 69,
+    "reason": "A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.",
+    "amazon_url": "https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -65,76 +65,22 @@
    "asin": "B07FHL7J11",
    "name": "Zooz ZSE18 800LR",
    "price": 37.95,
-   "why": "Highest score (83) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 272 reviews, $37.95.",
+   "why": "Highest score on the page (83): 4.1 stars from 272 reviews, $37.95.",
    "amazon_url": "https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Sensor",
-   "asin": "B09GDL6BGY",
-   "name": "Zooz ZSE11 Q Sensor 800LR",
-   "price": 46.95,
-   "why": "Highest score of the picks that fit this award (86): 3.7 stars from 129 reviews, $46.95.",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DCL43CS2",
+   "name": "Zooz ZSE70 outdoor/indoor",
+   "price": 47.95,
+   "why": "Highest score of the picks that fit this award (78): 4.0 stars from 69 reviews, $47.95.",
+   "amazon_url": "https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
-   "asin": "B09GDL6BGY",
-   "name": "Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)",
-   "brand": "Zooz",
-   "model": "ZSE11 Q Sensor 800LR",
-   "price": 46.95,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 129,
-   "score": 86,
-   "awards": [
-    "Best Multi-Sensor"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.",
-   "pros": [
-    "Motion, temperature, humidity, and light",
-    "Adjustable bracket",
-    "Batteries included, or USB power"
-   ],
-   "cons": [
-    "3.7 stars",
-    "SmartThings needs a custom Edge driver",
-    "Basic Z-Wave hubs may not show all readings"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "power": "Batteries (included) or micro USB",
-    "extras": "Temperature, humidity, light",
-    "location": "Indoor",
-    "pets": "Not listed"
-   },
-   "features": {
-    "long_range": true,
-    "extra_sensors": true,
-    "usb_power": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41xURZEyPGL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B09GDL6BGY"
-  },
-  {
-   "rank": 2,
    "asin": "B07FHL7J11",
    "name": "Zooz 800 Series Z-Wave Long Range S2 Motion Sensor ZSE18 800LR with Magnetic Mount, Works with Z-Box, Hubitat, and Home Assistant",
    "brand": "Zooz",
@@ -187,6 +133,61 @@
    "image": "https://m.media-amazon.com/images/I/51IfGq5MbsL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B07FHL7J11"
+  },
+  {
+   "rank": 2,
+   "asin": "B0DCL43CS2",
+   "name": "Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range",
+   "brand": "Zooz",
+   "model": "ZSE70 outdoor/indoor",
+   "price": 47.95,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 69,
+   "score": 78,
+   "awards": [
+    "Best Multi-Sensor"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.",
+   "pros": [
+    "Indoor or outdoor",
+    "30 ft detection radius",
+    "Temperature and light readings",
+    "Long Range"
+   ],
+   "cons": [
+    "Only works with open Z-Wave hubs, not alarm panels",
+    "SmartThings and Hubitat need a custom driver",
+    "4.0 stars"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "power": "2 CR123A or 12 V supply",
+    "extras": "Temperature, light",
+    "location": "Indoor or outdoor",
+    "pets": "Not listed"
+   },
+   "features": {
+    "long_range": true,
+    "extra_sensors": true,
+    "usb_power": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51IR72uL6bL._AC_SL1170_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B0DCL43CS2"
   },
   {
    "rank": 3,
@@ -243,59 +244,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0DCL43CS2",
-   "name": "Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range",
-   "brand": "Zooz",
-   "model": "ZSE70 outdoor/indoor",
-   "price": 47.95,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 66,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.",
-   "pros": [
-    "Indoor or outdoor",
-    "30 ft detection radius",
-    "Temperature and light readings",
-    "Long Range"
-   ],
-   "cons": [
-    "Only works with open Z-Wave hubs, not alarm panels",
-    "SmartThings and Hubitat need a custom driver",
-    "4.0 stars"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "power": "2 CR123A or 12 V supply",
-    "extras": "Temperature, light",
-    "location": "Indoor or outdoor",
-    "pets": "Not listed"
-   },
-   "features": {
-    "long_range": true,
-    "extra_sensors": true,
-    "usb_power": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51IR72uL6bL._AC_SL1170_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B0DCL43CS2"
-  },
-  {
-   "rank": 5,
    "asin": "B00Q59PBZE",
    "name": "HomeSeer HSM200 Z-Wave Plus Motion, Temperature and Light Sensor, AC Powered, RGB LED Indicator",
    "brand": "HomeSeer",
@@ -347,7 +295,7 @@
    "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B00Q59PBZE"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B08XHZP7NV",
    "name": "Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor (Motion, Temperature, Light, Humidity, UV, Vibration), Gen7",
    "brand": "Aeotec",
@@ -399,12 +347,12 @@
    "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B08XHZP7NV"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B01MQXXG0I",
    "name": "Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)",
    "brand": "Ecolink",
    "model": "PIRZWAVE2.5-ECO",
-   "price": 32.59,
+   "price": 32.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 693,
@@ -452,12 +400,12 @@
    "page_url": "https://themisreviews.com/z-wave-motion-sensors.html#B01MQXXG0I"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B00FB1TBKS",
    "name": "Ecolink Intelligent Technology Z-Wave Pet Immunity Motion Detector with Pet Immunity, White (PIRZWAVE2-ECO)",
    "brand": "Ecolink",
    "model": "PIRZWAVE2-ECO",
-   "price": 34.0,
+   "price": 33.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 409,
@@ -480,7 +428,7 @@
    "pros": [
     "Pet immunity up to 55 lbs",
     "Flush and corner brackets included",
-    "$34.00"
+    "$33.99"
    ],
    "cons": [
     "Only 1 left in stock at capture time",
@@ -520,6 +468,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Dropped Zooz ZSE11 Q Sensor 800LR.",
+    "New Best Multi-Sensor: Zooz ZSE70 outdoor/indoor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

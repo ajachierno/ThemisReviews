@@ -2,7 +2,7 @@
 
 Every Z-Wave thermostat we found on Amazon, ranked.
 
-Data captured 2026-12-13 from Amazon listings; protocol: Z-Wave; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-thermostats.html  
 Data (JSON): https://themisreviews.com/z-wave-thermostats.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the Honeywell T6 Pro Z-Wave (TH6320ZW2003) at $142.99, rated 4.2 stars from 725 Amazon reviews (prices checked Dec 13, 2026).
+Our top pick is the Honeywell T6 Pro Z-Wave (TH6320ZW2003) at $142.99, rated 4.2 stars from 725 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1), $142.99, 4.2 stars (725 reviews). The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.
 
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Honeywell TH6320ZW2003 T6 Pro Series Z-Wave Stat Thermostat &, Smart Home
 
-Price $142.99, 4.2 stars from 725 Amazon reviews, score 80. 100+ bought in past month.
+Price $142.99, 4.2 stars from 725 Amazon reviews, score 80. 200+ bought in past month.
 
 The standard Z-Wave thermostat, widely used with Z-Wave hubs and alarm systems.
 
@@ -40,7 +40,7 @@ Pros:
 
 - 725 reviews at 4.2 stars
 - Works with most Z-Wave controllers
-- 100+ bought in the past month
+- 200+ bought in the past month
 
 Cons:
 

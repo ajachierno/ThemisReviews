@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/wifi-ceiling-lights.json",
  "csv_url": "https://themisreviews.com/wifi-ceiling-lights.csv",
  "slug": "wifi-ceiling-lights",
- "title": "The 10 Best Smart Recessed Lights",
+ "title": "The Best Smart Recessed Lights",
  "subtitle": "Wi-Fi recessed downlights and canless wafer lights, ranked.",
  "intro": "We pulled the smart recessed lights on Amazon and scored them on rating, review volume, and features: color and tunable white, pack size, and voice control.",
  "protocol": {
@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Ceiling lights",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.4 stars from 425 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.4 stars from 425 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -74,7 +74,7 @@
    "asin": "B0GT7N35QM",
    "name": "Philips Smart Retrofit Downlight 5/6-inch (WiZ)",
    "price": 79.93,
-   "why": "Highest score (84) among the cheapest third of picks (up to $23.70 each): 4.5 stars from 39 reviews, $79.93.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $19.98 each): 4.5 stars from 39 reviews, $79.93.",
    "amazon_url": "https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -444,55 +444,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0BF5KVM11",
-   "name": "HALO RL LED Recessed Lighting 5/6 in Smart WiFi RGBWW Canless ceiling Light",
-   "brand": "HALO",
-   "model": "RL 5/6-inch (WiZ)",
-   "price": 23.7,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 199,
-   "score": 81,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "WiZ app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A cheap retrofit light with WiZ SpaceSense, which can switch it on when someone walks in.",
-   "pros": [
-    "$23.70",
-    "SpaceSense motion detection",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "600 lm",
-    "Voice assistants are cut off in the bullets",
-    "Sold singly"
-   ],
-   "specs": {
-    "size": "5/6 in retrofit",
-    "pack": "Single",
-    "brightness": "600 lm",
-    "color": "RGBWW"
-   },
-   "features": {
-    "color": true,
-    "ha": true,
-    "google": false,
-    "matter": false
-   },
-   "image": "https://m.media-amazon.com/images/I/41L+pDknVjL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0BF5KVM11?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ceiling-lights.html#B0BF5KVM11"
-  },
-  {
-   "rank": 9,
    "asin": "B0F3BKBNVZ",
    "name": "Feit Electric 5/6in Smart Recessed Downlights, 75W Eq, 1000 Lumens, 3 Pack",
    "brand": "Feit Electric",
@@ -542,15 +493,15 @@
    "page_url": "https://themisreviews.com/wifi-ceiling-lights.html#B0F3BKBNVZ"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0DHZTHKJJ",
-   "name": "Amazon Basics Smart Recessed 5/6 Inch Downlight, Color Changing, Works with Alexa only, 2.4GHz WiFi, 1 Pack",
+   "name": "Amazon Basics Smart Recessed 5/6 Inch Downlight",
    "brand": "Amazon Basics",
    "model": "Smart Recessed Downlight 5/6-inch",
    "price": 16.79,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 133,
+   "rating": 4.3,
+   "reviews_count": 134,
    "score": 66,
    "awards": [],
    "works_with": [
@@ -572,7 +523,7 @@
    "cons": [
     "Works only with Alexa",
     "16 preset colors",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "size": "5/6 in retrofit",
@@ -607,6 +558,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Dropped HALO RL 5/6-inch (WiZ).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

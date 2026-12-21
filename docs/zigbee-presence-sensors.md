@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 295 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the SONOFF SNZB-06P24 at $22.41, rated 4.0 stars from 299 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $22.41, 4.0 stars (295 reviews). Detects breathing-level movement and lets you set up to seven zones.
-- Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,122 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
-- Best for Aqara Homes: [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (525 reviews). Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
+- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $22.41, 4.0 stars (299 reviews). Detects breathing-level movement and lets you set up to seven zones.
+- Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,127 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
+- Best for Aqara Homes: [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (527 reviews). Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
 
 We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating, review volume, and features: radar band, light sensing, and open Zigbee 3.0 pairing.
 
@@ -22,14 +22,14 @@ We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $22.41 | 4.0 | 295 | 86 | Best Overall |
-| 2 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1122 | 81 | Best Battery-Powered |
-| 3 | [SONOFF SNZB-06P](https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1) | $16.11 | 4.0 | 556 | 80 |  |
-| 4 | [Haozee Zigbee presence sensor](https://www.amazon.com/dp/B0GY3ZBWFL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.8 | 63 | 75 |  |
-| 5 | [THIRDREALITY Presence Sensor R3](https://www.amazon.com/dp/B0GJZ3B7WY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.3 | 75 | 72 |  |
-| 6 | [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.0 | 525 | 66 | Best for Aqara Homes |
-| 7 | [WenzhiIoT 5.8 GHz Zigbee presence sensor](https://www.amazon.com/dp/B0D8Y63LGN?tag=themisreviews-20&linkCode=ll1) | $15.99 | 3.8 | 51 | 63 |  |
-| 8 | [THIRDREALITY Presence Sensor R2](https://www.amazon.com/dp/B0GWM6YVQL?tag=themisreviews-20&linkCode=ll1) | $31.99 | 3.3 | 25 | 61 |  |
+| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $22.41 | 4.0 | 299 | 86 | Best Overall |
+| 2 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1127 | 81 | Best Battery-Powered |
+| 3 | [SONOFF SNZB-06P](https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1) | $16.11 | 4.0 | 558 | 80 |  |
+| 4 | [Haozee Zigbee presence sensor](https://www.amazon.com/dp/B0GY3ZBWFL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.8 | 64 | 75 |  |
+| 5 | [THIRDREALITY Presence Sensor R3](https://www.amazon.com/dp/B0GJZ3B7WY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.4 | 79 | 73 |  |
+| 6 | [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.0 | 527 | 66 | Best for Aqara Homes |
+| 7 | [WenzhiIoT 5.8 GHz Zigbee presence sensor](https://www.amazon.com/dp/B0D8Y63LGN?tag=themisreviews-20&linkCode=ll1) | $15.99 | 3.8 | 52 | 63 |  |
+| 8 | [THIRDREALITY Presence Sensor R2](https://www.amazon.com/dp/B0GWM6YVQL?tag=themisreviews-20&linkCode=ll1) | $31.99 | 3.4 | 26 | 62 |  |
 | 9 | [Blindsmart Battery Zigbee presence sensor](https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.9 | 28 | 59 |  |
 | 10 | [PersianCat Zigbee mmWave presence sensor](https://www.amazon.com/dp/B0GYJ3LQ5W?tag=themisreviews-20&linkCode=ll1) | $18.99 | 3.2 | 20 | 54 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF SNZB-06P24 Zigbee Presence Sensor, 24GHz mmWave and Light Sensor, Zone Positioning, USB-C Powered, Hub Required
 
-Price $22.41, 4.0 stars from 295 Amazon reviews, score 86. 400+ bought in past month.
+Price $22.41, 4.0 stars from 299 Amazon reviews, score 86. 400+ bought in past month.
 
 Detects breathing-level movement and lets you set up to seven zones.
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0GZVPQQRX
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $39.99, 3.6 stars from 1122 Amazon reviews, score 81. 3K+ bought in past month.
+Price $39.99, 3.6 stars from 1127 Amazon reviews, score 81. 3K+ bought in past month.
 
 A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0FG2MD3YP
 
 SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with 5.8GHZ cmWave Radar, Requires ZigBee Bridge (1-Pack)
 
-Price $16.11, 4.0 stars from 556 Amazon reviews, score 80. 500+ bought in past month.
+Price $16.11, 4.0 stars from 558 Amazon reviews, score 80. 500+ bought in past month.
 
 The best cheap presence sensor: detects people sitting still and only turns lights on when it's dark.
 
@@ -123,7 +123,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0CNGKFG9Y
 
 Zigbee Presence Sensor, Built-in Temperature, Humidity and Light Sensor
 
-Price $29.99, 3.8 stars from 63 Amazon reviews, score 75. 50+ bought in past month.
+Price $29.99, 3.8 stars from 64 Amazon reviews, score 75. 50+ bought in past month.
 
 A 3-in-1 presence sensor built with Home Assistant users in mind.
 
@@ -138,7 +138,7 @@ Pros:
 Cons:
 
 - 3.8 stars
-- Only 63 reviews
+- Only 64 reviews
 - Power source isn't in the bullets
 
 Specs: radar: 24 GHz mmWave; power: Not stated in bullets; extras: Temperature, humidity, light; hub: Zigbee hub
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0GY3ZBWFL
 
 THIRDREALITY Smart Presence Sensor R3, 60GHz mmWave Radar, USB-C Powered, RGB Light, Illumination Sensor, Zigbee Repeater
 
-Price $37.99, 3.3 stars from 75 Amazon reviews, score 72. 300+ bought in past month.
+Price $37.99, 3.4 stars from 79 Amazon reviews, score 73. 300+ bought in past month.
 
 A 60 GHz sensor with an RGB light that can show status or act as a night light.
 
@@ -164,8 +164,8 @@ Pros:
 
 Cons:
 
-- 3.3 stars
-- Only 75 reviews
+- 3.4 stars
+- Only 79 reviews
 - $37.99
 
 Specs: radar: 60 GHz mmWave; power: USB-C; extras: Light, RGB status light; hub: Zigbee hub
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0GJZ3B7WY
 
 Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor
 
-Price $39.99, 4.0 stars from 525 Amazon reviews, score 66. 100+ bought in past month.
+Price $39.99, 4.0 stars from 527 Amazon reviews, score 66. 100+ bought in past month.
 
 Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0D5QPH3T6
 
 WenzhiIoT Zigbee mmWave Presence Sensor, 5.8 GHz Radar with Luminance and Distance Tuning, Tuya Smart Life, Home Assistant
 
-Price $15.99, 3.8 stars from 51 Amazon reviews, score 63.
+Price $15.99, 3.8 stars from 52 Amazon reviews, score 63.
 
 A cheap Tuya presence sensor with adjustable range up to 9.5 m.
 
@@ -219,7 +219,7 @@ Pros:
 Cons:
 
 - 3.8 stars
-- Only 51 reviews
+- Only 52 reviews
 - Tuya app
 
 Specs: radar: 5.8 GHz; power: Not stated in bullets; extras: Light, distance; hub: Tuya Zigbee hub
@@ -231,7 +231,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0D8Y63LGN
 
 THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings
 
-Price $31.99, 3.3 stars from 25 Amazon reviews, score 61. 200+ bought in past month.
+Price $31.99, 3.4 stars from 26 Amazon reviews, score 62. 100+ bought in past month.
 
 A battery-powered mmWave sensor that names ZHA, Zigbee2MQTT, SmartThings, and Homey.
 
@@ -245,7 +245,7 @@ Pros:
 
 Cons:
 
-- 3.3 stars from 25 reviews
+- 3.4 stars from 26 reviews
 - No light sensor
 - $31.99
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0H5CLBGWV
 
 Zigbee Human Presence Sensor, Millimeter Wave Radar, Detects Stationary People, Works with Home Assistant, SmartThings, Hubitat or Echo
 
-Price $18.99, 3.2 stars from 20 Amazon reviews, score 54. 50+ bought in past month.
+Price $18.99, 3.2 stars from 20 Amazon reviews, score 54.
 
 A generic Zigbee presence sensor that names Echo, SmartThings, Home Assistant, and Hubitat.
 

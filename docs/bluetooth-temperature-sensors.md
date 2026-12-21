@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 48,930 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 48,963 Amazon reviews (prices checked Dec 21, 2026).
 
-- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (48,930 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
+- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (48,963 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
 We pulled the Bluetooth temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: displays, range, and how easily Home Assistant can read them with a Bluetooth adapter or proxy.
 
@@ -20,16 +20,16 @@ We pulled the Bluetooth temperature and humidity sensors selling on Amazon and s
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 48930 | 96 | Best Overall |
-| 2 | [Govee H5100 (3-pack)](https://www.amazon.com/dp/B09DPCW47P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 1071 | 95 |  |
-| 3 | [Govee H5074](https://www.amazon.com/dp/B07R586J37?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 13402 | 87 |  |
-| 4 | [SwitchBot Indoor/Outdoor Thermo-Hygrometer (3-pack)](https://www.amazon.com/dp/B0BVZC9Q31?tag=themisreviews-20&linkCode=ll1) | $27.29 | 4.2 | 10520 | 87 |  |
-| 5 | [SensorPush HT.w](https://www.amazon.com/dp/B08PKWPKM2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.6 | 1692 | 84 |  |
+| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 48963 | 96 | Best Overall |
+| 2 | [Govee H5100 (3-pack)](https://www.amazon.com/dp/B09DPCW47P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 1073 | 95 |  |
+| 3 | [Govee H5074](https://www.amazon.com/dp/B07R586J37?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 13406 | 87 |  |
+| 4 | [SwitchBot Indoor/Outdoor Thermo-Hygrometer (3-pack)](https://www.amazon.com/dp/B0BVZC9Q31?tag=themisreviews-20&linkCode=ll1) | $27.29 | 4.2 | 10569 | 87 |  |
+| 5 | [SensorPush HT.w](https://www.amazon.com/dp/B08PKWPKM2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.6 | 1694 | 84 |  |
 | 6 | [SensorPush HTP.xw](https://www.amazon.com/dp/B08PKVRJJX?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.6 | 1033 | 84 |  |
 | 7 | [Inkbird IBS-TH1 Plus](https://www.amazon.com/dp/B07DQNFJVL?tag=themisreviews-20&linkCode=ll1) | $35.99 | 3.8 | 351 | 83 |  |
-| 8 | [TempPro TempAir (backlit)](https://www.amazon.com/dp/B0CQLD3TXR?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 1958 | 80 |  |
-| 9 | [TempPro TempAir](https://www.amazon.com/dp/B0DFWJSYLM?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 982 | 80 |  |
-| 10 | [Elitech GSP-6 dual probe](https://www.amazon.com/dp/B01H3669T4?tag=themisreviews-20&linkCode=ll1) | $35.09 | 4.1 | 393 | 72 |  |
+| 8 | [TempPro TempAir (backlit)](https://www.amazon.com/dp/B0CQLD3TXR?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 1966 | 80 |  |
+| 9 | [TempPro TempAir](https://www.amazon.com/dp/B0DFWJSYLM?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.3 | 997 | 80 |  |
+| 10 | [Elitech GSP-6 dual probe](https://www.amazon.com/dp/B01H3669T4?tag=themisreviews-20&linkCode=ll1) | $35.09 | 4.1 | 394 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control
 
-Price $12.99, 4.5 stars from 48930 Amazon reviews, score 96. 10K+ bought in past month.
+Price $12.99, 4.5 stars from 48963 Amazon reviews, score 96. 10K+ bought in past month.
 
 The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
@@ -46,7 +46,7 @@ Works with: Home Assistant (Govee Home app)
 Pros:
 
 - $12.99
-- 48,930 reviews, 10K+ bought in the past month
+- 48,963 reviews, 10K+ bought in the past month
 - 3 in. LCD with min/max and comfort indicator
 - Official Home Assistant support
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B07Y36FWTT
 
 Govee Hygrometer Thermometer 3 Pack H5100, Mini Bluetooth Humidity Sensor
 
-Price $31.99, 4.4 stars from 1071 Amazon reviews, score 95. 600+ bought in past month.
+Price $31.99, 4.4 stars from 1073 Amazon reviews, score 95. 600+ bought in past month.
 
 Three palm-sized sensors that can go online later with Govee's Wi-Fi gateway.
 
@@ -81,7 +81,7 @@ Cons:
 
 - Gateway sold separately
 - Small screen
-- Only 1,071 reviews
+- Only 1,073 reviews
 
 Specs: display: Small LCD; accuracy: ±0.54°F; range: Not stated; extras: Works with Govee H5151 Wi-Fi gateway; pack: 3 sensors
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B09DPCW47P
 
 Govee Smart Bluetooth Thermometer Hygrometer H5074, Mini Humidity Sensor
 
-Price $12.99, 4.3 stars from 13402 Amazon reviews, score 87. 4K+ bought in past month.
+Price $12.99, 4.3 stars from 13406 Amazon reviews, score 87. 4K+ bought in past month.
 
 A tiny sensor for drawers, cases, and closets, with 20 days of storage on board.
 
@@ -103,7 +103,7 @@ Pros:
 - Very small
 - 262 ft. range in the open
 - 20 days of on-board data
-- 13,402 reviews
+- 13,406 reviews
 
 Cons:
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B07R586J37
 
 SwitchBot IP65 Indoor/Outdoor Thermo-Hygrometer, 3-Pack, Bluetooth, 2-Year Battery Life
 
-Price $27.29, 4.2 stars from 10520 Amazon reviews, score 87. 900+ bought in past month.
+Price $27.29, 4.2 stars from 10569 Amazon reviews, score 87. 1K+ bought in past month.
 
 Three weatherproof sensors with the best stated accuracy and range here.
 
@@ -131,7 +131,7 @@ Pros:
 - IP65 for outdoors, fridges, and freezers
 - ±0.36°F and ±1.8% RH
 - 394 ft. Bluetooth range
-- 10,520 reviews
+- 10,569 reviews
 
 Cons:
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B0BVZC9Q31
 
 HT.w Temperature & Humidity Sensor, Water Resistant, Bluetooth
 
-Price $69.99, 4.6 stars from 1692 Amazon reviews, score 84. 1K+ bought in past month.
+Price $69.99, 4.6 stars from 1694 Amazon reviews, score 84. 1K+ bought in past month.
 
 A water-resistant logger with 45 days of on-board memory, popular for cigars, instruments, and grow rooms.
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B08PKWPKM2
 
 HTP.xw Temperature, Humidity & Barometric Pressure, Bluetooth
 
-Price $89.99, 4.6 stars from 1033 Amazon reviews, score 84. 400+ bought in past month.
+Price $89.99, 4.6 stars from 1033 Amazon reviews, score 84. 500+ bought in past month.
 
 SensorPush's top sensor, adding barometric pressure to temperature and humidity.
 
@@ -186,7 +186,7 @@ Pros:
 
 - Adds barometric pressure
 - On-board logging plus unlimited app history
-- 4.6 stars, 400+ bought in the past month
+- 4.6 stars, 500+ bought in the past month
 
 Cons:
 
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B07DQNFJVL
 
 TempPro TempAir Bluetooth Hygrometer Thermometer for Greenhouse Up to 260ft
 
-Price $14.99, 4.3 stars from 1958 Amazon reviews, score 80. 5K+ bought in past month.
+Price $14.99, 4.3 stars from 1966 Amazon reviews, score 80. 5K+ bought in past month.
 
 A backlit sensor whose app stores two years of data and doesn't need an account.
 
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B0CQLD3TXR
 
 TempPro TempAir Bluetooth Thermometer Hygrometer, 260 ft Temperature Sensor
 
-Price $12.99, 4.3 stars from 982 Amazon reviews, score 80. 900+ bought in past month.
+Price $12.99, 4.3 stars from 997 Amazon reviews, score 80. 900+ bought in past month.
 
 A cheap, accurate sensor with two years of data logging.
 
@@ -268,7 +268,7 @@ Pros:
 
 Cons:
 
-- Only 982 reviews
+- Only 997 reviews
 - No Home Assistant integration
 - Bluetooth only
 
@@ -281,7 +281,7 @@ Review: https://themisreviews.com/bluetooth-temperature-sensors.html#B0DFWJSYLM
 
 Elitech GSP-6 Dual Probe Bluetooth Temperature Humidity Data Logger
 
-Price $35.09, 4.1 stars from 393 Amazon reviews, score 72. 300+ bought in past month.
+Price $35.09, 4.1 stars from 394 Amazon reviews, score 72. 300+ bought in past month.
 
 A compliance-grade logger for vaccine fridges and medical storage.
 

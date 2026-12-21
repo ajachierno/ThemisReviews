@@ -163,7 +163,7 @@
       "pros": [
         "Pet immunity up to 55 lbs",
         "Flush and corner brackets included",
-        "$34.00"
+        "$33.99"
       ],
       "cons": [
         "Only 1 left in stock at capture time",
@@ -310,40 +310,6 @@
         "3.5 stars",
         "Placement limited to outlets",
         "SmartThings needs HomeSeer's Edge driver"
-      ]
-    },
-    {
-      "asin": "B09GDL6BGY",
-      "brand": "Zooz",
-      "model": "ZSE11 Q Sensor 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "power": "Batteries (included) or micro USB",
-        "extras": "Temperature, humidity, light",
-        "location": "Indoor",
-        "pets": "Not listed"
-      },
-      "features": {
-        "long_range": true,
-        "extra_sensors": true,
-        "usb_power": true
-      },
-      "verdict": "A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.",
-      "pros": [
-        "Motion, temperature, humidity, and light",
-        "Adjustable bracket",
-        "Batteries included, or USB power"
-      ],
-      "cons": [
-        "3.7 stars",
-        "SmartThings needs a custom Edge driver",
-        "Basic Z-Wave hubs may not show all readings"
       ]
     }
   ],

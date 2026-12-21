@@ -23,7 +23,7 @@ Z-Wave fan controls are a small category. We scored the ones on Amazon on rating
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN30 800LR double switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 335 | 85 | Best Overall |
 | 2 | [Enbrighten Z-Wave fan control (3-speed)](https://www.amazon.com/dp/B07WSG4FN4?tag=themisreviews-20&linkCode=ll1) | $42.79 | 4.2 | 121 | 79 | Best Speed Control |
-| 3 | [Leviton Decora Smart ZW4SF](https://www.amazon.com/dp/B08GQJWSRG?tag=themisreviews-20&linkCode=ll1) | $45.78 | 3.1 | 142 | 65 |  |
+| 3 | [Leviton Decora Smart ZW4SF](https://www.amazon.com/dp/B08GQJWSRG?tag=themisreviews-20&linkCode=ll1) | $45.78 | 3.1 | 144 | 65 |  |
 | 4 | [Enbrighten Z-Wave fan control (4-speed, QuickFit)](https://www.amazon.com/dp/B0CNDCW9D9?tag=themisreviews-20&linkCode=ll1) | $50.48 | 3.4 | 36 | 60 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -87,7 +87,7 @@ Review: https://themisreviews.com/z-wave-fan-controls.html#B07WSG4FN4
 
 Leviton Decora Smart Fan Speed Controller, Z-Wave Plus, ZW4SF-1BW, White
 
-Price $45.78, 3.1 stars from 142 Amazon reviews, score 65. 50+ bought in past month.
+Price $45.78, 3.1 stars from 144 Amazon reviews, score 65. 50+ bought in past month.
 
 Leviton's 700 Series fan speed controller with S2 security.
 
@@ -153,6 +153,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

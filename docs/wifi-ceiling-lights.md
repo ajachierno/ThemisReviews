@@ -1,8 +1,8 @@
-# The 10 Best Smart Recessed Lights
+# The Best Smart Recessed Lights
 
 Wi-Fi recessed downlights and canless wafer lights, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Ceiling lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ceiling-lights.html  
 Data (JSON): https://themisreviews.com/wifi-ceiling-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ceiling-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.4 stars from 425 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the Govee RGBIC Recessed Light 4-inch at $149.99, rated 4.4 stars from 425 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Govee RGBIC Recessed Light 4-inch](https://www.amazon.com/dp/B0F2165SNY?tag=themisreviews-20&linkCode=ll1), $149.99, 4.4 stars (425 reviews). Downlights with a glowing color ring around the edge, and Matter.
 - Best Budget: [Philips Smart Retrofit Downlight 5/6-inch (WiZ)](https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1), $79.93, 4.5 stars (39 reviews). Philips WiZ retrofits that connect straight to your router.
@@ -28,9 +28,8 @@ We pulled the smart recessed lights on Amazon and scored them on rating, review 
 | 5 | [Philips Smart Retrofit Downlight 5/6-inch (WiZ)](https://www.amazon.com/dp/B0GT7N35QM?tag=themisreviews-20&linkCode=ll1) | $79.93 | 4.5 | 39 | 84 | Best Budget |
 | 6 | [Lumary Smart Recessed Lighting 6-inch Wafer](https://www.amazon.com/dp/B0GJSNPY6G?tag=themisreviews-20&linkCode=ll1) | $104.39 | 4.5 | 112 | 83 |  |
 | 7 | [Govee Smart Retrofit Recessed Lighting 6-inch](https://www.amazon.com/dp/B0CJJRRJ7X?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.3 | 379 | 81 |  |
-| 8 | [HALO RL 5/6-inch (WiZ)](https://www.amazon.com/dp/B0BF5KVM11?tag=themisreviews-20&linkCode=ll1) | $23.70 | 4.3 | 199 | 81 |  |
-| 9 | [Feit Electric Smart Recessed Downlights 5/6-inch](https://www.amazon.com/dp/B0F3BKBNVZ?tag=themisreviews-20&linkCode=ll1) | $49.97 | 4.1 | 1323 | 79 |  |
-| 10 | [Amazon Basics Smart Recessed Downlight 5/6-inch](https://www.amazon.com/dp/B0DHZTHKJJ?tag=themisreviews-20&linkCode=ll1) | $16.79 | 4.2 | 133 | 66 |  |
+| 8 | [Feit Electric Smart Recessed Downlights 5/6-inch](https://www.amazon.com/dp/B0F3BKBNVZ?tag=themisreviews-20&linkCode=ll1) | $49.97 | 4.1 | 1323 | 79 |  |
+| 9 | [Amazon Basics Smart Recessed Downlight 5/6-inch](https://www.amazon.com/dp/B0DHZTHKJJ?tag=themisreviews-20&linkCode=ll1) | $16.79 | 4.3 | 134 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -223,34 +222,7 @@ Specs: size: 6 in retrofit (E26 adapter); pack: 4-pack; brightness: 1,000 lm; co
 Buy on Amazon: https://www.amazon.com/dp/B0CJJRRJ7X?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-ceiling-lights.html#B0CJJRRJ7X
 
-### 8. HALO RL 5/6-inch (WiZ)
-
-HALO RL LED Recessed Lighting 5/6 in Smart WiFi RGBWW Canless ceiling Light
-
-Price $23.70, 4.3 stars from 199 Amazon reviews, score 81.
-
-A cheap retrofit light with WiZ SpaceSense, which can switch it on when someone walks in.
-
-Works with: Home Assistant (WiZ app)
-
-Pros:
-
-- $23.70
-- SpaceSense motion detection
-- Sold by Amazon
-
-Cons:
-
-- 600 lm
-- Voice assistants are cut off in the bullets
-- Sold singly
-
-Specs: size: 5/6 in retrofit; pack: Single; brightness: 600 lm; color: RGBWW
-
-Buy on Amazon: https://www.amazon.com/dp/B0BF5KVM11?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-ceiling-lights.html#B0BF5KVM11
-
-### 9. Feit Electric Smart Recessed Downlights 5/6-inch
+### 8. Feit Electric Smart Recessed Downlights 5/6-inch
 
 Feit Electric 5/6in Smart Recessed Downlights, 75W Eq, 1000 Lumens, 3 Pack
 
@@ -277,11 +249,11 @@ Specs: size: 5/6 in retrofit; pack: 3-pack; brightness: 1,000 lm; color: Color +
 Buy on Amazon: https://www.amazon.com/dp/B0F3BKBNVZ?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-ceiling-lights.html#B0F3BKBNVZ
 
-### 10. Amazon Basics Smart Recessed Downlight 5/6-inch
+### 9. Amazon Basics Smart Recessed Downlight 5/6-inch
 
-Amazon Basics Smart Recessed 5/6 Inch Downlight, Color Changing, Works with Alexa only, 2.4GHz WiFi, 1 Pack
+Amazon Basics Smart Recessed 5/6 Inch Downlight
 
-Price $16.79, 4.2 stars from 133 Amazon reviews, score 66.
+Price $16.79, 4.3 stars from 134 Amazon reviews, score 66.
 
 An $16.79 Alexa-only downlight that sets up straight from the Alexa app.
 
@@ -297,7 +269,7 @@ Cons:
 
 - Works only with Alexa
 - 16 preset colors
-- 4.2 stars
+- 4.3 stars
 
 Specs: size: 5/6 in retrofit; pack: Single; brightness: Not stated in bullets; color: 16 preset colors
 
@@ -320,6 +292,7 @@ Wi-Fi lights connect straight to your router. Hue fixtures need the Hue Bridge.
 
 ## What changed
 
+- 2026-12-21: Dropped HALO RL 5/6-inch (WiZ). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon. All picks kept. The Govee 4-inch recessed set dropped from $139.99 to $99.99 and the Govee 6-inch retrofit set from $159.99 to $129.99. Prices and ratings re-checked.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

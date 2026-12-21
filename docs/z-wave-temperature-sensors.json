@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-19",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-21",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-19",
-  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 19, 2026).",
+  "as_of": "2026-12-21",
+  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -59,13 +59,13 @@
    },
    {
     "label": "Best Multisensor",
-    "asin": "B09GDL6BGY",
-    "name": "Zooz Q Sensor ZSE11 800LR",
-    "price": 46.95,
-    "rating": 3.7,
-    "reviews_count": 129,
-    "reason": "A four-in-one motion and climate sensor with Long Range and optional USB power.",
-    "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B08XHZP7NV",
+    "name": "Aeotec MultiSensor 7",
+    "price": 69.99,
+    "rating": 3.8,
+    "reviews_count": 115,
+    "reason": "Six sensors in one small puck, and it can run on USB power so you never change batteries.",
+    "amazon_url": "https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -83,7 +83,7 @@
    "asin": "B0B3G9Z4LJ",
    "name": "Zooz ZSE44 800LR",
    "price": 44.95,
-   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 136 reviews, $44.95.",
+   "why": "Highest score on the page (80): 4.0 stars from 136 reviews, $44.95.",
    "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -96,70 +96,17 @@
   },
   {
    "label": "Best Multisensor",
-   "asin": "B09GDL6BGY",
-   "name": "Zooz Q Sensor ZSE11 800LR",
-   "price": 46.95,
-   "why": "Highest score of the picks that fit this award (86): 3.7 stars from 129 reviews, $46.95.",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B08XHZP7NV",
+   "name": "Aeotec MultiSensor 7",
+   "price": 69.99,
+   "why": "Highest score of the picks that fit this award (79): 3.8 stars from 115 reviews, $69.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
-   "asin": "B09GDL6BGY",
-   "name": "Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)",
-   "brand": "Zooz",
-   "model": "Q Sensor ZSE11 800LR",
-   "price": 46.95,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 129,
-   "score": 86,
-   "awards": [
-    "Best Multisensor"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A four-in-one motion and climate sensor with Long Range and optional USB power.",
-   "pros": [
-    "Motion, temperature, humidity, and light",
-    "Batteries or micro USB",
-    "Adjustable mounting bracket"
-   ],
-   "cons": [
-    "3.7 stars",
-    "Many basic hubs can't display multisensors, per Zooz",
-    "Sold by a reseller"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "long_range": true,
-    "measures": "Temperature, humidity, motion, light",
-    "power": "Batteries included or micro USB"
-   },
-   "features": {
-    "humidity": true,
-    "long_range": true,
-    "multi": true,
-    "usb_power": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41xURZEyPGL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B09GDL6BGY"
-  },
-  {
-   "rank": 2,
    "asin": "B0B3G9Z4LJ",
    "name": "Zooz ZSE44 800LR Z-Wave Long Range Temperature and Humidity XS Sensor",
    "brand": "Zooz",
@@ -213,7 +160,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0B3G9Z4LJ"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B08XHZP7NV",
    "name": "Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor: Motion, Temperature, Light, Humidity, UV, Vibration",
    "brand": "Aeotec",
@@ -223,7 +170,9 @@
    "rating": 3.8,
    "reviews_count": 115,
    "score": 79,
-   "awards": [],
+   "awards": [
+    "Best Multisensor"
+   ],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -265,7 +214,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B08XHZP7NV"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0GR6BB2YT",
    "name": "Aeotec Door Window Sensor 8, Z-Wave 800 Series Long Range, Temperature & Humidity",
    "brand": "Aeotec",
@@ -319,7 +268,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0GR6BB2YT"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0GYZRCWCB",
    "name": "Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity",
    "brand": "Aeotec",
@@ -371,7 +320,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0GYZRCWCB"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0DCL43CS2",
    "name": "Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range",
    "brand": "Zooz",
@@ -379,8 +328,8 @@
    "price": 47.95,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 66,
-   "score": 72,
+   "reviews_count": 69,
+   "score": 73,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -422,7 +371,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0DCL43CS2"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0987MNJZ1",
    "name": "Aeotec aërQ Temperature, Humidity, Dew Point Sensor - Wireless, Battery Powered, Z-Wave Hub Required (White)",
    "brand": "Aeotec",
@@ -474,7 +423,7 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0987MNJZ1"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0D47WR1S2",
    "name": "Aeotec TriSensor 8, 800 Series Z-Wave Motion, Temperature and Light Sensor, Long Range Capable",
    "brand": "Aeotec",
@@ -497,7 +446,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A motion, temperature, and light sensor with Long Range.",
    "pros": [
     "800 Series with Long Range",
@@ -565,6 +514,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Dropped Zooz Q Sensor ZSE11 800LR.",
+    "New Best Multisensor: Aeotec MultiSensor 7.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

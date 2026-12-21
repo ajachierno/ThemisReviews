@@ -115,7 +115,7 @@ PAGES = {
         "Wi-Fi floor lamps with color effects and voice control, ranked.",
         "We pulled the smart floor lamps on Amazon and scored them on rating, review volume, and features: brightness, RGBIC effects, and Alexa, Google, and Matter support.",
         20000, LAMP_GUIDE),
-    "wifi-ceiling-lights": _p("ceiling-lights", "Ceiling lights", "light", "The 10 Best Smart Recessed Lights",
+    "wifi-ceiling-lights": _p("ceiling-lights", "Ceiling lights", "light", "The Best Smart Recessed Lights",
         "Wi-Fi recessed downlights and canless wafer lights, ranked.",
         "We pulled the smart recessed lights on Amazon and scored them on rating, review volume, and features: color and tunable white, pack size, and voice control.",
         10000, CEILING_GUIDE),

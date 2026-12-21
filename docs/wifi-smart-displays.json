@@ -14,7 +14,7 @@
  },
  "product_type": "Smart displays",
  "data_captured": "2026-12-21",
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,15 +35,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-21",
-  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.2 stars from 10,282 Amazon reviews (prices checked Dec 21, 2026).",
+  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 10,621 Amazon reviews (prices checked Dec 21, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DC8ZMR1P",
     "name": "Amazon Echo Show 8 (newest)",
     "price": 99.99,
-    "rating": 4.2,
-    "reviews_count": 10282,
+    "rating": 4.3,
+    "reviews_count": 10621,
     "reason": "An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.",
     "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Amazon Echo Show 5 (newest)",
     "price": 64.99,
     "rating": 4.2,
-    "reviews_count": 75254,
+    "reviews_count": 75579,
     "reason": "A cheap, compact display for nightstands and desks.",
     "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,8 +62,8 @@
     "asin": "B0DC91H3JK",
     "name": "Amazon Echo Show 11 (newest)",
     "price": 154.99,
-    "rating": 4.2,
-    "reviews_count": 10282,
+    "rating": 4.3,
+    "reviews_count": 10621,
     "reason": "The bigger Echo Show with a Full HD screen, for watching shows and cameras.",
     "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Amazon Echo Hub",
     "price": 129.99,
     "rating": 3.9,
-    "reviews_count": 1885,
+    "reviews_count": 1890,
     "reason": "Not a TV, but a wall-mounted smart home control panel for Alexa homes.",
     "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
    }
@@ -93,7 +93,7 @@
    "asin": "B0DC8ZMR1P",
    "name": "Amazon Echo Show 8 (newest)",
    "price": 99.99,
-   "why": "Highest score on the page (93): 4.2 stars from 10,282 reviews, $99.99.",
+   "why": "Highest score on the page (94): 4.3 stars from 10,621 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,7 +101,7 @@
    "asin": "B09B2SBHQK",
    "name": "Amazon Echo Show 5 (newest)",
    "price": 64.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 75,254 reviews, $64.99.",
+   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 75,579 reviews, $64.99.",
    "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B0DC91H3JK",
    "name": "Amazon Echo Show 11 (newest)",
    "price": 154.99,
-   "why": "Highest score (93) among picks marked Yes for Screen: 4.2 stars from 10,282 reviews, $154.99.",
+   "why": "Highest score (94) among picks marked Yes for Screen: 4.3 stars from 10,621 reviews, $154.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -117,7 +117,7 @@
    "asin": "B0BCR7M9KX",
    "name": "Amazon Echo Hub",
    "price": 129.99,
-   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,885 reviews, $129.99.",
+   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,890 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -131,9 +131,9 @@
    "model": "Echo Show 8 (newest)",
    "price": 99.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 10282,
-   "score": 93,
+   "rating": 4.3,
+   "reviews_count": 10621,
+   "score": 94,
    "awards": [
     "Best Overall"
    ],
@@ -155,7 +155,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "4.2 stars",
+    "4.3 stars",
     "Alexa only",
     "Some features need Alexa+"
    ],
@@ -182,9 +182,9 @@
    "model": "Echo Show 11 (newest)",
    "price": 154.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 10282,
-   "score": 93,
+   "rating": 4.3,
+   "reviews_count": 10621,
+   "score": 94,
    "awards": [
     "Best for Kitchens"
    ],
@@ -206,7 +206,7 @@
    ],
    "cons": [
     "$154.99",
-    "4.2 stars",
+    "4.3 stars",
     "Alexa only"
    ],
    "specs": {
@@ -233,7 +233,7 @@
    "price": 229.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6924,
+   "reviews_count": 7011,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -282,7 +282,7 @@
    "price": 349.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 6924,
+   "reviews_count": 7011,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -330,7 +330,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1885,
+   "reviews_count": 1890,
    "score": 78,
    "awards": [
     "Best Control Panel"
@@ -380,7 +380,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 75254,
+   "reviews_count": 75579,
    "score": 73,
    "awards": [
     "Best Budget"
@@ -398,7 +398,7 @@
    "verdict": "A cheap, compact display for nightstands and desks.",
    "pros": [
     "$64.99",
-    "75,254 reviews",
+    "75,579 reviews",
     "Views compatible cameras",
     "10K+ bought in the past month"
    ],
@@ -431,7 +431,7 @@
    "price": 224.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 521,
+   "reviews_count": 526,
    "score": 73,
    "awards": [],
    "works_with": [],
@@ -478,7 +478,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 3727,
+   "reviews_count": 3750,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -527,18 +527,18 @@
    "price": 299.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 61,
+   "reviews_count": 63,
    "flag": "Japan-market import from a reseller",
    "verdict": "It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for $299.99.",
    "reasons": [
     "The title says \"Japan Model\" and the bundle includes a universal power adapter and an international manual.",
     "Sold by a third-party reseller, not Google.",
-    "4.0 stars from 61 reviews."
+    "4.0 stars from 63 reviews."
    ],
    "works_with": [
     "Google Home"
    ],
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "image": "https://m.media-amazon.com/images/I/61XnSLxURfL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FP69CPG6?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-smart-displays.html#avoid-B0FP69CPG6"
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

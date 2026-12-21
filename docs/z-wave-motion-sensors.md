@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 21, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
-- Best Multi-Sensor: [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1), $46.95, 3.7 stars (129 reviews). A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.
+- Best Multi-Sensor: [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1), $47.95, 4.0 stars (69 reviews). A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.
 
 We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, extra sensors like temperature and light, and pet immunity.
 
@@ -21,45 +21,17 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZSE11 Q Sensor 800LR](https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1) | $46.95 | 3.7 | 129 | 86 | Best Multi-Sensor |
-| 2 | [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.1 | 272 | 83 | Best Overall |
+| 1 | [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.1 | 272 | 83 | Best Overall |
+| 2 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 69 | 78 | Best Multi-Sensor |
 | 3 | [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.2 | 579 | 77 |  |
-| 4 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 66 | 77 |  |
-| 5 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
-| 6 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
-| 7 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.59 | 4.2 | 693 | 68 |  |
-| 8 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $34.00 | 3.9 | 409 | 65 |  |
+| 4 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
+| 5 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
+| 6 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.2 | 693 | 68 |  |
+| 7 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.9 | 409 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Zooz ZSE11 Q Sensor 800LR (Best Multi-Sensor)
-
-Zooz Z-Wave Long Range Q Sensor ZSE11 800LR | Motion, Temperature, Humidity, Light (Hub Required)
-
-Price $46.95, 3.7 stars from 129 Amazon reviews, score 86.
-
-A four-in-one Long Range sensor with an adjustable mount. Works best with hubs that handle multisensors well.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Motion, temperature, humidity, and light
-- Adjustable bracket
-- Batteries included, or USB power
-
-Cons:
-
-- 3.7 stars
-- SmartThings needs a custom Edge driver
-- Basic Z-Wave hubs may not show all readings
-
-Specs: series: 800 Series; power: Batteries (included) or micro USB; extras: Temperature, humidity, light; location: Indoor; pets: Not listed
-
-Buy on Amazon: https://www.amazon.com/dp/B09GDL6BGY?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-motion-sensors.html#B09GDL6BGY
-
-### 2. Zooz ZSE18 800LR (Best Overall)
+### 1. Zooz ZSE18 800LR (Best Overall)
 
 Zooz 800 Series Z-Wave Long Range S2 Motion Sensor ZSE18 800LR with Magnetic Mount, Works with Z-Box, Hubitat, and Home Assistant
 
@@ -86,6 +58,34 @@ Specs: series: 800 Series; power: Battery (up to 1 yr) or micro USB; extras: Vib
 
 Buy on Amazon: https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B07FHL7J11
+
+### 2. Zooz ZSE70 outdoor/indoor (Best Multi-Sensor)
+
+Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range
+
+Price $47.95, 4.0 stars from 69 Amazon reviews, score 78. 100+ bought in past month.
+
+A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Indoor or outdoor
+- 30 ft detection radius
+- Temperature and light readings
+- Long Range
+
+Cons:
+
+- Only works with open Z-Wave hubs, not alarm panels
+- SmartThings and Hubitat need a custom driver
+- 4.0 stars
+
+Specs: series: 800 Series; power: 2 CR123A or 12 V supply; extras: Temperature, light; location: Indoor or outdoor; pets: Not listed
+
+Buy on Amazon: https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-motion-sensors.html#B0DCL43CS2
 
 ### 3. Enbrighten Motion sensor light switch
 
@@ -115,35 +115,7 @@ Specs: series: Z-Wave; power: Hardwired (wall switch); extras: Light level; loca
 Buy on Amazon: https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B07226MG2T
 
-### 4. Zooz ZSE70 outdoor/indoor
-
-Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range
-
-Price $47.95, 4.0 stars from 66 Amazon reviews, score 77. 100+ bought in past month.
-
-A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Indoor or outdoor
-- 30 ft detection radius
-- Temperature and light readings
-- Long Range
-
-Cons:
-
-- Only works with open Z-Wave hubs, not alarm panels
-- SmartThings and Hubitat need a custom driver
-- 4.0 stars
-
-Specs: series: 800 Series; power: 2 CR123A or 12 V supply; extras: Temperature, light; location: Indoor or outdoor; pets: Not listed
-
-Buy on Amazon: https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-motion-sensors.html#B0DCL43CS2
-
-### 5. HomeSeer HSM200
+### 4. HomeSeer HSM200
 
 HomeSeer HSM200 Z-Wave Plus Motion, Temperature and Light Sensor, AC Powered, RGB LED Indicator
 
@@ -170,7 +142,7 @@ Specs: series: Z-Wave Plus; power: Plugs into an outlet; extras: Temperature, li
 Buy on Amazon: https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B00Q59PBZE
 
-### 6. Aeotec MultiSensor 7
+### 5. Aeotec MultiSensor 7
 
 Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor (Motion, Temperature, Light, Humidity, UV, Vibration), Gen7
 
@@ -197,11 +169,11 @@ Specs: series: 700 Series; power: Not listed; extras: Temperature, humidity, lig
 Buy on Amazon: https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B08XHZP7NV
 
-### 7. Ecolink PIRZWAVE2.5-ECO
+### 6. Ecolink PIRZWAVE2.5-ECO
 
 Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)
 
-Price $32.59, 4.2 stars from 693 Amazon reviews, score 68.
+Price $32.99, 4.2 stars from 693 Amazon reviews, score 68.
 
 A long-running PIR sensor with pet immunity and a 5-year battery rating.
 
@@ -225,11 +197,11 @@ Specs: series: Z-Wave Plus; power: Battery (up to 5 yrs); extras: Motion only; l
 Buy on Amazon: https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-motion-sensors.html#B01MQXXG0I
 
-### 8. Ecolink PIRZWAVE2-ECO
+### 7. Ecolink PIRZWAVE2-ECO
 
 Ecolink Intelligent Technology Z-Wave Pet Immunity Motion Detector with Pet Immunity, White (PIRZWAVE2-ECO)
 
-Price $34.00, 3.9 stars from 409 Amazon reviews, score 65.
+Price $33.99, 3.9 stars from 409 Amazon reviews, score 65.
 
 The earlier Ecolink pet-immune model. Cheaper, but stock is running out.
 
@@ -239,7 +211,7 @@ Pros:
 
 - Pet immunity up to 55 lbs
 - Flush and corner brackets included
-- $34.00
+- $33.99
 
 Cons:
 
@@ -268,6 +240,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-21: Dropped Zooz ZSE11 Q Sensor 800LR. New Best Multi-Sensor: Zooz ZSE70 outdoor/indoor. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
