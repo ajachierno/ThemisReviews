@@ -91,7 +91,7 @@ def diff(slug):
             if not n.get("title"):
                 notes.append("NO PAGE (dead, blocked, or failed: re-check by hand)")
             avail = (n.get("availability") or "").lower()
-            if re.search(r"unavailable|not available|out of stock|no longer", avail):
+            if re.search(r"unavailable|not available|out of stock|no longer|aod-assets-loaded", avail):
                 notes.append(f"UNAVAILABLE: {n.get('availability')}")
             np_, nr, nc = num(n.get("price")), num(n.get("rating")), num(n.get("reviews"), int)
             if n.get("title") and np_ is None:
