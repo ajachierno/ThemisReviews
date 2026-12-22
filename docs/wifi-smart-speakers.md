@@ -110,7 +110,7 @@ Pros:
 
 Cons:
 
-- $49.99, $20 more than the 5th-gen Echo Dot
+- $49.99, $10 more than the 5th-gen Echo Dot
 - Only 353 reviews so far
 - Alexa only
 

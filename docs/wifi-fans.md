@@ -2,7 +2,7 @@
 
 Wi-Fi tower fans with app and voice control, ranked.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fans.html  
 Data (JSON): https://themisreviews.com/wifi-fans.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-fans.csv
 
 ## Quick answer
 
-Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Levoit Smart Tower Fan (26 ft/s)](https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (516 reviews). The only fan here that also aims air up and down.
 - Best Budget: [DREO 42-inch Smart Tower Fan](https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1), $99.94, 4.5 stars (30,015 reviews). Tall, quiet enough for a bedroom, and it comes apart for washing without tools.
-- Best Premium: [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1), $116.92, 4.5 stars (6,930 reviews). Sweeps 120°, so one fan covers a wide living room.
+- Best Premium: [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1), $129.98, 4.5 stars (6,930 reviews). Sweeps 120°, so one fan covers a wide living room.
 
 We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.
 
@@ -24,7 +24,7 @@ We pulled the smart tower fans on Amazon and scored them on rating, review volum
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Levoit Smart Tower Fan (26 ft/s)](https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.6 | 516 | 91 | Best Overall |
 | 2 | [Della 42-inch Smart Tower Fan](https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1) | $99.96 | 4.5 | 287 | 90 |  |
-| 3 | [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1) | $116.92 | 4.5 | 6930 | 88 | Best Premium |
+| 3 | [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1) | $129.98 | 4.5 | 6930 | 88 | Best Premium |
 | 4 | [DREO 42-inch Smart Tower Fan](https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1) | $99.94 | 4.5 | 30015 | 84 | Best Budget |
 | 5 | [DREO Smart Tower Fan (90°)](https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1) | $79.92 | 4.5 | 30015 | 84 |  |
 | 6 | [DREO Tower Fan 519S](https://www.amazon.com/dp/B0DG8PNJDD?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.6 | 175 | 83 |  |
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-fans.html#B0F8Q1GY69
 
 DREO Smart Tower Fan for Bedroom, 120° Oscillating Fan, 12 Speeds
 
-Price $116.92, 4.5 stars from 6930 Amazon reviews, score 88. 1K+ bought in past month.
+Price $129.98, 4.5 stars from 6930 Amazon reviews, score 88. 1K+ bought in past month.
 
 Sweeps 120°, so one fan covers a wide living room.
 
@@ -104,7 +104,7 @@ Pros:
 
 Cons:
 
-- $116.92
+- $129.98
 - Noise level isn't in the bullets
 - Bladeless designs push less air than pedestal fans
 
@@ -235,6 +235,7 @@ DC motors are quieter, use less power, and offer more speed steps.
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: New Best Budget: DREO 42-inch Smart Tower Fan. New Best Premium: DREO Pilot Max Tower Fan (120°). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Dropped GoveeLife 36-inch Tower Fan. New Best Premium: Della 42-inch Smart Tower Fan. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

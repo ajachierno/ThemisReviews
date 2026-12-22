@@ -99,7 +99,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- About $30 per plug
+- About $35 per plug
 - Power metering
 - 1K+ bought in the past month
 

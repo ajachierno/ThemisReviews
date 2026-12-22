@@ -2,7 +2,7 @@
 
 Whole-home water flow monitors that catch leaks and track usage, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Water monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Water monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-water-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-water-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-water-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 415 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 415 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1), $279.98, 4.5 stars (415 reviews). Catches the tiniest leaks and closes the main line automatically.
 - Best with Shutoff: [Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)](https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1), $608.00, 3.9 stars (2,366 reviews). The best-known whole-home shutoff, sized for 1-inch pipes.
@@ -23,7 +23,7 @@ We pulled the smart water monitors on Amazon and scored them on rating, review v
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Frizzlife LP365](https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1) | $279.98 | 4.5 | 415 | 89 | Best Overall |
-| 2 | [Flume F2X Smart Water Monitor](https://www.amazon.com/dp/B0FLF5Y2K6?tag=themisreviews-20&linkCode=ll1) | $249.00 | 4.4 | 97 | 85 |  |
+| 2 | [Flume F2X Smart Water Monitor](https://www.amazon.com/dp/B0FLF5Y2K6?tag=themisreviews-20&linkCode=ll1) | $240.00 | 4.4 | 97 | 85 |  |
 | 3 | [Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)](https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1) | $608.00 | 3.9 | 2366 | 84 | Best with Shutoff |
 | 4 | [GreenVation Water Flow Monitor and Valve (3/4 in)](https://www.amazon.com/dp/B0HHH9DYGP?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.7 | 25 | 73 | Best Budget |
 | 5 | [Haozee WiFi Smart Water Valve and Auto Shut-Off](https://www.amazon.com/dp/B0FH6FS9TV?tag=themisreviews-20&linkCode=ll1) | $159.99 | 3.8 | 46 | 70 |  |
@@ -60,7 +60,7 @@ Review: https://themisreviews.com/wifi-water-monitors.html#B0DSKG73XB
 
 Flume F2X Smart Home Water Monitor and Leak Detector, Real-Time Usage Tracking, No-Plumbing Install
 
-Price $249.00, 4.4 stars from 97 Amazon reviews, score 85. 200+ bought in past month.
+Price $240.00, 4.4 stars from 97 Amazon reviews, score 85. 200+ bought in past month.
 
 Know exactly where your water goes, without a plumber.
 
@@ -73,7 +73,7 @@ Pros:
 Cons:
 
 - Can't shut off water
-- $249.00
+- $240.00
 - Only 97 reviews
 
 Specs: type: Meter strap-on monitor; install: DIY, no tools, fits 95%+ of meters; shutoff: No; extras: AA battery packs, irrigation leak alerts
@@ -199,6 +199,7 @@ Most run a nightly check for tiny steady flows, which catches running toilets an
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

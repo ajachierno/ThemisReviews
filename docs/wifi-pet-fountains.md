@@ -191,7 +191,7 @@ PETLIBRO Dockstream Cat Water Fountain, 2.5L, Stainless Steel Tray, App Monitori
 
 Price $55.97, 4.1 stars from 108 Amazon reviews, score 76. 1K+ bought in past month.
 
-Hydration goals and filter reminders in the app for about $70.
+Hydration goals and filter reminders in the app for about $56.
 
 Pros:
 

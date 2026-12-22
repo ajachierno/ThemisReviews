@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Video doorbells",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -48,13 +48,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0CZLFJKYB",
-    "name": "BOIFUN Wireless video doorbell",
-    "price": 44.99,
-    "rating": 4.3,
-    "reviews_count": 2245,
-    "reason": "A no-subscription battery doorbell with 8 GB of local storage.",
-    "amazon_url": "https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0G62LKVGT",
+    "name": "Blink Wired Doorbell 2K+",
+    "price": 21.99,
+    "rating": 4.2,
+    "reviews_count": 2445,
+    "reason": "A low-cost wired 2K doorbell for Alexa homes.",
+    "amazon_url": "https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -77,11 +77,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0CZLFJKYB",
-   "name": "BOIFUN Wireless video doorbell",
-   "price": 44.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $44.99 each): 4.3 stars from 2,245 reviews, $44.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0G62LKVGT",
+   "name": "Blink Wired Doorbell 2K+",
+   "price": 21.99,
+   "why": "Highest score (84) among the cheapest third of picks (up to $48.99 each): 4.2 stars from 2,445 reviews, $21.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring, Blink, and Reolink also have official Home Assistant integrations.",
@@ -244,7 +244,7 @@
    "name": "aosu 5MP Ultra HD Wireless & Wired Video Doorbell Camera",
    "brand": "aosu",
    "model": "5MP Video Doorbell (battery or wired)",
-   "price": 119.98,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 10668,
@@ -269,7 +269,7 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "$119.98",
+    "$149.99",
     "No chime listed in the bullets",
     "Alexa and Google only, no Apple Home"
    ],
@@ -295,14 +295,12 @@
    "name": "BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD",
    "brand": "BOIFUN",
    "model": "Wireless video doorbell",
-   "price": 44.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 2245,
    "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "BOIFUN app",
    "works_without": {
@@ -348,7 +346,9 @@
    "rating": 4.2,
    "reviews_count": 2445,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Home Assistant"
@@ -623,6 +623,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: Blink Wired Doorbell 2K+.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

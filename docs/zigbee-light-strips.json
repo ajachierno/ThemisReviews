@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 109 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 109 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0D326FYQ4",
-    "name": "Philips Hue Solo Lightstrip 16 ft",
-    "price": 78.95,
-    "rating": 4.3,
-    "reviews_count": 1240,
-    "reason": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
-    "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B08CK9LQP5",
+    "name": "Philips Hue Outdoor Lightstrip 7 ft",
+    "price": 78.75,
+    "rating": 4.6,
+    "reviews_count": 400,
+    "reason": "The weatherproof Hue strip for outdoor railings, steps, and landscaping.",
+    "amazon_url": "https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
@@ -88,11 +88,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0D326FYQ4",
-   "name": "Philips Hue Solo Lightstrip 16 ft",
-   "price": 78.95,
-   "why": "Highest score (82) among the cheapest third of picks (up to $78.95 each): 4.3 stars from 1,240 reviews, $78.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B08CK9LQP5",
+   "name": "Philips Hue Outdoor Lightstrip 7 ft",
+   "price": 78.75,
+   "why": "Highest score (79) among the cheapest third of picks (up to $78.75 each): 4.6 stars from 400 reviews, $78.75.",
+   "amazon_url": "https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
@@ -226,7 +226,7 @@
    "name": "Hue Flux 10-Feet LED Strip Light, 1-Pack",
    "brand": "Philips Hue",
    "model": "Flux 10 ft",
-   "price": 79.99,
+   "price": 78.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 109,
@@ -252,7 +252,7 @@
    "pros": [
     "True white plus multicolor",
     "Cuttable and extendable",
-    "$79.99, 2K+ bought in the past month"
+    "$78.99, 2K+ bought in the past month"
    ],
    "cons": [
     "Only 109 reviews",
@@ -341,9 +341,7 @@
    "rating": 4.3,
    "reviews_count": 1240,
    "score": 82,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -393,12 +391,14 @@
    "name": "Philips Hue Outdoor 7-Foot Smart LED Light Strip, White and Color Ambiance, Requires Hue Bridge, Weatherproof",
    "brand": "Philips Hue",
    "model": "Outdoor Lightstrip 7 ft",
-   "price": 78.96,
+   "price": 78.75,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 400,
    "score": 79,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -701,6 +701,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: Philips Hue Outdoor Lightstrip 7 ft.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

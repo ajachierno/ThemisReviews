@@ -2,7 +2,7 @@
 
 Switches that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-switches.html  
 Data (JSON): https://themisreviews.com/matter-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-switches.csv
 
 ## Quick answer
 
-Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 639 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 639 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (639 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 - Best Budget: [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1), $17.68, 4.6 stars (1,230 reviews). Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
@@ -23,7 +23,7 @@ We pulled the Matter light switches selling on Amazon and scored them on rating,
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 639 | 88 | Best Overall |
-| 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 77 | 84 |  |
+| 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 85 |  |
 | 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 89 | 72 |  |
 | 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $17.68 | 4.6 | 1230 | 71 | Best Budget |
 | 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 611 | 71 |  |
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DKHCF53T
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.8 stars from 77 Amazon reviews, score 84. 400+ bought in past month.
+Price $49.99, 3.9 stars from 79 Amazon reviews, score 85. 300+ bought in past month.
 
 The only Matter switch here that installs without a neutral. It runs Matter over Thread or Zigbee and handles 3-way.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DN1H69ZP
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 89 Amazon reviews, score 72. 300+ bought in past month.
+Price $44.99, 3.8 stars from 89 Amazon reviews, score 72.
 
 The privacy pick. Eve runs entirely local over Thread with no Eve cloud or account, and it handles 3-way by replacing one switch.
 
@@ -208,13 +208,13 @@ TP-Link Tapo S505 Matter Smart Light Switch, 2-Pack, Single Pole, Neutral Wire R
 
 Price $21.59, 4.5 stars from 934 Amazon reviews, score 70. 6K+ bought in past month.
 
-Two Tapo S505 Matter switches for about $11.50 each, for doing a couple of rooms at once.
+Two Tapo S505 Matter switches for about $11 each, for doing a couple of rooms at once.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $11.50 per switch
+- About $11 per switch
 - Matter multi-admin across Apple Home, Alexa, Google, and SmartThings
 - Local control when the internet is down
 - Sold by Amazon
@@ -359,6 +359,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: New Best Budget: Kasa KS205. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

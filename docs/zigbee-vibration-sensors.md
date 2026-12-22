@@ -2,7 +2,7 @@
 
 Zigbee sensors that detect knocks, tilts, and appliances finishing, ranked.
 
-Data captured 2026-12-14 from Amazon listings; protocol: Zigbee; product type: Vibration sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Vibration sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-vibration-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-vibration-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-vibration-sensors.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY Smart Vibration Sensor at $19.99, rated 4.2 stars from 655 Amazon reviews (prices checked Dec 14, 2026).
+Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.2 stars from 655 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (655 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
+- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $15.99, 4.2 stars (655 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
 - Best for Aqara Homes: [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1), $16.99, 3.8 stars (1,938 reviews). The most capable sensor here, for homes with an Aqara hub.
 
 We pulled the Zigbee vibration sensors on Amazon and scored them on rating, review volume, and features: tilt and drop detection, adjustable sensitivity, and battery life.
@@ -21,8 +21,8 @@ We pulled the Zigbee vibration sensors on Amazon and scored them on rating, revi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 655 | 87 | Best Overall |
-| 2 | [THIRDREALITY Smart Vibration Sensor (3-pack)](https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 655 | 87 |  |
+| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.2 | 655 | 87 | Best Overall |
+| 2 | [THIRDREALITY Smart Vibration Sensor (3-pack)](https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.2 | 655 | 87 |  |
 | 3 | [frient Vibration Sensor](https://www.amazon.com/dp/B0FNF8VNNK?tag=themisreviews-20&linkCode=ll1) | $43.95 | 5.0 | 5 | 75 |  |
 | 4 | [Haozee Smart Vibration Sensor](https://www.amazon.com/dp/B0DPQL94K8?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 40 | 73 |  |
 | 5 | [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1) | $16.99 | 3.8 | 1938 | 70 | Best for Aqara Homes |
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $19.99, 4.2 stars from 655 Amazon reviews, score 87. 1K+ bought in past month.
+Price $15.99, 4.2 stars from 655 Amazon reviews, score 87. 1K+ bought in past month.
 
 The best all-round vibration sensor: works with open hubs and sounds its own alarm.
 
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B0C9DP249C
 
 THIRDREALITY Zigbee Vibration Sensor 3 Pack with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $56.99, 4.2 stars from 655 Amazon reviews, score 87. 400+ bought in past month.
+Price $42.99, 4.2 stars from 655 Amazon reviews, score 87. 400+ bought in past month.
 
 Three of the same sensor for washer, dryer, and mailbox.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $56.99
+- $42.99
 - 4.2 stars
 - No tilt detection listed
 
@@ -208,6 +208,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

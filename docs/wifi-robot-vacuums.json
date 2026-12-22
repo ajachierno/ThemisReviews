@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Robot vacuums",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the dreame D30 Ultra CE at $399.96, rated 4.5 stars from 428 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the dreame D30 Ultra CE at $399.96, rated 4.5 stars from 428 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -59,13 +59,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0G5Y3LN8M",
-    "name": "dreame D20 Air Plus",
-    "price": 239.99,
-    "rating": 4.2,
-    "reviews_count": 561,
-    "reason": "A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.",
-    "amazon_url": "https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0H7QWPWGH",
+    "name": "Lefant M210 OMNI",
+    "price": 219.98,
+    "rating": 4.0,
+    "reviews_count": 27422,
+    "reason": "A roller-mop robot with a washing and drying base for about $220.",
+    "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -89,11 +89,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0G5Y3LN8M",
-   "name": "dreame D20 Air Plus",
-   "price": 239.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $239.99 each): 4.2 stars from 561 reviews, $239.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0H7QWPWGH",
+   "name": "Lefant M210 OMNI",
+   "price": 219.98,
+   "why": "Highest score (84) among the cheapest third of picks (up to $219.98 each): 4.0 stars from 27,422 reviews, $219.98.",
+   "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Roborock, iRobot Roomba, and Shark also have official Home Assistant integrations.",
@@ -210,9 +210,7 @@
    "rating": 4.2,
    "reviews_count": 561,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Dreamehome app",
    "works_without": {
@@ -308,7 +306,9 @@
    "rating": 4.0,
    "reviews_count": 27422,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -407,7 +407,7 @@
    "name": "Shark AI Ultra AV2511AE Robot Vacuum with Bagless XL Self-Empty Base, LiDAR Mapping, Wi-Fi, Black/Silver",
    "brand": "Shark",
    "model": "AI Ultra (AV2511AE)",
-   "price": 439.97,
+   "price": 455.5,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 35064,
@@ -508,7 +508,7 @@
    "name": "roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",
    "brand": "Roborock",
    "model": "Q7 L5",
-   "price": 249.99,
+   "price": 199.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 1121,
@@ -528,7 +528,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "A low-cost Roborock with LiDAR mapping, a basic mop, and Alexa and Google control.",
    "pros": [
-    "$249.99",
+    "$199.99",
     "LiDAR mapping with multi-floor maps",
     "Anti-tangle main and side brushes",
     "10K+ bought in the past month"
@@ -570,6 +570,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: Lefant M210 OMNI.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

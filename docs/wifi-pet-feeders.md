@@ -2,7 +2,7 @@
 
 Wi-Fi automatic feeders for cats and dogs, ranked from live Amazon data.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-feeders.html  
 Data (JSON): https://themisreviews.com/wifi-pet-feeders.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-pet-feeders.csv
 
 ## Quick answer
 
-Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $59.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $59.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1), $59.99, 4.3 stars (5,485 reviews). A $59.99 two-bowl feeder that splits every portion evenly between two pets, with 5,485 reviews at 4.3 stars.
-- Best Budget: [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1), $59.99, 4.4 stars (2,827 reviews). The best value camera feeder: 2K video and dual-band Wi-Fi for $59.99.
+- Best Budget: [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1), $56.69, 4.4 stars (626 reviews). A big camera feeder with an elevated bowl and removable legs.
 - Best for Two Pets: [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1), $123.49, 4.5 stars (497 reviews). Two hoppers on separate schedules, for two pets or two foods.
 - Most Popular: [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1), $104.49, 4.1 stars (12,115 reviews). The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.
 
@@ -24,10 +24,10 @@ We pulled the Wi-Fi automatic pet feeders on Amazon and scored them on rating, r
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 5485 | 85 | Best Overall |
-| 2 | [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 2827 | 85 | Best Budget |
-| 3 | [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 626 | 85 |  |
+| 2 | [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 2827 | 85 |  |
+| 3 | [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1) | $56.69 | 4.4 | 626 | 85 | Best Budget |
 | 4 | [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1) | $123.49 | 4.5 | 497 | 84 | Best for Two Pets |
-| 5 | [Yuposl YPF05 Feeder with 1080p camera](https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 270 | 84 |  |
+| 5 | [Yuposl YPF05 Feeder with 1080p camera](https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1) | $59.98 | 4.3 | 270 | 84 |  |
 | 6 | [iPettie Camera feeder and water dispenser](https://www.amazon.com/dp/B0GJS115H7?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.2 | 385 | 83 |  |
 | 7 | [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1) | $104.49 | 4.1 | 12115 | 82 | Most Popular |
 | 8 | [oneisall Feeder for 2 cats (5 L)](https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 2703 | 81 |  |
@@ -61,7 +61,7 @@ Specs: capacity: Not stated in bullets; camera: No; wifi: 2.4 + 5 GHz
 Buy on Amazon: https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0GTY42R3Z
 
-### 2. Frienhund Feeder with 2K camera (7 L) (Best Budget)
+### 2. Frienhund Feeder with 2K camera (7 L)
 
 Frienhund Automatic Pet Feeder with 2K Camera, 5G Wi-Fi, Night Vision, 7 L Food Container
 
@@ -86,11 +86,11 @@ Specs: capacity: 7 L; camera: 2K, night vision; wifi: 2.4 + 5 GHz
 Buy on Amazon: https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0DCNNN5FC
 
-### 3. MUBBI Feeder with camera (7 L)
+### 3. MUBBI Feeder with camera (7 L) (Best Budget)
 
 Automatic Cat Feeder with 1080P Camera, 7 L, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals
 
-Price $59.99, 4.4 stars from 626 Amazon reviews, score 85. 1K+ bought in past month.
+Price $56.69, 4.4 stars from 626 Amazon reviews, score 85. 1K+ bought in past month.
 
 A big camera feeder with an elevated bowl and removable legs.
 
@@ -104,7 +104,7 @@ Cons:
 
 - Only 626 reviews
 - New brand
-- $59.99
+- $56.69
 
 Specs: capacity: 7 L / 29 cups; camera: 1080p, night vision, 2-way audio; wifi: 2.4 + 5 GHz
 
@@ -140,7 +140,7 @@ Review: https://themisreviews.com/wifi-pet-feeders.html#B0CFFKBW58
 
 Yuposl Automatic Cat Feeder with 1080P Camera, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals
 
-Price $59.99, 4.3 stars from 270 Amazon reviews, score 84. 200+ bought in past month.
+Price $59.98, 4.3 stars from 270 Amazon reviews, score 84. 200+ bought in past month.
 
 A 1080p camera feeder with two-way audio and dual-band Wi-Fi, rated 4.3 stars by 270 buyers.
 
@@ -302,6 +302,7 @@ A camera lets you watch your pet eat and confirms the food actually dropped. If 
 
 ## What changed
 
+- 2026-12-22: New Best Budget: MUBBI Feeder with camera (7 L). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

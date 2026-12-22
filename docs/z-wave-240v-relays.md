@@ -2,7 +2,7 @@
 
 Z-Wave switches whose listings give a 240 V rating, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-240v-relays.html  
 Data (JSON): https://themisreviews.com/z-wave-240v-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-240v-relays.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN78 800LR High Power Relay at $89.75, rated 4.8 stars from 9 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Zooz ZEN78 800LR High Power Relay at $89.75, rated 4.8 stars from 9 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Zooz ZEN78 800LR High Power Relay](https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1), $89.75, 4.8 stars (9 reviews). A 40 A Z-Wave relay for 240 V appliances such as pool pumps, mini-splits and EV chargers, with live power reports.
 - Best Budget: [Zooz ZEN75 800LR Heavy Duty On/Off Switch](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1), $49.95, 4.5 stars (18 reviews). A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.

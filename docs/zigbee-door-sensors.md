@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 92 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 92 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (92 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
 - Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (427 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
@@ -26,7 +26,7 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 92 | 90 | Best Overall |
 | 2 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Multi-Sensor |
-| 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $14.31 | 4.4 | 123 | 87 |  |
+| 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 123 | 87 |  |
 | 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 427 | 85 | Best Budget |
 | 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 803 | 81 |  |
 | 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 208 | 81 |  |
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B095TPSQ3S
 
 SONOFF SNZB-04PR1 Zigbee Door and Window Sensor
 
-Price $14.31, 4.4 stars from 123 Amazon reviews, score 87. 100+ bought in past month.
+Price $15.90, 4.4 stars from 123 Amazon reviews, score 87. 100+ bought in past month.
 
 A sibling of the PR2 with tamper detection and local Zigbee automations.
 
@@ -260,13 +260,13 @@ Aqara Zigbee Door and Window Sensor 3 Pack, Wireless Mini Contact Sensor
 
 Price $37.99, 4.4 stars from 7839 Amazon reviews, score 70. 2K+ bought in past month.
 
-Three of the Aqara sensors for $37.99, about $14 each, if you already run an Aqara hub.
+Three of the Aqara sensors for $37.99, about $13 each, if you already run an Aqara hub.
 
 Works with: Apple Home, Google Home, Amazon Alexa
 
 Pros:
 
-- About $14 per sensor
+- About $13 per sensor
 - 4.4 stars from 7,839 reviews, 2K+ bought in the past month
 - Apple Home and Alexa through the Aqara hub
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Shelly BLU Door/Window ZB. New Best Multi-Sensor: Aeotec SmartThings Multipurpose Sensor.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

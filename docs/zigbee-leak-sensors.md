@@ -2,7 +2,7 @@
 
 Cheap Zigbee leak sensors, many with built-in alarms, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-leak-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-leak-sensors.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 533 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 533 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (533 reviews). SmartThings' official leak sensor, with temperature monitoring and the best rating here.
 - Best Budget: [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.2 stars (51 reviews). ThirdReality's newer, cheaper sensor with a 3-year battery.
 - Best with Alarm: [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1), $17.99, 4.2 stars (362 reviews). A leak sensor with its own 120 dB siren, so you hear it even with the internet down.
-- Best for SmartThings: [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1), $24.49, 4.5 stars (481 reviews). A well-rated Zigbee leak sensor with long battery life, and it catches drips.
+- Best for SmartThings: [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1), $24.99, 4.5 stars (481 reviews). A well-rated Zigbee leak sensor with long battery life, and it catches drips.
 
 We pulled the Zigbee water leak sensors selling on Amazon and scored them on rating, review volume, and features: built-in sirens, sensing cables, and open Zigbee 3.0 pairing.
 
@@ -24,8 +24,8 @@ We pulled the Zigbee water leak sensors selling on Amazon and scored them on rat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 533 | 88 | Best Overall |
-| 2 | [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) | $24.49 | 4.5 | 481 | 87 | Best for SmartThings |
-| 3 | [SONOFF SNZB-05P with cable](https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1) | $20.61 | 4.4 | 266 | 86 |  |
+| 2 | [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.5 | 481 | 87 | Best for SmartThings |
+| 3 | [SONOFF SNZB-05P with cable](https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1) | $22.90 | 4.4 | 266 | 86 |  |
 | 4 | [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.2 | 362 | 85 | Best with Alarm |
 | 5 | [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.2 | 51 | 80 | Best Budget |
 | 6 | [Centralite Water Sensor](https://www.amazon.com/dp/B072DYHPY7?tag=themisreviews-20&linkCode=ll1) | $9.72 | 3.8 | 150 | 71 |  |
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/zigbee-leak-sensors.html#B095TR9NYR
 
 SONOFF SNZB-05P Zigbee Water Leak Sensor for Alarm System and Smart Home Automation, Wireless Mini Flood Detector for Kitchen Bathroom Basement 1Pack
 
-Price $24.49, 4.5 stars from 481 Amazon reviews, score 87. 100+ bought in past month.
+Price $24.99, 4.5 stars from 481 Amazon reviews, score 87. 100+ bought in past month.
 
 A well-rated Zigbee leak sensor with long battery life, and it catches drips.
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/zigbee-leak-sensors.html#B0DFVY6HS9
 
 SONOFF SNZB-05P Zigbee Water Leak Sensor with Detection Cable, 1-Pack
 
-Price $20.61, 4.4 stars from 266 Amazon reviews, score 86. 400+ bought in past month.
+Price $22.90, 4.4 stars from 266 Amazon reviews, score 86. 400+ bought in past month.
 
 The same sensor with a detection cable for covering a long stretch, like behind a water heater.
 
@@ -103,7 +103,7 @@ Pros:
 
 - Sensing cable covers more floor
 - 5-year battery
-- $20.61
+- $22.90
 
 Cons:
 
@@ -272,6 +272,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. All picks kept. The Aqara Water Leak Sensor dropped from $20.99 to $16.99, and the SONOFF SNZB-05P is now sold by Amazon at $24.49. Prices, ratings and reviews re-checked.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Smart locks that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Matter; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Matter; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-locks.html  
 Data (JSON): https://themisreviews.com/matter-locks.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-locks.csv
 
 ## Quick answer
 
-Our top pick is the ULTRALOQ Bolt SE at $84.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $84.99, 4.3 stars (10,409 reviews). A fingerprint Matter lock with Wi-Fi for the app and Matter over Thread, for under $90.
+- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,409 reviews). A fingerprint Matter lock with Wi-Fi for the app and Matter over Thread, for under $90.
 - Best Budget Home Key: [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1), $99.99, 4.0 stars (698 reviews). The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.
 - Most Advanced: [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1), $307.51, 3.7 stars (127 reviews). The Halo Select with a touchscreen and Apple Home Key. Pricey, and reviews are mixed.
 
@@ -22,7 +22,7 @@ We pulled the Matter smart locks selling on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 10409 | 85 | Best Overall |
+| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 10409 | 85 | Best Overall |
 | 2 | [Aqara Smart Lock U400 (UWB)](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.1 | 521 | 83 |  |
 | 3 | [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1) | $307.51 | 3.7 | 127 | 81 | Most Advanced |
 | 4 | [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.0 | 698 | 75 | Best Budget Home Key |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 ULTRALOQ Bolt SE WiFi Smart Deadbolt Lock, Supports Matter, Remote Control
 
-Price $84.99, 4.3 stars from 10409 Amazon reviews, score 85. 2K+ bought in past month.
+Price $79.99, 4.3 stars from 10409 Amazon reviews, score 85. 2K+ bought in past month.
 
 A fingerprint Matter lock with Wi-Fi for the app and Matter over Thread, for under $90.
 
@@ -46,7 +46,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $84.99 with 10,396 reviews
+- $79.99 with 10,396 reviews
 - Fingerprint reader, up to 50 prints
 - Built-in Wi-Fi plus Matter over Thread
 - 2K+ bought in the past month
@@ -298,6 +298,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices, ratings and reviews re-checked; the Kwikset Halo Select Plus is now 3.7 stars. The TCL palm vein deadbolt has slipped in Amazon sales rank but is still in stock at $169.99, so it stays.

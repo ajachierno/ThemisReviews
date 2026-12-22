@@ -2,7 +2,7 @@
 
 Wi-Fi dehumidifiers for basements and damp rooms, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dehumidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-dehumidifiers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Midea 50 Pint Dehumidifier with Pump at $229.99, rated 4.2 stars from 189 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 189 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $229.99, 4.2 stars (189 reviews). The same Midea with a pump, for basements without a floor drain.
+- Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $294.99, 4.2 stars (189 reviews). The same Midea with a pump, for basements without a floor drain.
 - Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (303 reviews). Midea's large-basement model with voice control.
 - Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $422.47, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
 - Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (7,271 reviews). An all-round smart dehumidifier for a bedroom or small basement.
@@ -23,7 +23,7 @@ We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.2 | 189 | 93 | Best Overall |
+| 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $294.99 | 4.2 | 189 | 93 | Best Overall |
 | 2 | [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.4 | 303 | 88 | Best for Large Basements |
 | 3 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.95 | 4.7 | 96 | 85 |  |
 | 4 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 7271 | 82 | Best Compact |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Midea 4,500 Sq. Ft. Dehumidifier With Pump Included, 50 Pint - Ideal For Basements, Large & Medium Sized Rooms, And Bathrooms (White)
 
-Price $229.99, 4.2 stars from 189 Amazon reviews, score 93. 200+ bought in past month.
+Price $294.99, 4.2 stars from 189 Amazon reviews, score 93. 200+ bought in past month.
 
 The same Midea with a pump, for basements without a floor drain.
 
@@ -56,7 +56,7 @@ Cons:
 
 - 4.2 stars
 - Only 189 reviews
-- $229.99
+- $294.99
 
 Specs: capacity: 50 pints/day; coverage: Up to 4,500 sq. ft.; drain: Built-in pump; app: Midea SmartHome
 
@@ -316,6 +316,7 @@ A full-bucket alert on your phone, a humidity target, schedules, and remote cont
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

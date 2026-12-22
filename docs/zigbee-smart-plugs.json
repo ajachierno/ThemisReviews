@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,14 +32,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $11.69, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BPY2KRHH",
     "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
-    "price": 12.99,
+    "price": 11.69,
     "rating": 4.4,
     "reviews_count": 280,
     "reason": "The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.",
@@ -47,13 +47,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08K45W4LR",
-    "name": "CMARS Zigbee mini plug",
-    "price": 26.99,
-    "rating": 4.2,
-    "reviews_count": 606,
-    "reason": "A mini Zigbee plug that pairs straight to Echo devices with no extra app.",
-    "amazon_url": "https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0G4VZB6NC",
+    "name": "THIRDREALITY Smart Plug Gen3",
+    "price": 13.49,
+    "rating": 4.3,
+    "reviews_count": 87,
+    "reason": "ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.",
+    "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Hue Homes",
@@ -80,17 +80,17 @@
    "label": "Best Overall",
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee smart plug (power monitoring)",
-   "price": 12.99,
-   "why": "Highest score on the page (95): 4.4 stars from 280 reviews, $12.99.",
+   "price": 11.69,
+   "why": "Highest score on the page (95): 4.4 stars from 280 reviews, $11.69.",
    "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B08K45W4LR",
-   "name": "CMARS Zigbee mini plug",
-   "price": 26.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $13.49 each): 4.2 stars from 606 reviews, $26.99.",
-   "amazon_url": "https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0G4VZB6NC",
+   "name": "THIRDREALITY Smart Plug Gen3",
+   "price": 13.49,
+   "why": "Highest score (93) among the cheapest third of picks (up to $13.49 each): 4.3 stars from 87 reviews, $13.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Hue Homes",
@@ -109,7 +109,7 @@
    "name": "THIRDREALITY Zigbee Smart Plug with Real-Time Power Monitoring, 15A, Zigbee Repeater",
    "brand": "THIRDREALITY",
    "model": "Zigbee smart plug (power monitoring)",
-   "price": 12.99,
+   "price": 11.69,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 280,
@@ -163,7 +163,7 @@
    "name": "THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring",
    "brand": "THIRDREALITY",
    "model": "Smart Dual Plug",
-   "price": 22.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 97,
@@ -214,12 +214,14 @@
    "name": "THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater",
    "brand": "THIRDREALITY",
    "model": "Smart Plug Gen3",
-   "price": 14.99,
+   "price": 13.49,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 87,
    "score": 93,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -319,9 +321,7 @@
    "rating": 4.2,
    "reviews_count": 606,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -560,6 +560,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: THIRDREALITY Smart Plug Gen3.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

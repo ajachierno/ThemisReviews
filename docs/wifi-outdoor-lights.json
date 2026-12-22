@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,680 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,680 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0F1XGYD3W",
-    "name": "Linkind HP5 Permanent Outdoor Lights (100 ft)",
-    "price": 116.99,
+    "asin": "B0D4DW6BXC",
+    "name": "eufy Permanent Outdoor Lights E22 (100 ft)",
+    "price": 99.99,
     "rating": 4.2,
-    "reviews_count": 406,
-    "reason": "Tunable-white permanent lights for $40 less than Govee's.",
-    "amazon_url": "https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 1400,
+    "reason": "Triple-LED lights bright enough to use as everyday exterior lighting.",
+    "amazon_url": "https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
@@ -81,11 +81,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0F1XGYD3W",
-   "name": "Linkind HP5 Permanent Outdoor Lights (100 ft)",
-   "price": 116.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $116.99 each): 4.2 stars from 406 reviews, $116.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0D4DW6BXC",
+   "name": "eufy Permanent Outdoor Lights E22 (100 ft)",
+   "price": 99.99,
+   "why": "Highest score (87) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 1,400 reviews, $99.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
@@ -261,12 +261,14 @@
    "name": "eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",
    "brand": "eufy",
    "model": "Permanent Outdoor Lights E22 (100 ft)",
-   "price": 129.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1400,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -285,7 +287,7 @@
     "3K+ bought in the past month"
    ],
    "cons": [
-    "$129.99",
+    "$99.99",
     "IP65 lights",
     "No Matter"
    ],
@@ -316,9 +318,7 @@
    "rating": 4.2,
    "reviews_count": 406,
    "score": 87,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -330,7 +330,7 @@
     "subscription": true
    },
    "bought_last_month": null,
-   "verdict": "Tunable-white permanent lights for $40 less than Govee's.",
+   "verdict": "Tunable-white permanent lights for about $63 less than Govee's 100 ft set.",
    "pros": [
     "Tunable white",
     "IP67 lights",
@@ -632,6 +632,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: eufy Permanent Outdoor Lights E22 (100 ft).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

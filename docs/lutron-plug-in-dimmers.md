@@ -2,7 +2,7 @@
 
 Caseta plug-in lamp dimmers and switches, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-plug-in-dimmers.html  
 Data (JSON): https://themisreviews.com/lutron-plug-in-dimmers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/lutron-plug-in-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $232.17, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $232.17, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1), $232.17, 4.4 stars (79 reviews). Two lamp dimmers plus the hub, for a living room and bedroom.
 - Best Starter Kit: [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1), $114.95, 4.6 stars (147 reviews). Everything to start a Caseta system with a lamp, no wiring at all.

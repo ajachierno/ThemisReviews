@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.73, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.98, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BVKYKKRK",
     "name": "Leviton D26HD-1RW (2nd gen)",
-    "price": 56.73,
+    "price": 56.98,
     "rating": 4.6,
     "reviews_count": 333,
     "reason": "The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.",
@@ -82,8 +82,8 @@
    "label": "Best Overall",
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
-   "price": 56.73,
-   "why": "Highest score on the page (85): 4.6 stars from 333 reviews, $56.73.",
+   "price": 56.98,
+   "why": "Highest score on the page (85): 4.6 stars from 333 reviews, $56.98.",
    "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -111,7 +111,7 @@
    "name": "Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW",
    "brand": "Leviton",
    "model": "D26HD-1RW (2nd gen)",
-   "price": 56.73,
+   "price": 56.98,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 333,
@@ -249,7 +249,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.",
    "pros": [
     "Works with or without a neutral wire",
@@ -317,8 +317,7 @@
    ],
    "cons": [
     "Single-pole only",
-    "Needs a neutral wire",
-    "Costs more than the Tapo S505D"
+    "Needs a neutral wire"
    ],
    "specs": {
     "radio": "Wi-Fi",
@@ -733,6 +732,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

@@ -2,7 +2,7 @@
 
 Key fob remote relays rated for 240 V pumps and motors, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: 433 MHz RF; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: 433 MHz RF; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-240v-relays.html  
 Data (JSON): https://themisreviews.com/rf-240v-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-240v-relays.csv
 
 ## Quick answer
 
-Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,405 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,405 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,405 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 - Best Budget: [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (38 reviews). A 30 A relay that learns several remotes, with the longest listed range of the three.

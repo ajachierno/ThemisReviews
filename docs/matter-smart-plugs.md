@@ -2,7 +2,7 @@
 
 Plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-smart-plugs.html  
 Data (JSON): https://themisreviews.com/matter-smart-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,206 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,206 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,206 reviews). The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
 - Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $23.95, 4.4 stars (810 reviews). Tapo's energy-monitoring Matter plug, two for $23.95.
@@ -26,7 +26,7 @@ We pulled the Matter smart plugs selling on Amazon and scored them on rating, re
 | 1 | [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1206 | 83 | Best Overall |
 | 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $23.95 | 4.4 | 810 | 82 | Best Energy Monitoring |
 | 3 | [meross Matter plug with energy monitoring](https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.4 | 198 | 82 |  |
-| 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $28.93 | 4.3 | 2394 | 81 |  |
+| 4 | [Kasa KP125M (2-pack)](https://www.amazon.com/dp/B0BYGRLRS1?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.3 | 2394 | 81 |  |
 | 5 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3853 | 75 | Best Outdoor |
 | 6 | [Tapo P125M](https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.4 | 3194 | 70 |  |
 | 7 | [Linkind Matter smart plug](https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 3185 | 70 |  |
@@ -75,7 +75,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - Detailed energy statistics
-- About $11 per plug
+- About $12 per plug
 - 1K+ bought in the past month
 
 Cons:
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/matter-smart-plugs.html#B0CJFHQZ7Y
 
 Kasa Matter Smart Plug with Energy Monitoring, KP125MP2, 15A/1800W Max
 
-Price $28.93, 4.3 stars from 2394 Amazon reviews, score 81. 7K+ bought in past month.
+Price $28.94, 4.3 stars from 2394 Amazon reviews, score 81. 7K+ bought in past month.
 
 Kasa's Matter plug with energy monitoring, for people already using the Kasa app.
 
@@ -258,13 +258,13 @@ SONOFF Matter Smart Plug S41s 4-Pack, 15A 1800W Wi-Fi, ETL Certified, Works with
 
 Price $29.99, 4.3 stars from 124 Amazon reviews, score 69.
 
-Four ETL-certified 15 A Matter plugs for about $6 each.
+Four ETL-certified 15 A Matter plugs for about $7.50 each.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $6 per plug
+- About $7.50 per plug
 - ETL certified, 15 A / 1,800 W
 - 4.3 stars
 
@@ -316,6 +316,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

@@ -160,7 +160,7 @@ Pros:
 
 - Works in Apple Home with Siri
 - Also works with Alexa and Google
-- Three dimmers for about $18.50 each
+- Three dimmers for about $16 each
 - 1,100 reviews
 
 Cons:
@@ -207,13 +207,13 @@ Tapo Smart Dimmer Switch, Single Pole, Need Neutral Wire, S500D(4-Pack)
 
 Price $44.99, 4.6 stars from 456 Amazon reviews, score 71. 1K+ bought in past month.
 
-Four Tapo dimmers for about $13 each. The cheapest way to do several rooms.
+Four Tapo dimmers for about $11 each. The cheapest way to do several rooms.
 
 Works with: Amazon Alexa, Google Home, Home Assistant
 
 Pros:
 
-- About $13 per dimmer
+- About $11 per dimmer
 - 4.6 stars from 456 reviews
 - 1% to 100% dimming by touch, app, or voice
 

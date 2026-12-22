@@ -2,7 +2,7 @@
 
 Smart locks that run on Thread for fast, low-power control through Matter, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-locks.html  
 Data (JSON): https://themisreviews.com/thread-locks.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-locks.csv
 
 ## Quick answer
 
-Our top pick is the ULTRALOQ Bolt SE at $84.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,409 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $84.99, 4.3 stars (10,409 reviews). The best-selling Thread lock, with every unlock method and no separate bridge.
+- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,409 reviews). The best-selling Thread lock, with every unlock method and no separate bridge.
 - Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $219.99, 4.1 stars (521 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
 - Best Retrofit: [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1), $199.00, 3.6 stars (105 reviews). Replaces only the bolt, so nothing changes on the outside of your door.
 
@@ -22,7 +22,7 @@ We pulled the smart locks on Amazon whose listings name Thread and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 10409 | 81 | Best Overall |
+| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 10409 | 81 | Best Overall |
 | 2 | [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.1 | 521 | 79 | Best Hands-Free |
 | 3 | [Philips Smart Lock (Matter over Thread)](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 52 | 77 |  |
 | 4 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $132.87 | 3.6 | 98 | 75 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 ULTRALOQ Bolt SE WiFi Smart Deadbolt Lock, Supports Matter, Remote Control
 
-Price $84.99, 4.3 stars from 10409 Amazon reviews, score 81. 2K+ bought in past month.
+Price $79.99, 4.3 stars from 10409 Amazon reviews, score 81. 2K+ bought in past month.
 
 The best-selling Thread lock, with every unlock method and no separate bridge.
 
@@ -49,7 +49,7 @@ Pros:
 
 - 10,409 reviews
 - Fingerprint and keypad
-- $84.99
+- $79.99
 
 Cons:
 
@@ -324,6 +324,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

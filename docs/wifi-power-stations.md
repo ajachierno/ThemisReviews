@@ -2,7 +2,7 @@
 
 Battery power stations with app control for outages, camping, and backup, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Power stations. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-stations.html  
 Data (JSON): https://themisreviews.com/wifi-power-stations.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-power-stations.csv
 
 ## Quick answer
 
-Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,507 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the EcoFlow DELTA 3 Classic at $510.98, rated 4.7 stars from 1,507 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [EcoFlow DELTA 3 Classic](https://www.amazon.com/dp/B0FQVC4RF5?tag=themisreviews-20&linkCode=ll1), $510.98, 4.7 stars (1,507 reviews). EcoFlow's 1 kWh unit with scheduled charging and a fast UPS.
 - Best Budget: [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1), $498.99, 4.4 stars (759 reviews). A quiet 1 kWh unit that doubles as a UPS for your router and PC.
@@ -26,7 +26,7 @@ We pulled the portable power stations on Amazon with Wi-Fi app control and score
 | 2 | [EcoFlow DELTA 3 Max](https://www.amazon.com/dp/B0FQV6LMVX?tag=themisreviews-20&linkCode=ll1) | $949.00 | 4.6 | 720 | 96 | Best for Home Backup |
 | 3 | [BLUETTI Elite 100 V2](https://www.amazon.com/dp/B0F42CSQWG?tag=themisreviews-20&linkCode=ll1) | $498.99 | 4.4 | 759 | 95 | Best Budget |
 | 4 | [Anker SOLIX C1000 Gen 2 with 200 W Solar Panel](https://www.amazon.com/dp/B0GWGSKN54?tag=themisreviews-20&linkCode=ll1) | $1,059.99 | 4.6 | 33 | 90 |  |
-| 5 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.5 | 1970 | 89 |  |
+| 5 | [BLUETTI AC180](https://www.amazon.com/dp/B0C1SMJTDT?tag=themisreviews-20&linkCode=ll1) | $549.00 | 4.5 | 1970 | 89 |  |
 | 6 | [Jackery Explorer 1000 v2](https://www.amazon.com/dp/B0D7PPG25F?tag=themisreviews-20&linkCode=ll1) | $559.00 | 4.7 | 3809 | 86 |  |
 | 7 | [OUPES Mega 1 Lite](https://www.amazon.com/dp/B0GTQ7BHVL?tag=themisreviews-20&linkCode=ll1) | $489.00 | 4.6 | 89 | 85 |  |
 | 8 | [BLUETTI Elite 100 mini](https://www.amazon.com/dp/B0HD6GN86Q?tag=themisreviews-20&linkCode=ll1) | $399.98 | 4.4 | 53 | 85 |  |
@@ -137,7 +137,7 @@ Review: https://themisreviews.com/wifi-power-stations.html#B0GWGSKN54
 
 BLUETTI AC180 Portable Power Station, 1152Wh LiFePO4, 1800W (2700W Peak) AC Outlets, 0-80% in 45 Min
 
-Price $499.00, 4.5 stars from 1970 Amazon reviews, score 89. 900+ bought in past month.
+Price $549.00, 4.5 stars from 1970 Amazon reviews, score 89. 900+ bought in past month.
 
 A proven LiFePO4 station; the app unlocks a 2,700 W boost for heavy loads.
 
@@ -151,7 +151,7 @@ Cons:
 
 - Older model
 - UPS isn't in the bullets
-- $499.00
+- $549.00
 
 Specs: capacity: 1,152 Wh; output: 1,800 W (2,700 W boost from the app); ups: Not stated in bullets; extras: LiFePO4, 0–80% in 45 minutes
 
@@ -249,6 +249,7 @@ Only larger systems with a transfer switch or smart panel, sold separately. Most
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Wi-Fi monitors for PM2.5, CO2, VOCs, and radon, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-quality-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-air-quality-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-quality-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,020 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Airthings View Plus (2960) at $329.99, rated 4.0 stars from 2,020 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1), $329.99, 4.0 stars (2,020 reviews). The monitor to get if radon is a concern, with nearly every other reading too.
 - Best for Alexa: [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1), $67.99, 4.4 stars (293 reviews). A CO2 monitor with an accurate NDIR sensor, a display, and voice assistant support.
@@ -24,10 +24,10 @@ We pulled the smart indoor air quality monitors selling on Amazon and scored the
 | 1 | [Airthings View Plus (2960)](https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.0 | 2020 | 91 | Best Overall |
 | 2 | [GoveeLife H5140 CO2 monitor](https://www.amazon.com/dp/B0FFMZL15X?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.4 | 293 | 83 | Best for Alexa |
 | 3 | [SwitchBot CO2 Detector (Meter Pro)](https://www.amazon.com/dp/B0DLN46519?tag=themisreviews-20&linkCode=ll1) | $59.47 | 4.3 | 1800 | 82 |  |
-| 4 | [SONOFF AirGuard CO2 SAWF-08P](https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1) | $42.42 | 4.3 | 222 | 82 |  |
+| 4 | [SONOFF AirGuard CO2 SAWF-08P](https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1) | $49.90 | 4.3 | 222 | 82 |  |
 | 5 | [BREATHE Airmonitor Plus Gen 2](https://www.amazon.com/dp/B0CLYRBRSB?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.1 | 543 | 81 |  |
 | 6 | [Amazon Smart Air Quality Monitor](https://www.amazon.com/dp/B08W8KS8D3?tag=themisreviews-20&linkCode=ll1) | $51.99 | 4.2 | 5622 | 80 |  |
-| 7 | [SONOFF SAWF-07P](https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1) | $35.11 | 3.8 | 222 | 77 |  |
+| 7 | [SONOFF SAWF-07P](https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1) | $39.90 | 3.8 | 222 | 77 |  |
 | 8 | [GoveeLife H5106 PM2.5 monitor](https://www.amazon.com/dp/B0BZV1XG6Y?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 1072 | 76 |  |
 | 9 | [Temtop M10+](https://www.amazon.com/dp/B0D1K7GNPM?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 182 | 74 |  |
 | 10 | [AprilAire ZAWTHCPV](https://www.amazon.com/dp/B0GRWHXJZT?tag=themisreviews-20&linkCode=ll1) | $164.39 | 4.2 | 37 | 68 |  |
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/wifi-air-quality-monitors.html#B0DLN46519
 
 SONOFF AirGuard CO2 SAWF-08P Smart Air Quality Monitor, CO2, Temperature, Humidity, Matter, 2.4 GHz Wi-Fi
 
-Price $42.42, 4.3 stars from 222 Amazon reviews, score 82. 300+ bought in past month.
+Price $49.90, 4.3 stars from 222 Amazon reviews, score 82. 300+ bought in past month.
 
 A Matter CO2 monitor that plugs into every major smart home platform.
 
@@ -133,7 +133,7 @@ Pros:
 - Matter over Wi-Fi
 - NDIR CO2 sensor
 - 4.3 stars
-- $42.42
+- $49.90
 
 Cons:
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/wifi-air-quality-monitors.html#B08W8KS8D3
 
 SONOFF SAWF-07P Smart Air Quality Monitor, PM2.5, PM10, Temperature, Humidity, Matter, 2.4 GHz Wi-Fi, 3.73-inch Screen
 
-Price $35.11, 3.8 stars from 222 Amazon reviews, score 77. 100+ bought in past month.
+Price $39.90, 3.8 stars from 222 Amazon reviews, score 77. 100+ bought in past month.
 
 The particle version of SONOFF's Matter monitor, for wildfire smoke and cooking.
 
@@ -214,7 +214,7 @@ Pros:
 
 - Matter over Wi-Fi
 - PM2.5 and PM10
-- $35.11
+- $39.90
 
 Cons:
 
@@ -318,6 +318,7 @@ Usually not. Unless it's UL 2034 listed with a loud alarm, keep a real CO alarm 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

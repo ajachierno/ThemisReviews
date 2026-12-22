@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that add phone and voice control to the opener you already have.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-openers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the meross MSG200 (external antenna) at $62.99, rated 4.1 stars from 694 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the meross MSG200 (external antenna) at $62.99, rated 4.1 stars from 694 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $62.99, 4.1 stars (694 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
 - Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (3,989 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
-- Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (240 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
+- Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $62.99, 4.4 stars (240 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
 - Best Matter Pick: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). A Matter opener that presses a spare remote instead of wiring to the motor, so brand lock-in doesn't matter.
 
 We pulled the best-selling smart garage door controllers on Amazon and scored them on rating, review volume, and features: door position sensors, Apple Home support, and Matter. Matter models here use Wi-Fi, so they belong on this page too.
@@ -24,11 +24,11 @@ We pulled the best-selling smart garage door controllers on Amazon and scored th
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.1 | 694 | 87 | Best Overall |
-| 2 | [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 240 | 85 | Best for Apple Home |
+| 2 | [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 240 | 85 | Best for Apple Home |
 | 3 | [meross MSG100HK](https://www.amazon.com/dp/B084Z5QZR2?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.3 | 6794 | 84 |  |
 | 4 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 100 | 83 | Best Matter Pick |
-| 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $48.27 | 4.3 | 61165 | 82 |  |
-| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $48.97 | 4.7 | 263 | 81 |  |
+| 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $59.00 | 4.3 | 61165 | 82 |  |
+| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $48.40 | 4.7 | 263 | 81 |  |
 | 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 3989 | 79 | Best Budget |
 | 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 5921 | 78 |  |
 | 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $22.31 | 4.0 | 87 | 74 |  |
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08JYSXXSK
 
 meross Smart Garage Door Opener Remote, Apple HomeKit Support, MSG150HK
 
-Price $69.99, 4.4 stars from 240 Amazon reviews, score 85. 2K+ bought in past month.
+Price $62.99, 4.4 stars from 240 Amazon reviews, score 85. 2K+ bought in past month.
 
 A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
 
@@ -83,7 +83,7 @@ Pros:
 Cons:
 
 - Chamberlain, LiftMaster, and Craftsman openers only
-- $69.99
+- $62.99
 - Only 240 reviews
 
 Specs: sensor: No wired sensor needed; openers: Chamberlain, LiftMaster, Craftsman only; doors: 1; app: meross
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0FX4G3ML2
 
 CHAMBERLAIN Smart Garage Control - Wireless Garage Hub and Sensor with Wifi & Bluetooth - Smartphone Controlled, myQ-G0401-ES, White
 
-Price $48.27, 4.3 stars from 61165 Amazon reviews, score 82. 8K+ bought in past month.
+Price $59.00, 4.3 stars from 61165 Amazon reviews, score 82. 8K+ bought in past month.
 
 The most popular smart garage controller by far, and the one Amazon Key in-garage delivery is built around.
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08GD3D9YJ
 
 Genie Aladdin Connect Smart Garage Door Controller, Single Door Kit ALKT2-R
 
-Price $48.97, 4.7 stars from 263 Amazon reviews, score 81. 8K+ bought in past month.
+Price $48.40, 4.7 stars from 263 Amazon reviews, score 81. 8K+ bought in past month.
 
 Genie's universal kit, with Alexa, Ring, and Amazon Key support and no monthly fee.
 
@@ -235,7 +235,7 @@ meross Smart WiFi Garage Door Opener Remote Work with Alexa and Google
 
 Price $31.99, 4.4 stars from 5921 Amazon reviews, score 78.
 
-The non-HomeKit meross MSG100: the same wired-sensor controller as the HK model for $21 less, with Alexa, Google, and SmartThings.
+The non-HomeKit meross MSG100: the same wired-sensor controller as the HK model for about $10 less, with Alexa, Google, and SmartThings.
 
 Works with: Amazon Alexa, Google Home, SmartThings
 
@@ -327,6 +327,7 @@ Openers sold in the US must stop and reverse if the safety sensors detect someth
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

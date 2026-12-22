@@ -2,7 +2,7 @@
 
 Cheap Zigbee outlets that double as mesh repeaters, ranked from live Amazon data.
 
-Data captured 2026-12-15 from Amazon listings; protocol: Zigbee; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-smart-plugs.html  
 Data (JSON): https://themisreviews.com/zigbee-smart-plugs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $12.99, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 15, 2026).
+Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $11.69, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (280 reviews). The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
-- Best Budget: [CMARS Zigbee mini plug](https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1), $26.99, 4.2 stars (606 reviews). A mini Zigbee plug that pairs straight to Echo devices with no extra app.
+- Best Overall: [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $11.69, 4.4 stars (280 reviews). The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
+- Best Budget: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $13.49, 4.3 stars (87 reviews). ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
 - Best for Hue Homes: [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1), $74.99, 4.7 stars (5,421 reviews). The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
 - Skip: Sparkleiot Zigbee mini plug (4-pack). The listing tells you to pair these to Google Home as a Zigbee hub, which no Google device can do, and they're rated well below a standard plug.
 
@@ -23,11 +23,11 @@ We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 280 | 95 | Best Overall |
-| 2 | [THIRDREALITY Smart Dual Plug](https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.5 | 97 | 93 |  |
-| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 87 | 93 |  |
+| 1 | [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $11.69 | 4.4 | 280 | 95 | Best Overall |
+| 2 | [THIRDREALITY Smart Dual Plug](https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.5 | 97 | 93 |  |
+| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.3 | 87 | 93 | Best Budget |
 | 4 | [Aqara Zigbee smart plug](https://www.amazon.com/dp/B07CJ2MM6Z?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 716 | 82 |  |
-| 5 | [CMARS Zigbee mini plug](https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 606 | 80 | Best Budget |
+| 5 | [CMARS Zigbee mini plug](https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 606 | 80 |  |
 | 6 | [DOGAIN Zigbee smart plug](https://www.amazon.com/dp/B08G46WWBB?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 341 | 80 |  |
 | 7 | [Innr Zigbee smart plug](https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 201 | 80 |  |
 | 8 | [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.7 | 5421 | 72 | Best for Hue Homes |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Zigbee Smart Plug with Real-Time Power Monitoring, 15A, Zigbee Repeater
 
-Price $12.99, 4.4 stars from 280 Amazon reviews, score 95. 800+ bought in past month.
+Price $11.69, 4.4 stars from 280 Amazon reviews, score 95. 800+ bought in past month.
 
 The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-smart-plugs.html#B0BPY2KRHH
 
 THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring
 
-Price $22.99, 4.5 stars from 97 Amazon reviews, score 93. 400+ bought in past month.
+Price $19.99, 4.5 stars from 97 Amazon reviews, score 93. 400+ bought in past month.
 
 Two outlets, each with its own control and energy readings, and the broadest hub list here.
 
@@ -89,11 +89,11 @@ Specs: hub: Home Assistant, SmartThings, Hubitat, Homey, others; load: Not liste
 Buy on Amazon: https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B0FCLZDMR8
 
-### 3. THIRDREALITY Smart Plug Gen3
+### 3. THIRDREALITY Smart Plug Gen3 (Best Budget)
 
 THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater
 
-Price $14.99, 4.3 stars from 87 Amazon reviews, score 93. 1K+ bought in past month.
+Price $13.49, 4.3 stars from 87 Amazon reviews, score 93. 1K+ bought in past month.
 
 ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
 
@@ -143,7 +143,7 @@ Specs: hub: Aqara hub; load: Not listed; pack: 1 plug; extras: Overload protecti
 Buy on Amazon: https://www.amazon.com/dp/B07CJ2MM6Z?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B07CJ2MM6Z
 
-### 5. CMARS Zigbee mini plug (Best Budget)
+### 5. CMARS Zigbee mini plug
 
 CMARS Zigbee Mini Smart Plug, Range Extender, Hub Required (2 Pack)
 
@@ -288,6 +288,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-22: New Best Budget: THIRDREALITY Smart Plug Gen3. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon. Dropped NOUS Zigbee smart plug (energy). New Best Budget: CMARS Zigbee mini plug.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

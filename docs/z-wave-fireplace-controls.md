@@ -2,7 +2,7 @@
 
 Z-Wave dry contact relays whose listings name gas fireplaces, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/z-wave-fireplace-controls.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN17 800LR Relay at $45.75, rated 4.6 stars from 193 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Zooz ZEN17 800LR Relay at $45.75, rated 4.6 stars from 193 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Zooz ZEN17 800LR Relay](https://www.amazon.com/dp/B096LLL1C6?tag=themisreviews-20&linkCode=ll1), $45.75, 4.6 stars (193 reviews). Two relays plus two sensor inputs, so the hub can also watch something like a door or temperature contact near the fireplace.
 - Best Budget: [Zooz ZEN16 800LR MultiRelay](https://www.amazon.com/dp/B0846DZJD8?tag=themisreviews-20&linkCode=ll1), $42.95, 4.6 stars (508 reviews). Three independent dry contact relays, with gas fireplaces named on the listing; one box can run the fireplace and two other devices.

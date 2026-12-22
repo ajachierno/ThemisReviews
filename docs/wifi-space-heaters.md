@@ -2,7 +2,7 @@
 
 Wi-Fi space heaters with thermostats, schedules, and safety cutoffs, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Space heaters. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-space-heaters.html  
 Data (JSON): https://themisreviews.com/wifi-space-heaters.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-space-heaters.csv
 
 ## Quick answer
 
-Our top pick is the FLANUR Smart Space Heater 1500W at $56.99, rated 4.4 stars from 972 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the FLANUR Smart Space Heater 1500W at $56.99, rated 4.4 stars from 972 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $56.99, 4.4 stars (972 reviews). The best value: thermostat, ETL, and both voice assistants for $56.99.
 - Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $58.99, 4.1 stars (243 reviews). A cheap thermostat heater with voice control.
@@ -28,7 +28,7 @@ We pulled the space heaters on Amazon with Wi-Fi app control and scored them on 
 | 5 | [Heat Storm HS-1500-PHX-WIFI Infrared](https://www.amazon.com/dp/B07JXRWJ8D?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 14008 | 82 |  |
 | 6 | [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1) | $58.99 | 4.1 | 243 | 81 | Best Budget |
 | 7 | [SereneLife Smart Space Heater 1500W](https://www.amazon.com/dp/B0FQ5WKDXK?tag=themisreviews-20&linkCode=ll1) | $44.15 | 4.2 | 110 | 80 |  |
-| 8 | [Dreo Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CBBR4TLX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.4 | 4055 | 76 |  |
+| 8 | [Dreo Smart Wall Heater 1500W](https://www.amazon.com/dp/B0CBBR4TLX?tag=themisreviews-20&linkCode=ll1) | $116.94 | 4.4 | 4055 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -219,7 +219,7 @@ Review: https://themisreviews.com/wifi-space-heaters.html#B0FQ5WKDXK
 
 DREO Smart Wall Heater, 1500W Space Heater for Bedroom, White, Standard
 
-Price $129.99, 4.4 stars from 4055 Amazon reviews, score 76. 8K+ bought in past month.
+Price $116.94, 4.4 stars from 4055 Amazon reviews, score 76. 8K+ bought in past month.
 
 The most popular smart heater with both voice assistants.
 
@@ -233,7 +233,7 @@ Pros:
 
 Cons:
 
-- $129.99
+- $116.94
 - Safety listings aren't in the bullets
 - Thermostat isn't named in the bullets
 
@@ -258,6 +258,7 @@ A 1,500 W heater on high uses 1.5 kWh an hour, about 25 cents at the US average 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

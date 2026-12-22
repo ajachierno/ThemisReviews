@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Pet feeders",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $59.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $59.99, rated 4.3 stars from 5,485 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0DCNNN5FC",
-    "name": "Frienhund Feeder with 2K camera (7 L)",
-    "price": 59.99,
+    "asin": "B0GSR1GTHW",
+    "name": "MUBBI Feeder with camera (7 L)",
+    "price": 56.69,
     "rating": 4.4,
-    "reviews_count": 2827,
-    "reason": "The best value camera feeder: 2K video and dual-band Wi-Fi for $59.99.",
-    "amazon_url": "https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 626,
+    "reason": "A big camera feeder with an elevated bowl and removable legs.",
+    "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Two Pets",
@@ -91,11 +91,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0DCNNN5FC",
-   "name": "Frienhund Feeder with 2K camera (7 L)",
-   "price": 59.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $59.99 each): 4.4 stars from 2,827 reviews, $59.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GSR1GTHW",
+   "name": "MUBBI Feeder with camera (7 L)",
+   "price": 56.69,
+   "why": "Highest score (85) among the cheapest third of picks (up to $59.98 each): 4.4 stars from 626 reviews, $56.69.",
+   "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Two Pets",
@@ -175,9 +175,7 @@
    "rating": 4.4,
    "reviews_count": 2827,
    "score": 85,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "Frienhund app",
    "works_without": {
@@ -218,12 +216,14 @@
    "name": "Automatic Cat Feeder with 1080P Camera, 7 L, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals",
    "brand": "MUBBI",
    "model": "Feeder with camera (7 L)",
-   "price": 59.99,
+   "price": 56.69,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 626,
    "score": 85,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [],
    "works_with_note": "MUBBI app",
    "works_without": {
@@ -241,7 +241,7 @@
    "cons": [
     "Only 626 reviews",
     "New brand",
-    "$59.99"
+    "$56.69"
    ],
    "specs": {
     "capacity": "7 L / 29 cups",
@@ -312,7 +312,7 @@
    "name": "Yuposl Automatic Cat Feeder with 1080P Camera, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals",
    "brand": "Yuposl",
    "model": "YPF05 Feeder with 1080p camera",
-   "price": 59.99,
+   "price": 59.98,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 270,
@@ -601,6 +601,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget: MUBBI Feeder with camera (7 L).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

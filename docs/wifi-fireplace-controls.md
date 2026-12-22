@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that put a gas fireplace on your phone and voice assistant, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/wifi-fireplace-controls.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Durablow SH3002D-RH at $69.95, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Durablow SH3002D-RH at $49.46, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $69.95, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
-- Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (165 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
-- Best with Thermostat: [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1), $64.95, 4.0 stars (199 reviews). The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
-- Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $89.95, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
+- Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $49.46, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
+- Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $40.46, 4.5 stars (165 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
+- Best with Thermostat: [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1), $44.96, 4.0 stars (199 reviews). The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
+- Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $80.96, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
 
 We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's ratings, and scored them on rating, review volume, and features: a built-in thermostat, a handheld remote in the box, 5 GHz Wi-Fi support, and blower fan control. Each needs a millivolt valve or a compatible ignition module, so check your fireplace before you buy.
 
@@ -23,14 +23,14 @@ We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.3 | 59 | 81 | Best Overall |
-| 2 | [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1) | $64.95 | 4.0 | 199 | 80 | Best with Thermostat |
-| 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.5 | 165 | 76 | Best Budget |
-| 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 205 | 75 |  |
+| 1 | [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1) | $49.46 | 4.3 | 59 | 81 | Best Overall |
+| 2 | [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1) | $44.96 | 4.0 | 199 | 80 | Best with Thermostat |
+| 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.5 | 165 | 76 | Best Budget |
+| 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.2 | 205 | 75 |  |
 | 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4133 | 74 |  |
-| 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.6 | 499 | 71 |  |
+| 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $35.96 | 4.6 | 499 | 71 |  |
 | 7 | [TV xStream Fireplace Wi-Fi Smart Switch](https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.2 | 208 | 68 |  |
-| 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $89.95 | 4.8 | 7 | 66 | Best with Blower Control |
+| 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $80.96 | 4.8 | 7 | 66 | Best with Blower Control |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Durablow SH3002D-RH Dual Wi-Fi (2.4G+5G) Smart Gas Fireplace Remote Control for Millivolt Valve/IPI
 
-Price $69.95, 4.3 stars from 59 Amazon reviews, score 81. 50+ bought in past month.
+Price $49.46, 4.3 stars from 59 Amazon reviews, score 81. 50+ bought in past month.
 
 Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
 
@@ -53,8 +53,8 @@ Pros:
 Cons:
 
 - 59 reviews
-- $15 more than the SH3001-RH
-- $69.95
+- $9 more than the SH3001-RH
+- $49.46
 
 Specs: wifi: 2.4 and 5 GHz; thermostat: Yes, sensor on a 6 ft wire; handset: Transmitter; valves: Millivolt valves, IPI, electronic spark ignition; app: Smart Life
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B0C745GDKB
 
 Durablow SH3002-RH On/Off Wi-Fi Gas Fireplace Remote Control for Millivolt Valve
 
-Price $64.95, 4.0 stars from 199 Amazon reviews, score 80. 50+ bought in past month.
+Price $44.96, 4.0 stars from 199 Amazon reviews, score 80. 50+ bought in past month.
 
 The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WHQF18C
 
 Durablow SH3001-RH Gas Fireplace Wi-Fi Smart Home Remote Control
 
-Price $54.95, 4.5 stars from 165 Amazon reviews, score 76. 100+ bought in past month.
+Price $40.46, 4.5 stars from 165 Amazon reviews, score 76. 100+ bought in past month.
 
 The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
 
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WJSYBMK
 
 Durablow SH3002 Gas Fireplace Wi-Fi Smart Home Remote Control for Millivolt Valve
 
-Price $59.95, 4.2 stars from 205 Amazon reviews, score 75. 50+ bought in past month.
+Price $40.46, 4.2 stars from 205 Amazon reviews, score 75. 50+ bought in past month.
 
 Adds a thermostat sensor and weekly schedules to Durablow's Wi-Fi box, so the fireplace can hold a room temperature.
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B071GVGVVH
 
 Durablow SH3001 On/Off Wi-Fi Smart Gas Fireplace Remote Control + Timer
 
-Price $49.95, 4.6 stars from 499 Amazon reviews, score 71. 50+ bought in past month.
+Price $35.96, 4.6 stars from 499 Amazon reviews, score 71. 50+ bought in past month.
 
 A plain on/off Wi-Fi box that puts a millivolt gas fireplace on your phone, with timers and voice control.
 
@@ -227,7 +227,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B086DWWL14
 
 Durablow SH4001D On/Off Dual Wi-Fi (2.4G+5G) Gas Fireplace Valve + Blower Remote Control
 
-Price $89.95, 4.8 stars from 7 Amazon reviews, score 66.
+Price $80.96, 4.8 stars from 7 Amazon reviews, score 66.
 
 Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
 
@@ -274,6 +274,7 @@ Only turn it on when someone is home to watch it. Durablow's listings tell you n
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Published with 8 picks.
 

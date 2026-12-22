@@ -2,7 +2,7 @@
 
 Zigbee deadbolts and conversion kits, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-locks.html  
 Data (JSON): https://themisreviews.com/zigbee-locks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-locks.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,638 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Aqara Smart Lock U100 at $124.99, rated 4.1 stars from 2,638 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1), $124.99, 4.1 stars (2,638 reviews). The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
-- Best Retrofit: [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1), $95.00, 3.7 stars (53 reviews). Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
+- Best Retrofit: [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1), $90.00, 3.7 stars (53 reviews). Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
 
 Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks. We pulled what's selling on Amazon and scored it on rating, review volume, and features.
 
@@ -22,8 +22,8 @@ Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks.
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1) | $124.99 | 4.1 | 2638 | 84 | Best Overall |
-| 2 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $219.00 | 4.0 | 139 | 64 |  |
-| 3 | [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1) | $95.00 | 3.7 | 53 | 63 | Best Retrofit |
+| 2 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $214.11 | 4.0 | 139 | 64 |  |
+| 3 | [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1) | $90.00 | 3.7 | 53 | 63 | Best Retrofit |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/zigbee-locks.html#B0BZSD2L1W
 
 Kwikset 916 Touchscreen SmartCode Deadbolt with SmartKey and Zigbee 3.0, Satin Nickel
 
-Price $219.00, 4.0 stars from 139 Amazon reviews, score 64.
+Price $214.11, 4.0 stars from 139 Amazon reviews, score 64.
 
 Kwikset's touchscreen deadbolt on Zigbee 3.0, BHMA Grade 2, with the broadest hub list here.
 
@@ -73,7 +73,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- $219.00
+- $214.11
 - Up to 30 user codes
 
 Specs: type: Deadbolt; entry: Touchscreen, key; hub: Echo, SmartThings, Tuya, Abode, others; rating: Grade 2; extras: SmartKey
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/zigbee-locks.html#B08XXVND8V
 
 Kwikset Convert Zigbee 3.0 Electronic Smart Lock Conversion Kit in Satin Nickel
 
-Price $95.00, 3.7 stars from 53 Amazon reviews, score 63.
+Price $90.00, 3.7 stars from 53 Amazon reviews, score 63.
 
 Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
 
@@ -95,7 +95,7 @@ Pros:
 
 - Keeps your exterior lock and keys
 - Pairs with Echo devices that have Zigbee, SmartThings, and Xfinity
-- $95.00
+- $90.00
 
 Cons:
 
@@ -124,6 +124,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. Dropped Kwikset 914 SmartCode (Zigbee 3.0).
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

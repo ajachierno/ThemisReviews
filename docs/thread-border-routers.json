@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,788 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,788 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0CWLHSKYC",
     "name": "Aqara Hub M3",
-    "price": 159.99,
+    "price": 119.99,
     "rating": 4.1,
     "reviews_count": 1788,
     "reason": "A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.",
@@ -71,9 +71,9 @@
     "label": "Best for Home Assistant",
     "asin": "B0FMJH4DPN",
     "name": "SONOFF Dongle Max (Dongle-M)",
-    "price": 37.32,
-    "rating": 4.3,
-    "reviews_count": 830,
+    "price": 42.9,
+    "rating": 4.4,
+    "reviews_count": 839,
     "reason": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
     "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
    }
@@ -92,8 +92,8 @@
    "label": "Best Overall",
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
-   "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,788 reviews, $159.99.",
+   "price": 119.99,
+   "why": "Highest score on the page (92): 4.1 stars from 1,788 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,7 +101,7 @@
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 29.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $37.32 each): 3.8 stars from 1,129 reviews, $29.99.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $42.90 each): 3.8 stars from 1,129 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -116,8 +116,8 @@
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 37.32,
-   "why": "Highest score (77) among picks that work with Home Assistant: 4.3 stars from 830 reviews, $37.32.",
+   "price": 42.9,
+   "why": "Highest score (78) among picks that work with Home Assistant: 4.4 stars from 839 reviews, $42.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -129,7 +129,7 @@
    "name": "Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR",
    "brand": "Aqara",
    "model": "Hub M3",
-   "price": 159.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 1788,
@@ -161,7 +161,7 @@
     "1,788 reviews"
    ],
    "cons": [
-    "$159.99",
+    "$119.99",
     "Zigbee for Aqara devices only",
     "4.1 stars"
    ],
@@ -401,11 +401,11 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 37.32,
+   "price": 42.9,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 830,
-   "score": 77,
+   "rating": 4.4,
+   "reviews_count": 839,
+   "score": 78,
    "awards": [
     "Best for Home Assistant"
    ],
@@ -427,7 +427,7 @@
    ],
    "cons": [
     "4.4 stars",
-    "$37.32",
+    "$42.90",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -452,10 +452,10 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 31.59,
+   "price": 35.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 891,
+   "reviews_count": 900,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -537,6 +537,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

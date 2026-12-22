@@ -2,7 +2,7 @@
 
 App-connected self-cleaning litter boxes that track every visit, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-litter-boxes.html  
 Data (JSON): https://themisreviews.com/wifi-litter-boxes.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-litter-boxes.csv
 
 ## Quick answer
 
-Our top pick is the PETKIT PuraMax 2 at $299.99, rated 4.2 stars from 2,816 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the PETKIT PuraMax 2 at $299.99, rated 4.2 stars from 2,816 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $299.99, 4.2 stars (2,816 reviews). The best-known smart litter box, with odor control and health tracking.
 - Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $143.62, 4.1 stars (321 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
@@ -28,7 +28,7 @@ We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored th
 | 4 | [Fumoi Automatic Litter Box (washable tray)](https://www.amazon.com/dp/B0HGWT16KH?tag=themisreviews-20&linkCode=ll1) | $189.98 | 4.5 | 369 | 83 |  |
 | 5 | [Cumrige Automatic Litter Box (95 L)](https://www.amazon.com/dp/B0DFM4Z71X?tag=themisreviews-20&linkCode=ll1) | $199.92 | 4.3 | 4964 | 81 |  |
 | 6 | [WARCAT Self-Cleaning Litter Box (90 L)](https://www.amazon.com/dp/B0F8N6MQ34?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.1 | 445 | 79 |  |
-| 7 | [Neakasa M1 Plus (with 2-year protection plan)](https://www.amazon.com/dp/B0CSKBWBF6?tag=themisreviews-20&linkCode=ll1) | $379.98 | 3.9 | 5625 | 78 |  |
+| 7 | [Neakasa M1 Plus (with 2-year protection plan)](https://www.amazon.com/dp/B0CSKBWBF6?tag=themisreviews-20&linkCode=ll1) | $379.99 | 3.9 | 5625 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -163,7 +163,7 @@ WARCAT Self-Cleaning Automatic Cat Litter Box, 90 L, App-Controlled with Safety 
 
 Price $149.99, 4.1 stars from 445 Amazon reviews, score 79. 400+ bought in past month.
 
-Another 90 L drum, slightly cheaper.
+Another 90 L drum, and one of the cheaper boxes here.
 
 Pros:
 
@@ -186,7 +186,7 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0F8N6MQ34
 
 Neakasa M1 Plus Open-Top Automatic Self-Cleaning Cat Litter Box with App Control and 2-Year Protection Plan
 
-Price $379.98, 3.9 stars from 5625 Amazon reviews, score 78. 2K+ bought in past month.
+Price $379.99, 3.9 stars from 5625 Amazon reviews, score 78. 2K+ bought in past month.
 
 An open-top box for up to three cats from 3.3 to 33 lbs, with per-cat tracking in the Neakasa app and the most reviews on this page.
 
@@ -198,7 +198,7 @@ Pros:
 
 Cons:
 
-- $379.98 with the protection plan bundled
+- $379.99 with the protection plan bundled
 - 2.4 GHz Wi-Fi only
 - 3.9 stars
 
@@ -223,6 +223,7 @@ Most work with clumping clay litter; some also take tofu or mixed litters. Avoid
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

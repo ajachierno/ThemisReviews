@@ -2,7 +2,7 @@
 
 Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-bulbs.html  
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (247 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
 - Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.3 stars (1,745 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
@@ -26,7 +26,7 @@ We pulled the Matter smart bulbs selling on Amazon and scored them on rating, re
 | 2 | [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.6 | 182 | 83 | Best Bright Bulb |
 | 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 1745 | 81 | Best Budget |
 | 4 | [Nanoleaf Essentials A19 (2-pack)](https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.1 | 1621 | 79 |  |
-| 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $36.54 | 4.5 | 217 | 77 |  |
+| 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.5 | 217 | 77 |  |
 | 6 | [Linkind Matter BR30 (4-pack)](https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1) | $29.96 | 4.2 | 591 | 74 |  |
 | 7 | [OREiN Matter BR30](https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 27 | 71 |  |
 | 8 | [OREiN Matter A19 RGBTW (4-pack)](https://www.amazon.com/dp/B0BVQX6875?tag=themisreviews-20&linkCode=ll1) | $21.57 | 4.4 | 3603 | 70 |  |
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0FGK5D33V
 
 Linkind Matter Smart Edison Light Bulbs, ST19 (58) Vintage Bulbs, 4 Pack
 
-Price $36.54, 4.5 stars from 217 Amazon reviews, score 77. 500+ bought in past month.
+Price $37.99, 4.5 stars from 217 Amazon reviews, score 77. 500+ bought in past month.
 
 Vintage-style Edison bulbs with Matter, for exposed fixtures.
 
@@ -164,7 +164,7 @@ Cons:
 
 - Brightness and color options aren't in the bullets
 - 217 reviews
-- $36.54
+- $37.99
 
 Specs: radio: Wi-Fi; light: Not listed; lumens: Not listed; shape: ST19 Edison; pack: 4 bulbs
 
@@ -184,7 +184,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - BR30 for recessed lights
-- About $10 per bulb
+- About $7.50 per bulb
 - 1K+ bought in the past month
 
 Cons:
@@ -230,13 +230,13 @@ OREiN Matter Smart Light Bulb, A19 RGBTW Color Changing Light Bulbs, 4 Pack
 
 Price $21.57, 4.4 stars from 3603 Amazon reviews, score 70. 1K+ bought in past month.
 
-Four Matter color bulbs for about $7.50 each.
+Four Matter color bulbs for about $5.40 each.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $7.50 per bulb
+- About $5.40 per bulb
 - 4.4 stars from 3,603 reviews
 - 1K+ bought in the past month
 
@@ -321,6 +321,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

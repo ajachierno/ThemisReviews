@@ -2,7 +2,7 @@
 
 Zigbee repeaters that strengthen a weak mesh, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Zigbee; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-repeaters.html  
 Data (JSON): https://themisreviews.com/zigbee-repeaters.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-repeaters.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 186 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 186 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1), $29.49, 4.5 stars (186 reviews). The simplest fix for Zigbee dead spots.
-- Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $12.99, 4.4 stars (280 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
-- Best Multi-Use: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $14.99, 4.3 stars (87 reviews). The newer plug, with an enhanced radio for repeating.
+- Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $11.69, 4.4 stars (280 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $11.69.
+- Best Multi-Use: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $13.49, 4.3 stars (87 reviews). The newer plug, with an enhanced radio for repeating.
 
 We pulled the Zigbee repeaters and range extenders on Amazon and scored them on rating, review volume, and features: Zigbee 3.0 support, hub compatibility, and size.
 
@@ -23,8 +23,8 @@ We pulled the Zigbee repeaters and range extenders on Amazon and scored them on 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1) | $29.49 | 4.5 | 186 | 90 | Best Overall |
-| 2 | [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 280 | 87 | Best Budget |
-| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 87 | 85 | Best Multi-Use |
+| 2 | [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $11.69 | 4.4 | 280 | 87 | Best Budget |
+| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.3 | 87 | 85 | Best Multi-Use |
 | 4 | [THIRDREALITY Multi-Function Night Light](https://www.amazon.com/dp/B0C9LNXYLL?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.3 | 260 | 82 |  |
 | 5 | [LinkTap Zigbee Extender](https://www.amazon.com/dp/B0DSC6QCDB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 65 | 72 |  |
 
@@ -61,15 +61,15 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0BXFBH6JR
 
 THIRDREALITY Zigbee Smart Plug with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
 
-Price $12.99, 4.4 stars from 280 Amazon reviews, score 87. 800+ bought in past month.
+Price $11.69, 4.4 stars from 280 Amazon reviews, score 87. 800+ bought in past month.
 
-Repeat the mesh and switch a lamp, with energy tracking, for $12.99.
+Repeat the mesh and switch a lamp, with energy tracking, for $11.69.
 
 Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- $12.99
+- $11.69
 - Power monitoring
 - Doesn't block the second outlet
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0BPY2KRHH
 
 THIRDREALITY Smart Plug Gen3 with Power Monitoring, 15A, Zigbee Repeater, Works with Home Assistant
 
-Price $14.99, 4.3 stars from 87 Amazon reviews, score 85. 1K+ bought in past month.
+Price $13.49, 4.3 stars from 87 Amazon reviews, score 85. 1K+ bought in past month.
 
 The newer plug, with an enhanced radio for repeating.
 
@@ -104,7 +104,7 @@ Cons:
 
 - Only 77 reviews
 - 4.3 stars
-- $14.99
+- $13.49
 
 Specs: type: Smart plug that repeats; extra: ±1% power monitoring; hub: Any Zigbee 3.0 hub, incl. Echo
 
@@ -179,6 +179,7 @@ Z-Wave extenders work with any Z-Wave controller in your region. Zigbee repeater
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

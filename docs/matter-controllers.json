@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,783 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Aqara Hub M3 at $119.99, rated 4.1 stars from 1,788 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Hub M3",
     "price": 119.99,
     "rating": 4.1,
-    "reviews_count": 1783,
+    "reviews_count": 1788,
     "reason": "The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.",
     "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0FLXXF4YW",
     "name": "Aqara Hub M200",
     "price": 59.49,
-    "rating": 4.1,
-    "reviews_count": 457,
+    "rating": 4.0,
+    "reviews_count": 463,
     "reason": "An Aqara hub that is a Matter controller, Thread border router and Matter bridge in one, with an IR blaster and PoE.",
     "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 119.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,783 reviews, $119.99.",
+   "why": "Highest score on the page (88): 4.1 stars from 1,788 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
    "price": 59.49,
-   "why": "Highest score (88) among the cheapest third of picks (up to $59.90 each): 4.1 stars from 457 reviews, $59.49.",
+   "why": "Highest score (87) among the cheapest third of picks (up to $59.90 each): 4.0 stars from 463 reviews, $59.49.",
    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -114,7 +114,7 @@
    "price": 119.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1783,
+   "reviews_count": 1788,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -171,9 +171,9 @@
    "model": "Hub M200",
    "price": 59.49,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 457,
-   "score": 88,
+   "rating": 4.0,
+   "reviews_count": 463,
+   "score": 87,
    "awards": [
     "Best Budget"
    ],
@@ -203,7 +203,7 @@
    ],
    "cons": [
     "Aqara Zigbee devices only, not third-party",
-    "4.1 stars",
+    "4.0 stars",
     "No screen"
    ],
    "specs": {
@@ -285,7 +285,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1124,
+   "reviews_count": 1129,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -341,7 +341,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1885,
+   "reviews_count": 1890,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -687,6 +687,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

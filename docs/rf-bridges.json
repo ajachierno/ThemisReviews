@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-21",
- "updated": "2026-12-18",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best SDR Receiver",
@@ -49,23 +49,23 @@
    },
    {
     "label": "Best Budget SDR",
-    "asin": "B0BMKZCKTF",
-    "name": "RTL-SDR Blog V3 (dongle only)",
-    "price": 37.95,
-    "rating": 4.6,
-    "reviews_count": 3152,
-    "reason": "The V3 dongle by itself, for when you already have an antenna.",
-    "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best RF Bridge",
     "asin": "B0872P4HX7",
     "name": "BroadLink RM4 Pro",
-    "price": 49.99,
+    "price": 42.49,
     "rating": 4.0,
     "reviews_count": 3400,
     "reason": "The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.",
     "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best RF Bridge",
+    "asin": "B0F29LWRS9",
+    "name": "Toyanc Tuya IR/RF hub",
+    "price": 39.99,
+    "rating": 3.8,
+    "reviews_count": 20,
+    "reason": "A Smart Life IR/RF hub that's clear about what it can't do: fixed-code 433.92 MHz only.",
+    "amazon_url": "https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium SDR",
@@ -98,19 +98,19 @@
   },
   {
    "label": "Best Budget SDR",
-   "asin": "B0BMKZCKTF",
-   "name": "RTL-SDR Blog V3 (dongle only)",
-   "price": 37.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,152 reviews, $37.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0872P4HX7",
+   "name": "BroadLink RM4 Pro",
+   "price": 42.49,
+   "why": "Highest score (80) among the cheapest third of picks (up to $42.49 each): 4.0 stars from 3,400 reviews, $42.49.",
+   "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best RF Bridge",
-   "asin": "B0872P4HX7",
-   "name": "BroadLink RM4 Pro",
-   "price": 49.99,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 3,400 reviews, $49.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0F29LWRS9",
+   "name": "Toyanc Tuya IR/RF hub",
+   "price": 39.99,
+   "why": "Highest score of the picks that fit this award (65): 3.8 stars from 20 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium SDR",
@@ -129,13 +129,13 @@
    "name": "Broadlink Rm4 Pro Universal Remote with Sensor Cable,RF/IR Smart Remote",
    "brand": "BroadLink",
    "model": "RM4 Pro",
-   "price": 49.99,
+   "price": 42.49,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 3400,
    "score": 80,
    "awards": [
-    "Best RF Bridge"
+    "Best Budget SDR"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -286,9 +286,7 @@
    "rating": 4.6,
    "reviews_count": 3152,
    "score": 78,
-   "awards": [
-    "Best Budget SDR"
-   ],
+   "awards": [],
    "works_with": [],
    "works_with_note": "rtl_433 (DIY)",
    "works_without": {
@@ -476,7 +474,9 @@
    "rating": 3.8,
    "reviews_count": 20,
    "score": 65,
-   "awards": [],
+   "awards": [
+    "Best RF Bridge"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -560,6 +560,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Budget SDR: BroadLink RM4 Pro.",
+    "New Best RF Bridge: Toyanc Tuya IR/RF hub.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

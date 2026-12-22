@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Energy monitors",
- "data_captured": "2026-12-21",
- "updated": "2026-12-16",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 241 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $134.99, rated 4.4 stars from 241 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0D6VZQBPF",
     "name": "Fusion Energy Monitor with 16 x 50 A sensors",
-    "price": 139.99,
+    "price": 134.99,
     "rating": 4.4,
     "reviews_count": 241,
     "reason": "Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.",
@@ -61,7 +61,7 @@
     "label": "Best for Home Assistant",
     "asin": "B0FQ9ZNKBL",
     "name": "Refoss Monitor with 16 x 60 A sensors",
-    "price": 159.99,
+    "price": 169.99,
     "rating": 4.3,
     "reviews_count": 88,
     "reason": "Local monitoring of 18 circuits at ±1% precision, per the listing.",
@@ -75,8 +75,8 @@
    "label": "Best Overall",
    "asin": "B0D6VZQBPF",
    "name": "Fusion Energy Monitor with 16 x 50 A sensors",
-   "price": 139.99,
-   "why": "Highest score on the page (91): 4.4 stars from 241 reviews, $139.99.",
+   "price": 134.99,
+   "why": "Highest score on the page (91): 4.4 stars from 241 reviews, $134.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,8 +91,8 @@
    "label": "Best for Home Assistant",
    "asin": "B0FQ9ZNKBL",
    "name": "Refoss Monitor with 16 x 60 A sensors",
-   "price": 159.99,
-   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 88 reviews, $159.99.",
+   "price": 169.99,
+   "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 88 reviews, $169.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -104,7 +104,7 @@
    "name": "Smart Home Energy Monitor with 16 x 50 A Circuit Sensors, Real-Time Usage and Cost Tracking, Home Assistant Compatible",
    "brand": "Fusion Energy",
    "model": "Monitor with 16 x 50 A sensors",
-   "price": 139.99,
+   "price": 134.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 241,
@@ -126,7 +126,7 @@
    "pros": [
     "16 circuit sensors",
     "Names Home Assistant",
-    "$139.99, 4.4 stars"
+    "$134.99, 4.4 stars"
    ],
    "cons": [
     "Lesser-known brand",
@@ -250,7 +250,7 @@
    "name": "Refoss Smart Home Energy Monitor with 16 60A Circuit Sensor, Local Control",
    "brand": "Refoss",
    "model": "Monitor with 16 x 60 A sensors",
-   "price": 159.99,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 88,
@@ -277,7 +277,7 @@
    "cons": [
     "Only 88 reviews",
     "4.3 stars",
-    "$159.99"
+    "$169.99"
    ],
    "specs": {
     "sensors": "16 x 60 A (18 circuits total)",
@@ -301,7 +301,7 @@
    "name": "Refoss Smart Home Energy Monitor with Open API, Home Assistant, No Cloud",
    "brand": "Refoss",
    "model": "EM16P",
-   "price": 169.99,
+   "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 199,
@@ -326,7 +326,7 @@
    "cons": [
     "4.1 stars",
     "Sensor count isn't in the bullets",
-    "$169.99"
+    "$159.99"
    ],
    "specs": {
     "sensors": "Not stated in bullets",
@@ -555,6 +555,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

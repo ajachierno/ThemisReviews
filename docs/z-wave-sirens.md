@@ -2,7 +2,7 @@
 
 Z-Wave sirens and chimes for DIY alarms and alerts, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Sirens. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: Sirens. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-sirens.html  
 Data (JSON): https://themisreviews.com/z-wave-sirens.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-sirens.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 53 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Zooz ZSE50 800LR Siren & Chime at $47.95, rated 4.4 stars from 53 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Zooz ZSE50 800LR Siren & Chime](https://www.amazon.com/dp/B0G21S2TF9?tag=themisreviews-20&linkCode=ll1), $47.95, 4.4 stars (53 reviews). The best Z-Wave chime: upload any sound, and it keeps working through power cuts.
 - Best Loud Siren: [Aeotec Siren 6](https://www.amazon.com/dp/B07P8ZRWQM?tag=themisreviews-20&linkCode=ll1), $79.99, 3.4 stars (380 reviews). The alarm-grade option: 110 dB plus a bright strobe.

@@ -2,7 +2,7 @@
 
 No-hub smart plugs that connect straight to your router.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-smart-plugs.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Kasa KP115 at $19.99, rated 4.4 stars from 17,806 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Kasa KP115 at $19.99, rated 4.4 stars from 17,806 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (17,806 reviews). A mini plug with real-time and historical energy monitoring, for barely more than the plain version.
-- Best Energy Monitoring: [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,489 reviews). Two energy-monitoring plugs for about $10 each, with bill estimates and an auto-shutoff for devices that draw too much power.
+- Best Overall: [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (17,806 reviews). A mini plug with real-time and historical energy monitoring, for about $10 more than the plain EP10.
+- Best Energy Monitoring: [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,489 reviews). Two energy-monitoring plugs for about $9 each, with bill estimates and an auto-shutoff for devices that draw too much power.
 - Best Outdoor: [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1), $18.99, 4.6 stars (17,699 reviews). An outdoor plug with two outlets controlled separately, 15 A each, and a weather cover.
-- Skip: MOOEGG 10A Wi-Fi smart plug. It's cheap, but it's rated for 10 A. The Kasa EP10 costs $1 less and handles 15 A.
+- Skip: MOOEGG 10A Wi-Fi smart plug. It's cheap, but it's rated for 10 A. The Kasa EP10 costs $2 more and handles 15 A.
 
 We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating, review volume, and features: energy monitoring, outdoor ratings, and Apple Home support. Wi-Fi plugs with Matter are on our Matter page.
 
@@ -29,8 +29,8 @@ We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating
 | 4 | [Amazon Smart Plug](https://www.amazon.com/dp/B089DR29T6?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.7 | 571437 | 72 |  |
 | 5 | [Kasa EP10 Ultra Mini](https://www.amazon.com/dp/B091699Z3W?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.5 | 18597 | 70 |  |
 | 6 | [Govee Smart plug](https://www.amazon.com/dp/B08X448XHR?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 14305 | 70 |  |
-| 7 | [EIGHTREE Smart plug (4-pack)](https://www.amazon.com/dp/B0B62LPR5Z?tag=themisreviews-20&linkCode=ll1) | $22.49 | 4.5 | 10144 | 70 |  |
-| 8 | [GHome Smart plug](https://www.amazon.com/dp/B0D7ZXYPRL?tag=themisreviews-20&linkCode=ll1) | $10.99 | 4.4 | 5227 | 70 |  |
+| 7 | [EIGHTREE Smart plug (4-pack)](https://www.amazon.com/dp/B0B62LPR5Z?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.5 | 10144 | 70 |  |
+| 8 | [GHome Smart plug](https://www.amazon.com/dp/B0D7ZXYPRL?tag=themisreviews-20&linkCode=ll1) | $9.89 | 4.4 | 5227 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +40,7 @@ Kasa Smart Plug Mini with Energy Monitoring, KP115
 
 Price $19.99, 4.4 stars from 17806 Amazon reviews, score 80. 4K+ bought in past month.
 
-A mini plug with real-time and historical energy monitoring, for barely more than the plain version.
+A mini plug with real-time and historical energy monitoring, for about $10 more than the plain EP10.
 
 Works with: Amazon Alexa, Google Home, Home Assistant
 
@@ -67,7 +67,7 @@ Tapo Smart Plug Wi-Fi, Energy Monitoring, P115(2-Pack), 15A
 
 Price $17.99, 4.5 stars from 1489 Amazon reviews, score 80. 4K+ bought in past month.
 
-Two energy-monitoring plugs for about $10 each, with bill estimates and an auto-shutoff for devices that draw too much power.
+Two energy-monitoring plugs for about $9 each, with bill estimates and an auto-shutoff for devices that draw too much power.
 
 Works with: Amazon Alexa, Google Home, Home Assistant
 
@@ -201,15 +201,15 @@ Review: https://themisreviews.com/wifi-smart-plugs.html#B08X448XHR
 
 EIGHTREE Smart Plug WiFi Outlet Works with Alexa & Google Home, 15A, 4-Pack
 
-Price $22.49, 4.5 stars from 10144 Amazon reviews, score 70. 10K+ bought in past month.
+Price $26.99, 4.5 stars from 10144 Amazon reviews, score 70. 10K+ bought in past month.
 
-Four Smart Life plugs for about $6 each, with Bluetooth-assisted setup.
+Four Smart Life plugs for about $6.75 each, with Bluetooth-assisted setup.
 
 Works with: Amazon Alexa, Google Home, Home Assistant
 
 Pros:
 
-- About $6.25 per plug
+- About $6.75 per plug
 - Bluetooth-assisted pairing
 - 10K+ bought in the past month
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-smart-plugs.html#B0B62LPR5Z
 
 GHome Smart Plug, WiFi Smart Plugs that Work with Alexa and Google Home
 
-Price $10.99, 4.4 stars from 5227 Amazon reviews, score 70. 10K+ bought in past month.
+Price $9.89, 4.4 stars from 5227 Amazon reviews, score 70. 10K+ bought in past month.
 
 About $10 for a single plug, with Bluetooth-assisted setup and 6K+ sales a month.
 
@@ -236,7 +236,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- $10.99
+- $9.89
 - Wi-Fi plus Bluetooth setup
 - 10K+ bought in the past month
 
@@ -259,7 +259,7 @@ Smart Plug, 10A WiFi Smart Plugs Compatible with Alexa & Google Home
 
 Why we flag it: 10 A rating, two-thirds of a standard plug
 
-It's cheap, but it's rated for 10 A. The Kasa EP10 costs $1 less and handles 15 A.
+It's cheap, but it's rated for 10 A. The Kasa EP10 costs $2 more and handles 15 A.
 
 - 10 A is about 1,200 W at 120 V, so kettles, toasters, and coffee makers can exceed it.
 - The Kasa EP10 above costs $10.00 and is rated 15 A.
@@ -288,6 +288,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon. Dropped Kasa HS103P2 (2-pack).
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

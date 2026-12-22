@@ -119,7 +119,7 @@ SwitchBot 2025 Automatic Curtain Opener 2-Pack with Remote, Bluetooth, Add Hub f
 
 Price $144.99, 4.0 stars from 272 Amazon reviews, score 76. 500+ bought in past month.
 
-Two openers plus a Bluetooth remote, for $4 more than the plain 2-pack.
+Two openers plus a Bluetooth remote, for $10 more than the plain 2-pack.
 
 Works with: Amazon Alexa, Google Home, Apple Home, SmartThings, Home Assistant (SwitchBot app)
 
