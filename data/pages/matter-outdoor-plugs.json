@@ -59,7 +59,7 @@
         "type": "overall"
       },
       "asin": "B0CVN3CNCD",
-      "why": "Highest score on the page (86): 4.5 stars from 1,206 reviews, $23.39."
+      "why": "Highest score on the page (86): 4.5 stars from 1,213 reviews, $23.39."
     },
     {
       "label": "Best Budget",
@@ -67,8 +67,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B07X52W1J8",
-      "why": "Highest score (75) among the cheapest third of picks (up to $23.39 each): 4.3 stars from 3,853 reviews, $19.99."
+      "asin": "B0F5M2S8VJ",
+      "why": "Highest score (80) among the cheapest third of picks (up to $23.39 each): 4.3 stars from 155 reviews, $21.59."
     },
     {
       "label": "Best for Holiday Lights",
@@ -77,8 +77,8 @@
         "type": "feature",
         "key": "multi"
       },
-      "asin": "B0GTZWZTMK",
-      "why": "Highest score of the picks that fit this award (80): 4.8 stars from 70 reviews, $25.99."
+      "asin": "B0CVMXZMDM",
+      "why": "Highest score of the picks that fit this award (86): 4.6 stars from 462 reviews, $28.69."
     }
   ],
   "products": [
@@ -122,7 +122,7 @@
       "image": "https://m.media-amazon.com/images/I/71mwqb5uzXL._SL1500_.jpg",
       "price": 23.39,
       "rating": 4.5,
-      "reviews_count": 1206,
+      "reviews_count": 1213,
       "bought": "10K+ bought in past month"
     },
     {
@@ -153,63 +153,20 @@
       "verdict": "A cheap single-outlet Matter plug with thousands of reviews.",
       "pros": [
         "$19.99",
-        "3,845 reviews",
+        "3,858 reviews",
         "IP65"
       ],
       "cons": [
         "One outlet",
-        "Stock status wasn't shown",
+        "2.4 GHz Wi-Fi",
         "4.3 stars"
       ],
       "name": "Matter Outdoor Smart Plug, Wi-Fi, Heavy Duty, IP65 Waterproof, 15 A, Alexa, Apple Home, Google Home (MP22M)",
       "image": "https://m.media-amazon.com/images/I/61T7a5NwSUL._SL1500_.jpg",
       "price": 19.99,
       "rating": 4.3,
-      "reviews_count": 3853,
+      "reviews_count": 3858,
       "bought": "2K+ bought in past month"
-    },
-    {
-      "asin": "B0814RVFJC",
-      "brand": "Minoston",
-      "model": "Matter outdoor plug",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "outlets": "Not stated in bullets",
-        "weather": "IP65",
-        "radio": "Wi-Fi (Matter)",
-        "extras": "Works without a Matter hub in Smart Life"
-      },
-      "features": {
-        "multi": false,
-        "rated": true,
-        "extra": false,
-        "thread": false
-      },
-      "verdict": "Minoston's other Matter plug, usable from its own app without any hub.",
-      "pros": [
-        "IP65",
-        "App works without a hub",
-        "4.2 stars"
-      ],
-      "cons": [
-        "$34.98",
-        "Outlet count isn't in the bullets",
-        "Only 772 reviews"
-      ],
-      "name": "Matter Outdoor Smart Plug 2-Pack, 2.4 GHz Wi-Fi, IP65 Waterproof, Alexa, Apple Home, Google Home",
-      "image": "https://m.media-amazon.com/images/I/61tOA6cvrJL._SL1500_.jpg",
-      "price": 34.98,
-      "rating": 4.2,
-      "reviews_count": 772,
-      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0GTZWZTMK",
@@ -238,20 +195,20 @@
       },
       "verdict": "A well-rated two-outlet Matter plug, sold by Amazon.",
       "pros": [
-        "4.8 stars",
+        "4.7 stars",
         "Independent outlets",
         "2K+ bought in the past month"
       ],
       "cons": [
-        "Only 70 reviews",
+        "Only 75 reviews",
         "Weather rating isn't in the bullets",
         "$25.99"
       ],
       "name": "Enbrighten Matter Outdoor Smart Plug, 2 Individual Grounded Outlets, Black",
       "image": "https://m.media-amazon.com/images/I/81LcddZarIL._SL1500_.jpg",
       "price": 25.99,
-      "rating": 4.8,
-      "reviews_count": 70,
+      "rating": 4.7,
+      "reviews_count": 75,
       "bought": "2K+ bought in past month"
     },
     {
@@ -285,7 +242,7 @@
         "Matter"
       ],
       "cons": [
-        "Only 33 reviews",
+        "Only 36 reviews",
         "Apple Home isn't named in the bullets",
         "Outlets switch together"
       ],
@@ -293,8 +250,8 @@
       "image": "https://m.media-amazon.com/images/I/817R7oX3AuL._SL1500_.jpg",
       "price": 29.99,
       "rating": 4.6,
-      "reviews_count": 33,
-      "bought": "1K+ bought in past month"
+      "reviews_count": 36,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0H2VW2J1P",
@@ -328,15 +285,15 @@
         "4.5 stars"
       ],
       "cons": [
-        "Only 30 reviews",
+        "Only 31 reviews",
         "One outlet",
-        "Stock status wasn't shown"
+        "2.4 GHz Wi-Fi"
       ],
       "name": "Linkind Matter Outdoor Smart Plug, Works with Alexa, Apple Home,Google Home",
       "image": "https://m.media-amazon.com/images/I/71u1x4P9b6L._SL1500_.jpg",
       "price": 26.99,
       "rating": 4.5,
-      "reviews_count": 30,
+      "reviews_count": 31,
       "bought": "1K+ bought in past month"
     },
     {
@@ -424,6 +381,92 @@
       "rating": 3.7,
       "reviews_count": 74,
       "bought": "200+ bought in past month"
+    },
+    {
+      "asin": "B0CVMXZMDM",
+      "brand": "Kasa",
+      "model": "EP40M",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "outlets": "2, independent",
+        "weather": "IP64",
+        "radio": "Wi-Fi (Matter)",
+        "extras": "Per-outlet schedules, Kasa or Tapo app"
+      },
+      "features": {
+        "multi": true,
+        "rated": true,
+        "extra": false,
+        "thread": false
+      },
+      "verdict": "The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.",
+      "pros": [
+        "4.6 stars from 462 reviews",
+        "Two outlets controlled separately",
+        "1K+ bought in the past month"
+      ],
+      "cons": [
+        "$28.69",
+        "IP64, a step below the IP65 plugs here",
+        "Rated down to -4°F"
+      ],
+      "name": "Kasa Matter Smart Outdoor Plug, Dual Outlet, EP40M, No Hub Required",
+      "image": "https://m.media-amazon.com/images/I/71pmNIs-NGL._AC_SL1500_.jpg",
+      "price": 28.69,
+      "rating": 4.6,
+      "reviews_count": 462,
+      "bought": "1K+ bought in past month"
+    },
+    {
+      "asin": "B0F5M2S8VJ",
+      "brand": "Tapo",
+      "model": "P430M outdoor dimmer plug",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "outlets": "Not stated in bullets",
+        "weather": "IP65",
+        "radio": "Wi-Fi (Matter)",
+        "extras": "Dimming, energy monitoring"
+      },
+      "features": {
+        "multi": false,
+        "rated": true,
+        "extra": true,
+        "thread": false
+      },
+      "verdict": "A Matter plug that dims outdoor string lights and tracks their energy use.",
+      "pros": [
+        "Dims LED and CFL dimmable lights",
+        "Energy monitoring",
+        "4K+ bought in the past month"
+      ],
+      "cons": [
+        "For dimmable lights, with a 2.4 A rating",
+        "Only 155 reviews",
+        "Rated down to -4°F"
+      ],
+      "name": "Tapo Outdoor Smart Dimmer Plug for Outdoor Lights, Matter, P430M",
+      "image": "https://m.media-amazon.com/images/I/71lU4MiGsdL._SL1500_.jpg",
+      "price": 21.59,
+      "rating": 4.3,
+      "reviews_count": 155,
+      "bought": "4K+ bought in past month"
     }
   ],
   "avoid": [],

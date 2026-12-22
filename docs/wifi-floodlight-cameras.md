@@ -1,4 +1,4 @@
-# The 9 Best Floodlight Cameras
+# The Best Floodlight Cameras
 
 Wi-Fi security cameras with built-in floodlights for driveways and backyards, ranked.
 

@@ -128,51 +128,13 @@
       "verdict": "A cheap single-outlet Matter plug with thousands of reviews.",
       "pros": [
         "$19.99",
-        "3,845 reviews",
+        "3,858 reviews",
         "IP65"
       ],
       "cons": [
         "One outlet",
-        "Stock status wasn't shown",
+        "2.4 GHz Wi-Fi",
         "4.3 stars"
-      ]
-    },
-    {
-      "name": "Matter Outdoor Smart Plug 2-Pack, 2.4 GHz Wi-Fi, IP65 Waterproof, Alexa, Apple Home, Google Home",
-      "asin": "B0814RVFJC",
-      "brand": "Minoston",
-      "model": "Matter outdoor plug",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "outlets": "Not stated in bullets",
-        "weather": "IP65",
-        "radio": "Wi-Fi (Matter)",
-        "extras": "Works without a Matter hub in Smart Life"
-      },
-      "features": {
-        "multi": false,
-        "rated": true,
-        "extra": false,
-        "thread": false
-      },
-      "verdict": "Minoston's other Matter plug, usable from its own app without any hub.",
-      "pros": [
-        "IP65",
-        "App works without a hub",
-        "4.2 stars"
-      ],
-      "cons": [
-        "$34.98",
-        "Outlet count isn't in the bullets",
-        "Only 772 reviews"
       ]
     },
     {
@@ -202,12 +164,12 @@
       },
       "verdict": "A well-rated two-outlet Matter plug, sold by Amazon.",
       "pros": [
-        "4.8 stars",
+        "4.7 stars",
         "Independent outlets",
         "2K+ bought in the past month"
       ],
       "cons": [
-        "Only 70 reviews",
+        "Only 75 reviews",
         "Weather rating isn't in the bullets",
         "$25.99"
       ]
@@ -243,7 +205,7 @@
         "Matter"
       ],
       "cons": [
-        "Only 33 reviews",
+        "Only 36 reviews",
         "Apple Home isn't named in the bullets",
         "Outlets switch together"
       ]
@@ -280,9 +242,9 @@
         "4.5 stars"
       ],
       "cons": [
-        "Only 30 reviews",
+        "Only 31 reviews",
         "One outlet",
-        "Stock status wasn't shown"
+        "2.4 GHz Wi-Fi"
       ]
     },
     {
@@ -357,6 +319,80 @@
         "3.7 stars",
         "Needs a Matter controller to set up",
         "Only 74 reviews"
+      ]
+    },
+    {
+      "asin": "B0CVMXZMDM",
+      "brand": "Kasa",
+      "model": "EP40M",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "outlets": "2, independent",
+        "weather": "IP64",
+        "radio": "Wi-Fi (Matter)",
+        "extras": "Per-outlet schedules, Kasa or Tapo app"
+      },
+      "features": {
+        "multi": true,
+        "rated": true,
+        "extra": false,
+        "thread": false
+      },
+      "verdict": "The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.",
+      "pros": [
+        "4.6 stars from 462 reviews",
+        "Two outlets controlled separately",
+        "1K+ bought in the past month"
+      ],
+      "cons": [
+        "$28.69",
+        "IP64, a step below the IP65 plugs here",
+        "Rated down to -4°F"
+      ]
+    },
+    {
+      "asin": "B0F5M2S8VJ",
+      "brand": "Tapo",
+      "model": "P430M outdoor dimmer plug",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "outlets": "Not stated in bullets",
+        "weather": "IP65",
+        "radio": "Wi-Fi (Matter)",
+        "extras": "Dimming, energy monitoring"
+      },
+      "features": {
+        "multi": false,
+        "rated": true,
+        "extra": true,
+        "thread": false
+      },
+      "verdict": "A Matter plug that dims outdoor string lights and tracks their energy use.",
+      "pros": [
+        "Dims LED and CFL dimmable lights",
+        "Energy monitoring",
+        "4K+ bought in the past month"
+      ],
+      "cons": [
+        "For dimmable lights, with a 2.4 A rating",
+        "Only 155 reviews",
+        "Rated down to -4°F"
       ]
     }
   ],

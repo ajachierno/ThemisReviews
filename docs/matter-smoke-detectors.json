@@ -14,7 +14,7 @@
  },
  "product_type": "Smoke and CO detectors",
  "data_captured": "2026-12-22",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
     "asin": "B0FVSVNJBY",
     "name": "Heiman Matter smoke detector",
     "price": 37.99,
-    "rating": 3.5,
-    "reviews_count": 94,
+    "rating": 3.6,
+    "reviews_count": 99,
     "reason": "The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.",
     "amazon_url": "https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,8 +61,8 @@
     "asin": "B0G135MZJY",
     "name": "Heiman C1-M CO alarm",
     "price": 45.57,
-    "rating": 3.7,
-    "reviews_count": 29,
+    "rating": 3.8,
+    "reviews_count": 32,
     "reason": "A dedicated Matter CO alarm for near furnaces, water heaters, and garages.",
     "amazon_url": "https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
    "asin": "B0GV4CWB6D",
    "name": "Heiman S1-TM",
    "price": 43.59,
-   "why": "Highest score on the page (69): 4.1 stars from 32 reviews, $43.59.",
+   "why": "Highest score (69) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 32 reviews, $43.59.",
    "amazon_url": "https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,7 +83,7 @@
    "asin": "B0FVSVNJBY",
    "name": "Heiman Matter smoke detector",
    "price": 37.99,
-   "why": "Highest score (61) among the cheapest third of picks (up to $37.99 each): 3.5 stars from 94 reviews, $37.99.",
+   "why": "Highest score (62) among the cheapest third of picks (up to $37.99 each): 3.6 stars from 99 reviews, $37.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0G135MZJY",
    "name": "Heiman C1-M CO alarm",
    "price": 45.57,
-   "why": "Highest score of the picks that fit this award (69): 3.7 stars from 29 reviews, $45.57.",
+   "why": "Highest score of the picks that fit this award (74): 3.8 stars from 32 reviews, $45.57.",
    "amazon_url": "https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -99,8 +99,62 @@
  "products": [
   {
    "rank": 1,
+   "asin": "B0G135MZJY",
+   "name": "Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M",
+   "brand": "Heiman",
+   "model": "C1-M CO alarm",
+   "price": 45.57,
+   "currency": "USD",
+   "rating": 3.8,
+   "reviews_count": 32,
+   "score": 74,
+   "awards": [
+    "Best CO Alarm"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "A dedicated Matter CO alarm for near furnaces, water heaters, and garages.",
+   "pros": [
+    "UL 2034 5th edition",
+    "Figaro electrochemical sensor",
+    "Battery rated up to 10 years"
+   ],
+   "cons": [
+    "CO only",
+    "3.8 stars from 32 reviews",
+    "Needs a Thread border router"
+   ],
+   "specs": {
+    "detects": "Carbon monoxide",
+    "power": "CR123A, up to 10 years",
+    "cert": "UL 2034 5th Ed.",
+    "extras": "Figaro TGS5141 sensor"
+   },
+   "features": {
+    "climate": false,
+    "long_battery": true,
+    "co": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71bwb7dwGCL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-smoke-detectors.html#B0G135MZJY"
+  },
+  {
+   "rank": 2,
    "asin": "B0GV4CWB6D",
-   "name": "Heiman Smoke Detector, Matter Over Thread Fire Alarm,S1-TM",
+   "name": "Heiman Smart Smoke Detector, Matter Over Thread Fire Alarm,S1-TM",
    "brand": "Heiman",
    "model": "S1-TM",
    "price": 43.59,
@@ -125,7 +179,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A Matter smoke alarm that doubles as a temperature and humidity sensor.",
    "pros": [
     "UL 217 10th edition, CSFM listed",
@@ -153,60 +207,6 @@
    "page_url": "https://themisreviews.com/matter-smoke-detectors.html#B0GV4CWB6D"
   },
   {
-   "rank": 2,
-   "asin": "B0G135MZJY",
-   "name": "Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M",
-   "brand": "Heiman",
-   "model": "C1-M CO alarm",
-   "price": 45.57,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 29,
-   "score": 69,
-   "awards": [
-    "Best CO Alarm"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "A dedicated Matter CO alarm for near furnaces, water heaters, and garages.",
-   "pros": [
-    "UL 2034 5th edition",
-    "Figaro electrochemical sensor",
-    "Battery rated up to 10 years"
-   ],
-   "cons": [
-    "CO only",
-    "3.7 stars from 29 reviews",
-    "Needs a Thread border router"
-   ],
-   "specs": {
-    "detects": "Carbon monoxide",
-    "power": "CR123A, up to 10 years",
-    "cert": "UL 2034 5th Ed.",
-    "extras": "Figaro TGS5141 sensor"
-   },
-   "features": {
-    "climate": false,
-    "long_battery": true,
-    "co": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71bwb7dwGCL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-smoke-detectors.html#B0G135MZJY"
-  },
-  {
    "rank": 3,
    "asin": "B0FVSVNJBY",
    "name": "Heiman Smart Smoke Detector, Matter Over Thread Fire Alarm,Real-Time Alerts",
@@ -214,9 +214,9 @@
    "model": "Matter smoke detector",
    "price": 37.99,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 94,
-   "score": 61,
+   "rating": 3.6,
+   "reviews_count": 99,
+   "score": 62,
    "awards": [
     "Best Budget"
    ],
@@ -241,7 +241,7 @@
     "Triggers local automations without Wi-Fi"
    ],
    "cons": [
-    "3.5 stars",
+    "3.6 stars",
     "Needs a Thread border router",
     "Battery life isn't stated"
    ],
@@ -277,6 +277,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

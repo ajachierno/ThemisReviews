@@ -1,4 +1,4 @@
-# The 7 Best Thread Border Routers
+# The Best Thread Border Routers
 
 The speakers, routers, hubs, and USB sticks that put Thread devices on your network.
 

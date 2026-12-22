@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/zigbee-smart-plugs.csv
 Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $11.69, rated 4.4 stars from 280 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $11.69, 4.4 stars (280 reviews). The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
-- Best Budget: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $13.49, 4.3 stars (87 reviews). ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
-- Best for Hue Homes: [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1), $74.99, 4.7 stars (5,421 reviews). The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
+- Best Budget: [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1), $13.49, 4.4 stars (90 reviews). ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
+- Best for Hue Homes: [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1), $74.99, 4.7 stars (5,425 reviews). The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
 - Skip: Sparkleiot Zigbee mini plug (4-pack). The listing tells you to pair these to Google Home as a Zigbee hub, which no Google device can do, and they're rated well below a standard plug.
 
 We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring, open Zigbee 3.0 pairing, and signal repeating. Plugs are the easiest way to strengthen a Zigbee mesh.
@@ -24,13 +24,12 @@ We pulled the Zigbee smart plugs selling on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [THIRDREALITY Zigbee smart plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1) | $11.69 | 4.4 | 280 | 95 | Best Overall |
-| 2 | [THIRDREALITY Smart Dual Plug](https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.5 | 97 | 93 |  |
-| 3 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.3 | 87 | 93 | Best Budget |
-| 4 | [Aqara Zigbee smart plug](https://www.amazon.com/dp/B07CJ2MM6Z?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 716 | 82 |  |
+| 2 | [THIRDREALITY Smart Plug Gen3](https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.4 | 90 | 94 | Best Budget |
+| 3 | [THIRDREALITY Smart Dual Plug](https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 99 | 92 |  |
+| 4 | [Aqara Zigbee smart plug](https://www.amazon.com/dp/B07CJ2MM6Z?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 718 | 82 |  |
 | 5 | [CMARS Zigbee mini plug](https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 606 | 80 |  |
-| 6 | [DOGAIN Zigbee smart plug](https://www.amazon.com/dp/B08G46WWBB?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 341 | 80 |  |
-| 7 | [Innr Zigbee smart plug](https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 201 | 80 |  |
-| 8 | [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.7 | 5421 | 72 | Best for Hue Homes |
+| 6 | [Innr Zigbee smart plug](https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 208 | 80 |  |
+| 7 | [Philips Hue Smart Plug (2-pack)](https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.7 | 5425 | 72 | Best for Hue Homes |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -62,11 +61,38 @@ Specs: hub: Echo with Zigbee, or any Zigbee 3.0 hub; load: 15 A; pack: 1 plug; e
 Buy on Amazon: https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B0BPY2KRHH
 
-### 2. THIRDREALITY Smart Dual Plug
+### 2. THIRDREALITY Smart Plug Gen3 (Best Budget)
+
+THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater
+
+Price $13.49, 4.4 stars from 90 Amazon reviews, score 94. 1K+ bought in past month.
+
+ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Upgraded Zigbee chip and RF module for repeating
+- Precise power monitoring
+- 1K+ bought in the past month
+
+Cons:
+
+- Only 90 reviews so far
+- $2 more than the original
+- Needs a Zigbee hub
+
+Specs: hub: Echo with Zigbee, or any Zigbee 3.0 hub; load: 15 A; pack: 1 plug; extras: ETL, upgraded repeater
+
+Buy on Amazon: https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-smart-plugs.html#B0G4VZB6NC
+
+### 3. THIRDREALITY Smart Dual Plug
 
 THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring
 
-Price $19.99, 4.5 stars from 97 Amazon reviews, score 93. 400+ bought in past month.
+Price $19.99, 4.4 stars from 99 Amazon reviews, score 92. 400+ bought in past month.
 
 Two outlets, each with its own control and energy readings, and the broadest hub list here.
 
@@ -81,7 +107,7 @@ Pros:
 Cons:
 
 - Covers both sockets of a wall outlet
-- 97 reviews
+- 99 reviews
 - Load rating isn't listed
 
 Specs: hub: Home Assistant, SmartThings, Hubitat, Homey, others; load: Not listed; pack: 1 plug, 2 outlets; extras: Per-outlet energy monitoring
@@ -89,38 +115,11 @@ Specs: hub: Home Assistant, SmartThings, Hubitat, Homey, others; load: Not liste
 Buy on Amazon: https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B0FCLZDMR8
 
-### 3. THIRDREALITY Smart Plug Gen3 (Best Budget)
-
-THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater
-
-Price $13.49, 4.3 stars from 87 Amazon reviews, score 93. 1K+ bought in past month.
-
-ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.
-
-Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Upgraded Zigbee chip and RF module for repeating
-- Precise power monitoring
-- 1K+ bought in the past month
-
-Cons:
-
-- Only 87 reviews so far
-- $2 more than the original
-- Needs a Zigbee hub
-
-Specs: hub: Echo with Zigbee, or any Zigbee 3.0 hub; load: 15 A; pack: 1 plug; extras: ETL, upgraded repeater
-
-Buy on Amazon: https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-smart-plugs.html#B0G4VZB6NC
-
 ### 4. Aqara Zigbee smart plug
 
 Aqara Zigbee Smart Plug with Energy Monitoring, Overload Protection
 
-Price $24.99, 4.4 stars from 716 Amazon reviews, score 82. 1K+ bought in past month.
+Price $24.99, 4.4 stars from 718 Amazon reviews, score 82. 1K+ bought in past month.
 
 A solid energy-monitoring plug for homes already running an Aqara hub.
 
@@ -129,7 +128,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 Pros:
 
 - Energy monitoring and overload protection
-- 716 reviews, 1K+ bought in the past month
+- 718 reviews, 1K+ bought in the past month
 - Works with Apple Home, Alexa, and Google through the Aqara hub
 
 Cons:
@@ -170,38 +169,11 @@ Specs: hub: Echo with Zigbee, SmartThings, Hue; load: Not listed; pack: 1 plug; 
 Buy on Amazon: https://www.amazon.com/dp/B08K45W4LR?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B08K45W4LR
 
-### 6. DOGAIN Zigbee smart plug
-
-DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)
-
-Price $25.99, 4.2 stars from 341 Amazon reviews, score 80. 50+ bought in past month.
-
-A basic plug-and-play Zigbee outlet for Echo or SmartThings homes.
-
-Works with: Amazon Alexa, Google Home, SmartThings
-
-Pros:
-
-- Works through Alexa with no extra app
-- 341 reviews
-- Works with SmartThings
-
-Cons:
-
-- No energy monitoring
-- Load rating isn't listed
-- Sold by a smaller brand
-
-Specs: hub: SmartThings or Echo with Zigbee; load: Not listed; pack: 1 plug; extras: No extra app
-
-Buy on Amazon: https://www.amazon.com/dp/B08G46WWBB?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-smart-plugs.html#B08G46WWBB
-
-### 7. Innr Zigbee smart plug
+### 6. Innr Zigbee smart plug
 
 Innr Zigbee Smart Plug, Works with Philips Hue*, Energy Monitor, 2-Pack
 
-Price $34.99, 4.2 stars from 201 Amazon reviews, score 80. 500+ bought in past month.
+Price $34.99, 4.2 stars from 208 Amazon reviews, score 80.
 
 A Hue-compatible plug that also works with SmartThings, Home Assistant, and Hubitat.
 
@@ -224,19 +196,19 @@ Specs: hub: Hue, SmartThings, Home Assistant, Hubitat; load: Not listed; pack: 1
 Buy on Amazon: https://www.amazon.com/dp/B0CFVMQZJ1?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-smart-plugs.html#B0CFVMQZJ1
 
-### 8. Philips Hue Smart Plug (2-pack) (Best for Hue Homes)
+### 7. Philips Hue Smart Plug (2-pack) (Best for Hue Homes)
 
 Philips Hue Smart Plug, White, 2 Pack, Works with Alexa, Google Assistant and Apple HomeKit
 
-Price $74.99, 4.7 stars from 5421 Amazon reviews, score 72. 500+ bought in past month.
+Price $74.99, 4.7 stars from 5425 Amazon reviews, score 72. 400+ bought in past month.
 
-The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
+The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.
 
 Works with: Apple Home, Google Home, Amazon Alexa, SmartThings, Home Assistant
 
 Pros:
 
-- 4.7 stars from 5,421 reviews
+- 4.7 stars from 5,425 reviews
 - Works with Alexa, Google, and Apple Home through the Hue Bridge
 - Bluetooth control without a bridge
 
@@ -288,7 +260,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
-- 2026-12-22: New Best Budget: THIRDREALITY Smart Plug Gen3. Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-22: New Best Budget: THIRDREALITY Smart Plug Gen3. Prices, ratings, and review counts refreshed from Amazon. Dropped DOGAIN Zigbee smart plug.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon. Dropped NOUS Zigbee smart plug (energy). New Best Budget: CMARS Zigbee mini plug.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

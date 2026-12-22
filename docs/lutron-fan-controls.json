@@ -14,7 +14,7 @@
  },
  "product_type": "Fan controls",
  "data_captured": "2026-12-22",
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,7 +33,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-22",
-  "lead": "Our top pick is the Lutron Pico remote for fan control at $39.95, rated 4.8 stars from 637 Amazon reviews (prices checked Dec 22, 2026).",
+  "lead": "Our top pick is the Lutron Pico remote for fan control at $39.95, rated 4.8 stars from 636 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,7 +41,7 @@
     "name": "Lutron Pico remote for fan control",
     "price": 39.95,
     "rating": 4.8,
-    "reviews_count": 637,
+    "reviews_count": 636,
     "reason": "Adds a second fan control anywhere, with a battery rated for about 10 years.",
     "amazon_url": "https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1"
    }
@@ -54,7 +54,7 @@
    "asin": "B07NQDT39V",
    "name": "Lutron Pico remote for fan control",
    "price": 39.95,
-   "why": "Highest score on the page (98): 4.8 stars from 637 reviews, $39.95.",
+   "why": "Highest score on the page (98): 4.8 stars from 636 reviews, $39.95.",
    "amazon_url": "https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -69,7 +69,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 637,
+   "reviews_count": 636,
    "score": 98,
    "awards": [
     "Best Overall"
@@ -182,6 +182,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [

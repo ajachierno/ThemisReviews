@@ -57,7 +57,7 @@ Review: https://themisreviews.com/lutron-occupancy-sensors.html#B084CMPWST
 
 Lutron Caseta Smart Lighting Manual On, Auto Off Wireless Vacancy Sensor
 
-Price $54.95, 4.1 stars from 26 Amazon reviews, score 56. 50+ bought in past month.
+Price $54.95, 4.1 stars from 26 Amazon reviews, score 56.
 
 Only turns lights off, so nobody gets blinded at night.
 

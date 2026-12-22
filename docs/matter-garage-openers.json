@@ -14,7 +14,7 @@
  },
  "product_type": "Garage door openers",
  "data_captured": "2026-12-22",
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,15 +34,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-22",
-  "lead": "Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $40.16, rated 4.0 stars from 87 Amazon reviews (prices checked Dec 22, 2026).",
+  "lead": "Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $40.16, rated 3.9 stars from 90 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0F38C31H2",
     "name": "SwitchBot Smart Garage Door Opener with Remote (Matter)",
     "price": 40.16,
-    "rating": 4.0,
-    "reviews_count": 87,
+    "rating": 3.9,
+    "reviews_count": 90,
     "reason": "The same controller plus a handheld remote for family members.",
     "amazon_url": "https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B0F38C31H2",
    "name": "SwitchBot Smart Garage Door Opener with Remote (Matter)",
    "price": 40.16,
-   "why": "Highest score on the page (79): 4.0 stars from 87 reviews, $40.16.",
+   "why": "Highest score on the page (78): 3.9 stars from 90 reviews, $40.16.",
    "amazon_url": "https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -87,9 +87,9 @@
    "model": "Smart Garage Door Opener with Remote (Matter)",
    "price": 40.16,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 87,
-   "score": 79,
+   "rating": 3.9,
+   "reviews_count": 90,
+   "score": 78,
    "awards": [
     "Best Overall"
    ],
@@ -117,7 +117,7 @@
    ],
    "cons": [
     "$40.16",
-    "4.0 stars",
+    "3.9 stars",
     "Wires to the opener"
    ],
    "specs": {
@@ -163,7 +163,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Installs with your existing remote, so there's nothing to wire to the opener.",
    "pros": [
     "No opener wiring",
@@ -197,9 +197,9 @@
    "model": "Smart Garage Door Opener (Matter)",
    "price": 22.31,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 87,
-   "score": 72,
+   "rating": 3.9,
+   "reviews_count": 90,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -216,7 +216,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The cheapest way to put a garage door into Apple Home, Google, or Alexa.",
    "pros": [
     "$22.31",
@@ -224,8 +224,8 @@
     "Matter certified"
    ],
    "cons": [
-    "Only 87 reviews",
-    "4.0 stars",
+    "Only 90 reviews",
+    "3.9 stars",
     "Wires to the opener"
    ],
    "specs": {
@@ -259,6 +259,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

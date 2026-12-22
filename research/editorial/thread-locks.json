@@ -242,43 +242,6 @@
       ]
     },
     {
-      "asin": "B0F8RC3YRF",
-      "brand": "Level",
-      "model": "Bolt",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "Level Home app",
-      "specs": {
-        "type": "Retrofit, inside the door",
-        "unlock": "App, phone, existing keys",
-        "extras": "Invisible from outside"
-      },
-      "features": {
-        "hands_free": false,
-        "fingerprint": false,
-        "keypad": false,
-        "retrofit": true
-      },
-      "verdict": "Replaces only the bolt, so nothing changes on the outside of your door.",
-      "pros": [
-        "Keeps your keys and hardware",
-        "Invisible install",
-        "Matter over Thread"
-      ],
-      "cons": [
-        "3.6 stars",
-        "No keypad",
-        "$199"
-      ]
-    },
-    {
       "asin": "B0FKLBYHD2",
       "brand": "Level",
       "model": "Lock Pro",

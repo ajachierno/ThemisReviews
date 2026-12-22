@@ -1,4 +1,4 @@
-# The 7 Best Zigbee Hubs and Coordinators
+# The Best Zigbee Hubs and Coordinators
 
 Zigbee USB coordinators and standalone hubs, ranked from live Amazon data.
 

@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/matter-smoke-detectors.csv
 Our top pick is the Heiman S1-TM at $43.59, rated 4.1 stars from 32 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1), $43.59, 4.1 stars (32 reviews). A Matter smoke alarm that doubles as a temperature and humidity sensor.
-- Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $37.99, 3.5 stars (94 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
-- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $45.57, 3.7 stars (29 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
+- Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $37.99, 3.6 stars (99 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
+- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $45.57, 3.8 stars (32 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
 
 Matter smoke alarms are brand new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -22,17 +22,44 @@ Matter smoke alarms are brand new, so this list is short. We scored the ones on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1) | $43.59 | 4.1 | 32 | 69 | Best Overall |
-| 2 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $45.57 | 3.7 | 29 | 69 | Best CO Alarm |
-| 3 | [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.5 | 94 | 61 | Best Budget |
+| 1 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $45.57 | 3.8 | 32 | 74 | Best CO Alarm |
+| 2 | [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1) | $43.59 | 4.1 | 32 | 69 | Best Overall |
+| 3 | [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.6 | 99 | 62 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Heiman S1-TM (Best Overall)
+### 1. Heiman C1-M CO alarm (Best CO Alarm)
 
-Heiman Smoke Detector, Matter Over Thread Fire Alarm,S1-TM
+Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M
 
-Price $43.59, 4.1 stars from 32 Amazon reviews, score 69. 300+ bought in past month.
+Price $45.57, 3.8 stars from 32 Amazon reviews, score 74. 200+ bought in past month.
+
+A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings
+
+Pros:
+
+- UL 2034 5th edition
+- Figaro electrochemical sensor
+- Battery rated up to 10 years
+
+Cons:
+
+- CO only
+- 3.8 stars from 32 reviews
+- Needs a Thread border router
+
+Specs: detects: Carbon monoxide; power: CR123A, up to 10 years; cert: UL 2034 5th Ed.; extras: Figaro TGS5141 sensor
+
+Buy on Amazon: https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-smoke-detectors.html#B0G135MZJY
+
+### 2. Heiman S1-TM (Best Overall)
+
+Heiman Smart Smoke Detector, Matter Over Thread Fire Alarm,S1-TM
+
+Price $43.59, 4.1 stars from 32 Amazon reviews, score 69. 200+ bought in past month.
 
 A Matter smoke alarm that doubles as a temperature and humidity sensor.
 
@@ -55,38 +82,11 @@ Specs: detects: Smoke, temperature, humidity; power: Battery (included); cert: U
 Buy on Amazon: https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-smoke-detectors.html#B0GV4CWB6D
 
-### 2. Heiman C1-M CO alarm (Best CO Alarm)
-
-Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M
-
-Price $45.57, 3.7 stars from 29 Amazon reviews, score 69. 200+ bought in past month.
-
-A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings
-
-Pros:
-
-- UL 2034 5th edition
-- Figaro electrochemical sensor
-- Battery rated up to 10 years
-
-Cons:
-
-- CO only
-- 3.7 stars from 29 reviews
-- Needs a Thread border router
-
-Specs: detects: Carbon monoxide; power: CR123A, up to 10 years; cert: UL 2034 5th Ed.; extras: Figaro TGS5141 sensor
-
-Buy on Amazon: https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-smoke-detectors.html#B0G135MZJY
-
 ### 3. Heiman Matter smoke detector (Best Budget)
 
 Heiman Smart Smoke Detector, Matter Over Thread Fire Alarm,Real-Time Alerts
 
-Price $37.99, 3.5 stars from 94 Amazon reviews, score 61. 100+ bought in past month.
+Price $37.99, 3.6 stars from 99 Amazon reviews, score 62. 100+ bought in past month.
 
 The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
 
@@ -100,7 +100,7 @@ Pros:
 
 Cons:
 
-- 3.5 stars
+- 3.6 stars
 - Needs a Thread border router
 - Battery life isn't stated
 
@@ -125,6 +125,7 @@ If your home has hardwired alarms, replace them with hardwired smart alarms so t
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

@@ -215,7 +215,7 @@ PAGES = {
         "Permanent roofline lights and smart string lights you control from your phone, ranked from live Amazon data.",
         "We pulled the best-selling smart outdoor lights on Amazon, from permanent eave lights to patio string lights, and scored them on rating, review volume, and features: weatherproofing, multicolor effects, and voice control.",
         20000, OUTDOOR_LIGHT_GUIDE),
-    "wifi-floodlight-cameras": _p("floodlight-cameras", "Floodlight cameras", "camera", "The 10 Best Floodlight Cameras",
+    "wifi-floodlight-cameras": _p("floodlight-cameras", "Floodlight cameras", "camera", "The Best Floodlight Cameras",
         "Wi-Fi security cameras with built-in floodlights for driveways and backyards, ranked.",
         "We pulled the floodlight cameras on Amazon and scored them on rating, review volume, and features: video resolution, light brightness, local storage, and whether recordings need a subscription.",
         20000, FLOOD_GUIDE),

@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Zigbee Light Switches",
+  "title": "The Best Zigbee Light Switches",
   "subtitle": "In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.",
   "intro": "We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.",
   "reviews_ceiling": 1000,
@@ -71,7 +71,7 @@
         "type": "overall"
       },
       "asin": "B08X3JJD3Z",
-      "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 68 reviews, $29.99."
+      "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.3 stars from 69 reviews, $29.99."
     },
     {
       "label": "Best Budget",
@@ -80,7 +80,7 @@
         "type": "budget"
       },
       "asin": "B0F6T5JCZL",
-      "why": "Highest score (79) among the cheapest third of picks (up to $24.99 each): 3.7 stars from 96 reviews, $24.99."
+      "why": "Highest score (79) among the cheapest third of picks (up to $25.99 each): 3.7 stars from 96 reviews, $24.99."
     }
   ],
   "products": [
@@ -109,7 +109,7 @@
       "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
       "pros": [
         "Installs without a neutral wire",
-        "533 reviews and 300+ bought in the past month",
+        "534 reviews and 300+ bought in the past month",
         "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
         "Cuts power if it overheats"
       ],
@@ -121,8 +121,8 @@
       "name": "Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB",
       "image": "https://m.media-amazon.com/images/I/61FUIaGCp2L._AC_SL1500_.jpg",
       "price": 39.99,
-      "rating": 4.3,
-      "reviews_count": 533,
+      "rating": 4.2,
+      "reviews_count": 534,
       "bought": "300+ bought in past month"
     },
     {
@@ -163,7 +163,7 @@
       "price": 39.99,
       "rating": 4.4,
       "reviews_count": 157,
-      "bought": "100+ bought in past month"
+      "bought": null
     },
     {
       "asin": "B081ZRND3K",
@@ -189,7 +189,7 @@
       "verdict": "The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.",
       "pros": [
         "Cheaper than the no-neutral version",
-        "271 reviews",
+        "272 reviews",
         "Apple Home, Google, and Alexa through the Aqara hub",
         "Overheat protection"
       ],
@@ -202,8 +202,8 @@
       "image": "https://m.media-amazon.com/images/I/61xHc8qSOFL._AC_SL1500_.jpg",
       "price": 35.99,
       "rating": 4.1,
-      "reviews_count": 271,
-      "bought": "300+ bought in past month"
+      "reviews_count": 272,
+      "bought": "200+ bought in past month"
     },
     {
       "asin": "B0DN1H69ZP",
@@ -246,9 +246,9 @@
       "name": "Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)",
       "image": "https://m.media-amazon.com/images/I/61lq1-DChlL._SL1500_.jpg",
       "price": 49.99,
-      "rating": 3.8,
-      "reviews_count": 77,
-      "bought": "400+ bought in past month"
+      "rating": 3.9,
+      "reviews_count": 79,
+      "bought": "300+ bought in past month"
     },
     {
       "asin": "B0D4DGJ32V",
@@ -325,9 +325,9 @@
       ],
       "name": "MOES Zigbee Smart Switch 1 Gang, Need MOES Zigbee Hub & Neutral Wire, White",
       "image": "https://m.media-amazon.com/images/I/51qhKOOtsCL._SL1500_.jpg",
-      "price": 21.99,
+      "price": 25.99,
       "rating": 4.1,
-      "reviews_count": 78,
+      "reviews_count": 79,
       "bought": null
     },
     {
@@ -366,8 +366,8 @@
       "name": "MOES Zigbee Smart Touch Wall Light Switch, No Neutral Wire, Tuya Zigbee Hub Required",
       "image": "https://m.media-amazon.com/images/I/51QP88SxYNL._SL1001_.jpg",
       "price": 29.99,
-      "rating": 4.2,
-      "reviews_count": 68,
+      "rating": 4.3,
+      "reviews_count": 69,
       "bought": null
     },
     {
@@ -405,8 +405,8 @@
       "name": "SONOFF Zigbee Smart Light Switch ZBM5-1C-120W, Neutral or No Neutral, SONOFF Hub Required",
       "image": "https://m.media-amazon.com/images/I/61ks-jXsOPL._SL1500_.jpg",
       "price": 29.99,
-      "rating": 3.6,
-      "reviews_count": 66,
+      "rating": 3.7,
+      "reviews_count": 67,
       "bought": null
     },
     {

@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-vibration-sensors.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.2 stars from 655 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.1 stars from 664 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $15.99, 4.2 stars (655 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
-- Best for Aqara Homes: [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1), $16.99, 3.8 stars (1,938 reviews). The most capable sensor here, for homes with an Aqara hub.
+- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $15.99, 4.1 stars (664 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
+- Best for Aqara Homes: [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1), $16.99, 3.8 stars (1,943 reviews). The most capable sensor here, for homes with an Aqara hub.
 
 We pulled the Zigbee vibration sensors on Amazon and scored them on rating, review volume, and features: tilt and drop detection, adjustable sensitivity, and battery life.
 
@@ -21,12 +21,12 @@ We pulled the Zigbee vibration sensors on Amazon and scored them on rating, revi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.2 | 655 | 87 | Best Overall |
-| 2 | [THIRDREALITY Smart Vibration Sensor (3-pack)](https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.2 | 655 | 87 |  |
-| 3 | [frient Vibration Sensor](https://www.amazon.com/dp/B0FNF8VNNK?tag=themisreviews-20&linkCode=ll1) | $43.95 | 5.0 | 5 | 75 |  |
+| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 664 | 86 | Best Overall |
+| 2 | [THIRDREALITY Smart Vibration Sensor (3-pack)](https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.1 | 664 | 86 |  |
+| 3 | [frient Vibration Sensor](https://www.amazon.com/dp/B0FNF8VNNK?tag=themisreviews-20&linkCode=ll1) | $43.95 | 5.0 | 6 | 76 |  |
 | 4 | [Haozee Smart Vibration Sensor](https://www.amazon.com/dp/B0DPQL94K8?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 40 | 73 |  |
-| 5 | [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1) | $16.99 | 3.8 | 1938 | 70 | Best for Aqara Homes |
-| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $25.49 | 3.2 | 157 | 65 |  |
+| 5 | [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1) | $16.99 | 3.8 | 1943 | 70 | Best for Aqara Homes |
+| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $25.49 | 3.2 | 160 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $15.99, 4.2 stars from 655 Amazon reviews, score 87. 1K+ bought in past month.
+Price $15.99, 4.1 stars from 664 Amazon reviews, score 86. 1K+ bought in past month.
 
 The best all-round vibration sensor: works with open hubs and sounds its own alarm.
 
@@ -48,7 +48,7 @@ Pros:
 
 Cons:
 
-- 4.2 stars
+- 4.1 stars
 - No tilt detection listed
 - Sensitivity set by switches
 
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B0C9DP249C
 
 THIRDREALITY Zigbee Vibration Sensor 3 Pack with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $42.99, 4.2 stars from 655 Amazon reviews, score 87. 400+ bought in past month.
+Price $42.99, 4.1 stars from 664 Amazon reviews, score 86. 300+ bought in past month.
 
 Three of the same sensor for washer, dryer, and mailbox.
 
@@ -71,12 +71,12 @@ Pros:
 
 - 3-pack
 - Built-in alarm
-- Same 655-review sensor
+- Same 664-review sensor
 
 Cons:
 
 - $42.99
-- 4.2 stars
+- 4.1 stars
 - No tilt detection listed
 
 Specs: detects: Vibration; sensitivity: 4 levels; hub: Any Zigbee 3.0 hub; extras: 110 dB alarm
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B0DG4KD97V
 
 Frient Zigbee Vibration and Tilt Sensor, 15 Sensitivity Levels, Temperature Sensor, Works with Homey and SmartThings
 
-Price $43.95, 5.0 stars from 5 Amazon reviews, score 75.
+Price $43.95, 5.0 stars from 6 Amazon reviews, score 76.
 
 The most adjustable sensor, from Danish maker frient.
 
@@ -102,7 +102,7 @@ Pros:
 
 Cons:
 
-- Only 5 reviews
+- Only 6 reviews
 - $43.95
 - Only 16 left at capture time
 
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B0DPQL94K8
 
 Aqara Zigbee Vibration Sensor, Wireless Mini Glass Break Detector
 
-Price $16.99, 3.8 stars from 1938 Amazon reviews, score 70. 300+ bought in past month.
+Price $16.99, 3.8 stars from 1943 Amazon reviews, score 70. 300+ bought in past month.
 
 The most capable sensor here, for homes with an Aqara hub.
 
@@ -151,7 +151,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 Pros:
 
 - Vibration, tilt, and drop
-- 1,938 reviews
+- 1,943 reviews
 - Apple Home through the Aqara hub
 
 Cons:
@@ -169,7 +169,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B07PJT939B
 
 Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White
 
-Price $25.49, 3.2 stars from 157 Amazon reviews, score 65.
+Price $25.49, 3.2 stars from 160 Amazon reviews, score 65.
 
 A door sensor that switches to object monitoring on an Aqara hub.
 

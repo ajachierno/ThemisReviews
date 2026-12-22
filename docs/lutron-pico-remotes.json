@@ -14,7 +14,7 @@
  },
  "product_type": "Buttons and remotes",
  "data_captured": "2026-12-22",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -52,7 +52,7 @@
     "name": "Lutron Caseta 3-way dimmer kit",
     "price": 74.95,
     "rating": 4.7,
-    "reviews_count": 3076,
+    "reviews_count": 3078,
     "reason": "A dimmer and Pico together for a 3-way setup without new wiring.",
     "amazon_url": "https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1"
    },
@@ -90,7 +90,7 @@
    "asin": "B07HM6L48C",
    "name": "Lutron Caseta 3-way dimmer kit",
    "price": 74.95,
-   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,076 reviews, $74.95.",
+   "why": "Highest score of the picks that fit this award (97): 4.7 stars from 3,078 reviews, $74.95.",
    "amazon_url": "https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -164,7 +164,7 @@
    "price": 74.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 3076,
+   "reviews_count": 3078,
    "score": 97,
    "awards": [
     "Best Wall Kit"
@@ -186,7 +186,7 @@
    "verdict": "A dimmer and Pico together for a 3-way setup without new wiring.",
    "pros": [
     "Dimmer, Pico, and bracket",
-    "3,076 reviews, 1K+ bought in the past month",
+    "3,078 reviews, 1K+ bought in the past month",
     "Works with Alexa, Apple, and Google through the hub"
    ],
    "cons": [
@@ -272,7 +272,7 @@
    "price": 53.52,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1498,
+   "reviews_count": 1500,
    "score": 89,
    "awards": [],
    "works_with": [
@@ -369,7 +369,7 @@
    "price": 25.89,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 1498,
+   "reviews_count": 1500,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -418,7 +418,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 637,
+   "reviews_count": 636,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -577,7 +577,7 @@
     "Home Assistant",
     "Apple Home"
    ],
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "image": "https://m.media-amazon.com/images/I/510jU1yH-ZL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B00K1Y8S4U?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/lutron-pico-remotes.html#avoid-B00K1Y8S4U"
@@ -598,6 +598,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

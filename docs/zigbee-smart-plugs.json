@@ -50,8 +50,8 @@
     "asin": "B0G4VZB6NC",
     "name": "THIRDREALITY Smart Plug Gen3",
     "price": 13.49,
-    "rating": 4.3,
-    "reviews_count": 87,
+    "rating": 4.4,
+    "reviews_count": 90,
     "reason": "ThirdReality's newer plug with a stronger radio for repeating, selling 400+ a month.",
     "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,8 +61,8 @@
     "name": "Philips Hue Smart Plug (2-pack)",
     "price": 74.99,
     "rating": 4.7,
-    "reviews_count": 5421,
-    "reason": "The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+    "reviews_count": 5425,
+    "reason": "The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
     "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
    }
   ],
@@ -89,7 +89,7 @@
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3",
    "price": 13.49,
-   "why": "Highest score (93) among the cheapest third of picks (up to $13.49 each): 4.3 stars from 87 reviews, $13.49.",
+   "why": "Highest score (94) among the cheapest third of picks (up to $13.49 each): 4.4 stars from 90 reviews, $13.49.",
    "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -97,7 +97,7 @@
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug (2-pack)",
    "price": 74.99,
-   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,421 reviews, $74.99.",
+   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,425 reviews, $74.99.",
    "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -159,66 +159,15 @@
   },
   {
    "rank": 2,
-   "asin": "B0FCLZDMR8",
-   "name": "THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring",
-   "brand": "THIRDREALITY",
-   "model": "Smart Dual Plug",
-   "price": 19.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 97,
-   "score": 93,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "Two outlets, each with its own control and energy readings, and the broadest hub list here.",
-   "pros": [
-    "Two independently controlled outlets",
-    "Energy monitoring per outlet",
-    "Lists Home Assistant, SmartThings, Hubitat, and Homey"
-   ],
-   "cons": [
-    "Covers both sockets of a wall outlet",
-    "97 reviews",
-    "Load rating isn't listed"
-   ],
-   "specs": {
-    "hub": "Home Assistant, SmartThings, Hubitat, Homey, others",
-    "load": "Not listed",
-    "pack": "1 plug, 2 outlets",
-    "extras": "Per-outlet energy monitoring"
-   },
-   "features": {
-    "energy": true,
-    "open_hub": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41nbp7xXoaL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0FCLZDMR8"
-  },
-  {
-   "rank": 3,
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3, Zigbee, Real-Time Power Monitoring, 15A, Repeater",
    "brand": "THIRDREALITY",
    "model": "Smart Plug Gen3",
    "price": 13.49,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 87,
-   "score": 93,
+   "rating": 4.4,
+   "reviews_count": 90,
+   "score": 94,
    "awards": [
     "Best Budget"
    ],
@@ -243,7 +192,7 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "Only 87 reviews so far",
+    "Only 90 reviews so far",
     "$2 more than the original",
     "Needs a Zigbee hub"
    ],
@@ -262,6 +211,57 @@
    "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0G4VZB6NC"
   },
   {
+   "rank": 3,
+   "asin": "B0FCLZDMR8",
+   "name": "THIRDREALITY Smart Dual Plug, Zigbee 2-in-1 Outlet with Independent Control and Power Monitoring",
+   "brand": "THIRDREALITY",
+   "model": "Smart Dual Plug",
+   "price": 19.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 99,
+   "score": 92,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "Two outlets, each with its own control and energy readings, and the broadest hub list here.",
+   "pros": [
+    "Two independently controlled outlets",
+    "Energy monitoring per outlet",
+    "Lists Home Assistant, SmartThings, Hubitat, and Homey"
+   ],
+   "cons": [
+    "Covers both sockets of a wall outlet",
+    "99 reviews",
+    "Load rating isn't listed"
+   ],
+   "specs": {
+    "hub": "Home Assistant, SmartThings, Hubitat, Homey, others",
+    "load": "Not listed",
+    "pack": "1 plug, 2 outlets",
+    "extras": "Per-outlet energy monitoring"
+   },
+   "features": {
+    "energy": true,
+    "open_hub": true
+   },
+   "image": "https://m.media-amazon.com/images/I/41nbp7xXoaL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FCLZDMR8?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0FCLZDMR8"
+  },
+  {
    "rank": 4,
    "asin": "B07CJ2MM6Z",
    "name": "Aqara Zigbee Smart Plug with Energy Monitoring, Overload Protection",
@@ -270,7 +270,7 @@
    "price": 24.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 716,
+   "reviews_count": 718,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -288,7 +288,7 @@
    "verdict": "A solid energy-monitoring plug for homes already running an Aqara hub.",
    "pros": [
     "Energy monitoring and overload protection",
-    "716 reviews, 1K+ bought in the past month",
+    "718 reviews, 1K+ bought in the past month",
     "Works with Apple Home, Alexa, and Google through the Aqara hub"
    ],
    "cons": [
@@ -361,55 +361,6 @@
   },
   {
    "rank": 6,
-   "asin": "B08G46WWBB",
-   "name": "DOGAIN Zigbee Smart Plug, Works with SmartThings and Echo Plus, Hub Required (2 Pack)",
-   "brand": "DOGAIN",
-   "model": "Zigbee smart plug",
-   "price": 25.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 341,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "SmartThings"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "A basic plug-and-play Zigbee outlet for Echo or SmartThings homes.",
-   "pros": [
-    "Works through Alexa with no extra app",
-    "341 reviews",
-    "Works with SmartThings"
-   ],
-   "cons": [
-    "No energy monitoring",
-    "Load rating isn't listed",
-    "Sold by a smaller brand"
-   ],
-   "specs": {
-    "hub": "SmartThings or Echo with Zigbee",
-    "load": "Not listed",
-    "pack": "1 plug",
-    "extras": "No extra app"
-   },
-   "features": {
-    "energy": false,
-    "open_hub": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41wegdjh+hS._SL1200_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08G46WWBB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B08G46WWBB"
-  },
-  {
-   "rank": 7,
    "asin": "B0CFVMQZJ1",
    "name": "Innr Zigbee Smart Plug, Works with Philips Hue*, Energy Monitor, 2-Pack",
    "brand": "Innr",
@@ -417,7 +368,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 201,
+   "reviews_count": 208,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -433,7 +384,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A Hue-compatible plug that also works with SmartThings, Home Assistant, and Hubitat.",
    "pros": [
     "Connects to Hue, SmartThings, Home Assistant, and Hubitat hubs",
@@ -460,7 +411,7 @@
    "page_url": "https://themisreviews.com/zigbee-smart-plugs.html#B0CFVMQZJ1"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug, White, 2 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
    "brand": "Philips Hue",
@@ -468,7 +419,7 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5421,
+   "reviews_count": 5425,
    "score": 72,
    "awards": [
     "Best for Hue Homes"
@@ -486,10 +437,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "The plug for Hue households, with 5,421 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
    "pros": [
-    "4.7 stars from 5,421 reviews",
+    "4.7 stars from 5,425 reviews",
     "Works with Alexa, Google, and Apple Home through the Hue Bridge",
     "Bluetooth control without a bridge"
    ],
@@ -522,7 +473,7 @@
    "price": 36.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 82,
+   "reviews_count": 83,
    "flag": "Claims Google Home works as a Zigbee hub; 1,100 W limit",
    "verdict": "The listing tells you to pair these to Google Home as a Zigbee hub, which no Google device can do, and they're rated well below a standard plug.",
    "reasons": [
@@ -564,7 +515,8 @@
    "date": "2026-12-22",
    "notes": [
     "New Best Budget: THIRDREALITY Smart Plug Gen3.",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped DOGAIN Zigbee smart plug."
    ]
   },
   {

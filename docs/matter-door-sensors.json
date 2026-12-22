@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Door and window sensors",
- "data_captured": "2026-12-15",
- "updated": "2026-12-15",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-15",
-  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.6 stars from 400 Amazon reviews (prices checked Dec 15, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.6 stars from 409 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,7 +41,7 @@
     "name": "Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)",
     "price": 49.99,
     "rating": 4.6,
-    "reviews_count": 400,
+    "reviews_count": 409,
     "reason": "Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.",
     "amazon_url": "https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -50,8 +50,8 @@
     "asin": "B0BTL8B72D",
     "name": "Aqara Door and Window Sensor P2",
     "price": 23.99,
-    "rating": 3.7,
-    "reviews_count": 1175,
+    "rating": 3.6,
+    "reviews_count": 1180,
     "reason": "Aqara's native Matter sensor, the most-reviewed one here, with mixed ratings.",
     "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
    }
@@ -71,7 +71,7 @@
    "asin": "B0F5LYZRVL",
    "name": "Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)",
    "price": 49.99,
-   "why": "Highest score on the page (84): 4.6 stars from 400 reviews, $49.99.",
+   "why": "Highest score on the page (84): 4.6 stars from 409 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -79,7 +79,7 @@
    "asin": "B0BTL8B72D",
    "name": "Aqara Door and Window Sensor P2",
    "price": 23.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $25.49 each): 3.7 stars from 1,175 reviews, $23.99.",
+   "why": "Highest score (75) among the cheapest third of picks (up to $25.49 each): 3.6 stars from 1,180 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -94,7 +94,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 400,
+   "reviews_count": 409,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -117,7 +117,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.",
    "pros": [
-    "4.6 stars from 400 reviews, 2K+ bought last month, sold by Amazon",
+    "4.6 stars from 409 reviews, 2K+ bought last month, sold by Amazon",
     "90 dB alarm and chime in the hub",
     "Hub takes up to 64 Tapo sensors and buttons"
    ],
@@ -148,7 +148,7 @@
    "price": 29.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 154,
+   "reviews_count": 155,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -176,7 +176,7 @@
    "cons": [
     "Needs a Thread border router",
     "Statistics need the Eve app for iOS",
-    "154 reviews"
+    "155 reviews"
    ],
    "specs": {
     "radio": "Thread",
@@ -199,9 +199,9 @@
    "model": "Door and Window Sensor P2",
    "price": 23.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 1175,
-   "score": 76,
+   "rating": 3.6,
+   "reviews_count": 1180,
+   "score": 75,
    "awards": [
     "Best Budget"
    ],
@@ -228,7 +228,7 @@
     "Voice alerts through Siri, Alexa, and Google"
    ],
    "cons": [
-    "3.7 stars",
+    "3.6 stars",
     "Needs a Thread border router",
     "Some features need the Aqara app"
    ],
@@ -254,7 +254,7 @@
    "price": 25.49,
    "currency": "USD",
    "rating": 3.2,
-   "reviews_count": 157,
+   "reviews_count": 160,
    "score": 59,
    "awards": [],
    "works_with": [
@@ -280,7 +280,7 @@
     "Object monitoring mode for safes, mailboxes, and cabinets"
    ],
    "cons": [
-    "3.2 stars from 157 reviews",
+    "3.2 stars from 160 reviews",
     "Object mode needs an Aqara hub on Zigbee",
     "Needs a Thread border router for Matter"
    ],
@@ -346,6 +346,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

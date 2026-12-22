@@ -99,7 +99,7 @@ PAGES = {
         "App-connected self-cleaning litter boxes that track every visit, ranked from live Amazon data.",
         "We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored them on rating, review volume, and features: cat safety sensors, waste drawer size, health tracking, and odor control.",
         10000, LITTER_GUIDE),
-    "wifi-pet-fountains": _p("pet-fountains", "Pet fountains", "fountain", "The 10 Best Smart Pet Water Fountains",
+    "wifi-pet-fountains": _p("pet-fountains", "Pet fountains", "fountain", "The Best Smart Pet Water Fountains",
         "Wi-Fi pet fountains with low-water and filter alerts, ranked.",
         "We pulled the smart pet water fountains on Amazon and scored them on rating, review volume, and features: wireless pumps, capacity, drinking tracking, and app alerts.",
         10000, FOUNTAIN_GUIDE),

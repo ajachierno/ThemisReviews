@@ -1,4 +1,4 @@
-# The 8 Best Smart Pet Water Fountains
+# The Best Smart Pet Water Fountains
 
 Wi-Fi pet fountains with low-water and filter alerts, ranked.
 

@@ -1,4 +1,4 @@
-# The 9 Best Bluetooth Smart Locks
+# The Best Bluetooth Smart Locks
 
 App-controlled locks that talk to your phone directly.
 

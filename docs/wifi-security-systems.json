@@ -14,7 +14,7 @@
  },
  "product_type": "Security systems",
  "data_captured": "2026-12-22",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -53,8 +53,8 @@
     "name": "tolviviov 8-Piece Door Alarm Kit",
     "price": 59.99,
     "rating": 4.2,
-    "reviews_count": 4192,
-    "reason": "A cheap starter alarm for apartments, with 4,192 reviews.",
+    "reviews_count": 4195,
+    "reason": "A cheap starter alarm for apartments, with 4,195 reviews.",
     "amazon_url": "https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1"
    },
    {
@@ -91,7 +91,7 @@
    "asin": "B08LKXCL65",
    "name": "tolviviov 8-Piece Door Alarm Kit",
    "price": 59.99,
-   "why": "Highest score (82) among the cheapest third of picks (up to $114.99 each): 4.2 stars from 4,192 reviews, $59.99.",
+   "why": "Highest score (82) among the cheapest third of picks (up to $114.99 each): 4.2 stars from 4,195 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -167,7 +167,7 @@
    "price": 329.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 6478,
+   "reviews_count": 6481,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -185,7 +185,7 @@
    "pros": [
     "Two keypads",
     "8 contact sensors",
-    "4.6 stars from 6,478 reviews"
+    "4.6 stars from 6,481 reviews"
    ],
    "cons": [
     "$329.99",
@@ -216,7 +216,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4192,
+   "reviews_count": 4195,
    "score": 82,
    "awards": [
     "Best Budget"
@@ -231,11 +231,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
-   "verdict": "A cheap starter alarm for apartments, with 4,192 reviews.",
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A cheap starter alarm for apartments, with 4,195 reviews.",
    "pros": [
     "$59.99",
-    "4,192 reviews",
+    "4,195 reviews",
     "Add water, motion, and doorbell sensors later"
    ],
    "cons": [
@@ -313,7 +313,7 @@
    "price": 114.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 933,
+   "reviews_count": 936,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -412,14 +412,14 @@
    "model": "Blu Starter Kit",
    "price": 249.0,
    "currency": "USD",
-   "rating": 3.5,
-   "reviews_count": 54,
+   "rating": 3.6,
+   "reviews_count": 56,
    "flag": "Paid plan required",
    "verdict": "Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.",
    "reasons": [
     "Title: \"DIY Wireless Alarm, Plan Required.\"",
     "Bullet: \"30 Days Free Monitoring with paid subscription.\"",
-    "3.5 stars from 54 reviews."
+    "3.6 stars from 56 reviews."
    ],
    "works_with": [],
    "bought_last_month": null,
@@ -443,6 +443,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

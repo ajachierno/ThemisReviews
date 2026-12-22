@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-switches.csv
 
 ## Quick answer
 
-Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 639 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 643 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (639 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
-- Best Budget: [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1), $17.68, 4.6 stars (1,230 reviews). Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
+- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (643 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
+- Best Budget: [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1), $17.68, 4.6 stars (1,238 reviews). Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
 - Skip: MOES Matter-WiFi 1 gang switch. You can't tell from this listing what you're buying. The title says a single 1-gang switch, and the bullets describe a double switch that controls two fixtures.
 
 We pulled the Matter light switches selling on Amazon and scored them on rating, review volume, and features: 3-way support, Thread versus Wi-Fi, and no-neutral options. The comparison table shows whether each switch runs Matter over Wi-Fi or over Thread.
@@ -22,16 +22,16 @@ We pulled the Matter light switches selling on Amazon and scored them on rating,
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 639 | 88 | Best Overall |
+| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 643 | 88 | Best Overall |
 | 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 85 |  |
-| 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 89 | 72 |  |
-| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $17.68 | 4.6 | 1230 | 71 | Best Budget |
-| 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 611 | 71 |  |
-| 6 | [Leviton D315S-1RW](https://www.amazon.com/dp/B0GR1TR26Y?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 300 | 71 |  |
-| 7 | [Tapo S505 (2-pack)](https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.5 | 934 | 70 |  |
-| 8 | [SONOFF TX Gen2 T6-1C-120M](https://www.amazon.com/dp/B0FSRR5K9J?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 104 | 70 |  |
-| 9 | [Legrand Radiant Wi-Fi Matter](https://www.amazon.com/dp/B0CLVQFLRY?tag=themisreviews-20&linkCode=ll1) | $25.00 | 3.7 | 53 | 68 |  |
-| 10 | [Enbrighten Matter smart switch](https://www.amazon.com/dp/B0HFK45TN2?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.0 | 20 | 53 |  |
+| 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 90 | 72 |  |
+| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $17.68 | 4.6 | 1238 | 71 | Best Budget |
+| 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 619 | 71 |  |
+| 6 | [Leviton D315S-1RW](https://www.amazon.com/dp/B0GR1TR26Y?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 303 | 71 |  |
+| 7 | [Tapo S505 (2-pack)](https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.5 | 942 | 70 |  |
+| 8 | [SONOFF TX Gen2 T6-1C-120M](https://www.amazon.com/dp/B0FSRR5K9J?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 109 | 70 |  |
+| 9 | [Legrand Radiant Wi-Fi Matter](https://www.amazon.com/dp/B0CLVQFLRY?tag=themisreviews-20&linkCode=ll1) | $25.00 | 3.8 | 54 | 69 |  |
+| 10 | [Enbrighten Matter smart switch](https://www.amazon.com/dp/B0HFK45TN2?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.9 | 21 | 53 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Smart Switch, S515, Single-Pole/3-Way/4-Way, Matter Compatible
 
-Price $15.99, 4.4 stars from 639 Amazon reviews, score 88. 4K+ bought in past month.
+Price $15.99, 4.4 stars from 643 Amazon reviews, score 88. 4K+ bought in past month.
 
 The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DN1H69ZP
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 89 Amazon reviews, score 72.
+Price $44.99, 3.8 stars from 90 Amazon reviews, score 72.
 
 The privacy pick. Eve runs entirely local over Thread with no Eve cloud or account, and it handles 3-way by replacing one switch.
 
@@ -123,7 +123,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DCK65T2Y
 
 Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire
 
-Price $17.68, 4.6 stars from 1230 Amazon reviews, score 71. 1K+ bought in past month.
+Price $17.68, 4.6 stars from 1238 Amazon reviews, score 71. 1K+ bought in past month.
 
 Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
 
@@ -131,7 +131,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 4.6 stars from 1,230 reviews
+- 4.6 stars from 1,238 reviews
 - Matter multi-admin plus Siri, Alexa, and Google
 - Away mode and countdown timers
 - Sold by Amazon
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/matter-switches.html#B0CC8NP7ZD
 
 Tapo Matter Smart Light Switch, S505, Single Pole, Need Neutral Wire
 
-Price $17.99, 4.6 stars from 611 Amazon reviews, score 71. 1K+ bought in past month.
+Price $17.99, 4.6 stars from 619 Amazon reviews, score 71. 1K+ bought in past month.
 
 One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
 
@@ -158,7 +158,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $17.99 with 4.6 stars from 611 reviews
+- $17.99 with 4.6 stars from 619 reviews
 - Matter multi-admin across Apple Home, Alexa, Google, and SmartThings
 - Local control when the internet is down
 - Sold by Amazon
@@ -178,7 +178,7 @@ Review: https://themisreviews.com/matter-switches.html#B0C2B6RSDX
 
 Leviton Decora Smart Switch, Wi-Fi, D315S-1RW, White
 
-Price $34.99, 4.6 stars from 300 Amazon reviews, score 71. 6K+ bought in past month.
+Price $34.99, 4.6 stars from 303 Amazon reviews, score 71. 5K+ bought in past month.
 
 Leviton's Decora smart switch with Matter ready out of the box. It's selling faster than anything else in this category.
 
@@ -186,7 +186,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 6K+ bought in the past month
+- 5K+ bought in the past month
 - Works with Alexa, Google, Apple Home, SmartThings, and Home Assistant
 - Decora styling from a major electrical brand
 - Sold by Amazon
@@ -206,7 +206,7 @@ Review: https://themisreviews.com/matter-switches.html#B0GR1TR26Y
 
 TP-Link Tapo S505 Matter Smart Light Switch, 2-Pack, Single Pole, Neutral Wire Required
 
-Price $21.59, 4.5 stars from 934 Amazon reviews, score 70. 6K+ bought in past month.
+Price $21.59, 4.5 stars from 942 Amazon reviews, score 70. 6K+ bought in past month.
 
 Two Tapo S505 Matter switches for about $11 each, for doing a couple of rooms at once.
 
@@ -234,7 +234,7 @@ Review: https://themisreviews.com/matter-switches.html#B0CBNX6Q51
 
 SONOFF TX Gen2 T6-1C-120M Smart Wall Touch Switch, 1-Channel, Wi-Fi, Matter Compatible
 
-Price $15.90, 4.4 stars from 104 Amazon reviews, score 70. 100+ bought in past month.
+Price $15.90, 4.4 stars from 109 Amazon reviews, score 70. 100+ bought in past month.
 
 A cheap touch switch with a mode that keeps smart bulbs powered even when someone presses the button.
 
@@ -262,7 +262,7 @@ Review: https://themisreviews.com/matter-switches.html#B0FSRR5K9J
 
 Legrand Radiant Wi-Fi Matter Smart Light Switch, White 1 Pack
 
-Price $25.00, 3.7 stars from 53 Amazon reviews, score 68. 100+ bought in past month.
+Price $25.00, 3.8 stars from 54 Amazon reviews, score 69. 100+ bought in past month.
 
 A Matter switch from Legrand's radiant line that works in a 3-way with any standard 3-way switch.
 
@@ -290,7 +290,7 @@ Review: https://themisreviews.com/matter-switches.html#B0CLVQFLRY
 
 Enbrighten Smart Light Switch, Matter, Plastic Yoke, Flying Leads
 
-Price $19.99, 4.0 stars from 20 Amazon reviews, score 53. 100+ bought in past month.
+Price $19.99, 3.9 stars from 21 Amazon reviews, score 53. 100+ bought in past month.
 
 Enbrighten's new Matter over Wi-Fi switch, with flying leads and a shallow body for crowded boxes.
 
@@ -298,14 +298,14 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- Color-coded flying leads and 20% shallower housing
+- Color-coded flying leads and 21% shallower housing
 - Matter or the Enbrighten app, no hub
 - Wall switch keeps working when Wi-Fi is down
 - Sold by Amazon
 
 Cons:
 
-- Only 20 reviews so far
+- Only 21 reviews so far
 - Listing doesn't cover 3-way or neutral requirements
 - Needs 2.4 GHz Wi-Fi
 

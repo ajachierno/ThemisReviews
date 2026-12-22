@@ -14,7 +14,7 @@
  },
  "product_type": "Dimmers",
  "data_captured": "2026-12-22",
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -63,7 +63,7 @@
     "name": "Lutron Caseta Smart Outdoor Plug & Remote",
     "price": 94.95,
     "rating": 4.6,
-    "reviews_count": 143,
+    "reviews_count": 144,
     "reason": "Caseta's reliability for patio lights and fountains.",
     "amazon_url": "https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1"
    }
@@ -92,7 +92,7 @@
    "asin": "B08Z4HK39S",
    "name": "Lutron Caseta Smart Outdoor Plug & Remote",
    "price": 94.95,
-   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 143 reviews, $94.95.",
+   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 144 reviews, $94.95.",
    "amazon_url": "https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -215,7 +215,7 @@
    "price": 94.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 143,
+   "reviews_count": 144,
    "score": 81,
    "awards": [
     "Best Outdoor"
@@ -233,7 +233,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Caseta's reliability for patio lights and fountains.",
    "pros": [
     "Weather resistant",
@@ -337,7 +337,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The dimmer on its own, for homes that already have the Smart Bridge.",
    "pros": [
     "4.7 stars",
@@ -381,6 +381,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-15",
    "notes": [

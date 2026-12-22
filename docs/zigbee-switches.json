@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/zigbee-switches.json",
  "csv_url": "https://themisreviews.com/zigbee-switches.csv",
  "slug": "zigbee-switches",
- "title": "The 9 Best Zigbee Light Switches",
+ "title": "The Best Zigbee Light Switches",
  "subtitle": "In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.",
  "intro": "We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.",
  "protocol": {
@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-14",
- "updated": "2026-12-14",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-14",
-  "lead": "Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.2 stars from 68 Amazon reviews (prices checked Dec 14, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 69 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B08X3JJD3Z",
     "name": "MOES Zigbee touch switch (no neutral)",
     "price": 29.99,
-    "rating": 4.2,
-    "reviews_count": 68,
+    "rating": 4.3,
+    "reviews_count": 69,
     "reason": "A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.",
     "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B08X3JJD3Z",
    "name": "MOES Zigbee touch switch (no neutral)",
    "price": 29.99,
-   "why": "Highest score (79) among picks with at least 4.0 stars and 30 reviews: 4.2 stars from 68 reviews, $29.99.",
+   "why": "Highest score (80) among picks with at least 4.0 stars and 30 reviews: 4.3 stars from 69 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -73,7 +73,7 @@
    "asin": "B0F6T5JCZL",
    "name": "Martin Jerry RP-ZB-S01",
    "price": 24.99,
-   "why": "Highest score (78) among the cheapest third of picks (up to $24.99 each): 3.7 stars from 96 reviews, $24.99.",
+   "why": "Highest score (78) among the cheapest third of picks (up to $25.99 each): 3.7 stars from 96 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -87,9 +87,9 @@
    "model": "H2 (1 channel)",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 77,
-   "score": 84,
+   "rating": 3.9,
+   "reviews_count": 79,
+   "score": 85,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -106,7 +106,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Aqara's newer switch runs on Zigbee or Matter over Thread, wires with or without a neutral, and handles 3-way. The second button works as a wireless scene switch.",
    "pros": [
     "Choose Zigbee or Matter over Thread",
@@ -144,9 +144,9 @@
    "model": "Zigbee touch switch (no neutral)",
    "price": 29.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 68,
-   "score": 79,
+   "rating": 4.3,
+   "reviews_count": 69,
+   "score": 80,
    "awards": [
     "Best Overall"
    ],
@@ -255,8 +255,8 @@
    "model": "Smart Light Switch (no neutral, single rocker)",
    "price": 39.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 533,
+   "rating": 4.2,
+   "reviews_count": 534,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -275,7 +275,7 @@
    "verdict": "A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.",
    "pros": [
     "Installs without a neutral wire",
-    "533 reviews and 300+ bought in the past month",
+    "534 reviews and 300+ bought in the past month",
     "Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub",
     "Cuts power if it overheats"
    ],
@@ -308,9 +308,9 @@
    "model": "ZBM5-1C-120W",
    "price": 29.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 66,
-   "score": 74,
+   "rating": 3.7,
+   "reviews_count": 67,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -410,10 +410,10 @@
    "name": "MOES Zigbee Smart Switch 1 Gang, Need MOES Zigbee Hub & Neutral Wire, White",
    "brand": "MOES",
    "model": "Zigbee 1 gang (neutral)",
-   "price": 21.99,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 78,
+   "reviews_count": 79,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -478,7 +478,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": null,
    "verdict": "Two independent switches in one gang, for a box where you want separate control of a light and a fan, or two lights.",
    "pros": [
     "Controls two circuits from one gang",
@@ -516,7 +516,7 @@
    "price": 35.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 271,
+   "reviews_count": 272,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -530,11 +530,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.",
    "pros": [
     "Cheaper than the no-neutral version",
-    "271 reviews",
+    "272 reviews",
     "Apple Home, Google, and Alexa through the Aqara hub",
     "Overheat protection"
    ],
@@ -584,6 +584,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-14",
    "notes": [

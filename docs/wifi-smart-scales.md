@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-smart-scales.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,763 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,870 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,763 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
-- Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,522 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
-- Best Body Composition: [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1), $159.99, 4.5 stars (7,131 reviews). The handle display puts your results at eye level.
+- Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,870 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
+- Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,565 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
+- Best Body Composition: [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1), $159.99, 4.5 stars (7,136 reviews). The handle display puts your results at eye level.
 
 We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review volume, and features: automatic Wi-Fi sync, body composition, multiple users, and health app support.
 
@@ -22,13 +22,13 @@ We pulled the Wi-Fi smart scales on Amazon and scored them on rating, review vol
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.7 | 137763 | 97 | Best Overall |
-| 2 | [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 7131 | 96 | Best Body Composition |
-| 3 | [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.7 | 211522 | 91 | Best Budget |
-| 4 | [Wyze Scale Ultra BodyScan](https://www.amazon.com/dp/B0FS764RQ4?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.6 | 24690 | 90 |  |
-| 5 | [RENPHO Elis Evo](https://www.amazon.com/dp/B0FCXWLCD2?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 332 | 84 |  |
-| 6 | [Wyze Scale Ultra](https://www.amazon.com/dp/B0DHTYQ4KJ?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.4 | 1475 | 82 |  |
-| 7 | [Withings Body Smart](https://www.amazon.com/dp/B0C3JNJPZ7?tag=themisreviews-20&linkCode=ll1) | $129.95 | 4.2 | 39946 | 80 |  |
+| 1 | [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.7 | 137870 | 97 | Best Overall |
+| 2 | [RENPHO Smart Scale with Handle Display](https://www.amazon.com/dp/B0GYP37RZW?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 7136 | 96 | Best Body Composition |
+| 3 | [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.7 | 211565 | 91 | Best Budget |
+| 4 | [Wyze Scale Ultra BodyScan](https://www.amazon.com/dp/B0FS764RQ4?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.6 | 24694 | 90 |  |
+| 5 | [RENPHO Elis Evo](https://www.amazon.com/dp/B0FCXWLCD2?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 3150 | 83 |  |
+| 6 | [Wyze Scale Ultra](https://www.amazon.com/dp/B0DHTYQ4KJ?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.4 | 1485 | 82 |  |
+| 7 | [Withings Body Smart](https://www.amazon.com/dp/B0C3JNJPZ7?tag=themisreviews-20&linkCode=ll1) | $129.95 | 4.2 | 39943 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Etekcity WiFi 8-Electrode Smart Scale for Body Weight and Fat, FSA Eligible
 
-Price $139.99, 4.7 stars from 137763 Amazon reviews, score 97. 4K+ bought in past month.
+Price $139.99, 4.7 stars from 137870 Amazon reviews, score 97. 6K+ bought in past month.
 
 Etekcity's top scale, with hand electrodes for arm and leg readings.
 
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0H6FPSYXM
 
 RENPHO Smart Scale with Large Handle Display, Wi-Fi & Wireless Connection
 
-Price $159.99, 4.5 stars from 7131 Amazon reviews, score 96. 200+ bought in past month.
+Price $159.99, 4.5 stars from 7136 Amazon reviews, score 96. 200+ bought in past month.
 
 The handle display puts your results at eye level.
 
@@ -84,9 +84,9 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0GYP37RZW
 
 ### 3. Etekcity Smart Scale (Wi-Fi, color display) (Best Budget)
 
-Etekcity Smart Scale for Body Weight and Fat, BMI, FSA Eligible, Black
+Etekcity Smart Scale with Fat & BMI, TFT Color Display, FSA Eligible
 
-Price $59.99, 4.7 stars from 211522 Amazon reviews, score 91. 2K+ bought in past month.
+Price $59.99, 4.7 stars from 211565 Amazon reviews, score 91. 2K+ bought in past month.
 
 A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.
 
@@ -94,7 +94,7 @@ Works with: Amazon Alexa (VeSync app)
 
 Pros:
 
-- 211,522 reviews
+- 211,565 reviews
 - Wi-Fi auto sync
 - Syncs with every major health app
 
@@ -113,14 +113,14 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B09HCJD6H1
 
 WYZE Scale Ultra BodyScan 8-Electrode Smart Scale, Wi-Fi Auto-Sync
 
-Price $99.98, 4.6 stars from 24690 Amazon reviews, score 90. 1K+ bought in past month.
+Price $99.98, 4.6 stars from 24694 Amazon reviews, score 90. 1K+ bought in past month.
 
 A full body scan at a Wyze price.
 
 Pros:
 
 - 8-electrode BIA
-- 24,690 reviews
+- 24,694 reviews
 - FSA/HSA eligible
 
 Cons:
@@ -138,7 +138,7 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0FS764RQ4
 
 RENPHO Elis Evo Smart Scale, Wi-Fi & Bluetooth, Rechargeable, Body Fat
 
-Price $59.99, 4.6 stars from 332 Amazon reviews, score 84. 400+ bought in past month.
+Price $59.99, 4.5 stars from 3150 Amazon reviews, score 83. 400+ bought in past month.
 
 A rechargeable scale with special modes for pregnancy and weighing babies.
 
@@ -150,7 +150,7 @@ Pros:
 
 Cons:
 
-- Only 332 reviews
+- Only 3,150 reviews
 - Foot electrodes only
 - RENPHO app
 
@@ -163,7 +163,7 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0FCXWLCD2
 
 Wyze Scale Ultra Smart Scale for Body Weight, BMI & Muscle Mass
 
-Price $42.48, 4.4 stars from 1475 Amazon reviews, score 82. 1K+ bought in past month.
+Price $42.48, 4.4 stars from 1485 Amazon reviews, score 82. 1K+ bought in past month.
 
 The cheapest Wi-Fi scale here, with a big display.
 
@@ -188,7 +188,7 @@ Review: https://themisreviews.com/wifi-smart-scales.html#B0DHTYQ4KJ
 
 Withings Body Smart Wi-Fi and Bluetooth Scale, Body Weight, Fat Percentage and Body Composition, Apple Health
 
-Price $129.95, 4.2 stars from 39946 Amazon reviews, score 80. 2K+ bought in past month.
+Price $129.95, 4.2 stars from 39943 Amazon reviews, score 80. 3K+ bought in past month.
 
 A clinically validated scale that also checks your heart rate.
 
@@ -196,7 +196,7 @@ Pros:
 
 - Clinically validated
 - Heart rate at weigh-in
-- 39,946 reviews
+- 39,943 reviews
 
 Cons:
 

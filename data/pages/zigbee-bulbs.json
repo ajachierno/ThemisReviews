@@ -66,7 +66,7 @@
         "type": "overall"
       },
       "asin": "B0DN63SFWL",
-      "why": "Highest score on the page (92): 4.1 stars from 247 reviews, $23.99."
+      "why": "Highest score on the page (92): 4.1 stars from 252 reviews, $23.99."
     },
     {
       "label": "Best Budget",
@@ -75,7 +75,7 @@
         "type": "budget"
       },
       "asin": "B0DHFSDV46",
-      "why": "Highest score (86) among the cheapest third of picks (up to $6.75 each): 4.3 stars from 690 reviews, $26.99."
+      "why": "Highest score (86) among the cheapest third of picks (up to $6.75 each): 4.3 stars from 691 reviews, $26.99."
     },
     {
       "label": "Best for Hue Homes",
@@ -85,7 +85,7 @@
         "key": "Philips Hue"
       },
       "asin": "B0FMGP1P6W",
-      "why": "Highest score (79) among Philips Hue picks: 4.5 stars from 1,248 reviews, $59.85."
+      "why": "Highest score (79) among Philips Hue picks: 4.5 stars from 1,252 reviews, $59.85."
     },
     {
       "label": "Best Bright Bulb",
@@ -112,7 +112,7 @@
       ],
       "specs": {
         "light": "Color + white",
-        "lumens": "Not listed",
+        "lumens": "800 lm",
         "shape": "A19",
         "hub": "Echo with Zigbee, or any Zigbee 3.0 hub",
         "pack": "1 bulb"
@@ -130,7 +130,7 @@
         "4.3 stars"
       ],
       "cons": [
-        "Brightness isn't listed",
+        "800 lumens, dimmer than the 1,100 lm color bulbs here",
         "Needs a Zigbee hub",
         "Sold by the brand"
       ],
@@ -138,7 +138,7 @@
       "image": "https://m.media-amazon.com/images/I/61RYtqaKfeL._AC_SL1500_.jpg",
       "price": 10.79,
       "rating": 4.3,
-      "reviews_count": 690,
+      "reviews_count": 691,
       "bought": "200+ bought in past month"
     },
     {
@@ -154,7 +154,7 @@
       ],
       "specs": {
         "light": "Color + white",
-        "lumens": "Not listed",
+        "lumens": "800 lm",
         "shape": "A19",
         "hub": "Echo with Zigbee, or any Zigbee 3.0 hub",
         "pack": "4 bulbs"
@@ -164,14 +164,14 @@
         "bright": false,
         "open_hub": true
       },
-      "verdict": "Four ZL1 bulbs for about $7.50 each, selling 2K+ a month.",
+      "verdict": "Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.",
       "pros": [
-        "About $7.50 per color bulb",
+        "About $6.75 per color bulb",
         "2K+ bought in the past month",
         "Zigbee repeaters"
       ],
       "cons": [
-        "Brightness isn't listed",
+        "800 lumens, dimmer than the 1,100 lm color bulbs here",
         "Shares its review count with the single",
         "Needs a Zigbee hub"
       ],
@@ -179,13 +179,13 @@
       "image": "https://m.media-amazon.com/images/I/61X+ACNuJGL._AC_SL1500_.jpg",
       "price": 26.99,
       "rating": 4.3,
-      "reviews_count": 690,
+      "reviews_count": 691,
       "bought": "2K+ bought in past month"
     },
     {
       "asin": "B078HHWQWG",
       "brand": "Sengled",
-      "model": "Zigbee bulb (daylight)",
+      "model": "Zigbee bulb (daylight, 4-pack)",
       "systems": [
         "home-assistant",
         "alexa",
@@ -199,35 +199,35 @@
         "lumens": "Not listed",
         "shape": "A19",
         "hub": "Echo with Zigbee, SmartThings, Hubitat, Sengled hub",
-        "pack": "Not stated"
+        "pack": "4 bulbs"
       },
       "features": {
         "color": false,
         "bright": false,
         "open_hub": true
       },
-      "verdict": "A cheap white Zigbee bulb that pairs straight to Echo hubs.",
+      "verdict": "Four cheap white Zigbee bulbs that pair straight to Echo hubs.",
       "pros": [
         "Works with Echo hubs, SmartThings, and Hubitat",
         "Google voice control through a hub",
-        "3,864 reviews"
+        "3,863 reviews"
       ],
       "cons": [
         "Sold by a reseller, not Sengled",
         "White only",
-        "Pack size isn't clear in the listing"
+        "Brightness given only as 60 W equivalent"
       ],
       "name": "Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 4 Pack",
       "image": "https://m.media-amazon.com/images/I/71mHEiD4S4L._AC_SL1500_.jpg",
       "price": 14.08,
       "rating": 4.2,
-      "reviews_count": 3864,
+      "reviews_count": 3863,
       "bought": "50+ bought in past month"
     },
     {
       "asin": "B0791ZWZ2Q",
       "brand": "Sengled",
-      "model": "Zigbee bulb (multi-pack)",
+      "model": "Zigbee bulb (daylight, 8-pack)",
       "systems": [
         "home-assistant",
         "alexa",
@@ -241,14 +241,14 @@
         "lumens": "Not listed",
         "shape": "A19",
         "hub": "Echo with Zigbee, SmartThings, Hubitat, Sengled hub",
-        "pack": "Not stated"
+        "pack": "8 bulbs"
       },
       "features": {
         "color": false,
         "bright": false,
         "open_hub": true
       },
-      "verdict": "The same Sengled white bulb in a larger pack.",
+      "verdict": "The same Sengled white bulb in an 8-pack.",
       "pros": [
         "Works with Echo hubs and SmartThings",
         "4.2 stars",
@@ -257,13 +257,13 @@
       "cons": [
         "Sold by a reseller, not Sengled",
         "White only",
-        "Pack size isn't clear in the listing"
+        "Shares its review count with the 4-pack"
       ],
       "name": "Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack",
       "image": "https://m.media-amazon.com/images/I/712Wfr0k-EL._AC_SL1500_.jpg",
       "price": 20.09,
       "rating": 4.2,
-      "reviews_count": 3864,
+      "reviews_count": 3863,
       "bought": "100+ bought in past month"
     },
     {
@@ -289,11 +289,11 @@
         "bright": false,
         "open_hub": false
       },
-      "verdict": "Hue's more affordable color line, four bulbs for about $10.50 each.",
+      "verdict": "Hue's more affordable color line, four bulbs for about $15 each.",
       "pros": [
         "Hue app and scene library",
-        "About $17.50 per color bulb",
-        "10K+ bought in the past month, sold by Amazon"
+        "About $15 per color bulb",
+        "9K+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "Full features need the Hue Bridge",
@@ -304,8 +304,8 @@
       "image": "https://m.media-amazon.com/images/I/61EOL9hRBtL._AC_SL1500_.jpg",
       "price": 59.85,
       "rating": 4.5,
-      "reviews_count": 1248,
-      "bought": "10K+ bought in past month"
+      "reviews_count": 1252,
+      "bought": "9K+ bought in past month"
     },
     {
       "asin": "B0FH59TRX1",
@@ -389,13 +389,13 @@
       "image": "https://m.media-amazon.com/images/I/61BfImmeqrL._AC_SL1500_.jpg",
       "price": 23.99,
       "rating": 4.1,
-      "reviews_count": 247,
+      "reviews_count": 252,
       "bought": "500+ bought in past month"
     },
     {
       "asin": "B07ZDHNN5M",
       "brand": "ERIA",
-      "model": "BR30 color",
+      "model": "BR30 color (2-pack)",
       "systems": [
         "home-assistant",
         "alexa",
@@ -409,7 +409,7 @@
         "lumens": "800 lm",
         "shape": "BR30 (recessed)",
         "hub": "Hue, SmartThings, Echo with Zigbee",
-        "pack": "Not stated"
+        "pack": "2 bulbs"
       },
       "features": {
         "color": true,
@@ -424,7 +424,7 @@
       ],
       "cons": [
         "3.4 stars",
-        "$29.99",
+        "$29.99 for two",
         "Sold by a reseller"
       ],
       "name": "ERIA Zigbee Smart Light Bulbs BR30, Color and White, 800LM, 65W Equivalent (2-Pack)",
@@ -457,9 +457,9 @@
         "bright": false,
         "open_hub": true
       },
-      "verdict": "Four Zigbee 3.0 color flood bulbs for 5- and 6-inch recessed cans, about $8 each.",
+      "verdict": "Four Zigbee 3.0 color flood bulbs for 5- and 6-inch recessed cans, about $9 each.",
       "pros": [
-        "About $8 per BR30 color bulb",
+        "About $9 per BR30 color bulb",
         "Home Assistant, SmartThings, Hubitat and Homey named in the listing",
         "Zigbee repeaters"
       ],
@@ -472,7 +472,7 @@
       "image": "https://m.media-amazon.com/images/I/51oW+SCwNrL._AC_SL1500_.jpg",
       "price": 35.99,
       "rating": 4.4,
-      "reviews_count": 105,
+      "reviews_count": 106,
       "bought": "300+ bought in past month"
     }
   ],

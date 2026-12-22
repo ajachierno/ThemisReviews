@@ -1,4 +1,4 @@
-# The 9 Best Smart Air Purifiers
+# The Best Smart Air Purifiers
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 

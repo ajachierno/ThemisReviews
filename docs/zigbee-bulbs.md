@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 247 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 22, 2026).
 
-- Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (247 reviews). A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.
-- Best Budget: [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1), $26.99, 4.3 stars (690 reviews). Four ZL1 bulbs for about $7.50 each, selling 2K+ a month.
-- Best for Hue Homes: [Philips Hue Essential A19 (4-pack)](https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1), $59.85, 4.5 stars (1,248 reviews). Hue's more affordable color line, four bulbs for about $10.50 each.
+- Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (252 reviews). A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.
+- Best Budget: [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1), $26.99, 4.3 stars (691 reviews). Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.
+- Best for Hue Homes: [Philips Hue Essential A19 (4-pack)](https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1), $59.85, 4.5 stars (1,252 reviews). Hue's more affordable color line, four bulbs for about $15 each.
 - Best Bright Bulb: [innr White & Color (2-pack)](https://www.amazon.com/dp/B0FH59TRX1?tag=themisreviews-20&linkCode=ll1), $29.99, 3.9 stars (42 reviews). A bright 1,100 lm color bulb that works with Hue bridges and open Zigbee hubs.
 
 We pulled the Zigbee smart bulbs selling on Amazon and scored them on rating, review volume, and features: full color, brightness, and open Zigbee pairing. Zigbee bulbs also strengthen your Zigbee mesh.
@@ -23,15 +23,15 @@ We pulled the Zigbee smart bulbs selling on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.1 | 247 | 92 | Best Overall |
-| 2 | [THIRDREALITY Smart Color Bulb ZL1](https://www.amazon.com/dp/B0DHCJ67XX?tag=themisreviews-20&linkCode=ll1) | $10.79 | 4.3 | 690 | 86 |  |
-| 3 | [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.3 | 690 | 86 | Best Budget |
-| 4 | [THIRDREALITY Smart Color Bulb ZB3 BR30 (4-pack)](https://www.amazon.com/dp/B0F3XFPTGS?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 105 | 85 |  |
+| 1 | [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.1 | 252 | 92 | Best Overall |
+| 2 | [THIRDREALITY Smart Color Bulb ZL1](https://www.amazon.com/dp/B0DHCJ67XX?tag=themisreviews-20&linkCode=ll1) | $10.79 | 4.3 | 691 | 86 |  |
+| 3 | [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.3 | 691 | 86 | Best Budget |
+| 4 | [THIRDREALITY Smart Color Bulb ZB3 BR30 (4-pack)](https://www.amazon.com/dp/B0F3XFPTGS?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 106 | 85 |  |
 | 5 | [innr White & Color (2-pack)](https://www.amazon.com/dp/B0FH59TRX1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.9 | 42 | 83 | Best Bright Bulb |
-| 6 | [Philips Hue Essential A19 (4-pack)](https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1) | $59.85 | 4.5 | 1248 | 79 | Best for Hue Homes |
-| 7 | [Sengled Zigbee bulb (daylight)](https://www.amazon.com/dp/B078HHWQWG?tag=themisreviews-20&linkCode=ll1) | $14.08 | 4.2 | 3864 | 77 |  |
-| 8 | [Sengled Zigbee bulb (multi-pack)](https://www.amazon.com/dp/B0791ZWZ2Q?tag=themisreviews-20&linkCode=ll1) | $20.09 | 4.2 | 3864 | 77 |  |
-| 9 | [ERIA BR30 color](https://www.amazon.com/dp/B07ZDHNN5M?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.4 | 59 | 71 |  |
+| 6 | [Philips Hue Essential A19 (4-pack)](https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1) | $59.85 | 4.5 | 1252 | 79 | Best for Hue Homes |
+| 7 | [Sengled Zigbee bulb (daylight, 4-pack)](https://www.amazon.com/dp/B078HHWQWG?tag=themisreviews-20&linkCode=ll1) | $14.08 | 4.2 | 3863 | 77 |  |
+| 8 | [Sengled Zigbee bulb (daylight, 8-pack)](https://www.amazon.com/dp/B0791ZWZ2Q?tag=themisreviews-20&linkCode=ll1) | $20.09 | 4.2 | 3863 | 77 |  |
+| 9 | [ERIA BR30 color (2-pack)](https://www.amazon.com/dp/B07ZDHNN5M?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.4 | 59 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Thread/Zigbee Smart LED Light Bulb T2 E26, 1 Pack
 
-Price $23.99, 4.1 stars from 247 Amazon reviews, score 92. 500+ bought in past month.
+Price $23.99, 4.1 stars from 252 Amazon reviews, score 92. 500+ bought in past month.
 
 A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B0DN63SFWL
 
 THIRDREALITY Smart Color Bulb ZL1, Zigbee, A19 RGBCW, 800 Lumens, Zigbee Hub Required
 
-Price $10.79, 4.3 stars from 690 Amazon reviews, score 86. 200+ bought in past month.
+Price $10.79, 4.3 stars from 691 Amazon reviews, score 86. 200+ bought in past month.
 
 Cheap color that works with nearly any Zigbee hub and strengthens your mesh.
 
@@ -82,11 +82,11 @@ Pros:
 
 Cons:
 
-- Brightness isn't listed
+- 800 lumens, dimmer than the 1,100 lm color bulbs here
 - Needs a Zigbee hub
 - Sold by the brand
 
-Specs: light: Color + white; lumens: Not listed; shape: A19; hub: Echo with Zigbee, or any Zigbee 3.0 hub; pack: 1 bulb
+Specs: light: Color + white; lumens: 800 lm; shape: A19; hub: Echo with Zigbee, or any Zigbee 3.0 hub; pack: 1 bulb
 
 Buy on Amazon: https://www.amazon.com/dp/B0DHCJ67XX?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B0DHCJ67XX
@@ -95,25 +95,25 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B0DHCJ67XX
 
 THIRDREALITY Zigbee Smart Color Bulb ZL1 4-Pack, A19 RGBCW, 2700K-6500K, 800 Lumens
 
-Price $26.99, 4.3 stars from 690 Amazon reviews, score 86. 2K+ bought in past month.
+Price $26.99, 4.3 stars from 691 Amazon reviews, score 86. 2K+ bought in past month.
 
-Four ZL1 bulbs for about $7.50 each, selling 2K+ a month.
+Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.
 
 Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $7.50 per color bulb
+- About $6.75 per color bulb
 - 2K+ bought in the past month
 - Zigbee repeaters
 
 Cons:
 
-- Brightness isn't listed
+- 800 lumens, dimmer than the 1,100 lm color bulbs here
 - Shares its review count with the single
 - Needs a Zigbee hub
 
-Specs: light: Color + white; lumens: Not listed; shape: A19; hub: Echo with Zigbee, or any Zigbee 3.0 hub; pack: 4 bulbs
+Specs: light: Color + white; lumens: 800 lm; shape: A19; hub: Echo with Zigbee, or any Zigbee 3.0 hub; pack: 4 bulbs
 
 Buy on Amazon: https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B0DHFSDV46
@@ -122,15 +122,15 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B0DHFSDV46
 
 THIRDREALITY Zigbee Smart Color Bulb ZB3 4-Pack, BR30 Flood, RGB and 2700K-6500K, 650 Lumens
 
-Price $35.99, 4.4 stars from 105 Amazon reviews, score 85. 300+ bought in past month.
+Price $35.99, 4.4 stars from 106 Amazon reviews, score 85. 300+ bought in past month.
 
-Four Zigbee 3.0 color flood bulbs for 5- and 6-inch recessed cans, about $8 each.
+Four Zigbee 3.0 color flood bulbs for 5- and 6-inch recessed cans, about $9 each.
 
 Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $8 per BR30 color bulb
+- About $9 per BR30 color bulb
 - Home Assistant, SmartThings, Hubitat and Homey named in the listing
 - Zigbee repeaters
 
@@ -176,17 +176,17 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B0FH59TRX1
 
 Philips Hue Essential Smart LED A19 Bulb, 4-Pack
 
-Price $59.85, 4.5 stars from 1248 Amazon reviews, score 79. 10K+ bought in past month.
+Price $59.85, 4.5 stars from 1252 Amazon reviews, score 79. 9K+ bought in past month.
 
-Hue's more affordable color line, four bulbs for about $10.50 each.
+Hue's more affordable color line, four bulbs for about $15 each.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings
 
 Pros:
 
 - Hue app and scene library
-- About $17.50 per color bulb
-- 10K+ bought in the past month, sold by Amazon
+- About $15 per color bulb
+- 9K+ bought in the past month, sold by Amazon
 
 Cons:
 
@@ -199,13 +199,13 @@ Specs: light: Color + white; lumens: Not listed; shape: A19; hub: Hue Bridge or 
 Buy on Amazon: https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B0FMGP1P6W
 
-### 7. Sengled Zigbee bulb (daylight)
+### 7. Sengled Zigbee bulb (daylight, 4-pack)
 
 Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 4 Pack
 
-Price $14.08, 4.2 stars from 3864 Amazon reviews, score 77. 50+ bought in past month.
+Price $14.08, 4.2 stars from 3863 Amazon reviews, score 77. 50+ bought in past month.
 
-A cheap white Zigbee bulb that pairs straight to Echo hubs.
+Four cheap white Zigbee bulbs that pair straight to Echo hubs.
 
 Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings, Hubitat Elevation, Homey Pro
 
@@ -213,26 +213,26 @@ Pros:
 
 - Works with Echo hubs, SmartThings, and Hubitat
 - Google voice control through a hub
-- 3,864 reviews
+- 3,863 reviews
 
 Cons:
 
 - Sold by a reseller, not Sengled
 - White only
-- Pack size isn't clear in the listing
+- Brightness given only as 60 W equivalent
 
-Specs: light: White (daylight); lumens: Not listed; shape: A19; hub: Echo with Zigbee, SmartThings, Hubitat, Sengled hub; pack: Not stated
+Specs: light: White (daylight); lumens: Not listed; shape: A19; hub: Echo with Zigbee, SmartThings, Hubitat, Sengled hub; pack: 4 bulbs
 
 Buy on Amazon: https://www.amazon.com/dp/B078HHWQWG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B078HHWQWG
 
-### 8. Sengled Zigbee bulb (multi-pack)
+### 8. Sengled Zigbee bulb (daylight, 8-pack)
 
 Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack
 
-Price $20.09, 4.2 stars from 3864 Amazon reviews, score 77. 100+ bought in past month.
+Price $20.09, 4.2 stars from 3863 Amazon reviews, score 77. 100+ bought in past month.
 
-The same Sengled white bulb in a larger pack.
+The same Sengled white bulb in an 8-pack.
 
 Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings, Hubitat Elevation, Homey Pro
 
@@ -246,14 +246,14 @@ Cons:
 
 - Sold by a reseller, not Sengled
 - White only
-- Pack size isn't clear in the listing
+- Shares its review count with the 4-pack
 
-Specs: light: White (daylight); lumens: Not listed; shape: A19; hub: Echo with Zigbee, SmartThings, Hubitat, Sengled hub; pack: Not stated
+Specs: light: White (daylight); lumens: Not listed; shape: A19; hub: Echo with Zigbee, SmartThings, Hubitat, Sengled hub; pack: 8 bulbs
 
 Buy on Amazon: https://www.amazon.com/dp/B0791ZWZ2Q?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B0791ZWZ2Q
 
-### 9. ERIA BR30 color
+### 9. ERIA BR30 color (2-pack)
 
 ERIA Zigbee Smart Light Bulbs BR30, Color and White, 800LM, 65W Equivalent (2-Pack)
 
@@ -272,10 +272,10 @@ Pros:
 Cons:
 
 - 3.4 stars
-- $29.99
+- $29.99 for two
 - Sold by a reseller
 
-Specs: light: Color + white (2000-6000 K), CRI 90+; lumens: 800 lm; shape: BR30 (recessed); hub: Hue, SmartThings, Echo with Zigbee; pack: Not stated
+Specs: light: Color + white (2000-6000 K), CRI 90+; lumens: 800 lm; shape: BR30 (recessed); hub: Hue, SmartThings, Echo with Zigbee; pack: 2 bulbs
 
 Buy on Amazon: https://www.amazon.com/dp/B07ZDHNN5M?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-bulbs.html#B07ZDHNN5M
@@ -296,7 +296,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
-- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices and ratings re-checked. Added pack sizes for the Sengled and ERIA bulbs and the 800-lumen rating for the THIRDREALITY ZL1, and corrected the per-bulb prices on the multipacks.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

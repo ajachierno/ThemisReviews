@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 22, 2026).
 
 - Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,717 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
-- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,192 reviews). A cheap starter alarm for apartments, with 4,192 reviews.
+- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,195 reviews). A cheap starter alarm for apartments, with 4,195 reviews.
 - Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (32 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
 - Skip: ADT Blu Starter Kit. Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.
 
@@ -24,10 +24,10 @@ We pulled the DIY home security kits on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $167.99 | 4.5 | 2717 | 90 | Best Overall |
-| 2 | [Ring Alarm 14-Piece Kit](https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.6 | 6478 | 85 |  |
-| 3 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4192 | 82 | Best Budget |
+| 2 | [Ring Alarm 14-Piece Kit](https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.6 | 6481 | 85 |  |
+| 3 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4195 | 82 | Best Budget |
 | 4 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
-| 5 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 933 | 75 |  |
+| 5 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 936 | 75 |  |
 | 6 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 32 | 75 | Best With 4G Backup |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/wifi-security-systems.html#B07C38HT49
 
 Ring Alarm 14-Piece Kit (newest model), Wireless Home Security System, Optional 24/7 Professional Monitoring, Alexa Compatible
 
-Price $329.99, 4.6 stars from 6478 Amazon reviews, score 85. 2K+ bought in past month.
+Price $329.99, 4.6 stars from 6481 Amazon reviews, score 85. 2K+ bought in past month.
 
 The same system with double the sensors, for 2-4 bedroom homes.
 
@@ -74,7 +74,7 @@ Pros:
 
 - Two keypads
 - 8 contact sensors
-- 4.6 stars from 6,478 reviews
+- 4.6 stars from 6,481 reviews
 
 Cons:
 
@@ -91,16 +91,16 @@ Review: https://themisreviews.com/wifi-security-systems.html#B08YMBQJ49
 
 WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors
 
-Price $59.99, 4.2 stars from 4192 Amazon reviews, score 82.
+Price $59.99, 4.2 stars from 4195 Amazon reviews, score 82. 100+ bought in past month.
 
-A cheap starter alarm for apartments, with 4,192 reviews.
+A cheap starter alarm for apartments, with 4,195 reviews.
 
 Works with: Amazon Alexa, Google Home
 
 Pros:
 
 - $59.99
-- 4,192 reviews
+- 4,195 reviews
 - Add water, motion, and doorbell sensors later
 
 Cons:
@@ -143,7 +143,7 @@ Review: https://themisreviews.com/wifi-security-systems.html#B083KC44TG
 
 15-Piece WiFi Home Security System, DIY Wireless Alarm Kit, No Subscription
 
-Price $114.99, 4.2 stars from 933 Amazon reviews, score 75. 100+ bought in past month.
+Price $114.99, 4.2 stars from 936 Amazon reviews, score 75. 100+ bought in past month.
 
 Fifteen pieces and a loud siren for $114.99, with no monthly fees.
 
@@ -205,7 +205,7 @@ Unlike every other kit here, this one needs a monitoring plan to work, and it's 
 
 - Title: "DIY Wireless Alarm, Plan Required."
 - Bullet: "30 Days Free Monitoring with paid subscription."
-- 3.5 stars from 54 reviews.
+- 3.6 stars from 56 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0GQNT6SD7?tag=themisreviews-20&linkCode=ll1
 
@@ -225,6 +225,7 @@ The base station's siren still works. Some systems include a cellular backup tha
 
 ## What changed
 
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Dropped Ring Alarm Pro (eero Wi-Fi 6 router built in). Prices, ratings, and review counts refreshed from Amazon.

@@ -14,7 +14,6 @@ Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,409 Amaz
 
 - Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,409 reviews). The best-selling Thread lock, with every unlock method and no separate bridge.
 - Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $219.99, 4.1 stars (521 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
-- Best Retrofit: [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1), $199.00, 3.6 stars (105 reviews). Replaces only the bolt, so nothing changes on the outside of your door.
 
 We pulled the smart locks on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -30,8 +29,7 @@ We pulled the smart locks on Amazon whose listings name Thread and scored them o
 | 6 | [Schlage Sense Pro (UWB)](https://www.amazon.com/dp/B0GZWVC674?tag=themisreviews-20&linkCode=ll1) | $338.74 | 3.4 | 78 | 72 |  |
 | 7 | [Aqara Smart Lock with Handle U300](https://www.amazon.com/dp/B0FXWGYDQW?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.9 | 94 | 71 |  |
 | 8 | [Yale Smart Lock Deadbolt with Matter](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $159.00 | 3.5 | 321 | 68 |  |
-| 9 | [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1) | $199.00 | 3.6 | 105 | 67 | Best Retrofit |
-| 10 | [Level Lock Pro](https://www.amazon.com/dp/B0FKLBYHD2?tag=themisreviews-20&linkCode=ll1) | $349.00 | 3.9 | 179 | 65 |  |
+| 9 | [Level Lock Pro](https://www.amazon.com/dp/B0FKLBYHD2?tag=themisreviews-20&linkCode=ll1) | $349.00 | 3.9 | 179 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -250,34 +248,7 @@ Specs: type: Keypad deadbolt; unlock: Code, phone tap, Google Assistant, key; ex
 Buy on Amazon: https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-locks.html#B0BCGH7D8H
 
-### 9. Level Bolt (Best Retrofit)
-
-Level Bolt Smart Deadbolt - Make Your Lock Smart, Keep Your Keys & Hardware
-
-Price $199.00, 3.6 stars from 105 Amazon reviews, score 67. 500+ bought in past month.
-
-Replaces only the bolt, so nothing changes on the outside of your door.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro (Level Home app)
-
-Pros:
-
-- Keeps your keys and hardware
-- Invisible install
-- Matter over Thread
-
-Cons:
-
-- 3.6 stars
-- No keypad
-- $199
-
-Specs: type: Retrofit, inside the door; unlock: App, phone, existing keys; extras: Invisible from outside
-
-Buy on Amazon: https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/thread-locks.html#B0F8RC3YRF
-
-### 10. Level Lock Pro
+### 9. Level Lock Pro
 
 Level Lock Pro - World’s Smallest, Most Innovative Smart Lock (Matte Black)
 
@@ -324,7 +295,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
-- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-22: Prices, ratings, and review counts refreshed from Amazon. Dropped Level Bolt.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

@@ -28,7 +28,7 @@ PAGES = {
              "a": "Long Range is a separate star network that talks straight to the hub over a much longer distance. Switches listed as 800LR can join either the regular mesh or Long Range, depending on what your controller supports."},
             "NEUTRAL", "3WAY", "SAFETY"]},
     "zigbee-switches": {
-        "title": "The 10 Best Zigbee Light Switches",
+        "title": "The Best Zigbee Light Switches",
         "subtitle": "In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.",
         "intro": "We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.",
         "reviews_ceiling": 1000,

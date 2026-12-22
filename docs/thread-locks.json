@@ -56,16 +56,6 @@
     "reviews_count": 521,
     "reason": "Walk up with your iPhone or Apple Watch and it unlocks.",
     "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Retrofit",
-    "asin": "B0F8RC3YRF",
-    "name": "Level Bolt",
-    "price": 199.0,
-    "rating": 3.6,
-    "reviews_count": 105,
-    "reason": "Replaces only the bolt, so nothing changes on the outside of your door.",
-    "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -86,14 +76,6 @@
    "price": 219.99,
    "why": "Highest score of the picks that fit this award (79): 4.1 stars from 521 reviews, $219.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Retrofit",
-   "asin": "B0F8RC3YRF",
-   "name": "Level Bolt",
-   "price": 199.0,
-   "why": "Highest score of the picks that fit this award (67): 3.6 stars from 105 reviews, $199.00.",
-   "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Only listings that name Thread are included; Aqara's U100 and U50 reach Matter through an Aqara hub instead. All of these need a Thread border router for Matter.",
@@ -535,62 +517,6 @@
   },
   {
    "rank": 9,
-   "asin": "B0F8RC3YRF",
-   "name": "Level Bolt Smart Deadbolt - Make Your Lock Smart, Keep Your Keys & Hardware",
-   "brand": "Level",
-   "model": "Bolt",
-   "price": 199.0,
-   "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 105,
-   "score": 67,
-   "awards": [
-    "Best Retrofit"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Level Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "Replaces only the bolt, so nothing changes on the outside of your door.",
-   "pros": [
-    "Keeps your keys and hardware",
-    "Invisible install",
-    "Matter over Thread"
-   ],
-   "cons": [
-    "3.6 stars",
-    "No keypad",
-    "$199"
-   ],
-   "specs": {
-    "type": "Retrofit, inside the door",
-    "unlock": "App, phone, existing keys",
-    "extras": "Invisible from outside"
-   },
-   "features": {
-    "hands_free": false,
-    "fingerprint": false,
-    "keypad": false,
-    "retrofit": true
-   },
-   "image": "https://m.media-amazon.com/images/I/718d6IRtn+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-locks.html#B0F8RC3YRF"
-  },
-  {
-   "rank": 10,
    "asin": "B0FKLBYHD2",
    "name": "Level Lock Pro - World’s Smallest, Most Innovative Smart Lock (Matte Black)",
    "brand": "Level",
@@ -667,7 +593,8 @@
   {
    "date": "2026-12-22",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Level Bolt."
    ]
   },
   {

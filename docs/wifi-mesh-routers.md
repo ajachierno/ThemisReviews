@@ -1,4 +1,4 @@
-# The 9 Best Mesh Wi-Fi Systems for Smart Homes
+# The Best Mesh Wi-Fi Systems for Smart Homes
 
 Mesh routers that keep dozens of smart devices online, ranked from live Amazon data.
 

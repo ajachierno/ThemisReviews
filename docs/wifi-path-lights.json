@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-16",
- "updated": "2026-12-16",
+ "data_captured": "2026-12-22",
+ "updated": "2026-12-22",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,28 +34,28 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-16",
-  "lead": "Our top pick is the Govee Outdoor Cylinder Pathway Lights at $135.99, rated 4.4 stars from 104 Amazon reviews (prices checked Dec 16, 2026).",
+  "as_of": "2026-12-22",
+  "lead": "Our top pick is the Govee Outdoor Pathway Lights 2 Lite at $169.99, rated 4.4 stars from 197 Amazon reviews (prices checked Dec 22, 2026).",
   "picks": [
    {
     "label": "Best Overall",
+    "asin": "B0FWKP22YT",
+    "name": "Govee Outdoor Pathway Lights 2 Lite",
+    "price": 169.99,
+    "rating": 4.4,
+    "reviews_count": 197,
+    "reason": "Path lights that cast a flowing S-shaped band of color along the edge.",
+    "amazon_url": "https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
     "asin": "B0GQ3JNL38",
     "name": "Govee Outdoor Cylinder Pathway Lights",
     "price": 135.99,
     "rating": 4.4,
-    "reviews_count": 104,
+    "reviews_count": 105,
     "reason": "Bright, all-around light for long walkways.",
     "amazon_url": "https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B0GKP32WT3",
-    "name": "Lumary Smart Landscape Lights (56 ft)",
-    "price": 76.49,
-    "rating": 4.1,
-    "reviews_count": 201,
-    "reason": "Color spotlights that also do warm and cool white for everyday use.",
-    "amazon_url": "https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -63,25 +63,82 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0GQ3JNL38",
-   "name": "Govee Outdoor Cylinder Pathway Lights",
-   "price": 135.99,
-   "why": "Highest score on the page (88): 4.4 stars from 104 reviews, $135.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0FWKP22YT",
+   "name": "Govee Outdoor Pathway Lights 2 Lite",
+   "price": 169.99,
+   "why": "Highest score on the page (88): 4.4 stars from 197 reviews, $169.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0GKP32WT3",
-   "name": "Lumary Smart Landscape Lights (56 ft)",
-   "price": 76.49,
-   "why": "Highest score (79) among the cheapest third of picks (up to $17.00 each): 4.1 stars from 201 reviews, $76.49.",
-   "amazon_url": "https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GQ3JNL38",
+   "name": "Govee Outdoor Cylinder Pathway Lights",
+   "price": 135.99,
+   "why": "Highest score (88) among the cheapest third of picks (up to $17.00 each): 4.4 stars from 105 reviews, $135.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
+   "asin": "B0FWKP22YT",
+   "name": "Govee Outdoor Pathway Lights 2 Lite, 8 Pack, 190 Lumens, IP67 Waterproof",
+   "brand": "Govee",
+   "model": "Outdoor Pathway Lights 2 Lite",
+   "price": 169.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 197,
+   "score": 88,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Govee Home app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "Path lights that cast a flowing S-shaped band of color along the edge.",
+   "pros": [
+    "Matter",
+    "IP67 lights and box",
+    "Music sync"
+   ],
+   "cons": [
+    "$169.99",
+    "190 lm",
+    "4.4 stars"
+   ],
+   "specs": {
+    "type": "Curved path lights",
+    "pack": "8-pack",
+    "brightness": "190 lm",
+    "extras": "IP67, 60+ scenes, music sync"
+   },
+   "features": {
+    "white": true,
+    "ip67": true,
+    "voice": true,
+    "bright": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81uoqJ7po4L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-path-lights.html#B0FWKP22YT"
+  },
+  {
+   "rank": 2,
    "asin": "B0GQ3JNL38",
    "name": "Govee Outdoor Cylinder Pathway Lights, 8 Pack, 425 Lumens, IP67 Waterproof",
    "brand": "Govee",
@@ -89,10 +146,10 @@
    "price": 135.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 104,
+   "reviews_count": 105,
    "score": 88,
    "awards": [
-    "Best Overall"
+    "Best Budget"
    ],
    "works_with": [],
    "works_with_note": "Govee Home app",
@@ -130,114 +187,7 @@
    "page_url": "https://themisreviews.com/wifi-path-lights.html#B0GQ3JNL38"
   },
   {
-   "rank": 2,
-   "asin": "B0FWKP22YT",
-   "name": "Govee Outdoor Pathway Lights 2 Lite, 8 pack, 190 Lumens, IP67 Waterproof",
-   "brand": "Govee",
-   "model": "Outdoor Pathway Lights 2 Lite",
-   "price": 169.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 184,
-   "score": 87,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Govee Home app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "Path lights that cast a flowing S-shaped band of color along the edge.",
-   "pros": [
-    "Matter",
-    "IP67 lights and box",
-    "Music sync"
-   ],
-   "cons": [
-    "$169.99",
-    "190 lm",
-    "4.3 stars"
-   ],
-   "specs": {
-    "type": "Curved path lights",
-    "pack": "8-pack",
-    "brightness": "190 lm",
-    "extras": "IP67, 60+ scenes, music sync"
-   },
-   "features": {
-    "white": true,
-    "ip67": true,
-    "voice": true,
-    "bright": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81uoqJ7po4L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-path-lights.html#B0FWKP22YT"
-  },
-  {
    "rank": 3,
-   "asin": "B0GKP32WT3",
-   "name": "Lumary Upgraded Smart Landscape Lights, 56 ft Outdoor Spotlights, 6Pack",
-   "brand": "Lumary",
-   "model": "Smart Landscape Lights (56 ft)",
-   "price": 76.49,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 201,
-   "score": 79,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "Lumary app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Color spotlights that also do warm and cool white for everyday use.",
-   "pros": [
-    "Alexa and Google",
-    "Tunable white",
-    "$76.49"
-   ],
-   "cons": [
-    "4.1 stars",
-    "Weather rating isn't in the bullets",
-    "Only 184 reviews"
-   ],
-   "specs": {
-    "type": "Spotlights",
-    "pack": "6-pack",
-    "brightness": "Not stated in bullets",
-    "extras": "RGBAIWW, remote included"
-   },
-   "features": {
-    "white": true,
-    "ip67": false,
-    "voice": true,
-    "bright": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81r9E4S0LyL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-path-lights.html#B0GKP32WT3"
-  },
-  {
-   "rank": 4,
    "asin": "B0GFVZWSGW",
    "name": "Govee Outdoor Spotlights Lite 4 Pack, IP67 Waterproof, APP, WiFi",
    "brand": "Govee",
@@ -245,7 +195,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 196,
+   "reviews_count": 199,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -284,7 +234,7 @@
    "page_url": "https://themisreviews.com/wifi-path-lights.html#B0GFVZWSGW"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0FQ3KX7FL",
    "name": "Pathway Lights,RGBCW Walkway Lights with APP Control,4 Pack",
    "brand": "APPECK",
@@ -292,7 +242,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 63,
+   "reviews_count": 64,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -314,7 +264,7 @@
    ],
    "cons": [
     "4-pack",
-    "Only 63 reviews",
+    "Only 64 reviews",
     "IP65"
    ],
    "specs": {
@@ -332,6 +282,56 @@
    "image": "https://m.media-amazon.com/images/I/71YP9LjTKmL._AC_SL1254_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FQ3KX7FL?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-path-lights.html#B0FQ3KX7FL"
+  },
+  {
+   "rank": 5,
+   "asin": "B0GKP32WT3",
+   "name": "Lumary Upgraded Smart Landscape Lights, 56 ft Outdoor Spotlights, 6Pack",
+   "brand": "Lumary",
+   "model": "Smart Landscape Lights (56 ft)",
+   "price": 89.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 206,
+   "score": 78,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "Lumary app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "Color spotlights that also do warm and cool white for everyday use.",
+   "pros": [
+    "Alexa and Google",
+    "Tunable white",
+    "$89.99"
+   ],
+   "cons": [
+    "4.0 stars",
+    "Weather rating isn't in the bullets",
+    "Only 184 reviews"
+   ],
+   "specs": {
+    "type": "Spotlights",
+    "pack": "6-pack",
+    "brightness": "Not stated in bullets",
+    "extras": "RGBAIWW, remote included"
+   },
+   "features": {
+    "white": true,
+    "ip67": false,
+    "voice": true,
+    "bright": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81r9E4S0LyL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-path-lights.html#B0GKP32WT3"
   },
   {
    "rank": 6,
@@ -390,7 +390,7 @@
    "name": "Feit Electric Smart Outdoor Cone Path Lights, 100 Lumens, Color and Tunable White, Alexa and Google, PATH/RGBW/AG/4, 4-Pack",
    "brand": "Feit Electric",
    "model": "Smart Outdoor Cone Path Lights",
-   "price": 76.66,
+   "price": 76.67,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 9,
@@ -443,7 +443,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 27,
+   "reviews_count": 28,
    "score": 63,
    "awards": [],
    "works_with": [],
@@ -461,7 +461,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "Only 27 reviews",
+    "Only 28 reviews",
     "Voice assistants aren't named in the bullets",
     "$129.99"
    ],
@@ -498,6 +498,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-22",
+   "notes": [
+    "New Best Overall: Govee Outdoor Pathway Lights 2 Lite.",
+    "New Best Budget: Govee Outdoor Cylinder Pathway Lights.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-16",
    "notes": [
