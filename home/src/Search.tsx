@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { data, rankUrl, money, SYS_PARAM, SITE } from './data'
 import { requestIt } from './Router'
+import { useModal } from './useModal'
 
 type Hit = { kind: 'page' | 'product'; title: string; sub: string; href: string; img?: string }
 
@@ -33,6 +34,8 @@ export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean
   const [q, setQ] = useState('')
   const [sel, setSel] = useState(0)
   const input = useRef<HTMLInputElement>(null)
+  const box = useRef<HTMLDivElement>(null)
+  useModal(open, onClose, box, '.search-btn')
 
   const hits = useMemo(() => {
     if (!open) return []
@@ -52,7 +55,7 @@ export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean
   if (!open) return null
   return (
     <div className="palette-bg" onClick={onClose}>
-      <div className="palette" role="dialog" aria-modal="true" aria-label="Search ThemisReviews" onClick={(e) => e.stopPropagation()}>
+      <div ref={box} className="palette" role="dialog" aria-modal="true" aria-label="Search ThemisReviews" onClick={(e) => e.stopPropagation()}>
         <div className="palette-in">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
           <input
@@ -65,7 +68,6 @@ export function SearchPalette({ open, onClose, system = 'any' }: { open: boolean
               setSel(0)
             }}
             onKeyDown={(e) => {
-              if (e.key === 'Escape') onClose()
               if (e.key === 'ArrowDown') { e.preventDefault(); setSel((s) => Math.min(s + 1, hits.length - 1)) }
               if (e.key === 'ArrowUp') { e.preventDefault(); setSel((s) => Math.max(s - 1, 0)) }
               if (e.key === 'Enter' && hits[sel]) location.href = withSys(hits[sel].href)

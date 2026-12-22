@@ -25,6 +25,7 @@ HOLIDAY_PRICES = json.loads((DATA / "holiday-prices.json").read_text(encoding="u
 import price_tracker  # noqa: E402  price-tracker hub, monthly reports and data downloads (same folder)
 import listing_age  # noqa: E402  review counts weighted by how long a listing has been on Amazon (same folder)
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
+import policy_text  # noqa: E402  wording of the privacy policy and terms (same file in both site repos)
 import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
 import react_home  # noqa: E402  the home page (React app in home/), rebuilt from this build's data
 import system_pages  # noqa: E402  Home Assistant pages, one per qualifying review page
@@ -429,6 +430,8 @@ def write_agent_index(site, other_pages):
     lines += ["## Site", "",
               f"- [How we rank]({base}/how-we-rank.html): where the numbers come from, the score formula, how awards are chosen",
               f"- [About]({base}/about.html)",
+              f"- [Privacy]({base}/privacy.html)",
+              f"- [Terms of use]({base}/terms.html)",
               f"- [Search]({base}/search.html)",
               f"- [Site index, JSON]({base}/index.json)",
               f"- [Every product, one row per ASIN (JSON)]({base}/products.json): which pages rank or flag each product, with its tagged amazon_url",
@@ -553,16 +556,14 @@ def page(site, title, body, is_home=False, description=None, canonical="",
 <meta property="og:image" content="{esc(image)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{esc(image)}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap">
 {structured_data}
 <link rel="stylesheet" href="assets/styles.css?v={CSS_VERSION}">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 {header}
 {tag_state}
-<main>
+<main id="main">
 {body}
 </main>
 <footer>
@@ -570,7 +571,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
   <p class="disclosure"><b>Affiliate disclosure.</b> {esc(site['brand'])} is reader-supported.
   When you buy through links on this site we may earn an Amazon Associates commission, at no
   extra cost to you. Prices and ratings come from Amazon and change over time.</p>
-  <p class="foot-links"><a href="how-we-rank.html">How we rank</a> &middot; <a href="about.html">About</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot;
+  <p class="foot-links"><a href="how-we-rank.html">How we rank</a> &middot; <a href="about.html">About</a> &middot; <a href="price-tracker.html">Price tracker</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot;
   <a href="{esc(site['repo_url'])}/issues/new" target="_blank" rel="noopener">Report a mistake</a>{social_links(site)}</p>
   <p class="muted">{home_link}Last updated on {esc(updated or site['updated'])}. Rankings and prices are updated several times a week and can change as new data comes in. Not affiliated with Amazon,
   the Z-Wave Alliance, the Connectivity Standards Alliance, the Thread Group, Lutron, or any manufacturer.</p>
@@ -1927,7 +1928,7 @@ def build_best_of(site, today):
   <section id="best-of-2026">
     <p class="swipe-hint">Swipe the table sideways to see every column.</p>
     <div class="tablewrap"><table class="ptable"><thead><tr><th>Page</th><th>Award</th><th>Product</th>
-      <th>Current price</th><th>Rating</th><th>Reviews</th><th></th></tr></thead><tbody>{table}</tbody></table></div>
+      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th></tr></thead><tbody>{table}</tbody></table></div>
   </section>"""
     base = base_url(site)
     url = f"{base}/{best_of.SLUG}.html"
@@ -2154,7 +2155,7 @@ def build_family_page(site, fam, title, slug, members):
     {render_without("f", [it["p"].get("_ok", "") for it in ranked])}
     <p class="swipe-hint">Swipe the table sideways to see every column.</p>
     <div class="tablewrap"><table class="ptable fam-table"><thead><tr><th>Product</th><th>Protocol</th><th>Price</th><th>Rating</th>
-      <th>Reviews</th><th>Works with</th><th>Score</th><th></th></tr></thead>
+      <th>Reviews</th><th>Works with</th><th>Score</th><th>Link</th></tr></thead>
       <tbody id="fam-body">{"".join(rows)}</tbody></table></div>
     <p class="tiny muted legend">Scores come from each product's protocol page, where it was ranked against devices on the same protocol. Red rows are the picks we tell you to avoid. Prices captured from Amazon between {esc(min(dates))} and {esc(max(dates))}.</p>
   </section>
@@ -2281,7 +2282,7 @@ def build_trust_pages(site):
     <h2>Independence</h2>
     <p>We earn a commission when you buy through our Amazon links. No manufacturer pays for placement, sends free products, or sees a page before it's published. We're not affiliated with Amazon, the Z-Wave Alliance, the Connectivity Standards Alliance, the Thread Group, Lutron, or any manufacturer.</p>
     <h2>Contact</h2>
-    <p>Found an error, or a product we should look at? <a href="{esc(site['repo_url'])}/issues/new" target="_blank" rel="noopener">Open an issue on GitHub</a>.</p>
+    <p>Found an error, or a product we should look at? <a href="{esc(site['repo_url'])}/issues/new" target="_blank" rel="noopener">Open an issue on GitHub</a> or email <a href="mailto:{esc(site['contact_email'])}">{esc(site['contact_email'])}</a>.</p>
   </section>"""
     urls = []
     for slug, title, body, desc in [
@@ -2294,6 +2295,34 @@ def build_trust_pages(site):
             page(site, f"{title} | {site['brand']}", body, description=desc, canonical=url,
                  updated=nice_date(today)), encoding="utf-8")
         urls.append((url, today))
+    return urls
+
+
+def build_policies(site):
+    """privacy.html and terms.html. Their sitemap date is the wording's own date (policy_text.py)."""
+    base, brand, email = base_url(site), site["brand"], site["contact_email"]
+    urls = []
+    for slug, title, when, desc, text in [
+            ("privacy", "Privacy policy", policy_text.PRIVACY_UPDATED,
+             f"What {brand} collects, how the request form uses your email address, and how to have it deleted.",
+             policy_text.privacy(brand, email, "which smart home system you run",
+                                 "The affiliate disclosure is at the bottom of every page.")),
+            ("terms", "Terms of use", policy_text.TERMS_UPDATED,
+             f"The terms for using {brand}: rankings, Amazon prices, affiliate links and liability.",
+             policy_text.terms(brand, email, "how-we-rank.html",
+                               "Follow the manufacturer's instructions and your local electrical code. Hire a licensed "
+                               "electrician if you aren't sure how to install a wired device."))]:
+        url = f"{base}/{slug}.html" if base else ""
+        date_line = nice_date(when)
+        body = f"""
+  <nav class="crumbs"><a href="./">Home</a> &rsaquo; {title}</nav>
+  <section class="lead prose"><h1>{title}</h1></section>
+  <section class="prose">{text}
+    <p class="muted">Last updated {date_line}.</p>
+  </section>"""
+        (OUT / f"{slug}.html").write_text(
+            page(site, f"{title} | {brand}", body, description=desc, canonical=url, updated=date_line), encoding="utf-8")
+        urls.append((url, when))
     return urls
 
 
@@ -2331,7 +2360,8 @@ def build_search(site):
                                 "pr": round(a["price"], 2), "r": a["rating"], "a": "Avoid"})
     for fam, title, slug, members in family_index(site):
         entries.append({"t": "f", "n": title, "g": "Every protocol compared in one table", "k": f"{title} compare", "u": f"{slug}.html"})
-    for slug, title in [("how-we-rank", "How we rank"), ("about", "About ThemisReviews")]:
+    for slug, title in [("how-we-rank", "How we rank"), ("about", "About ThemisReviews"),
+                        ("privacy", "Privacy policy"), ("terms", "Terms of use")]:
         entries.append({"t": "s", "n": title, "g": "Site info", "k": "method score methodology trust", "u": f"{slug}.html"})
     for g in SEASONAL.get("gifts", []):
         if g.get("enabled", True):
@@ -2508,7 +2538,7 @@ def main():
         seas.append(best)
     tracker = [(f"{base_url(site)}/{slug}.html", d) for slug, d in build_price_tracker(site)]
     builds = build_builds(site, datetime.date.today().isoformat())
-    urls += fam + seas + tracker + build_trust_pages(site) + builds
+    urls += fam + seas + tracker + build_trust_pages(site) + build_policies(site) + builds
     n_search = build_search(site)
     build_sitemap(site, urls)
     if base_url(site):
@@ -2851,7 +2881,7 @@ footer a{color:var(--gold-ink)}
 .site-search input{width:100%;box-sizing:border-box;height:40px;padding:0 12px 0 36px;border-radius:10px;border:1px solid var(--line);
   background:var(--card-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Ccircle cx='7' cy='7' r='5' fill='none' stroke='%23a7a1bd' stroke-width='1.6'/%3E%3Cpath d='M11 11l3.5 3.5' stroke='%23a7a1bd' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 12px center;
   color:var(--ink);font:inherit;font-size:.95rem}
-.site-search input:focus{outline:none;border-color:var(--gold)}
+.site-search input:focus{border-color:var(--gold)}
 .ss-panel{position:absolute;z-index:50;top:calc(100% + 6px);left:0;right:0;min-width:300px;max-height:70vh;overflow:auto;
   background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px}
 .ss-item{display:flex;align-items:center;gap:10px;padding:8px;border-radius:8px;color:var(--ink);text-decoration:none}
@@ -3149,7 +3179,16 @@ QUICK_ANSWER_CSS = """
 .quick-answer a{color:var(--gold-ink)}
 .system-link{margin:-6px 0 18px;font-size:.95rem} .system-link a{color:var(--gold-ink);font-weight:600}
 """
-CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS
+A11Y_CSS = """
+/* accessibility: links in running text are underlined, not marked by color alone */
+main p a:not([class]),main li a:not([class]),.crumbs a,footer p a:not(.btn){text-decoration:underline;text-underline-offset:2px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--gold);color:#14100a;padding:10px 14px;border-radius:10px;font-weight:700}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+"""
+# Cinzel is served from our own domain (docs/assets/fonts), so no visitor data goes to Google Fonts.
+FONT_CSS = (ASSETS / "fonts" / "fonts.css").read_text(encoding="utf-8").replace("url(", "url(fonts/")
+CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS + A11Y_CSS + FONT_CSS
 CSS_VERSION = hashlib.md5(CSS.encode('utf-8')).hexdigest()[:8]
 
 if __name__ == "__main__":
