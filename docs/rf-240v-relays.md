@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/rf-240v-relays.csv
 
 ## Quick answer
 
-Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,405 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,413 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,405 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
+- Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,413 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 - Best Budget: [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (38 reviews). A 30 A relay that learns several remotes, with the longest listed range of the three.
-- Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (533 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
+- Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (535 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
 
 We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V rating at 30 A, and scored them on rating, review volume, and features: an outdoor-rated box, remotes in the box, and switchable operating modes. 240 V work belongs with a licensed electrician or under your local code.
 
@@ -22,8 +22,8 @@ We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V ra
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2405 | 87 | Best Overall |
-| 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 533 | 84 | Best Outdoor |
+| 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2413 | 87 | Best Overall |
+| 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 535 | 84 | Best Outdoor |
 | 3 | [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 38 | 69 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 DieseRC 433MHz Wireless Remote Control Switch, AC 110-240V 30A Relay Receiver with 2 Transmitters for Water Pumps and Appliances
 
-Price $15.99, 4.5 stars from 2405 Amazon reviews, score 87.
+Price $15.99, 4.5 stars from 2413 Amazon reviews, score 87.
 
 A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/rf-240v-relays.html#B098RSF6X3
 
 DieseRC IP65 Waterproof Wireless Remote Control Switch, 30A, AC 110V 240V
 
-Price $19.99, 4.2 stars from 533 Amazon reviews, score 84.
+Price $19.99, 4.2 stars from 535 Amazon reviews, score 84.
 
 The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
 
@@ -127,6 +127,7 @@ Only through an RF bridge that learns 433 MHz codes, such as a SONOFF RF Bridge 
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Published with 3 picks.
 
 ---

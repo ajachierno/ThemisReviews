@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-23",
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 112 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 116 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "TempPro TempAir 500 FT (3 sensors)",
     "price": 29.99,
     "rating": 4.2,
-    "reviews_count": 112,
+    "reviews_count": 116,
     "reason": "The three-sensor version, with alerts and ±0.5°F stated accuracy.",
     "amazon_url": "https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Geevon Indoor/outdoor thermometer (3 sensors)",
     "price": 23.99,
     "rating": 4.3,
-    "reviews_count": 2885,
+    "reviews_count": 2900,
     "reason": "A 433 MHz display kit that shows four locations at once, with max/min and alarms.",
     "amazon_url": "https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,7 +66,7 @@
    "asin": "B0DQPT4BP1",
    "name": "TempPro TempAir 500 FT (3 sensors)",
    "price": 29.99,
-   "why": "Highest score on the page (90): 4.2 stars from 112 reviews, $29.99.",
+   "why": "Highest score on the page (90): 4.2 stars from 116 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,7 +74,7 @@
    "asin": "B09R1TP7HF",
    "name": "Geevon Indoor/outdoor thermometer (3 sensors)",
    "price": 23.99,
-   "why": "Highest score of the picks that fit this award (89): 4.3 stars from 2,885 reviews, $23.99.",
+   "why": "Highest score of the picks that fit this award (89): 4.3 stars from 2,900 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 112,
+   "reviews_count": 116,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -101,7 +101,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "800+ bought in past month",
    "verdict": "The three-sensor version, with alerts and ±0.5°F stated accuracy.",
    "pros": [
     "3 waterproof sensors",
@@ -109,7 +109,7 @@
     "Out-of-range alerts on the display"
    ],
    "cons": [
-    "Only 112 reviews",
+    "Only 116 reviews",
     "$29.99",
     "Frequency isn't stated"
    ],
@@ -139,7 +139,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2885,
+   "reviews_count": 2900,
    "score": 89,
    "awards": [
     "Best Multi-Room Kit"
@@ -151,13 +151,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A 433 MHz display kit that shows four locations at once, with max/min and alarms.",
    "pros": [
     "3 sensors included",
     "433 MHz stated in the listing",
     "Max/min and alarm functions",
-    "2,885 reviews"
+    "2,900 reviews"
    ],
    "cons": [
     "200 ft. range",
@@ -190,7 +190,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 36367,
+   "reviews_count": 36376,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -204,7 +204,7 @@
    "verdict": "The most popular indoor-outdoor thermometer, with a long 500 ft. range.",
    "pros": [
     "500 ft. range",
-    "36,367 reviews, 10K+ bought in the past month",
+    "36,376 reviews, 10K+ bought in the past month",
     "Min/max records and trend arrows",
     "$18.99"
    ],
@@ -239,7 +239,7 @@
    "price": 20.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2410,
+   "reviews_count": 2412,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -249,12 +249,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A weather-resistant replacement sensor for a long list of La Crosse stations.",
    "pros": [
     "330 ft. range",
     "-40°F to 140°F",
-    "3K+ bought in the past month, sold by Amazon"
+    "2K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
     "Only works with the station models it lists",
@@ -287,7 +287,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 12162,
+   "reviews_count": 12172,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -300,7 +300,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "The replacement sensor for most AcuRite weather stations, with an A-B-C channel switch.",
    "pros": [
-    "4.6 stars from 12,162 reviews",
+    "4.6 stars from 12,172 reviews",
     "A-B-C channel switch",
     "Sold by Amazon"
    ],
@@ -343,6 +343,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [

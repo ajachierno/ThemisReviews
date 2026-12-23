@@ -14,7 +14,7 @@
  },
  "product_type": "Air quality monitors",
  "data_captured": "2026-12-23",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the SONOFF AirGuard CO2 SAWF-08P at $49.90, rated 4.3 stars from 222 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the SONOFF AirGuard CO2 SAWF-08P at $49.90, rated 4.3 stars from 229 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best for CO2",
@@ -42,7 +42,7 @@
     "name": "SONOFF AirGuard CO2 SAWF-08P",
     "price": 49.9,
     "rating": 4.3,
-    "reviews_count": 222,
+    "reviews_count": 229,
     "reason": "A real NDIR CO2 meter that shows up in Apple Home, Google Home, and Home Assistant.",
     "amazon_url": "https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "SONOFF SAWF-07P",
     "price": 39.9,
     "rating": 3.8,
-    "reviews_count": 222,
+    "reviews_count": 226,
     "reason": "A particle monitor for smoke and cooking, with Matter.",
     "amazon_url": "https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1"
    }
@@ -65,7 +65,7 @@
    "asin": "B0G2WDPB29",
    "name": "SONOFF AirGuard CO2 SAWF-08P",
    "price": 49.9,
-   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 222 reviews, $49.90.",
+   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 229 reviews, $49.90.",
    "amazon_url": "https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -73,7 +73,7 @@
    "asin": "B0G2W4FVQF",
    "name": "SONOFF SAWF-07P",
    "price": 39.9,
-   "why": "Highest score of the picks that fit this award (79): 3.8 stars from 222 reviews, $39.90.",
+   "why": "Highest score of the picks that fit this award (79): 3.8 stars from 226 reviews, $39.90.",
    "amazon_url": "https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -88,7 +88,7 @@
    "price": 49.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 222,
+   "reviews_count": 229,
    "score": 86,
    "awards": [
     "Best for CO2"
@@ -144,7 +144,7 @@
    "price": 39.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 222,
+   "reviews_count": 226,
    "score": 79,
    "awards": [
     "Best for Particles"
@@ -212,6 +212,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

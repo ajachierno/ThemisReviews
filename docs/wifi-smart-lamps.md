@@ -1,4 +1,4 @@
-# The 10 Best Smart Floor Lamps
+# The Best Smart Floor Lamps
 
 Wi-Fi floor lamps with color effects and voice control, ranked.
 
@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-lamps.csv
 Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (508 reviews). A soft glowing lantern that looks good switched off.
-- Best Budget: [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1), $34.99, 4.3 stars (296 reviews). A bright 1,500 lm color corner lamp.
+- Best Budget: [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1), $33.24, 4.2 stars (1,268 reviews). A budget RGBIC corner lamp with a heavy anti-tip base.
 - Most Popular: [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1), $72.99, 4.4 stars (12,560 reviews). The best-selling color corner lamp, for mood lighting behind a TV or desk.
 
 We pulled the smart floor lamps on Amazon and scored them on rating, review volume, and features: brightness, RGBIC effects, and Alexa, Google, and Matter support.
@@ -26,12 +26,11 @@ We pulled the smart floor lamps on Amazon and scored them on rating, review volu
 | 2 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.6 | 1643 | 96 |  |
 | 3 | [Govee Floor Lamp 3 Lite](https://www.amazon.com/dp/B0GQXN36K5?tag=themisreviews-20&linkCode=ll1) | $84.98 | 4.5 | 269 | 96 |  |
 | 4 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 815 | 91 |  |
-| 5 | [Ailofy Corner Floor Lamp (1,500 lm)](https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 296 | 86 | Best Budget |
-| 6 | [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.4 | 12560 | 81 | Most Popular |
-| 7 | [YHW Smart RGB Floor Lamp (2,000 lm)](https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1) | $53.99 | 4.2 | 2314 | 80 |  |
-| 8 | [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1) | $33.24 | 4.2 | 1268 | 79 |  |
-| 9 | [YHW Linen Shade Smart Floor Lamp](https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1) | $41.99 | 4.3 | 440 | 75 |  |
-| 10 | [Tintlight Smart Floor Lamp with E26 Bulb](https://www.amazon.com/dp/B0BVPR7X3G?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 336 | 73 |  |
+| 5 | [Govee RGBIC Floor Lamp](https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.4 | 12560 | 81 | Most Popular |
+| 6 | [YHW Smart RGB Floor Lamp (2,000 lm)](https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1) | $53.99 | 4.2 | 2314 | 80 |  |
+| 7 | [Lanmonlily Corner Floor Lamp (RGBICW)](https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1) | $33.24 | 4.2 | 1268 | 79 | Best Budget |
+| 8 | [YHW Linen Shade Smart Floor Lamp](https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1) | $41.99 | 4.3 | 440 | 75 |  |
+| 9 | [Tintlight Smart Floor Lamp with E26 Bulb](https://www.amazon.com/dp/B0BVPR7X3G?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 336 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -143,34 +142,7 @@ Specs: style: Tree, 3 rotating heads; brightness: 1,500 lm (500 per head); color
 Buy on Amazon: https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-lamps.html#B0F43M9KWW
 
-### 5. Ailofy Corner Floor Lamp (1,500 lm) (Best Budget)
-
-Corner Floor Lamp, 1500 lm RGBW, Works with Alexa and Google Assistant, Music Sync, App Control, Silver Grey
-
-Price $34.99, 4.3 stars from 296 Amazon reviews, score 86.
-
-A bright 1,500 lm color corner lamp.
-
-Works with: Amazon Alexa, Google Home (Ailofy app)
-
-Pros:
-
-- $34.99
-- 1,500 lm
-- Alexa and Google
-
-Cons:
-
-- Only 296 reviews
-- Lesser-known brand
-- No Matter
-
-Specs: style: Corner pole; brightness: 1,500 lm; color: RGBW; extras: Music sync, 30+ scenes
-
-Buy on Amazon: https://www.amazon.com/dp/B0DNMV22L2?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-smart-lamps.html#B0DNMV22L2
-
-### 6. Govee RGBIC Floor Lamp (Most Popular)
+### 5. Govee RGBIC Floor Lamp (Most Popular)
 
 Govee RGBIC Floor Lamp, 1000lm LED Corner Lamp
 
@@ -197,7 +169,7 @@ Specs: style: Corner pole; brightness: 1,000 lm; color: RGBIC; extras: Music syn
 Buy on Amazon: https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-lamps.html#B0BLSGHRXB
 
-### 7. YHW Smart RGB Floor Lamp (2,000 lm)
+### 6. YHW Smart RGB Floor Lamp (2,000 lm)
 
 YHW Smart RGB LED Floor Lamp, Wi-Fi, Works with Alexa and Google Home, 2000 lm Dimmable Torchiere with Remote, Black
 
@@ -224,7 +196,7 @@ Specs: style: Standing pole; brightness: 2,000 lm; color: RGB + 2,700K–6,500K;
 Buy on Amazon: https://www.amazon.com/dp/B09W8WLQ19?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-lamps.html#B09W8WLQ19
 
-### 8. Lanmonlily Corner Floor Lamp (RGBICW)
+### 7. Lanmonlily Corner Floor Lamp (RGBICW) (Best Budget)
 
 Corner Floor Lamp, Alexa Compatible, RGBICW, Music Sync
 
@@ -251,7 +223,7 @@ Specs: style: Corner pole; brightness: Not stated in bullets; color: RGBICW; ext
 Buy on Amazon: https://www.amazon.com/dp/B0DB1739S4?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-lamps.html#B0DB1739S4
 
-### 9. YHW Linen Shade Smart Floor Lamp
+### 8. YHW Linen Shade Smart Floor Lamp
 
 YHW Smart Floor Lamp with White Linen Shade, Wi-Fi, Works with Alexa and Google, Color Changing, Dimmable, with Remote
 
@@ -278,7 +250,7 @@ Specs: style: Classic shade; brightness: Not stated in bullets; color: Color + 2
 Buy on Amazon: https://www.amazon.com/dp/B0C7784CT8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-smart-lamps.html#B0C7784CT8
 
-### 10. Tintlight Smart Floor Lamp with E26 Bulb
+### 9. Tintlight Smart Floor Lamp with E26 Bulb
 
 Smart Floor Lamp, Wi-Fi, Works with Alexa and Google Home, Color Changing, Stepless Dimmable, with Remote, Black
 
@@ -321,7 +293,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
-- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon. Dropped Ailofy Corner Floor Lamp (1,500 lm). New Best Budget: Lanmonlily Corner Floor Lamp (RGBICW).
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

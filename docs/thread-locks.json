@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,408 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,413 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "ULTRALOQ Bolt SE",
     "price": 79.99,
     "rating": 4.3,
-    "reviews_count": 10408,
+    "reviews_count": 10413,
     "reason": "The best-selling Thread lock, with every unlock method and no separate bridge.",
     "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 79.99,
-   "why": "Highest score on the page (81): 4.3 stars from 10,408 reviews, $79.99.",
+   "why": "Highest score on the page (81): 4.3 stars from 10,413 reviews, $79.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 10408,
+   "reviews_count": 10413,
    "score": 81,
    "awards": [
     "Best Overall"
@@ -112,7 +112,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "The best-selling Thread lock, with every unlock method and no separate bridge.",
    "pros": [
-    "10,408 reviews",
+    "10,413 reviews",
     "Fingerprint and keypad",
     "$79.99"
    ],
@@ -247,68 +247,14 @@
   },
   {
    "rank": 4,
-   "asin": "B0G3CPVSZW",
-   "name": "Kwikset Aura Reach Smart Lock, Matter over Thread and Bluetooth Keyless Entry Deadbolt, Satin Nickel",
-   "brand": "Kwikset",
-   "model": "Aura Reach",
-   "price": 129.0,
-   "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 98,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Kwikset app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A BHMA-certified Kwikset that wakes as you approach and can unlock by geofence.",
-   "pros": [
-    "BHMA certified",
-    "Geofence auto-unlock",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "3.6 stars",
-    "Only 98 reviews",
-    "$129.00"
-   ],
-   "specs": {
-    "type": "Keypad deadbolt",
-    "unlock": "Code, app, geofence auto-unlock",
-    "extras": "Thread and Bluetooth, BHMA certified"
-   },
-   "features": {
-    "hands_free": true,
-    "fingerprint": false,
-    "keypad": true,
-    "retrofit": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71YZ4WvKEBL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-locks.html#B0G3CPVSZW"
-  },
-  {
-   "rank": 5,
    "asin": "B0H1LG78QW",
    "name": "ULTRALOQ Bolt Mission UWB Smart Lock,Matter Over Thread,Approach to Unlock",
    "brand": "ULTRALOQ",
    "model": "Bolt Mission (UWB)",
-   "price": 249.99,
+   "price": 254.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1353,
+   "reviews_count": 1374,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -334,8 +280,8 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$249.99",
-    "Only 1,353 reviews",
+    "$254.99",
+    "Only 1,374 reviews",
     "4.2 stars"
    ],
    "specs": {
@@ -354,6 +300,60 @@
    "page_url": "https://themisreviews.com/thread-locks.html#B0H1LG78QW"
   },
   {
+   "rank": 5,
+   "asin": "B0G3CPVSZW",
+   "name": "Kwikset Aura Reach Smart Lock, Matter over Thread and Bluetooth Keyless Entry Deadbolt, Satin Nickel",
+   "brand": "Kwikset",
+   "model": "Aura Reach",
+   "price": 129.0,
+   "currency": "USD",
+   "rating": 3.5,
+   "reviews_count": 102,
+   "score": 74,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Kwikset app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A BHMA-certified Kwikset that wakes as you approach and can unlock by geofence.",
+   "pros": [
+    "BHMA certified",
+    "Geofence auto-unlock",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "3.5 stars",
+    "Only 102 reviews",
+    "$129.00"
+   ],
+   "specs": {
+    "type": "Keypad deadbolt",
+    "unlock": "Code, app, geofence auto-unlock",
+    "extras": "Thread and Bluetooth, BHMA certified"
+   },
+   "features": {
+    "hands_free": true,
+    "fingerprint": false,
+    "keypad": true,
+    "retrofit": false
+   },
+   "image": "https://m.media-amazon.com/images/I/71YZ4WvKEBL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-locks.html#B0G3CPVSZW"
+  },
+  {
    "rank": 6,
    "asin": "B0GZWVC674",
    "name": "Schlage Sense Pro UWB Smart Deadbolt Lock, Hands-Free Unlock, Matte Black",
@@ -362,7 +362,7 @@
    "price": 341.54,
    "currency": "USD",
    "rating": 3.4,
-   "reviews_count": 78,
+   "reviews_count": 79,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -416,7 +416,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 94,
+   "reviews_count": 97,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -443,7 +443,7 @@
    ],
    "cons": [
     "3.9 stars",
-    "Only 94 reviews",
+    "Only 97 reviews",
     "Apple features need a Thread Apple hub"
    ],
    "specs": {
@@ -470,7 +470,7 @@
    "price": 159.0,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 326,
+   "reviews_count": 327,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -524,7 +524,7 @@
    "price": 349.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 179,
+   "reviews_count": 180,
    "score": 65,
    "awards": [],
    "works_with": [

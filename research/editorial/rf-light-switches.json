@@ -132,7 +132,7 @@
         "15 A receiver",
         "Dynamic codes prevent interference between kits",
         "Weatherproof receiver for attics and outdoors",
-        "1K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "Listed range is 100 ft, shorter than Thinkbee",
@@ -162,7 +162,7 @@
       "verdict": "One of the cheapest well-reviewed kits. Fine for a closet, attic, or a fixture with a pull chain.",
       "pros": [
         "$12.99",
-        "2,107 reviews, 500+ bought in the past month",
+        "2,113 reviews, 500+ bought in the past month",
         "Expandable with more switches, remotes, and receivers of the same model"
       ],
       "cons": [
@@ -198,7 +198,7 @@
       ],
       "cons": [
         "Needs a neutral at the receiver",
-        "Only 2,510 reviews",
+        "Only 83 reviews",
         "Frequency isn't listed"
       ]
     },
@@ -258,7 +258,7 @@
         "Magnetic switch works on the wall or in your hand",
         "Fits standard and multi-gang wallplates",
         "Rated 15 A / 1,875 W",
-        "4.7 stars, 500+ bought in the past month"
+        "4.7 stars, 400+ bought in the past month"
       ],
       "cons": [
         "Review count is shared with the 3-way version",
@@ -331,15 +331,15 @@
       ]
     },
     {
-      "asin": "B0FLX42ZV4",
-      "brand": "DieseRC",
-      "model": "Wireless switch kit with receiver",
+      "asin": "B0CZKYMVPR",
+      "brand": "treewell",
+      "model": "Detachable wireless switch kit, 200 ft",
       "systems": [],
       "specs": {
-        "in_box": "Remote transmitter + receiver",
-        "range": "Not listed",
-        "load": "10 A relay",
-        "frequency": "433 MHz",
+        "in_box": "Switch + receiver",
+        "range": "200 ft",
+        "load": "10 A, 200 W LED, 1,000 W tungsten",
+        "frequency": "Not listed",
         "power": "Battery",
         "neutral": "Not stated in listing"
       },
@@ -349,16 +349,17 @@
         "rolling_code": false,
         "no_battery": false
       },
-      "verdict": "A general-purpose 433 MHz relay kit with momentary, toggle, and latched modes. Useful for tinkerers and non-lighting jobs.",
+      "verdict": "A low-cost kit with twice the listed range of the DEWENWILS and SURAIELEC kits. The switch lifts off its plate, so it works as a handheld remote too.",
       "pros": [
-        "Lists 433 MHz, which makes it a candidate for RF bridges and rtl_433",
-        "Three programmable modes: momentary, toggle, latched",
-        "Wide 90 to 250 V input"
+        "$9.99",
+        "4.5 stars from 349 reviews",
+        "Listed range up to 200 ft",
+        "Expandable for wireless 3-way and 4-way setups"
       ],
       "cons": [
-        "The transmitter is a remote, not a wall-style switch",
-        "Spec table lists 220 V",
-        "Only 27 reviews"
+        "Rated for only 200 W of LED",
+        "Only pairs with more treewell kits",
+        "Frequency isn't listed"
       ]
     },
     {

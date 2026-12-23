@@ -2,7 +2,7 @@
 
 Matter-over-Thread shade motors and motorized shades, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Thread; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Thread; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-blinds.html  
 Data (JSON): https://themisreviews.com/thread-blinds.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/thread-blinds.csv
 
 ## Quick answer
 
-Our top pick is the Eve MotionBlinds Upgrade Kit at $179.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Eve MotionBlinds Upgrade Kit at $179.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1), $179.95, 4.4 stars (47 reviews). The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.
 - Best Budget Kit: [TeFei Matter blinds motor kit (Home Assistant)](https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1), $112.28, 4.3 stars (9 reviews). TeFei's kit that also names Home Assistant, with a remote and an optional 5 V power supply.

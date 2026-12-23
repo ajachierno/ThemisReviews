@@ -53,16 +53,6 @@
       },
       "asin": "B0G1SCJ18P",
       "why": "Highest score on the page (74): 4.6 stars from 10 reviews, $899.00."
-    },
-    {
-      "label": "Best for Hills",
-      "kind": "premium",
-      "rule": {
-        "type": "feature",
-        "key": "awd"
-      },
-      "asin": "B0GS1933S1",
-      "why": "Highest score of the picks that fit this award (69): 4.5 stars from 20 reviews, $1,399.98."
     }
   ],
   "products": [
@@ -134,41 +124,6 @@
       "price": 899.0,
       "rating": 4.6,
       "reviews_count": 10,
-      "bought": "50+ bought in past month"
-    },
-    {
-      "asin": "B0GS1933S1",
-      "brand": "Roborock",
-      "model": "RockMow X115H",
-      "systems": [],
-      "systems_label": "Roborock app",
-      "specs": {
-        "area": "0.37 acre",
-        "nav": "Full-band RTK + quad vision",
-        "drive": "4WD"
-      },
-      "features": {
-        "big_yard": false,
-        "lidar": false,
-        "awd": true,
-        "rating": true
-      },
-      "verdict": "Roborock's 4WD mower for bumpy, sloped lawns.",
-      "pros": [
-        "4WD",
-        "Four cameras",
-        "4.5 stars"
-      ],
-      "cons": [
-        "$1,399.98",
-        "Only 20 reviews",
-        "0.37 acre"
-      ],
-      "name": "roborock RockMow X115H Wire-Free 4WD Robot Lawn Mower, RTK and Quad-Vision Navigation, 80% Slope, 0.37 Acre",
-      "image": "https://m.media-amazon.com/images/I/51babMMeURL._AC_SL1500_.jpg",
-      "price": 1399.98,
-      "rating": 4.5,
-      "reviews_count": 20,
       "bought": "50+ bought in past month"
     }
   ],

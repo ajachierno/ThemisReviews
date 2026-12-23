@@ -2,7 +2,7 @@
 
 Motorized shades, blind kits, and curtain tracks with app and voice control, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-blinds.html  
 Data (JSON): https://themisreviews.com/wifi-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $139.99, rated 4.4 stars from 838 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini at $139.99, rated 4.4 stars from 843 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (838 reviews). The easiest way to automate the horizontal blinds you already own.
+- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (843 reviews). The easiest way to automate the horizontal blinds you already own.
 - Best Budget Motor: [Sortfle Wi-Fi tubular motor (1.5")](https://www.amazon.com/dp/B0CSFCCQC6?tag=themisreviews-20&linkCode=ll1), $79.88, 5.0 stars (9 reviews). A Wi-Fi roller motor that also takes a 433 MHz remote.
 
 We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them on rating, review volume, and features. Several popular shades use a radio remote plus a Wi-Fi hub; the table shows which.
@@ -21,11 +21,11 @@ We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.4 | 838 | 85 | Best Overall |
-| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $260.99 | 4.2 | 76 | 84 |  |
-| 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.5 | 45 | 84 |  |
+| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.4 | 843 | 85 | Best Overall |
+| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $260.99 | 4.2 | 79 | 84 |  |
+| 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.5 | 47 | 84 |  |
 | 4 | [Sortfle Wi-Fi tubular motor (1.5")](https://www.amazon.com/dp/B0CSFCCQC6?tag=themisreviews-20&linkCode=ll1) | $79.88 | 5.0 | 9 | 76 | Best Budget Motor |
-| 5 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.6 | 34 | 74 |  |
+| 5 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.6 | 35 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Blind Tilt Motorized Blinds Kit 3-Pack, Solar Powered, 2.4 GHz Wi-Fi Remote, Alexa, Google Home, Siri
 
-Price $139.99, 4.4 stars from 838 Amazon reviews, score 85. 800+ bought in past month.
+Price $139.99, 4.4 stars from 843 Amazon reviews, score 85. 800+ bought in past month.
 
 The easiest way to automate the horizontal blinds you already own.
 
@@ -43,7 +43,7 @@ Pros:
 
 - Hub included
 - Solar charging
-- 838 reviews
+- 843 reviews
 
 Cons:
 
@@ -60,7 +60,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0BNHQJ95L
 
 Remac M1 Motorized Smart Electric Curtain Track with Remote 66"-114"
 
-Price $260.99, 4.2 stars from 76 Amazon reviews, score 84. 200+ bought in past month.
+Price $260.99, 4.2 stars from 79 Amazon reviews, score 84. 200+ bought in past month.
 
 A Matter curtain track that adds straight to Apple Home, Alexa, or Google.
 
@@ -76,7 +76,7 @@ Pros:
 Cons:
 
 - $260.99
-- Only 76 reviews
+- Only 79 reviews
 - Replaces your curtain rod
 
 Specs: type: Motorized curtain track; power: Wired; hub: None (Matter over Wi-Fi)
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0FX9BVZNW
 
 M1 Pro Matter Smart Motorized Curtain Track Ceiling & Wall Mounted 66"-114"
 
-Price $286.99, 4.5 stars from 45 Amazon reviews, score 84. 100+ bought in past month.
+Price $286.99, 4.5 stars from 47 Amazon reviews, score 84. 50+ bought in past month.
 
 The Pro version mounts on the ceiling or wall for patio doors and wide windows.
 
@@ -102,7 +102,7 @@ Pros:
 
 Cons:
 
-- Only 45 reviews
+- Only 47 reviews
 - $286.99
 - 2.4 GHz Wi-Fi
 
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0CSFCCQC6
 
 SmartShade Driver, Remote Control & WiFi Dongle, White
 
-Price $99.00, 3.6 stars from 34 Amazon reviews, score 74. 100+ bought in past month.
+Price $99.00, 3.6 stars from 35 Amazon reviews, score 74. 100+ bought in past month.
 
 Motorizes beaded-chain roller and zebra shades without replacing them.
 
@@ -156,7 +156,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars from 34 reviews
+- 3.6 stars from 35 reviews
 - Shades up to 6.6 lb
 - Dongle must stay plugged in
 
@@ -181,6 +181,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: New Best Budget Motor: Sortfle Wi-Fi tubular motor (1.5"). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

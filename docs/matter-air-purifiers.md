@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier Table at $161.99, rated 4.4 stars from 359 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the SwitchBot Air Purifier Table at $161.99, rated 4.4 stars from 361 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1), $161.99, 4.4 stars (359 reviews). Same purifier, built into a side table with a lamp and wireless charger.
+- Best Overall: [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1), $161.99, 4.4 stars (361 reviews). Same purifier, built into a side table with a lamp and wireless charger.
 
 We pulled the air purifiers on Amazon whose listings name Matter or HomeKit support and scored them on rating, review volume, and features.
 
@@ -20,8 +20,8 @@ We pulled the air purifiers on Amazon whose listings name Matter or HomeKit supp
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1) | $161.99 | 4.4 | 359 | 95 | Best Overall |
-| 2 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.5 | 758 | 88 |  |
+| 1 | [SwitchBot Air Purifier Table](https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1) | $161.99 | 4.4 | 361 | 95 | Best Overall |
+| 2 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.5 | 764 | 88 |  |
 | 3 | [xCREAS Matter air purifier (H13)](https://www.amazon.com/dp/B0FNR95V9T?tag=themisreviews-20&linkCode=ll1) | $89.99 | 3.5 | 6 | 53 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Air Purifier Table for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode
 
-Price $161.99, 4.4 stars from 359 Amazon reviews, score 95. 100+ bought in past month.
+Price $161.99, 4.4 stars from 361 Amazon reviews, score 95. 100+ bought in past month.
 
 Same purifier, built into a side table with a lamp and wireless charger.
 
@@ -45,7 +45,7 @@ Pros:
 Cons:
 
 - $161.99
-- Only 359 reviews
+- Only 361 reviews
 - Big footprint
 
 Specs: coverage: Up to 3,620 sq. ft.; filter: HEPA, washable pre-filter; app: SwitchBot
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/matter-air-purifiers.html#B0DG5S291H
 
 SwitchBot Air Purifier for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode
 
-Price $80.99, 4.5 stars from 758 Amazon reviews, score 88. 600+ bought in past month.
+Price $80.99, 4.5 stars from 764 Amazon reviews, score 88. 600+ bought in past month.
 
 The Matter purifier to get: native in Apple Home, Alexa, and Google.
 
@@ -123,6 +123,7 @@ Replacement filters usually run $15 to $60 and last 6 to 12 months. Check the fi
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

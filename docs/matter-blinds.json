@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Blinds and shades",
- "data_captured": "2026-12-17",
- "updated": "2026-12-17",
+ "data_captured": "2026-12-23",
+ "updated": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-17",
-  "lead": "Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 17, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -413,61 +413,6 @@
    "image": "https://m.media-amazon.com/images/I/51dgyU54BrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GSR94QV1?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-blinds.html#B0GSR94QV1"
-  },
-  {
-   "rank": 7,
-   "asin": "B0CQ1V35ZD",
-   "name": "Yoolax Smart Blinds, Works with Matter, Alexa, Apple Home, Google Assistant",
-   "brand": "Yoolax",
-   "model": "Smart Blinds (Matter)",
-   "price": 239.0,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 1,
-   "score": 52,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Complete made-to-measure shades with a Matter motor.",
-   "pros": [
-    "Custom sizes",
-    "Names Home Assistant",
-    "Remote included"
-   ],
-   "cons": [
-    "$239",
-    "Only 1 reviews",
-    "Power source isn't in the bullets"
-   ],
-   "specs": {
-    "type": "Complete roller shade",
-    "radio": "Matter",
-    "power": "Not stated in bullets",
-    "extras": "Remote included"
-   },
-   "features": {
-    "complete": true,
-    "thread": false,
-    "rechargeable": false,
-    "no_extra": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71yD41ixfmL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CQ1V35ZD?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-blinds.html#B0CQ1V35ZD"
   }
  ],
  "avoid": [],
@@ -486,6 +431,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Dropped Yoolax Smart Blinds (Matter)."
+   ]
+  },
   {
    "date": "2026-12-17",
    "notes": [

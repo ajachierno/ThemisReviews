@@ -2,7 +2,7 @@
 
 Wire-free and boundary-wire robot mowers with app control, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-mowers.html  
 Data (JSON): https://themisreviews.com/wifi-robot-mowers.json  
@@ -10,10 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-robot-mowers.csv
 
 ## Quick answer
 
-Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $899.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $899.
-- Best for Hills: [Roborock RockMow X115H](https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1), $1,399.98, 4.5 stars (20 reviews). Roborock's 4WD mower for bumpy, sloped lawns.
 
 We pulled the robot lawn mowers on Amazon and scored them on rating, review volume, and features: wire-free navigation, lawn size, and all-wheel drive.
 
@@ -22,8 +21,7 @@ We pulled the robot lawn mowers on Amazon and scored them on rating, review volu
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $899.00 | 4.6 | 10 | 74 | Best Overall |
-| 2 | [Roborock RockMow X115H](https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1) | $1,399.98 | 4.5 | 20 | 69 | Best for Hills |
-| 3 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 84 | 63 |  |
+| 2 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 84 | 63 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -52,32 +50,7 @@ Specs: area: Up to 0.75 acre; nav: 360° 3D LiDAR; drive: 2WD
 Buy on Amazon: https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-robot-mowers.html#B0G1SCJ18P
 
-### 2. Roborock RockMow X115H (Best for Hills)
-
-roborock RockMow X115H Wire-Free 4WD Robot Lawn Mower, RTK and Quad-Vision Navigation, 80% Slope, 0.37 Acre
-
-Price $1,399.98, 4.5 stars from 20 Amazon reviews, score 69. 50+ bought in past month.
-
-Roborock's 4WD mower for bumpy, sloped lawns.
-
-Pros:
-
-- 4WD
-- Four cameras
-- 4.5 stars
-
-Cons:
-
-- $1,399.98
-- Only 20 reviews
-- 0.37 acre
-
-Specs: area: 0.37 acre; nav: Full-band RTK + quad vision; drive: 4WD
-
-Buy on Amazon: https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-robot-mowers.html#B0GS1933S1
-
-### 3. ECOVACS Goat O1000 RTK
+### 2. ECOVACS Goat O1000 RTK
 
 ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre
 
@@ -118,6 +91,7 @@ Robot mowers have lift and obstacle sensors and stop the blades, but keep kids a
 
 ## What changed
 
+- 2026-12-23: Dropped Roborock RockMow X115H.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

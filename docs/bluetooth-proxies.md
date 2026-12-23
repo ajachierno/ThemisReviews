@@ -2,7 +2,7 @@
 
 ESP32 boards that extend Home Assistant's Bluetooth range, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Bluetooth; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-proxies.html  
 Data (JSON): https://themisreviews.com/bluetooth-proxies.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-proxies.csv
 
 ## Quick answer
 
-Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $16.99, rated 4.7 stars from 600 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $16.99, rated 4.7 stars from 600 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [ELEGOO ESP-32 dev boards (3-pack)](https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1), $16.99, 4.7 stars (600 reviews). Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.
 - Best Budget: [Aitrip ESP-WROOM-32 board](https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1), $16.99, 4.4 stars (1,300 reviews). The most-reviewed generic ESP32 board here.
@@ -26,7 +26,7 @@ We pulled the ESP32 boards on Amazon that work as ESPHome Bluetooth proxies and 
 | 2 | [M5Stack ATOM Lite](https://www.amazon.com/dp/B0D6LDXRJ4?tag=themisreviews-20&linkCode=ll1) | $15.10 | 4.4 | 92 | 84 |  |
 | 3 | [M5Stack ATOMS3 Lite](https://www.amazon.com/dp/B0D6S1LD1G?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.9 | 54 | 78 |  |
 | 4 | [Aitrip ESP-WROOM-32 board](https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.4 | 1300 | 77 | Best Budget |
-| 5 | [Seeed Studio XIAO ESP32C3 (pre-soldered)](https://www.amazon.com/dp/B0DRNSV5CS?tag=themisreviews-20&linkCode=ll1) | $9.90 | 4.7 | 425 | 76 |  |
+| 5 | [Seeed Studio XIAO ESP32C3 (pre-soldered)](https://www.amazon.com/dp/B0DRNSV5CS?tag=themisreviews-20&linkCode=ll1) | $9.90 | 4.7 | 431 | 76 |  |
 | 6 | [Seeed Studio XIAO ESP32C6](https://www.amazon.com/dp/B0D2NKVB34?tag=themisreviews-20&linkCode=ll1) | $11.90 | 4.7 | 187 | 76 |  |
 | 7 | [XKD ESP32-DevKitC-32 (6-pack)](https://www.amazon.com/dp/B0DSZBH9N9?tag=themisreviews-20&linkCode=ll1) | $29.96 | 4.3 | 91 | 76 |  |
 | 8 | [UeeKKoo ESP32-S3 PoE Ethernet board](https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1) | $30.71 | 4.7 | 54 | 75 | Best Ethernet (PoE) |
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/bluetooth-proxies.html#B08D5ZD528
 
 Seeed Studio XIAO ESP32C3 Mini Board with Wi-Fi and BLE, Pre-Soldered Headers
 
-Price $9.90, 4.7 stars from 425 Amazon reviews, score 76. 500+ bought in past month.
+Price $9.90, 4.7 stars from 431 Amazon reviews, score 76. 500+ bought in past month.
 
 The cheapest board here, with an external antenna connector for extra range.
 
@@ -323,6 +323,7 @@ Ethernet is more reliable because the ESP32 uses the same 2.4 GHz radio for Wi-F
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: New Best Overall: ELEGOO ESP-32 dev boards (3-pack). New Best Budget: Aitrip ESP-WROOM-32 board. Prices, ratings, and review counts refreshed from Amazon.

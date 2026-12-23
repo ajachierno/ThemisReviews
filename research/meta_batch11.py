@@ -111,7 +111,7 @@ PAGES = {
         "Wi-Fi tower fans with app and voice control, ranked.",
         "We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.",
         20000, TOWER_FAN_GUIDE),
-    "wifi-smart-lamps": _p("lamps", "Lamps", "lamp", "The 10 Best Smart Floor Lamps",
+    "wifi-smart-lamps": _p("lamps", "Lamps", "lamp", "The Best Smart Floor Lamps",
         "Wi-Fi floor lamps with color effects and voice control, ranked.",
         "We pulled the smart floor lamps on Amazon and scored them on rating, review volume, and features: brightness, RGBIC effects, and Alexa, Google, and Matter support.",
         20000, LAMP_GUIDE),

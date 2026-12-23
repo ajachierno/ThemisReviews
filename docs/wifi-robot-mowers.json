@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Robot lawn mowers",
- "data_captured": "2026-12-22",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-23",
+ "updated": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -46,16 +46,6 @@
     "reviews_count": 10,
     "reason": "LiDAR and three-quarter-acre coverage for $899.",
     "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best for Hills",
-    "asin": "B0GS1933S1",
-    "name": "Roborock RockMow X115H",
-    "price": 1399.98,
-    "rating": 4.5,
-    "reviews_count": 20,
-    "reason": "Roborock's 4WD mower for bumpy, sloped lawns.",
-    "amazon_url": "https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -68,14 +58,6 @@
    "price": 899.0,
    "why": "Highest score on the page (74): 4.6 stars from 10 reviews, $899.00.",
    "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best for Hills",
-   "asin": "B0GS1933S1",
-   "name": "Roborock RockMow X115H",
-   "price": 1399.98,
-   "why": "Highest score of the picks that fit this award (69): 4.5 stars from 20 reviews, $1,399.98.",
-   "amazon_url": "https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Robot mowers run in their makers' apps. None of these listings name Alexa, Google, Apple Home, or Home Assistant. All are wire-free.",
@@ -130,54 +112,6 @@
   },
   {
    "rank": 2,
-   "asin": "B0GS1933S1",
-   "name": "roborock RockMow X115H Wire-Free 4WD Robot Lawn Mower, RTK and Quad-Vision Navigation, 80% Slope, 0.37 Acre",
-   "brand": "Roborock",
-   "model": "RockMow X115H",
-   "price": 1399.98,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 20,
-   "score": 69,
-   "awards": [
-    "Best for Hills"
-   ],
-   "works_with": [],
-   "works_with_note": "Roborock app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Roborock's 4WD mower for bumpy, sloped lawns.",
-   "pros": [
-    "4WD",
-    "Four cameras",
-    "4.5 stars"
-   ],
-   "cons": [
-    "$1,399.98",
-    "Only 20 reviews",
-    "0.37 acre"
-   ],
-   "specs": {
-    "area": "0.37 acre",
-    "nav": "Full-band RTK + quad vision",
-    "drive": "4WD"
-   },
-   "features": {
-    "big_yard": false,
-    "lidar": false,
-    "awd": true,
-    "rating": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51babMMeURL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GS1933S1?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0GS1933S1"
-  },
-  {
-   "rank": 3,
    "asin": "B0GQMG6ZJ3",
    "name": "ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre",
    "brand": "ECOVACS",
@@ -239,6 +173,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Dropped Roborock RockMow X115H."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

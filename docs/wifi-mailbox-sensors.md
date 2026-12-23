@@ -2,7 +2,7 @@
 
 Sensors that alert your phone when the mail arrives, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mailbox-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-mailbox-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-mailbox-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Bistee WiFi Mail Chime at $32.99, rated 4.3 stars from 730 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the X-Sense Smart Mailbox Alarm at $29.98, rated 4.3 stars from 1,595 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1), $32.99, 4.3 stars (730 reviews). Three kinds of alerts so nobody misses the mail.
-- Best Long-Range: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.98, 4.3 stars (1,595 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
+- Best Overall: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.98, 4.3 stars (1,595 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
+- Best Long-Range: [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1), $36.99, 3.8 stars (54 reviews). A Tuya sensor that shares alerts with the whole family.
 
 We pulled the mailbox sensors on Amazon with app alerts and scored them on rating, review volume, and features: range, battery life, and smart home support.
 
@@ -21,40 +21,14 @@ We pulled the mailbox sensors on Amazon with app alerts and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Bistee WiFi Mail Chime](https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.3 | 730 | 87 | Best Overall |
-| 2 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.98 | 4.3 | 1595 | 76 | Best Long-Range |
-| 3 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 |  |
-| 4 | [Briidea WiFi Mailbox Alert with LoRa](https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1) | $38.99 | 3.0 | 35 | 65 |  |
-| 5 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 60 | 61 |  |
+| 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.98 | 4.3 | 1595 | 76 | Best Overall |
+| 2 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 | Best Long-Range |
+| 3 | [Briidea WiFi Mailbox Alert with LoRa](https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1) | $38.99 | 3.0 | 35 | 65 |  |
+| 4 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 60 | 61 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Bistee WiFi Mail Chime (Best Overall)
-
-WiFi Mail Chime, Smart Wireless Mailbox Chime Sensor Long Range
-
-Price $32.99, 4.3 stars from 730 Amazon reviews, score 87. 100+ bought in past month.
-
-Three kinds of alerts so nobody misses the mail.
-
-Pros:
-
-- App, light, and sound alerts
-- IP65
-- 730 reviews
-
-Cons:
-
-- 4.3 stars
-- $32.99
-- Range isn't stated in feet
-
-Specs: range: Long range; alerts: App push, LED, and chime; power: Battery; extras: IP65
-
-Buy on Amazon: https://www.amazon.com/dp/B0H25CFN1Y?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0H25CFN1Y
-
-### 2. X-Sense Smart Mailbox Alarm (Best Long-Range)
+### 1. X-Sense Smart Mailbox Alarm (Best Overall)
 
 X-Sense Smart Mailbox Alarm for Delivered Mail, APP Alerts
 
@@ -79,7 +53,7 @@ Specs: range: Long range to base station; alerts: App push, multi-user sharing; 
 Buy on Amazon: https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0CPLQ16K7
 
-### 3. Evernary Tuya Smart Mailbox Chime
+### 2. Evernary Tuya Smart Mailbox Chime (Best Long-Range)
 
 Evernary Tuya Wi-Fi Smart Mailbox Chime, 800ft Wireless Mailbox Alarm, 2.4GHz Wi-Fi
 
@@ -104,7 +78,7 @@ Specs: range: Up to 800 ft open air, 30–200 ft indoors; alerts: App and hub ch
 Buy on Amazon: https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0CL6431MV
 
-### 4. Briidea WiFi Mailbox Alert with LoRa
+### 3. Briidea WiFi Mailbox Alert with LoRa
 
 Briidea Wi-Fi Mailbox Alert with LoRa, Up to 1200ft Range, 2.4 and 5GHz Dual-Band Wi-Fi
 
@@ -129,7 +103,7 @@ Specs: range: Up to 1,200 ft (LoRa); alerts: App, chime, LED; power: Battery; ex
 Buy on Amazon: https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0G529M45T
 
-### 5. linkshow Smart Mailbox Sensor with WiFi
+### 4. linkshow Smart Mailbox Sensor with WiFi
 
 linkshow Wi-Fi Smart Mailbox Sensor, 500 ft Long Range Mailbox Alarm with LED and Sound
 
@@ -170,6 +144,7 @@ Most do. The hub plugs in indoors and passes alerts to the app.
 
 ## What changed
 
+- 2026-12-23: Dropped Bistee WiFi Mail Chime. New Best Overall: X-Sense Smart Mailbox Alarm. New Best Long-Range: Evernary Tuya Smart Mailbox Chime.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

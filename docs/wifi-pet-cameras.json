@@ -59,6 +59,16 @@
    },
    {
     "label": "Best Treat Cam",
+    "asin": "B0GGGPRRSF",
+    "name": "TKENPRO 5MP treat camera",
+    "price": 79.99,
+    "rating": 4.3,
+    "reviews_count": 1056,
+    "reason": "TKENPRO's sharpest camera, with motion alerts.",
+    "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Auto-Tracking",
     "asin": "B0DZ6NMTY9",
     "name": "TKENPRO 2K treat camera with auto tracking",
     "price": 79.99,
@@ -66,16 +76,6 @@
     "reviews_count": 1051,
     "reason": "Adds auto tracking and an AI photo album for $10 more.",
     "amazon_url": "https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Auto-Tracking",
-    "asin": "B0GGGPRRSF",
-    "name": "TKENPRO 5MP treat camera",
-    "price": 79.99,
-    "rating": 4.3,
-    "reviews_count": 1051,
-    "reason": "TKENPRO's sharpest camera, with motion alerts.",
-    "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -106,19 +106,19 @@
   },
   {
    "label": "Best Treat Cam",
-   "asin": "B0DZ6NMTY9",
-   "name": "TKENPRO 2K treat camera with auto tracking",
-   "price": 79.99,
-   "why": "Highest score (86) among picks marked Yes for Treat toss: 4.3 stars from 1,051 reviews, $79.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Auto-Tracking",
    "asin": "B0GGGPRRSF",
    "name": "TKENPRO 5MP treat camera",
    "price": 79.99,
-   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 1,051 reviews, $79.99.",
+   "why": "Highest score (86) among picks marked Yes for Treat toss: 4.3 stars from 1,056 reviews, $79.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Auto-Tracking",
+   "asin": "B0DZ6NMTY9",
+   "name": "TKENPRO 2K treat camera with auto tracking",
+   "price": 79.99,
+   "why": "Highest score of the picks that fit this award (86): 4.3 stars from 1,051 reviews, $79.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Tapo cameras have an official TP-Link integration in Home Assistant.",
@@ -177,6 +177,57 @@
   },
   {
    "rank": 2,
+   "asin": "B0GGGPRRSF",
+   "name": "2K Pet Camera Treat Dispenser with 360-Degree Auto Tracking, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing",
+   "brand": "TKENPRO",
+   "model": "5MP treat camera",
+   "price": 79.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 1056,
+   "score": 86,
+   "awards": [
+    "Best Treat Cam"
+   ],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home"
+   ],
+   "works_with_note": "TKENPRO app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "TKENPRO's sharpest camera, with motion alerts.",
+   "pros": [
+    "5MP",
+    "Auto tracking",
+    "Alexa and Google"
+   ],
+   "cons": [
+    "$79.99",
+    "4.3 stars",
+    "Cloud plan details aren't in the bullets"
+   ],
+   "specs": {
+    "video": "5MP, 360° auto tracking",
+    "treats": "Yes, 0.5 L",
+    "fees": "Not stated in bullets"
+   },
+   "features": {
+    "treats": true,
+    "no_fee": false,
+    "voice": true,
+    "tracking": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71hMFv3jQrL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-pet-cameras.html#B0GGGPRRSF"
+  },
+  {
+   "rank": 3,
    "asin": "B0DZ6NMTY9",
    "name": "2K Pet Camera Treat Dispenser with 360-Degree Auto Tracking, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing",
    "brand": "TKENPRO",
@@ -187,7 +238,7 @@
    "reviews_count": 1051,
    "score": 86,
    "awards": [
-    "Best Treat Cam"
+    "Best Auto-Tracking"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -225,57 +276,6 @@
    "image": "https://m.media-amazon.com/images/I/71hMFv3jQrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DZ6NMTY9?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-pet-cameras.html#B0DZ6NMTY9"
-  },
-  {
-   "rank": 3,
-   "asin": "B0GGGPRRSF",
-   "name": "2K Pet Camera Treat Dispenser with 360-Degree Auto Tracking, 5G/2.4G Wi-Fi, 2-Way Talk, Treat Tossing",
-   "brand": "TKENPRO",
-   "model": "5MP treat camera",
-   "price": 79.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1051,
-   "score": 86,
-   "awards": [
-    "Best Auto-Tracking"
-   ],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home"
-   ],
-   "works_with_note": "TKENPRO app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "TKENPRO's sharpest camera, with motion alerts.",
-   "pros": [
-    "5MP",
-    "Auto tracking",
-    "Alexa and Google"
-   ],
-   "cons": [
-    "$79.99",
-    "4.3 stars",
-    "Cloud plan details aren't in the bullets"
-   ],
-   "specs": {
-    "video": "5MP, 360° auto tracking",
-    "treats": "Yes, 0.5 L",
-    "fees": "Not stated in bullets"
-   },
-   "features": {
-    "treats": true,
-    "no_fee": false,
-    "voice": true,
-    "tracking": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71hMFv3jQrL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-pet-cameras.html#B0GGGPRRSF"
   },
   {
    "rank": 4,
@@ -511,7 +511,9 @@
   {
    "date": "2026-12-23",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Treat Cam: TKENPRO 5MP treat camera.",
+    "New Best Auto-Tracking: TKENPRO 2K treat camera with auto tracking."
    ]
   },
   {

@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-ac-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Cielo Breez Max at $99.60, rated 4.6 stars from 1,125 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Cielo Breez Max at $99.60, rated 4.6 stars from 1,127 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $99.60, 4.6 stars (1,125 reviews). The most connected AC controller, and it can group units into zones.
-- Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $57.80, 4.5 stars (744 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.
-- Best for Apple Home: [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1), $89.00, 4.2 stars (6,074 reviews). The most-reviewed AC controller, with HomeKit support.
+- Best Overall: [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1), $99.60, 4.6 stars (1,127 reviews). The most connected AC controller, and it can group units into zones.
+- Best Budget: [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1), $57.80, 4.5 stars (753 reviews). Cielo's cheapest controller still gets SmartThings and both voice assistants.
+- Best for Apple Home: [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1), $89.00, 4.2 stars (6,081 reviews). The most-reviewed AC controller, with HomeKit support.
 
 We pulled the smart AC controllers on Amazon and scored them on rating, review volume, and features: temperature sensing, geofencing, and smart home support.
 
@@ -22,13 +22,13 @@ We pulled the smart AC controllers on Amazon and scored them on rating, review v
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $99.60 | 4.6 | 1125 | 96 | Best Overall |
-| 2 | [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1) | $89.00 | 4.2 | 6074 | 93 | Best for Apple Home |
-| 3 | [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1) | $57.80 | 4.5 | 744 | 88 | Best Budget |
-| 4 | [Sensibo Air](https://www.amazon.com/dp/B08T9XXFRW?tag=themisreviews-20&linkCode=ll1) | $109.00 | 4.1 | 1386 | 83 |  |
-| 5 | [WOOX Smart AC controller](https://www.amazon.com/dp/B0CZ6F1BV9?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 84 | 75 |  |
-| 6 | [Cielo Breez Eco](https://www.amazon.com/dp/B08RB2Q88Y?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 1869 | 70 |  |
-| 7 | [MrCool SmartHVAC Wi-Fi kit](https://www.amazon.com/dp/B07QD28C5S?tag=themisreviews-20&linkCode=ll1) | $73.34 | 4.5 | 65 | 64 |  |
+| 1 | [Cielo Breez Max](https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1) | $99.60 | 4.6 | 1127 | 96 | Best Overall |
+| 2 | [Sensibo Sky](https://www.amazon.com/dp/B07MTGD3D9?tag=themisreviews-20&linkCode=ll1) | $89.00 | 4.2 | 6081 | 93 | Best for Apple Home |
+| 3 | [Cielo Breez Lite](https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1) | $57.80 | 4.5 | 753 | 88 | Best Budget |
+| 4 | [Sensibo Air](https://www.amazon.com/dp/B08T9XXFRW?tag=themisreviews-20&linkCode=ll1) | $109.00 | 4.1 | 1388 | 83 |  |
+| 5 | [WOOX Smart AC controller](https://www.amazon.com/dp/B0CZ6F1BV9?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 86 | 75 |  |
+| 6 | [Cielo Breez Eco](https://www.amazon.com/dp/B08RB2Q88Y?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 1871 | 70 |  |
+| 7 | [MrCool SmartHVAC Wi-Fi kit](https://www.amazon.com/dp/B07QD28C5S?tag=themisreviews-20&linkCode=ll1) | $73.34 | 4.6 | 66 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Breez Max Smart WiFi Thermostat for Mini-Split, Window, Portable AC (White)
 
-Price $99.60, 4.6 stars from 1125 Amazon reviews, score 96. 500+ bought in past month.
+Price $99.60, 4.6 stars from 1127 Amazon reviews, score 96. 500+ bought in past month.
 
 The most connected AC controller, and it can group units into zones.
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B0C7VMZ9FG
 
 Sensibo Sky Smart Wireless Air Conditioner Controller, Wi-Fi, Google, Alexa and Siri Compatible
 
-Price $89.00, 4.2 stars from 6074 Amazon reviews, score 93. 200+ bought in past month.
+Price $89.00, 4.2 stars from 6081 Amazon reviews, score 93. 200+ bought in past month.
 
 The most-reviewed AC controller, with HomeKit support.
 
@@ -72,7 +72,7 @@ Works with: Amazon Alexa, Google Home, Apple Home, Home Assistant (Sensibo app)
 Pros:
 
 - HomeKit, Alexa, and Google
-- 6,074 reviews
+- 6,081 reviews
 - Official Home Assistant integration
 
 Cons:
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B07MTGD3D9
 
 Breez Lite Smart AC Controller for Mini-Split, Window, Portable ACS (Black)
 
-Price $57.80, 4.5 stars from 744 Amazon reviews, score 88. 100+ bought in past month.
+Price $57.80, 4.5 stars from 753 Amazon reviews, score 88. 200+ bought in past month.
 
 Cielo's cheapest controller still gets SmartThings and both voice assistants.
 
@@ -104,7 +104,7 @@ Pros:
 
 Cons:
 
-- Only 744 reviews
+- Only 753 reviews
 - No display
 - Sold by a reseller
 
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B0BMTRCNG3
 
 Sensibo Air Smart Air Conditioner Controller
 
-Price $109.00, 4.1 stars from 1386 Amazon reviews, score 83. 200+ bought in past month.
+Price $109.00, 4.1 stars from 1388 Amazon reviews, score 83. 200+ bought in past month.
 
 Sensibo's newer model balances real-feel temperature with indoor and outdoor data.
 
@@ -126,7 +126,7 @@ Works with: Home Assistant (Sensibo app)
 Pros:
 
 - Climate zone tech
-- 1,386 reviews
+- 1,388 reviews
 - Home Assistant integration
 
 Cons:
@@ -144,7 +144,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B08T9XXFRW
 
 WOOX Smart AC Controller, Wi-Fi Thermostat for Mini Split, Window and Portable AC, IR Remote, No Hub
 
-Price $49.99, 3.7 stars from 84 Amazon reviews, score 75.
+Price $49.99, 3.7 stars from 86 Amazon reviews, score 75.
 
 A cheap Smart Life IR controller with a temperature and humidity display.
 
@@ -159,7 +159,7 @@ Pros:
 Cons:
 
 - 3.7 stars
-- Only 84 reviews
+- Only 86 reviews
 - Tuya app
 
 Specs: sensors: Temperature, humidity (Swiss sensor); works with: Mini-split, window, portable (IR); app: Smart Life
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B0CZ6F1BV9
 
 Breez Eco Smart AC Controller for Mini-Split, Window, Portable ACS (White)
 
-Price $99.99, 4.4 stars from 1869 Amazon reviews, score 70. 50+ bought in past month.
+Price $99.99, 4.4 stars from 1871 Amazon reviews, score 70. 50+ bought in past month.
 
 A simple Cielo for Alexa and Google homes.
 
@@ -180,7 +180,7 @@ Works with: Amazon Alexa, Google Home (Cielo app)
 Pros:
 
 - $99.99
-- 4.4 stars from 1,869 reviews
+- 4.4 stars from 1,871 reviews
 - Alexa and Google
 
 Cons:
@@ -198,20 +198,20 @@ Review: https://themisreviews.com/wifi-ac-controllers.html#B08RB2Q88Y
 
 MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System
 
-Price $73.34, 4.5 stars from 65 Amazon reviews, score 64.
+Price $73.34, 4.6 stars from 66 Amazon reviews, score 65.
 
 The official Wi-Fi add-on for MrCool mini-splits.
 
 Pros:
 
 - Made for MrCool units
-- 4.5 stars
+- 4.6 stars
 - $73.34
 
 Cons:
 
 - MrCool systems only
-- Only 65 reviews
+- Only 66 reviews
 - Sold by a third party
 
 Specs: sensors: Not stated in bullets; works with: MrCool ductless splits; app: MrCool

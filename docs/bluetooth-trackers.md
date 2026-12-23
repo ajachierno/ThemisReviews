@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 804 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 804 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (804 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 - Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,651 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
-- Best for Mixed Households: [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1), $39.00, 4.3 stars (819 reviews). A rechargeable tracker that works on either Apple's or Google's network, so it fits any phone.
+- Best for Mixed Households: [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.1 stars (612 reviews). A credit-card tracker for wallets and passports that charges wirelessly.
 
 We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.
 
@@ -23,13 +23,12 @@ We pulled the Bluetooth item trackers selling on Amazon and scored them on ratin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12651 | 90 | Best for Samsung |
-| 2 | [Chipolo LOOP](https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1) | $39.00 | 4.3 | 819 | 87 | Best for Mixed Households |
-| 3 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.1 | 612 | 86 |  |
-| 4 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 804 | 84 | Best Budget |
-| 5 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 6638 | 83 |  |
-| 6 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $29.00 | 4.0 | 1518 | 78 |  |
-| 7 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 17455 | 75 |  |
-| 8 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 17686 | 73 |  |
+| 2 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.1 | 612 | 86 | Best for Mixed Households |
+| 3 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 804 | 84 | Best Budget |
+| 4 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 6638 | 83 |  |
+| 5 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $29.00 | 4.0 | 1518 | 78 |  |
+| 6 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 17455 | 75 |  |
+| 7 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 17686 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -61,32 +60,7 @@ Specs: network: SmartThings Find; phones: Galaxy phones; battery: Up to 500 days
 Buy on Amazon: https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0CCBXRYRC
 
-### 2. Chipolo LOOP (Best for Mixed Households)
-
-Chipolo LOOP - Rechargeable Bluetooth Tracker for Key and Item Locator
-
-Price $39.00, 4.3 stars from 819 Amazon reviews, score 87.
-
-A rechargeable tracker that works on either Apple's or Google's network, so it fits any phone.
-
-Pros:
-
-- Apple Find My or Google Find Hub
-- Recharges over USB-C, no coin cells
-- Very loud 125 dB ring
-
-Cons:
-
-- $39.00
-- 4.3 stars from 819 reviews
-- One network at a time
-
-Specs: network: Apple Find My or Google Find Hub; phones: iPhone or Android; battery: Rechargeable USB-C, up to 1 year; extras: 125 dB speaker; pack: 1
-
-Buy on Amazon: https://www.amazon.com/dp/B0FLKG9NWT?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/bluetooth-trackers.html#B0FLKG9NWT
-
-### 3. Pebblebee Card 5
+### 2. Pebblebee Card 5 (Best for Mixed Households)
 
 Pebblebee Card 5, Bluetooth Wallet Tracker | Alt to Air Tag, 18-Mo Battery
 
@@ -112,7 +86,7 @@ Specs: network: Apple Find My or Google Find Hub; phones: iPhone or Android; bat
 Buy on Amazon: https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0FVYDTHZ3
 
-### 4. Ultrbeka Air Tracker Tag (4-pack) (Best Budget)
+### 3. Ultrbeka Air Tracker Tag (4-pack) (Best Budget)
 
 Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67
 
@@ -137,7 +111,7 @@ Specs: network: Apple Find My; phones: iPhone, iPad; battery: Replaceable; extra
 Buy on Amazon: https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0FSKPVR91
 
-### 5. UGREEN FineTrack (4-pack)
+### 4. UGREEN FineTrack (4-pack)
 
 UGREEN FineTrack Air Tracker Tags (iOS Only), 4-Pack, Works with Apple Find My
 
@@ -163,7 +137,7 @@ Specs: network: Apple Find My; phones: iPhone, iPad; battery: Replaceable, up to
 Buy on Amazon: https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0F82HR8QZ
 
-### 6. Chipolo POP
+### 5. Chipolo POP
 
 Chipolo POP Tracking Tag – Bluetooth key finder, luggage tracker
 
@@ -188,7 +162,7 @@ Specs: network: Apple Find My or Google Find Hub; phones: iPhone or Android; bat
 Buy on Amazon: https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0DZXTLD38
 
-### 7. ATUVOS Air Tracker Tags (4-pack)
+### 6. ATUVOS Air Tracker Tags (4-pack)
 
 ATUVOS Air Tracker Tags 4 Pack, Works with Apple Find My (iOS Only)
 
@@ -214,7 +188,7 @@ Specs: network: Apple Find My; phones: iPhone, iPad; battery: Not stated in bull
 Buy on Amazon: https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-trackers.html#B0C2ZL46QC
 
-### 8. Tile Mate (Life360)
+### 7. Tile Mate (Life360)
 
 Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 1-Pack (Black)
 
@@ -256,6 +230,7 @@ Mostly no. Trackers report to their phone network, not to Apple Home, Alexa, or 
 
 ## What changed
 
+- 2026-12-23: Dropped Chipolo LOOP. New Best for Mixed Households: Pebblebee Card 5.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

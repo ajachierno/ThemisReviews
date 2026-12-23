@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B07SKCGMY7",
-      "why": "Highest score on the page (90): 4.4 stars from 5,121 reviews, $339.99."
+      "why": "Highest score on the page (90): 4.4 stars from 5,123 reviews, $339.99."
     },
     {
       "label": "Best Budget",
@@ -68,8 +68,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0FQYSF58M",
-      "why": "Highest score (87) among the cheapest third of picks (up to $255.59 each): 4.2 stars from 341 reviews, $255.59."
+      "asin": "B0FQYM9DQS",
+      "why": "Highest score (83) among the cheapest third of picks (up to $237.34 each): 4.4 stars from 254 reviews, $219.00."
     },
     {
       "label": "Best with Camera",
@@ -78,8 +78,8 @@
         "type": "feature",
         "key": "camera"
       },
-      "asin": "B0G95ZTYDG",
-      "why": "Highest score (84) among picks marked Yes for Camera: 4.4 stars from 50 reviews, $349.00."
+      "asin": "B0FQYSF58M",
+      "why": "Highest score (87) among picks marked Yes for Camera: 4.3 stars from 346 reviews, $255.59."
     },
     {
       "label": "Best Premium",
@@ -88,7 +88,7 @@
         "type": "premium"
       },
       "asin": "B0C7K97GX2",
-      "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 665 reviews, $530.20."
+      "why": "Highest score (84) among the priciest third of picks: 4.5 stars from 666 reviews, $530.20."
     }
   ],
   "products": [
@@ -117,7 +117,7 @@
       },
       "verdict": "The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.",
       "pros": [
-        "5,121 reviews",
+        "5,123 reviews",
         "Battery backup",
         "Works with SmartThings"
       ],
@@ -130,7 +130,7 @@
       "image": "https://m.media-amazon.com/images/I/71stzKGphuL._AC_SL1500_.jpg",
       "price": 339.99,
       "rating": 4.4,
-      "reviews_count": 5121,
+      "reviews_count": 5123,
       "bought": "1K+ bought in past month"
     },
     {
@@ -158,7 +158,7 @@
       "verdict": "A quiet belt drive that comes with a wireless keypad.",
       "pros": [
         "Keypad included",
-        "2,064 reviews",
+        "2,066 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -170,7 +170,7 @@
       "image": "https://m.media-amazon.com/images/I/71+bt-BKskL._AC_SL1500_.jpg",
       "price": 260.26,
       "rating": 4.4,
-      "reviews_count": 2064,
+      "reviews_count": 2066,
       "bought": "500+ bought in past month"
     },
     {
@@ -205,8 +205,8 @@
       "name": "Chamberlain Belt Drive myQ Garage Door Opener, 3/4HP w/Fixed Camera",
       "image": "https://m.media-amazon.com/images/I/51a6rIzODyL._AC_SL1022_.jpg",
       "price": 255.59,
-      "rating": 4.2,
-      "reviews_count": 341,
+      "rating": 4.3,
+      "reviews_count": 346,
       "bought": "1K+ bought in past month",
       "first_available": "2025-09-12"
     },
@@ -232,7 +232,7 @@
       "pros": [
         "Built-in camera",
         "Battery backup",
-        "Buy box moves between Amazon and third-party sellers"
+        "Two remotes included"
       ],
       "cons": [
         "Chain drive",
@@ -243,7 +243,7 @@
       "image": "https://m.media-amazon.com/images/I/51F8YkidvpL._AC_SL1000_.jpg",
       "price": 263.19,
       "rating": 4.4,
-      "reviews_count": 219,
+      "reviews_count": 224,
       "bought": "1K+ bought in past month",
       "first_available": "2025-09-12"
     },
@@ -274,13 +274,13 @@
       "cons": [
         "One bulb socket, bulb sold separately",
         "1/2 HP",
-        "Only 250 reviews"
+        "Only 254 reviews"
       ],
       "name": "Chamberlain Belt Drive myQ Garage Door Opener, 1/2 HP w/Battery Backup",
       "image": "https://m.media-amazon.com/images/I/51OmrJKNSTL._AC_SL1001_.jpg",
       "price": 219.0,
       "rating": 4.4,
-      "reviews_count": 250,
+      "reviews_count": 254,
       "bought": "500+ bought in past month",
       "first_available": "2025-09-12"
     },
@@ -343,7 +343,7 @@
       "pros": [
         "No ceiling rail",
         "Handles tall and heavy doors",
-        "4.5 stars from 665 reviews"
+        "4.5 stars from 666 reviews"
       ],
       "cons": [
         "$530.20",
@@ -354,21 +354,21 @@
       "image": "https://m.media-amazon.com/images/I/61a7AR3ufJL._AC_SL1500_.jpg",
       "price": 530.2,
       "rating": 4.5,
-      "reviews_count": 665,
+      "reviews_count": 666,
       "bought": "1K+ bought in past month",
       "first_available": "2023-06-09"
     },
     {
-      "asin": "B09B2VHJDL",
+      "asin": "B0FQYL211T",
       "brand": "Chamberlain",
-      "model": "C2212T",
+      "model": "Chain Drive myQ Opener 1/2 HP",
       "systems": [],
       "systems_label": "myQ app",
       "specs": {
         "drive": "Chain",
-        "power": "1/2 HP",
+        "power": "1/2 HP DC",
         "camera": "No",
-        "extras": "Battery backup, Bluetooth setup"
+        "extras": "Battery backup, one remote"
       },
       "features": {
         "battery": true,
@@ -376,24 +376,24 @@
         "quiet": false,
         "voice": false
       },
-      "verdict": "A basic chain-drive myQ opener with battery backup.",
+      "verdict": "A basic chain-drive myQ opener with battery backup, sold by Amazon.",
       "pros": [
         "Battery backup",
-        "Bluetooth setup",
-        "4.4 stars"
+        "4.5 stars from 115 reviews",
+        "Works with HomeLink buttons in most vehicles made after 2016"
       ],
       "cons": [
-        "Sold by a third party at $309.99",
         "Chain drive",
-        "Low stock"
+        "One bulb socket, bulb sold separately",
+        "$237.34, more than the 1/2 HP belt-drive model"
       ],
-      "name": "Chamberlain C2212T Smart Wi-Fi Garage Door Opener, 1/2-HP Chain Drive Motor - Quantity 1 , Blue",
-      "image": "https://m.media-amazon.com/images/I/51QqWXzkZrL._AC_SL1001_.jpg",
-      "price": 309.99,
-      "rating": 4.4,
-      "reviews_count": 510,
-      "bought": null,
-      "first_available": "2021-07-22"
+      "name": "Chamberlain Chain Drive myQ Garage Door Opener, 1/2 HP w/Battery Backup",
+      "image": "https://m.media-amazon.com/images/I/51CL61GFmCL._AC_SL1000_.jpg",
+      "price": 237.34,
+      "rating": 4.5,
+      "reviews_count": 115,
+      "bought": "300+ bought in past month",
+      "first_available": "2025-09-12"
     },
     {
       "asin": "B0FQYW1Y69",
@@ -420,7 +420,7 @@
         "$227.00"
       ],
       "cons": [
-        "Only 75 reviews",
+        "Only 76 reviews",
         "Bulbs not included",
         "Low stock"
       ],
@@ -428,9 +428,49 @@
       "image": "https://m.media-amazon.com/images/I/61RUn1L6KgL._AC_SL1500_.jpg",
       "price": 227.0,
       "rating": 4.6,
-      "reviews_count": 75,
-      "bought": "200+ bought in past month",
+      "reviews_count": 76,
+      "bought": "100+ bought in past month",
       "first_available": "2025-09-12"
+    },
+    {
+      "asin": "B0CWM6PFP2",
+      "brand": "Genie",
+      "model": "Chain Drive 500 (1135-VM)",
+      "systems": [
+        "alexa",
+        "google-home",
+        "home-assistant"
+      ],
+      "systems_label": "Aladdin Connect app",
+      "specs": {
+        "drive": "Chain",
+        "power": "1/2 HPc DC",
+        "camera": "No",
+        "extras": "One remote, 5-year motor warranty"
+      },
+      "features": {
+        "battery": false,
+        "camera": false,
+        "quiet": false,
+        "voice": true
+      },
+      "verdict": "The lowest-priced opener here, with Alexa and Google support through the Aladdin Connect app.",
+      "pros": [
+        "$215.99",
+        "Alexa and Google Assistant named on the listing",
+        "Works with HomeLink and Car2U without a bridge"
+      ],
+      "cons": [
+        "No battery backup in the bullets",
+        "Chain drive",
+        "For doors up to 7 ft high and 350 lbs"
+      ],
+      "name": "Genie Chain Drive 500 1/2 HPC Smart Garage Door Opener, Model 1135-VM",
+      "image": "https://m.media-amazon.com/images/I/719F97UCeBL._AC_SL1500_.jpg",
+      "price": 215.99,
+      "rating": 4.4,
+      "reviews_count": 80,
+      "bought": "300+ bought in past month"
     }
   ],
   "avoid": [

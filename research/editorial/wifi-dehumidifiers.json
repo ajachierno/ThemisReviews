@@ -5,7 +5,6 @@
     "voice": 0.25,
     "energy_star": 0.25
   },
-  "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
   "spec_fields": [
     {
       "key": "capacity",
@@ -96,7 +95,7 @@
       },
       "verdict": "An all-round smart dehumidifier for a bedroom or small basement.",
       "pros": [
-        "7,271 reviews",
+        "7,279 reviews",
         "Alexa and Google",
         "Energy Star"
       ],
@@ -165,7 +164,7 @@
         "Energy Star"
       ],
       "cons": [
-        "Only 303 reviews",
+        "Only 305 reviews",
         "No pump",
         "$209.99"
       ]
@@ -199,7 +198,7 @@
       ],
       "cons": [
         "4.2 stars",
-        "Only 189 reviews",
+        "Only 190 reviews",
         "$294.99"
       ]
     },
@@ -228,44 +227,12 @@
       "pros": [
         "Alexa and Google",
         "2-gallon bucket",
-        "1,635 reviews"
+        "1,638 reviews"
       ],
       "cons": [
         "4.0 stars",
         "$249.99",
         "Max pints measured at extreme conditions"
-      ]
-    },
-    {
-      "asin": "B0H42G5D34",
-      "brand": "LG",
-      "model": "PuriCare 50-Pint WiFi Dehumidifier",
-      "systems": [
-        "home-assistant"
-      ],
-      "systems_label": "LG ThinQ",
-      "specs": {
-        "capacity": "50 pints/day",
-        "coverage": "Not stated in bullets",
-        "drain": "Bucket or hose",
-        "app": "LG ThinQ"
-      },
-      "features": {
-        "big": true,
-        "pump": false,
-        "voice": false,
-        "energy_star": false
-      },
-      "verdict": "LG's 50-pint unit, controlled in the ThinQ app with your other LG appliances.",
-      "pros": [
-        "LG ThinQ app",
-        "Home Assistant integration",
-        "50 pints"
-      ],
-      "cons": [
-        "Only 60 reviews",
-        "$289.00",
-        "Voice assistants aren't named in the bullets"
       ]
     },
     {
@@ -293,7 +260,7 @@
       "pros": [
         "Compact",
         "Alexa and Google",
-        "2,621 reviews"
+        "2,623 reviews"
       ],
       "cons": [
         "4.1 stars",
@@ -389,7 +356,7 @@
         "$199.95, sold by Amazon"
       ],
       "cons": [
-        "Only 96 reviews on this listing",
+        "Only 120 reviews on this listing",
         "Voice control isn't in the bullets",
         "No pump"
       ]

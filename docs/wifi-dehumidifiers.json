@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-23",
-  "lead": "Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 189 Amazon reviews (prices checked Dec 23, 2026).",
+  "lead": "Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 190 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Midea 50 Pint Dehumidifier with Pump",
     "price": 294.99,
     "rating": 4.2,
-    "reviews_count": 189,
+    "reviews_count": 190,
     "reason": "The same Midea with a pump, for basements without a floor drain.",
     "amazon_url": "https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Midea 50 Pint Dehumidifier",
     "price": 209.99,
     "rating": 4.4,
-    "reviews_count": 303,
+    "reviews_count": 305,
     "reason": "Midea's large-basement model with voice control.",
     "amazon_url": "https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Midea 22 Pint Dehumidifier",
     "price": 179.99,
     "rating": 4.4,
-    "reviews_count": 7271,
+    "reviews_count": 7279,
     "reason": "An all-round smart dehumidifier for a bedroom or small basement.",
     "amazon_url": "https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B0GL7R3RJV",
    "name": "Midea 50 Pint Dehumidifier with Pump",
    "price": 294.99,
-   "why": "Highest score on the page (93): 4.2 stars from 189 reviews, $294.99.",
+   "why": "Highest score on the page (93): 4.2 stars from 190 reviews, $294.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,7 +94,7 @@
    "asin": "B0GL7QFBJ9",
    "name": "Midea 50 Pint Dehumidifier",
    "price": 209.99,
-   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 303 reviews, $209.99.",
+   "why": "Highest score of the picks that fit this award (88): 4.4 stars from 305 reviews, $209.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,11 +110,11 @@
    "asin": "B07NRDBBH5",
    "name": "Midea 22 Pint Dehumidifier",
    "price": 179.99,
-   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,271 reviews, $179.99.",
+   "why": "Highest score of the picks that fit this award (82): 4.4 stars from 7,279 reviews, $179.99.",
    "amazon_url": "https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
- "systems_note": "LG ThinQ appliances have an official Home Assistant integration.",
+ "systems_note": null,
  "products": [
   {
    "rank": 1,
@@ -125,7 +125,7 @@
    "price": 294.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 189,
+   "reviews_count": 190,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -140,7 +140,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The same Midea with a pump, for basements without a floor drain.",
    "pros": [
     "Built-in pump",
@@ -149,7 +149,7 @@
    ],
    "cons": [
     "4.2 stars",
-    "Only 189 reviews",
+    "Only 190 reviews",
     "$294.99"
    ],
    "specs": {
@@ -177,7 +177,7 @@
    "price": 209.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 303,
+   "reviews_count": 305,
    "score": 88,
    "awards": [
     "Best for Large Basements"
@@ -200,7 +200,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 303 reviews",
+    "Only 305 reviews",
     "No pump",
     "$209.99"
    ],
@@ -229,7 +229,7 @@
    "price": 199.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 96,
+   "reviews_count": 120,
    "score": 85,
    "awards": [],
    "works_with": [],
@@ -247,7 +247,7 @@
     "$199.95, sold by Amazon"
    ],
    "cons": [
-    "Only 96 reviews on this listing",
+    "Only 120 reviews on this listing",
     "Voice control isn't in the bullets",
     "No pump"
    ],
@@ -276,7 +276,7 @@
    "price": 179.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7271,
+   "reviews_count": 7279,
    "score": 82,
    "awards": [
     "Best Compact"
@@ -291,10 +291,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "900+ bought in past month",
+   "bought_last_month": "600+ bought in past month",
    "verdict": "An all-round smart dehumidifier for a bedroom or small basement.",
    "pros": [
-    "7,271 reviews",
+    "7,279 reviews",
     "Alexa and Google",
     "Energy Star"
    ],
@@ -340,7 +340,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A low-profile crawlspace dehumidifier with a pump and remote monitoring.",
    "pros": [
     "Built for crawlspaces",
@@ -426,7 +426,7 @@
    "price": 169.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2621,
+   "reviews_count": 2623,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -439,12 +439,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A compact cube that tucks its bucket underneath.",
    "pros": [
     "Compact",
     "Alexa and Google",
-    "2,621 reviews"
+    "2,623 reviews"
    ],
    "cons": [
     "4.1 stars",
@@ -476,7 +476,7 @@
    "price": 249.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1635,
+   "reviews_count": 1638,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -489,12 +489,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A big-capacity unit with app, voice, and touch control.",
    "pros": [
     "Alexa and Google",
     "2-gallon bucket",
-    "1,635 reviews"
+    "1,638 reviews"
    ],
    "cons": [
     "4.0 stars",
@@ -536,7 +536,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The most-reviewed large dehumidifier, now with Wi-Fi.",
    "pros": [
     "25,683 reviews",
@@ -563,55 +563,6 @@
    "image": "https://m.media-amazon.com/images/I/51ZO2SB0SvL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B073VBWKJZ?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B073VBWKJZ"
-  },
-  {
-   "rank": 10,
-   "asin": "B0H42G5D34",
-   "name": "LG PuriCare 50-Pint WiFi Dehumidifier, Wi-Fi, LG ThinQ App",
-   "brand": "LG",
-   "model": "PuriCare 50-Pint WiFi Dehumidifier",
-   "price": 289.0,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 60,
-   "score": 71,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": "LG ThinQ",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "LG's 50-pint unit, controlled in the ThinQ app with your other LG appliances.",
-   "pros": [
-    "LG ThinQ app",
-    "Home Assistant integration",
-    "50 pints"
-   ],
-   "cons": [
-    "Only 60 reviews",
-    "$289.00",
-    "Voice assistants aren't named in the bullets"
-   ],
-   "specs": {
-    "capacity": "50 pints/day",
-    "coverage": "Not stated in bullets",
-    "drain": "Bucket or hose",
-    "app": "LG ThinQ"
-   },
-   "features": {
-    "big": true,
-    "pump": false,
-    "voice": false,
-    "energy_star": false
-   },
-   "image": "https://m.media-amazon.com/images/I/61g5Mm3s6tL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H42G5D34?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-dehumidifiers.html#B0H42G5D34"
   }
  ],
  "avoid": [],
@@ -633,7 +584,8 @@
   {
    "date": "2026-12-23",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped LG PuriCare 50-Pint WiFi Dehumidifier."
    ]
   },
   {
