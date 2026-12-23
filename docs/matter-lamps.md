@@ -252,7 +252,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0DZNVXQ94
 
 ### 9. Nanoleaf Matter Smart Floor Lamp
 
-Nanoleaf Matter Smart Floor Lamp, 1700lm RGBTW LED Standing Lamps | Compatible with Alexa, Corner Floor Lamp with Music Sync, 16M+ Colors, Voice Control for Living Room, Ambient Lighting, Black
+Nanoleaf Matter Smart Floor Lamp, 1700 lm RGBTW LED Corner Lamp with Music Sync, Black
 
 Price $119.99, 4.1 stars from 108 Amazon reviews, score 78.
 

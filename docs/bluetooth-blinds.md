@@ -28,7 +28,7 @@ We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored th
 | 6 | [SwitchBot Curtain 3 Rod (2025)](https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 185 | 70 |  |
 | 7 | [SwitchBot Curtain opener with solar panel](https://www.amazon.com/dp/B0FSL2PLK6?tag=themisreviews-20&linkCode=ll1) | $83.99 | 4.2 | 36 | 69 |  |
 | 8 | [SwitchBot Curtain 3 (Rod)](https://www.amazon.com/dp/B0C6XVXPCC?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.0 | 1651 | 66 |  |
-| 9 | [HeyBlinds Blackout motorized blinds 32" x 72"](https://www.amazon.com/dp/B0GGQQ7SP2?tag=themisreviews-20&linkCode=ll1) | $105.00 | 4.5 | 39 | 65 |  |
+| 9 | [HeyBlinds Blackout motorized blinds 25" x 72"](https://www.amazon.com/dp/B0GGQQ7SP2?tag=themisreviews-20&linkCode=ll1) | $105.00 | 4.5 | 39 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -248,9 +248,9 @@ Specs: type: Curtain opener for rods; power: Battery; hub: Optional SwitchBot hu
 Buy on Amazon: https://www.amazon.com/dp/B0C6XVXPCC?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-blinds.html#B0C6XVXPCC
 
-### 9. HeyBlinds Blackout motorized blinds 32" x 72"
+### 9. HeyBlinds Blackout motorized blinds 25" x 72"
 
-HeyBlinds Blackout Smart Motorized Blinds with Remote, 25" W x 72" H | Rechargeable Automatic Blinds for Home & Office, Compatible with Alexa Google via Hub, APP/Voice/Timing Control, Easy Install
+HeyBlinds Blackout Smart Motorized Blinds with Remote, 25 x 72 in., Rechargeable, Bluetooth App Control
 
 Price $105.00, 4.5 stars from 39 Amazon reviews, score 65.
 
@@ -270,7 +270,7 @@ Cons:
 - Only 39 reviews
 - Hub needed for voice
 
-Specs: type: Blackout roller shade; power: Not stated in bullets; hub: Optional Tuya hub
+Specs: type: Blackout roller shade; power: Rechargeable; hub: Optional Tuya hub
 
 Buy on Amazon: https://www.amazon.com/dp/B0GGQQ7SP2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-blinds.html#B0GGQQ7SP2

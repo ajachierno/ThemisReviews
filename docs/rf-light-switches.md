@@ -298,7 +298,7 @@ Review: https://themisreviews.com/rf-light-switches.html#B08CXCHFYC
 
 ### Sunmerit Wireless dimmer switch kit
 
-Wireless Dimmer Switch, Remote Light Switch and Receiver kit, Compatible with Alexa Voice Control, Smart Wall Switch Lighting Fixture for Ceiling Lights Pendant Lamps, Support 2.4G&5G
+Sunmerit Wireless Dimmer Switch and Receiver Kit, Remote Light Switch for Ceiling Lights and Pendant Lamps, Alexa Compatible
 
 Why we flag it: Radio claims don't add up, and it's rated at 1 A
 
