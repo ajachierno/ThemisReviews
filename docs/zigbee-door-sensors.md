@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 92 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 92 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (92 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
 - Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (427 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.

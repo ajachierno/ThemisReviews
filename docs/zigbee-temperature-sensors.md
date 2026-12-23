@@ -2,7 +2,7 @@
 
 Cheap Zigbee climate sensors for every room, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (958 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
 - Best Budget: [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1), $15.90, 4.3 stars (3,676 reviews). An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.

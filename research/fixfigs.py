@@ -17,6 +17,8 @@ def fmt(old, new):
         return "$" + f"{float(new):,.2f}"
     if old.endswith("stars"):
         return new + " stars"
+    if old.endswith("-star"):
+        return new + "-star"
     if re.fullmatch(r"[\d,]+", old) and re.fullmatch(r"\d+", new):
         return f"{int(new):,}"
     return new

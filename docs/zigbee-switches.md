@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- 3.8-star rating
+- 3.9-star rating
 - Power monitoring and overload protection need a neutral
 - Most expensive Zigbee switch here
 
@@ -77,7 +77,7 @@ Pros:
 - Works with or without a neutral wire, with no capacitor needed
 - Works with Zigbee2MQTT
 - Remembers on/off state after a power cut
-- 4.2-star rating
+- 4.3-star rating
 
 Cons:
 
@@ -164,7 +164,7 @@ Pros:
 
 Cons:
 
-- 3.6-star rating
+- 3.7-star rating
 - App and voice control need a SONOFF Zigbee gateway
 - No 3-way support listed
 

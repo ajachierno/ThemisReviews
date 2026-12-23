@@ -2,7 +2,7 @@
 
 Battery Z-Wave contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-door-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1), $39.75, 4.1 stars (187 reviews). The best general-purpose Z-Wave contact sensor: small, Long Range, and easy to hide.
 - Best for Ring Alarm: [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1), $10.99, 4.7 stars (29,724 reviews). The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.

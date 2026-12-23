@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,966 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Tapo MagCam C425 at $54.99, rated 4.2 stars from 3,966 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $54.99, 4.2 stars (3,966 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
-- Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $52.98, 4.3 stars (34,039 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
+- Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $87.98, 4.3 stars (34,039 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
 - Best Image: [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (1,558 reviews). 4K solar camera with on-device facial recognition and local storage.
 
 We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on rating, review volume, and features: local storage, solar or battery power, and resolution.
@@ -26,12 +26,12 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 | 2 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 1558 | 93 | Best Image |
 | 3 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 6998 | 92 |  |
 | 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 6680 | 86 |  |
-| 5 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 343 | 86 |  |
+| 5 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 343 | 86 |  |
 | 6 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.2 | 2026 | 85 |  |
 | 7 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.2 | 7121 | 84 |  |
 | 8 | [Tapo C500](https://www.amazon.com/dp/B0BW2CYQZJ?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.5 | 7348 | 79 |  |
 | 9 | [Ring Outdoor Cam 2K](https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 1598 | 78 |  |
-| 10 | [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) | $52.98 | 4.3 | 34039 | 77 | Most Popular |
+| 10 | [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.3 | 34039 | 77 | Most Popular |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -143,7 +143,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B09QPJDF78
 
 REOLINK Lumus Pro 4K Outdoor Security Camera, Plug-in Power WiFi Camera
 
-Price $84.99, 4.3 stars from 343 Amazon reviews, score 86. 1K+ bought in past month.
+Price $99.99, 4.3 stars from 343 Amazon reviews, score 86. 1K+ bought in past month.
 
 Sharp 4K with local recording and no subscription, from a brand Home Assistant users like.
 
@@ -159,7 +159,7 @@ Pros:
 Cons:
 
 - Needs an outlet
-- $84.99
+- $99.99
 - Voice assistants aren't named in the bullets
 
 Specs: resolution: 4K; power: Plug-in; storage: microSD, free; extras: Spotlight; pack: 1 camera
@@ -280,7 +280,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0C5QRZ47P
 
 WYZE Cam Pan v3, Indoor/Outdoor Security Camera with 360° Pan/Tilt/Zoom
 
-Price $52.98, 4.3 stars from 34039 Amazon reviews, score 77. 10K+ bought in past month.
+Price $87.98, 4.3 stars from 34039 Amazon reviews, score 77. 10K+ bought in past month.
 
 An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
 
@@ -294,7 +294,7 @@ Cons:
 
 - Some features need a Wyze subscription
 - 1080p
-- $52.98 at capture time
+- $87.98 at capture time
 
 Specs: resolution: 1080p; power: Wired; storage: microSD or cloud; extras: 360° pan/tilt/zoom, IP65; pack: 1 camera
 
@@ -317,6 +317,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

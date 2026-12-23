@@ -2,7 +2,7 @@
 
 Wi-Fi bathroom scales that sync your weight automatically, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Smart scales. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-scales.html  
 Data (JSON): https://themisreviews.com/wifi-smart-scales.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smart-scales.csv
 
 ## Quick answer
 
-Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,870 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Etekcity WiFi 8-Electrode Smart Scale at $139.99, rated 4.7 stars from 137,870 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Etekcity WiFi 8-Electrode Smart Scale](https://www.amazon.com/dp/B0H6FPSYXM?tag=themisreviews-20&linkCode=ll1), $139.99, 4.7 stars (137,870 reviews). Etekcity's top scale, with hand electrodes for arm and leg readings.
 - Best Budget: [Etekcity Smart Scale (Wi-Fi, color display)](https://www.amazon.com/dp/B09HCJD6H1?tag=themisreviews-20&linkCode=ll1), $59.99, 4.7 stars (211,565 reviews). A Wi-Fi scale with a color display and automatic sync, backed by more than 200,000 reviews.

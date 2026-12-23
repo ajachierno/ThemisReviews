@@ -2,7 +2,7 @@
 
 Philips Hue lightstrips and Zigbee LED strip controllers, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Zigbee; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-light-strips.html  
 Data (JSON): https://themisreviews.com/zigbee-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 109 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 109 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Philips Hue Flux 16 ft](https://www.amazon.com/dp/B0GNTQR5S1?tag=themisreviews-20&linkCode=ll1), $109.99, 4.4 stars (109 reviews). Hue's brightest, most flexible strip: true whites, multicolor effects, and you can cut or extend it.
 - Best Budget: [Philips Hue Outdoor Lightstrip 7 ft](https://www.amazon.com/dp/B08CK9LQP5?tag=themisreviews-20&linkCode=ll1), $78.75, 4.6 stars (400 reviews). The weatherproof Hue strip for outdoor railings, steps, and landscaping.

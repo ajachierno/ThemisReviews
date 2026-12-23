@@ -127,8 +127,13 @@ def diff(slug):
             olds.append(f"${p['price']:.2f}")
             if p["price"] == int(p["price"]):
                 olds.append(f"${int(p['price'])}")
+            if p["price"] >= 1000:  # copy writes "$1,069.99", which the plain format never matched
+                olds.append(f"${p['price']:,.2f}")
+                if p["price"] == int(p["price"]):
+                    olds.append(f"${int(p['price']):,}")
         if nr is not None and nr != p["rating"]:
             olds.append(f"{p['rating']} stars")
+            olds.append(f"{p['rating']}-star")
         for asin, s in texts:
             if asin == p["asin"]:
                 for o in olds:

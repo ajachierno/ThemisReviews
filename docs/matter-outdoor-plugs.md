@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,213 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Tapo P430M outdoor dimmer plug](https://www.amazon.com/dp/B0F5M2S8VJ?tag=themisreviews-20&linkCode=ll1), $21.59, 4.3 stars (155 reviews). A Matter plug that dims outdoor string lights and tracks their energy use.
-- Best for Holiday Lights: [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1), $28.69, 4.6 stars (462 reviews). The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
+- Best for Holiday Lights: [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.6 stars (462 reviews). The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
 
 We pulled the outdoor smart plugs on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -23,14 +23,14 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1213 | 86 | Best Overall |
-| 2 | [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1) | $28.69 | 4.6 | 462 | 86 | Best for Holiday Lights |
+| 2 | [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 462 | 86 | Best for Holiday Lights |
 | 3 | [Tapo P430M outdoor dimmer plug](https://www.amazon.com/dp/B0F5M2S8VJ?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.3 | 155 | 80 | Best Budget |
 | 4 | [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 75 | 79 |  |
 | 5 | [Enbrighten Matter Outdoor Yard Stake (6 outlets)](https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 36 | 79 |  |
 | 6 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3858 | 75 |  |
-| 7 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 23 | 74 |  |
+| 7 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 24 | 74 |  |
 | 8 | [Linkind Matter Outdoor Smart Plug](https://www.amazon.com/dp/B0H2VW2J1P?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.5 | 31 | 70 |  |
-| 9 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.70 | 3.7 | 74 | 66 |  |
+| 9 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.71 | 3.7 | 74 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0CVN3CNCD
 
 Kasa Matter Smart Outdoor Plug, Dual Outlet, EP40M, No Hub Required
 
-Price $28.69, 4.6 stars from 462 Amazon reviews, score 86. 1K+ bought in past month.
+Price $29.99, 4.6 stars from 462 Amazon reviews, score 86. 1K+ bought in past month.
 
 The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- $28.69
+- $29.99
 - IP64, a step below the IP65 plugs here
 - Rated down to -4°F
 
@@ -200,7 +200,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B07X52W1J8
 
 Outdoor Smart Plug, Matter Over Thread, Energy Monitoring, IP65
 
-Price $35.99, 4.4 stars from 23 Amazon reviews, score 74. 300+ bought in past month.
+Price $35.99, 4.4 stars from 24 Amazon reviews, score 74. 300+ bought in past month.
 
 The only Thread outdoor plug here, with energy monitoring.
 
@@ -254,7 +254,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0H2VW2J1P
 
 Legrand radiant Wi-Fi Matter 15 Amp Smart Dual Outdoor Plug, Black, 1 Pack
 
-Price $26.70, 3.7 stars from 74 Amazon reviews, score 66. 200+ bought in past month.
+Price $26.71, 3.7 stars from 74 Amazon reviews, score 66. 200+ bought in past month.
 
 Legrand's two-outlet Matter plug, set up through a Matter controller.
 
@@ -264,7 +264,7 @@ Pros:
 
 - Two outlets
 - Sold by Amazon
-- $26.70
+- $26.71
 
 Cons:
 
@@ -293,6 +293,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Added Kasa EP40M, Tapo P430M outdoor dimmer plug. Dropped Minoston Matter outdoor plug. New Best Budget: Tapo P430M outdoor dimmer plug. New Best for Holiday Lights: Kasa EP40M. Prices, ratings, and review counts refreshed from Amazon. Brought back the Kasa EP40M, which is in stock again at $28.69, and added the Tapo P430M, a $21.59 outdoor dimmer plug. Removed the second Minoston listing, because Amazon now sends it to the same single plug we already rank.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Smart deadbolts with built-in Wi-Fi, no hub needed.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-locks.html  
 Data (JSON): https://themisreviews.com/wifi-locks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-locks.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,712 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Wyze Lock Bolt v2 at $64.98, rated 4.5 stars from 1,712 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Wyze Lock Bolt v2](https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1), $64.98, 4.5 stars (1,712 reviews). A fast fingerprint lock with auto-lock and a USB-C emergency port, for $64.98.
-- Best Budget: [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (912 reviews). A fingerprint Wi-Fi lock with auto-lock and unlimited one-time codes.
+- Best Budget: [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1), $53.98, 4.3 stars (912 reviews). A fingerprint Wi-Fi lock with auto-lock and unlimited one-time codes.
 - Best Fingerprint: [Tapo DL110](https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1), $109.93, 4.5 stars (909 reviews). A 4.5-star lock with a fast fingerprint reader and a rechargeable battery.
 - Best for iPhone: [Schlage Encode Plus](https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1), $285.21, 4.0 stars (940 reviews). The Encode with Apple Home Key, so you tap an iPhone or Apple Watch to unlock.
 
@@ -24,7 +24,7 @@ We pulled the best-selling Wi-Fi smart locks on Amazon and scored them on rating
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Wyze Lock Bolt v2](https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1) | $64.98 | 4.5 | 1712 | 87 | Best Overall |
-| 2 | [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 912 | 85 | Best Budget |
+| 2 | [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1) | $53.98 | 4.3 | 912 | 85 | Best Budget |
 | 3 | [Tapo DL110](https://www.amazon.com/dp/B0DKQQ6Z7Q?tag=themisreviews-20&linkCode=ll1) | $109.93 | 4.5 | 909 | 79 | Best Fingerprint |
 | 4 | [eufy Smart Lock C220](https://www.amazon.com/dp/B0C7C69FPS?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 4325 | 77 |  |
 | 5 | [Philips Wi-Fi smart deadbolt](https://www.amazon.com/dp/B0F5QKCD3S?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.3 | 1389 | 77 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-locks.html#B0FD3WMV2T
 
 Veise VE012W WiFi Fingerprint Smart Lock for Front Door, Matte Black
 
-Price $79.99, 4.3 stars from 912 Amazon reviews, score 85. 400+ bought in past month.
+Price $53.98, 4.3 stars from 912 Amazon reviews, score 85. 400+ bought in past month.
 
 A fingerprint Wi-Fi lock with auto-lock and unlimited one-time codes.
 
@@ -74,7 +74,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- $79.99
+- $53.98
 - Fingerprint, 100 PINs, unlimited one-time codes
 - Auto-lock
 - 400+ bought in the past month
@@ -321,6 +321,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

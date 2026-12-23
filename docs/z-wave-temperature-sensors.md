@@ -2,7 +2,7 @@
 
 Z-Wave climate sensors and multisensors, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.0 stars (136 reviews). The best dedicated Z-Wave climate sensor: extra small, with Long Range.
 - Best Budget: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (17 reviews). A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.

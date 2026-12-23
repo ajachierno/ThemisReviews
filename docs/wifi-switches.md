@@ -248,7 +248,7 @@ Pros:
 
 Cons:
 
-- 3.8-star rating
+- 3.7-star rating
 - Can't control fans or smart bulbs, per the listing
 - No safety certification named in the listing
 

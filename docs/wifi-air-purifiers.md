@@ -2,7 +2,7 @@
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-purifiers.html  
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 758 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $80.99, 4.5 stars (758 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
 - Best Budget: [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.7 stars (4,039 reviews). A small bedroom purifier with app control, Alexa, and filter reminders.
@@ -24,8 +24,8 @@ We pulled the best-selling smart air purifiers on Amazon and scored them on rati
 | 1 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $80.99 | 4.5 | 758 | 96 | Best Overall |
 | 2 | [Levoit Vital 100S-P](https://www.amazon.com/dp/B0BNDM2RNG?tag=themisreviews-20&linkCode=ll1) | $113.99 | 4.7 | 12193 | 89 |  |
 | 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.7 | 1266 | 89 |  |
-| 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.8 | 650 | 89 |  |
-| 5 | [Blueair Signature SP1i](https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.7 | 268 | 81 |  |
+| 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.8 | 650 | 89 |  |
+| 5 | [Blueair Signature SP1i](https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.7 | 268 | 81 |  |
 | 6 | [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.7 | 36717 | 80 |  |
 | 7 | [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.7 | 4039 | 80 | Best Budget |
 | 8 | [Blueair Blue Pure 311i Max](https://www.amazon.com/dp/B0BN2LZ9JH?tag=themisreviews-20&linkCode=ll1) | $195.49 | 4.5 | 2682 | 79 |  |
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-air-purifiers.html#B0CYHBHRHW
 
 GoveeLife Air Purifier for Home Large Room, Up to 1162ft², 360° Air Intake
 
-Price $84.99, 4.8 stars from 650 Amazon reviews, score 89. 1K+ bought in past month.
+Price $129.99, 4.8 stars from 650 Amazon reviews, score 89. 1K+ bought in past month.
 
 Govee's bigger purifier adds Google and a 24 dB sleep mode.
 
@@ -132,7 +132,7 @@ Pros:
 
 Cons:
 
-- $84.99
+- $129.99
 - Only 650 reviews
 - No Apple Home
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-air-purifiers.html#B0D1QNCRFH
 
 BLUEAIR Air Purifiers for Home Bedroom Dorm up to 1,190 Ft², Signature SP1i
 
-Price $152.99, 4.7 stars from 268 Amazon reviews, score 81. 1K+ bought in past month.
+Price $179.99, 4.7 stars from 268 Amazon reviews, score 81. 1K+ bought in past month.
 
 Blueair's newer small-room purifier with odor filtering.
 
@@ -158,7 +158,7 @@ Pros:
 Cons:
 
 - Voice assistants aren't named in the bullets
-- $152.99
+- $179.99
 - 4.7 stars
 
 Specs: coverage: 248 sq. ft. in 12.5 min, 1,190 sq. ft. per hour; filter: 7-stage HEPASilent, OdorFence; app: Blueair
@@ -286,6 +286,7 @@ Replacement filters usually run $15 to $60 and last 6 to 12 months. Check the fi
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: New Best Budget: GoveeLife Smart Mini Air Purifier. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

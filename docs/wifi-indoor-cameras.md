@@ -2,7 +2,7 @@
 
 Indoor cameras for home security, pets, and babies, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-indoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-indoor-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-indoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,157 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,157 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (24,157 reviews). The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
 - Best Budget: [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.4 stars (34,644 reviews). A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
@@ -29,7 +29,7 @@ We pulled the best-selling indoor Wi-Fi cameras on Amazon and scored them on rat
 | 3 | [Reolink E1 (4MP)](https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1) | $30.59 | 4.2 | 18986 | 93 | Best No Subscription |
 | 4 | [Aqara Camera E1](https://www.amazon.com/dp/B0CCHQ38D2?tag=themisreviews-20&linkCode=ll1) | $48.99 | 4.2 | 1895 | 93 |  |
 | 5 | [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.4 | 34644 | 86 | Best Budget |
-| 6 | [aosu 2K indoor camera](https://www.amazon.com/dp/B0B28H2DFZ?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 5966 | 86 |  |
+| 6 | [aosu 2K indoor camera](https://www.amazon.com/dp/B0B28H2DFZ?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.4 | 5966 | 86 |  |
 | 7 | [Tapo C100](https://www.amazon.com/dp/B0866S3D82?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 29935 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-indoor-cameras.html#B0BXMSS8Z7
 
 aosu 2K Indoor Camera,Baby Monitor for Home Security with 2.4GHz WiFi only
 
-Price $27.99, 4.4 stars from 5966 Amazon reviews, score 86. 2K+ bought in past month.
+Price $32.99, 4.4 stars from 5966 Amazon reviews, score 86. 2K+ bought in past month.
 
 A cheap 2K pan-and-tilt baby and pet monitor that works with Alexa.
 
@@ -185,7 +185,7 @@ Works with: Amazon Alexa
 Pros:
 
 - 2K with tilt
-- $27.99
+- $32.99
 - 5,966 reviews
 
 Cons:
@@ -259,6 +259,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

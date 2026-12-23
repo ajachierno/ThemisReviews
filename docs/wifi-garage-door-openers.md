@@ -2,7 +2,7 @@
 
 Full garage door openers with Wi-Fi built in, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Garage door opener units. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Garage door opener units. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-door-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-door-openers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-garage-door-openers.csv
 
 ## Quick answer
 
-Our top pick is the Genie StealthDrive Connect 7155-TKV at $333.99, rated 4.4 stars from 5,121 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Genie StealthDrive Connect 7155-TKV at $339.99, rated 4.4 stars from 5,121 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1), $333.99, 4.4 stars (5,121 reviews). The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
+- Best Overall: [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1), $339.99, 4.4 stars (5,121 reviews). The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
 - Best Budget: [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1), $255.59, 4.2 stars (341 reviews). A camera in the opener lets you check the garage from the myQ app.
 - Best with Camera: [Chamberlain 1 HP Belt Drive myQ Opener with camera](https://www.amazon.com/dp/B0G95ZTYDG?tag=themisreviews-20&linkCode=ll1), $349.00, 4.4 stars (50 reviews). A 1 HP motor for heavy doors, with a camera and a 10-year warranty.
 - Best Premium: [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1), $530.20, 4.5 stars (665 reviews). Mounts beside the door, so there's no rail on the ceiling and room for high-lift setups.
@@ -24,7 +24,7 @@ We pulled the complete garage door openers on Amazon with built-in Wi-Fi and sco
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1) | $333.99 | 4.4 | 5121 | 90 | Best Overall |
+| 1 | [Genie StealthDrive Connect 7155-TKV](https://www.amazon.com/dp/B07SKCGMY7?tag=themisreviews-20&linkCode=ll1) | $339.99 | 4.4 | 5121 | 90 | Best Overall |
 | 2 | [Chamberlain Belt Drive myQ Opener 3/4 HP with camera](https://www.amazon.com/dp/B0FQYSF58M?tag=themisreviews-20&linkCode=ll1) | $255.59 | 4.2 | 341 | 87 | Best Budget |
 | 3 | [Chamberlain Wall Mount myQ Opener](https://www.amazon.com/dp/B0C7K97GX2?tag=themisreviews-20&linkCode=ll1) | $530.20 | 4.5 | 665 | 84 | Best Premium |
 | 4 | [Chamberlain 1 HP Belt Drive myQ Opener with camera](https://www.amazon.com/dp/B0G95ZTYDG?tag=themisreviews-20&linkCode=ll1) | $349.00 | 4.4 | 50 | 84 | Best with Camera |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Genie StealthDrive Connect Smart Belt Drive Garage Door Opener, 7155-TKV
 
-Price $333.99, 4.4 stars from 5121 Amazon reviews, score 90. 1K+ bought in past month.
+Price $339.99, 4.4 stars from 5121 Amazon reviews, score 90. 1K+ bought in past month.
 
 The best-connected opener here, with Alexa, Google, and SmartThings named on the listing.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $333.99
+- $339.99
 - 8 ft doors need an extension kit
 - No camera
 
@@ -297,6 +297,7 @@ Chamberlain's myQ works with its own app, Amazon Key, and some car brands, but n
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

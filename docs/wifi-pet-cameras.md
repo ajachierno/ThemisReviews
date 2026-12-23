@@ -2,7 +2,7 @@
 
 Treat-tossing and pan-tilt cameras for checking on pets, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Pet cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-pet-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-pet-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo C210 at $24.99, rated 4.5 stars from 24,210 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Tapo C210 at $24.99, rated 4.5 stars from 24,210 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $24.99, 4.5 stars (24,210 reviews). Skip the treats and get a great pan-tilt camera for $24.99.
 - Best Budget: [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1), $67.99, 4.0 stars (1,569 reviews). A treat-tossing camera from Petcube that can fling treats short, medium, or long distance and dispense them on a schedule.
@@ -29,7 +29,7 @@ We pulled the pet cameras on Amazon and scored them on rating, review volume, an
 | 3 | [TKENPRO 5MP treat camera](https://www.amazon.com/dp/B0GGGPRRSF?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 1051 | 86 | Best Auto-Tracking |
 | 4 | [TKENPRO 2K treat camera](https://www.amazon.com/dp/B0CF5B94X2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.3 | 1051 | 81 |  |
 | 5 | [Petcube Bites 2 Lite](https://www.amazon.com/dp/B08XXKJGKH?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.0 | 1569 | 78 | Best Budget |
-| 6 | [Anona 4K indoor camera (2-pack)](https://www.amazon.com/dp/B0FDX4YGKG?tag=themisreviews-20&linkCode=ll1) | $67.99 | 4.5 | 2715 | 76 |  |
+| 6 | [Anona 4K indoor camera (2-pack)](https://www.amazon.com/dp/B0FDX4YGKG?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.5 | 2715 | 76 |  |
 | 7 | [Enabot EBO Air 2](https://www.amazon.com/dp/B0DZHDF7MD?tag=themisreviews-20&linkCode=ll1) | $199.00 | 4.0 | 450 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-pet-cameras.html#B08XXKJGKH
 
 Anona 4K Indoor Pet Camera 2-Pack, 360-Degree Pan-Tilt, Dual-Band Wi-Fi 6, Auto-Tracking, Two-Way Audio
 
-Price $67.99, 4.5 stars from 2715 Amazon reviews, score 76. 6K+ bought in past month.
+Price $75.99, 4.5 stars from 2715 Amazon reviews, score 76. 6K+ bought in past month.
 
 4K with auto tracking and pet detection on Wi-Fi 6.
 
@@ -187,7 +187,7 @@ Cons:
 
 - No treat tossing
 - No voice assistant listed
-- $67.99 for two
+- $75.99 for two
 
 Specs: video: 4K, 8x zoom, 360° pan-tilt; treats: No; fees: Not stated in bullets
 
@@ -251,6 +251,7 @@ Most need 2.4 GHz Wi-Fi; some also support 5 GHz. Put the camera within good ran
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

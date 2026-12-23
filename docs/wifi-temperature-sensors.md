@@ -2,7 +2,7 @@
 
 Sensors and kits that send alerts to your phone, no smart home hub needed.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-temperature-sensors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $89.99, rated 4.6 stars from 218 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $89.99, rated 4.6 stars from 218 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1), $89.99, 4.6 stars (218 reviews). Three big-screen sensors with weather and a 1,640 ft. range through the gateway.
 - Best Budget: [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (595 reviews). The best value here: three accurate sensors and a long-range base station for about $39.
-- Best Multi-Sensor Kit: [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1), $55.98, 4.6 stars (519 reviews). A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
+- Best Multi-Sensor Kit: [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1), $69.99, 4.6 stars (519 reviews). A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
 - Skip: Thermote Wireless remote temperature sensor. At $138 it's one of the priciest sensors we found, and its five bullets are a few words each with no specs.
 
 We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scored them on rating, review volume, and features: alerts, data history, and probes. Several popular kits use Bluetooth or their own radio to a Wi-Fi gateway; the table shows which.
@@ -24,7 +24,7 @@ We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scor
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [GoveeLife 5-in-1 LCD 3-pack + gateway](https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.6 | 218 | 96 | Best Overall |
-| 2 | [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1) | $55.98 | 4.6 | 519 | 90 | Best Multi-Sensor Kit |
+| 2 | [MOCREO Freezer alarm kit (H5Lite hub)](https://www.amazon.com/dp/B0CZ8ZSP67?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.6 | 519 | 90 | Best Multi-Sensor Kit |
 | 3 | [X-Sense Temperature and humidity monitor kit](https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 595 | 89 | Best Budget |
 | 4 | [Govee H5103 (E-Ink)](https://www.amazon.com/dp/B0B5KF2J34?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 2023 | 87 |  |
 | 5 | [GoveeLife 2.0 Gateway + 3 mini sensors](https://www.amazon.com/dp/B0DQ88P15G?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.3 | 811 | 87 |  |
@@ -32,7 +32,7 @@ We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scor
 | 7 | [Govee H5179](https://www.amazon.com/dp/B0872ZWV8X?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.3 | 7986 | 81 |  |
 | 8 | [SwitchBot 4 outdoor sensors + Hub 2](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10557 | 80 |  |
 | 9 | [Temp Stick Remote Wi-Fi sensor](https://www.amazon.com/dp/B01HH7YD2Y?tag=themisreviews-20&linkCode=ll1) | $149.00 | 4.4 | 3977 | 76 |  |
-| 10 | [Gaoducash Tuya Wi-Fi sensor](https://www.amazon.com/dp/B0B58VSJDG?tag=themisreviews-20&linkCode=ll1) | $12.34 | 3.8 | 805 | 70 |  |
+| 10 | [Gaoducash Tuya Wi-Fi sensor](https://www.amazon.com/dp/B0B58VSJDG?tag=themisreviews-20&linkCode=ll1) | $13.99 | 3.8 | 805 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B0GTV1R5JY
 
 MOCREO WiFi Freezer Thermometer Alarm with Hub and 2 Remote Sensors, No Subscription
 
-Price $55.98, 4.6 stars from 519 Amazon reviews, score 90. 500+ bought in past month.
+Price $69.99, 4.6 stars from 519 Amazon reviews, score 90. 500+ bought in past month.
 
 A freezer and fridge alarm with thin probe cables, a loud hub, and power-outage alerts.
 
@@ -81,7 +81,7 @@ Cons:
 
 - Temperature only
 - ±0.9°F
-- $55.98
+- $69.99
 
 Specs: connection: Hub on Wi-Fi; accuracy: ±0.9°F; display: LCD on the hub; pack: 2 probe sensors + hub; extras: 80 dB hub alarm, offline alert
 
@@ -279,7 +279,7 @@ Review: https://themisreviews.com/wifi-temperature-sensors.html#B01HH7YD2Y
 
 WiFi Temperature Humidity Sensor, Indoor Thermometer Hygrometer with App Alerts (Tuya)
 
-Price $12.34, 3.8 stars from 805 Amazon reviews, score 70. 100+ bought in past month.
+Price $13.99, 3.8 stars from 805 Amazon reviews, score 70. 100+ bought in past month.
 
 The cheapest direct-Wi-Fi sensor, and it can trigger other Smart Life devices.
 
@@ -287,7 +287,7 @@ Works with: Amazon Alexa, Home Assistant (Smart Life app)
 
 Pros:
 
-- $12.34
+- $13.99
 - Works in Smart Life scenes
 - Alexa voice queries
 
@@ -334,6 +334,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

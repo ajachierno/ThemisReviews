@@ -2,7 +2,7 @@
 
 Ceiling fans with Wi-Fi built in, so you control the fan and light from your phone or voice, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ceiling-fans.html  
 Data (JSON): https://themisreviews.com/wifi-ceiling-fans.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-ceiling-fans.csv
 
 ## Quick answer
 
-Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 213 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $159.99, rated 4.4 stars from 213 Amazon reviews (prices checked Dec 23, 2026).
 
-- Best Overall: [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1), $127.99, 4.4 stars (213 reviews). A flush-mount Matter fan with a reversible DC motor.
+- Best Overall: [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1), $159.99, 4.4 stars (213 reviews). A flush-mount Matter fan with a reversible DC motor.
 - Best for Apple Home: [Linkind Matter Smart Ceiling Fan 52 in.](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (44 reviews). A highly rated Matter fan, though new to the market.
 
 We pulled the smart ceiling fans on Amazon and scored them on rating, review volume, and features: a dimmable light, DC motor, reverse mode, and voice control.
@@ -21,16 +21,16 @@ We pulled the smart ceiling fans on Amazon and scored them on rating, review vol
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1) | $127.99 | 4.4 | 213 | 95 | Best Overall |
+| 1 | [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.4 | 213 | 95 | Best Overall |
 | 2 | [Linkind Matter Smart Ceiling Fan 52 in.](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.6 | 44 | 92 | Best for Apple Home |
 | 3 | [Dreo Smart RGBIC Ceiling Fan (low profile)](https://www.amazon.com/dp/B0D65VQMZR?tag=themisreviews-20&linkCode=ll1) | $197.98 | 4.5 | 697 | 89 |  |
 | 4 | [Sofucor Smart Ceiling Fan 52 in. (5 blades)](https://www.amazon.com/dp/B0CN38CD5J?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.4 | 1675 | 88 |  |
-| 5 | [Sofucor Smart Ceiling Fan 52 in. (low profile)](https://www.amazon.com/dp/B0FK9P8FKZ?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 1061 | 88 |  |
+| 5 | [Sofucor Smart Ceiling Fan 52 in. (low profile)](https://www.amazon.com/dp/B0FK9P8FKZ?tag=themisreviews-20&linkCode=ll1) | $132.99 | 4.4 | 1061 | 88 |  |
 | 6 | [ZMISHIBO 52 in. Smart Ceiling Fan with RGB Light](https://www.amazon.com/dp/B0FC262LBH?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 196 | 87 |  |
 | 7 | [Dreo Ceiling Fan 44 in. (flush mount)](https://www.amazon.com/dp/B0D7ZL3Z5T?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.6 | 606 | 84 |  |
 | 8 | [Dreo Smart Ceiling Fan 52 in. (12 speeds)](https://www.amazon.com/dp/B0CW9PK1K4?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.5 | 1172 | 83 |  |
 | 9 | [Qutaotao 52 in. Smart Low Profile Fan (wood)](https://www.amazon.com/dp/B0CLGRLM3C?tag=themisreviews-20&linkCode=ll1) | $142.49 | 4.2 | 1089 | 80 |  |
-| 10 | [Dreo Bedroom Ceiling Fan 42 in.](https://www.amazon.com/dp/B0DRJYL93N?tag=themisreviews-20&linkCode=ll1) | $98.95 | 4.6 | 483 | 78 |  |
+| 10 | [Dreo Bedroom Ceiling Fan 42 in.](https://www.amazon.com/dp/B0DRJYL93N?tag=themisreviews-20&linkCode=ll1) | $98.94 | 4.6 | 483 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lumary Smart WiFi Ceiling Fans with Lights, Low Profile Flush Mount White
 
-Price $127.99, 4.4 stars from 213 Amazon reviews, score 95. 50+ bought in past month.
+Price $159.99, 4.4 stars from 213 Amazon reviews, score 95. 50+ bought in past month.
 
 A flush-mount Matter fan with a reversible DC motor.
 
@@ -54,7 +54,7 @@ Cons:
 
 - 4.4 stars
 - Only 213 reviews
-- $127.99
+- $159.99
 
 Specs: size: Not stated in bullets; mount: Flush mount; light: LED; motor: DC, reversible
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0CN38CD5J
 
 Sofucor 52 Inch Smart Ceiling Fans with Lights, Low Profile Flush Mount
 
-Price $169.99, 4.4 stars from 1061 Amazon reviews, score 88. 50+ bought in past month.
+Price $132.99, 4.4 stars from 1061 Amazon reviews, score 88. 50+ bought in past month.
 
 A popular flush-mount fan for low ceilings.
 
@@ -156,7 +156,7 @@ Pros:
 
 - 1,061 reviews
 - Reversible DC motor
-- $169.99
+- $132.99
 
 Cons:
 
@@ -281,7 +281,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0CLGRLM3C
 
 DREO Bedroom Ceiling Fans with Lights and Remote, Smart Ceiling Fan 42 Inch
 
-Price $98.95, 4.6 stars from 483 Amazon reviews, score 78. 100+ bought in past month.
+Price $98.94, 4.6 stars from 483 Amazon reviews, score 78. 100+ bought in past month.
 
 The cheapest Dreo fan, sized for bedrooms.
 
@@ -289,7 +289,7 @@ Works with: Amazon Alexa, Google Home (Dreo app)
 
 Pros:
 
-- $98.95
+- $98.94
 - 4.6 stars
 - Alexa and Google
 
@@ -320,6 +320,7 @@ Roughly 42-48 inches for a bedroom up to 150 square feet, 52 inches for a typica
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Every Lutron Caseta Smart Hub and hub kit we found on Amazon, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Lutron Clear Connect; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Lutron Clear Connect; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-bridges.html  
 Data (JSON): https://themisreviews.com/lutron-bridges.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/lutron-bridges.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2) at $224.00, rated 4.7 stars from 171 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2) at $224.00, rated 4.7 stars from 171 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Lutron Caseta Smart Hub Pro Kit (L-BDGPRO2)](https://www.amazon.com/dp/B01AVLTHY2?tag=themisreviews-20&linkCode=ll1), $224.00, 4.7 stars (171 reviews). The Pro bridge with a dimmer, Pico, and wallplate, for Hubitat and other systems that need the integration port.
 - Best Hub Only: [Lutron Caseta Smart Hub (L-BDG2)](https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1), $89.95, 4.6 stars (1,979 reviews). Just the hub, for when you already have Caseta switches or want to pick your own.
@@ -28,9 +28,9 @@ Lutron sells only a few Caseta bridges, so this list includes the starter kits t
 | 4 | [Lutron Caseta Diva Smart Dimmer Starter Kit](https://www.amazon.com/dp/B0BSHZ2CTD?tag=themisreviews-20&linkCode=ll1) | $153.38 | 4.7 | 354 | 94 |  |
 | 5 | [Lutron Caseta Deluxe Smart Switch Kit](https://www.amazon.com/dp/B089QXQCT1?tag=themisreviews-20&linkCode=ll1) | $179.95 | 4.6 | 331 | 93 |  |
 | 6 | [Lutron Caseta Smart Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1) | $114.95 | 4.6 | 147 | 91 |  |
-| 7 | [Lutron Caseta Smart Switch Starter Kit](https://www.amazon.com/dp/B08FRPJFXQ?tag=themisreviews-20&linkCode=ll1) | $104.95 | 4.5 | 294 | 86 |  |
+| 7 | [Lutron Caseta Smart Switch Starter Kit](https://www.amazon.com/dp/B08FRPJFXQ?tag=themisreviews-20&linkCode=ll1) | $104.95 | 4.6 | 295 | 86 |  |
 | 8 | [Lutron Caseta Smart Hub (L-BDG2)](https://www.amazon.com/dp/B00XPW67ZM?tag=themisreviews-20&linkCode=ll1) | $89.95 | 4.6 | 1979 | 80 | Best Hub Only |
-| 9 | [Lutron Caseta Smart Hub Repeater](https://www.amazon.com/dp/B084CMKTG3?tag=themisreviews-20&linkCode=ll1) | $75.00 | 4.7 | 452 | 72 |  |
+| 9 | [Lutron Caseta Smart Hub Repeater](https://www.amazon.com/dp/B084CMKTG3?tag=themisreviews-20&linkCode=ll1) | $79.95 | 4.7 | 452 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -202,7 +202,7 @@ Review: https://themisreviews.com/lutron-bridges.html#B0777TC8QZ
 
 Lutron Caseta Smart Switch Starter Kit; Smart Light Switch, Hub & Wallplate
 
-Price $104.95, 4.5 stars from 294 Amazon reviews, score 86. 400+ bought in past month.
+Price $104.95, 4.6 stars from 295 Amazon reviews, score 86. 400+ bought in past month.
 
 A starter kit with an on/off switch for fans and lights that shouldn't be dimmed.
 
@@ -218,7 +218,7 @@ Cons:
 
 - Neutral wire required
 - No Pico remote
-- 4.5 stars from 294 reviews
+- 4.6 stars from 295 reviews
 
 Specs: bridge: Smart Hub; controls: 1 on/off switch; pico: False; extras: Wallplate
 
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/lutron-bridges.html#B00XPW67ZM
 
 Lutron Caseta Smart Hub Repeater, Expands The Range of Caseta Up to 60 Feet
 
-Price $75.00, 4.7 stars from 452 Amazon reviews, score 72. 500+ bought in past month.
+Price $79.95, 4.7 stars from 452 Amazon reviews, score 72. 500+ bought in past month.
 
 Extends Caseta's range by up to 60 ft. for big homes or a hub stuck in a corner.
 
@@ -271,7 +271,7 @@ Pros:
 Cons:
 
 - Needs the standard Smart Hub (L-BDG2-WH)
-- $75.00
+- $79.95
 - Not a bridge on its own
 
 Specs: bridge: Repeater (needs Smart Hub); controls: Not included; pico: False; extras: Power adapter
@@ -295,6 +295,7 @@ Often. Starter kits bundle the Smart Hub with a dimmer and a Pico remote, so com
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

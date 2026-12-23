@@ -2,7 +2,7 @@
 
 Floor and table lamps that work with Apple Home, Google Home, Alexa, and SmartThings, ranked.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-lamps.html  
 Data (JSON): https://themisreviews.com/matter-lamps.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 508 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.7 stars (508 reviews). A soft lantern that looks good switched off.
 - Best Budget: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $69.99, 4.7 stars (2,765 reviews). The best-selling smart table lamp, with real white light and Matter.
@@ -24,10 +24,10 @@ We pulled the smart lamps on Amazon whose listings name Matter support and score
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee Lantern Floor Lamp](https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 508 | 94 | Best Overall |
 | 2 | [Govee Floor Lamp 3](https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 380 | 93 | Best Bright Lamp |
-| 3 | [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.5 | 2630 | 92 |  |
+| 3 | [Govee Floor Lamp 2](https://www.amazon.com/dp/B0CTH2QF23?tag=themisreviews-20&linkCode=ll1) | $127.99 | 4.5 | 2630 | 92 |  |
 | 4 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 2765 | 86 | Best Budget |
 | 5 | [Govee Tree Floor Lamp (3 heads)](https://www.amazon.com/dp/B0F43M9KWW?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 815 | 86 |  |
-| 6 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 1643 | 85 |  |
+| 6 | [Govee Uplighter Floor Lamp (ripple projector)](https://www.amazon.com/dp/B0F3NZ12GL?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.6 | 1643 | 85 |  |
 | 7 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.1 | 234 | 84 |  |
 | 8 | [SwitchBot Floor Lamp with Matter](https://www.amazon.com/dp/B0DZNVXQ94?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.2 | 442 | 82 |  |
 | 9 | [Nanoleaf Matter Smart Floor Lamp](https://www.amazon.com/dp/B0DQSB2B5H?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 106 | 78 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0GQT4YJ5F
 
 Govee Floor Lamp 2, RGBIC Smart Floor Lamp for Living Room, Bedroom
 
-Price $159.99, 4.5 stars from 2630 Amazon reviews, score 92. 1K+ bought in past month.
+Price $127.99, 4.5 stars from 2630 Amazon reviews, score 92. 1K+ bought in past month.
 
 Govee's most-reviewed Matter floor lamp, bright enough to light a room.
 
@@ -108,7 +108,7 @@ Pros:
 Cons:
 
 - Matter needs IPv6 on your network
-- $159.99
+- $127.99
 - Corner use only
 
 Specs: style: Corner pole; brightness: 1,725 lm; color: RGBICWW; extras: Matter (needs an IPv6 network)
@@ -174,7 +174,7 @@ Review: https://themisreviews.com/matter-lamps.html#B0F43M9KWW
 
 Govee Uplighter Floor Lamp for Living Room, RGBIC Ripple Projector
 
-Price $169.99, 4.6 stars from 1643 Amazon reviews, score 85. 10K+ bought in past month.
+Price $179.99, 4.6 stars from 1643 Amazon reviews, score 85. 10K+ bought in past month.
 
 A ripple projector, color column, and reading light in one Matter lamp.
 
@@ -188,7 +188,7 @@ Pros:
 
 Cons:
 
-- $169.99
+- $179.99
 - Needs a tall ceiling for the ripples
 - Corded
 
@@ -324,6 +324,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

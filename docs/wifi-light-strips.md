@@ -2,7 +2,7 @@
 
 Wi-Fi LED strips for bedrooms, TVs, and gaming setups, ranked from live Amazon data.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Light strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-light-strips.html  
 Data (JSON): https://themisreviews.com/wifi-light-strips.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $74.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $74.99, rated 4.4 stars from 666 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1), $74.99, 4.4 stars (666 reviews). The best-looking strip here: real white LEDs plus multicolor effects, on Matter.
 - Best Budget: [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1), $18.99, 4.4 stars (8,492 reviews). A long, cheap Wi-Fi strip with a remote and voice control.
@@ -25,7 +25,7 @@ We pulled the best-selling Wi-Fi LED light strips on Amazon and scored them on r
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee Strip Light 2 Pro (RGBWWIC)](https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1) | $74.99 | 4.4 | 666 | 90 | Best Overall |
 | 2 | [Govee RGBIC 100 ft (2 x 50 ft)](https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.4 | 7752 | 88 | Best Premium |
-| 3 | [Govee RGBIC Neon Rope 10 ft](https://www.amazon.com/dp/B0BXNCRPS1?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 1001 | 84 |  |
+| 3 | [Govee RGBIC Neon Rope 10 ft](https://www.amazon.com/dp/B0BXNCRPS1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.5 | 1001 | 84 |  |
 | 4 | [Tapo L930-5 RGBWIC](https://www.amazon.com/dp/B0B2KY8X4M?tag=themisreviews-20&linkCode=ll1) | $27.99 | 3.8 | 414 | 84 | Best for Apple Home |
 | 5 | [DAYBETTER 100 ft Wi-Fi strip](https://www.amazon.com/dp/B0CFQRCSQ1?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.4 | 8492 | 81 | Best Budget |
 | 6 | [DAYBETTER 100 ft Tuya Wi-Fi strip](https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 25393 | 80 |  |
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-light-strips.html#B09VBZC2CX
 
 Govee RGBIC LED Neon Rope Lights, 10ft Gaming Lights for Gaming Desks
 
-Price $99.99, 4.5 stars from 1001 Amazon reviews, score 84. 500+ bought in past month.
+Price $79.99, 4.5 stars from 1001 Amazon reviews, score 84. 500+ bought in past month.
 
 A diffused neon rope with no hot spots, made for desks and gaming setups.
 
@@ -108,7 +108,7 @@ Pros:
 
 Cons:
 
-- $99.99 for 10 ft
+- $79.99 for 10 ft
 - Cut pieces can't be reused
 - Only 1,001 reviews
 
@@ -297,6 +297,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

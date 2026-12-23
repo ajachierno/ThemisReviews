@@ -2,7 +2,7 @@
 
 Devices that bring 433 MHz remotes and sensors into a smart home.
 
-Data captured 2026-12-22 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: 433 MHz RF; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-bridges.html  
 Data (JSON): https://themisreviews.com/rf-bridges.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-bridges.csv
 
 ## Quick answer
 
-Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best SDR Receiver: [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1), $47.95, 4.3 stars (358 reviews). A tiny SDR for a Raspberry Pi or mini PC with crowded ports.
 - Best Budget SDR: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $42.49, 4.0 stars (3,400 reviews). The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.

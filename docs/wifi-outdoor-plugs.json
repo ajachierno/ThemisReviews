@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor smart plugs",
- "data_captured": "2026-12-22",
- "updated": "2026-12-22",
+ "data_captured": "2026-12-23",
+ "updated": "2026-12-23",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-22",
-  "lead": "Our top pick is the meross Outdoor Smart Plug (2 sockets) at $25.99, rated 4.4 stars from 3,985 Amazon reviews (prices checked Dec 22, 2026).",
+  "as_of": "2026-12-23",
+  "lead": "Our top pick is the meross Outdoor Smart Plug (2 sockets) at $25.99, rated 4.4 stars from 3,985 Amazon reviews (prices checked Dec 23, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B08NXY7WWX",
-    "name": "Wyze Plug Outdoor",
-    "price": 19.59,
-    "rating": 4.4,
-    "reviews_count": 3709,
-    "reason": "The only outdoor plug here that tracks energy use.",
-    "amazon_url": "https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B07JQSX11M",
+    "name": "BN-LINK Outdoor Smart Plug (3 outlets)",
+    "price": 19.99,
+    "rating": 4.3,
+    "reviews_count": 13818,
+    "reason": "Three heavy-duty outlets on a short cord, with 13,777 reviews.",
+    "amazon_url": "https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Apple Home",
@@ -69,13 +69,13 @@
    },
    {
     "label": "Best for Holiday Lights",
-    "asin": "B094YHJJVG",
-    "name": "Amazon Basics Outdoor Smart Plug",
-    "price": 20.87,
-    "rating": 4.5,
-    "reviews_count": 3862,
-    "reason": "An IP65 two-outlet plug for Alexa homes, and only Alexa homes.",
-    "amazon_url": "https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B08NXY7WWX",
+    "name": "Wyze Plug Outdoor",
+    "price": 36.97,
+    "rating": 4.4,
+    "reviews_count": 3709,
+    "reason": "The only outdoor plug here that tracks energy use.",
+    "amazon_url": "https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -91,11 +91,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B08NXY7WWX",
-   "name": "Wyze Plug Outdoor",
-   "price": 19.59,
-   "why": "Highest score (87) among the cheapest third of picks (up to $19.99 each): 4.4 stars from 3,709 reviews, $19.59.",
-   "amazon_url": "https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B07JQSX11M",
+   "name": "BN-LINK Outdoor Smart Plug (3 outlets)",
+   "price": 19.99,
+   "why": "Highest score (81) among the cheapest third of picks (up to $20.69 each): 4.3 stars from 13,818 reviews, $19.99.",
+   "amazon_url": "https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
@@ -107,11 +107,11 @@
   },
   {
    "label": "Best for Holiday Lights",
-   "asin": "B094YHJJVG",
-   "name": "Amazon Basics Outdoor Smart Plug",
-   "price": 20.87,
-   "why": "Highest score of the picks that fit this award (83): 4.5 stars from 3,862 reviews, $20.87.",
-   "amazon_url": "https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B08NXY7WWX",
+   "name": "Wyze Plug Outdoor",
+   "price": 36.97,
+   "why": "Highest score of the picks that fit this award (87): 4.4 stars from 3,709 reviews, $36.97.",
+   "amazon_url": "https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Kasa plugs have an official TP-Link integration in Home Assistant; Smart Life (Tuya) plugs work with its Tuya integration.",
@@ -231,13 +231,13 @@
    "name": "Wyze Plug Outdoor, Dual Outlets Energy Monitoring, IP64, 2.4GHz WiFi Smart Plug, Works with Alexa, Google Assistant, IFTTT, No Hub Required, Black",
    "brand": "Wyze",
    "model": "Plug Outdoor",
-   "price": 19.59,
+   "price": 36.97,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 3709,
    "score": 87,
    "awards": [
-    "Best Budget"
+    "Best for Holiday Lights"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -257,7 +257,7 @@
     "4.4 stars"
    ],
    "cons": [
-    "$19.59",
+    "$36.97",
     "No Apple Home",
     "Wyze app"
    ],
@@ -287,9 +287,7 @@
    "rating": 4.5,
    "reviews_count": 3862,
    "score": 83,
-   "awards": [
-    "Best for Holiday Lights"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -386,7 +384,9 @@
    "rating": 4.3,
    "reviews_count": 13818,
    "score": 81,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -582,7 +582,7 @@
    "name": "Kasa Outdoor Smart Plug KP401, Smart Home Wi-Fi Outlet Timer",
    "brand": "Kasa",
    "model": "KP401 Outdoor Smart Plug",
-   "price": 18.42,
+   "price": 18.39,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 7044,
@@ -602,7 +602,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "A cheap single outdoor plug with long Wi-Fi range.",
    "pros": [
-    "$18.42",
+    "$18.39",
     "IP64",
     "10K+ bought in the past month"
    ],
@@ -643,6 +643,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "New Best Budget: BN-LINK Outdoor Smart Plug (3 outlets).",
+    "New Best for Holiday Lights: Wyze Plug Outdoor.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

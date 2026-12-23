@@ -2,7 +2,7 @@
 
 Z-Wave sensors that combine motion, temperature, humidity, and light, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Z-Wave; product type: Multisensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-multisensors.html  
 Data (JSON): https://themisreviews.com/z-wave-multisensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-multisensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec MultiSensor 7 at $69.99, rated 3.8 stars from 115 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Aeotec MultiSensor 7 at $69.99, rated 3.8 stars from 115 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1), $69.99, 3.8 stars (115 reviews). The most readings in one Z-Wave sensor, and small enough for a ceiling light fitting.
 

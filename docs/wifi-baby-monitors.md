@@ -2,7 +2,7 @@
 
 Wi-Fi baby monitors with phone apps and parent displays, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Wi-Fi; product type: Baby monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Baby monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-baby-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-baby-monitors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-baby-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Blemil 5.5" smart monitor at $89.99, rated 4.6 stars from 158 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Blemil 5.5" smart monitor at $89.99, rated 4.6 stars from 158 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1), $89.99, 4.6 stars (158 reviews). The biggest parent screen here, with up to 22 hours of battery.
 - Best Smart Features: [ARENTI C3 kit (PTZ)](https://www.amazon.com/dp/B0H5BVB9CY?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (58 reviews). A pan-tilt kit that adds Alexa and Google plus feeding reminders.
-- Best Budget (App Only): [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $24.99, 4.5 stars (24,210 reviews). A $30 security camera that works fine as an app-only baby monitor.
+- Best Budget (App Only): [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $24.99, 4.5 stars (24,210 reviews). An inexpensive security camera that works fine as an app-only baby monitor.
 
 We pulled the smart baby monitors on Amazon and scored them on rating, review volume, and features: a parent display, pan and tilt, and no-subscription use.
 
@@ -117,7 +117,7 @@ Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera, C210
 
 Price $24.99, 4.5 stars from 24210 Amazon reviews, score 88. 7K+ bought in past month.
 
-A $30 security camera that works fine as an app-only baby monitor.
+An inexpensive security camera that works fine as an app-only baby monitor.
 
 Works with: Amazon Alexa, Google Home, Home Assistant (Tapo app)
 

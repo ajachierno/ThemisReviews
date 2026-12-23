@@ -2,7 +2,7 @@
 
 Zigbee bulbs for Hue bridges, Echo hubs, and open Zigbee hubs, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-23 from Amazon listings; protocol: Zigbee; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-bulbs.html  
 Data (JSON): https://themisreviews.com/zigbee-bulbs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 23, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (252 reviews). A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.
 - Best Budget: [THIRDREALITY Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1), $26.99, 4.3 stars (691 reviews). Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.
@@ -29,8 +29,8 @@ We pulled the Zigbee smart bulbs selling on Amazon and scored them on rating, re
 | 4 | [THIRDREALITY Smart Color Bulb ZB3 BR30 (4-pack)](https://www.amazon.com/dp/B0F3XFPTGS?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 106 | 85 |  |
 | 5 | [innr White & Color (2-pack)](https://www.amazon.com/dp/B0FH59TRX1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.9 | 42 | 83 | Best Bright Bulb |
 | 6 | [Philips Hue Essential A19 (4-pack)](https://www.amazon.com/dp/B0FMGP1P6W?tag=themisreviews-20&linkCode=ll1) | $59.85 | 4.5 | 1252 | 79 | Best for Hue Homes |
-| 7 | [Sengled Zigbee bulb (daylight, 4-pack)](https://www.amazon.com/dp/B078HHWQWG?tag=themisreviews-20&linkCode=ll1) | $14.08 | 4.2 | 3863 | 77 |  |
-| 8 | [Sengled Zigbee bulb (daylight, 8-pack)](https://www.amazon.com/dp/B0791ZWZ2Q?tag=themisreviews-20&linkCode=ll1) | $20.09 | 4.2 | 3863 | 77 |  |
+| 7 | [Sengled Zigbee bulb (daylight, 4-pack)](https://www.amazon.com/dp/B078HHWQWG?tag=themisreviews-20&linkCode=ll1) | $15.83 | 4.2 | 3863 | 77 |  |
+| 8 | [Sengled Zigbee bulb (daylight, 8-pack)](https://www.amazon.com/dp/B0791ZWZ2Q?tag=themisreviews-20&linkCode=ll1) | $23.43 | 4.2 | 3863 | 77 |  |
 | 9 | [ERIA BR30 color (2-pack)](https://www.amazon.com/dp/B07ZDHNN5M?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.4 | 59 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -203,7 +203,7 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B0FMGP1P6W
 
 Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 4 Pack
 
-Price $14.08, 4.2 stars from 3863 Amazon reviews, score 77. 50+ bought in past month.
+Price $15.83, 4.2 stars from 3863 Amazon reviews, score 77. 50+ bought in past month.
 
 Four cheap white Zigbee bulbs that pair straight to Echo hubs.
 
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/zigbee-bulbs.html#B078HHWQWG
 
 Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack
 
-Price $20.09, 4.2 stars from 3863 Amazon reviews, score 77. 100+ bought in past month.
+Price $23.43, 4.2 stars from 3863 Amazon reviews, score 77. 100+ bought in past month.
 
 The same Sengled white bulb in an 8-pack.
 
@@ -296,6 +296,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices and ratings re-checked. Added pack sizes for the Sengled and ERIA bulbs and the 800-lumen rating for the THIRDREALITY ZL1, and corrected the per-bulb prices on the multipacks.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
