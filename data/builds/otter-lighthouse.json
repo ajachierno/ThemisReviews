@@ -1,0 +1,50 @@
+{
+ "slug": "otter-lighthouse",
+ "title": "Ottoline's Lighthouse",
+ "platform": "Apple Home",
+ "checked": "2026-12-22",
+ "hook": "Ottoline the otter has kept a lighthouse for forty years and no ship has come. Opening the gallery door now turns on her beam, and the first ship in forty years turns out to be a duck. It takes $170.93 of smart home gear (plus an Apple home hub) to light one rubber duck.",
+ "extra": "Props not included: one plug-in motorised display turntable on a stand, one flashlight and tape, one rubber duck in a captain's cap, one gallery door with a handle at otter height, one otter.",
+ "total": 170.93,
+ "devices": [
+  {
+   "label": "Eve Door & Window",
+   "role": "trigger",
+   "price": 29.95,
+   "asin": "B0BZSY26WP",
+   "review": "matter-door-sensors"
+  },
+  {
+   "label": "Tapo In-Wall Outlet",
+   "role": "action",
+   "price": 20.99,
+   "asin": "B0DLLQR3K7",
+   "review": "matter-outlets"
+  },
+  {
+   "label": "Govee Neon Rope Light",
+   "role": "payoff",
+   "price": 119.99,
+   "asin": "B0DL9G5F5R",
+   "review": "matter-light-strips"
+  }
+ ],
+ "needs": [
+  "an Apple home hub with Thread (HomePod mini, HomePod 2nd gen, or Apple TV 4K Wi-Fi + Ethernet): the Eve sensor is Matter over Thread, and the hub runs the automation while you are out",
+  "the Eve Door & Window sensor, Tapo P210M in-wall outlet and Govee Neon Rope Light added to Apple Home over Matter (the outlet and the strip run on Wi-Fi, no Thread needed)",
+  "the Tapo P210M is hardwired: it replaces a wall receptacle and needs a neutral wire, so hire an electrician if you are not comfortable with mains wiring"
+ ],
+ "rules": [
+  "Apple Home automation, 'A Sensor Detects Something': when the Eve Door & Window sensor is opened.",
+  "Action 1: turn on the outlet the turntable is plugged into.",
+  "Action 2: turn on the Govee neon rope light (one solid colour; animated effects stay in the Govee app)."
+ ],
+ "caveats": [
+  "Apple lists Matter outlets, lights and contact sensors as supported in Home. TP-Link, Govee and Eve each list Apple Home, but the Tapo outlet's two sockets are toggled individually per Matter Alpha and we did not test it in Apple Home ourselves.",
+  "The flashlight taped to the turntable is not smart and stays on; only the turntable's power comes from the outlet. A motor load on a smart outlet is a small draw, but check the turntable's rating.",
+  "The sensor reports open when its magnet moves away from the sensor body; fit the body on the frame and the magnet on the door.",
+  "No ships were harmed. Ottoline and the duck are cartoons."
+ ],
+ "timing": "Apple Home usually reacts to a door sensor in about a second; the video shows roughly that. The turntable sweep is slowed to a lighthouse pace.",
+ "video": "https://www.youtube.com/shorts/ICOTfWnIN_A"
+}
