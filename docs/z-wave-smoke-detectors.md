@@ -2,7 +2,7 @@
 
 Smoke and CO alarms that report to your Z-Wave hub, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Z-Wave; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-smoke-detectors.html  
 Data (JSON): https://themisreviews.com/z-wave-smoke-detectors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN55 DC Signal Sensor (800 Series LR) at $44.95, rated 4.9 stars from 63 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Zooz ZEN55 DC Signal Sensor (800 Series LR) at $44.95, rated 4.9 stars from 63 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.9 stars (63 reviews). Wires into one interconnected alarm so the whole system reports to your hub.
 

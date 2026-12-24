@@ -2,7 +2,7 @@
 
 Zigbee relays that make any switch or appliance smart, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-relays.html  
 Data (JSON): https://themisreviews.com/zigbee-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-relays.csv
 
 ## Quick answer
 
-Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1), $23.90, 4.3 stars (217 reviews). Four dry-contact channels for gates, shutters, and blinds, with three operating modes.
 - Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.4 stars (313 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
@@ -30,7 +30,7 @@ We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rat
 | 5 | [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.4 | 313 | 76 | Best Budget |
 | 6 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 59 | 74 |  |
 | 7 | [SONOFF ZBMINIL2 no-neutral (2-pack)](https://www.amazon.com/dp/B0BYNRF8GV?tag=themisreviews-20&linkCode=ll1) | $29.90 | 4.2 | 1069 | 73 |  |
-| 8 | [SONOFF ZBMINIR2](https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1) | $12.90 | 4.6 | 1792 | 71 |  |
+| 8 | [SONOFF ZBMINIR2 (4-pack)](https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1) | $45.90 | 4.6 | 1792 | 71 |  |
 | 9 | [SONOFF MINI ONE (MINI-ZB1GS)](https://www.amazon.com/dp/B0HCZD5HS4?tag=themisreviews-20&linkCode=ll1) | $17.01 | 4.6 | 121 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -225,13 +225,13 @@ Specs: channels: 1 each, 2 relays; rating: Not stated in bullets; extras: Works 
 Buy on Amazon: https://www.amazon.com/dp/B0BYNRF8GV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-relays.html#B0BYNRF8GV
 
-### 8. SONOFF ZBMINIR2
+### 8. SONOFF ZBMINIR2 (4-pack)
 
-SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module (Zigbee Hub and Neutral Required)
+SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)
 
-Price $12.90, 4.6 stars from 1792 Amazon reviews, score 71. 400+ bought in past month.
+Price $45.90, 4.6 stars from 1792 Amazon reviews, score 71. 400+ bought in past month.
 
-A tiny relay that makes one existing switch smart, for $12.90.
+Four tiny relays, each making one existing switch smart, for $45.90 (about $11.50 each).
 
 Works with: Home Assistant, Amazon Alexa, Google Home, SmartThings, Hubitat Elevation, Homey Pro
 
@@ -247,7 +247,7 @@ Cons:
 - Needs a Zigbee hub
 - Load rating isn't in the bullets
 
-Specs: channels: 1; rating: Not stated in bullets; extras: Works with rocker or push-button switches; neutral: Required (per the title)
+Specs: channels: 1 each, 4 relays; rating: Not stated in bullets; extras: Works with rocker or push-button switches; neutral: Required (per the title)
 
 Buy on Amazon: https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-relays.html#B0DFLR468J
@@ -295,6 +295,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

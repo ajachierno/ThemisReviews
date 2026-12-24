@@ -2,7 +2,7 @@
 
 Wi-Fi smoke and carbon monoxide alarms that alert your phone, ranked from live Amazon data.
 
-Data captured 2026-12-17 from Amazon listings; protocol: Wi-Fi; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smoke-detectors.html  
 Data (JSON): https://themisreviews.com/wifi-smoke-detectors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 594 Amazon reviews (prices checked Dec 17, 2026).
+Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 594 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1), $69.97, 4.3 stars (594 reviews). Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.
 - Best Budget: [Kidde Smart Smoke with Ring (RGSDR)](https://www.amazon.com/dp/B0FP3F4GJS?tag=themisreviews-20&linkCode=ll1), $49.98, 4.1 stars (297 reviews). The smoke-only version, for bedrooms and rooms without gas appliances.
@@ -29,7 +29,7 @@ We pulled the smart smoke and CO alarms selling on Amazon and scored them on rat
 | 5 | [Kidde Smart Smoke with Ring, hardwired (RGSAR)](https://www.amazon.com/dp/B0F7N5YS7T?tag=themisreviews-20&linkCode=ll1) | $54.97 | 4.1 | 265 | 79 |  |
 | 6 | [Kidde Hardwired smart smoke (Kidde app)](https://www.amazon.com/dp/B0F7JNJ2CL?tag=themisreviews-20&linkCode=ll1) | $54.97 | 3.8 | 128 | 76 |  |
 | 7 | [First Alert SC5 (battery)](https://www.amazon.com/dp/B0DS2W3794?tag=themisreviews-20&linkCode=ll1) | $114.00 | 2.8 | 734 | 75 |  |
-| 8 | [eufy Smoke Alarm E10](https://www.amazon.com/dp/B0FB8NYT9S?tag=themisreviews-20&linkCode=ll1) | $45.98 | 4.5 | 96 | 73 |  |
+| 8 | [eufy Smoke Alarm E10](https://www.amazon.com/dp/B0FB8NYT9S?tag=themisreviews-20&linkCode=ll1) | $55.98 | 4.5 | 96 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -222,7 +222,7 @@ Review: https://themisreviews.com/wifi-smoke-detectors.html#B0DS2W3794
 
 eufy Security Smoke Alarm E10, Smoke Detector, Ultra-Compact 70 mm Design
 
-Price $45.98, 4.5 stars from 96 Amazon reviews, score 73. 500+ bought in past month.
+Price $55.98, 4.5 stars from 96 Amazon reviews, score 73. 500+ bought in past month.
 
 A tiny smoke alarm for homes that already run eufy cameras and a HomeBase.
 
@@ -276,6 +276,7 @@ If your home has hardwired alarms, replace them with hardwired smart alarms so t
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Dropped Kidde Smart Smoke + CO with Ring, hardwired (RGCUAR). Prices, ratings, and review counts refreshed from Amazon. Removed the Kidde Smart Smoke + CO with Ring, hardwired (RGCUAR): Amazon lists it as temporarily out of stock with no buy box. The hardwired smoke-only Ring model (RGSAR) and the Kidde-app hardwired combo remain. The Nest Protect avoid pick still has only third-party offers. Prices and ratings re-checked.
 - 2026-12-15: New Best Budget: Kidde Smart Smoke with Ring (RGSDR). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

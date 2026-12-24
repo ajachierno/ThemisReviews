@@ -2,7 +2,7 @@
 
 Wi-Fi dehumidifiers for basements and damp rooms, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dehumidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-dehumidifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 190 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 190 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $294.99, 4.2 stars (190 reviews). The same Midea with a pump, for basements without a floor drain.
 - Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (305 reviews). Midea's large-basement model with voice control.
@@ -30,7 +30,7 @@ We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on 
 | 5 | [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1) | $422.47 | 4.3 | 134 | 81 | Best With a Pump |
 | 6 | [Frigidaire 22-Pint Wi-Fi Dehumidifier](https://www.amazon.com/dp/B0DFZHBSZX?tag=themisreviews-20&linkCode=ll1) | $198.00 | 4.2 | 177 | 80 |  |
 | 7 | [Midea Cube 20 Pint](https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 2623 | 79 |  |
-| 8 | [GoveeLife Dehumidifier (50-137 pints)](https://www.amazon.com/dp/B0BR7RHQB9?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.0 | 1638 | 78 |  |
+| 8 | [GoveeLife Dehumidifier (50-137 pints)](https://www.amazon.com/dp/B0BR7RHQB9?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.0 | 1638 | 78 |  |
 | 9 | [hOmeLabs 50 Pint Dehumidifier (7,000 sq. ft.)](https://www.amazon.com/dp/B073VBWKJZ?tag=themisreviews-20&linkCode=ll1) | $269.95 | 4.4 | 25683 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -224,7 +224,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B08ZMY8BC8
 
 GoveeLife Dehumidifier for Home 4,500ft², 50 to 137 Pints, 2.0Gal Bucket
 
-Price $249.99, 4.0 stars from 1638 Amazon reviews, score 78. 300+ bought in past month.
+Price $299.99, 4.0 stars from 1638 Amazon reviews, score 78. 300+ bought in past month.
 
 A big-capacity unit with app, voice, and touch control.
 
@@ -239,7 +239,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- $249.99
+- $299.99
 - Max pints measured at extreme conditions
 
 Specs: capacity: Up to 137 pints (test conditions); coverage: Up to 4,500 sq. ft.; drain: 2-gallon bucket or hose; app: Govee Home
@@ -288,6 +288,7 @@ A full-bucket alert on your phone, a humidity target, schedules, and remote cont
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon. Dropped LG PuriCare 50-Pint WiFi Dehumidifier.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

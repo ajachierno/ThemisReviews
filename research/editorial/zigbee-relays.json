@@ -73,9 +73,9 @@
   "products": [
     {
       "asin": "B0DFLR468J",
-      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module (Zigbee Hub and Neutral Required)",
+      "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
       "brand": "SONOFF",
-      "model": "ZBMINIR2",
+      "model": "ZBMINIR2 (4-pack)",
       "systems": [
         "home-assistant",
         "alexa",
@@ -85,7 +85,7 @@
         "homey"
       ],
       "specs": {
-        "channels": "1",
+        "channels": "1 each, 4 relays",
         "rating": "Not stated in bullets",
         "extras": "Works with rocker or push-button switches",
         "neutral": "Required (per the title)"
@@ -96,7 +96,7 @@
         "power_meter": false,
         "multi_channel": false
       },
-      "verdict": "A tiny relay that makes one existing switch smart, for $12.90.",
+      "verdict": "Four tiny relays, each making one existing switch smart, for $45.90 (about $11.50 each).",
       "pros": [
         "Works with rocker or push-button switches",
         "Tiny enough for crowded boxes",

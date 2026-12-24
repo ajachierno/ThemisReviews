@@ -2,7 +2,7 @@
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-purifiers.html  
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 764 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 764 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $80.99, 4.5 stars (764 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
 - Best Budget: [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1), $49.99, 4.7 stars (4,054 reviews). A small bedroom purifier with app control, Alexa, and filter reminders.

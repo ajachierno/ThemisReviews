@@ -2,7 +2,7 @@
 
 SwitchBot curtain openers and blind tilters that retrofit what you already have, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-blinds.html  
 Data (JSON): https://themisreviews.com/bluetooth-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.3 stars from 60 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $199.99, rated 4.3 stars from 60 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $179.99, 4.3 stars (60 reviews). Everything you need for voice-controlled curtains in one box.
+- Best Overall: [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $199.99, 4.3 stars (60 reviews). Everything you need for voice-controlled curtains in one box.
 
 We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored them on rating, review volume, and features: rod type, solar charging, and Matter through a hub.
 
@@ -20,12 +20,12 @@ We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.3 | 60 | 82 | Best Overall |
-| 2 | [SwitchBot Curtain 3 Rod (2025) 2-pack](https://www.amazon.com/dp/B0F9W85LWF?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.3 | 186 | 79 |  |
+| 1 | [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.3 | 60 | 82 | Best Overall |
+| 2 | [SwitchBot Curtain 3 Rod (2025) 2-pack](https://www.amazon.com/dp/B0F9W85LWF?tag=themisreviews-20&linkCode=ll1) | $148.99 | 4.3 | 186 | 79 |  |
 | 3 | [SwitchBot Blind Tilt](https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.3 | 1485 | 76 |  |
-| 4 | [SwitchBot Curtain 3 Rod (2025) 2-pack with remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $144.99 | 4.0 | 272 | 76 |  |
+| 4 | [SwitchBot Curtain 3 Rod (2025) 2-pack with remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.0 | 273 | 76 |  |
 | 5 | [SwitchBot Curtain 3 (U Rail)](https://www.amazon.com/dp/B0C6XZYFS7?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 546 | 70 |  |
-| 6 | [SwitchBot Curtain 3 Rod (2025)](https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 185 | 70 |  |
+| 6 | [SwitchBot Curtain 3 Rod (2025)](https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 186 | 70 |  |
 | 7 | [SwitchBot Curtain opener with solar panel](https://www.amazon.com/dp/B0FSL2PLK6?tag=themisreviews-20&linkCode=ll1) | $83.99 | 4.2 | 36 | 69 |  |
 | 8 | [SwitchBot Curtain 3 (Rod)](https://www.amazon.com/dp/B0C6XVXPCC?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.0 | 1651 | 66 |  |
 | 9 | [HeyBlinds Blackout motorized blinds 25" x 72"](https://www.amazon.com/dp/B0GGQQ7SP2?tag=themisreviews-20&linkCode=ll1) | $105.00 | 4.5 | 39 | 65 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Automatic Curtain Opener 2-Pack with Hub Mini, Wi-Fi Remote Control, Alexa, Google Home, HomeKit
 
-Price $179.99, 4.3 stars from 60 Amazon reviews, score 82. 400+ bought in past month.
+Price $199.99, 4.3 stars from 60 Amazon reviews, score 82. 300+ bought in past month.
 
 Everything you need for voice-controlled curtains in one box.
 
@@ -50,7 +50,7 @@ Pros:
 
 Cons:
 
-- $179.99
+- $199.99
 - Only 60 reviews
 - Hub Mini needs a Matter-capable hub for Apple Home
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0FKH3PQT1
 
 SwitchBot 2025 Curtain 3 Rod Automatic Curtain Opener, Bluetooth, 2-Pack, Add Hub for Matter
 
-Price $134.99, 4.3 stars from 186 Amazon reviews, score 79. 500+ bought in past month.
+Price $148.99, 4.3 stars from 186 Amazon reviews, score 79. 500+ bought in past month.
 
 Two 2025 rod openers for a pair of curtains.
 
@@ -77,7 +77,7 @@ Pros:
 
 Cons:
 
-- $134.99
+- $148.99
 - 4.3 stars
 - No hub included
 
@@ -117,9 +117,9 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0BMLFZ4CP
 
 SwitchBot 2025 Automatic Curtain Opener 2-Pack with Remote, Bluetooth, Add Hub for Alexa, Google, HomeKit
 
-Price $144.99, 4.0 stars from 272 Amazon reviews, score 76. 500+ bought in past month.
+Price $152.99, 4.0 stars from 273 Amazon reviews, score 76. 500+ bought in past month.
 
-Two openers plus a Bluetooth remote, for $10 more than the plain 2-pack.
+Two openers plus a Bluetooth remote, for $4 more than the plain 2-pack.
 
 Works with: Amazon Alexa, Google Home, Apple Home, SmartThings, Home Assistant (SwitchBot app)
 
@@ -133,7 +133,7 @@ Cons:
 
 - 4.0 stars
 - No hub included
-- $144.99
+- $152.99
 
 Specs: type: 2 curtain openers + remote; power: Battery; hub: Optional SwitchBot hub
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0C6XZYFS7
 
 SwitchBot 2025 Curtain 3 Rod Automatic Curtain Opener, Bluetooth, Add Hub for Alexa, Google, HomeKit via Matter
 
-Price $69.99, 4.4 stars from 185 Amazon reviews, score 70. 400+ bought in past month.
+Price $89.99, 4.5 stars from 186 Amazon reviews, score 70. 400+ bought in past month.
 
 The 2025 rod model clears telescoping-rod bumps up to 4 mm.
 
@@ -185,7 +185,7 @@ Pros:
 
 Cons:
 
-- $69.99
+- $89.99
 - Hub needed for voice
 - Only 182 reviews
 
@@ -291,6 +291,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

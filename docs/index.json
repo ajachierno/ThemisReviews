@@ -4,7 +4,7 @@
  "description": "Side-by-side reviews of smart home gear. Start with the system that runs your house, pick the protocol it speaks, then choose the switches, sensors, and locks that work on it.",
  "llms_txt": "https://themisreviews.com/llms.txt",
  "sitemap": "https://themisreviews.com/sitemap.xml",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "data_source": "Amazon product listings; each page carries its own data_captured date.",
  "page_json": "Every review page has a JSON twin at the same path with .json in place of .html.",
  "protocols": [
@@ -94,8 +94,8 @@
    "json": "https://themisreviews.com/z-wave-dimmers.json",
    "protocol": "Z-Wave",
    "product_type": "Dimmers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -110,8 +110,8 @@
      "label": "Best Budget",
      "asin": "B0FX36Z8VN",
      "name": "UltraPro 800 Series LR dimmer, paddle",
-     "price": 29.51,
-     "why": "Highest score (81) among the cheapest third of picks (up to $29.51 each): 3.9 stars from 49 reviews, $29.51.",
+     "price": 29.41,
+     "why": "Highest score (81) among the cheapest third of picks (up to $29.41 each): 3.9 stars from 49 reviews, $29.41.",
      "amazon_url": "https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -168,7 +168,7 @@
    "json": "https://themisreviews.com/z-wave-door-sensors.json",
    "protocol": "Z-Wave",
    "product_type": "Door and window sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 7,
    "awards": [
@@ -213,8 +213,8 @@
    "json": "https://themisreviews.com/z-wave-motion-sensors.json",
    "protocol": "Z-Wave",
    "product_type": "Motion sensors",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 7,
    "awards": [
     {
@@ -242,16 +242,16 @@
    "json": "https://themisreviews.com/z-wave-leak-sensors.json",
    "protocol": "Z-Wave",
    "product_type": "Leak sensors",
-   "data_captured": "2026-12-21",
-   "updated": "2026-12-21",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0716YVPLG",
      "name": "Ecolink FLF-ZWAVE5-ECO",
-     "price": 34.99,
-     "why": "Highest score on the page (86): 4.3 stars from 381 reviews, $34.99.",
+     "price": 31.99,
+     "why": "Highest score on the page (86): 4.3 stars from 381 reviews, $31.99.",
      "amazon_url": "https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -287,7 +287,7 @@
    "json": "https://themisreviews.com/z-wave-temperature-sensors.json",
    "protocol": "Z-Wave",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 7,
    "awards": [
@@ -324,8 +324,8 @@
    "json": "https://themisreviews.com/z-wave-door-locks.json",
    "protocol": "Z-Wave",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -341,7 +341,7 @@
      "asin": "B0DWGXFS8H",
      "name": "Kwikset HomeConnect 620",
      "price": 114.0,
-     "why": "Highest score (74) among the cheapest third of picks (up to $187.31 each): 4.1 stars from 393 reviews, $114.00.",
+     "why": "Highest score (74) among the cheapest third of picks (up to $179.67 each): 4.1 stars from 393 reviews, $114.00.",
      "amazon_url": "https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -390,7 +390,7 @@
    "json": "https://themisreviews.com/z-wave-buttons.json",
    "protocol": "Z-Wave",
    "product_type": "Buttons and remotes",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-19",
    "products": 3,
    "awards": [
@@ -456,7 +456,7 @@
    "json": "https://themisreviews.com/z-wave-240v-relays.json",
    "protocol": "Z-Wave",
    "product_type": "240-volt relays",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-19",
    "products": 2,
    "awards": [
@@ -485,7 +485,7 @@
    "json": "https://themisreviews.com/z-wave-fan-controls.json",
    "protocol": "Z-Wave",
    "product_type": "Fan controls",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 4,
    "awards": [
@@ -514,7 +514,7 @@
    "json": "https://themisreviews.com/z-wave-outlets.json",
    "protocol": "Z-Wave",
    "product_type": "In-wall outlets",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 4,
    "awards": [
@@ -535,7 +535,7 @@
    "json": "https://themisreviews.com/z-wave-controllers.json",
    "protocol": "Z-Wave",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-19",
    "products": 5,
    "awards": [
@@ -572,7 +572,7 @@
    "json": "https://themisreviews.com/z-wave-sirens.json",
    "protocol": "Z-Wave",
    "product_type": "Sirens",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 3,
    "awards": [
@@ -601,7 +601,7 @@
    "json": "https://themisreviews.com/z-wave-multisensors.json",
    "protocol": "Z-Wave",
    "product_type": "Multisensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 3,
    "awards": [
@@ -622,7 +622,7 @@
    "json": "https://themisreviews.com/z-wave-range-extenders.json",
    "protocol": "Z-Wave",
    "product_type": "Range extenders",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 5,
    "awards": [
@@ -659,8 +659,8 @@
    "json": "https://themisreviews.com/z-wave-garage-openers.json",
    "protocol": "Z-Wave",
    "product_type": "Garage door openers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 3,
    "awards": [
     {
@@ -688,7 +688,7 @@
    "json": "https://themisreviews.com/z-wave-water-valves.json",
    "protocol": "Z-Wave",
    "product_type": "Water shutoff valves",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-03",
    "products": 2,
    "awards": [
@@ -717,7 +717,7 @@
    "json": "https://themisreviews.com/z-wave-smoke-detectors.json",
    "protocol": "Z-Wave",
    "product_type": "Smoke and CO detectors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 2,
    "awards": [
@@ -738,7 +738,7 @@
    "json": "https://themisreviews.com/z-wave-fireplace-controls.json",
    "protocol": "Z-Wave",
    "product_type": "Fireplace controls",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 2,
    "awards": [
@@ -796,7 +796,7 @@
    "json": "https://themisreviews.com/zigbee-dimmers.json",
    "protocol": "Zigbee",
    "product_type": "Dimmers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 2,
    "awards": [
@@ -854,7 +854,7 @@
    "json": "https://themisreviews.com/zigbee-bulbs.json",
    "protocol": "Zigbee",
    "product_type": "Smart bulbs",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -899,7 +899,7 @@
    "json": "https://themisreviews.com/zigbee-door-sensors.json",
    "protocol": "Zigbee",
    "product_type": "Door and window sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -1026,7 +1026,7 @@
    "json": "https://themisreviews.com/zigbee-locks.json",
    "protocol": "Zigbee",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -1055,7 +1055,7 @@
    "json": "https://themisreviews.com/zigbee-temperature-sensors.json",
    "protocol": "Zigbee",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -1084,7 +1084,7 @@
    "json": "https://themisreviews.com/zigbee-buttons.json",
    "protocol": "Zigbee",
    "product_type": "Buttons and remotes",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -1166,7 +1166,7 @@
    "json": "https://themisreviews.com/zigbee-light-strips.json",
    "protocol": "Zigbee",
    "product_type": "Light strips",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -1203,8 +1203,8 @@
    "json": "https://themisreviews.com/zigbee-relays.json",
    "protocol": "Zigbee",
    "product_type": "Relays and modules",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -1285,7 +1285,7 @@
    "json": "https://themisreviews.com/zigbee-blinds.json",
    "protocol": "Zigbee",
    "product_type": "Blinds and shades",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 10,
    "awards": [
@@ -1322,8 +1322,8 @@
    "json": "https://themisreviews.com/zigbee-coordinators.json",
    "protocol": "Zigbee",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 7,
    "awards": [
     {
@@ -1346,8 +1346,8 @@
      "label": "Best No-Computer Hub",
      "asin": "B016H0QZ7I",
      "name": "Philips Hue Bridge",
-     "price": 59.97,
-     "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,461 reviews, $59.97.",
+     "price": 55.0,
+     "why": "Highest score of the picks that fit this award (83): 4.5 stars from 11,461 reviews, $55.00.",
      "amazon_url": "https://www.amazon.com/dp/B016H0QZ7I?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -1396,7 +1396,7 @@
    "json": "https://themisreviews.com/zigbee-repeaters.json",
    "protocol": "Zigbee",
    "product_type": "Range extenders",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 5,
    "awards": [
@@ -1433,7 +1433,7 @@
    "json": "https://themisreviews.com/zigbee-water-valves.json",
    "protocol": "Zigbee",
    "product_type": "Water shutoff valves",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -1454,7 +1454,7 @@
    "json": "https://themisreviews.com/zigbee-curtain-motors.json",
    "protocol": "Zigbee",
    "product_type": "Curtain motors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-13",
    "products": 2,
    "awards": [
@@ -1586,16 +1586,16 @@
    "json": "https://themisreviews.com/wifi-bulbs.json",
    "protocol": "Wi-Fi",
    "product_type": "Smart bulbs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0C3TSTG69",
      "name": "Govee 1000 lm A19 (4-pack)",
-     "price": 49.99,
-     "why": "Highest score on the page (96): 4.6 stars from 6,078 reviews, $49.99.",
+     "price": 35.14,
+     "why": "Highest score on the page (96): 4.6 stars from 6,078 reviews, $35.14.",
      "amazon_url": "https://www.amazon.com/dp/B0C3TSTG69?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -1623,7 +1623,7 @@
    "json": "https://themisreviews.com/wifi-door-sensors.json",
    "protocol": "Wi-Fi",
    "product_type": "Door and window sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -1697,7 +1697,7 @@
    "json": "https://themisreviews.com/wifi-leak-sensors.json",
    "protocol": "Wi-Fi",
    "product_type": "Leak sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 10,
    "awards": [
@@ -1734,7 +1734,7 @@
    "json": "https://themisreviews.com/wifi-temperature-sensors.json",
    "protocol": "Wi-Fi",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 10,
    "awards": [
@@ -1771,8 +1771,8 @@
    "json": "https://themisreviews.com/wifi-locks.json",
    "protocol": "Wi-Fi",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -1803,8 +1803,8 @@
      "label": "Best for iPhone",
      "asin": "B09RS1Z1ZN",
      "name": "Schlage Encode Plus",
-     "price": 285.21,
-     "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 940 reviews, $285.21.",
+     "price": 287.77,
+     "why": "Highest score (75) among picks marked Yes for Apple Home: 4.0 stars from 940 reviews, $287.77.",
      "amazon_url": "https://www.amazon.com/dp/B09RS1Z1ZN?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -1816,8 +1816,8 @@
    "json": "https://themisreviews.com/wifi-thermostats.json",
    "protocol": "Wi-Fi",
    "product_type": "Thermostats",
-   "data_captured": "2026-12-22",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -1853,7 +1853,7 @@
    "json": "https://themisreviews.com/wifi-indoor-cameras.json",
    "protocol": "Wi-Fi",
    "product_type": "Indoor cameras",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 7,
    "awards": [
@@ -1935,16 +1935,16 @@
    "json": "https://themisreviews.com/wifi-doorbells.json",
    "protocol": "Wi-Fi",
    "product_type": "Video doorbells",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0D8MKQ5RC",
      "name": "Tapo D225",
-     "price": 89.99,
-     "why": "Highest score on the page (95): 4.4 stars from 2,423 reviews, $89.99.",
+     "price": 99.99,
+     "why": "Highest score on the page (95): 4.4 stars from 2,423 reviews, $99.99.",
      "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -1964,8 +1964,8 @@
    "json": "https://themisreviews.com/wifi-garage-openers.json",
    "protocol": "Wi-Fi",
    "product_type": "Garage door openers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -2009,8 +2009,8 @@
    "json": "https://themisreviews.com/wifi-smoke-detectors.json",
    "protocol": "Wi-Fi",
    "product_type": "Smoke and CO detectors",
-   "data_captured": "2026-12-17",
-   "updated": "2026-12-17",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -2038,16 +2038,16 @@
    "json": "https://themisreviews.com/wifi-air-quality-monitors.json",
    "protocol": "Wi-Fi",
    "product_type": "Air quality monitors",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B097YW5Q72",
      "name": "Airthings View Plus (2960)",
-     "price": 309.99,
-     "why": "Highest score on the page (91): 4.0 stars from 2,029 reviews, $309.99.",
+     "price": 329.99,
+     "why": "Highest score on the page (91): 4.0 stars from 2,029 reviews, $329.99.",
      "amazon_url": "https://www.amazon.com/dp/B097YW5Q72?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -2067,7 +2067,7 @@
    "json": "https://themisreviews.com/wifi-water-valves.json",
    "protocol": "Wi-Fi",
    "product_type": "Water shutoff valves",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -2104,8 +2104,8 @@
    "json": "https://themisreviews.com/wifi-sprinkler-controllers.json",
    "protocol": "Wi-Fi",
    "product_type": "Sprinklers and timers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -2194,8 +2194,8 @@
    "json": "https://themisreviews.com/wifi-robot-vacuums.json",
    "protocol": "Wi-Fi",
    "product_type": "Robot vacuums",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -2276,7 +2276,7 @@
    "json": "https://themisreviews.com/wifi-light-strips.json",
    "protocol": "Wi-Fi",
    "product_type": "Light strips",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -2321,7 +2321,7 @@
    "json": "https://themisreviews.com/wifi-smart-displays.json",
    "protocol": "Wi-Fi",
    "product_type": "Smart displays",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 8,
    "awards": [
@@ -2366,7 +2366,7 @@
    "json": "https://themisreviews.com/wifi-relays.json",
    "protocol": "Wi-Fi",
    "product_type": "Relays and modules",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 9,
    "awards": [
@@ -2456,7 +2456,7 @@
    "json": "https://themisreviews.com/wifi-fan-controls.json",
    "protocol": "Wi-Fi",
    "product_type": "Fan controls",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -2580,7 +2580,7 @@
    "json": "https://themisreviews.com/wifi-ir-remotes.json",
    "protocol": "Wi-Fi",
    "product_type": "IR blasters and remotes",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -2617,7 +2617,7 @@
    "json": "https://themisreviews.com/wifi-air-purifiers.json",
    "protocol": "Wi-Fi",
    "product_type": "Air purifiers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -2646,7 +2646,7 @@
    "json": "https://themisreviews.com/wifi-ac-controllers.json",
    "protocol": "Wi-Fi",
    "product_type": "AC controllers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 7,
    "awards": [
@@ -2720,7 +2720,7 @@
    "json": "https://themisreviews.com/wifi-security-systems.json",
    "protocol": "Wi-Fi",
    "product_type": "Security systems",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 6,
    "awards": [
@@ -2757,8 +2757,8 @@
    "json": "https://themisreviews.com/wifi-mesh-routers.json",
    "protocol": "Wi-Fi",
    "product_type": "Mesh Wi-Fi routers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -2781,8 +2781,8 @@
      "label": "Best High-End",
      "asin": "B0DKVDZXSN",
      "name": "TP-Link Deco 7 BE5000",
-     "price": 249.98,
-     "why": "Highest score (85) among the priciest third of picks: 4.3 stars from 2,453 reviews, $249.98.",
+     "price": 289.99,
+     "why": "Highest score (85) among the priciest third of picks: 4.3 stars from 2,453 reviews, $289.99.",
      "amazon_url": "https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -2794,8 +2794,8 @@
    "json": "https://themisreviews.com/wifi-ev-chargers.json",
    "protocol": "Wi-Fi",
    "product_type": "EV chargers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -2823,16 +2823,16 @@
    "json": "https://themisreviews.com/wifi-pet-feeders.json",
    "protocol": "Wi-Fi",
    "product_type": "Pet feeders",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0GTY42R3Z",
      "name": "HoneyGuaridan S303D feeder for 2 cats",
-     "price": 59.99,
-     "why": "Highest score on the page (85): 4.3 stars from 5,485 reviews, $59.99.",
+     "price": 54.99,
+     "why": "Highest score on the page (85): 4.3 stars from 5,485 reviews, $54.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -2840,7 +2840,7 @@
      "asin": "B0GSR1GTHW",
      "name": "MUBBI Feeder with camera (7 L)",
      "price": 56.69,
-     "why": "Highest score (85) among the cheapest third of picks (up to $59.98 each): 4.4 stars from 626 reviews, $56.69.",
+     "why": "Highest score (85) among the cheapest third of picks (up to $56.69 each): 4.4 stars from 626 reviews, $56.69.",
      "amazon_url": "https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -2913,7 +2913,7 @@
    "json": "https://themisreviews.com/wifi-baby-monitors.json",
    "protocol": "Wi-Fi",
    "product_type": "Baby monitors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 9,
    "awards": [
@@ -2950,7 +2950,7 @@
    "json": "https://themisreviews.com/wifi-robot-mowers.json",
    "protocol": "Wi-Fi",
    "product_type": "Robot lawn mowers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 2,
    "awards": [
@@ -2971,8 +2971,8 @@
    "json": "https://themisreviews.com/wifi-outdoor-lights.json",
    "protocol": "Wi-Fi",
    "product_type": "Outdoor lights",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -2993,11 +2993,11 @@
     },
     {
      "label": "Best Premium",
-     "asin": "B0FKGH55C7",
-     "name": "ASAHOM S107B Permanent Outdoor Lights (100 ft)",
-     "price": 139.99,
-     "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 587 reviews, $139.99.",
-     "amazon_url": "https://www.amazon.com/dp/B0FKGH55C7?tag=themisreviews-20&linkCode=ll1"
+     "asin": "B0CZY49ZTL",
+     "name": "Enbrighten Eternity Permanent Outdoor Lights (100 ft)",
+     "price": 249.99,
+     "why": "Highest score (89) among the priciest third of picks: 4.5 stars from 207 reviews, $249.99.",
+     "amazon_url": "https://www.amazon.com/dp/B0CZY49ZTL?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -3008,7 +3008,7 @@
    "json": "https://themisreviews.com/wifi-bird-feeders.json",
    "protocol": "Wi-Fi",
    "product_type": "Bird feeders",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 6,
    "awards": [
@@ -3045,7 +3045,7 @@
    "json": "https://themisreviews.com/wifi-floodlight-cameras.json",
    "protocol": "Wi-Fi",
    "product_type": "Floodlight cameras",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -3082,8 +3082,8 @@
    "json": "https://themisreviews.com/wifi-outdoor-plugs.json",
    "protocol": "Wi-Fi",
    "product_type": "Outdoor smart plugs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -3156,8 +3156,8 @@
    "json": "https://themisreviews.com/wifi-humidifiers.json",
    "protocol": "Wi-Fi",
    "product_type": "Humidifiers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -3193,8 +3193,8 @@
    "json": "https://themisreviews.com/wifi-dehumidifiers.json",
    "protocol": "Wi-Fi",
    "product_type": "Dehumidifiers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -3238,8 +3238,8 @@
    "json": "https://themisreviews.com/wifi-space-heaters.json",
    "protocol": "Wi-Fi",
    "product_type": "Space heaters",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -3267,16 +3267,16 @@
    "json": "https://themisreviews.com/wifi-ceiling-fans.json",
    "protocol": "Wi-Fi",
    "product_type": "Ceiling fans",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0F1MVQ4HT",
      "name": "Lumary Smart Wi-Fi Ceiling Fan (low profile)",
-     "price": 159.99,
-     "why": "Highest score on the page (95): 4.4 stars from 213 reviews, $159.99.",
+     "price": 127.99,
+     "why": "Highest score on the page (95): 4.4 stars from 213 reviews, $127.99.",
      "amazon_url": "https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -3296,24 +3296,24 @@
    "json": "https://themisreviews.com/wifi-weather-stations.json",
    "protocol": "Wi-Fi",
    "product_type": "Weather stations",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B01N5TEHLI",
      "name": "Ambient Weather WS-2902",
-     "price": 169.99,
-     "why": "Highest score on the page (95): 4.4 stars from 13,221 reviews, $169.99.",
+     "price": 199.99,
+     "why": "Highest score on the page (95): 4.4 stars from 13,221 reviews, $199.99.",
      "amazon_url": "https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1"
     },
     {
      "label": "Best Budget",
      "asin": "B0BBH688XG",
      "name": "Ambient Weather WS-1965",
-     "price": 119.99,
-     "why": "Highest score (88) among the cheapest third of picks (up to $139.99 each): 4.2 stars from 584 reviews, $119.99.",
+     "price": 149.99,
+     "why": "Highest score (88) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 584 reviews, $149.99.",
      "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -3325,7 +3325,7 @@
    "json": "https://themisreviews.com/wifi-litter-boxes.json",
    "protocol": "Wi-Fi",
    "product_type": "Litter boxes",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 7,
    "awards": [
@@ -3362,8 +3362,8 @@
    "json": "https://themisreviews.com/wifi-camera-systems.json",
    "protocol": "Wi-Fi",
    "product_type": "Camera systems",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -3379,7 +3379,7 @@
      "asin": "B0CF9Y9WMK",
      "name": "Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)",
      "price": 349.99,
-     "why": "Highest score (87) among the cheapest third of picks (up to $259.99 each): 4.2 stars from 572 reviews, $349.99.",
+     "why": "Highest score (87) among the cheapest third of picks (up to $299.99 each): 4.2 stars from 572 reviews, $349.99.",
      "amazon_url": "https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -3399,8 +3399,8 @@
    "json": "https://themisreviews.com/wifi-pet-fountains.json",
    "protocol": "Wi-Fi",
    "product_type": "Pet fountains",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -3431,8 +3431,8 @@
      "label": "Best Premium",
      "asin": "B0GWJ2QWXF",
      "name": "PETKIT Eversweet Ultra (5 L, AI camera)",
-     "price": 210.99,
-     "why": "Highest score (87) among the priciest third of picks: 4.2 stars from 183 reviews, $210.99.",
+     "price": 249.99,
+     "why": "Highest score (87) among the priciest third of picks: 4.2 stars from 183 reviews, $249.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -3444,7 +3444,7 @@
    "json": "https://themisreviews.com/wifi-garage-door-openers.json",
    "protocol": "Wi-Fi",
    "product_type": "Garage door opener units",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 10,
    "awards": [
@@ -3584,8 +3584,8 @@
    "json": "https://themisreviews.com/wifi-smart-lamps.json",
    "protocol": "Wi-Fi",
    "product_type": "Lamps",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -3593,7 +3593,7 @@
      "asin": "B0GQTF4X6H",
      "name": "Govee Lantern Floor Lamp",
      "price": 129.99,
-     "why": "Highest score on the page (97): 4.7 stars from 508 reviews, $129.99.",
+     "why": "Highest score on the page (97): 4.7 stars from 513 reviews, $129.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -3608,8 +3608,8 @@
      "label": "Most Popular",
      "asin": "B0BLSGHRXB",
      "name": "Govee RGBIC Floor Lamp",
-     "price": 72.99,
-     "why": "Most Amazon reviews on the page: 4.4 stars from 12,560 reviews, $72.99.",
+     "price": 99.99,
+     "why": "Most Amazon reviews on the page: 4.4 stars from 12,560 reviews, $99.99.",
      "amazon_url": "https://www.amazon.com/dp/B0BLSGHRXB?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -3724,7 +3724,7 @@
    "json": "https://themisreviews.com/wifi-power-stations.json",
    "protocol": "Wi-Fi",
    "product_type": "Power stations",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 8,
    "awards": [
@@ -3761,7 +3761,7 @@
    "json": "https://themisreviews.com/wifi-water-monitors.json",
    "protocol": "Wi-Fi",
    "product_type": "Water monitors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 6,
    "awards": [
@@ -3798,7 +3798,7 @@
    "json": "https://themisreviews.com/wifi-pool-cleaners.json",
    "protocol": "Wi-Fi",
    "product_type": "Pool cleaners",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-19",
    "products": 3,
    "awards": [
@@ -3827,7 +3827,7 @@
    "json": "https://themisreviews.com/wifi-smart-scales.json",
    "protocol": "Wi-Fi",
    "product_type": "Smart scales",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 7,
    "awards": [
@@ -3909,32 +3909,24 @@
    "json": "https://themisreviews.com/wifi-curtain-openers.json",
    "protocol": "Wi-Fi",
    "product_type": "Curtain motors",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-19",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 3,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0FKH3PQT1",
      "name": "SwitchBot Curtain Opener 2-pack with Hub Mini",
-     "price": 179.99,
-     "why": "Highest score on the page (89): 4.3 stars from 60 reviews, $179.99.",
+     "price": 199.99,
+     "why": "Highest score on the page (89): 4.3 stars from 60 reviews, $199.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1"
     },
     {
      "label": "Best Budget",
-     "asin": "B0F8BR5Q66",
-     "name": "SwitchBot Curtain Opener 3 (Rod, 2025)",
-     "price": 69.99,
-     "why": "Highest score (81) among the cheapest third of picks (up to $69.99 each): 4.4 stars from 185 reviews, $69.99.",
-     "amazon_url": "https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1"
-    },
-    {
-     "label": "Best for Pairs",
      "asin": "B0FB38TSRV",
      "name": "SwitchBot Curtain Opener 2-pack with Remote",
-     "price": 144.99,
-     "why": "Highest score of the picks that fit this award (84): 4.0 stars from 272 reviews, $144.99.",
+     "price": 152.99,
+     "why": "Highest score (84) among the cheapest third of picks (up to $76.50 each): 4.0 stars from 273 reviews, $152.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -3946,8 +3938,8 @@
    "json": "https://themisreviews.com/wifi-path-lights.json",
    "protocol": "Wi-Fi",
    "product_type": "Outdoor lights",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -3975,7 +3967,7 @@
    "json": "https://themisreviews.com/wifi-portable-air-conditioners.json",
    "protocol": "Wi-Fi",
    "product_type": "Air conditioners",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 6,
    "awards": [
@@ -4012,7 +4004,7 @@
    "json": "https://themisreviews.com/wifi-mailbox-sensors.json",
    "protocol": "Wi-Fi",
    "product_type": "Mailbox sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 4,
    "awards": [
@@ -4041,8 +4033,8 @@
    "json": "https://themisreviews.com/wifi-glass-break-sensors.json",
    "protocol": "Wi-Fi",
    "product_type": "Glass break sensors",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 6,
    "awards": [
     {
@@ -4065,8 +4057,8 @@
      "label": "Best Acoustic Sensor",
      "asin": "B0CC9J4QRK",
      "name": "Feit Electric Wi-Fi Glass Break Sensor",
-     "price": 35.57,
-     "why": "Highest score of the picks that fit this award (58): 3.8 stars from 5 reviews, $35.57.",
+     "price": 35.67,
+     "why": "Highest score of the picks that fit this award (58): 3.8 stars from 5 reviews, $35.67.",
      "amazon_url": "https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4078,7 +4070,7 @@
    "json": "https://themisreviews.com/wifi-fireplace-controls.json",
    "protocol": "Wi-Fi",
    "product_type": "Fireplace controls",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 8,
    "awards": [
@@ -4152,7 +4144,7 @@
    "json": "https://themisreviews.com/bluetooth-locks.json",
    "protocol": "Bluetooth",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 9,
    "awards": [
@@ -4173,7 +4165,7 @@
    "json": "https://themisreviews.com/bluetooth-temperature-sensors.json",
    "protocol": "Bluetooth",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 10,
    "awards": [
@@ -4194,7 +4186,7 @@
    "json": "https://themisreviews.com/bluetooth-trackers.json",
    "protocol": "Bluetooth",
    "product_type": "Trackers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 7,
    "awards": [
@@ -4231,16 +4223,16 @@
    "json": "https://themisreviews.com/bluetooth-blinds.json",
    "protocol": "Bluetooth",
    "product_type": "Blinds and shades",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0FKH3PQT1",
      "name": "SwitchBot Curtain opener 2-pack + Hub Mini",
-     "price": 179.99,
-     "why": "Highest score on the page (82): 4.3 stars from 60 reviews, $179.99.",
+     "price": 199.99,
+     "why": "Highest score on the page (82): 4.3 stars from 60 reviews, $199.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4252,16 +4244,16 @@
    "json": "https://themisreviews.com/bluetooth-proxies.json",
    "protocol": "Bluetooth",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0D8T53CQ5",
      "name": "ELEGOO ESP-32 dev boards (3-pack)",
-     "price": 16.99,
-     "why": "Highest score on the page (84): 4.7 stars from 600 reviews, $16.99.",
+     "price": 19.99,
+     "why": "Highest score on the page (84): 4.7 stars from 600 reviews, $19.99.",
      "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4326,7 +4318,7 @@
    "json": "https://themisreviews.com/bluetooth-propane-monitors.json",
    "protocol": "Bluetooth",
    "product_type": "Tank monitors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -4347,8 +4339,8 @@
    "json": "https://themisreviews.com/thread-switches.json",
    "protocol": "Thread",
    "product_type": "Light switches",
-   "data_captured": "2026-12-20",
-   "updated": "2026-12-20",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 5,
    "awards": [
     {
@@ -4364,7 +4356,7 @@
      "asin": "B0DCK65T2Y",
      "name": "Eve Light Switch (Matter)",
      "price": 44.99,
-     "why": "Highest score (68) among the cheapest third of picks (up to $44.99 each): 3.8 stars from 89 reviews, $44.99.",
+     "why": "Highest score (68) among the cheapest third of picks (up to $44.99 each): 3.8 stars from 90 reviews, $44.99.",
      "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4372,7 +4364,7 @@
      "asin": "B0DN1H69ZP",
      "name": "Aqara H2 switch (1 channel)",
      "price": 49.99,
-     "why": "Highest score of the picks that fit this award (76): 3.8 stars from 77 reviews, $49.99.",
+     "why": "Highest score of the picks that fit this award (77): 3.9 stars from 79 reviews, $49.99.",
      "amazon_url": "https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4380,7 +4372,7 @@
      "asin": "B0F2N68K3C",
      "name": "Aqara H2 dimmer",
      "price": 49.99,
-     "why": "Highest score (75) among picks marked Yes for Dimming: 3.8 stars from 68 reviews, $49.99.",
+     "why": "Highest score (76) among picks marked Yes for Dimming: 3.8 stars from 71 reviews, $49.99.",
      "amazon_url": "https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4466,24 +4458,24 @@
    "json": "https://themisreviews.com/thread-border-routers.json",
    "protocol": "Thread",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-22",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 7,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0CWLHSKYC",
      "name": "Aqara Hub M3",
-     "price": 119.99,
-     "why": "Highest score on the page (92): 4.1 stars from 1,788 reviews, $119.99.",
+     "price": 159.99,
+     "why": "Highest score on the page (92): 4.1 stars from 1,788 reviews, $159.99.",
      "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
     },
     {
      "label": "Best Budget",
      "asin": "B0DWK8318H",
      "name": "Aqara Hub M100",
-     "price": 29.99,
-     "why": "Highest score (85) among the cheapest third of picks (up to $42.90 each): 3.8 stars from 1,129 reviews, $29.99.",
+     "price": 49.99,
+     "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,129 reviews, $49.99.",
      "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4511,8 +4503,8 @@
    "json": "https://themisreviews.com/thread-door-sensors.json",
    "protocol": "Thread",
    "product_type": "Door and window sensors",
-   "data_captured": "2026-12-22",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 4,
    "awards": [
     {
@@ -4528,7 +4520,7 @@
      "asin": "B0G6ZH853W",
      "name": "Aqara Multi-State Sensor P100",
      "price": 25.49,
-     "why": "Highest score (78) among the cheapest third of picks (up to $25.49 each): 3.2 stars from 160 reviews, $25.49.",
+     "why": "Highest score (78) among the cheapest third of picks (up to $29.95 each): 3.2 stars from 160 reviews, $25.49.",
      "amazon_url": "https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4540,7 +4532,7 @@
    "json": "https://themisreviews.com/thread-motion-sensors.json",
    "protocol": "Thread",
    "product_type": "Motion sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-21",
    "products": 5,
    "awards": [
@@ -4569,7 +4561,7 @@
    "json": "https://themisreviews.com/thread-temperature-sensors.json",
    "protocol": "Thread",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-19",
    "products": 3,
    "awards": [
@@ -4590,7 +4582,7 @@
    "json": "https://themisreviews.com/thread-bulbs.json",
    "protocol": "Thread",
    "product_type": "Smart bulbs",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 2,
    "awards": [
@@ -4619,8 +4611,8 @@
    "json": "https://themisreviews.com/thread-locks.json",
    "protocol": "Thread",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -4677,16 +4669,16 @@
    "json": "https://themisreviews.com/matter-dimmers.json",
    "protocol": "Matter",
    "product_type": "Dimmers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0BVKYKKRK",
      "name": "Leviton D26HD-1RW (2nd gen)",
-     "price": 60.28,
-     "why": "Highest score on the page (85): 4.6 stars from 333 reviews, $60.28.",
+     "price": 56.96,
+     "why": "Highest score on the page (85): 4.6 stars from 333 reviews, $56.96.",
      "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4714,8 +4706,8 @@
    "json": "https://themisreviews.com/matter-smart-plugs.json",
    "protocol": "Matter",
    "product_type": "Smart plugs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -4738,8 +4730,8 @@
      "label": "Best Outdoor",
      "asin": "B07X52W1J8",
      "name": "Minoston Matter outdoor plug",
-     "price": 19.99,
-     "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,858 reviews, $19.99.",
+     "price": 18.04,
+     "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,858 reviews, $18.04.",
      "amazon_url": "https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4751,8 +4743,8 @@
    "json": "https://themisreviews.com/matter-bulbs.json",
    "protocol": "Matter",
    "product_type": "Smart bulbs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -4775,8 +4767,8 @@
      "label": "Best Bright Bulb",
      "asin": "B0CW1RBHGS",
      "name": "Linkind Matter 1600 lm",
-     "price": 21.99,
-     "why": "Highest score of the picks that fit this award (83): 4.6 stars from 182 reviews, $21.99.",
+     "price": 31.99,
+     "why": "Highest score of the picks that fit this award (83): 4.6 stars from 182 reviews, $31.99.",
      "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4788,8 +4780,8 @@
    "json": "https://themisreviews.com/matter-door-sensors.json",
    "protocol": "Matter",
    "product_type": "Door and window sensors",
-   "data_captured": "2026-12-22",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 4,
    "awards": [
     {
@@ -4802,11 +4794,11 @@
     },
     {
      "label": "Best Budget",
-     "asin": "B0BTL8B72D",
-     "name": "Aqara Door and Window Sensor P2",
-     "price": 23.99,
-     "why": "Highest score (75) among the cheapest third of picks (up to $25.49 each): 3.6 stars from 1,180 reviews, $23.99.",
-     "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
+     "asin": "B0BZSY26WP",
+     "name": "Eve Door & Window (Matter)",
+     "price": 29.95,
+     "why": "Highest score (78) among the cheapest third of picks (up to $29.95 each): 4.1 stars from 155 reviews, $29.95.",
+     "amazon_url": "https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -4817,7 +4809,7 @@
    "json": "https://themisreviews.com/matter-motion-sensors.json",
    "protocol": "Matter",
    "product_type": "Motion sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -4875,8 +4867,8 @@
    "json": "https://themisreviews.com/matter-locks.json",
    "protocol": "Matter",
    "product_type": "Smart locks",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 8,
    "awards": [
     {
@@ -4884,7 +4876,7 @@
      "asin": "B0FQC6VCDW",
      "name": "ULTRALOQ Bolt SE",
      "price": 79.99,
-     "why": "Highest score on the page (85): 4.3 stars from 10,408 reviews, $79.99.",
+     "why": "Highest score on the page (85): 4.3 stars from 10,413 reviews, $79.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4912,8 +4904,8 @@
    "json": "https://themisreviews.com/matter-thermostats.json",
    "protocol": "Matter",
    "product_type": "Thermostats",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 7,
    "awards": [
     {
@@ -4936,8 +4928,8 @@
      "label": "Most Capable",
      "asin": "B0D5BGST5N",
      "name": "Google Nest Learning Thermostat (4th gen)",
-     "price": 229.99,
-     "why": "Most of this page's scored features: 4.4 stars from 2,782 reviews, $229.99.",
+     "price": 219.99,
+     "why": "Most of this page's scored features: 4.4 stars from 2,782 reviews, $219.99.",
      "amazon_url": "https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -4949,7 +4941,7 @@
    "json": "https://themisreviews.com/matter-smoke-detectors.json",
    "protocol": "Matter",
    "product_type": "Smoke and CO detectors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -4986,7 +4978,7 @@
    "json": "https://themisreviews.com/matter-light-strips.json",
    "protocol": "Matter",
    "product_type": "Light strips",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 5,
    "awards": [
@@ -5023,7 +5015,7 @@
    "json": "https://themisreviews.com/matter-relays.json",
    "protocol": "Matter",
    "product_type": "Relays and modules",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-20",
    "products": 7,
    "awards": [
@@ -5089,7 +5081,7 @@
    "json": "https://themisreviews.com/matter-air-purifiers.json",
    "protocol": "Matter",
    "product_type": "Air purifiers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 3,
    "awards": [
@@ -5110,7 +5102,7 @@
    "json": "https://themisreviews.com/matter-outlets.json",
    "protocol": "Matter",
    "product_type": "In-wall outlets",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-18",
    "products": 4,
    "awards": [
@@ -5131,16 +5123,16 @@
    "json": "https://themisreviews.com/matter-controllers.json",
    "protocol": "Matter",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-22",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0CWLHSKYC",
      "name": "Aqara Hub M3",
-     "price": 119.99,
-     "why": "Highest score on the page (88): 4.1 stars from 1,788 reviews, $119.99.",
+     "price": 159.99,
+     "why": "Highest score on the page (88): 4.1 stars from 1,788 reviews, $159.99.",
      "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -5168,8 +5160,8 @@
    "json": "https://themisreviews.com/matter-outdoor-plugs.json",
    "protocol": "Matter",
    "product_type": "Outdoor smart plugs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -5263,7 +5255,7 @@
    "json": "https://themisreviews.com/matter-garage-openers.json",
    "protocol": "Matter",
    "product_type": "Garage door openers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 3,
    "awards": [
@@ -5292,7 +5284,7 @@
    "json": "https://themisreviews.com/matter-robot-vacuums.json",
    "protocol": "Matter",
    "product_type": "Robot vacuums",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-18",
    "products": 4,
    "awards": [
@@ -5379,8 +5371,8 @@
    "json": "https://themisreviews.com/matter-lamps.json",
    "protocol": "Matter",
    "product_type": "Lamps",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -5388,7 +5380,7 @@
      "asin": "B0GQTF4X6H",
      "name": "Govee Lantern Floor Lamp",
      "price": 129.99,
-     "why": "Highest score on the page (94): 4.7 stars from 508 reviews, $129.99.",
+     "why": "Highest score on the page (94): 4.7 stars from 513 reviews, $129.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -5403,8 +5395,8 @@
      "label": "Best Bright Lamp",
      "asin": "B0GQT4YJ5F",
      "name": "Govee Floor Lamp 3",
-     "price": 159.99,
-     "why": "Highest score of the picks that fit this award (93): 4.6 stars from 389 reviews, $159.99.",
+     "price": 169.99,
+     "why": "Highest score of the picks that fit this award (93): 4.6 stars from 389 reviews, $169.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GQT4YJ5F?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -5416,7 +5408,7 @@
    "json": "https://themisreviews.com/matter-air-quality-monitors.json",
    "protocol": "Matter",
    "product_type": "Air quality monitors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 2,
    "awards": [
@@ -5490,8 +5482,8 @@
    "json": "https://themisreviews.com/lutron-pico-remotes.json",
    "protocol": "Lutron Clear Connect",
    "product_type": "Buttons and remotes",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
@@ -5527,7 +5519,7 @@
    "json": "https://themisreviews.com/lutron-fan-controls.json",
    "protocol": "Lutron Clear Connect",
    "product_type": "Fan controls",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 2,
    "awards": [
@@ -5585,7 +5577,7 @@
    "json": "https://themisreviews.com/lutron-plug-in-dimmers.json",
    "protocol": "Lutron Clear Connect",
    "product_type": "Dimmers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 5,
    "awards": [
@@ -5622,7 +5614,7 @@
    "json": "https://themisreviews.com/lutron-occupancy-sensors.json",
    "protocol": "Lutron Clear Connect",
    "product_type": "Motion sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-15",
    "products": 2,
    "awards": [
@@ -5651,8 +5643,8 @@
    "json": "https://themisreviews.com/rf-light-switches.json",
    "protocol": "433 MHz RF",
    "product_type": "Light switches",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -5688,16 +5680,16 @@
    "json": "https://themisreviews.com/rf-weather-stations.json",
    "protocol": "433 MHz RF",
    "product_type": "Weather stations",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-20",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 9,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B01N5TEHLI",
      "name": "Ambient Weather WS-2902",
-     "price": 169.99,
-     "why": "Highest score on the page (90): 4.4 stars from 13,221 reviews, $169.99.",
+     "price": 199.99,
+     "why": "Highest score on the page (90): 4.4 stars from 13,221 reviews, $199.99.",
      "amazon_url": "https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -5712,8 +5704,8 @@
      "label": "Best Smart Home Station",
      "asin": "B0BBH688XG",
      "name": "Ambient Weather WS-1965",
-     "price": 119.99,
-     "why": "Highest score of the picks that fit this award (88): 4.2 stars from 584 reviews, $119.99.",
+     "price": 149.99,
+     "why": "Highest score of the picks that fit this award (88): 4.2 stars from 584 reviews, $149.99.",
      "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -5725,7 +5717,7 @@
    "json": "https://themisreviews.com/rf-temperature-sensors.json",
    "protocol": "433 MHz RF",
    "product_type": "Temperature sensors",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 5,
    "awards": [
@@ -5754,7 +5746,7 @@
    "json": "https://themisreviews.com/rf-bridges.json",
    "protocol": "433 MHz RF",
    "product_type": "Hubs and controllers",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-22",
    "products": 8,
    "awards": [
@@ -5799,8 +5791,8 @@
    "json": "https://themisreviews.com/rf-remote-outlets.json",
    "protocol": "433 MHz RF",
    "product_type": "Smart plugs",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 10,
    "awards": [
     {
@@ -5815,8 +5807,8 @@
      "label": "Best Budget",
      "asin": "B09X2W2TRT",
      "name": "DEWENWILS Indoor Remote Outlet 15 A",
-     "price": 8.99,
-     "why": "Highest score (84) among the cheapest third of picks (up to $12.99 each): 4.7 stars from 3,046 reviews, $8.99.",
+     "price": 9.99,
+     "why": "Highest score (84) among the cheapest third of picks (up to $12.99 each): 4.7 stars from 3,046 reviews, $9.99.",
      "amazon_url": "https://www.amazon.com/dp/B09X2W2TRT?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -5836,7 +5828,7 @@
    "json": "https://themisreviews.com/rf-240v-relays.json",
    "protocol": "433 MHz RF",
    "product_type": "240-volt relays",
-   "data_captured": "2026-12-23",
+   "data_captured": "2026-12-24",
    "updated": "2026-12-23",
    "products": 3,
    "awards": [
@@ -5873,8 +5865,8 @@
    "json": "https://themisreviews.com/rf-fireplace-controls.json",
    "protocol": "433 MHz RF",
    "product_type": "Fireplace controls",
-   "data_captured": "2026-12-23",
-   "updated": "2026-12-23",
+   "data_captured": "2026-12-24",
+   "updated": "2026-12-24",
    "products": 3,
    "awards": [
     {

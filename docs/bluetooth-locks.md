@@ -2,7 +2,7 @@
 
 App-controlled locks that talk to your phone directly.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-locks.html  
 Data (JSON): https://themisreviews.com/bluetooth-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-locks.csv
 
 ## Quick answer
 
-Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,400 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,400 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (4,400 reviews). A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
 - Skip: Yale Digital Keypad Deadbolt. It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.

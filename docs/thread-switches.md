@@ -2,7 +2,7 @@
 
 Every in-wall Thread switch we could find on Amazon, ranked.
 
-Data captured 2026-12-20 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-switches.html  
 Data (JSON): https://themisreviews.com/thread-switches.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/thread-switches.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 20, 2026).
+Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (68 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
-- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $44.99, 3.8 stars (89 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
-- Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (77 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
-- Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (68 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
+- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $44.99, 3.8 stars (90 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
+- Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.9 stars (79 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
+- Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (71 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 - Skip: Wemo Smart Light Switch with Thread. Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.
 
 Thread light switches are still uncommon, so this list is short. We pulled the Thread switches and dimmers selling on Amazon and scored them on rating, review volume, and features. Every switch here needs a Thread border router.
@@ -25,9 +25,9 @@ Thread light switches are still uncommon, so this list is short. We pulled the T
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.0 | 68 | 79 | Best Overall |
-| 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 77 | 76 | Best for No-Neutral Boxes |
-| 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 68 | 75 | Best Thread Dimmer |
-| 4 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 89 | 68 | Best Budget |
+| 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 77 | Best for No-Neutral Boxes |
+| 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 | Best Thread Dimmer |
+| 4 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 90 | 68 | Best Budget |
 | 5 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.3 | 59 | 61 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F3JD2SK3
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.8 stars from 77 Amazon reviews, score 76. 300+ bought in past month.
+Price $49.99, 3.9 stars from 79 Amazon reviews, score 77. 300+ bought in past month.
 
 Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- 3.8-star rating
+- 3.9-star rating
 - Power monitoring needs a neutral
 - Two-button layout looks different from a standard paddle
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/thread-switches.html#B0DN1H69ZP
 
 Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol
 
-Price $49.99, 3.8 stars from 68 Amazon reviews, score 75. 400+ bought in past month.
+Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 300+ bought in past month.
 
 A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F2N68K3C
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 89 Amazon reviews, score 68.
+Price $44.99, 3.8 stars from 90 Amazon reviews, score 68.
 
 The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
 
@@ -208,6 +208,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.

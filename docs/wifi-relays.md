@@ -2,7 +2,7 @@
 
 Shelly and other Wi-Fi relays for hidden smart switching, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-relays.html  
 Data (JSON): https://themisreviews.com/wifi-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-relays.csv
 
 ## Quick answer
 
-Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,040 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,040 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,040 reviews). Two metered channels for two lights, shades, or appliances.
 - Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,254 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.

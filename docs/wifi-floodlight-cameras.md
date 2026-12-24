@@ -2,7 +2,7 @@
 
 Wi-Fi security cameras with built-in floodlights for driveways and backyards, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-floodlight-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-floodlight-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-floodlight-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Floodlight Camera v2 at $74.95, rated 4.2 stars from 3,135 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Wyze Floodlight Camera v2 at $74.95, rated 4.2 stars from 3,135 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1), $74.95, 4.2 stars (3,135 reviews). Bright, sharp, and records around the clock to a microSD card for free.
 - Best Budget: [Tapo C615F Kit (solar pan-tilt floodlight)](https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1), $97.99, 4.3 stars (729 reviews). No wiring at all: a solar pan-tilt camera with a modest floodlight.

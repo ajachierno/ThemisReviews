@@ -2,7 +2,7 @@
 
 Wi-Fi pathway and landscape lights with color and schedules, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-path-lights.html  
 Data (JSON): https://themisreviews.com/wifi-path-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-path-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Outdoor Pathway Lights 2 Lite at $169.99, rated 4.4 stars from 197 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Govee Outdoor Pathway Lights 2 Lite at $169.99, rated 4.4 stars from 197 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Govee Outdoor Pathway Lights 2 Lite](https://www.amazon.com/dp/B0FWKP22YT?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (197 reviews). Path lights that cast a flowing S-shaped band of color along the edge.
 - Best Budget: [Govee Outdoor Cylinder Pathway Lights](https://www.amazon.com/dp/B0GQ3JNL38?tag=themisreviews-20&linkCode=ll1), $135.99, 4.4 stars (105 reviews). Bright, all-around light for long walkways.
@@ -27,7 +27,7 @@ We pulled the smart path and landscape lights on Amazon and scored them on ratin
 | 4 | [APPECK RGBCW Pathway Lights](https://www.amazon.com/dp/B0FQ3KX7FL?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 64 | 79 |  |
 | 5 | [Lumary Smart Landscape Lights (56 ft)](https://www.amazon.com/dp/B0GKP32WT3?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.0 | 206 | 78 |  |
 | 6 | [WiZ Elpas Bollard Path Light Starter Kit](https://www.amazon.com/dp/B0CC3RW3YM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.9 | 13 | 72 |  |
-| 7 | [Feit Electric Smart Outdoor Cone Path Lights](https://www.amazon.com/dp/B0DSQKD597?tag=themisreviews-20&linkCode=ll1) | $76.66 | 4.4 | 9 | 65 |  |
+| 7 | [Feit Electric Smart Outdoor Cone Path Lights](https://www.amazon.com/dp/B0DSQKD597?tag=themisreviews-20&linkCode=ll1) | $87.89 | 4.4 | 9 | 65 |  |
 | 8 | [Enbrighten Eternity Landscape Lighting (50 ft)](https://www.amazon.com/dp/B0F9B2B3Z4?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.2 | 28 | 63 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -194,7 +194,7 @@ Review: https://themisreviews.com/wifi-path-lights.html#B0CC3RW3YM
 
 Feit Electric Smart Outdoor Cone Path Lights, 100 Lumens, Color and Tunable White, Alexa and Google, PATH/RGBW/AG/4, 4-Pack
 
-Price $76.66, 4.4 stars from 9 Amazon reviews, score 65.
+Price $87.89, 4.4 stars from 9 Amazon reviews, score 65.
 
 Classic cone-shaped path lights with color and tunable white.
 
@@ -258,6 +258,7 @@ Most outdoor light kits connect over Wi-Fi with Bluetooth for setup, so no hub. 
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: New Best Overall: Govee Outdoor Pathway Lights 2 Lite. New Best Budget: Govee Outdoor Cylinder Pathway Lights. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

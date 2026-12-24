@@ -2,7 +2,7 @@
 
 Plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Matter; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-smart-plugs.html  
 Data (JSON): https://themisreviews.com/matter-smart-plugs.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Tapo P400M outdoor at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,213 reviews). The outdoor Matter plug to get: two outlets controlled separately in an IP65 housing.
 - Best Energy Monitoring: [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1), $23.99, 4.4 stars (826 reviews). Tapo's energy-monitoring Matter plug, two for $23.99.
-- Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $19.99, 4.3 stars (3,858 reviews). A cheaper single-outlet outdoor Matter plug with 3,858 reviews.
+- Best Outdoor: [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1), $18.04, 4.3 stars (3,858 reviews). A cheaper single-outlet outdoor Matter plug with 3,858 reviews.
 - Skip: JAJAHBOZI (sold as EHomeSmart) Matter smart plug (2-pack). The listing never says how much power the plug can handle, and it's unclear who actually makes it.
 
 We pulled the Matter smart plugs selling on Amazon and scored them on rating, review volume, and features: energy monitoring and outdoor ratings. These run Matter over Wi-Fi; Thread plugs have their own page.
@@ -26,7 +26,7 @@ We pulled the Matter smart plugs selling on Amazon and scored them on rating, re
 | 1 | [Tapo P400M outdoor](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.5 | 1213 | 83 | Best Overall |
 | 2 | [Tapo P110M (2-pack)](https://www.amazon.com/dp/B0DKGBP38V?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 826 | 82 | Best Energy Monitoring |
 | 3 | [meross Matter plug with energy monitoring](https://www.amazon.com/dp/B0CJFHQZ7Y?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.4 | 202 | 82 |  |
-| 4 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3858 | 75 | Best Outdoor |
+| 4 | [Minoston Matter outdoor plug](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $18.04 | 4.3 | 3858 | 75 | Best Outdoor |
 | 5 | [Tapo P125M](https://www.amazon.com/dp/B0BNWGZ545?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.5 | 3216 | 70 |  |
 | 6 | [Linkind Matter smart plug](https://www.amazon.com/dp/B0C36Z4L6S?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.4 | 2975 | 70 |  |
 | 7 | [GE Cync Indoor smart plug](https://www.amazon.com/dp/B0DLYLR52Q?tag=themisreviews-20&linkCode=ll1) | $13.49 | 4.4 | 492 | 70 |  |
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/matter-smart-plugs.html#B0CJFHQZ7Y
 
 Matter Outdoor Smart Plug MP22M, IP65 Waterproof, Works with Alexa, Apple Home, SmartThings and Google Home, 15A, Black
 
-Price $19.99, 4.3 stars from 3858 Amazon reviews, score 75. 2K+ bought in past month.
+Price $18.04, 4.3 stars from 3858 Amazon reviews, score 75. 2K+ bought in past month.
 
 A cheaper single-outlet outdoor Matter plug with 3,858 reviews.
 
@@ -129,7 +129,7 @@ Pros:
 
 - IP65 weatherproof
 - 3,858 reviews
-- $19.99
+- $18.04
 
 Cons:
 
@@ -288,6 +288,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon. Dropped Kasa KP125M (2-pack).
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

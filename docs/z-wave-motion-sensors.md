@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1), $47.95, 4.0 stars (69 reviews). A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.
@@ -27,7 +27,7 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 | 4 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
 | 5 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
 | 6 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.59 | 4.2 | 693 | 68 |  |
-| 7 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $31.62 | 3.9 | 409 | 65 |  |
+| 7 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $34.00 | 3.9 | 409 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -201,9 +201,9 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B01MQXXG0I
 
 Ecolink Intelligent Technology Z-Wave Pet Immunity Motion Detector with Pet Immunity, White (PIRZWAVE2-ECO)
 
-Price $31.62, 3.9 stars from 409 Amazon reviews, score 65.
+Price $34.00, 3.9 stars from 409 Amazon reviews, score 65.
 
-The earlier Ecolink pet-immune model. Cheaper, but stock is running out.
+The earlier Ecolink pet-immune model, now priced above the newer PIRZWAVE2.5. Stock is running out.
 
 Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 
@@ -211,7 +211,7 @@ Pros:
 
 - Pet immunity up to 55 lbs
 - Flush and corner brackets included
-- $31.62
+- $34.00
 
 Cons:
 
@@ -240,6 +240,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Dropped Zooz ZSE11 Q Sensor 800LR. New Best Multi-Sensor: Zooz ZSE70 outdoor/indoor. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

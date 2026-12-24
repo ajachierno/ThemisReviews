@@ -2,7 +2,7 @@
 
 Stick-on RF switches and receivers that add a light switch without running wires.
 
-Data captured 2026-12-23 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-light-switches.html  
 Data (JSON): https://themisreviews.com/rf-light-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-light-switches.csv
 
 ## Quick answer
 
-Our top pick is the SURAIELEC Wireless light switch kit at $17.99, rated 4.5 stars from 1,440 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the SURAIELEC Wireless light switch kit at $17.99, rated 4.5 stars from 1,440 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $17.99, 4.5 stars (1,440 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
 - Best Budget: [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1), $11.99, 4.8 stars (224 reviews). An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.
@@ -28,7 +28,7 @@ These kits pair a battery or self-powered wall switch with a receiver wired in a
 | 3 | [treewell Wireless switch kit, decorator rocker](https://www.amazon.com/dp/B0FHKR3MFG?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.7 | 224 | 80 |  |
 | 4 | [treewell 3-way wireless switch kit](https://www.amazon.com/dp/B0FHJLT9RH?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.7 | 224 | 80 |  |
 | 5 | [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.8 | 224 | 79 | Best Budget |
-| 6 | [Thinkbee Wireless light switch kit](https://www.amazon.com/dp/B08SJKLCMZ?tag=themisreviews-20&linkCode=ll1) | $18.04 | 4.6 | 4007 | 78 |  |
+| 6 | [Thinkbee Wireless light switch kit](https://www.amazon.com/dp/B08SJKLCMZ?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 4007 | 78 |  |
 | 7 | [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.6 | 83 | 74 |  |
 | 8 | [treewell Detachable wireless switch kit, 200 ft](https://www.amazon.com/dp/B0CZKYMVPR?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.5 | 349 | 70 |  |
 | 9 | [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.6 | 22 | 70 | Best Battery-Free |
@@ -169,7 +169,7 @@ Review: https://themisreviews.com/rf-light-switches.html#B087443H8K
 
 Thinkbee Wireless Light Switch Kit, 656ft RF Remote, No Wiring, No WiFi
 
-Price $18.04, 4.6 stars from 4007 Amazon reviews, score 78. 100+ bought in past month.
+Price $17.99, 4.6 stars from 4007 Amazon reviews, score 78. 100+ bought in past month.
 
 The most-reviewed kit with the longest listed range. One receiver takes up to 8 switches for multi-location control.
 
@@ -331,6 +331,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Added treewell Detachable wireless switch kit, 200 ft. Dropped DieseRC Wireless switch kit with receiver. New Best Budget: Thinkbee Add-on wireless switch. Prices, ratings, and review counts refreshed from Amazon. Replaced the DieseRC relay kit with a treewell kit that costs $9.99 and has 4.5 stars from 349 reviews. The DEWENWILS 15A kit shows its own 83 reviews again after Amazon briefly pooled it with another listing. Other prices and ratings re-checked with only small changes.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

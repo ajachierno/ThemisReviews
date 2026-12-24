@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Tapo P400M at $23.39, rated 4.5 stars from 1,213 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $23.39, 4.5 stars (1,213 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
 - Best Budget: [Tapo P430M outdoor dimmer plug](https://www.amazon.com/dp/B0F5M2S8VJ?tag=themisreviews-20&linkCode=ll1), $21.59, 4.3 stars (155 reviews). A Matter plug that dims outdoor string lights and tracks their energy use.
@@ -27,7 +27,7 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 | 3 | [Tapo P430M outdoor dimmer plug](https://www.amazon.com/dp/B0F5M2S8VJ?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.3 | 155 | 80 | Best Budget |
 | 4 | [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 75 | 79 |  |
 | 5 | [Enbrighten Matter Outdoor Yard Stake (6 outlets)](https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 36 | 79 |  |
-| 6 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 3858 | 75 |  |
+| 6 | [Minoston Matter outdoor plug (heavy duty)](https://www.amazon.com/dp/B07X52W1J8?tag=themisreviews-20&linkCode=ll1) | $18.04 | 4.3 | 3858 | 75 |  |
 | 7 | [Onvis Outdoor Smart Plug (Thread)](https://www.amazon.com/dp/B0HC79KN8J?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.4 | 24 | 74 |  |
 | 8 | [Linkind Matter Outdoor Smart Plug](https://www.amazon.com/dp/B0H2VW2J1P?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.5 | 31 | 70 |  |
 | 9 | [Legrand Radiant Wi-Fi Matter Dual Outdoor Plug](https://www.amazon.com/dp/B0CP83JY1M?tag=themisreviews-20&linkCode=ll1) | $26.71 | 3.7 | 74 | 66 |  |
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0GV124HC3
 
 Matter Outdoor Smart Plug, Wi-Fi, Heavy Duty, IP65 Waterproof, 15 A, Alexa, Apple Home, Google Home (MP22M)
 
-Price $19.99, 4.3 stars from 3858 Amazon reviews, score 75. 2K+ bought in past month.
+Price $18.04, 4.3 stars from 3858 Amazon reviews, score 75. 2K+ bought in past month.
 
 A cheap single-outlet Matter plug with thousands of reviews.
 
@@ -181,7 +181,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $19.99
+- $18.04
 - 3,858 reviews
 - IP65
 
@@ -293,6 +293,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Added Kasa EP40M, Tapo P430M outdoor dimmer plug. Dropped Minoston Matter outdoor plug. New Best Budget: Tapo P430M outdoor dimmer plug. New Best for Holiday Lights: Kasa EP40M. Prices, ratings, and review counts refreshed from Amazon. Brought back the Kasa EP40M, which is in stock again at $28.69, and added the Tapo P430M, a $21.59 outdoor dimmer plug. Removed the second Minoston listing, because Amazon now sends it to the same single plug we already rank.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

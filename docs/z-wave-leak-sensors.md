@@ -2,7 +2,7 @@
 
 Z-Wave flood sensors for your hub, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-leak-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-leak-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Ecolink FLF-ZWAVE5-ECO at $34.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Ecolink FLF-ZWAVE5-ECO at $31.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1), $34.99, 4.3 stars (381 reviews). The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
+- Best Overall: [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1), $31.99, 4.3 stars (381 reviews). The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
 - Best Budget: [Aeotec Water Sensor 7 Pro](https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (118 reviews). A sensitive leak sensor with temperature and humidity for bathrooms and laundry rooms.
 - Best Long Range: [Zooz ZSE42 800LR](https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1), $39.95, 3.8 stars (157 reviews). A tiny, fully sealed Long Range leak sensor for tight spots under appliances.
 - Best Multi-Sensor: [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1), $39.95, 4.2 stars (8 reviews). A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.
@@ -23,7 +23,7 @@ We pulled the Z-Wave water leak sensors selling on Amazon and scored them on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 381 | 86 | Best Overall |
+| 1 | [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.3 | 381 | 86 | Best Overall |
 | 2 | [Aeotec Water Sensor 7 Pro](https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 118 | 75 | Best Budget |
 | 3 | [Zooz ZSE42 800LR](https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1) | $39.95 | 3.8 | 157 | 70 | Best Long Range |
 | 4 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 8 | 69 | Best Multi-Sensor |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Ecolink FLF-ZWAVE5-ECO Z-Wave Plus Flood/Freeze Sensor, White, Smart Home
 
-Price $34.99, 4.3 stars from 381 Amazon reviews, score 86.
+Price $31.99, 4.3 stars from 381 Amazon reviews, score 86.
 
 The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
 
@@ -270,6 +270,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

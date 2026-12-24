@@ -2,7 +2,7 @@
 
 Wire-free and boundary-wire robot mowers with app control, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-mowers.html  
 Data (JSON): https://themisreviews.com/wifi-robot-mowers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-robot-mowers.csv
 
 ## Quick answer
 
-Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $899.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $899.
 

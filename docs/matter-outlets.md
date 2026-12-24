@@ -2,7 +2,7 @@
 
 In-wall outlets that work with every major smart home platform.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Matter; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outlets.html  
 Data (JSON): https://themisreviews.com/matter-outlets.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Eve Energy Outlet at $39.95, rated 4.1 stars from 183 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Eve Energy Outlet at $39.95, rated 4.1 stars from 183 Amazon reviews (prices checked Dec 24, 2026).
 
 - Best Overall: [Eve Energy Outlet](https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1), $39.95, 4.1 stars (183 reviews). A Thread outlet with a power meter that extends your Thread network.
 

@@ -2,7 +2,7 @@
 
 Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-doorbells.html  
 Data (JSON): https://themisreviews.com/wifi-doorbells.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
 ## Quick answer
 
-Our top pick is the Tapo D225 at $89.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 24, 2026).
 
-- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $89.99, 4.4 stars (2,423 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
+- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (2,423 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 - Best Budget: [Blink Wired Doorbell 2K+](https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1), $21.99, 4.2 stars (2,445 reviews). A low-cost wired 2K doorbell for Alexa homes.
 - Skip: Orbitell M52. It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.
 
@@ -22,7 +22,7 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 2423 | 95 | Best Overall |
+| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 2423 | 95 | Best Overall |
 | 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $101.99 | 4.4 | 1621 | 95 |  |
 | 3 | [Aqara Doorbell Camera G410](https://www.amazon.com/dp/B0F6CJ93GS?tag=themisreviews-20&linkCode=ll1) | $99.99 | 3.9 | 1656 | 90 |  |
 | 4 | [aosu 5MP Video Doorbell (battery or wired)](https://www.amazon.com/dp/B09H2T18WD?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.4 | 10668 | 87 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225
 
-Price $89.99, 4.4 stars from 2423 Amazon reviews, score 95. 4K+ bought in past month.
+Price $99.99, 4.4 stars from 2423 Amazon reviews, score 95. 4K+ bought in past month.
 
 The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $89.99
+- $99.99
 - Some smart detection needs Tapo Care
 - 2.4 GHz Wi-Fi
 
@@ -338,6 +338,7 @@ Many cameras store clips in the cloud only with a monthly plan. Others record to
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: New Best Budget: Blink Wired Doorbell 2K+. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
