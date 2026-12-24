@@ -72,8 +72,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B08LN3C7WK",
-      "why": "Highest score on the page (80): 4.4 stars from 17,806 reviews, $19.99."
+      "asin": "B0CHDCYSW7",
+      "why": "Highest score on the page (85): 4.2 stars from 5,203 reviews, $21.98."
     },
     {
       "label": "Best Energy Monitoring",
@@ -82,8 +82,8 @@
         "type": "feature",
         "key": "energy"
       },
-      "asin": "B0D7FQ93QN",
-      "why": "Highest score (80) among picks marked Yes for Energy monitoring: 4.5 stars from 1,489 reviews, $17.99."
+      "asin": "B08LN3C7WK",
+      "why": "Highest score (80) among picks marked Yes for Energy monitoring: 4.5 stars from 17,817 reviews, $19.99."
     },
     {
       "label": "Best Outdoor",
@@ -93,14 +93,14 @@
         "key": "outdoor"
       },
       "asin": "B091FXH2FR",
-      "why": "Highest score of the picks that fit this award (79): 4.6 stars from 17,699 reviews, $18.99."
+      "why": "Highest score of the picks that fit this award (79): 4.6 stars from 17,713 reviews, $18.99."
     }
   ],
   "products": [
     {
-      "asin": "B091699Z3W",
+      "asin": "B091FXQQMQ",
       "brand": "Kasa",
-      "model": "EP10 Ultra Mini",
+      "model": "EP10 Ultra Mini (2-pack)",
       "systems": [
         "alexa",
         "google-home",
@@ -110,16 +110,16 @@
         "location": "Indoor",
         "app": "Kasa",
         "load": "15 A",
-        "pack": "1 plug"
+        "pack": "2 plugs"
       },
       "features": {
         "energy": false,
         "apple_home": false,
         "outdoor": false
       },
-      "verdict": "A general-purpose smart plug: tiny, cheap, reliable, and it works with Alexa and Google.",
+      "verdict": "A general-purpose smart plug: tiny, cheap, and it works with Alexa and Google. Two come in the box, for $8.50 each.",
       "pros": [
-        "$9.99 with 4.5 stars from 18,597 reviews",
+        "$16.99 for two, 4.5 stars from 18,630 reviews",
         "Mini size leaves the second outlet free",
         "15 A rating",
         "Sold by Amazon"
@@ -129,12 +129,91 @@
         "No Apple Home",
         "2.4 GHz Wi-Fi only"
       ],
-      "name": "Kasa Smart Plug Ultra Mini 15A, EP10, Smart Home Wi-Fi Outlet",
-      "image": "https://m.media-amazon.com/images/I/51BFrPaLzZL._SL1000_.jpg",
-      "price": 9.99,
+      "name": "Kasa Smart Plug Ultra Mini 15A, EP10P2, Smart Home Wi-Fi Outlet",
+      "image": "https://m.media-amazon.com/images/I/51c+0pl9KvS._SL1500_.jpg",
+      "price": 16.99,
       "rating": 4.5,
-      "reviews_count": 18597,
-      "bought": "6K+ bought in past month"
+      "reviews_count": 18630,
+      "bought": "8K+ bought in past month"
+    },
+    {
+      "asin": "B07B8W2KHZ",
+      "brand": "Kasa",
+      "model": "HS103P2 (2-pack)",
+      "systems": [
+        "alexa",
+        "google-home",
+        "home-assistant"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "app": "Kasa",
+        "load": "15 A resistive (new version)",
+        "pack": "2 plugs"
+      },
+      "features": {
+        "energy": false,
+        "apple_home": false,
+        "outdoor": false
+      },
+      "verdict": "Kasa's classic plug in a two-pack, with 151,193 reviews behind it.",
+      "pros": [
+        "Two plugs for $19.45",
+        "4.6 stars from 151,193 reviews",
+        "10K+ bought in the past month"
+      ],
+      "cons": [
+        "Bulkier than the EP10",
+        "No energy monitoring",
+        "No Apple Home"
+      ],
+      "name": "Kasa Smart Plug HS103P2, Wi-Fi Outlet Works with Alexa, 2-Pack",
+      "image": "https://m.media-amazon.com/images/I/61mNHFdgj3L._SL1500_.jpg",
+      "price": 19.45,
+      "rating": 4.6,
+      "reviews_count": 151193,
+      "bought": "10K+ bought in past month"
+    },
+    {
+      "asin": "B0CHDCYSW7",
+      "brand": "Kasa",
+      "model": "EP25 (2-pack)",
+      "systems": [
+        "apple-home",
+        "alexa",
+        "google-home",
+        "smartthings",
+        "home-assistant"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "app": "Kasa",
+        "load": "15 A",
+        "pack": "2 plugs"
+      },
+      "features": {
+        "energy": true,
+        "apple_home": true,
+        "outdoor": false
+      },
+      "verdict": "Two mini plugs that work with Apple Home and track energy use, for about $11 each.",
+      "pros": [
+        "Works with Apple Home, Alexa, Google, and SmartThings",
+        "Real-time and historical energy monitoring",
+        "$21.98 for two plugs, 5,203 reviews",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "4.2 stars, lower than Kasa's other plugs here",
+        "Apple Home remote control needs a HomePod, Apple TV, or iPad at home",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "Kasa Smart Plug Mini 15A, EP25P2, Apple HomeKit Supported",
+      "image": "https://m.media-amazon.com/images/I/518e5A5FNgL._SL1500_.jpg",
+      "price": 21.98,
+      "rating": 4.2,
+      "reviews_count": 5203,
+      "bought": "4K+ bought in past month"
     },
     {
       "asin": "B089DR29T6",
@@ -169,7 +248,7 @@
       "image": "https://m.media-amazon.com/images/I/61t5zBS57gL._AC_SL1500_.jpg",
       "price": 24.99,
       "rating": 4.7,
-      "reviews_count": 571437,
+      "reviews_count": 571486,
       "bought": "10K+ bought in past month",
       "first_available": "2018-09-18"
     },
@@ -193,10 +272,10 @@
         "apple_home": false,
         "outdoor": false
       },
-      "verdict": "A mini plug with real-time and historical energy monitoring, for about $10 more than the plain EP10.",
+      "verdict": "A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $2 more and adds Apple Home.",
       "pros": [
         "Energy monitoring",
-        "$19.99 with 17,806 reviews",
+        "$19.99 with 17,817 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -207,9 +286,9 @@
       "name": "Kasa Smart Plug Mini with Energy Monitoring, KP115",
       "image": "https://m.media-amazon.com/images/I/611+I08uiFL._AC_SL1500_.jpg",
       "price": 19.99,
-      "rating": 4.4,
-      "reviews_count": 17806,
-      "bought": "4K+ bought in past month"
+      "rating": 4.5,
+      "reviews_count": 17817,
+      "bought": "3K+ bought in past month"
     },
     {
       "asin": "B08X448XHR",
@@ -233,7 +312,7 @@
       "verdict": "A Wi-Fi plug with Bluetooth backup, popular with people already using Govee lights.",
       "pros": [
         "Wi-Fi plus Bluetooth for control when Wi-Fi drops",
-        "4.5 stars from 14,305 reviews",
+        "4.5 stars from 14,336 reviews",
         "Works with Alexa and Google"
       ],
       "cons": [
@@ -245,7 +324,7 @@
       "image": "https://m.media-amazon.com/images/I/51wdsa8jwnL._SL1500_.jpg",
       "price": 12.99,
       "rating": 4.5,
-      "reviews_count": 14305,
+      "reviews_count": 14336,
       "bought": "4K+ bought in past month"
     },
     {
@@ -283,7 +362,7 @@
       "image": "https://m.media-amazon.com/images/I/61jhVDn4fvL._SL1500_.jpg",
       "price": 26.99,
       "rating": 4.5,
-      "reviews_count": 10144,
+      "reviews_count": 10170,
       "bought": "10K+ bought in past month"
     },
     {
@@ -310,7 +389,7 @@
       "pros": [
         "Two independently controlled outlets",
         "15 A per outlet",
-        "4.6 stars from 17,699 reviews"
+        "4.6 stars from 17,713 reviews"
       ],
       "cons": [
         "No energy monitoring",
@@ -318,10 +397,10 @@
         "No Apple Home"
       ],
       "name": "Kasa Outdoor Smart Plug, Smart Home Wi-Fi Outlet with 2 Sockets, EP40",
-      "image": "https://m.media-amazon.com/images/I/61soGaMHzrL._AC_SL1500_.jpg",
+      "image": "https://m.media-amazon.com/images/I/5155fnfi0QL._AC_SL1254_.jpg",
       "price": 18.99,
       "rating": 4.6,
-      "reviews_count": 17699,
+      "reviews_count": 17713,
       "bought": "10K+ bought in past month"
     },
     {
@@ -358,7 +437,7 @@
       "image": "https://m.media-amazon.com/images/I/61bxEW13xHL._SL1500_.jpg",
       "price": 9.89,
       "rating": 4.4,
-      "reviews_count": 5227,
+      "reviews_count": 5256,
       "bought": "10K+ bought in past month"
     },
     {
@@ -384,7 +463,7 @@
       "verdict": "Two energy-monitoring plugs for about $9 each, with bill estimates and an auto-shutoff for devices that draw too much power.",
       "pros": [
         "Energy monitoring with cost estimates",
-        "$17.99 for two plugs, 1,489 reviews",
+        "$17.99 for two plugs, 1,500 reviews",
         "Sold by Amazon"
       ],
       "cons": [
@@ -396,7 +475,7 @@
       "image": "https://m.media-amazon.com/images/I/516P58ZHCSL._AC_SL1500_.jpg",
       "price": 17.99,
       "rating": 4.5,
-      "reviews_count": 1489,
+      "reviews_count": 1500,
       "bought": "4K+ bought in past month"
     }
   ],
@@ -410,18 +489,18 @@
         "google-home"
       ],
       "flag": "10 A rating, two-thirds of a standard plug",
-      "verdict": "It's cheap, but it's rated for 10 A. The Kasa EP10 costs $2 more and handles 15 A.",
+      "verdict": "It's cheap, but it's rated for 10 A. The Kasa EP10 2-pack works out to $8.50 a plug and handles 15 A.",
       "reasons": [
         "10 A is about 1,200 W at 120 V, so kettles, toasters, and coffee makers can exceed it.",
-        "The Kasa EP10 above costs $10.00 and is rated 15 A.",
+        "The Kasa EP10 above is rated 15 A and costs $8.50 a plug in the 2-pack.",
         "The listing says testing was \"conducted to UL standards\", which isn't the same as being UL or ETL listed.",
         "The listing refers to the \"APP\" without ever naming which app it uses."
       ],
       "name": "Smart Plug, 10A WiFi Smart Plugs Compatible with Alexa & Google Home",
       "image": "https://m.media-amazon.com/images/I/61LM2QUDkcL._SL1500_.jpg",
       "price": 7.99,
-      "rating": 3.8,
-      "reviews_count": 93,
+      "rating": 3.9,
+      "reviews_count": 97,
       "bought": null
     }
   ],

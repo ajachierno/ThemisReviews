@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Fans",
- "data_captured": "2026-12-23",
- "updated": "2026-12-23",
+ "data_captured": "2026-12-24",
+ "updated": "2026-12-24",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-23",
-  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 516 Amazon reviews (prices checked Dec 23, 2026).",
+  "as_of": "2026-12-24",
+  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 520 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,19 +43,19 @@
     "name": "Levoit Smart Tower Fan (26 ft/s)",
     "price": 129.99,
     "rating": 4.6,
-    "reviews_count": 516,
+    "reviews_count": 520,
     "reason": "The only fan here that also aims air up and down.",
     "amazon_url": "https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B09N3HKY79",
-    "name": "DREO 42-inch Smart Tower Fan",
-    "price": 99.94,
+    "asin": "B0F8Q1GY69",
+    "name": "Della 42-inch Smart Tower Fan",
+    "price": 99.96,
     "rating": 4.5,
-    "reviews_count": 30015,
-    "reason": "Tall, quiet enough for a bedroom, and it comes apart for washing without tools.",
-    "amazon_url": "https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 288,
+    "reason": "The most airflow listed here at a budget price.",
+    "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
@@ -63,7 +63,7 @@
     "name": "DREO Pilot Max Tower Fan (120°)",
     "price": 129.99,
     "rating": 4.5,
-    "reviews_count": 6930,
+    "reviews_count": 6953,
     "reason": "Sweeps 120°, so one fan covers a wide living room.",
     "amazon_url": "https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,23 +76,23 @@
    "asin": "B0CKQNHK1H",
    "name": "Levoit Smart Tower Fan (26 ft/s)",
    "price": 129.99,
-   "why": "Highest score on the page (91): 4.6 stars from 516 reviews, $129.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 520 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B09N3HKY79",
-   "name": "DREO 42-inch Smart Tower Fan",
-   "price": 99.94,
-   "why": "Highest score (84) among the cheapest third of picks (up to $99.94 each): 4.5 stars from 30,015 reviews, $99.94.",
-   "amazon_url": "https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0F8Q1GY69",
+   "name": "Della 42-inch Smart Tower Fan",
+   "price": 99.96,
+   "why": "Highest score (90) among the cheapest third of picks (up to $99.96 each): 4.5 stars from 288 reviews, $99.96.",
+   "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
    "asin": "B09M8PMW26",
    "name": "DREO Pilot Max Tower Fan (120°)",
    "price": 129.99,
-   "why": "Highest score (88) among the priciest third of picks: 4.5 stars from 6,930 reviews, $129.99.",
+   "why": "Highest score (88) among the priciest third of picks: 4.5 stars from 6,953 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 516,
+   "reviews_count": 520,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -159,9 +159,11 @@
    "price": 99.96,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 287,
+   "reviews_count": 288,
    "score": 90,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -180,7 +182,7 @@
     "$99.96"
    ],
    "cons": [
-    "Only 287 reviews",
+    "Only 288 reviews",
     "Sold by a third party",
     "90° oscillation"
    ],
@@ -209,7 +211,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 6930,
+   "reviews_count": 6953,
    "score": 88,
    "awards": [
     "Best Premium"
@@ -258,14 +260,12 @@
    "name": "DREO Smart 42'' Tower Fan for Bedroom, 12 Speeds, 20dB Quiet Standing Fan",
    "brand": "DREO",
    "model": "42-inch Smart Tower Fan",
-   "price": 99.94,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 30015,
+   "reviews_count": 30041,
    "score": 84,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -284,7 +284,7 @@
     "Alexa and Google"
    ],
    "cons": [
-    "$99.94",
+    "$119.99",
     "90° oscillation",
     "Motor type isn't in the bullets"
    ],
@@ -313,7 +313,7 @@
    "price": 79.92,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 30015,
+   "reviews_count": 30041,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -413,7 +413,7 @@
    "price": 79.9,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 96525,
+   "reviews_count": 13107,
    "score": 78,
    "awards": [],
    "works_with": [],
@@ -424,9 +424,9 @@
     "subscription": true
    },
    "bought_last_month": "1K+ bought in past month",
-   "verdict": "DREO's most-reviewed fan, with a DC motor and app control.",
+   "verdict": "An 8-speed DREO tower fan with a DC motor and app control.",
    "pros": [
-    "96,525 reviews",
+    "13,107 reviews",
     "Brushless DC motor",
     "$79.90"
    ],
@@ -468,6 +468,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-24",
+   "notes": [
+    "New Best Budget: Della 42-inch Smart Tower Fan.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-23",
    "notes": [

@@ -21,13 +21,13 @@ We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1) | $61.55 | 4.4 | 1433 | 90 | Best Overall |
-| 2 | [Kasa KS240 fan + dimmer](https://www.amazon.com/dp/B0CTDCQJVZ?tag=themisreviews-20&linkCode=ll1) | $36.98 | 4.4 | 881 | 88 |  |
-| 3 | [Treatlife Fan + dimmer combo](https://www.amazon.com/dp/B086PPRWL7?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 4758 | 82 |  |
-| 4 | [SONOFF iFAN04 canopy controller](https://www.amazon.com/dp/B09C21LX9R?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.2 | 189 | 81 |  |
-| 5 | [Nexete Wi-Fi fan remote kit](https://www.amazon.com/dp/B0F6QDGR46?tag=themisreviews-20&linkCode=ll1) | $24.97 | 4.4 | 167 | 77 |  |
-| 6 | [Treatlife 4-speed fan switch](https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.4 | 1400 | 76 |  |
+| 2 | [Kasa KS240 fan + dimmer](https://www.amazon.com/dp/B0CTDCQJVZ?tag=themisreviews-20&linkCode=ll1) | $36.98 | 4.4 | 885 | 88 |  |
+| 3 | [Treatlife Fan + dimmer combo](https://www.amazon.com/dp/B086PPRWL7?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 4760 | 82 |  |
+| 4 | [SONOFF iFAN04 canopy controller](https://www.amazon.com/dp/B09C21LX9R?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.2 | 190 | 81 |  |
+| 5 | [Nexete Wi-Fi fan remote kit](https://www.amazon.com/dp/B0F6QDGR46?tag=themisreviews-20&linkCode=ll1) | $24.97 | 4.4 | 170 | 77 |  |
+| 6 | [Treatlife 4-speed fan switch](https://www.amazon.com/dp/B08P5D3ZKW?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.4 | 1403 | 76 |  |
 | 7 | [GHome Fan + dimmer combo](https://www.amazon.com/dp/B0F5PX38GH?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.0 | 72 | 75 |  |
-| 8 | [MOES Fan + light switch](https://www.amazon.com/dp/B07YXJS276?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 287 | 74 |  |
+| 8 | [MOES Fan + light switch](https://www.amazon.com/dp/B07YXJS276?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 289 | 74 |  |
 | 9 | [Leviton Decora Smart D24SF (Wi-Fi 2nd Gen)](https://www.amazon.com/dp/B0C6BPTQ36?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.2 | 171 | 73 |  |
 | 10 | [Amazon Basics Smart fan control](https://www.amazon.com/dp/B0CPY3ZJNH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 143 | 72 |  |
 
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B086PSPP4X
 
 Kasa Smart Ceiling Fan Control & Dimmer Switch, KS240, Single Pole
 
-Price $36.98, 4.4 stars from 881 Amazon reviews, score 88. 1K+ bought in past month.
+Price $36.98, 4.4 stars from 885 Amazon reviews, score 88. 1K+ bought in past month.
 
 Fan and light control in one switch, and it works with Apple Home.
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B0CTDCQJVZ
 
 TREATLIFE Smart Ceiling Fan Control and Dimmer Switch Combo, 2.4 GHz Wi-Fi, Neutral Required, Alexa, Google Home, SmartThings
 
-Price $39.99, 4.3 stars from 4758 Amazon reviews, score 82. 500+ bought in past month.
+Price $39.99, 4.3 stars from 4760 Amazon reviews, score 82. 500+ bought in past month.
 
 The most-reviewed fan-and-light combo, for Alexa and Google homes.
 
@@ -100,7 +100,7 @@ Works with: Amazon Alexa, Google Home, SmartThings
 
 Pros:
 
-- 4,758 reviews
+- 4,760 reviews
 - Fan speeds and light dimming
 - $39.99
 
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B086PPRWL7
 
 SONOFF iFAN04 WiFi Ceiling Fan Light Controller, APP Control&Remote Control, Compatible with Alexa & Google Home Assistant, No Hub Required(2.4G WiFi)
 
-Price $19.90, 4.2 stars from 189 Amazon reviews, score 81. 100+ bought in past month.
+Price $19.90, 4.2 stars from 190 Amazon reviews, score 81. 100+ bought in past month.
 
 Goes inside the fan canopy and adds a 433 MHz remote, so the wall switch stays as it is.
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B09C21LX9R
 
 Smart Wi-Fi Ceiling Fan Remote Control Kit, 3 Fan Speed & Light Dimmer,Compatible with Alexa & Google Home Smart Life APP
 
-Price $24.97, 4.4 stars from 167 Amazon reviews, score 77. 100+ bought in past month.
+Price $24.97, 4.4 stars from 170 Amazon reviews, score 77. 100+ bought in past month.
 
 A canopy receiver and remote that fits most standard ceiling fans.
 
@@ -160,7 +160,7 @@ Pros:
 
 Cons:
 
-- Only 167 reviews
+- Only 170 reviews
 - Ceiling install
 - 3 speeds
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B0F6QDGR46
 
 TREATLIFE Smart 4-Speed Ceiling Fan Switch, 2.4 GHz Wi-Fi, Neutral Required, Alexa and Google Home
 
-Price $38.99, 4.4 stars from 1400 Amazon reviews, score 76. 100+ bought in past month.
+Price $38.99, 4.4 stars from 1403 Amazon reviews, score 76. 100+ bought in past month.
 
 A fan-only speed switch for fans without a light kit.
 
@@ -182,7 +182,7 @@ Works with: Amazon Alexa, Google Home
 Pros:
 
 - 4 speeds
-- 1,400 reviews
+- 1,403 reviews
 - $38.99
 
 Cons:
@@ -227,7 +227,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B0F5PX38GH
 
 MOES Wi-Fi Smart Ceiling Fan and Light Wall Switch, Smart Life/Tuya, Neutral Required, Alexa and Google Home
 
-Price $27.99, 4.0 stars from 287 Amazon reviews, score 74.
+Price $27.99, 4.0 stars from 289 Amazon reviews, score 74.
 
 A Smart Life fan and light switch for Tuya homes.
 
@@ -254,7 +254,7 @@ Review: https://themisreviews.com/wifi-fan-controls.html#B07YXJS276
 
 Leviton Decora Smart Fan Speed Controller, Wi-Fi 2nd Gen, D24SF-1RW, White
 
-Price $49.99, 4.2 stars from 171 Amazon reviews, score 73. 500+ bought in past month.
+Price $49.99, 4.2 stars from 171 Amazon reviews, score 73. 400+ bought in past month.
 
 Leviton's quiet Wi-Fi fan control, with LEDs that show the speed.
 
@@ -320,6 +320,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

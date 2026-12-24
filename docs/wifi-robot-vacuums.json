@@ -35,27 +35,27 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the dreame D30 Ultra CE at $399.96, rated 4.5 stars from 428 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the eufy E25 at $569.99, rated 4.3 stars from 14,569 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
+    "asin": "B0FK2HPNCB",
+    "name": "eufy E25",
+    "price": 569.99,
+    "rating": 4.3,
+    "reviews_count": 14569,
+    "reason": "eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.",
+    "amazon_url": "https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Mopping",
     "asin": "B0GQSGPQZ9",
     "name": "dreame D30 Ultra CE",
     "price": 399.96,
     "rating": 4.5,
-    "reviews_count": 428,
+    "reviews_count": 457,
     "reason": "A full self-maintaining dock and 25,000 Pa suction for $399.96, sold by Amazon.",
     "amazon_url": "https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Mopping",
-    "asin": "B0FK2HPNCB",
-    "name": "eufy E25",
-    "price": 569.99,
-    "rating": 3.8,
-    "reviews_count": 1038,
-    "reason": "eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.",
-    "amazon_url": "https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
@@ -63,7 +63,7 @@
     "name": "Lefant M210 OMNI",
     "price": 219.98,
     "rating": 4.0,
-    "reviews_count": 27422,
+    "reviews_count": 27494,
     "reason": "A roller-mop robot with a washing and drying base for about $220.",
     "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,26 +73,26 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0GQSGPQZ9",
-   "name": "dreame D30 Ultra CE",
-   "price": 399.96,
-   "why": "Highest score on the page (89): 4.5 stars from 428 reviews, $399.96.",
-   "amazon_url": "https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Mopping",
    "asin": "B0FK2HPNCB",
    "name": "eufy E25",
    "price": 569.99,
-   "why": "Highest score (89) among picks marked Yes for Mops: 3.8 stars from 1,038 reviews, $569.99.",
+   "why": "Highest score on the page (94): 4.3 stars from 14,569 reviews, $569.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Mopping",
+   "asin": "B0GQSGPQZ9",
+   "name": "dreame D30 Ultra CE",
+   "price": 399.96,
+   "why": "Highest score (89) among picks marked Yes for Mops: 4.5 stars from 457 reviews, $399.96.",
+   "amazon_url": "https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0H7QWPWGH",
    "name": "Lefant M210 OMNI",
    "price": 219.98,
-   "why": "Highest score (84) among the cheapest third of picks (up to $219.98 each): 4.0 stars from 27,422 reviews, $219.98.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $219.98 each): 4.0 stars from 27,494 reviews, $219.98.",
    "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,11 +106,11 @@
    "model": "E25",
    "price": 569.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 1038,
-   "score": 89,
+   "rating": 4.3,
+   "reviews_count": 14569,
+   "score": 94,
    "awards": [
-    "Best Mopping"
+    "Best Overall"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -153,16 +153,16 @@
   {
    "rank": 2,
    "asin": "B0GQSGPQZ9",
-   "name": "DREAME D30 Ultra CE Robot Vacuum and Mop, 25,000Pa Powerful Suction",
+   "name": "dreame D30 Ultra CE Robot Vacuum and Mop, 25,000Pa Powerful Suction",
    "brand": "dreame",
    "model": "D30 Ultra CE",
    "price": 399.96,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 428,
+   "reviews_count": 457,
    "score": 89,
    "awards": [
-    "Best Overall"
+    "Best Mopping"
    ],
    "works_with": [],
    "works_with_note": "Dreamehome app",
@@ -180,7 +180,7 @@
     "3K+ bought in the past month, sold by Amazon"
    ],
    "cons": [
-    "Only 428 reviews",
+    "Only 457 reviews",
     "2.4 GHz Wi-Fi only",
     "Voice assistants aren't named in the bullets"
    ],
@@ -202,13 +202,13 @@
   {
    "rank": 3,
    "asin": "B0G5Y3LN8M",
-   "name": "DREAME D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction",
+   "name": "dreame D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction",
    "brand": "dreame",
    "model": "D20 Air Plus",
    "price": 239.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 561,
+   "reviews_count": 585,
    "score": 87,
    "awards": [],
    "works_with": [],
@@ -223,7 +223,7 @@
    "pros": [
     "20,000 Pa suction",
     "Up to 120 days per dust bag",
-    "4.2 stars from 561 reviews",
+    "4.2 stars from 585 reviews",
     "$239.99"
    ],
    "cons": [
@@ -255,7 +255,7 @@
    "price": 549.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 2442,
+   "reviews_count": 2485,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -291,7 +291,7 @@
     "voice": false,
     "strong": true
    },
-   "image": "https://m.media-amazon.com/images/I/615KW-IyiHL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/618-kxvGoWL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GGRSMXKN?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-robot-vacuums.html#B0GGRSMXKN"
   },
@@ -304,7 +304,7 @@
    "price": 219.98,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 27422,
+   "reviews_count": 27494,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -319,7 +319,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "10K+ bought in past month",
    "verdict": "A roller-mop robot with a washing and drying base for about $220.",
    "pros": [
     "$219.98",
@@ -330,7 +330,7 @@
    "cons": [
     "Base doesn't empty the dustbin",
     "ToF navigation, not LiDAR",
-    "27,422 reviews"
+    "27,494 reviews"
    ],
    "specs": {
     "suction": "20,000 Pa",
@@ -356,7 +356,7 @@
    "price": 199.49,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 348,
+   "reviews_count": 354,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -374,7 +374,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A small Matter robot vacuum with a dock smaller than a sheet of paper.",
    "pros": [
     "Matter support",
@@ -410,7 +410,7 @@
    "price": 429.94,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 35064,
+   "reviews_count": 35101,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -461,7 +461,7 @@
    "price": 549.99,
    "currency": "USD",
    "rating": 3.2,
-   "reviews_count": 715,
+   "reviews_count": 728,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -475,12 +475,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "7K+ bought in past month",
+   "bought_last_month": "5K+ bought in past month",
    "verdict": "A self-emptying Roborock with mopping and Alexa and Google voice control.",
    "pros": [
     "Self-emptying",
     "Alexa and Google",
-    "715 reviews, 7K+ bought in the past month"
+    "728 reviews, 5K+ bought in the past month"
    ],
    "cons": [
     "3.2 stars",
@@ -510,9 +510,9 @@
    "model": "Q7 L5",
    "price": 199.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 1121,
-   "score": 75,
+   "rating": 3.7,
+   "reviews_count": 1137,
+   "score": 76,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -525,13 +525,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "10K+ bought in past month",
+   "bought_last_month": "9K+ bought in past month",
    "verdict": "A low-cost Roborock with LiDAR mapping, a basic mop, and Alexa and Google control.",
    "pros": [
     "$199.99",
     "LiDAR mapping with multi-floor maps",
     "Anti-tangle main and side brushes",
-    "10K+ bought in the past month"
+    "9K+ bought in the past month"
    ],
    "cons": [
     "No self-empty dock",
@@ -573,7 +573,9 @@
   {
    "date": "2026-12-24",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Overall: eufy E25.",
+    "New Best Mopping: dreame D30 Ultra CE."
    ]
   },
   {

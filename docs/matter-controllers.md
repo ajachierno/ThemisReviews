@@ -30,8 +30,8 @@ We pulled the Matter hubs and controllers selling on Amazon and scored them on r
 | 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1890 | 84 |  |
 | 6 | [SONOFF Bridge Max (Bridge-M)](https://www.amazon.com/dp/B0H7BQVT8F?tag=themisreviews-20&linkCode=ll1) | $59.90 | 4.3 | 119 | 81 |  |
 | 7 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.9 | 424 | 78 |  |
-| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 236 | 74 |  |
-| 9 | [Aeotec Smart Home Hub 2 (V4)](https://www.amazon.com/dp/B0G3YCFLJT?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 53 | 74 |  |
+| 8 | [Tapo H110](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 246 | 74 |  |
+| 9 | [Aeotec Smart Home Hub 2 (V4)](https://www.amazon.com/dp/B0G3YCFLJT?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 54 | 74 |  |
 | 10 | [Zemismart M1 Pro](https://www.amazon.com/dp/B0GRFML6M1?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 9 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -234,7 +234,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0CR4G1G8M
 
 Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote
 
-Price $29.99, 4.2 stars from 236 Amazon reviews, score 74. 500+ bought in past month.
+Price $29.99, 4.2 stars from 246 Amazon reviews, score 74. 500+ bought in past month.
 
 A $29.99 Matter-certified IR hub that brings TVs and air conditioners into Alexa, Google, and Siri.
 
@@ -262,7 +262,7 @@ Review: https://themisreviews.com/matter-controllers.html#B0FNXCFN6J
 
 Aeotec Smart Home Hub2 - V4, Works as a SmartThings Hub, Zigbee, Matter Gateway, Compatible with Alexa, Google Assistant, WiFi (No Z-Wave)
 
-Price $129.99, 3.9 stars from 53 Amazon reviews, score 74. 200+ bought in past month.
+Price $129.99, 3.9 stars from 54 Amazon reviews, score 74. 200+ bought in past month.
 
 The newer SmartThings hub, with Matter and Zigbee but no Z-Wave.
 
@@ -278,7 +278,7 @@ Pros:
 Cons:
 
 - No Z-Wave
-- 3.9 stars from 53 reviews
+- 3.9 stars from 54 reviews
 - A Thread border router isn't mentioned in the listing
 
 Specs: thread br: False; radios: Zigbee, Wi-Fi, Ethernet; role: Controller; extras: No Z-Wave

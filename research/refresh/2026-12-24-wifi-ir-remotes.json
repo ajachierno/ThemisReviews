@@ -4,9 +4,9 @@
   "byline": "Visit the SwitchBot Store",
   "price": "$27.99",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(55,965)",
+  "reviews": "(56,021)",
   "bought": "300+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"AZJMNAZLHZV6F\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0BFWH2WD8\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "SwitchBot US",
   "image": "https://m.media-amazon.com/images/I/71czIpvBx6L._AC_SL1500_.jpg",
   "bullets": [
@@ -25,18 +25,16 @@
   },
   "first_available": null,
   "asin": "B0BFWH2WD8",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B0FNXCFN6J": {
   "title": "Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote",
   "byline": null,
   "price": "$29.99",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(236)",
+  "reviews": "(246)",
   "bought": "500+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"ATVPDKIKX0DER\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0FNXCFN6J\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Amazon.com",
   "image": "https://m.media-amazon.com/images/I/41dKTQnq2nL._AC_SL1000_.jpg",
   "bullets": [
@@ -51,21 +49,25 @@
    "MATTER-CERTIFIED ECOSYSTEM INTEGRATION: Connect and control devices across major platforms with Matter support. Enjoy seamless setup, shared automations, and a system built to stay compatible as your smart home grows.◇",
    "SMART PAIRING MADE EASY: Easily pair older appliances by scanning or mapping remote buttons in the app. The hub learns commands quickly to bring legacy devices into your smart routines."
   ],
-  "specs": {},
+  "specs": {
+   "Color": "Black",
+   "Brand": "Tapo",
+   "Power Source": "Corded Electric",
+   "Compatible Devices": "(function(f) {var _np=(window.P._namespace(\"DetailPageProductOverviewTemplatesJava\"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-3:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-3'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); TVs, Air Conditioners, Fans, Media Players, Set-Top Boxes, Projectors, Soundbars, Heaters, Tapo Sensors, Tapo Smart Buttons, Tapo Smart Doorbells, Tapo Smart Bulbs, Tapo Smart Plugs, Tapo Smart CamerasTVs, Air Conditioners, Fans, Media Players, Set-Top Boxes, Projectors, Soundbars, Heaters, Tapo Sensors, Tapo Smart Buttons, Tapo Smart Doorbells, Tapo Smar… See more",
+   "Voltage": "5 volts_of_direct_current"
+  },
   "first_available": null,
   "asin": "B0FNXCFN6J",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-18",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B07ZSF46BX": {
   "title": "BroadLink RM4 Mini IR Universal Remote Control (2.4 GHz Wi-Fi Only), Smart Home Automation Wi-Fi Infrared Blaster for TV, AC, STB Audio, Works with Alexa, Google Home, IFTTT",
   "byline": "Visit the Broadlink Store",
   "price": "$25.99",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(3,300)",
+  "reviews": "(3,308)",
   "bought": "500+ bought in past month",
-  "availability": "AVAILABLE_DATE",
+  "availability": "",
   "seller": "BroadLink Official Store",
   "image": "https://m.media-amazon.com/images/I/413YBA12TNL._AC_SL1000_.jpg",
   "bullets": [
@@ -82,16 +84,14 @@
   },
   "first_available": null,
   "asin": "B07ZSF46BX",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B0872PPSGM": {
   "title": "BroadLink RM4mini IR Smart Home Hub AC Univeral Remote with Sensor Cable",
   "byline": "Visit the Broadlink Store",
   "price": "$25.49",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(3,621)",
+  "reviews": "(3,626)",
   "bought": "300+ bought in past month",
   "availability": "Only 15 left in stock - order soon.",
   "seller": "BroadLink Online",
@@ -113,18 +113,16 @@
   },
   "first_available": null,
   "asin": "B0872PPSGM",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B0872P4HX7": {
   "title": "Broadlink Rm4 Pro Universal Remote with Sensor Cable,RF/IR Smart Remote",
   "byline": "Visit the Broadlink Store",
   "price": "$42.49",
   "rating": "4.0 out of 5 stars",
-  "reviews": "(3,400)",
-  "bought": "200+ bought in past month",
-  "availability": "In Stock",
+  "reviews": "(3,405)",
+  "bought": "100+ bought in past month",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A3Q9M3MA3Z74I1\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0872P4HX7\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "BroadLink Online",
   "image": "https://m.media-amazon.com/images/I/610kpY5U+VL._AC_SL1500_.jpg",
   "bullets": [
@@ -134,21 +132,25 @@
    "【Important Tech Notes】 Requires a stable 2.4GHz Wi-Fi network（Wi-Fi password containing special characters or exceeding 32 characters may result in a failed network connection). Confirm RF compatibility before purchase: 433MHz（430–440MHz range）, fixed code only（not rolling code）. Some curtain motors and ceiling fans may not work. RM4 Pro needs a 5V 1A USB adapter（not included） or equivalent power source. Please ensure a clean, unobstructed line of sight between the device and your appliances.",
    "【Real-Time Temp & Humidity Display】 Plug the external temperature and humidity sensor USB cable into your RM4 Pro, and the BroadLink App will instantly show the current temperature and humidity of the room."
   ],
-  "specs": {},
+  "specs": {
+   "Brand": "Broadlink",
+   "Special Feature": "Easy to Install",
+   "Color": "Black",
+   "Max Number of Supported Devices": "255",
+   "Compatible Devices": "Alexa, Google Assistant, RF Fixed Code 433MHz and IR(38KHz) controlled devices"
+  },
   "first_available": null,
   "asin": "B0872P4HX7",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-18",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B07K2DHXB6": {
   "title": "Broadlink RM Mini 3 2.4G Wi-Fi IR Smart Hub Learning Remote for TV",
   "byline": "Visit the Broadlink Store",
   "price": "$16.99",
   "rating": "4.0 out of 5 stars",
-  "reviews": "(1,511)",
+  "reviews": "(1,513)",
   "bought": "200+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A3SP0XK4HMPKQQ\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B07K2DHXB6\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "BroadLink Official Store",
   "image": "https://m.media-amazon.com/images/I/51+b+3TzFqL._AC_SL1000_.jpg",
   "bullets": [
@@ -167,18 +169,16 @@
   },
   "first_available": null,
   "asin": "B07K2DHXB6",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B07QH1X7PX": {
   "title": "MOES WiFi Smart IR Remote Controller Smart Home Infrared Universal Remote Blaster,One for All Control AC TV DVD CD AUD SAT etc,Compatible with Alexa and Google Assistant,No Hub Required",
   "byline": "Visit the MOES Store",
   "price": "$19.99",
-  "rating": "4.2 out of 5 stars",
-  "reviews": "(1,256)",
-  "bought": "400+ bought in past month",
-  "availability": "In Stock",
+  "rating": "4.3 out of 5 stars",
+  "reviews": "(1,258)",
+  "bought": "300+ bought in past month",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"AM2ATWLFGFUBV\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B07QH1X7PX\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "MOES HOUSE",
   "image": "https://m.media-amazon.com/images/I/61pp4mQ25hL._AC_SL1500_.jpg",
   "bullets": [
@@ -197,18 +197,16 @@
   },
   "first_available": null,
   "asin": "B07QH1X7PX",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B07ZP5NQWF": {
   "title": "Smart Home Hub-WiFi Remote Control IR Blaster for All in One IR Blaster Remote, TV DVD AC STB etc IR Remote, Compatible with Alexa, Google Home, IFTTT",
   "byline": "Visit the FRANKEVER Store",
   "price": "$14.99",
   "rating": "4.1 out of 5 stars",
-  "reviews": "(690)",
+  "reviews": "(692)",
   "bought": "100+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"AKTYY06Q23DE6\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B07ZP5NQWF\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Frankever Electronics",
   "image": "https://m.media-amazon.com/images/I/61mNKLuqrqL._AC_SL1500_.jpg",
   "bullets": [
@@ -227,17 +225,15 @@
   },
   "first_available": null,
   "asin": "B07ZP5NQWF",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B08N1HJYKJ": {
   "title": "WiFi Smart Remote Controller Smart Home Infrared Universal Remote Blaster,One for All Control AC TV DVD CD AUD Air Conditioner SAT etc,No Hub Required Compatible with Alexa and Google Home(IR)",
   "byline": "Visit the SENCKIT Store",
   "price": "$15.99",
-  "rating": "4.0 out of 5 stars",
-  "reviews": "(246)",
-  "bought": "50+ bought in past month",
+  "rating": "4.1 out of 5 stars",
+  "reviews": "(250)",
+  "bought": null,
   "availability": "In Stock",
   "seller": "Xinji Group",
   "image": "https://m.media-amazon.com/images/I/61AMMMKS01L._AC_SL1500_.jpg",
@@ -257,18 +253,16 @@
   },
   "first_available": null,
   "asin": "B08N1HJYKJ",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  },
  "B0CNCKFZK9": {
   "title": "RM4C Mini Wi-Fi IR Blaster Universal Intelligent Remote Control Voice Control with Google Home and Alexa Smart Home HUB App Broadlink. (Only 2.4 GHz Wi-Fi).",
   "byline": "Visit the B BestCon Store",
   "price": "$23.99",
   "rating": "4.2 out of 5 stars",
-  "reviews": "(325)",
+  "reviews": "(328)",
   "bought": "50+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"showInsightsHub\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"AB0JJOLR5E90L\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0CNCKFZK9\",\"showBadge\":false,\"ingressFaceout\":\"\",\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Timethinker official store",
   "image": "https://m.media-amazon.com/images/I/51NH2T34taL._AC_SL1500_.jpg",
   "bullets": [
@@ -287,8 +281,6 @@
   },
   "first_available": null,
   "asin": "B0CNCKFZK9",
-  "captured": "2026-12-24",
-  "rating_captured": "2026-12-17",
-  "price_source": "creators_api"
+  "captured": "2026-12-24"
  }
 }

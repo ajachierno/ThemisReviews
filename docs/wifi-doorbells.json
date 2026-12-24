@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,423 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,445 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Tapo D225",
     "price": 99.99,
     "rating": 4.4,
-    "reviews_count": 2423,
+    "reviews_count": 2445,
     "reason": "The most complete doorbell for the money: wired or battery, local storage, and a chime included.",
     "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Blink Wired Doorbell 2K+",
     "price": 21.99,
     "rating": 4.2,
-    "reviews_count": 2445,
+    "reviews_count": 2596,
     "reason": "A low-cost wired 2K doorbell for Alexa homes.",
     "amazon_url": "https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1"
    }
@@ -72,7 +72,7 @@
    "asin": "B0D8MKQ5RC",
    "name": "Tapo D225",
    "price": 99.99,
-   "why": "Highest score on the page (95): 4.4 stars from 2,423 reviews, $99.99.",
+   "why": "Highest score on the page (95): 4.4 stars from 2,445 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -80,7 +80,7 @@
    "asin": "B0G62LKVGT",
    "name": "Blink Wired Doorbell 2K+",
    "price": 21.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $49.99 each): 4.2 stars from 2,445 reviews, $21.99.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $49.99 each): 4.2 stars from 2,596 reviews, $21.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -95,7 +95,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2423,
+   "reviews_count": 2445,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -147,7 +147,7 @@
    "price": 101.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1621,
+   "reviews_count": 1630,
    "score": 95,
    "awards": [],
    "works_with": [
@@ -159,7 +159,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A wired Ethernet doorbell with local storage, for homes that want no Wi-Fi and no cloud.",
    "pros": [
     "Power over Ethernet, no Wi-Fi to drop",
@@ -196,7 +196,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1656,
+   "reviews_count": 1675,
    "score": 90,
    "awards": [],
    "works_with": [
@@ -247,7 +247,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 10668,
+   "reviews_count": 10708,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -263,7 +263,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A 5MP doorbell that runs on battery or doorbell wiring and records to a base station, with no subscription needed.",
    "pros": [
-    "4.4 stars from 10,668 reviews",
+    "4.4 stars from 10,708 reviews",
     "Local storage with no subscription",
     "Battery or wired power",
     "1K+ bought in the past month"
@@ -298,7 +298,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2245,
+   "reviews_count": 6337,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -308,12 +308,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A no-subscription battery doorbell with 8 GB of local storage.",
    "pros": [
     "No subscription required",
     "8 GB local storage",
-    "3K+ bought in the past month"
+    "4K+ bought in the past month"
    ],
    "cons": [
     "Voice assistants aren't named",
@@ -344,7 +344,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2445,
+   "reviews_count": 2596,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -389,6 +389,55 @@
   },
   {
    "rank": 7,
+   "asin": "B0F151GFYR",
+   "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
+   "brand": "Ring",
+   "model": "Wired Doorbell 4K Pro",
+   "price": 149.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 2239,
+   "score": 78,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": false
+   },
+   "bought_last_month": "10K+ bought in past month",
+   "verdict": "Ring's top wired doorbell, with 4K and 10x zoom.",
+   "pros": [
+    "4K with 10x zoom",
+    "10K+ bought in the past month",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "$149.99",
+    "Recordings need a Ring subscription",
+    "Needs doorbell wiring"
+   ],
+   "specs": {
+    "resolution": "4K",
+    "power": "Wired",
+    "storage": "Cloud (Ring subscription)",
+    "extras": "10x zoom"
+   },
+   "features": {
+    "local_storage": false,
+    "high_res": true,
+    "chime": false
+   },
+   "image": "https://m.media-amazon.com/images/I/819MRg02R2L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F151GFYR"
+  },
+  {
+   "rank": 8,
    "asin": "B0G2D1R15Q",
    "name": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
    "brand": "Ring",
@@ -396,7 +445,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 11515,
+   "reviews_count": 12130,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -438,15 +487,15 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0G2D1R15Q"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B0FJJ66YZ1",
    "name": "Ring Wired Doorbell 2K (newest model), Speckled Gray",
    "brand": "Ring",
    "model": "Wired Doorbell 2K (newest)",
    "price": 39.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 3978,
+   "rating": 4.3,
+   "reviews_count": 4075,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -469,7 +518,7 @@
    "cons": [
     "Recordings need a Ring subscription",
     "Needs doorbell wiring",
-    "4.2 stars"
+    "4.3 stars"
    ],
    "specs": {
     "resolution": "2K",
@@ -487,55 +536,6 @@
    "page_url": "https://themisreviews.com/wifi-doorbells.html#B0FJJ66YZ1"
   },
   {
-   "rank": 9,
-   "asin": "B0F151GFYR",
-   "name": "Ring Wired Doorbell 4K Pro (newest model), Deep Silver",
-   "brand": "Ring",
-   "model": "Wired Doorbell 4K Pro",
-   "price": 149.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 2193,
-   "score": 77,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": false
-   },
-   "bought_last_month": "10K+ bought in past month",
-   "verdict": "Ring's top wired doorbell, with 4K and 10x zoom.",
-   "pros": [
-    "4K with 10x zoom",
-    "10K+ bought in the past month",
-    "Sold by Amazon"
-   ],
-   "cons": [
-    "$149.99",
-    "Recordings need a Ring subscription",
-    "Needs doorbell wiring"
-   ],
-   "specs": {
-    "resolution": "4K",
-    "power": "Wired",
-    "storage": "Cloud (Ring subscription)",
-    "extras": "10x zoom"
-   },
-   "features": {
-    "local_storage": false,
-    "high_res": true,
-    "chime": false
-   },
-   "image": "https://m.media-amazon.com/images/I/819MRg02R2L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-doorbells.html#B0F151GFYR"
-  },
-  {
    "rank": 10,
    "asin": "B0C683F516",
    "name": "Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam",
@@ -543,9 +543,9 @@
    "model": "Video Doorbell 2K (2nd gen)",
    "price": 49.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 2213,
-   "score": 76,
+   "rating": 4.2,
+   "reviews_count": 2276,
+   "score": 77,
    "awards": [],
    "works_with": [
     "Apple Home",
@@ -558,16 +558,16 @@
     "hub": true,
     "subscription": false
    },
-   "bought_last_month": "9K+ bought in past month",
+   "bought_last_month": "8K+ bought in past month",
    "verdict": "A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.",
    "pros": [
     "Wired or battery",
     "Apple Home, Alexa, and Google",
-    "$49.99, 9K+ bought last month"
+    "$49.99, 8K+ bought last month"
    ],
    "cons": [
     "Sold by a third-party seller (Chartleader), not Amazon, at our latest check",
-    "4.1 stars",
+    "4.2 stars",
     "Advanced features need an Arlo subscription",
     "No local storage listed"
    ],
@@ -596,7 +596,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 4467,
+   "reviews_count": 4529,
    "flag": "Cloud-only storage, power source never stated",
    "verdict": "It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.",
    "reasons": [

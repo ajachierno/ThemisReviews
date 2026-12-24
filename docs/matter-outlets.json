@@ -14,7 +14,7 @@
  },
  "product_type": "In-wall outlets",
  "data_captured": "2026-12-24",
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-24",
-  "lead": "Our top pick is the Eve Energy Outlet at $39.95, rated 4.1 stars from 183 Amazon reviews (prices checked Dec 24, 2026).",
+  "lead": "Our top pick is the Eve Energy Outlet at $39.95, rated 4.1 stars from 185 Amazon reviews (prices checked Dec 24, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Eve Energy Outlet",
     "price": 39.95,
     "rating": 4.1,
-    "reviews_count": 183,
+    "reviews_count": 185,
     "reason": "A Thread outlet with a power meter that extends your Thread network.",
     "amazon_url": "https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1"
    }
@@ -55,7 +55,7 @@
    "asin": "B0CT62FC6W",
    "name": "Eve Energy Outlet",
    "price": 39.95,
-   "why": "Highest score on the page (91): 4.1 stars from 183 reviews, $39.95.",
+   "why": "Highest score on the page (91): 4.1 stars from 185 reviews, $39.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,7 +70,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 183,
+   "reviews_count": 185,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -292,6 +292,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-24",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-18",
    "notes": [
