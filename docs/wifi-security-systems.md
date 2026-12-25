@@ -2,7 +2,7 @@
 
 Alarm kits with sensors, keypads, and sirens you install yourself, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-security-systems.html  
 Data (JSON): https://themisreviews.com/wifi-security-systems.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 
 ## Quick answer
 
-Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,717 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
 - Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,195 reviews). A cheap starter alarm for apartments, with 4,195 reviews.
@@ -24,11 +24,10 @@ We pulled the DIY home security kits on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $167.99 | 4.5 | 2717 | 90 | Best Overall |
-| 2 | [Ring Alarm 14-Piece Kit](https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1) | $329.99 | 4.6 | 6481 | 85 |  |
-| 3 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4195 | 82 | Best Budget |
-| 4 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
-| 5 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 936 | 75 |  |
-| 6 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 32 | 75 | Best With 4G Backup |
+| 2 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4195 | 82 | Best Budget |
+| 3 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
+| 4 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 936 | 75 |  |
+| 5 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 32 | 75 | Best With 4G Backup |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -60,34 +59,7 @@ Specs: kit: 8 pieces incl. base station and entry sensors; monitoring: App; opti
 Buy on Amazon: https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B07C38HT49
 
-### 2. Ring Alarm 14-Piece Kit
-
-Ring Alarm 14-Piece Kit (newest model), Wireless Home Security System, Optional 24/7 Professional Monitoring, Alexa Compatible
-
-Price $329.99, 4.6 stars from 6481 Amazon reviews, score 85. 2K+ bought in past month.
-
-The same system with double the sensors, for 2-4 bedroom homes.
-
-Works with: Amazon Alexa, Home Assistant
-
-Pros:
-
-- Two keypads
-- 8 contact sensors
-- 4.6 stars from 6,481 reviews
-
-Cons:
-
-- $329.99
-- Alexa only for voice
-- No Apple Home or Google
-
-Specs: kit: Base station, 2 keypads, 8 contact sensors, 2 motion detectors, range extender; monitoring: App alerts; optional 24/7 pro monitoring; backup: Not stated in bullets
-
-Buy on Amazon: https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-security-systems.html#B08YMBQJ49
-
-### 3. tolviviov 8-Piece Door Alarm Kit (Best Budget)
+### 2. tolviviov 8-Piece Door Alarm Kit (Best Budget)
 
 WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors
 
@@ -114,7 +86,7 @@ Specs: kit: 8 pieces with door sensors; monitoring: App alerts, no monthly fees;
 Buy on Amazon: https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B08LKXCL65
 
-### 4. eufy 5-Piece Home Alarm Kit
+### 3. eufy 5-Piece Home Alarm Kit
 
 eufy Security 5-Piece Home Alarm Kit, Home Security System
 
@@ -139,7 +111,7 @@ Specs: kit: 5 pieces incl. keypad, entry and motion sensors; monitoring: App ale
 Buy on Amazon: https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B083KC44TG
 
-### 5. tolviviov 15-Piece Wi-Fi Alarm Kit
+### 4. tolviviov 15-Piece Wi-Fi Alarm Kit
 
 15-Piece WiFi Home Security System, DIY Wireless Alarm Kit, No Subscription
 
@@ -166,7 +138,7 @@ Specs: kit: 15 pieces with 120 dB siren; monitoring: App alerts, no monthly fees
 Buy on Amazon: https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B0CZLL7BPT
 
-### 6. LWOHSI PG108 (Best With 4G Backup)
+### 5. LWOHSI PG108 (Best With 4G Backup)
 
 LWOHSI PG108 Home Alarm System, Wi-Fi + 4G GSM DIY Alarm Kit with App Alerts, Door/Window Sensor and Remote
 
@@ -225,6 +197,7 @@ The base station's siren still works. Some systems include a cellular backup tha
 
 ## What changed
 
+- 2026-12-25: Dropped Ring Alarm 14-Piece Kit.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

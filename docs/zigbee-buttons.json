@@ -4,7 +4,7 @@
  "json_url": "https://themisreviews.com/zigbee-buttons.json",
  "csv_url": "https://themisreviews.com/zigbee-buttons.csv",
  "slug": "zigbee-buttons",
- "title": "The 10 Best Zigbee Smart Buttons and Remotes",
+ "title": "The Best Zigbee Smart Buttons and Remotes",
  "subtitle": "Zigbee buttons, remotes, and dimmer switches for scenes and shortcuts.",
  "intro": "We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them on rating, review volume, and features: multiple press types, extra buttons, and open Zigbee 3.0 pairing.",
  "protocol": {
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0G2LNPCP7",
-    "name": "SONOFF Fusion SNZB-01M",
-    "price": 19.9,
-    "rating": 4.2,
-    "reviews_count": 491,
-    "reason": "Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.",
-    "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B09ZQGZX3G",
+    "name": "THIRDREALITY Smart Button",
+    "price": 15.99,
+    "rating": 4.3,
+    "reviews_count": 776,
+    "reason": "A simple Zigbee 3.0 button that names SmartThings, Hubitat, and Home Assistant.",
+    "amazon_url": "https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Home Assistant",
@@ -91,11 +91,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0G2LNPCP7",
-   "name": "SONOFF Fusion SNZB-01M",
-   "price": 19.9,
-   "why": "Highest score (93) among the cheapest third of picks (up to $19.90 each): 4.2 stars from 491 reviews, $19.90.",
-   "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B09ZQGZX3G",
+   "name": "THIRDREALITY Smart Button",
+   "price": 15.99,
+   "why": "Highest score (82) among the cheapest third of picks (up to $22.99 each): 4.3 stars from 776 reviews, $15.99.",
+   "amazon_url": "https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
@@ -229,62 +229,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0G2LNPCP7",
-   "name": "SONOFF Fusion Zigbee Smart Scene Button SNZB-01M, wireless switch",
-   "brand": "SONOFF",
-   "model": "Fusion SNZB-01M",
-   "price": 19.9,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 491,
-   "score": 93,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.",
-   "pros": [
-    "16 scene triggers",
-    "Zigbee binding works without the hub",
-    "Names SmartThings and Home Assistant",
-    "1K+ bought in the past month"
-   ],
-   "cons": [
-    "4.2 stars",
-    "Only 491 reviews",
-    "$19.90"
-   ],
-   "specs": {
-    "buttons": "4",
-    "actions": "Single, double, triple, long (16 total)",
-    "hub": "Any Zigbee 3.0 hub",
-    "extras": "Zigbee binding, TouchLink dimming"
-   },
-   "features": {
-    "open_zigbee": true,
-    "multi_button": true,
-    "multi_press": true,
-    "dimming": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51dnqLO5q+L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G2LNPCP7?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-buttons.html#B0G2LNPCP7"
-  },
-  {
-   "rank": 4,
    "asin": "B0FCZRXH8Z",
    "name": "Philips Hue Wireless Smart Button, White, Battery Powered, Requires Hue Bridge, 1 Pack",
    "brand": "Philips Hue",
@@ -339,7 +283,7 @@
    "page_url": "https://themisreviews.com/zigbee-buttons.html#B0FCZRXH8Z"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0F1CJ6DHT",
    "name": "Wireless Zigbee Smart Button, 4-Way Remote Switch and Scene Controller",
    "brand": "Blindsmart",
@@ -392,60 +336,7 @@
    "page_url": "https://themisreviews.com/zigbee-buttons.html#B0F1CJ6DHT"
   },
   {
-   "rank": 6,
-   "asin": "B0CL9JTMWF",
-   "name": "SONOFF SNZB-01P Zigbee Wireless Push Button, SONOFF Zigbee Bridge Required, 1-Pack",
-   "brand": "SONOFF",
-   "model": "SNZB-01P",
-   "price": 16.9,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1275,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "700+ bought in past month",
-   "verdict": "A cheap single button that pairs with any Zigbee 3.0 hub.",
-   "pros": [
-    "$16.90",
-    "Open Zigbee 3.0",
-    "700+ bought in the past month"
-   ],
-   "cons": [
-    "One button",
-    "Alexa routines need a SONOFF hub",
-    "4.2 stars"
-   ],
-   "specs": {
-    "buttons": "1",
-    "actions": "Single, double, long press",
-    "hub": "Any Zigbee 3.0 hub",
-    "extras": "Triggers Alexa routines via SONOFF hub"
-   },
-   "features": {
-    "open_zigbee": true,
-    "multi_button": false,
-    "multi_press": true,
-    "dimming": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51VIw+zNITL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CL9JTMWF?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-buttons.html#B0CL9JTMWF"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "asin": "B09ZQGZX3G",
    "name": "THIRDREALITY Zigbee Smart Button, 3-Way Remote Control, Zigbee Hub Required",
    "brand": "THIRDREALITY",
@@ -455,7 +346,9 @@
    "rating": 4.3,
    "reviews_count": 776,
    "score": 82,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -498,7 +391,7 @@
    "page_url": "https://themisreviews.com/zigbee-buttons.html#B09ZQGZX3G"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "asin": "B0BHWS3VTZ",
    "name": "Aqara Cube T1 Pro, Requires AQARA ZIGBEE 3.0 HUB",
    "brand": "Aqara",
@@ -547,7 +440,7 @@
    "page_url": "https://themisreviews.com/zigbee-buttons.html#B0BHWS3VTZ"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "asin": "B0G83YMKGG",
    "name": "Shelly BLU RC Button 4 ZB Smart Remote Controller, Multi-Click",
    "brand": "Shelly",
@@ -600,7 +493,7 @@
    "page_url": "https://themisreviews.com/zigbee-buttons.html#B0G83YMKGG"
   },
   {
-   "rank": 10,
+   "rank": 8,
    "asin": "B07D19YXND",
    "name": "Aqara Zigbee Wireless Mini Switch, Zigbee Button Works with HomeKit Alexa",
    "brand": "Aqara",
@@ -670,7 +563,9 @@
   {
    "date": "2026-12-25",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped SONOFF Fusion SNZB-01M, SONOFF SNZB-01P.",
+    "New Best Budget: THIRDREALITY Smart Button."
    ]
   },
   {

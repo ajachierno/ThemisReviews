@@ -14,7 +14,7 @@
  },
  "product_type": "Temperature sensors",
  "data_captured": "2026-12-25",
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,15 +34,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 33 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.0 stars from 36 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0HB4LXMWL",
     "name": "mirsz Matter Temperature Humidity Sensor",
     "price": 29.99,
-    "rating": 4.1,
-    "reviews_count": 33,
+    "rating": 4.0,
+    "reviews_count": 36,
     "reason": "A simple, accurate display sensor for any Matter system.",
     "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
    }
@@ -55,7 +55,7 @@
    "asin": "B0HB4LXMWL",
    "name": "mirsz Matter Temperature Humidity Sensor",
    "price": 29.99,
-   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.1 stars from 33 reviews, $29.99.",
+   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 36 reviews, $29.99.",
    "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -123,8 +123,8 @@
    "model": "Matter Temperature Humidity Sensor",
    "price": 29.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 33,
+   "rating": 4.0,
+   "reviews_count": 36,
    "score": 78,
    "awards": [
     "Best Overall"
@@ -144,15 +144,15 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A simple, accurate display sensor for any Matter system.",
    "pros": [
     "±0.2°C accuracy",
     "AAA batteries",
-    "4.1 stars"
+    "4.0 stars"
    ],
    "cons": [
-    "Only 33 reviews",
+    "Only 36 reviews",
     "Lesser-known brand",
     "No buttons"
    ],
@@ -180,7 +180,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 2.7,
-   "reviews_count": 53,
+   "reviews_count": 54,
    "score": 47,
    "awards": [],
    "works_with": [
@@ -246,6 +246,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

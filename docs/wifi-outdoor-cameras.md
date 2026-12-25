@@ -30,7 +30,7 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 | 6 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.3 | 4722 | 85 |  |
 | 7 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 2068 | 85 |  |
 | 8 | [Tapo C500](https://www.amazon.com/dp/B0BW2CYQZJ?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.5 | 7389 | 79 |  |
-| 9 | [Ring Outdoor Cam 2K](https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 1726 | 78 |  |
+| 9 | [Ring Outdoor Cam 2K](https://www.amazon.com/dp/B0C5QRZ47P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 1741 | 78 |  |
 | 10 | [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.3 | 34235 | 77 | Most Popular |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -252,7 +252,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0BW2CYQZJ
 
 Ring Outdoor Cam 2K (newest model), Wide-angle Retinal 2K video, White
 
-Price $49.99, 4.4 stars from 1726 Amazon reviews, score 78. 10K+ bought in past month.
+Price $99.99, 4.4 stars from 1741 Amazon reviews, score 78. 10K+ bought in past month.
 
 Ring's outdoor camera, now sold as the 2K model, and the natural fit for Ring and Alexa homes.
 
@@ -260,7 +260,7 @@ Works with: Amazon Alexa, Home Assistant
 
 Pros:
 
-- 1,726 reviews at 4.4 stars
+- 1,741 reviews at 4.4 stars
 - 2K video with up to 6x zoom
 - Built-in siren you trigger from the Ring app
 - Live View and two-way talk in the Ring app

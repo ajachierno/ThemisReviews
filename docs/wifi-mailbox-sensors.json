@@ -14,7 +14,7 @@
  },
  "product_type": "Mailbox sensors",
  "data_captured": "2026-12-25",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the X-Sense Smart Mailbox Alarm at $29.98, rated 4.3 stars from 1,595 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the X-Sense Smart Mailbox Alarm at $29.98, rated 4.3 stars from 1,600 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "X-Sense Smart Mailbox Alarm",
     "price": 29.98,
     "rating": 4.3,
-    "reviews_count": 1595,
+    "reviews_count": 1600,
     "reason": "The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.",
     "amazon_url": "https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0CPLQ16K7",
    "name": "X-Sense Smart Mailbox Alarm",
    "price": 29.98,
-   "why": "Highest score on the page (76): 4.3 stars from 1,595 reviews, $29.98.",
+   "why": "Highest score on the page (76): 4.3 stars from 1,600 reviews, $29.98.",
    "amazon_url": "https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "price": 29.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1595,
+   "reviews_count": 1600,
    "score": 76,
    "awards": [
     "Best Overall"
@@ -104,7 +104,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.",
    "pros": [
-    "1,595 reviews",
+    "1,600 reviews",
     "Base station included",
     "$29.98"
    ],
@@ -234,7 +234,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 3.2,
-   "reviews_count": 60,
+   "reviews_count": 62,
    "score": 61,
    "awards": [],
    "works_with": [],
@@ -244,7 +244,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": null,
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A cheap app-alert mailbox sensor.",
    "pros": [
     "$26.99",
@@ -254,7 +254,7 @@
    "cons": [
     "3.2 stars",
     "2.4 GHz Wi-Fi only",
-    "Only 60 reviews"
+    "Only 62 reviews"
    ],
    "specs": {
     "range": "Up to 500 ft",
@@ -289,6 +289,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-23",
    "notes": [

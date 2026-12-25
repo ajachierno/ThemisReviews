@@ -103,10 +103,10 @@
       },
       "verdict": "Cheap, well reviewed, 15 A, and it keeps working on your network when the internet is down.",
       "pros": [
-        "$11.99 with 3,216 reviews",
+        "$11.99 with 3,246 reviews",
         "15 A / 1,800 W",
         "Local control over Matter",
-        "1K+ bought in the past month, sold by Amazon"
+        "500+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "No energy monitoring",
@@ -184,7 +184,7 @@
         "2K+ bought in the past month"
       ],
       "cons": [
-        "2,975 reviews",
+        "2,999 reviews",
         "No energy monitoring",
         "Sold by the brand, not Amazon"
       ]
@@ -223,7 +223,7 @@
       "cons": [
         "$40.99, and the listing doesn't say how many plugs are included",
         "Load rating isn't in the bullets",
-        "202 reviews"
+        "204 reviews"
       ]
     },
     {
@@ -326,10 +326,10 @@
         "outdoor": true,
         "dual": false
       },
-      "verdict": "A cheaper single-outlet outdoor Matter plug with 3,858 reviews.",
+      "verdict": "A cheaper single-outlet outdoor Matter plug with 3,859 reviews.",
       "pros": [
         "IP65 weatherproof",
-        "3,858 reviews",
+        "3,859 reviews",
         "$17.99"
       ],
       "cons": [
@@ -371,9 +371,85 @@
         "4.3 stars"
       ],
       "cons": [
-        "Only 126 reviews",
+        "Only 127 reviews",
         "No energy monitoring",
         "Sold by the brand, not Amazon"
+      ]
+    },
+    {
+      "name": "GHome Matter Smart Plug 4-Pack, 15A/1800W, ETL Certified, Works with Alexa, Apple Home, Google Home and SmartThings, 2.4 GHz Wi-Fi",
+      "asin": "B0GT4Y6K8F",
+      "brand": "GHome",
+      "model": "Matter smart plug (4-pack)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "15 A / 1,800 W",
+        "pack": "4 plugs",
+        "app": "GHome or Smart Life"
+      },
+      "features": {
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "Four 15 A Matter plugs that also run in the GHome or Smart Life app if you don't have a Matter hub yet.",
+      "pros": [
+        "$29.99 for four, about $7.50 each",
+        "4.4 stars from 2,638 reviews",
+        "ETL certified, 15 A / 1,800 W"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "Sold by a third-party seller",
+        "2.4 GHz Wi-Fi only"
+      ]
+    },
+    {
+      "name": "Amazon Basics Smart Plug, Matter Compatible, Works with Alexa, Google Home and Apple Home, 2.4 GHz Wi-Fi, White",
+      "asin": "B0DP8K9RVF",
+      "brand": "Amazon Basics",
+      "model": "Matter smart plug",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "Not listed",
+        "pack": "1 plug",
+        "app": "None, needs a Matter hub"
+      },
+      "features": {
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "A compact Matter plug that suits an Echo home, since it can link to your Amazon account at checkout.",
+      "pros": [
+        "Links to Alexa at checkout",
+        "Compact, leaves the second outlet free",
+        "4K+ bought in the past month, sold by Amazon"
+      ],
+      "cons": [
+        "$17.82 for one plug",
+        "4.2 stars from 677 reviews",
+        "Matter hub required, and no load rating in the bullets"
       ]
     }
   ],

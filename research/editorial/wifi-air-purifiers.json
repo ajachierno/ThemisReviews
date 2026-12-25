@@ -76,7 +76,7 @@
       },
       "verdict": "An all-round smart purifier with schedules and a pet mode.",
       "pros": [
-        "4.7 stars from 12,213 reviews",
+        "4.7 stars from 12,246 reviews",
         "Sleep mode down to 25 dB",
         "Pet, auto, and sleep modes"
       ],
@@ -109,7 +109,7 @@
       },
       "verdict": "A small, quiet bedroom purifier with app and voice control.",
       "pros": [
-        "36,115 reviews, 4.7 stars",
+        "36,155 reviews, 4.7 stars",
         "27 dB",
         "$69.99"
       ],
@@ -140,7 +140,7 @@
       "verdict": "A small bedroom purifier with app control, Alexa, and filter reminders.",
       "pros": [
         "$49.99",
-        "4.7 stars from 4,054 reviews",
+        "4.7 stars from 4,077 reviews",
         "Energy Star"
       ],
       "cons": [
@@ -175,7 +175,7 @@
       ],
       "cons": [
         "Alexa only",
-        "Only 1,271 reviews",
+        "Only 1,286 reviews",
         "No Apple Home"
       ]
     },
@@ -206,7 +206,7 @@
       ],
       "cons": [
         "$129.99",
-        "Only 652 reviews",
+        "Only 653 reviews",
         "No Apple Home"
       ]
     },
@@ -242,7 +242,7 @@
       ],
       "cons": [
         "4.5 stars",
-        "Only 764 reviews",
+        "Only 765 reviews",
         "2.4 GHz Wi-Fi"
       ]
     },
@@ -265,7 +265,7 @@
       "verdict": "Fast, quiet cleaning for medium rooms, with auto mode.",
       "pros": [
         "Auto mode from built-in sensors",
-        "4.5 stars from 2,694 reviews",
+        "4.5 stars from 2,698 reviews",
         "Captures 99.97% down to 0.1 microns"
       ],
       "cons": [
@@ -327,8 +327,41 @@
       ],
       "cons": [
         "App only",
-        "Only 246 reviews",
+        "Only 247 reviews",
         "No voice control listed"
+      ]
+    },
+    {
+      "name": "Levoit Core 400S-P Smart Air Purifier, Up to 1,718 sq ft, 3-in-1 Filter, Auto Mode, Air Quality Monitor, White",
+      "asin": "B08R794ZMX",
+      "brand": "Levoit",
+      "model": "Core 400S-P",
+      "systems": [
+        "alexa",
+        "google-home",
+        "home-assistant"
+      ],
+      "systems_label": "VeSync",
+      "specs": {
+        "coverage": "1,718 sq. ft. once per hour, 231 CFM smoke CADR",
+        "filter": "3-stage: pre-filter, main filter, activated carbon",
+        "app": "VeSync"
+      },
+      "features": {
+        "voice": true,
+        "auto": true,
+        "matter": false
+      },
+      "verdict": "A large-room Levoit that shows live PM2.5 readings and adjusts its fan speed to match.",
+      "pros": [
+        "4.7 stars from 17,638 reviews",
+        "Laser dust sensor with a PM2.5 display",
+        "Sleep mode down to 24 dB"
+      ],
+      "cons": [
+        "$189.96",
+        "No Apple Home",
+        "No Matter"
       ]
     }
   ],

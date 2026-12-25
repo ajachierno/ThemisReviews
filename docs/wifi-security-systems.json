@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Security systems",
- "data_captured": "2026-12-24",
- "updated": "2026-12-22",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,717 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -160,55 +160,6 @@
   },
   {
    "rank": 2,
-   "asin": "B08YMBQJ49",
-   "name": "Ring Alarm 14-Piece Kit (newest model), Wireless Home Security System, Optional 24/7 Professional Monitoring, Alexa Compatible",
-   "brand": "Ring",
-   "model": "Alarm 14-Piece Kit",
-   "price": 329.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 6481,
-   "score": 85,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "The same system with double the sensors, for 2-4 bedroom homes.",
-   "pros": [
-    "Two keypads",
-    "8 contact sensors",
-    "4.6 stars from 6,481 reviews"
-   ],
-   "cons": [
-    "$329.99",
-    "Alexa only for voice",
-    "No Apple Home or Google"
-   ],
-   "specs": {
-    "kit": "Base station, 2 keypads, 8 contact sensors, 2 motion detectors, range extender",
-    "monitoring": "App alerts; optional 24/7 pro monitoring",
-    "backup": "Not stated in bullets"
-   },
-   "features": {
-    "no_fee": true,
-    "pro_option": true,
-    "big_platforms": false,
-    "cellular": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71r9c8WvxPL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B08YMBQJ49?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-security-systems.html#B08YMBQJ49"
-  },
-  {
-   "rank": 3,
    "asin": "B08LKXCL65",
    "name": "WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors",
    "brand": "tolviviov",
@@ -259,7 +210,7 @@
    "page_url": "https://themisreviews.com/wifi-security-systems.html#B08LKXCL65"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B083KC44TG",
    "name": "eufy Security 5-Piece Home Alarm Kit, Home Security System",
    "brand": "eufy",
@@ -305,7 +256,7 @@
    "page_url": "https://themisreviews.com/wifi-security-systems.html#B083KC44TG"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0CZLL7BPT",
    "name": "15-Piece WiFi Home Security System, DIY Wireless Alarm Kit, No Subscription",
    "brand": "tolviviov",
@@ -353,7 +304,7 @@
    "page_url": "https://themisreviews.com/wifi-security-systems.html#B0CZLL7BPT"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0D3LC2HNV",
    "name": "LWOHSI PG108 Home Alarm System, Wi-Fi + 4G GSM DIY Alarm Kit with App Alerts, Door/Window Sensor and Remote",
    "brand": "LWOHSI",
@@ -443,6 +394,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Dropped Ring Alarm 14-Piece Kit."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

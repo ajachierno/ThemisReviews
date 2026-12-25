@@ -312,21 +312,5 @@
       ]
     }
   ],
-  "avoid": [
-    {
-      "asin": "B0CLBN88HN",
-      "brand": "Google",
-      "model": "Nest Hub (2nd Gen) \"global\" bundle",
-      "systems": [
-        "google-home"
-      ],
-      "flag": "Reseller import bundle priced above Google's list price",
-      "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
-      "reasons": [
-        "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-        "$299.99 is $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen).",
-        "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
-      ]
-    }
-  ]
+  "avoid": []
 }

@@ -78,14 +78,7 @@
     "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
    }
   ],
-  "avoid": [
-   {
-    "asin": "B0CLBN88HN",
-    "name": "Google Nest Hub (2nd Gen) \"global\" bundle",
-    "reason": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
-    "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1"
-   }
-  ]
+  "avoid": []
  },
  "awards": [
   {
@@ -496,32 +489,7 @@
    "page_url": "https://themisreviews.com/thread-border-routers.html#B0FMJD288B"
   }
  ],
- "avoid": [
-  {
-   "asin": "B0CLBN88HN",
-   "name": "Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk",
-   "brand": "Google",
-   "model": "Nest Hub (2nd Gen) \"global\" bundle",
-   "price": 299.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1170,
-   "flag": "Reseller import bundle priced above Google's list price",
-   "verdict": "The Nest Hub is a solid Thread border router, but this listing is a reseller's \"global\" bundle at $299.99.",
-   "reasons": [
-    "It's sold by a reseller as a \"value bundle\" with a universal power adapter and an international manual.",
-    "$299.99 is $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen).",
-    "The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter."
-   ],
-   "works_with": [
-    "Google Home"
-   ],
-   "bought_last_month": "100+ bought in past month",
-   "image": "https://m.media-amazon.com/images/I/51tx4G8JuXL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/thread-border-routers.html#avoid-B0CLBN88HN"
-  }
- ],
+ "avoid": [],
  "buyers_guide": [
   {
    "q": "What does a Thread border router do?",
@@ -540,7 +508,8 @@
   {
    "date": "2026-12-25",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Removed Google Nest Hub (2nd Gen) \"global\" bundle from the avoid list."
    ]
   },
   {

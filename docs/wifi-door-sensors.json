@@ -14,7 +14,7 @@
  },
  "product_type": "Door and window sensors",
  "data_captured": "2026-12-25",
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 312 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 314 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Xinji Wi-Fi + Bluetooth door sensor",
     "price": 11.99,
     "rating": 4.0,
-    "reviews_count": 312,
+    "reviews_count": 314,
     "reason": "The same idea with Bluetooth added for easier pairing, and a history log of every open and close.",
     "amazon_url": "https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B0BPXVQ359",
    "name": "Xinji Wi-Fi + Bluetooth door sensor",
    "price": 11.99,
-   "why": "Highest score on the page (85): 4.0 stars from 312 reviews, $11.99.",
+   "why": "Highest score on the page (85): 4.0 stars from 314 reviews, $11.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -88,7 +88,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 312,
+   "reviews_count": 314,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -140,7 +140,7 @@
    "price": 11.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 314,
+   "reviews_count": 317,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -157,7 +157,7 @@
    "bought_last_month": null,
    "verdict": "A no-hub Smart Life sensor with the best rating among the Wi-Fi sensors that have meaningful review counts.",
    "pros": [
-    "3.9 stars from 314 reviews",
+    "3.9 stars from 317 reviews",
     "Ask Alexa or Google whether a door is open",
     "Triggers Smart Life routines"
    ],
@@ -190,7 +190,7 @@
    "price": 32.47,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 295,
+   "reviews_count": 298,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -204,7 +204,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "Four Tuya sensors for about $8 each, for covering several doors at once.",
    "pros": [
     "About $8 per sensor",
@@ -240,7 +240,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 277,
+   "reviews_count": 278,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -254,12 +254,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A basic Tuya door sensor with free alerts and Alexa or Google voice queries.",
    "pros": [
     "No hub, no fees",
     "Links to other Tuya devices for automations",
-    "100+ bought in the past month"
+    "50+ bought in the past month"
    ],
    "cons": [
     "3.8 stars",
@@ -352,11 +352,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A plug-in door chime with a Wi-Fi sensor, so a shop or front door rings in the room and pings your phone.",
    "pros": [
     "Chime up to 110 dB with 5 volume levels",
-    "Free app alerts, 200+ bought last month",
+    "Free app alerts, 100+ bought last month",
     "Expandable to 20 sensors with different ringtones"
    ],
    "cons": [
@@ -438,7 +438,7 @@
    "price": 12.9,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 169,
+   "reviews_count": 171,
    "score": 63,
    "awards": [],
    "works_with": [],
@@ -483,9 +483,9 @@
    "model": "Wi-Fi door and window sensor",
    "price": 28.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 13,
-   "score": 61,
+   "rating": 3.6,
+   "reviews_count": 14,
+   "score": 60,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -507,7 +507,7 @@
    ],
    "cons": [
     "$28.99, about double similar sensors",
-    "3.7 stars from 13 reviews",
+    "3.6 stars from 14 reviews",
     "Cloud-based app"
    ],
    "specs": {
@@ -590,6 +590,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

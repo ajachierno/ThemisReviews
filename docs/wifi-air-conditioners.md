@@ -2,7 +2,7 @@
 
 Window air conditioners with Wi-Fi, app control, and voice control, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-conditioners.html  
 Data (JSON): https://themisreviews.com/wifi-air-conditioners.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the Midea 8,000 BTU Smart Inverter with Heat at $399.99, rated 4.0 stars from 893 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Midea U Smart Inverter 6,000 BTU at $289.99, rated 4.5 stars from 333 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Midea 8,000 BTU Smart Inverter with Heat](https://www.amazon.com/dp/B0CVVQWGH2?tag=themisreviews-20&linkCode=ll1), $399.99, 4.0 stars (893 reviews). Cools in summer and heats in winter, so one unit covers a room year-round.
-- Best Budget: [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1), $289.99, 4.5 stars (333 reviews). The U shape keeps the noisy part outside and lets you still open the window.
+- Best Overall: [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1), $289.99, 4.5 stars (333 reviews). The U shape keeps the noisy part outside and lets you still open the window.
+- Best Budget: [TCL 10,000 BTU Smart Window AC](https://www.amazon.com/dp/B0CRJXS26V?tag=themisreviews-20&linkCode=ll1), $301.54, 4.4 stars (119 reviews). A big-room window AC with Alexa and Google, sold by Amazon.
 
 We pulled the window air conditioners on Amazon with Wi-Fi control and scored them on rating, review volume, and features: quiet U-shaped designs, Energy Star, and Alexa and Google support.
 
@@ -21,42 +21,14 @@ We pulled the window air conditioners on Amazon with Wi-Fi control and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Midea 8,000 BTU Smart Inverter with Heat](https://www.amazon.com/dp/B0CVVQWGH2?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.0 | 893 | 91 | Best Overall |
-| 2 | [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.5 | 333 | 89 | Best Budget |
-| 3 | [Midea U Smart Inverter 10,000 BTU](https://www.amazon.com/dp/B0FDQLNGHZ?tag=themisreviews-20&linkCode=ll1) | $410.50 | 4.3 | 645 | 87 |  |
-| 4 | [Frigidaire 8,000 BTU Smart Inverter](https://www.amazon.com/dp/B0CFYFCNBW?tag=themisreviews-20&linkCode=ll1) | $449.99 | 4.3 | 40 | 78 |  |
-| 5 | [TCL 10,000 BTU Smart Window AC](https://www.amazon.com/dp/B0CRJXS26V?tag=themisreviews-20&linkCode=ll1) | $301.54 | 4.4 | 119 | 72 |  |
+| 1 | [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.5 | 333 | 89 | Best Overall |
+| 2 | [Midea U Smart Inverter 10,000 BTU](https://www.amazon.com/dp/B0FDQLNGHZ?tag=themisreviews-20&linkCode=ll1) | $410.50 | 4.3 | 645 | 87 |  |
+| 3 | [Frigidaire 8,000 BTU Smart Inverter](https://www.amazon.com/dp/B0CFYFCNBW?tag=themisreviews-20&linkCode=ll1) | $449.99 | 4.3 | 40 | 78 |  |
+| 4 | [TCL 10,000 BTU Smart Window AC](https://www.amazon.com/dp/B0CRJXS26V?tag=themisreviews-20&linkCode=ll1) | $301.54 | 4.4 | 119 | 72 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Midea 8,000 BTU Smart Inverter with Heat (Best Overall)
-
-Midea 8,000 BTU Smart Inverter Window Air Conditioner with Heat and Dehumidifier, Cools up to 350 Sq. Ft., Energy Star, White
-
-Price $399.99, 4.0 stars from 893 Amazon reviews, score 91. 300+ bought in past month.
-
-Cools in summer and heats in winter, so one unit covers a room year-round.
-
-Works with: Amazon Alexa, Google Home (Midea app)
-
-Pros:
-
-- Heat mode
-- Energy Star
-- 300+ bought in the past month
-
-Cons:
-
-- 4.0 stars
-- Fits windows 24 to 38.5 in
-- $399.99
-
-Specs: type: Window, inverter; btu: 8,000 BTU; room: Up to 350 sq ft; extras: Heat, dehumidify, 45 dBA
-
-Buy on Amazon: https://www.amazon.com/dp/B0CVVQWGH2?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-air-conditioners.html#B0CVVQWGH2
-
-### 2. Midea U Smart Inverter 6,000 BTU (Best Budget)
+### 1. Midea U Smart Inverter 6,000 BTU (Best Overall)
 
 Midea 6,000 BTU U Shaped Window Air Conditioner, Cools up to 250 Sq Ft
 
@@ -83,7 +55,7 @@ Specs: type: U-shaped window, inverter; btu: 6,000 BTU; room: Up to 250 sq ft; e
 Buy on Amazon: https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-conditioners.html#B0G34M7C1M
 
-### 3. Midea U Smart Inverter 10,000 BTU
+### 2. Midea U Smart Inverter 10,000 BTU
 
 Midea 10,000 BTU U-Shaped Smart Inverter Window AC, Cools 450 Sq Ft, Ultra Quiet, Alexa/Google Compatible, 35% Energy Savings
 
@@ -110,7 +82,7 @@ Specs: type: U-shaped window, inverter; btu: 10,000 BTU; room: Up to 450 sq ft; 
 Buy on Amazon: https://www.amazon.com/dp/B0FDQLNGHZ?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-conditioners.html#B0FDQLNGHZ
 
-### 4. Frigidaire 8,000 BTU Smart Inverter
+### 3. Frigidaire 8,000 BTU Smart Inverter
 
 Frigidaire 8,000 BTU Smart Inverter Window Air Conditioner with Wi-Fi, Energy Star, Cools up to 350 Sq. Ft., White
 
@@ -137,7 +109,7 @@ Specs: type: Window, inverter; btu: 8,000 BTU; room: Up to 350 sq ft; extras: Cl
 Buy on Amazon: https://www.amazon.com/dp/B0CFYFCNBW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-conditioners.html#B0CFYFCNBW
 
-### 5. TCL 10,000 BTU Smart Window AC
+### 4. TCL 10,000 BTU Smart Window AC (Best Budget)
 
 TCL 10,000 BTU Smart Window Air Conditioner, Fan, & Dehumidifier, Wi-Fi
 
@@ -180,6 +152,7 @@ Cool the room before you get home, schedules, Alexa and Google voice control, an
 
 ## What changed
 
+- 2026-12-25: Dropped Midea 8,000 BTU Smart Inverter with Heat. New Best Overall: Midea U Smart Inverter 6,000 BTU. New Best Budget: TCL 10,000 BTU Smart Window AC.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon. Dropped Midea U Smart Inverter 8,000 BTU.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

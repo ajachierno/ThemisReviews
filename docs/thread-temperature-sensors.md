@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.1 stars from 33 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.0 stars from 36 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (33 reviews). A simple, accurate display sensor for any Matter system.
+- Best Overall: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.0 stars (36 reviews). A simple, accurate display sensor for any Matter system.
 
 We pulled the temperature and humidity sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -21,8 +21,8 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Thr
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 152 | 88 |  |
-| 2 | [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 33 | 78 | Best Overall |
-| 3 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 53 | 47 |  |
+| 2 | [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.0 | 36 | 78 | Best Overall |
+| 3 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 54 | 47 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/thread-temperature-sensors.html#B0DWSK5H33
 
 Matter Over Thread Temperature and Humidity Sensor with LCD
 
-Price $29.99, 4.1 stars from 33 Amazon reviews, score 78. 100+ bought in past month.
+Price $29.99, 4.0 stars from 36 Amazon reviews, score 78. 50+ bought in past month.
 
 A simple, accurate display sensor for any Matter system.
 
@@ -67,11 +67,11 @@ Pros:
 
 - ±0.2°C accuracy
 - AAA batteries
-- 4.1 stars
+- 4.0 stars
 
 Cons:
 
-- Only 33 reviews
+- Only 36 reviews
 - Lesser-known brand
 - No buttons
 
@@ -84,7 +84,7 @@ Review: https://themisreviews.com/thread-temperature-sensors.html#B0HB4LXMWL
 
 arre Temperature Humidity Air Pressure Sensor with Matter & Thread Support | Works with Apple Home HomeKit, Google Home & Samsung SmartThings
 
-Price $39.99, 2.7 stars from 53 Amazon reviews, score 47.
+Price $39.99, 2.7 stars from 54 Amazon reviews, score 47.
 
 The only one here that also reports air pressure.
 
@@ -127,6 +127,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: New Best Overall: mirsz Matter Temperature Humidity Sensor. Prices, ratings, and review counts refreshed from Amazon.

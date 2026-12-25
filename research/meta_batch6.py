@@ -54,7 +54,7 @@ PAGES = {
         "Indoor-outdoor thermometers and replacement sensors on the 433 MHz band.",
         "We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored them on rating, review volume, and features. These are standalone sensors and displays; the guide below explains how hobbyists read them in Home Assistant.",
         40000, RF_TEMP_GUIDE),
-    "zigbee-buttons": _p("buttons", "Buttons and remotes", "button", "The 10 Best Zigbee Smart Buttons and Remotes",
+    "zigbee-buttons": _p("buttons", "Buttons and remotes", "button", "The Best Zigbee Smart Buttons and Remotes",
         "Zigbee buttons, remotes, and dimmer switches for scenes and shortcuts.",
         "We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them on rating, review volume, and features: multiple press types, extra buttons, and open Zigbee 3.0 pairing.",
         15000, BUTTON_GUIDE),

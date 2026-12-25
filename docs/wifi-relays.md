@@ -13,9 +13,9 @@ Data (CSV): https://themisreviews.com/wifi-relays.csv
 Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,060 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,060 reviews). Two metered channels for two lights, shades, or appliances.
-- Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,254 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
-- Best With Power Metering: [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1), $54.86, 4.7 stars (520 reviews). Two small metered relays to track what lights and gadgets use.
-- Best for Low-Voltage DIY: [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (1,566 reviews). An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
+- Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,279 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
+- Best With Power Metering: [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1), $54.86, 4.6 stars (538 reviews). Two small metered relays to track what lights and gadgets use.
+- Best for Low-Voltage DIY: [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (1,606 reviews). An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
 
 We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rating, review volume, and features: power metering, local control, and dry contacts.
 
@@ -24,14 +24,14 @@ We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rati
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1060 | 90 | Best Overall |
-| 2 | [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.7 | 1254 | 85 | Best Budget |
-| 3 | [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1) | $54.86 | 4.7 | 520 | 85 | Best With Power Metering |
-| 4 | [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 1566 | 84 | Best for Low-Voltage DIY |
+| 2 | [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.7 | 1279 | 85 | Best Budget |
+| 3 | [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 1606 | 84 | Best for Low-Voltage DIY |
+| 4 | [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1) | $54.86 | 4.6 | 538 | 84 | Best With Power Metering |
 | 5 | [MHCOZY 4-channel Wi-Fi/RF/Bluetooth relay](https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1) | $21.90 | 4.5 | 362 | 83 |  |
-| 6 | [Shelly Plus Uni](https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 709 | 81 |  |
+| 6 | [Shelly Plus Uni](https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 714 | 81 |  |
 | 7 | [Shelly 1 Gen4 UL](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 61 | 80 |  |
-| 8 | [eWeLink USB/DC Wi-Fi relay](https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 199 | 76 |  |
-| 9 | [SONOFF MINIR4 (4-pack)](https://www.amazon.com/dp/B0C1GTGKQJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 2978 | 71 |  |
+| 8 | [eWeLink USB/DC Wi-Fi relay](https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 201 | 76 |  |
+| 9 | [SONOFF MINIR4 (4-pack)](https://www.amazon.com/dp/B0C1GTGKQJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 3025 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-relays.html#B0DZJ1W814
 
 SONOFF MINI-D Wi-Fi Smart Switch with Matter, Dry Contact Output, AC or DC Input, Alexa and Google
 
-Price $14.90, 4.7 stars from 1254 Amazon reviews, score 85. 200+ bought in past month.
+Price $14.90, 4.7 stars from 1279 Amazon reviews, score 85. 200+ bought in past month.
 
 A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
 
@@ -77,7 +77,7 @@ Pros:
 - Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant
 - Normally open and normally closed outputs
 - Takes AC or DC input
-- 4.7 stars from 1,254 reviews
+- 4.7 stars from 1,279 reviews
 
 Cons:
 
@@ -89,38 +89,11 @@ Specs: channels: 1; rating: Dry contact; DC loads up to 8 W; radios: Wi-Fi, Matt
 Buy on Amazon: https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-relays.html#B0DGXMZ9GD
 
-### 3. Shelly 1PM Mini Gen4 (2-pack) (Best With Power Metering)
-
-Shelly 1PM Mini Gen4 Smart Switch Wi-Fi Matter Zigbee 1-Channel 8A, 2 Pack
-
-Price $54.86, 4.7 stars from 520 Amazon reviews, score 85. 400+ bought in past month.
-
-Two small metered relays to track what lights and gadgets use.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Power metering
-- 2-pack
-- 4.7 stars
-
-Cons:
-
-- 8 A
-- $54.86
-- Not dry contact
-
-Specs: channels: 1 each, 2 relays; rating: 8 A; radios: Wi-Fi, Zigbee, Matter; extras: Power metering, 8 MB memory
-
-Buy on Amazon: https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-relays.html#B0F9LJYSQS
-
-### 4. Shelly 1 Gen3 (Best for Low-Voltage DIY)
+### 3. Shelly 1 Gen3 (Best for Low-Voltage DIY)
 
 Shelly 1 Gen3 Relay Switch, WiFi Matter, Dry Contacts, No hub Required
 
-Price $22.99, 4.6 stars from 1566 Amazon reviews, score 84.
+Price $22.99, 4.6 stars from 1606 Amazon reviews, score 84. 50+ bought in past month.
 
 An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
 
@@ -131,7 +104,7 @@ Pros:
 - 16 A dry contacts
 - Matter plus Alexa, Google, SmartThings, and Home Assistant
 - Runs on low-voltage DC for garage doors
-- 4.6 stars from 1,566 reviews
+- 4.6 stars from 1,606 reviews
 
 Cons:
 
@@ -143,6 +116,33 @@ Specs: channels: 1; rating: 16 A dry contact; radios: Wi-Fi, Matter; extras: 12 
 
 Buy on Amazon: https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-relays.html#B0D8YPW46Y
+
+### 4. Shelly 1PM Mini Gen4 (2-pack) (Best With Power Metering)
+
+Shelly 1PM Mini Gen4 Smart Switch Wi-Fi Matter Zigbee 1-Channel 8A, 2 Pack
+
+Price $54.86, 4.6 stars from 538 Amazon reviews, score 84. 400+ bought in past month.
+
+Two small metered relays to track what lights and gadgets use.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Power metering
+- 2-pack
+- 4.6 stars
+
+Cons:
+
+- 8 A
+- $54.86
+- Not dry contact
+
+Specs: channels: 1 each, 2 relays; rating: 8 A; radios: Wi-Fi, Zigbee, Matter; extras: Power metering, 8 MB memory
+
+Buy on Amazon: https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-relays.html#B0F9LJYSQS
 
 ### 5. MHCOZY 4-channel Wi-Fi/RF/Bluetooth relay
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/wifi-relays.html#B09M6HTDVS
 
 Shelly Plus Uni Smart Wi-Fi and Bluetooth Operated Module, Dry Contact
 
-Price $19.99, 4.3 stars from 709 Amazon reviews, score 81. 600+ bought in past month.
+Price $19.99, 4.3 stars from 714 Amazon reviews, score 81. 600+ bought in past month.
 
 A tiny low-voltage module that turns buttons and old gadgets smart.
 
@@ -229,7 +229,7 @@ Review: https://themisreviews.com/wifi-relays.html#B0H8YW595V
 
 WiFi Relay Switch 12V, eWeLink 5V USB DC 7-48V Smart Relay Module
 
-Price $12.99, 4.4 stars from 199 Amazon reviews, score 76. 50+ bought in past month.
+Price $12.99, 4.4 stars from 201 Amazon reviews, score 76. 50+ bought in past month.
 
 A cheap low-voltage relay to push a PC power button or open a door strike.
 
@@ -245,7 +245,7 @@ Cons:
 
 - Low voltage only
 - Unknown brand
-- Only 199 reviews
+- Only 201 reviews
 
 Specs: channels: 1; rating: Low-voltage dry contact; radios: Wi-Fi; extras: Inching and self-lock modes
 
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/wifi-relays.html#B0C7QQHMCX
 
 SONOFF MINIR4 10 A Wi-Fi Smart Switch Module, Alexa and Google, No Hub Required, 4 Pack
 
-Price $39.99, 4.6 stars from 2978 Amazon reviews, score 71. 100+ bought in past month.
+Price $39.99, 4.6 stars from 3025 Amazon reviews, score 71. 100+ bought in past month.
 
 Four tiny 10 A Wi-Fi relays for $39.99, about $10 each, to put existing wall switches on an app.
 
@@ -267,7 +267,7 @@ Pros:
 - About $10 per relay
 - Detach relay mode keeps smart bulbs powered
 - Takes momentary, latching, and SPDT wall switches
-- 4.6 stars from 2,978 reviews
+- 4.6 stars from 3,025 reviews
 
 Cons:
 

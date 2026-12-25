@@ -16,7 +16,6 @@ Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,796 Amazon r
 - Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,136 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
 - Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $69.99, 4.0 stars (468 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
 - Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.91, 4.4 stars (839 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
-- Skip: Google Nest Hub (2nd Gen) "global" bundle. The Nest Hub is a solid Thread border router, but this listing is a reseller's "global" bundle at $299.99.
 
 We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.
 
@@ -226,22 +225,6 @@ Specs: type: USB stick; controller: False; radios: Zigbee (one at a time); needs
 Buy on Amazon: https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-border-routers.html#B0FMJD288B
 
-## Listing to avoid
-
-### Google Nest Hub (2nd Gen) "global" bundle
-
-Google Nest Hub 7” Smart Display with Google Assistant (2nd Gen) - Chalk
-
-Why we flag it: Reseller import bundle priced above Google's list price
-
-The Nest Hub is a solid Thread border router, but this listing is a reseller's "global" bundle at $299.99.
-
-- It's sold by a reseller as a "value bundle" with a universal power adapter and an international manual.
-- $299.99 is $200 more than Google's $99.99 list price for the Nest Hub (2nd Gen).
-- The listing's specs name Wi-Fi and Bluetooth only and never mention Thread or Matter.
-
-Amazon listing: https://www.amazon.com/dp/B0CLBN88HN?tag=themisreviews-20&linkCode=ll1
-
 ## Buyer's guide
 
 ### What does a Thread border router do?
@@ -258,7 +241,7 @@ They're supposed to, and it's getting better, but mixing ecosystems can still cr
 
 ## What changed
 
-- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon. Removed Google Nest Hub (2nd Gen) "global" bundle from the avoid list.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/rf-bridges.csv
 
 ## Quick answer
 
-Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 360 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best SDR Receiver: [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1), $47.95, 4.3 stars (358 reviews). A tiny SDR for a Raspberry Pi or mini PC with crowded ports.
+- Best SDR Receiver: [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1), $47.95, 4.3 stars (360 reviews). A tiny SDR for a Raspberry Pi or mini PC with crowded ports.
 - Best Budget SDR: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $42.49, 4.0 stars (3,405 reviews). The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.
-- Best RF Bridge: [Toyanc Tuya IR/RF hub](https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1), $39.99, 3.8 stars (20 reviews). A Smart Life IR/RF hub that's clear about what it can't do: fixed-code 433.92 MHz only.
-- Best Premium SDR: [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1), $59.95, 4.2 stars (4,049 reviews). The v5 with antennas and accessories in the box.
+- Best RF Bridge: [Toyanc Tuya IR/RF hub](https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1), $39.99, 3.8 stars (21 reviews). A Smart Life IR/RF hub that's clear about what it can't do: fixed-code 433.92 MHz only.
+- Best Premium SDR: [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1), $59.95, 4.2 stars (4,064 reviews). The v5 with antennas and accessories in the box.
 - Skip: Tuya Wi-Fi IR/RF blaster. It lists garage doors as a use, but never mentions that rolling-code garage remotes can't be copied, which the other RF hubs here state plainly.
 
 We pulled the RF bridges, IR/RF hubs, and SDR receivers selling on Amazon and scored them on rating, review volume, and features. The table shows which can send commands and which only listen.
@@ -25,13 +25,13 @@ We pulled the RF bridges, IR/RF hubs, and SDR receivers selling on Amazon and sc
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $42.49 | 4.0 | 3405 | 80 | Best Budget SDR |
-| 2 | [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.3 | 358 | 80 | Best SDR Receiver |
-| 3 | [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 4049 | 79 | Best Premium SDR |
-| 4 | [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.6 | 3152 | 78 |  |
-| 5 | [Nooelec NESDR SMArt v5](https://www.amazon.com/dp/B01HA642SW?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.4 | 2912 | 76 |  |
+| 2 | [Nooelec NESDR Nano 2+](https://www.amazon.com/dp/B01B4L48QU?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.3 | 360 | 80 | Best SDR Receiver |
+| 3 | [Nooelec NESDR SMArt v5 bundle](https://www.amazon.com/dp/B01GDN1T4S?tag=themisreviews-20&linkCode=ll1) | $59.95 | 4.2 | 4064 | 79 | Best Premium SDR |
+| 4 | [RTL-SDR Blog V3 (dongle only)](https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1) | $37.95 | 4.6 | 3162 | 78 |  |
+| 5 | [Nooelec NESDR SMArt v5](https://www.amazon.com/dp/B01HA642SW?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.4 | 2917 | 76 |  |
 | 6 | [Nooelec NESDR Mini](https://www.amazon.com/dp/B009U7WZCA?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 1912 | 74 |  |
-| 7 | [Nooelec NESDR SMArTee v2](https://www.amazon.com/dp/B079C3FHPG?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.1 | 403 | 73 |  |
-| 8 | [Toyanc Tuya IR/RF hub](https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 20 | 65 | Best RF Bridge |
+| 7 | [Nooelec NESDR SMArTee v2](https://www.amazon.com/dp/B079C3FHPG?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.1 | 404 | 73 |  |
+| 8 | [Toyanc Tuya IR/RF hub](https://www.amazon.com/dp/B0F29LWRS9?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 21 | 65 | Best RF Bridge |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/rf-bridges.html#B0872P4HX7
 
 NESDR Nano 2 Plus - Tiny Black RTL-SDR USB Set (RTL2832U & R820T2) with Ultra-Low Phase Noise 0.5PPM TCXO, MCX Antenna
 
-Price $47.95, 4.3 stars from 358 Amazon reviews, score 80.
+Price $47.95, 4.3 stars from 360 Amazon reviews, score 80.
 
 A tiny SDR for a Raspberry Pi or mini PC with crowded ports.
 
@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- Only 358 reviews
+- Only 360 reviews
 - MCX antenna connector
 - $47.95
 
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/rf-bridges.html#B01B4L48QU
 
 Nooelec NESDR Smart v5 RTL-SDR Bundle, 100 kHz-1.75 GHz Software Defined Radio with 3 Antennas
 
-Price $59.95, 4.2 stars from 4049 Amazon reviews, score 79. 1K+ bought in past month.
+Price $59.95, 4.2 stars from 4064 Amazon reviews, score 79. 2K+ bought in past month.
 
 The v5 with antennas and accessories in the box.
 
@@ -100,7 +100,7 @@ Pros:
 
 - Bundle with antennas
 - 0.5 PPM TCXO
-- 4,049 reviews, 1K+ bought in the past month
+- 4,064 reviews, 2K+ bought in the past month
 
 Cons:
 
@@ -117,14 +117,14 @@ Review: https://themisreviews.com/rf-bridges.html#B01GDN1T4S
 
 RTL-SDR Blog V3 R860 RTL2832U 1PPM TCXO SMA Software Defined Radio (Dongle Only) (Black)
 
-Price $37.95, 4.6 stars from 3152 Amazon reviews, score 78. 400+ bought in past month.
+Price $37.95, 4.6 stars from 3162 Amazon reviews, score 78. 300+ bought in past month.
 
 The V3 dongle by itself, for when you already have an antenna.
 
 Pros:
 
 - $37.95
-- 4.6 stars, 400+ bought in the past month
+- 4.6 stars, 300+ bought in the past month
 - Aluminum case
 
 Cons:
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/rf-bridges.html#B0BMKZCKTF
 
 Nooelec NESDR Smart v5 RTL-SDR Software Defined Radio, 100 kHz-1.75 GHz, 0.5 PPM TCXO, Aluminum Enclosure
 
-Price $49.95, 4.4 stars from 2912 Amazon reviews, score 76. 500+ bought in past month.
+Price $49.95, 4.4 stars from 2917 Amazon reviews, score 76. 500+ bought in past month.
 
 Nooelec's premium RTL-SDR with a tighter oscillator and lower noise.
 
@@ -192,7 +192,7 @@ Review: https://themisreviews.com/rf-bridges.html#B009U7WZCA
 
 Nooelec NESDR SMArTee v2 RTL-SDR with Bias Tee, 0.5 PPM TCXO, SMA Input, Aluminum Enclosure
 
-Price $49.95, 4.1 stars from 403 Amazon reviews, score 73.
+Price $49.95, 4.1 stars from 404 Amazon reviews, score 73.
 
 An SDR with an always-on bias tee for powering an active outdoor antenna.
 
@@ -204,7 +204,7 @@ Pros:
 
 Cons:
 
-- Only 403 reviews
+- Only 404 reviews
 - No antenna
 - Receive only
 
@@ -217,7 +217,7 @@ Review: https://themisreviews.com/rf-bridges.html#B079C3FHPG
 
 Wi-Fi Universal IR/RF Remote Hub, 433.92 MHz Fixed-Code Only
 
-Price $39.99, 3.8 stars from 20 Amazon reviews, score 65.
+Price $39.99, 3.8 stars from 21 Amazon reviews, score 65.
 
 A Smart Life IR/RF hub that's clear about what it can't do: fixed-code 433.92 MHz only.
 
@@ -231,7 +231,7 @@ Pros:
 
 Cons:
 
-- Only 20 reviews
+- Only 21 reviews
 - 3.8 stars
 - 2.4 GHz Wi-Fi only
 

@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-pool-cleaners.csv
 
 ## Quick answer
 
-Our top pick is the Beatbot Sora 10 at $499.00, rated 4.4 stars from 641 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Beatbot Sora 10 at $499.00, rated 4.4 stars from 650 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Beatbot Sora 10](https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1), $499.00, 4.4 stars (641 reviews). The longest runtime here, enough for pools up to 3,229 sq ft.
+- Best Overall: [Beatbot Sora 10](https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1), $499.00, 4.4 stars (650 reviews). The longest runtime here, enough for pools up to 3,229 sq ft.
 - Best Easy Retrieval: [Polaris Freedom SC](https://www.amazon.com/dp/B0F9HHLK4J?tag=themisreviews-20&linkCode=ll1), $799.00, 3.8 stars (51 reviews). Climbs to the waterline when you tap it, so you never fish for it.
 
 We pulled the robotic pool cleaners on Amazon with app control and scored them on rating, review volume, and features: cordless operation, wall and waterline cleaning, and runtime.
@@ -21,9 +21,9 @@ We pulled the robotic pool cleaners on Amazon with app control and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Beatbot Sora 10](https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.4 | 641 | 95 | Best Overall |
+| 1 | [Beatbot Sora 10](https://www.amazon.com/dp/B0GSVTQK33?tag=themisreviews-20&linkCode=ll1) | $499.00 | 4.4 | 650 | 95 | Best Overall |
 | 2 | [Polaris Freedom SC](https://www.amazon.com/dp/B0F9HHLK4J?tag=themisreviews-20&linkCode=ll1) | $799.00 | 3.8 | 51 | 77 | Best Easy Retrieval |
-| 3 | [Dolphin Nautilus EON 100](https://www.amazon.com/dp/B0GQ516HSY?tag=themisreviews-20&linkCode=ll1) | $599.00 | 3.4 | 79 | 73 |  |
+| 3 | [Dolphin Nautilus EON 100](https://www.amazon.com/dp/B0GQ516HSY?tag=themisreviews-20&linkCode=ll1) | $599.00 | 3.4 | 80 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Beatbot Sora 10 AI Navigation Pool Vacuum, 6,800 GPH, 5H Runtime
 
-Price $499.00, 4.4 stars from 641 Amazon reviews, score 95. 50+ bought in past month.
+Price $499.00, 4.4 stars from 650 Amazon reviews, score 95. 50+ bought in past month.
 
 The longest runtime here, enough for pools up to 3,229 sq ft.
 
@@ -80,7 +80,7 @@ Review: https://themisreviews.com/wifi-pool-cleaners.html#B0F9HHLK4J
 
 Dolphin Nautilus EON 100 Cordless Robotic Pool Cleaner, Wi-Fi, Wall & Waterline Scrubbing, Pools up to 50 ft
 
-Price $599.00, 3.4 stars from 79 Amazon reviews, score 73. 50+ bought in past month.
+Price $599.00, 3.4 stars from 80 Amazon reviews, score 73. 50+ bought in past month.
 
 Dolphin's cordless robot for pools up to 50 feet.
 
@@ -94,7 +94,7 @@ Cons:
 
 - 3.4 stars
 - $599.00
-- Only 79 reviews
+- Only 80 reviews
 
 Specs: power: Cordless; runtime: Up to 2.5 hours; cleans: Floor, walls, waterline, steps; extras: Smart navigation, top-load basket
 
@@ -117,6 +117,7 @@ Cleaning modes and schedules, battery level, and on some models a map of where i
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

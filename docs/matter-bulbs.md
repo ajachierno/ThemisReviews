@@ -2,7 +2,7 @@
 
 Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-bulbs.html  
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (252 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
-- Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.3 stars (1,745 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
-- Best Bright Bulb: [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1), $31.99, 4.6 stars (182 reviews). The brightest Matter bulb here, for rooms with one main light.
+- Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $18.99, 4.2 stars (1,176 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
+- Best Bright Bulb: [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1), $31.99, 4.6 stars (188 reviews). The brightest Matter bulb here, for rooms with one main light.
 
 We pulled the Matter smart bulbs selling on Amazon and scored them on rating, review volume, and features: full color, brightness, and Thread versus Wi-Fi. The table shows which radio each bulb uses.
 
@@ -23,15 +23,15 @@ We pulled the Matter smart bulbs selling on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.1 | 252 | 86 | Best Overall |
-| 2 | [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.6 | 182 | 83 | Best Bright Bulb |
-| 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.3 | 1745 | 81 | Best Budget |
-| 4 | [Nanoleaf Essentials A19 (2-pack)](https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 1621 | 79 |  |
-| 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.5 | 217 | 77 |  |
+| 2 | [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.6 | 188 | 84 | Best Bright Bulb |
+| 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.2 | 1176 | 80 | Best Budget |
+| 4 | [Nanoleaf Essentials A19 (2-pack)](https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 1625 | 79 |  |
+| 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 219 | 76 |  |
 | 6 | [Linkind Matter BR30 (4-pack)](https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1) | $29.96 | 4.2 | 591 | 74 |  |
-| 7 | [OREiN Matter BR30](https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 27 | 71 |  |
-| 8 | [OREiN Matter A19 RGBTW (4-pack)](https://www.amazon.com/dp/B0BVQX6875?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 3603 | 70 |  |
-| 9 | [Linkind Matter A19](https://www.amazon.com/dp/B0BHS1X2G7?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.5 | 1121 | 70 |  |
-| 10 | [Lightinginside Matter RGBCW A19](https://www.amazon.com/dp/B0GT2SV4PR?tag=themisreviews-20&linkCode=ll1) | $39.79 | 3.3 | 83 | 59 |  |
+| 7 | [OREiN Matter A19 RGBTW (4-pack)](https://www.amazon.com/dp/B0BVQX6875?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 3613 | 70 |  |
+| 8 | [Linkind Matter A19](https://www.amazon.com/dp/B0BHS1X2G7?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.5 | 1127 | 70 |  |
+| 9 | [OREiN Matter BR30](https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.5 | 28 | 69 |  |
+| 10 | [Lightinginside Matter RGBCW A19](https://www.amazon.com/dp/B0GT2SV4PR?tag=themisreviews-20&linkCode=ll1) | $39.79 | 3.3 | 65 | 57 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0DN63SFWL
 
 Linkind Matter Smart Light Bulbs, Work with Apple Home, Alexa, Siri, Google
 
-Price $31.99, 4.6 stars from 182 Amazon reviews, score 83. 500+ bought in past month.
+Price $31.99, 4.6 stars from 188 Amazon reviews, score 84. 500+ bought in past month.
 
 The brightest Matter bulb here, for rooms with one main light.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- Only 182 reviews
+- Only 188 reviews
 - Pack size isn't stated
 - Sold by the brand
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0CW1RBHGS
 
 Tapo Multicolor Dimmable Smart Light Bulbs, L535E(2-Pack), A19 E26, 1100LM
 
-Price $18.99, 4.3 stars from 1745 Amazon reviews, score 81. 3K+ bought in past month.
+Price $18.99, 4.2 stars from 1176 Amazon reviews, score 80. 2K+ bought in past month.
 
 A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
 
@@ -103,13 +103,13 @@ Pros:
 
 - 1,100 lumens
 - Matter multi-admin
-- 1,745 reviews, 3K+ bought in the past month
+- 1,176 reviews, 2K+ bought in the past month
 - Sold by Amazon
 
 Cons:
 
 - 2.4 GHz Wi-Fi
-- 4.3 stars
+- 4.2 stars
 - Two-pack only here
 
 Specs: radio: Wi-Fi; light: Color + white; lumens: 1,100 lm; shape: A19; pack: 2 bulbs
@@ -121,7 +121,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0CFG9SHPQ
 
 Nanoleaf Essentials Smart Light Bulbs, Matter LED Bulbs A19 E26 60W 2PK
 
-Price $29.99, 4.1 stars from 1621 Amazon reviews, score 79. 500+ bought in past month.
+Price $29.99, 4.1 stars from 1625 Amazon reviews, score 79. 400+ bought in past month.
 
 Nanoleaf's Matter bulbs at 1,000 lm, with more than 1,600 reviews.
 
@@ -130,7 +130,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - 1,000 lumens
-- 1,621 reviews
+- 1,625 reviews
 - Sold by Nanoleaf
 
 Cons:
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0FGK5D33V
 
 Linkind Matter Smart Edison Light Bulbs, ST19 (58) Vintage Bulbs, 4 Pack
 
-Price $37.99, 4.5 stars from 217 Amazon reviews, score 77. 500+ bought in past month.
+Price $37.99, 4.4 stars from 219 Amazon reviews, score 76. 500+ bought in past month.
 
 Vintage-style Edison bulbs with Matter, for exposed fixtures.
 
@@ -158,12 +158,12 @@ Pros:
 
 - ST19 Edison look
 - Four bulbs
-- 4.5 stars
+- 4.4 stars
 
 Cons:
 
 - Brightness and color options aren't in the bullets
-- 217 reviews
+- 219 reviews
 - $37.99
 
 Specs: radio: Wi-Fi; light: Not listed; lumens: Not listed; shape: ST19 Edison; pack: 4 bulbs
@@ -198,37 +198,11 @@ Specs: radio: Wi-Fi; light: Color + white; lumens: Not listed; shape: BR30 (rece
 Buy on Amazon: https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-bulbs.html#B0BJTFQKB9
 
-### 7. OREiN Matter BR30
-
-OREiN Matter Smart Light Bulbs BR30, Works with Alexa/Apple Home/Google
-
-Price $24.99, 3.7 stars from 27 Amazon reviews, score 71.
-
-A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- 1,200 lumens in a BR30
-- Works with Alexa, Apple Home, and Google
-
-Cons:
-
-- 3.7 stars from 27 reviews
-- $24.99, up from $18.99 earlier in October
-- Pack size isn't stated
-
-Specs: radio: Wi-Fi; light: Color + white; lumens: 1,200 lm; shape: BR30 (recessed); pack: Not stated
-
-Buy on Amazon: https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-bulbs.html#B0D1G3KDKT
-
-### 8. OREiN Matter A19 RGBTW (4-pack)
+### 7. OREiN Matter A19 RGBTW (4-pack)
 
 OREiN Matter Smart Light Bulb, A19 RGBTW Color Changing Light Bulbs, 4 Pack
 
-Price $23.99, 4.4 stars from 3603 Amazon reviews, score 70. 1K+ bought in past month.
+Price $23.99, 4.4 stars from 3613 Amazon reviews, score 70. 1K+ bought in past month.
 
 Four Matter color bulbs for about $6 each.
 
@@ -237,7 +211,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - About $6 per bulb
-- 4.4 stars from 3,603 reviews
+- 4.4 stars from 3,613 reviews
 - 1K+ bought in the past month
 
 Cons:
@@ -251,11 +225,11 @@ Specs: radio: Wi-Fi; light: Color + tunable white; lumens: Not listed; shape: A1
 Buy on Amazon: https://www.amazon.com/dp/B0BVQX6875?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-bulbs.html#B0BVQX6875
 
-### 9. Linkind Matter A19
+### 8. Linkind Matter A19
 
 Linkind Matter Smart Light Bulbs, Work with Apple Home, Alexa, Siri, Google
 
-Price $13.99, 4.5 stars from 1121 Amazon reviews, score 70. 1K+ bought in past month.
+Price $13.99, 4.5 stars from 1127 Amazon reviews, score 70. 2K+ bought in past month.
 
 A well-rated single Matter bulb that works with Apple Home, Alexa, and Google.
 
@@ -264,8 +238,8 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - $13.99
-- 4.5 stars from 1,121 reviews
-- 1K+ bought in the past month
+- 4.5 stars from 1,127 reviews
+- 2K+ bought in the past month
 
 Cons:
 
@@ -278,11 +252,37 @@ Specs: radio: Wi-Fi; light: Color + white; lumens: Not listed; shape: A19; pack:
 Buy on Amazon: https://www.amazon.com/dp/B0BHS1X2G7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-bulbs.html#B0BHS1X2G7
 
+### 9. OREiN Matter BR30
+
+OREiN Matter Smart Light Bulbs BR30, Works with Alexa/Apple Home/Google
+
+Price $49.99, 3.5 stars from 28 Amazon reviews, score 69.
+
+A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- 1,200 lumens in a BR30
+- Works with Alexa, Apple Home, and Google
+
+Cons:
+
+- 3.5 stars from 28 reviews
+- $49.99, up from $24.99 on December 19
+- Pack size isn't stated
+
+Specs: radio: Wi-Fi; light: Color + white; lumens: 1,200 lm; shape: BR30 (recessed); pack: Not stated
+
+Buy on Amazon: https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-bulbs.html#B0D1G3KDKT
+
 ### 10. Lightinginside Matter RGBCW A19
 
 Matter Smart Light Bulbs, RGBCW Color Changing Light Bulb
 
-Price $39.79, 3.3 stars from 83 Amazon reviews, score 59.
+Price $39.79, 3.3 stars from 65 Amazon reviews, score 57.
 
 A Matter color bulb from Lightinginside. Newer, with few reviews.
 
@@ -296,7 +296,7 @@ Pros:
 
 Cons:
 
-- Only 83 reviews
+- Only 65 reviews
 - $39.79 with no pack size stated
 - 800 lm
 
@@ -321,6 +321,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

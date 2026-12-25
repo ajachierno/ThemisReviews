@@ -34,15 +34,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-25",
-  "lead": "Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 272 Amazon reviews (prices checked Dec 25, 2026).",
+  "lead": "Our top pick is the GoveeLife Human Presence Sensor at $27.99, rated 4.0 stars from 274 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0CNRRT45G",
     "name": "GoveeLife Human Presence Sensor",
-    "price": 39.99,
+    "price": 27.99,
     "rating": 4.0,
-    "reviews_count": 272,
+    "reviews_count": 274,
     "reason": "A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.",
     "amazon_url": "https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,8 +51,8 @@
     "asin": "B0CLY75LMK",
     "name": "Jiestar Wi-Fi motion sensor",
     "price": 13.99,
-    "rating": 3.6,
-    "reviews_count": 1029,
+    "rating": 3.5,
+    "reviews_count": 1033,
     "reason": "A mini Tuya sensor with a rotating bracket and Alexa routines.",
     "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,8 +71,8 @@
     "asin": "B0CQR8TDZV",
     "name": "Jiestar Wi-Fi motion sensor (4-pack)",
     "price": 39.99,
-    "rating": 3.6,
-    "reviews_count": 1029,
+    "rating": 3.5,
+    "reviews_count": 1033,
     "reason": "Four Jiestar sensors for about $10 each.",
     "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,8 +84,8 @@
    "label": "Best Overall",
    "asin": "B0CNRRT45G",
    "name": "GoveeLife Human Presence Sensor",
-   "price": 39.99,
-   "why": "Highest score on the page (84): 4.0 stars from 272 reviews, $39.99.",
+   "price": 27.99,
+   "why": "Highest score on the page (84): 4.0 stars from 274 reviews, $27.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -93,7 +93,7 @@
    "asin": "B0CLY75LMK",
    "name": "Jiestar Wi-Fi motion sensor",
    "price": 13.99,
-   "why": "Highest score (70) among the cheapest third of picks (up to $13.99 each): 3.6 stars from 1,029 reviews, $13.99.",
+   "why": "Highest score (69) among the cheapest third of picks (up to $13.99 each): 3.5 stars from 1,033 reviews, $13.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B0CQR8TDZV",
    "name": "Jiestar Wi-Fi motion sensor (4-pack)",
    "price": 39.99,
-   "why": "Highest score (70) among picks that work with Home Assistant: 3.6 stars from 1,029 reviews, $39.99.",
+   "why": "Highest score (69) among picks that work with Home Assistant: 3.5 stars from 1,033 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -121,10 +121,10 @@
    "name": "GoveeLife Human Presence Sensor, mmWave Radar & PIR Wired Motion Sensor",
    "brand": "GoveeLife",
    "model": "Human Presence Sensor",
-   "price": 39.99,
+   "price": 27.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 272,
+   "reviews_count": 274,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -139,7 +139,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.",
    "pros": [
     "Detects people sitting still",
@@ -149,7 +149,7 @@
    "cons": [
     "Wired power",
     "4.0 stars",
-    "$39.99"
+    "$27.99"
    ],
    "specs": {
     "type": "Presence (mmWave + PIR)",
@@ -173,10 +173,10 @@
    "name": "WiFi Motion Sensor, Wireless PIR Detector with App Alerts, No Hub, Indoor",
    "brand": "Cotinse",
    "model": "Wi-Fi PIR motion sensor",
-   "price": 19.99,
+   "price": 20.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 354,
+   "reviews_count": 356,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -246,11 +246,11 @@
    "pros": [
     "24 GHz mmWave presence and a light sensor",
     "Local control in Home Assistant",
-    "4.2 stars, 50+ bought in the past month"
+    "4.2 stars, 100+ bought in the past month"
    ],
    "cons": [
     "Works only with Home Assistant",
-    "Only 48 reviews",
+    "Only 49 reviews",
     "Needs an existing Home Assistant setup"
    ],
    "specs": {
@@ -277,9 +277,9 @@
    "model": "Wi-Fi motion sensor",
    "price": 13.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 1029,
-   "score": 70,
+   "rating": 3.5,
+   "reviews_count": 1033,
+   "score": 69,
    "awards": [
     "Best Budget"
    ],
@@ -298,10 +298,10 @@
    "pros": [
     "Mini size with rotating bracket",
     "Alexa routines",
-    "1,029 reviews"
+    "1,033 reviews"
    ],
    "cons": [
-    "3.6 stars",
+    "3.5 stars",
     "Only 16 left in stock at capture time",
     "Cloud-based app"
    ],
@@ -329,9 +329,9 @@
    "model": "Wi-Fi motion sensor (4-pack)",
    "price": 39.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 1029,
-   "score": 70,
+   "rating": 3.5,
+   "reviews_count": 1033,
+   "score": 69,
    "awards": [
     "Best for Home Assistant"
    ],
@@ -353,7 +353,7 @@
     "Alexa routines"
    ],
    "cons": [
-    "3.6 stars",
+    "3.5 stars",
     "Shares its review count with the single",
     "Cloud-based app"
    ],

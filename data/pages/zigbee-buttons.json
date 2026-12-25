@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Zigbee Smart Buttons and Remotes",
+  "title": "The Best Zigbee Smart Buttons and Remotes",
   "subtitle": "Zigbee buttons, remotes, and dimmer switches for scenes and shortcuts.",
   "intro": "We pulled the Zigbee smart buttons and remotes selling on Amazon and scored them on rating, review volume, and features: multiple press types, extra buttons, and open Zigbee 3.0 pairing.",
   "reviews_ceiling": 15000,
@@ -67,8 +67,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0G2LNPCP7",
-      "why": "Highest score (93) among the cheapest third of picks (up to $19.90 each): 4.2 stars from 491 reviews, $19.90."
+      "asin": "B09ZQGZX3G",
+      "why": "Highest score (82) among the cheapest third of picks (up to $22.99 each): 4.3 stars from 776 reviews, $15.99."
     },
     {
       "label": "Best for Home Assistant",
@@ -171,89 +171,6 @@
       "rating": 4.3,
       "reviews_count": 3144,
       "bought": "1K+ bought in past month"
-    },
-    {
-      "asin": "B0G2LNPCP7",
-      "brand": "SONOFF",
-      "model": "Fusion SNZB-01M",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "buttons": "4",
-        "actions": "Single, double, triple, long (16 total)",
-        "hub": "Any Zigbee 3.0 hub",
-        "extras": "Zigbee binding, TouchLink dimming"
-      },
-      "features": {
-        "open_zigbee": true,
-        "multi_button": true,
-        "multi_press": true,
-        "dimming": true
-      },
-      "verdict": "Four buttons and 16 actions, with direct Zigbee binding for Home Assistant users.",
-      "pros": [
-        "16 scene triggers",
-        "Zigbee binding works without the hub",
-        "Names SmartThings and Home Assistant",
-        "1K+ bought in the past month"
-      ],
-      "cons": [
-        "4.2 stars",
-        "Only 491 reviews",
-        "$19.90"
-      ],
-      "name": "SONOFF Fusion Zigbee Smart Scene Button SNZB-01M, wireless switch",
-      "image": "https://m.media-amazon.com/images/I/51dnqLO5q+L._SL1500_.jpg",
-      "price": 19.9,
-      "rating": 4.2,
-      "reviews_count": 491,
-      "bought": "1K+ bought in past month"
-    },
-    {
-      "asin": "B0CL9JTMWF",
-      "brand": "SONOFF",
-      "model": "SNZB-01P",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "buttons": "1",
-        "actions": "Single, double, long press",
-        "hub": "Any Zigbee 3.0 hub",
-        "extras": "Triggers Alexa routines via SONOFF hub"
-      },
-      "features": {
-        "open_zigbee": true,
-        "multi_button": false,
-        "multi_press": true,
-        "dimming": false
-      },
-      "verdict": "A cheap single button that pairs with any Zigbee 3.0 hub.",
-      "pros": [
-        "$16.90",
-        "Open Zigbee 3.0",
-        "700+ bought in the past month"
-      ],
-      "cons": [
-        "One button",
-        "Alexa routines need a SONOFF hub",
-        "4.2 stars"
-      ],
-      "name": "SONOFF SNZB-01P Zigbee Wireless Push Button, SONOFF Zigbee Bridge Required, 1-Pack",
-      "image": "https://m.media-amazon.com/images/I/51VIw+zNITL._SL1500_.jpg",
-      "price": 16.9,
-      "rating": 4.2,
-      "reviews_count": 1275,
-      "bought": "700+ bought in past month"
     },
     {
       "asin": "B09ZQGZX3G",

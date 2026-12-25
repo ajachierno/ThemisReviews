@@ -72,7 +72,7 @@
         "type": "overall"
       },
       "asin": "B0CVN3CNCD",
-      "why": "Highest score on the page (83): 4.5 stars from 1,213 reviews, $23.39."
+      "why": "Highest score on the page (83): 4.5 stars from 1,227 reviews, $23.39."
     },
     {
       "label": "Best Energy Monitoring",
@@ -82,7 +82,7 @@
         "key": "energy"
       },
       "asin": "B0DKGBP38V",
-      "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 826 reviews, $23.99."
+      "why": "Highest score (82) among picks marked Yes for Energy monitoring: 4.4 stars from 835 reviews, $23.99."
     },
     {
       "label": "Best Outdoor",
@@ -92,7 +92,7 @@
         "key": "outdoor"
       },
       "asin": "B07X52W1J8",
-      "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,858 reviews, $17.99."
+      "why": "Highest score of the picks that fit this award (75): 4.3 stars from 3,859 reviews, $17.99."
     }
   ],
   "products": [
@@ -123,10 +123,10 @@
       },
       "verdict": "Cheap, well reviewed, 15 A, and it keeps working on your network when the internet is down.",
       "pros": [
-        "$11.99 with 3,216 reviews",
+        "$11.99 with 3,246 reviews",
         "15 A / 1,800 W",
         "Local control over Matter",
-        "1K+ bought in the past month, sold by Amazon"
+        "500+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "No energy monitoring",
@@ -136,9 +136,9 @@
       "name": "Tapo Matter Compatible Smart Plug P125M, 15A/1800W Max",
       "image": "https://m.media-amazon.com/images/I/61Dcrc+4d4L._SL1500_.jpg",
       "price": 11.99,
-      "rating": 4.5,
-      "reviews_count": 3216,
-      "bought": "1K+ bought in past month"
+      "rating": 4.4,
+      "reviews_count": 3246,
+      "bought": "500+ bought in past month"
     },
     {
       "asin": "B0DKGBP38V",
@@ -180,7 +180,7 @@
       "image": "https://m.media-amazon.com/images/I/61JBy0GVFNL._AC_SL1500_.jpg",
       "price": 23.99,
       "rating": 4.4,
-      "reviews_count": 826,
+      "reviews_count": 835,
       "bought": "1K+ bought in past month"
     },
     {
@@ -215,7 +215,7 @@
         "2K+ bought in the past month"
       ],
       "cons": [
-        "2,975 reviews",
+        "2,999 reviews",
         "No energy monitoring",
         "Sold by the brand, not Amazon"
       ],
@@ -223,7 +223,7 @@
       "image": "https://m.media-amazon.com/images/I/51Efbscio0L._SL1500_.jpg",
       "price": 13.99,
       "rating": 4.4,
-      "reviews_count": 2975,
+      "reviews_count": 2999,
       "bought": null
     },
     {
@@ -260,13 +260,13 @@
       "cons": [
         "$40.99, and the listing doesn't say how many plugs are included",
         "Load rating isn't in the bullets",
-        "202 reviews"
+        "204 reviews"
       ],
       "name": "meross Matter Smart Plug, Energy Monitoring, Standby Killer, FFS Easy Setup",
       "image": "https://m.media-amazon.com/images/I/61u9ri3XMmL._SL1500_.jpg",
       "price": 40.99,
       "rating": 4.4,
-      "reviews_count": 202,
+      "reviews_count": 204,
       "bought": "500+ bought in past month"
     },
     {
@@ -309,7 +309,7 @@
       "image": "https://m.media-amazon.com/images/I/71mwqb5uzXL._SL1500_.jpg",
       "price": 23.39,
       "rating": 4.5,
-      "reviews_count": 1213,
+      "reviews_count": 1227,
       "bought": "10K+ bought in past month"
     },
     {
@@ -352,7 +352,7 @@
       "image": "https://m.media-amazon.com/images/I/71NjhfrCLBL._SL1500_.jpg",
       "price": 13.49,
       "rating": 4.4,
-      "reviews_count": 492,
+      "reviews_count": 499,
       "bought": "4K+ bought in past month"
     },
     {
@@ -380,10 +380,10 @@
         "outdoor": true,
         "dual": false
       },
-      "verdict": "A cheaper single-outlet outdoor Matter plug with 3,858 reviews.",
+      "verdict": "A cheaper single-outlet outdoor Matter plug with 3,859 reviews.",
       "pros": [
         "IP65 weatherproof",
-        "3,858 reviews",
+        "3,859 reviews",
         "$17.99"
       ],
       "cons": [
@@ -395,7 +395,7 @@
       "image": "https://m.media-amazon.com/images/I/61T7a5NwSUL._SL1500_.jpg",
       "price": 17.99,
       "rating": 4.3,
-      "reviews_count": 3858,
+      "reviews_count": 3859,
       "bought": "2K+ bought in past month"
     },
     {
@@ -430,7 +430,7 @@
         "4.3 stars"
       ],
       "cons": [
-        "Only 126 reviews",
+        "Only 127 reviews",
         "No energy monitoring",
         "Sold by the brand, not Amazon"
       ],
@@ -438,8 +438,94 @@
       "image": "https://m.media-amazon.com/images/I/610Je-ng4hL._SL1500_.jpg",
       "price": 29.99,
       "rating": 4.3,
-      "reviews_count": 126,
+      "reviews_count": 127,
       "bought": null
+    },
+    {
+      "asin": "B0GT4Y6K8F",
+      "brand": "GHome",
+      "model": "Matter smart plug (4-pack)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "15 A / 1,800 W",
+        "pack": "4 plugs",
+        "app": "GHome or Smart Life"
+      },
+      "features": {
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "Four 15 A Matter plugs that also run in the GHome or Smart Life app if you don't have a Matter hub yet.",
+      "pros": [
+        "$29.99 for four, about $7.50 each",
+        "4.4 stars from 2,638 reviews",
+        "ETL certified, 15 A / 1,800 W"
+      ],
+      "cons": [
+        "No energy monitoring",
+        "Sold by a third-party seller",
+        "2.4 GHz Wi-Fi only"
+      ],
+      "name": "GHome Matter Smart Plug 4-Pack, 15A/1800W, ETL Certified, Works with Alexa, Apple Home, Google Home and SmartThings, 2.4 GHz Wi-Fi",
+      "image": "https://m.media-amazon.com/images/I/61Newbf6shL._SL1500_.jpg",
+      "price": 29.99,
+      "rating": 4.4,
+      "reviews_count": 2638,
+      "bought": "3K+ bought in past month"
+    },
+    {
+      "asin": "B0DP8K9RVF",
+      "brand": "Amazon Basics",
+      "model": "Matter smart plug",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "location": "Indoor",
+        "outlets": "1",
+        "load": "Not listed",
+        "pack": "1 plug",
+        "app": "None, needs a Matter hub"
+      },
+      "features": {
+        "energy": false,
+        "outdoor": false,
+        "dual": false
+      },
+      "verdict": "A compact Matter plug that suits an Echo home, since it can link to your Amazon account at checkout.",
+      "pros": [
+        "Links to Alexa at checkout",
+        "Compact, leaves the second outlet free",
+        "4K+ bought in the past month, sold by Amazon"
+      ],
+      "cons": [
+        "$17.82 for one plug",
+        "4.2 stars from 677 reviews",
+        "Matter hub required, and no load rating in the bullets"
+      ],
+      "name": "Amazon Basics Smart Plug, Matter Compatible, Works with Alexa, Google Home and Apple Home, 2.4 GHz Wi-Fi, White",
+      "image": "https://m.media-amazon.com/images/I/51dr96XqaCL._AC_SL1500_.jpg",
+      "price": 17.82,
+      "rating": 4.2,
+      "reviews_count": 677,
+      "bought": "4K+ bought in past month"
     }
   ],
   "avoid": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,8 +51,8 @@
     "asin": "B0CFG9SHPQ",
     "name": "Tapo L535E (2-pack)",
     "price": 18.99,
-    "rating": 4.3,
-    "reviews_count": 1745,
+    "rating": 4.2,
+    "reviews_count": 1176,
     "reason": "A bright Matter bulb that's cheap per bulb, from a brand with a solid app.",
     "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Linkind Matter 1600 lm",
     "price": 31.99,
     "rating": 4.6,
-    "reviews_count": 182,
+    "reviews_count": 188,
     "reason": "The brightest Matter bulb here, for rooms with one main light.",
     "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
    }
@@ -83,7 +83,7 @@
    "asin": "B0CFG9SHPQ",
    "name": "Tapo L535E (2-pack)",
    "price": 18.99,
-   "why": "Highest score (81) among the cheapest third of picks (up to $9.50 each): 4.3 stars from 1,745 reviews, $18.99.",
+   "why": "Highest score (80) among the cheapest third of picks (up to $9.50 each): 4.2 stars from 1,176 reviews, $18.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0CW1RBHGS",
    "name": "Linkind Matter 1600 lm",
    "price": 31.99,
-   "why": "Highest score of the picks that fit this award (83): 4.6 stars from 182 reviews, $31.99.",
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 188 reviews, $31.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -163,8 +163,8 @@
    "price": 31.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 182,
-   "score": 83,
+   "reviews_count": 188,
+   "score": 84,
    "awards": [
     "Best Bright Bulb"
    ],
@@ -191,7 +191,7 @@
     "Works without a hub through the AiDot app"
    ],
    "cons": [
-    "Only 182 reviews",
+    "Only 188 reviews",
     "Pack size isn't stated",
     "Sold by the brand"
    ],
@@ -219,9 +219,9 @@
    "model": "L535E (2-pack)",
    "price": 18.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1745,
-   "score": 81,
+   "rating": 4.2,
+   "reviews_count": 1176,
+   "score": 80,
    "awards": [
     "Best Budget"
    ],
@@ -240,17 +240,17 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A bright Matter bulb that's cheap per bulb, from a brand with a solid app.",
    "pros": [
     "1,100 lumens",
     "Matter multi-admin",
-    "1,745 reviews, 3K+ bought in the past month",
+    "1,176 reviews, 2K+ bought in the past month",
     "Sold by Amazon"
    ],
    "cons": [
     "2.4 GHz Wi-Fi",
-    "4.3 stars",
+    "4.2 stars",
     "Two-pack only here"
    ],
    "specs": {
@@ -278,7 +278,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1621,
+   "reviews_count": 1625,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -296,11 +296,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "Nanoleaf's Matter bulbs at 1,000 lm, with more than 1,600 reviews.",
    "pros": [
     "1,000 lumens",
-    "1,621 reviews",
+    "1,625 reviews",
     "Sold by Nanoleaf"
    ],
    "cons": [
@@ -332,9 +332,9 @@
    "model": "Matter Edison ST19 (4-pack)",
    "price": 37.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 217,
-   "score": 77,
+   "rating": 4.4,
+   "reviews_count": 219,
+   "score": 76,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -356,11 +356,11 @@
    "pros": [
     "ST19 Edison look",
     "Four bulbs",
-    "4.5 stars"
+    "4.4 stars"
    ],
    "cons": [
     "Brightness and color options aren't in the bullets",
-    "217 reviews",
+    "219 reviews",
     "$37.99"
    ],
    "specs": {
@@ -436,60 +436,6 @@
   },
   {
    "rank": 7,
-   "asin": "B0D1G3KDKT",
-   "name": "OREiN Matter Smart Light Bulbs BR30, Works with Alexa/Apple Home/Google",
-   "brand": "OREiN",
-   "model": "Matter BR30",
-   "price": 24.99,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 27,
-   "score": 71,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.",
-   "pros": [
-    "1,200 lumens in a BR30",
-    "Works with Alexa, Apple Home, and Google"
-   ],
-   "cons": [
-    "3.7 stars from 27 reviews",
-    "$24.99, up from $18.99 earlier in October",
-    "Pack size isn't stated"
-   ],
-   "specs": {
-    "radio": "Wi-Fi",
-    "light": "Color + white",
-    "lumens": "1,200 lm",
-    "shape": "BR30 (recessed)",
-    "pack": "Not stated"
-   },
-   "features": {
-    "bright": true,
-    "special_shape": true,
-    "thread": false
-   },
-   "image": "https://m.media-amazon.com/images/I/616sPGMG7ML._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-bulbs.html#B0D1G3KDKT"
-  },
-  {
-   "rank": 8,
    "asin": "B0BVQX6875",
    "name": "OREiN Matter Smart Light Bulb, A19 RGBTW Color Changing Light Bulbs, 4 Pack",
    "brand": "OREiN",
@@ -497,7 +443,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 3603,
+   "reviews_count": 3613,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -519,7 +465,7 @@
    "verdict": "Four Matter color bulbs for about $6 each.",
    "pros": [
     "About $6 per bulb",
-    "4.4 stars from 3,603 reviews",
+    "4.4 stars from 3,613 reviews",
     "1K+ bought in the past month"
    ],
    "cons": [
@@ -544,7 +490,7 @@
    "page_url": "https://themisreviews.com/matter-bulbs.html#B0BVQX6875"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0BHS1X2G7",
    "name": "Linkind Matter Smart Light Bulbs, Work with Apple Home, Alexa, Siri, Google",
    "brand": "Linkind",
@@ -552,7 +498,7 @@
    "price": 13.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1121,
+   "reviews_count": 1127,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -570,12 +516,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "A well-rated single Matter bulb that works with Apple Home, Alexa, and Google.",
    "pros": [
     "$13.99",
-    "4.5 stars from 1,121 reviews",
-    "1K+ bought in the past month"
+    "4.5 stars from 1,127 reviews",
+    "2K+ bought in the past month"
    ],
    "cons": [
     "Brightness and pack size aren't in the bullets",
@@ -599,6 +545,60 @@
    "page_url": "https://themisreviews.com/matter-bulbs.html#B0BHS1X2G7"
   },
   {
+   "rank": 9,
+   "asin": "B0D1G3KDKT",
+   "name": "OREiN Matter Smart Light Bulbs BR30, Works with Alexa/Apple Home/Google",
+   "brand": "OREiN",
+   "model": "Matter BR30",
+   "price": 49.99,
+   "currency": "USD",
+   "rating": 3.5,
+   "reviews_count": 28,
+   "score": 69,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": null,
+   "verdict": "A brighter 1,200 lm BR30 Matter bulb. Reviews are thin and mixed.",
+   "pros": [
+    "1,200 lumens in a BR30",
+    "Works with Alexa, Apple Home, and Google"
+   ],
+   "cons": [
+    "3.5 stars from 28 reviews",
+    "$49.99, up from $24.99 on December 19",
+    "Pack size isn't stated"
+   ],
+   "specs": {
+    "radio": "Wi-Fi",
+    "light": "Color + white",
+    "lumens": "1,200 lm",
+    "shape": "BR30 (recessed)",
+    "pack": "Not stated"
+   },
+   "features": {
+    "bright": true,
+    "special_shape": true,
+    "thread": false
+   },
+   "image": "https://m.media-amazon.com/images/I/616sPGMG7ML._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D1G3KDKT?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-bulbs.html#B0D1G3KDKT"
+  },
+  {
    "rank": 10,
    "asin": "B0GT2SV4PR",
    "name": "Matter Smart Light Bulbs, RGBCW Color Changing Light Bulb",
@@ -607,8 +607,8 @@
    "price": 39.79,
    "currency": "USD",
    "rating": 3.3,
-   "reviews_count": 83,
-   "score": 59,
+   "reviews_count": 65,
+   "score": 57,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -633,7 +633,7 @@
     "100+ bought in the past month"
    ],
    "cons": [
-    "Only 83 reviews",
+    "Only 65 reviews",
     "$39.79 with no pack size stated",
     "800 lm"
    ],
@@ -670,6 +670,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [
