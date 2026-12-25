@@ -84,6 +84,9 @@ async def _main():
             # Third-party beacons/fonts are not what this audit tests; the Cloudflare beacon in
             # particular refuses a 127.0.0.1 origin (CORS) and would flag every page.
             await ctx.route(re.compile(r"fonts\.(googleapis|gstatic)\.com|cloudflareinsights\.com"), lambda r: r.abort())
+            # The analytics region Worker only answers the live domains, so a local copy would log a CORS error per page.
+            await ctx.route(re.compile(r"analytics-region\."), lambda r: r.fulfill(status=200, content_type="application/json",
+                            headers={"Access-Control-Allow-Origin": "*"}, body='{"analytics": false}'))
             sem = asyncio.Semaphore(6)
             async def run(n):
                 async with sem:
