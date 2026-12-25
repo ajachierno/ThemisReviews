@@ -25,6 +25,7 @@ HOLIDAY_PRICES = json.loads((DATA / "holiday-prices.json").read_text(encoding="u
 import price_tracker  # noqa: E402  price-tracker hub, monthly reports and data downloads (same folder)
 import listing_age  # noqa: E402  review counts weighted by how long a listing has been on Amazon (same folder)
 import best_of  # noqa: E402  Best of 2026 table: live awards until the freeze, then data/best-of-2026.json
+import analytics_gate  # noqa: E402  Cloudflare Web Analytics, off in restricted regions (same file in both site repos)
 import policy_text  # noqa: E402  wording of the privacy policy and terms (same file in both site repos)
 import request_form  # noqa: E402  home-page request form that posts to the site-requests Worker (same folder)
 import react_home  # noqa: E402  the home page (React app in home/), rebuilt from this build's data
@@ -574,6 +575,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
 <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
 {REVEAL_JS}
 <script src="assets/search.js?v={SEARCH_VERSION}" defer></script>
+{analytics_gate.tag(site.get("cloudflare_beacon_token"))}
 <script>(function(){{var b=document.querySelector('.to-top');
 window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}},{{passive:true}});}})();</script>
 </body>

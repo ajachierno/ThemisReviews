@@ -12,7 +12,7 @@ docs/index.json, the price tracker and the classic home (docs/index-classic.html
                     helpers), the Best of 2026 reveal date, request endpoint, "Last updated"
 2. Copies home/ to a build folder outside OneDrive (node_modules must not sync), runs `npm ci`
    when package-lock.json changes, then `npm run build` (Vite single file + prerendered HTML).
-3. Writes docs/index.html.
+3. Adds the region-checked analytics loader and writes docs/index.html.
 
 If any step fails it prints a WARNING and keeps the last good docs/index.html. Only when no React
 home has ever been written does docs/index.html fall back to the classic page. Set
@@ -28,6 +28,8 @@ import tempfile
 from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
+
+import analytics_gate
 
 ROOT = Path(__file__).parent
 HOME = ROOT / "home"
@@ -324,6 +326,7 @@ def prune_assets(keep):
 
 
 def finish(html, site):
+    html = html.replace("</body>", analytics_gate.tag(site.get("cloudflare_beacon_token")) + "\n</body>", 1)
     if not html.lower().startswith("<!doctype html>"):
         raise RuntimeError("built page does not start with <!doctype html>")
     return html.replace("<!doctype html>", "<!doctype html>\n" + MARK, 1).replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + MARK, 1)
