@@ -12,7 +12,7 @@ docs/index.json, the price tracker and the classic home (docs/index-classic.html
                     helpers), the Best of 2026 reveal date, request endpoint, "Last updated"
 2. Copies home/ to a build folder outside OneDrive (node_modules must not sync), runs `npm ci`
    when package-lock.json changes, then `npm run build` (Vite single file + prerendered HTML).
-3. Adds the Cloudflare beacon and writes docs/index.html.
+3. Writes docs/index.html.
 
 If any step fails it prints a WARNING and keeps the last good docs/index.html. Only when no React
 home has ever been written does docs/index.html fall back to the classic page. Set
@@ -232,7 +232,7 @@ def home_text_browser():
     with sync_playwright() as p:
         br = p.chromium.launch()
         pg = br.new_page(viewport={"width": 1366, "height": 900})
-        pg.route(re.compile(r"^https?://"), lambda r: r.abort())  # local file only: no fonts, beacon or network
+        pg.route(re.compile(r"^https?://"), lambda r: r.abort())  # local file only: no fonts or network
         pg.goto((OUT / "index-classic.html").resolve().as_uri(), wait_until="domcontentloaded")
         data = pg.evaluate(js)
         br.close()
@@ -324,11 +324,6 @@ def prune_assets(keep):
 
 
 def finish(html, site):
-    cf = (site.get("cloudflare_beacon_token") or "").strip()
-    if cf:
-        beacon = (f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
-                  f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>")
-        html = html.replace("</body>", beacon + "\n</body>", 1)
     if not html.lower().startswith("<!doctype html>"):
         raise RuntimeError("built page does not start with <!doctype html>")
     return html.replace("<!doctype html>", "<!doctype html>\n" + MARK, 1).replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + MARK, 1)

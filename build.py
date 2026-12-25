@@ -500,11 +500,6 @@ def page(site, title, body, is_home=False, description=None, canonical="",
     robots = "noindex, follow" if noindex else "index, follow, max-image-preview:large"
     pin_tag = (f'\n<meta name="p:domain_verify" content="{esc(site["pinterest_verify"])}">'
                if site.get("pinterest_verify") else "")
-    cf = (site.get("cloudflare_beacon_token") or "").strip()
-    if cf and not re.fullmatch(r"[0-9a-f]{32}", cf):
-        raise SystemExit(f"site.json: cloudflare_beacon_token={cf!r} does not look valid")
-    beacon = ("\n<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
-              f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>" if cf else "")
     canonical_tag = f'\n<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
     alt_tag = (f'\n<link rel="alternate" type="application/json" href="{esc(alternate)}" '
                f'title="{esc(site["brand"])} data for this page">' if alternate else "")
@@ -578,7 +573,7 @@ def page(site, title, body, is_home=False, description=None, canonical="",
 </footer>
 <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
 {REVEAL_JS}
-<script src="assets/search.js?v={SEARCH_VERSION}" defer></script>{beacon}
+<script src="assets/search.js?v={SEARCH_VERSION}" defer></script>
 <script>(function(){{var b=document.querySelector('.to-top');
 window.addEventListener('scroll',function(){{b.classList.toggle('show',window.scrollY>600);}},{{passive:true}});}})();</script>
 </body>
