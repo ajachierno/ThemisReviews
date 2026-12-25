@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,788 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,796 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Hub M3",
     "price": 159.99,
     "rating": 4.1,
-    "reviews_count": 1788,
+    "reviews_count": 1796,
     "reason": "A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.",
     "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara Hub M100",
     "price": 49.99,
     "rating": 3.8,
-    "reviews_count": 1129,
+    "reviews_count": 1136,
     "reason": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
     "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,9 +61,9 @@
     "label": "Best Standalone Hub",
     "asin": "B0FLXXF4YW",
     "name": "Aqara Hub M200",
-    "price": 59.49,
+    "price": 69.99,
     "rating": 4.0,
-    "reviews_count": 463,
+    "reviews_count": 468,
     "reason": "A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.",
     "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,7 +71,7 @@
     "label": "Best for Home Assistant",
     "asin": "B0FMJH4DPN",
     "name": "SONOFF Dongle Max (Dongle-M)",
-    "price": 42.9,
+    "price": 42.91,
     "rating": 4.4,
     "reviews_count": 839,
     "reason": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
@@ -93,7 +93,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,788 reviews, $159.99.",
+   "why": "Highest score on the page (92): 4.1 stars from 1,796 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,23 +101,23 @@
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,129 reviews, $49.99.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,136 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Standalone Hub",
    "asin": "B0FLXXF4YW",
    "name": "Aqara Hub M200",
-   "price": 59.49,
-   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 463 reviews, $59.49.",
+   "price": 69.99,
+   "why": "Highest score of the picks that fit this award (91): 4.0 stars from 468 reviews, $69.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
-   "price": 42.9,
-   "why": "Highest score (78) among picks that work with Home Assistant: 4.4 stars from 839 reviews, $42.90.",
+   "price": 42.91,
+   "why": "Highest score (78) among picks that work with Home Assistant: 4.4 stars from 839 reviews, $42.91.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -132,7 +132,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1788,
+   "reviews_count": 1796,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -158,7 +158,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,788 reviews"
+    "1,796 reviews"
    ],
    "cons": [
     "$159.99",
@@ -187,10 +187,10 @@
    "name": "Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR",
    "brand": "Aqara",
    "model": "Hub M200",
-   "price": 59.49,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 463,
+   "reviews_count": 468,
    "score": 91,
    "awards": [
     "Best Standalone Hub"
@@ -221,7 +221,7 @@
    "cons": [
     "Up to 40 Thread devices, fewer than the M3's 127",
     "Zigbee for Aqara devices only",
-    "4.0 stars from 463 reviews"
+    "4.0 stars from 468 reviews"
    ],
    "specs": {
     "type": "Hub",
@@ -298,7 +298,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1890,
+   "reviews_count": 1891,
    "score": 86,
    "awards": [],
    "works_with": [
@@ -347,7 +347,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1129,
+   "reviews_count": 1136,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -401,7 +401,7 @@
    "name": "SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)",
    "brand": "SONOFF",
    "model": "Dongle Max (Dongle-M)",
-   "price": 42.9,
+   "price": 42.91,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 839,
@@ -427,7 +427,7 @@
    ],
    "cons": [
     "4.4 stars",
-    "$42.90",
+    "$42.91",
     "Thread or Zigbee, not both at once"
    ],
    "specs": {
@@ -452,7 +452,7 @@
    "name": "SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)",
    "brand": "SONOFF",
    "model": "Dongle Plus MG24",
-   "price": 35.9,
+   "price": 37.33,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 900,
@@ -537,6 +537,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

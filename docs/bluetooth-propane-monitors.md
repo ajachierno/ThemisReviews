@@ -2,7 +2,7 @@
 
 Propane tank level sensors that show the level on your phone, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Bluetooth; product type: Tank monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Bluetooth; product type: Tank monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-propane-monitors.html  
 Data (JSON): https://themisreviews.com/bluetooth-propane-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-propane-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,889 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,889 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Mopeka Pro Check](https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1), $65.99, 4.3 stars (2,889 reviews). The standard for grill and RV tanks: it reads the level through the steel.
 

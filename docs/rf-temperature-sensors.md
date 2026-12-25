@@ -2,7 +2,7 @@
 
 Indoor-outdoor thermometers and replacement sensors on the 433 MHz band.
 
-Data captured 2026-12-24 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: 433 MHz RF; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/rf-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 116 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.2 stars from 116 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (116 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
 - Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $23.99, 4.3 stars (2,900 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
@@ -23,7 +23,7 @@ We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 116 | 90 | Best Overall |
 | 2 | [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.3 | 2900 | 89 | Best Multi-Room Kit |
-| 3 | [TempPro TempAir 500 FT](https://www.amazon.com/dp/B06XKH666P?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.2 | 36376 | 85 |  |
+| 3 | [TempPro TempAir 500 FT](https://www.amazon.com/dp/B06XKH666P?tag=themisreviews-20&linkCode=ll1) | $18.98 | 4.2 | 36376 | 85 |  |
 | 4 | [La Crosse TX141TH-BV4](https://www.amazon.com/dp/B0BLX7RQRG?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.3 | 2412 | 81 |  |
 | 5 | [AcuRite 06002M / 592TXR sensor](https://www.amazon.com/dp/B00T0K8NXC?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 12172 | 79 |  |
 
@@ -84,7 +84,7 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B09R1TP7HF
 
 TempPro TempAir 500 FT Indoor Outdoor Thermometer Wireless with Sensor
 
-Price $18.99, 4.2 stars from 36376 Amazon reviews, score 85. 10K+ bought in past month.
+Price $18.98, 4.2 stars from 36376 Amazon reviews, score 85. 10K+ bought in past month.
 
 The most popular indoor-outdoor thermometer, with a long 500 ft. range.
 
@@ -93,7 +93,7 @@ Pros:
 - 500 ft. range
 - 36,376 reviews, 10K+ bought in the past month
 - Min/max records and trend arrows
-- $18.99
+- $18.98
 
 Cons:
 
@@ -172,6 +172,7 @@ In the shade, out of direct sun and rain, and a few feet off the ground. A senso
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

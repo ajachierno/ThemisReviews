@@ -28,7 +28,7 @@
      "specs": {"series": "Z-Wave Plus", "long_range": false, "measures": "Temperature, humidity, dew point", "power": "Battery, 1+ year"},
      "features": {"humidity": true, "long_range": false, "multi": false, "usb_power": false},
      "verdict": "A tiny sensor that adds dew point to temperature and humidity, for the lowest price here.",
-     "pros": ["$30.99", "Dew point and alerts", "1.38 in. square"],
+     "pros": ["$34.99", "Dew point and alerts", "1.38 in. square"],
      "cons": ["3.5 stars", "Only 7 left at capture time", "No Long Range listed"]},
     {"asin": "B08XHZP7NV", "name": "Aeotec MultiSensor 7, 6-in-1 Z-Wave Plus Sensor: Motion, Temperature, Light, Humidity, UV, Vibration", "brand": "Aeotec", "model": "MultiSensor 7", "systems": ["home-assistant", "smartthings", "hubitat", "homey"],
      "specs": {"series": "700 Series", "long_range": false, "measures": "Temperature, humidity, motion, light, UV, vibration", "power": "Batteries included or USB"},

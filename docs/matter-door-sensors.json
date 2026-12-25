@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Door and window sensors",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.6 stars from 409 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $49.99, rated 4.6 stars from 409 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -47,13 +47,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0BZSY26WP",
-    "name": "Eve Door & Window (Matter)",
-    "price": 29.95,
-    "rating": 4.1,
-    "reviews_count": 155,
-    "reason": "The Matter door sensor to get. Local only, no account, and it works on every major platform.",
-    "amazon_url": "https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0BTL8B72D",
+    "name": "Aqara Door and Window Sensor P2",
+    "price": 29.99,
+    "rating": 3.6,
+    "reviews_count": 1180,
+    "reason": "Aqara's native Matter sensor, the most-reviewed one here, with mixed ratings.",
+    "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -76,11 +76,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0BZSY26WP",
-   "name": "Eve Door & Window (Matter)",
-   "price": 29.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $29.95 each): 4.1 stars from 155 reviews, $29.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0BTL8B72D",
+   "name": "Aqara Door and Window Sensor P2",
+   "price": 29.99,
+   "why": "Highest score (75) among the cheapest third of picks (up to $29.99 each): 3.6 stars from 1,180 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -145,14 +145,12 @@
    "name": "Eve Door & Window (Matter), Smart Contact Sensor, Matter over Thread, Apple Home, Alexa, Google Home, SmartThings",
    "brand": "Eve",
    "model": "Door & Window (Matter)",
-   "price": 29.95,
+   "price": 36.0,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 155,
    "score": 78,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -204,7 +202,9 @@
    "rating": 3.6,
    "reviews_count": 1180,
    "score": 75,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -346,6 +346,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "New Best Budget: Aqara Door and Window Sensor P2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

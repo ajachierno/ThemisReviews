@@ -2,7 +2,7 @@
 
 Shelly and other Wi-Fi relays for hidden smart switching, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-relays.html  
 Data (JSON): https://themisreviews.com/wifi-relays.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-relays.csv
 
 ## Quick answer
 
-Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,040 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,060 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,040 reviews). Two metered channels for two lights, shades, or appliances.
+- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,060 reviews). Two metered channels for two lights, shades, or appliances.
 - Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,254 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
 - Best With Power Metering: [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1), $54.86, 4.7 stars (520 reviews). Two small metered relays to track what lights and gadgets use.
 - Best for Low-Voltage DIY: [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (1,566 reviews). An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
@@ -23,13 +23,13 @@ We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rati
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1040 | 90 | Best Overall |
+| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1060 | 90 | Best Overall |
 | 2 | [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.7 | 1254 | 85 | Best Budget |
 | 3 | [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1) | $54.86 | 4.7 | 520 | 85 | Best With Power Metering |
 | 4 | [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 1566 | 84 | Best for Low-Voltage DIY |
 | 5 | [MHCOZY 4-channel Wi-Fi/RF/Bluetooth relay](https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1) | $21.90 | 4.5 | 362 | 83 |  |
 | 6 | [Shelly Plus Uni](https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 709 | 81 |  |
-| 7 | [Shelly 1 Gen4 UL](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 59 | 80 |  |
+| 7 | [Shelly 1 Gen4 UL](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 61 | 80 |  |
 | 8 | [eWeLink USB/DC Wi-Fi relay](https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 199 | 76 |  |
 | 9 | [SONOFF MINIR4 (4-pack)](https://www.amazon.com/dp/B0C1GTGKQJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 2978 | 71 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel
 
-Price $38.99, 4.6 stars from 1040 Amazon reviews, score 90. 100+ bought in past month.
+Price $38.99, 4.6 stars from 1060 Amazon reviews, score 90. 100+ bought in past month.
 
 Two metered channels for two lights, shades, or appliances.
 
@@ -202,7 +202,7 @@ Review: https://themisreviews.com/wifi-relays.html#B0CQD1Z2K8
 
 Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact
 
-Price $27.99, 4.5 stars from 59 Amazon reviews, score 80. 2K+ bought in past month.
+Price $27.99, 4.5 stars from 61 Amazon reviews, score 80. 2K+ bought in past month.
 
 The UL-certified Shelly 1 Gen4, for installs where certification matters.
 
@@ -296,6 +296,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

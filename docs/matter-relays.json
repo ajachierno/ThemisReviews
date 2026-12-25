@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,040 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,060 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Shelly 2PM Gen4",
     "price": 38.99,
     "rating": 4.6,
-    "reviews_count": 1040,
+    "reviews_count": 1060,
     "reason": "Two metered channels on Matter, with the most reviews of any multi-channel relay here.",
     "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Shelly 1 Gen4",
     "price": 27.99,
     "rating": 4.5,
-    "reviews_count": 59,
+    "reviews_count": 61,
     "reason": "A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.",
     "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score on the page (91): 4.6 stars from 1,040 reviews, $38.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 1,060 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0H8YW595V",
    "name": "Shelly 1 Gen4",
    "price": 27.99,
-   "why": "Highest score of the picks that fit this award (80): 4.5 stars from 59 reviews, $27.99.",
+   "why": "Highest score of the picks that fit this award (80): 4.5 stars from 61 reviews, $27.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1040,
+   "reviews_count": 1060,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -221,7 +221,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 59,
+   "reviews_count": 61,
    "score": 80,
    "awards": [
     "Best Dry Contact"
@@ -507,6 +507,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

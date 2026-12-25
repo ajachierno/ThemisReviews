@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-24",
- "updated": "2026-12-22",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 358 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best SDR Receiver",
@@ -53,7 +53,7 @@
     "name": "BroadLink RM4 Pro",
     "price": 42.49,
     "rating": 4.0,
-    "reviews_count": 3400,
+    "reviews_count": 3405,
     "reason": "The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.",
     "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -101,7 +101,7 @@
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 42.49,
-   "why": "Highest score (80) among the cheapest third of picks (up to $42.49 each): 4.0 stars from 3,400 reviews, $42.49.",
+   "why": "Highest score (80) among the cheapest third of picks (up to $42.49 each): 4.0 stars from 3,405 reviews, $42.49.",
    "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -132,7 +132,7 @@
    "price": 42.49,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 3400,
+   "reviews_count": 3405,
    "score": 80,
    "awards": [
     "Best Budget SDR"
@@ -148,7 +148,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.",
    "pros": [
     "433 MHz RF and IR in one hub",
@@ -560,6 +560,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

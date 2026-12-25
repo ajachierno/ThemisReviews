@@ -2,7 +2,7 @@
 
 Smart receptacles that replace a standard outlet, no plug-in adapter, ranked.
 
-Data captured 2026-12-18 from Amazon listings; protocol: Wi-Fi; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outlets.html  
 Data (JSON): https://themisreviews.com/wifi-outlets.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P210M at $20.99, rated 4.5 stars from 459 Amazon reviews (prices checked Dec 18, 2026).
+Our top pick is the Tapo P210M at $20.99, rated 4.5 stars from 466 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.5 stars (459 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
+- Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $20.99, 4.5 stars (466 reviews). Energy monitoring and Matter in an in-wall outlet for $20.99.
 - Best Budget: [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.3 stars (286 reviews). One of the cheapest two-socket smart outlets here, and tamper resistant.
 - Best With Energy Monitoring: [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1), $79.99, 4.6 stars (41 reviews). Six energy-monitoring outlets for about $13 each, without Matter.
 - Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $34.99, 4.6 stars (144 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
@@ -23,7 +23,7 @@ We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 459 | 90 | Best Overall |
+| 1 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 466 | 90 | Best Overall |
 | 2 | [MOES In-wall outlet with USB-A and USB-C](https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 343 | 82 |  |
 | 3 | [BN-LINK In-wall outlet with USB-C](https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.4 | 473 | 81 |  |
 | 4 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 7847 | 78 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Smart Plug, Wi-Fi in-Wall Outlet, P210M, Matter Compatible
 
-Price $20.99, 4.5 stars from 459 Amazon reviews, score 90. 2K+ bought in past month.
+Price $20.99, 4.5 stars from 466 Amazon reviews, score 90. 2K+ bought in past month.
 
 Energy monitoring and Matter in an in-wall outlet for $20.99.
 
@@ -54,7 +54,7 @@ Pros:
 Cons:
 
 - Neutral required
-- Only 459 reviews
+- Only 466 reviews
 - 4.5 stars
 
 Specs: controlled: 2, individually; extras: Energy monitoring; radio: 2.4 GHz Wi-Fi, Matter
@@ -295,6 +295,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

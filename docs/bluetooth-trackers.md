@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 804 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 804 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (804 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 - Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,651 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.

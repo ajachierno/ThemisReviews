@@ -2,7 +2,7 @@
 
 Z-Wave USB sticks and all-in-one hubs, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Z-Wave; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-controllers.html  
 Data (JSON): https://themisreviews.com/z-wave-controllers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (192 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
 - Best for Home Assistant: [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1), $39.95, 4.4 stars (101 reviews). An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
-- Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $209.95, 3.9 stars (424 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
+- Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $209.95, 3.9 stars (426 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
 
 We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them on rating, review volume, and features: 800 Series chips with Long Range, all-in-one hubs that need no extra computer, and extra radios. The table shows whether each is a stick or a hub.
 
@@ -22,7 +22,7 @@ We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.9 | 424 | 86 | Best Multi-Radio |
+| 1 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.9 | 426 | 86 | Best Multi-Radio |
 | 2 | [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 192 | 84 | Best Overall |
 | 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 79 | 77 |  |
 | 4 | [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.4 | 101 | 75 | Best for Home Assistant |
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter
 
-Price $209.95, 3.9 stars from 424 Amazon reviews, score 86. 400+ bought in past month.
+Price $209.95, 3.9 stars from 426 Amazon reviews, score 86. 400+ bought in past month.
 
 A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
 
@@ -183,6 +183,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Dropped SONOFF Dongle Plus PZG23, Home Assistant Connect ZWA-2, SONOFF PoE Dongle Max (Dongle-MZG23). New Best Overall: Aeotec Z-Stick 10 Pro. New Best for Home Assistant: HomeSeer SmartStick G8. Prices, ratings, and review counts refreshed from Amazon.

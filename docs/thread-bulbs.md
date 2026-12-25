@@ -2,7 +2,7 @@
 
 Smart bulbs that run on Thread and work with every Matter system, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Thread; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Thread; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-bulbs.html  
 Data (JSON): https://themisreviews.com/thread-bulbs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/thread-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Light Bulb T2 (Color) at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Aqara LED Light Bulb T2 (Color) at $23.99, rated 4.1 stars from 252 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Aqara LED Light Bulb T2 (Color)](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.1 stars (252 reviews). One of the few Thread bulbs on Amazon, and it can switch to Zigbee if you change systems.
-- Best White Bulb: [Aqara LED Light Bulb T2 (Tunable White)](https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1), $16.99, 3.7 stars (129 reviews). A bright white Thread bulb for lamps and fixtures that don't need color.
+- Best White Bulb: [Aqara LED Light Bulb T2 (Tunable White)](https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1), $21.99, 3.7 stars (129 reviews). A bright white Thread bulb for lamps and fixtures that don't need color.
 
 We pulled the smart bulbs on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ We pulled the smart bulbs on Amazon whose listings name Thread and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara LED Light Bulb T2 (Color)](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.1 | 252 | 79 | Best Overall |
-| 2 | [Aqara LED Light Bulb T2 (Tunable White)](https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1) | $16.99 | 3.7 | 129 | 73 | Best White Bulb |
+| 2 | [Aqara LED Light Bulb T2 (Tunable White)](https://www.amazon.com/dp/B0DN1542G5?tag=themisreviews-20&linkCode=ll1) | $21.99 | 3.7 | 129 | 73 | Best White Bulb |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/thread-bulbs.html#B0DN63SFWL
 
 Aqara Thread/Zigbee Smart LED Light Bulb T2 E26, 1 Pack
 
-Price $16.99, 3.7 stars from 129 Amazon reviews, score 73. 200+ bought in past month.
+Price $21.99, 3.7 stars from 129 Amazon reviews, score 73. 200+ bought in past month.
 
 A bright white Thread bulb for lamps and fixtures that don't need color.
 
@@ -67,7 +67,7 @@ Pros:
 
 - 1,100 lm
 - Thread or Zigbee
-- $16.99
+- $21.99
 
 Cons:
 
@@ -100,6 +100,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-10: Prices, ratings, and review counts refreshed from Amazon.

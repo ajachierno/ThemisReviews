@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -63,7 +63,7 @@
     "name": "Shelly 2PM Gen4",
     "price": 38.99,
     "rating": 4.6,
-    "reviews_count": 1040,
+    "reviews_count": 1060,
     "reason": "Two metered channels on any of three radios, for lights, shades, or appliances.",
     "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,7 +71,7 @@
     "label": "Best Multi-Channel",
     "asin": "B0D5XCFPTR",
     "name": "Aqara Dual Relay Module T2",
-    "price": 27.99,
+    "price": 31.99,
     "rating": 4.5,
     "reviews_count": 121,
     "reason": "A two-channel Aqara relay that can run tubular shade motors with interlock.",
@@ -102,15 +102,15 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,040 reviews, $38.99.",
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 1,060 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multi-Channel",
    "asin": "B0D5XCFPTR",
    "name": "Aqara Dual Relay Module T2",
-   "price": 27.99,
-   "why": "Highest score of the picks that fit this award (81): 4.5 stars from 121 reviews, $27.99.",
+   "price": 31.99,
+   "why": "Highest score of the picks that fit this award (81): 4.5 stars from 121 reviews, $31.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -178,7 +178,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1040,
+   "reviews_count": 1060,
    "score": 85,
    "awards": [
     "Best With Power Metering"
@@ -203,7 +203,7 @@
    "pros": [
     "Power metering per channel",
     "Zigbee, Wi-Fi, or Matter",
-    "4.6 stars from 1,040 reviews"
+    "4.6 stars from 1,060 reviews"
    ],
    "cons": [
     "$38.99",
@@ -283,7 +283,7 @@
    "name": "Aqara Dual Relay Module T2, Requires a Neutral Line and Aqara Zigbee3.0 Hub",
    "brand": "Aqara",
    "model": "Dual Relay Module T2",
-   "price": 27.99,
+   "price": 31.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 121,
@@ -396,7 +396,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 59,
+   "reviews_count": 61,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -423,7 +423,7 @@
    ],
    "cons": [
     "No power metering",
-    "Only 59 reviews on this UL listing",
+    "Only 61 reviews on this UL listing",
     "Neutral requirement isn't stated"
    ],
    "specs": {
@@ -620,6 +620,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,413 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,416 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "ULTRALOQ Bolt SE",
     "price": 79.99,
     "rating": 4.3,
-    "reviews_count": 10413,
+    "reviews_count": 10416,
     "reason": "The best-selling Thread lock, with every unlock method and no separate bridge.",
     "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,7 +51,7 @@
     "label": "Best Hands-Free",
     "asin": "B0FRS6T6HL",
     "name": "Aqara UWB Smart Lock U400",
-    "price": 219.99,
+    "price": 269.99,
     "rating": 4.1,
     "reviews_count": 526,
     "reason": "Walk up with your iPhone or Apple Watch and it unlocks.",
@@ -66,15 +66,15 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 79.99,
-   "why": "Highest score on the page (81): 4.3 stars from 10,413 reviews, $79.99.",
+   "why": "Highest score on the page (81): 4.3 stars from 10,416 reviews, $79.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Hands-Free",
    "asin": "B0FRS6T6HL",
    "name": "Aqara UWB Smart Lock U400",
-   "price": 219.99,
-   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 526 reviews, $219.99.",
+   "price": 269.99,
+   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 526 reviews, $269.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 10413,
+   "reviews_count": 10416,
    "score": 81,
    "awards": [
     "Best Overall"
@@ -112,7 +112,7 @@
    "bought_last_month": "2K+ bought in past month",
    "verdict": "The best-selling Thread lock, with every unlock method and no separate bridge.",
    "pros": [
-    "10,413 reviews",
+    "10,416 reviews",
     "Fingerprint and keypad",
     "$79.99"
    ],
@@ -142,7 +142,7 @@
    "name": "Aqara UWB Smart Lock U400, Keyless Entry Door Lock, Front Deadbolt, Black",
    "brand": "Aqara",
    "model": "UWB Smart Lock U400",
-   "price": 219.99,
+   "price": 269.99,
    "currency": "USD",
    "rating": 4.1,
    "reviews_count": 526,
@@ -173,7 +173,7 @@
     "4K+ bought in the past month"
    ],
    "cons": [
-    "$219.99",
+    "$269.99",
     "UWB needs a Thread Apple Home hub",
     "4.1 stars"
    ],
@@ -590,6 +590,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

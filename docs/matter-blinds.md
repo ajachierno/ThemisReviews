@@ -2,7 +2,7 @@
 
 Matter shades and blind motors for Apple Home, Google Home, Alexa, SmartThings, and Home Assistant, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Matter; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Matter; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-blinds.html  
 Data (JSON): https://themisreviews.com/matter-blinds.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1), $159.99, 4.6 stars (85 reviews). Three tilt motors and the Matter hub they need, in one box.
 - Best Complete Shades: [MUSCLEAREA Blackout shades with Matter motor](https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1), $107.99, 4.6 stars (37 reviews). Blackout shades with a hub-free Matter motor and solar charging.
@@ -23,7 +23,7 @@ We pulled the smart blinds, shades, and motors on Amazon whose listings name Mat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 85 | 81 | Best Overall |
 | 2 | [MUSCLEAREA Blackout shades with Matter motor](https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1) | $107.99 | 4.6 | 37 | 81 | Best Complete Shades |
-| 3 | [Eve MotionBlinds Upgrade Kit (roller blinds)](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1) | $179.95 | 4.4 | 47 | 74 |  |
+| 3 | [Eve MotionBlinds Upgrade Kit (roller blinds)](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1) | $219.95 | 4.4 | 47 | 74 |  |
 | 4 | [TeFei Matter over Thread blinds motor (1.5 in.)](https://www.amazon.com/dp/B0FG2C8W67?tag=themisreviews-20&linkCode=ll1) | $112.88 | 4.4 | 14 | 74 |  |
 | 5 | [SmartWings Motorized Roller Shades (Matter motor option)](https://www.amazon.com/dp/B0G2B2WZ7L?tag=themisreviews-20&linkCode=ll1) | $169.99 | 5.0 | 1 | 68 |  |
 | 6 | [TeFei Matter Roller Shade Motor (motor only)](https://www.amazon.com/dp/B0GSR94QV1?tag=themisreviews-20&linkCode=ll1) | $99.88 | 4.4 | 14 | 67 |  |
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/matter-blinds.html#B0DJNKYKJG
 
 Eve Motionblinds Upgrade Kit for Roller Blinds (Matter)
 
-Price $179.95, 4.4 stars from 47 Amazon reviews, score 74.
+Price $219.95, 4.4 stars from 47 Amazon reviews, score 74.
 
 The most polished way to make existing roller blinds smart.
 
@@ -102,7 +102,7 @@ Pros:
 
 Cons:
 
-- $179.95
+- $219.95
 - Only 47 reviews
 - Power source isn't in the bullets
 
@@ -208,6 +208,7 @@ Matter shades work with Apple Home, Google Home, Alexa, SmartThings, and Home As
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Yoolax Smart Blinds (Matter).
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

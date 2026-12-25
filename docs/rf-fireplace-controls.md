@@ -2,7 +2,7 @@
 
 Handheld radio remote kits for gas fireplaces, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: 433 MHz RF; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: 433 MHz RF; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/rf-fireplace-controls.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/rf-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Skytech SKY-3002 Timer/Thermostat Remote at $153.99, rated 4.6 stars from 366 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Skytech SKY-3002 Timer/Thermostat Remote at $153.99, rated 4.6 stars from 366 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Skytech SKY-3002 Timer/Thermostat Remote](https://www.amazon.com/dp/B004A207E8?tag=themisreviews-20&linkCode=ll1), $153.99, 4.6 stars (366 reviews). Skytech's thermostat remote: set a temperature and the fireplace cycles itself on and off to hold it.
 - Best Budget: [Durablow TR2001 On/Off Remote Kit](https://www.amazon.com/dp/B07CH1FVYP?tag=themisreviews-20&linkCode=ll1), $35.96, 4.5 stars (134 reviews). A simple on/off remote with a plug-in receiver for half the price of Skytech's.

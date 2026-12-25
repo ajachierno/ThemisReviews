@@ -2,7 +2,7 @@
 
 Caseta motion sensors that turn your Lutron lights on and off, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Lutron Clear Connect; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Lutron Clear Connect; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-occupancy-sensors.html  
 Data (JSON): https://themisreviews.com/lutron-occupancy-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/lutron-occupancy-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 968 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Lutron Caseta Occupancy Sensor (auto on/off) at $54.95, rated 4.5 stars from 968 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Lutron Caseta Occupancy Sensor (auto on/off)](https://www.amazon.com/dp/B084CMPWST?tag=themisreviews-20&linkCode=ll1), $54.95, 4.5 stars (968 reviews). Walk in and the lights come on; leave and they go off.
 - Best for Bedrooms: [Lutron Caseta Vacancy Sensor (manual on, auto off)](https://www.amazon.com/dp/B084CMP3Q6?tag=themisreviews-20&linkCode=ll1), $54.95, 4.1 stars (26 reviews). Only turns lights off, so nobody gets blinded at night.

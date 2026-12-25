@@ -2,7 +2,7 @@
 
 No-hub motion and presence sensors that connect to your router.
 
-Data captured 2026-12-19 from Amazon listings; protocol: Wi-Fi; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-motion-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 272 Amazon reviews (prices checked Dec 19, 2026).
+Our top pick is the GoveeLife Human Presence Sensor at $39.99, rated 4.0 stars from 272 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1), $39.99, 4.0 stars (272 reviews). A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.
 - Best Budget: [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1), $13.99, 3.6 stars (1,029 reviews). A mini Tuya sensor with a rotating bracket and Alexa routines.
@@ -29,7 +29,7 @@ We pulled the Wi-Fi motion and presence sensors selling on Amazon and scored the
 | 4 | [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1) | $13.99 | 3.6 | 1029 | 70 | Best Budget |
 | 5 | [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1029 | 70 | Best for Home Assistant |
 | 6 | [Gaoducash Wi-Fi PIR motion sensor](https://www.amazon.com/dp/B0DDBR4Z9V?tag=themisreviews-20&linkCode=ll1) | $12.19 | 3.7 | 95 | 67 |  |
-| 7 | [Gaoducash Smart PIR motion sensor](https://www.amazon.com/dp/B0CPXYJK2F?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.3 | 135 | 65 |  |
+| 7 | [Gaoducash Smart PIR motion sensor](https://www.amazon.com/dp/B0CPXYJK2F?tag=themisreviews-20&linkCode=ll1) | $28.99 | 3.3 | 135 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -199,7 +199,7 @@ Review: https://themisreviews.com/wifi-motion-sensors.html#B0DDBR4Z9V
 
 Smart PIR Motion Sensor, WiFi, App Notification Alerts, No Hub Required
 
-Price $19.99, 3.3 stars from 135 Amazon reviews, score 65.
+Price $28.99, 3.3 stars from 135 Amazon reviews, score 65.
 
 A Tuya sensor with an alarm history log and batteries in the box.
 
@@ -214,7 +214,7 @@ Pros:
 Cons:
 
 - 3.3 stars
-- $19.99, more than similar sensors
+- $28.99, more than similar sensors
 - Cloud-based app
 
 Specs: type: PIR motion; power: 2 AAA (included); range: 6-40 ft, 128°; app: Smart Life / Tuya; pack: 1 sensor
@@ -238,6 +238,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Dropped GoveeLife Wireless motion sensor. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

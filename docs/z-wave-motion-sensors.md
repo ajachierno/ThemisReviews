@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1), $47.95, 4.0 stars (69 reviews). A weatherproof motion sensor with a 30 ft radius, for driveways, porches, and yards.

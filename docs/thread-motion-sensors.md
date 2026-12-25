@@ -2,7 +2,7 @@
 
 Thread motion sensors that work through Matter with every major smart home system, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-motion-sensors.html  
 Data (JSON): https://themisreviews.com/thread-motion-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Presence Sensor FP300 at $39.99, rated 3.6 stars from 1,127 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Aqara Presence Sensor FP300 at $49.99, rated 3.6 stars from 1,127 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,127 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
+- Best Overall: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.6 stars (1,127 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
 - Best Budget: [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1), $21.99, 3.7 stars (56 reviews). A night light that also works as a motion sensor and Thread repeater.
 
 We pulled the motion sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
@@ -21,7 +21,7 @@ We pulled the motion sensors on Amazon whose listings name Thread and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1127 | 82 | Best Overall |
+| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.6 | 1127 | 82 | Best Overall |
 | 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.5 | 698 | 74 |  |
 | 3 | [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1) | $21.99 | 3.7 | 56 | 73 | Best Budget |
 | 4 | [mirsz Matter Motion Sensor (PIR)](https://www.amazon.com/dp/B0H9RV4BL4?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 28 | 65 |  |
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $39.99, 3.6 stars from 1127 Amazon reviews, score 82. 3K+ bought in past month.
+Price $49.99, 3.6 stars from 1127 Amazon reviews, score 82. 3K+ bought in past month.
 
 Knows you're still in the room, not just that you walked in, without a power cord.
 
@@ -48,7 +48,7 @@ Pros:
 Cons:
 
 - 3.6 stars
-- $39.99
+- $49.99
 - Some features need an Aqara hub
 
 Specs: type: Presence sensor, battery; sensing: mmWave presence, PIR motion, and more (5-in-1); power: Battery; extras: Thread or Zigbee
@@ -184,6 +184,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: New Best Budget: THIRDREALITY Smart Night Light-T. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

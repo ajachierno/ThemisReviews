@@ -2,7 +2,7 @@
 
 Wire-free and boundary-wire robot mowers with app control, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Robot lawn mowers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-mowers.html  
 Data (JSON): https://themisreviews.com/wifi-robot-mowers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-robot-mowers.csv
 
 ## Quick answer
 
-Our top pick is the HOOKII Neomow X SE at $899.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the HOOKII Neomow X SE at $999.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $899.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $899.
+- Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $999.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $999.00.
 
 We pulled the robot lawn mowers on Amazon and scored them on rating, review volume, and features: wire-free navigation, lawn size, and all-wheel drive.
 
@@ -20,7 +20,7 @@ We pulled the robot lawn mowers on Amazon and scored them on rating, review volu
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $899.00 | 4.6 | 10 | 74 | Best Overall |
+| 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $999.00 | 4.6 | 10 | 74 | Best Overall |
 | 2 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 84 | 63 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -29,9 +29,9 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Neomow X SE 360° 3D LiDAR Navigation Robot Lawn Mower for 0.75 Acre
 
-Price $899.00, 4.6 stars from 10 Amazon reviews, score 74. 50+ bought in past month.
+Price $999.00, 4.6 stars from 10 Amazon reviews, score 74. 50+ bought in past month.
 
-LiDAR and three-quarter-acre coverage for $899.
+LiDAR and three-quarter-acre coverage for $999.00.
 
 Pros:
 
@@ -91,6 +91,7 @@ Robot mowers have lift and obstacle sensors and stop the blades, but keep kids a
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Roborock RockMow X115H.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

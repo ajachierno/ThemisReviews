@@ -2,7 +2,7 @@
 
 Every Pico remote and Pico kit we found on Amazon, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Lutron Clear Connect; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Lutron Clear Connect; product type: Buttons and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-pico-remotes.html  
 Data (JSON): https://themisreviews.com/lutron-pico-remotes.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/lutron-pico-remotes.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Pico wall-mounting kit at $38.75, rated 4.9 stars from 418 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Lutron Pico wall-mounting kit at $38.75, rated 4.9 stars from 418 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Lutron Pico wall-mounting kit](https://www.amazon.com/dp/B00JR202JQ?tag=themisreviews-20&linkCode=ll1), $38.75, 4.9 stars (418 reviews). Everything to put a Pico on the wall as a wireless 3-way switch.
 - Best Wall Kit: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,078 reviews). A dimmer and Pico together for a 3-way setup without new wiring.
 - Best Starter Kit: [Lutron Caseta lamp dimmer kit](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1), $54.95, 4.7 stars (1,832 reviews). A plug-in lamp dimmer and Pico, so a lamp gets a switch by the door.
-- Skip: Lutron Pico 3-button (higher-priced listing). This listing has the same title and bullets as the $24.95 Pico, but costs $53.28 and never says how many are in the box.
+- Skip: Lutron Pico 3-button (higher-priced listing). This listing has the same title and bullets as the $24.95 Pico, but costs $53.25 and never says how many are in the box.
 
 We pulled the Lutron Pico remotes selling on Amazon and scored them on rating, review volume, and what's included, like wall brackets and pedestals.
 
@@ -284,10 +284,10 @@ Lutron Pico Remote for Caseta Smart Dimmer Switch, 3-Button Control
 
 Why we flag it: Same Pico, about double the price
 
-This listing has the same title and bullets as the $24.95 Pico, but costs $53.28 and never says how many are in the box.
+This listing has the same title and bullets as the $24.95 Pico, but costs $53.25 and never says how many are in the box.
 
 - Identical title and bullets to the $24.95 3-button Pico listing.
-- $53.28 at capture time, more than double the single Pico.
+- $53.25 at capture time, more than double the single Pico.
 - No pack quantity is stated, so you can't tell whether you get one remote or two.
 
 Amazon listing: https://www.amazon.com/dp/B00K1Y8S4U?tag=themisreviews-20&linkCode=ll1
@@ -308,6 +308,7 @@ Lutron rates the coin cell at up to 10 years of typical use.
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

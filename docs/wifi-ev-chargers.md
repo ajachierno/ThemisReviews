@@ -2,7 +2,7 @@
 
 Wi-Fi home EV chargers with scheduling and charging history, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ev-chargers.html  
 Data (JSON): https://themisreviews.com/wifi-ev-chargers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ev-chargers.csv
 
 ## Quick answer
 
-Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 267 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 267 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $399.99, 4.6 stars (267 reviews). 48 A with power sharing, so two chargers can run on one breaker.
 - Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $229.99, 4.6 stars (1,400 reviews). A cheap plug-in charger with app scheduling and a touch screen.
@@ -30,7 +30,7 @@ We pulled the Level 2 home EV chargers on Amazon and scored them on rating, revi
 | 7 | [Grasside 48 A hardwired](https://www.amazon.com/dp/B0H5CKVDWK?tag=themisreviews-20&linkCode=ll1) | $309.96 | 4.6 | 58 | 82 |  |
 | 8 | [EVPOVO 32 A portable](https://www.amazon.com/dp/B0G4PHH62N?tag=themisreviews-20&linkCode=ll1) | $143.99 | 4.7 | 65 | 81 |  |
 | 9 | [Lectron 40 A portable (Wi-Fi version)](https://www.amazon.com/dp/B0DQDFHTNJ?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.5 | 101 | 78 |  |
-| 10 | [Autel 50 A hardwired](https://www.amazon.com/dp/B0BW9DCRSG?tag=themisreviews-20&linkCode=ll1) | $422.10 | 5.0 | 11 | 73 |  |
+| 10 | [Autel 50 A hardwired](https://www.amazon.com/dp/B0BW9DCRSG?tag=themisreviews-20&linkCode=ll1) | $499.00 | 5.0 | 11 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -266,7 +266,7 @@ Review: https://themisreviews.com/wifi-ev-chargers.html#B0DQDFHTNJ
 
 Autel 50A Level 2 EV Charger, 240V Hardwired, 25ft Cable
 
-Price $422.10, 5.0 stars from 11 Amazon reviews, score 73.
+Price $499.00, 5.0 stars from 11 Amazon reviews, score 73.
 
 A 50 A charger that schedules itself around time-of-use rates.
 
@@ -279,7 +279,7 @@ Pros:
 Cons:
 
 - Only 11 reviews on this listing
-- $422.10
+- $499.00
 - Needs an electrician
 
 Specs: power: 50 A; install: Hardwired, 25 ft cable; app: Autel Charge
@@ -303,6 +303,7 @@ Scheduling for cheap off-peak electricity, charging history, and sometimes utili
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

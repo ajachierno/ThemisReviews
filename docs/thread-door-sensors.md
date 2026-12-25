@@ -2,7 +2,7 @@
 
 Thread contact sensors that work through Matter with every major smart home system, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Thread; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Thread; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-door-sensors.html  
 Data (JSON): https://themisreviews.com/thread-door-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Eve Door & Window (Matter) at $29.95, rated 4.1 stars from 155 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Eve Door & Window (Matter) at $36.00, rated 4.1 stars from 155 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $29.95, 4.1 stars (155 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
+- Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $36.00, 4.1 stars (155 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
 - Best Budget: [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1), $25.49, 3.2 stars (160 reviews). One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
 
 We pulled the door and window sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
@@ -22,7 +22,7 @@ We pulled the door and window sensors on Amazon whose listings name Thread and s
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $25.49 | 3.2 | 160 | 78 | Best Budget |
-| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $29.95 | 4.1 | 155 | 73 | Best Overall |
+| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $36.00 | 4.1 | 155 | 73 | Best Overall |
 | 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1180 | 70 |  |
 | 4 | [arre Contact Sensor (Matter over Thread)](https://www.amazon.com/dp/B0DR3C9D17?tag=themisreviews-20&linkCode=ll1) | $29.99 | 2.9 | 21 | 51 |  |
 
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/thread-door-sensors.html#B0G6ZH853W
 
 Eve Door & Window (Matter) Smart Contact Sensor, Matter over Thread, Apple Home, Alexa, Google Home, SmartThings
 
-Price $29.95, 4.1 stars from 155 Amazon reviews, score 73. 200+ bought in past month.
+Price $36.00, 4.1 stars from 155 Amazon reviews, score 73. 200+ bought in past month.
 
 Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
 
@@ -75,7 +75,7 @@ Cons:
 
 - Sold by a third party
 - Contact only
-- $29.95
+- $36.00
 
 Specs: type: Contact sensor; sensing: Open and closed; power: Not stated in bullets; extras: Works with all major platforms
 
@@ -156,6 +156,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

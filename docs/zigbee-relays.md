@@ -2,7 +2,7 @@
 
 Zigbee relays that make any switch or appliance smart, ranked.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-relays.html  
 Data (JSON): https://themisreviews.com/zigbee-relays.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-relays.csv
 
 ## Quick answer
 
-Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 217 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1), $23.90, 4.3 stars (217 reviews). Four dry-contact channels for gates, shutters, and blinds, with three operating modes.
 - Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.4 stars (313 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
-- Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,040 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
-- Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $27.99, 4.5 stars (121 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
+- Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,060 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
+- Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $31.99, 4.5 stars (121 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
 
 We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, dry contacts, and no-neutral options.
 
@@ -24,11 +24,11 @@ We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1) | $23.90 | 4.3 | 217 | 87 | Best Overall |
-| 2 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1040 | 85 | Best With Power Metering |
+| 2 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1060 | 85 | Best With Power Metering |
 | 3 | [Mic Technology 1-channel dry contact relay](https://www.amazon.com/dp/B08X218VMR?tag=themisreviews-20&linkCode=ll1) | $16.90 | 4.4 | 492 | 81 |  |
-| 4 | [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 121 | 81 | Best Multi-Channel |
+| 4 | [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.5 | 121 | 81 | Best Multi-Channel |
 | 5 | [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.4 | 313 | 76 | Best Budget |
-| 6 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 59 | 74 |  |
+| 6 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 61 | 74 |  |
 | 7 | [SONOFF ZBMINIL2 no-neutral (2-pack)](https://www.amazon.com/dp/B0BYNRF8GV?tag=themisreviews-20&linkCode=ll1) | $29.90 | 4.2 | 1069 | 73 |  |
 | 8 | [SONOFF ZBMINIR2 (4-pack)](https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1) | $45.90 | 4.6 | 1792 | 71 |  |
 | 9 | [SONOFF MINI ONE (MINI-ZB1GS)](https://www.amazon.com/dp/B0HCZD5HS4?tag=themisreviews-20&linkCode=ll1) | $17.01 | 4.6 | 121 | 71 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B091GS6J5W
 
 Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel
 
-Price $38.99, 4.6 stars from 1040 Amazon reviews, score 85. 100+ bought in past month.
+Price $38.99, 4.6 stars from 1060 Amazon reviews, score 85. 100+ bought in past month.
 
 Two metered channels on any of three radios, for lights, shades, or appliances.
 
@@ -76,7 +76,7 @@ Pros:
 
 - Power metering per channel
 - Zigbee, Wi-Fi, or Matter
-- 4.6 stars from 1,040 reviews
+- 4.6 stars from 1,060 reviews
 
 Cons:
 
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B08X218VMR
 
 Aqara Dual Relay Module T2, Requires a Neutral Line and Aqara Zigbee3.0 Hub
 
-Price $27.99, 4.5 stars from 121 Amazon reviews, score 81. 200+ bought in past month.
+Price $31.99, 4.5 stars from 121 Amazon reviews, score 81. 200+ bought in past month.
 
 A two-channel Aqara relay that can run tubular shade motors with interlock.
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B0GXZWRZXX
 
 Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact
 
-Price $27.99, 4.5 stars from 59 Amazon reviews, score 74. 2K+ bought in past month.
+Price $27.99, 4.5 stars from 61 Amazon reviews, score 74. 2K+ bought in past month.
 
 A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.
 
@@ -190,7 +190,7 @@ Pros:
 Cons:
 
 - No power metering
-- Only 59 reviews on this UL listing
+- Only 61 reviews on this UL listing
 - Neutral requirement isn't stated
 
 Specs: channels: 1; rating: 15 A dry contact; extras: Wi-Fi + Zigbee + Matter; neutral: Not stated in bullets
@@ -295,6 +295,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

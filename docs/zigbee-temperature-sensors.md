@@ -2,7 +2,7 @@
 
 Cheap Zigbee climate sensors for every room, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 25, 2026).
 
 - Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (958 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
 - Best Budget: [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1), $15.90, 4.3 stars (3,676 reviews). An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.
@@ -26,12 +26,12 @@ We pulled the Zigbee temperature and humidity sensors selling on Amazon and scor
 | 2 | [SONOFF SNZB-02UL (E-Ink)](https://www.amazon.com/dp/B0HGQXF2W1?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.4 | 275 | 95 |  |
 | 3 | [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.3 | 3676 | 89 | Best Budget |
 | 4 | [SONOFF SNZB-02WD](https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.3 | 701 | 89 |  |
-| 5 | [SONOFF SNZB-02LD (probe)](https://www.amazon.com/dp/B0FCG8N5NC?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.1 | 1246 | 87 |  |
+| 5 | [SONOFF SNZB-02LD (probe)](https://www.amazon.com/dp/B0FCG8N5NC?tag=themisreviews-20&linkCode=ll1) | $26.54 | 4.1 | 1246 | 87 |  |
 | 6 | [SONOFF SNZB-02M AirGuard TH Pressure](https://www.amazon.com/dp/B0H5Q5C76J?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.0 | 317 | 84 |  |
 | 7 | [THIRDREALITY Temperature and Humidity Sensor (LCD)](https://www.amazon.com/dp/B0BF9W3WMK?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.2 | 472 | 83 |  |
 | 8 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 152 | 81 |  |
 | 9 | [THIRDREALITY Temperature and Humidity Sensor Lite](https://www.amazon.com/dp/B0D2NVJTS3?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.2 | 537 | 80 |  |
-| 10 | [Aqara Temperature and Humidity Sensor](https://www.amazon.com/dp/B07D37FKGY?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.2 | 6759 | 73 |  |
+| 10 | [Aqara Temperature and Humidity Sensor](https://www.amazon.com/dp/B07D37FKGY?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 6759 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/zigbee-temperature-sensors.html#B0FCG88WW6
 
 SONOFF SNZB-02LD Zigbee Waterproof Temperature Sensor with 1.5 m Stainless Steel Probe, LCD
 
-Price $19.90, 4.1 stars from 1246 Amazon reviews, score 87. 1K+ bought in past month.
+Price $26.54, 4.1 stars from 1246 Amazon reviews, score 87. 1K+ bought in past month.
 
 A probe sensor for fridges, freezers, pools, and ducts that a room sensor can't reach.
 
@@ -288,7 +288,7 @@ Review: https://themisreviews.com/zigbee-temperature-sensors.html#B0D2NVJTS3
 
 Aqara Zigbee Temperature and Humidity Sensor 1 Pack, Thermometer Hygrometer
 
-Price $16.99, 4.2 stars from 6759 Amazon reviews, score 73. 500+ bought in past month.
+Price $19.99, 4.2 stars from 6759 Amazon reviews, score 73. 500+ bought in past month.
 
 The most-reviewed sensor here: tiny, with air pressure too, for homes that already run an Aqara hub.
 
@@ -345,6 +345,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

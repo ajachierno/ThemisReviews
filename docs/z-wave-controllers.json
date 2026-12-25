@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-24",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-25",
+ "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-25",
+  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 25, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -63,7 +63,7 @@
     "name": "Hubitat Elevation C-8 Pro",
     "price": 209.95,
     "rating": 3.9,
-    "reviews_count": 424,
+    "reviews_count": 426,
     "reason": "A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.",
     "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
    }
@@ -92,7 +92,7 @@
    "asin": "B0CR4G1G8M",
    "name": "Hubitat Elevation C-8 Pro",
    "price": 209.95,
-   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 424 reviews, $209.95.",
+   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 426 reviews, $209.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 209.95,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 424,
+   "reviews_count": 426,
    "score": 86,
    "awards": [
     "Best Multi-Radio"
@@ -379,6 +379,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-25",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

@@ -2,7 +2,7 @@
 
 Matter-over-Thread shade motors and motorized shades, ranked.
 
-Data captured 2026-12-23 from Amazon listings; protocol: Thread; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-25 from Amazon listings; protocol: Thread; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-blinds.html  
 Data (JSON): https://themisreviews.com/thread-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-blinds.csv
 
 ## Quick answer
 
-Our top pick is the Eve MotionBlinds Upgrade Kit at $179.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 23, 2026).
+Our top pick is the Eve MotionBlinds Upgrade Kit at $219.95, rated 4.4 stars from 47 Amazon reviews (prices checked Dec 25, 2026).
 
-- Best Overall: [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1), $179.95, 4.4 stars (47 reviews). The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.
+- Best Overall: [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1), $219.95, 4.4 stars (47 reviews). The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.
 - Best Budget Kit: [TeFei Matter blinds motor kit (Home Assistant)](https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1), $112.28, 4.3 stars (9 reviews). TeFei's kit that also names Home Assistant, with a remote and an optional 5 V power supply.
 - Best Complete Shade: [SmartWings Motorized roller shade (70% blackout)](https://www.amazon.com/dp/B09M9PZJWT?tag=themisreviews-20&linkCode=ll1), $169.99, 4.3 stars (27 reviews). SmartWings' semi-blackout shade, sold by SmartWings directly, in multiple fabrics.
 - Skip: Blindsmart Matter Thread blinds motor. The listing says the motor needs "AT LEAST ONE REMOTE" to set its limits, but never says a remote is included.
@@ -25,7 +25,7 @@ Thread blinds are new, so most have few reviews. We scored the Matter-over-Threa
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SmartWings Motorized roller shade (70% blackout)](https://www.amazon.com/dp/B09M9PZJWT?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.3 | 27 | 79 | Best Complete Shade |
 | 2 | [SmartWings Light filtering roller shade](https://www.amazon.com/dp/B0B4DK18Z3?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 14 | 78 |  |
-| 3 | [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1) | $179.95 | 4.4 | 47 | 71 | Best Overall |
+| 3 | [Eve MotionBlinds Upgrade Kit](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1) | $219.95 | 4.4 | 47 | 71 | Best Overall |
 | 4 | [TeFei Matter roller shade motor kit](https://www.amazon.com/dp/B0FG2C8W67?tag=themisreviews-20&linkCode=ll1) | $112.88 | 4.4 | 14 | 71 |  |
 | 5 | [SmartWings Blackout roller shade](https://www.amazon.com/dp/B0G2B2WZ7L?tag=themisreviews-20&linkCode=ll1) | $169.99 | 5.0 | 1 | 68 |  |
 | 6 | [TeFei Matter blinds motor kit (Home Assistant)](https://www.amazon.com/dp/B0F42GMH45?tag=themisreviews-20&linkCode=ll1) | $112.28 | 4.3 | 9 | 67 | Best Budget Kit |
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/thread-blinds.html#B0B4DK18Z3
 
 Eve Motionblinds Upgrade Kit for Roller Blinds (Matter)
 
-Price $179.95, 4.4 stars from 47 Amazon reviews, score 71.
+Price $219.95, 4.4 stars from 47 Amazon reviews, score 71.
 
 The most trusted retrofit motor: local Matter control with no cloud, sold by Amazon.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- $179.95
+- $219.95
 - No remote listed
 - Power details aren't in the bullets
 
@@ -283,6 +283,7 @@ Most use a built-in rechargeable battery charged over USB-C or by an optional so
 
 ## What changed
 
+- 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.
