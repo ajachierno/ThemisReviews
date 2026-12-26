@@ -1,0 +1,59 @@
+{
+ "slug": "iguana-vacation",
+ "title": "Esteban's Basement Hawaii",
+ "platform": "Google Home",
+ "checked": "2026-12-25",
+ "hook": "Esteban the iguana wants Hawaii. He has a basement. Walking onto a beach towel now sets the heat to 80, puts ocean ripples on the wall and starts a sea breeze. It takes $459.96 of smart home gear (plus a Google home hub) to go on vacation without leaving the house.",
+ "extra": "Props not included: one beach towel, one cardboard palm tree, one paper lei, one pair of sunglasses, one postcard, one iguana.",
+ "total": 459.96,
+ "devices": [
+  {
+   "label": "Aqara FP300",
+   "role": "trigger",
+   "price": 49.99,
+   "asin": "B0FG2MD3YP",
+   "review": "matter-presence-sensors"
+  },
+  {
+   "label": "Nest Thermostat",
+   "role": "action",
+   "price": 99.99,
+   "asin": "B08HRWWCTR",
+   "review": "matter-thermostats"
+  },
+  {
+   "label": "Govee Uplighter",
+   "role": "action",
+   "price": 169.99,
+   "asin": "B0F3NZ12GL",
+   "review": "matter-lamps"
+  },
+  {
+   "label": "Linkind Ceiling Fan",
+   "role": "payoff",
+   "price": 139.99,
+   "asin": "B0GR3WJL89",
+   "review": "matter-ceiling-fans"
+  }
+ ],
+ "needs": [
+  "a Google home hub that is also a Thread border router (Nest Hub 2nd gen, Nest Hub Max, Nest Wifi Pro or Google TV Streamer): the Aqara FP300 is Matter over Thread. Check stock: the Google Store showed the Nest Hub (2nd gen) at $99.99 but out of stock on 2026-12-25",
+  "the Aqara FP300 added to Google Home over Matter in its Thread mode, and the Govee Uplighter and Linkind fan added over Matter (both Wi-Fi)",
+  "the Google Nest Thermostat set up in the Google Home app, in Heat mode",
+  "the Linkind fan is a hardwired ceiling fan: hire an electrician if you are not comfortable with mains wiring"
+ ],
+ "rules": [
+  "Google Home automation, starter: the FP300 detects occupancy.",
+  "Wait 5 seconds, then set the Nest Thermostat to Heat, 80 degrees.",
+  "Wait 3 seconds, then turn on the Govee Uplighter (it keeps the colour you set in the Govee app; if you want Google to set blue, add the colour step in the script editor).",
+  "Wait 3 seconds, then turn on the Linkind ceiling fan."
+ ],
+ "caveats": [
+  "The ripple is built into the lamp: a patterned lens and a rotating disc in the top section. Google Home turns the lamp on and off and sets brightness and colour; it cannot pick the lamp's zones or effects, and Govee does not say which zone comes on over Matter.",
+  "The FP300 senses presence even when you sit still, but its sensitivity and absence delay can only be tuned in the Aqara Home app or Home Assistant, not in Google Home.",
+  "Google lists Matter fans, lights, occupancy sensors and thermostat actions as supported. We did not test this exact set of devices together.",
+  "Heating a basement to 80 costs real money. Esteban is a cartoon; your gas bill is not."
+ ],
+ "timing": "The waits in the video are the ones in the automation: 5 seconds before the thermostat, then 3 seconds between each step. The room itself does not reach 80 degrees in 5 seconds; the thermostat only changes its target.",
+ "video": "https://www.youtube.com/shorts/kPLlAbxB-wI"
+}
