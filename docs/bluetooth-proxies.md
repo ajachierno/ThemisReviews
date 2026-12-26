@@ -95,13 +95,13 @@ M5Stack Official ATOMS3 Lite ESP32S3 Dev Kit
 
 Price $15.99, 4.9 stars from 58 Amazon reviews, score 78. 500+ bought in past month.
 
-The newer ESP58-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.
+The newer ESP32-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.
 
 Works with: Home Assistant
 
 Pros:
 
-- ESP58-S3 with 8 MB flash
+- ESP32-S3 with 8 MB flash
 - Cased, with an IR LED and RGB LED
 - 4.9 stars, sold by M5Stack
 

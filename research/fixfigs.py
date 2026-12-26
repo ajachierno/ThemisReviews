@@ -56,7 +56,9 @@ for line in out.splitlines():
         if lit in seg:
             # Only replace the figure as a whole token: "9" must not touch the "9" in "$14.99",
             # and "23" must not rewrite "$23.99" (both happened on the 10-27 price pass).
-            pat = r"(?<![\d$.,])" + re.escape(old) + r"(?![\d]|[.,]\d)"
+            # A figure glued to letters is part of a model or chip name ("ESP32-S3" became
+            # "ESP54-S3", then "ESP58-S3", as a review count moved 32 -> 54 -> 58; fixed 2026-12-26).
+            pat = r"(?<![\w$.,])" + re.escape(old) + r"(?![\dA-Za-z]|[.,]\d)"
             fixed_lit, cnt = re.subn(pat, lambda _m: newv, lit, count=1)
             if not cnt:
                 continue
