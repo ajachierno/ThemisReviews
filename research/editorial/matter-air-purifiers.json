@@ -29,8 +29,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Multi-Purpose", "kind": "special", "rule": {"type": "feature", "key": "extras"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Multi-Purpose",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "extras"
+      }
+    }
   ],
   "products": [
     {
@@ -67,42 +80,6 @@
         "4.5 stars",
         "2.4 GHz Wi-Fi",
         "Plain design"
-      ]
-    },
-    {
-      "asin": "B0DG5S291H",
-      "name": "SwitchBot Air Purifier Table for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode",
-      "brand": "SwitchBot",
-      "model": "Air Purifier Table",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "coverage": "Up to 3,620 sq. ft.",
-        "filter": "HEPA, washable pre-filter",
-        "app": "SwitchBot"
-      },
-      "features": {
-        "large": true,
-        "extras": true,
-        "rating": true
-      },
-      "verdict": "Same purifier, built into a side table with a lamp and wireless charger.",
-      "pros": [
-        "Wireless charger (15 W Android, 7.5 W iPhone)",
-        "RGB light",
-        "Matter"
-      ],
-      "cons": [
-        "$161.99",
-        "Only 361 reviews",
-        "Big footprint"
       ]
     },
     {

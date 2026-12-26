@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Air purifiers",
- "data_captured": "2026-12-25",
- "updated": "2026-12-23",
+ "data_captured": "2026-12-26",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,18 +33,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the SwitchBot Air Purifier Table at $161.99, rated 4.4 stars from 361 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the SwitchBot Air Purifier at $80.99, rated 4.5 stars from 765 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0DG5S291H",
-    "name": "SwitchBot Air Purifier Table",
-    "price": 161.99,
-    "rating": 4.4,
-    "reviews_count": 361,
-    "reason": "Same purifier, built into a side table with a lamp and wireless charger.",
-    "amazon_url": "https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0DG5QLWP6",
+    "name": "SwitchBot Air Purifier",
+    "price": 80.99,
+    "rating": 4.5,
+    "reviews_count": 765,
+    "reason": "The Matter purifier to get: native in Apple Home, Alexa, and Google.",
+    "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -52,72 +52,17 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0DG5S291H",
-   "name": "SwitchBot Air Purifier Table",
-   "price": 161.99,
-   "why": "Highest score on the page (95): 4.4 stars from 361 reviews, $161.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DG5QLWP6",
+   "name": "SwitchBot Air Purifier",
+   "price": 80.99,
+   "why": "Highest score on the page (88): 4.5 stars from 765 reviews, $80.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
-   "asin": "B0DG5S291H",
-   "name": "SwitchBot Air Purifier Table for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode",
-   "brand": "SwitchBot",
-   "model": "Air Purifier Table",
-   "price": 161.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 361,
-   "score": 95,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "Same purifier, built into a side table with a lamp and wireless charger.",
-   "pros": [
-    "Wireless charger (15 W Android, 7.5 W iPhone)",
-    "RGB light",
-    "Matter"
-   ],
-   "cons": [
-    "$161.99",
-    "Only 361 reviews",
-    "Big footprint"
-   ],
-   "specs": {
-    "coverage": "Up to 3,620 sq. ft.",
-    "filter": "HEPA, washable pre-filter",
-    "app": "SwitchBot"
-   },
-   "features": {
-    "large": true,
-    "extras": true,
-    "rating": true
-   },
-   "image": "https://m.media-amazon.com/images/I/7131Gz1SmoL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DG5S291H?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-air-purifiers.html#B0DG5S291H"
-  },
-  {
-   "rank": 2,
    "asin": "B0DG5QLWP6",
    "name": "SwitchBot Air Purifier for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode",
    "brand": "SwitchBot",
@@ -125,9 +70,11 @@
    "price": 80.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 764,
+   "reviews_count": 765,
    "score": 88,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -170,7 +117,7 @@
    "page_url": "https://themisreviews.com/matter-air-purifiers.html#B0DG5QLWP6"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0FNR95V9T",
    "name": "Matter Certified Air Purifier with H13 Filter, 1937 ft² Large Room",
    "brand": "xCREAS",
@@ -239,6 +186,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Dropped SwitchBot Air Purifier Table.",
+    "New Best Overall: SwitchBot Air Purifier.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-23",
    "notes": [
