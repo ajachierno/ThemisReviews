@@ -146,7 +146,7 @@ SwitchBot Curtain 3 U Rail, Bluetooth Automatic Curtain Opener, Add SwitchBot Hu
 
 Price $89.99, 4.4 stars from 546 Amazon reviews, score 70. 100+ bought in past month.
 
-SwitchBot's best-rated curtain opener, with a sub-25 dB silent mode.
+A 4.4-star SwitchBot curtain opener for U rails, with a sub-25 dB silent mode.
 
 Works with: Amazon Alexa, Google Home, Apple Home, SmartThings, Home Assistant (SwitchBot app)
 

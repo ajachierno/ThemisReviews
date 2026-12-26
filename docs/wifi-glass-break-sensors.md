@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-glass-break-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 93 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Xinji WiFi Window Vibration Alarm at $20.99, rated 3.8 stars from 94 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1), $20.99, 3.8 stars (93 reviews). A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.
-- Best Budget: [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1), $11.99, 3.7 stars (210 reviews). The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.
+- Best Overall: [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1), $20.99, 3.8 stars (94 reviews). A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.
+- Best Budget: [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1), $11.99, 3.7 stars (214 reviews). The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.
 - Best Acoustic Sensor: [Feit Electric Wi-Fi Glass Break Sensor](https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1), $35.68, 3.8 stars (5 reviews). The only Wi-Fi sensor here that listens for breaking glass, so one unit can cover a room instead of one pane.
 - Skip: Xinji Group Smart Vibration Sensor (reseller listing). This listing shares its title, bullets and ratings with the SENCKIT sensor above but costs $46.99 instead of $11.99.
 
@@ -23,11 +23,11 @@ We pulled the Wi-Fi glass break and window vibration sensors on Amazon and score
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1) | $20.99 | 3.8 | 93 | 77 | Best Overall |
-| 2 | [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1) | $11.99 | 3.7 | 210 | 70 | Best Budget |
+| 1 | [Xinji WiFi Window Vibration Alarm](https://www.amazon.com/dp/B09NDC39TB?tag=themisreviews-20&linkCode=ll1) | $20.99 | 3.8 | 94 | 77 | Best Overall |
+| 2 | [SENCKIT Smart Vibration Sensor](https://www.amazon.com/dp/B0DYMH829Y?tag=themisreviews-20&linkCode=ll1) | $11.99 | 3.7 | 214 | 70 | Best Budget |
 | 3 | [Evernary WiFi Window Alarm (2-pack)](https://www.amazon.com/dp/B09WYWS6QK?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.0 | 27 | 67 |  |
 | 4 | [Evernary WiFi Window Alarm (4-pack)](https://www.amazon.com/dp/B0CQ52FK81?tag=themisreviews-20&linkCode=ll1) | $53.89 | 4.0 | 27 | 67 |  |
-| 5 | [Chatthen WiFi Vibration Sensor](https://www.amazon.com/dp/B0DYD2C9GQ?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 23 | 62 |  |
+| 5 | [Chatthen WiFi Vibration Sensor](https://www.amazon.com/dp/B0DYD2C9GQ?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 24 | 61 |  |
 | 6 | [Feit Electric Wi-Fi Glass Break Sensor](https://www.amazon.com/dp/B0CC9J4QRK?tag=themisreviews-20&linkCode=ll1) | $35.68 | 3.8 | 5 | 58 | Best Acoustic Sensor |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Xinji WiFi Door and Window Alarm, Vibration Sensor with 130dB Alarm and App Alerts, Works with Alexa and Google Home
 
-Price $20.99, 3.8 stars from 93 Amazon reviews, score 77.
+Price $20.99, 3.8 stars from 94 Amazon reviews, score 77.
 
 A loud siren on the glass plus app alerts, and the listing names Alexa and Google Home.
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-glass-break-sensors.html#B09NDC39TB
 
 SENCKIT Smart Vibration Sensor, Wi-Fi Glass Break Detector with App Alerts and Adjustable Sensitivity
 
-Price $11.99, 3.7 stars from 210 Amazon reviews, score 70.
+Price $11.99, 3.7 stars from 214 Amazon reviews, score 70.
 
 The cheapest way to get a phone alert when someone hits a window; pair it with a Tuya siren for noise.
 
@@ -138,19 +138,19 @@ Review: https://themisreviews.com/wifi-glass-break-sensors.html#B0CQ52FK81
 
 Chatthen WiFi Vibration Sensor, Tuya Smart Window Alarm Sensor with Adjustable Sensitivity
 
-Price $14.99, 4.2 stars from 23 Amazon reviews, score 62. 50+ bought in past month.
+Price $14.99, 4.1 stars from 24 Amazon reviews, score 61.
 
 Best-rated of the Tuya vibration sensors, but it has far fewer ratings than the rest.
 
 Pros:
 
-- 4.2 stars
+- 4.1 stars
 - Can trigger Tuya lights and cameras
 - Batteries included
 
 Cons:
 
-- Only 23 ratings
+- Only 24 ratings
 - No built-in alarm
 - Feels knocks, can't hear breaking glass
 
@@ -194,7 +194,7 @@ Why we flag it: Same sensor as the SENCKIT pick, about three times the price
 
 This listing shares its title, bullets and ratings with the SENCKIT sensor above but costs $46.99 instead of $11.99.
 
-- Title, bullets and the 210 ratings match the SENCKIT listing word for word.
+- Title, bullets and the 214 ratings match the SENCKIT listing word for word.
 - It costs $46.99; the SENCKIT listing sells the same sensor for $11.99.
 - The listing showed only 6 left in stock when we checked.
 

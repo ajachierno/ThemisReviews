@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-25",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-26",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 299 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 299 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -218,7 +218,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 149,
+   "reviews_count": 163,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -243,7 +243,7 @@
     "4.4 stars, 400+ bought in the past month"
    ],
    "cons": [
-    "Only 149 reviews",
+    "Only 163 reviews",
     "Battery life isn't in the bullets",
     "$26.99"
    ],
@@ -271,7 +271,7 @@
    "price": 16.5,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 988,
+   "reviews_count": 1022,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -292,7 +292,7 @@
    "pros": [
     "Retriggers in as little as 5 seconds",
     "Rated for about 3 years on a battery",
-    "988 reviews, 500+ bought in the past month"
+    "1,022 reviews, 500+ bought in the past month"
    ],
    "cons": [
     "The title says a SONOFF Zigbee Bridge is required; the bullets say any Zigbee hub",
@@ -323,7 +323,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 905,
+   "reviews_count": 912,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -341,7 +341,7 @@
    "verdict": "A long-lasting motion sensor for Aqara homes, with a 5-year battery rating.",
    "pros": [
     "Up to 5-year battery life",
-    "905 reviews, 300+ bought in the past month",
+    "912 reviews, 300+ bought in the past month",
     "Apple Home, Alexa, and Google through the Aqara hub"
    ],
    "cons": [
@@ -396,7 +396,7 @@
    "pros": [
     "Detects stationary people",
     "$17.90",
-    "558 reviews"
+    "569 reviews"
    ],
    "cons": [
     "Needs power, not a battery",
@@ -424,10 +424,10 @@
    "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
    "brand": "Aqara",
    "model": "Presence Sensor FP1E",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 527,
+   "reviews_count": 529,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -481,7 +481,7 @@
    "price": 48.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 422,
+   "reviews_count": 423,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -500,7 +500,7 @@
    "bought_last_month": "100+ bought in past month",
    "verdict": "The official SmartThings motion sensor, with the best rating here.",
    "pros": [
-    "4.6 stars from 422 reviews",
+    "4.6 stars from 423 reviews",
     "Magnetic mount",
     "Made for SmartThings, works with other Zigbee hubs"
    ],
@@ -533,7 +533,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1312,
+   "reviews_count": 1315,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -552,7 +552,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "A well-known Zigbee motion sensor that pairs straight to Echo hubs for Alexa routines.",
    "pros": [
-    "$14.99 with 1,312 reviews",
+    "$14.99 with 1,315 reviews",
     "Pairs directly with Echo devices that have Zigbee",
     "Pet friendly",
     "Lists Home Assistant, SmartThings, Hubitat, and Homey"
@@ -586,7 +586,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 146,
+   "reviews_count": 148,
    "score": 63,
    "awards": [],
    "works_with": [
@@ -612,7 +612,7 @@
    "cons": [
     "3.8 stars",
     "Power source isn't spelled out in the bullets",
-    "146 reviews"
+    "148 reviews"
    ],
    "specs": {
     "type": "Motion (not heat-based)",
@@ -646,6 +646,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

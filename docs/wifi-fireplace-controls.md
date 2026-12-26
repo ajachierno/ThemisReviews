@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-fireplace-controls.csv
 Our top pick is the Durablow SH3002D-RH at $49.46, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $49.46, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
-- Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $40.46, 4.5 stars (165 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
+- Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $40.46, 4.5 stars (167 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
 - Best with Thermostat: [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1), $44.96, 4.0 stars (199 reviews). The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
 - Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $80.96, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
 
@@ -25,9 +25,9 @@ We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's rat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1) | $49.46 | 4.3 | 59 | 81 | Best Overall |
 | 2 | [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1) | $44.96 | 4.0 | 199 | 80 | Best with Thermostat |
-| 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.5 | 165 | 76 | Best Budget |
-| 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.2 | 205 | 75 |  |
-| 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4133 | 74 |  |
+| 3 | [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.5 | 167 | 76 | Best Budget |
+| 4 | [Durablow SH3002](https://www.amazon.com/dp/B07WGK9N7J?tag=themisreviews-20&linkCode=ll1) | $40.46 | 4.2 | 206 | 75 |  |
+| 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4134 | 74 |  |
 | 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $35.96 | 4.6 | 499 | 71 |  |
 | 7 | [TV xStream Fireplace Wi-Fi Smart Switch](https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.2 | 208 | 68 |  |
 | 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $80.96 | 4.8 | 7 | 66 | Best with Blower Control |
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WHQF18C
 
 Durablow SH3001-RH Gas Fireplace Wi-Fi Smart Home Remote Control
 
-Price $40.46, 4.5 stars from 165 Amazon reviews, score 76. 100+ bought in past month.
+Price $40.46, 4.5 stars from 167 Amazon reviews, score 76. 100+ bought in past month.
 
 The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
 
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WJSYBMK
 
 Durablow SH3002 Gas Fireplace Wi-Fi Smart Home Remote Control for Millivolt Valve
 
-Price $40.46, 4.2 stars from 205 Amazon reviews, score 75. 50+ bought in past month.
+Price $40.46, 4.2 stars from 206 Amazon reviews, score 75. 50+ bought in past month.
 
 Adds a thermostat sensor and weekly schedules to Durablow's Wi-Fi box, so the fireplace can hold a room temperature.
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B07WGK9N7J
 
 BOND Bridge: Add Wi-Fi to Ceiling Fans, Fireplaces or Motorized Shades
 
-Price $129.00, 4.2 stars from 4133 Amazon reviews, score 74. 1K+ bought in past month.
+Price $129.00, 4.2 stars from 4134 Amazon reviews, score 74. 1K+ bought in past month.
 
 No wiring at all: BOND learns your fireplace's existing remote and sends its signal from the app or a voice command.
 
@@ -156,7 +156,7 @@ Pros:
 
 - No wiring at the valve
 - Also runs ceiling fans and shades
-- 4,133 reviews
+- 4,134 reviews
 
 Cons:
 
@@ -274,6 +274,7 @@ Only turn it on when someone is home to watch it. Durablow's listings tell you n
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Published with 8 picks.

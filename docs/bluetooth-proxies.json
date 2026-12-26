@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $19.99, rated 4.7 stars from 600 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $19.99, rated 4.7 stars from 601 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "ELEGOO ESP-32 dev boards (3-pack)",
     "price": 19.99,
     "rating": 4.7,
-    "reviews_count": 600,
+    "reviews_count": 601,
     "reason": "Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.",
     "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aitrip ESP-WROOM-32 board",
     "price": 16.99,
     "rating": 4.4,
-    "reviews_count": 1300,
+    "reviews_count": 1301,
     "reason": "The most-reviewed generic ESP32 board here.",
     "amazon_url": "https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "UeeKKoo ESP32-S3 PoE Ethernet board",
     "price": 30.71,
     "rating": 4.7,
-    "reviews_count": 54,
+    "reviews_count": 55,
     "reason": "An ESP32-S3 with wired Ethernet and a PoE option, so Bluetooth gets the radio to itself.",
     "amazon_url": "https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0D8T53CQ5",
    "name": "ELEGOO ESP-32 dev boards (3-pack)",
    "price": 19.99,
-   "why": "Highest score on the page (84): 4.7 stars from 600 reviews, $19.99.",
+   "why": "Highest score on the page (84): 4.7 stars from 601 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B08D5ZD528",
    "name": "Aitrip ESP-WROOM-32 board",
    "price": 16.99,
-   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,300 reviews, $16.99.",
+   "why": "Highest score (77) among the cheapest third of picks (up to $7.66 each): 4.4 stars from 1,301 reviews, $16.99.",
    "amazon_url": "https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0DKXFB7PW",
    "name": "UeeKKoo ESP32-S3 PoE Ethernet board",
    "price": 30.71,
-   "why": "Highest score of the picks that fit this award (75): 4.7 stars from 54 reviews, $30.71.",
+   "why": "Highest score of the picks that fit this award (75): 4.7 stars from 55 reviews, $30.71.",
    "amazon_url": "https://www.amazon.com/dp/B0DKXFB7PW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 600,
+   "reviews_count": 601,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -156,10 +156,10 @@
    "name": "M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey",
    "brand": "M5Stack",
    "model": "ATOM Lite",
-   "price": 15.1,
+   "price": 15.47,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 92,
+   "reviews_count": 100,
    "score": 84,
    "awards": [],
    "works_with": [
@@ -171,16 +171,16 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A tiny Bluetooth proxy that comes in a case and takes one click to flash from ESPHome.",
    "pros": [
     "24 x 24 mm with a case",
     "Supported by ESPHome's ready-made Bluetooth proxy",
-    "$15.10, 1K+ bought in the past month"
+    "$15.47, 500+ bought in the past month"
    ],
    "cons": [
     "Wi-Fi only",
-    "Only 92 reviews",
+    "Only 100 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -206,10 +206,10 @@
    "name": "M5Stack Official ATOMS3 Lite ESP32S3 Dev Kit",
    "brand": "M5Stack",
    "model": "ATOMS3 Lite",
-   "price": 14.9,
+   "price": 15.99,
    "currency": "USD",
    "rating": 4.9,
-   "reviews_count": 54,
+   "reviews_count": 58,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -222,14 +222,14 @@
     "subscription": true
    },
    "bought_last_month": "500+ bought in past month",
-   "verdict": "The newer ESP54-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
+   "verdict": "The newer ESP58-S3 Atom, with 8 MB of flash and an IR transmitter for extra projects.",
    "pros": [
-    "ESP54-S3 with 8 MB flash",
+    "ESP58-S3 with 8 MB flash",
     "Cased, with an IR LED and RGB LED",
     "4.9 stars, sold by M5Stack"
    ],
    "cons": [
-    "Only 54 reviews",
+    "Only 58 reviews",
     "Wi-Fi only",
     "Needs your own ESPHome config"
    ],
@@ -259,7 +259,7 @@
    "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1300,
+   "reviews_count": 1301,
    "score": 77,
    "awards": [
     "Best Budget"
@@ -276,7 +276,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "The most-reviewed generic ESP32 board here.",
    "pros": [
-    "1,300 reviews",
+    "1,301 reviews",
     "3K+ bought in the past month",
     "Works with generic ESP32 proxy firmware"
    ],
@@ -298,62 +298,12 @@
     "ethernet": false,
     "usb_c": false
    },
-   "image": "https://m.media-amazon.com/images/I/610bpa9nnrL._AC_SL1001_.jpg",
+   "image": "https://m.media-amazon.com/images/I/7195xuVJcXL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B08D5ZD528?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B08D5ZD528"
   },
   {
    "rank": 5,
-   "asin": "B0DRNSV5CS",
-   "name": "Seeed Studio XIAO ESP32C3 Mini Board with Wi-Fi and BLE, Pre-Soldered Headers",
-   "brand": "Seeed Studio",
-   "model": "XIAO ESP32C3 (pre-soldered)",
-   "price": 10.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 431,
-   "score": 76,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "500+ bought in past month",
-   "verdict": "The cheapest board here, with an external antenna connector for extra range.",
-   "pros": [
-    "$10.99",
-    "External antenna for 100 m range, per the listing",
-    "4.7 stars"
-   ],
-   "cons": [
-    "No case",
-    "Single-core chip",
-    "Needs your own ESPHome config"
-   ],
-   "specs": {
-    "chip": "ESP32-C3",
-    "connection": "Wi-Fi",
-    "case": false,
-    "setup": "ESPHome (custom config)",
-    "pack": "1"
-   },
-   "features": {
-    "case": false,
-    "ready_firmware": false,
-    "ethernet": false,
-    "usb_c": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51rkuTJOm3L._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DRNSV5CS?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DRNSV5CS"
-  },
-  {
-   "rank": 6,
    "asin": "B0D2NKVB34",
    "name": "Seeed Studio XIAO ESP32C6-2.4 GHz WiFi 6, Bluetooth 5.3, Zigbee, Thread (802.15.4), ESP Rain Maker, AWS IoT, Support Microsoft Azure, Smart Home",
    "brand": "Seeed Studio",
@@ -361,7 +311,7 @@
    "price": 11.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 187,
+   "reviews_count": 190,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -404,7 +354,7 @@
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0D2NKVB34"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0DSZBH9N9",
    "name": "6-Pack ESP32-DevKitC-32 Development Board, Type-C, 38-Pin",
    "brand": "XKD",
@@ -412,7 +362,7 @@
    "price": 29.96,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 91,
+   "reviews_count": 94,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -433,7 +383,7 @@
    ],
    "cons": [
     "No cases",
-    "Only 91 reviews",
+    "Only 94 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -454,7 +404,7 @@
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DSZBH9N9"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0DKXFB7PW",
    "name": "ESP32-S3 PoE Ethernet Development Board, with POE Module, 240MHz",
    "brand": "UeeKKoo",
@@ -462,7 +412,7 @@
    "price": 30.71,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 54,
+   "reviews_count": 55,
    "score": 75,
    "awards": [
     "Best Ethernet (PoE)"
@@ -487,7 +437,7 @@
    "cons": [
     "Check which of the four versions you're buying",
     "Needs your own ESPHome config",
-    "Only 54 reviews"
+    "Only 55 reviews"
    ],
    "specs": {
     "chip": "ESP32-S3",
@@ -507,7 +457,7 @@
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DKXFB7PW"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0DJ6N55FX",
    "name": "XIAO ESP32C6 3PCS Pack - 2.4GHz Wi-Fi 6, BLE 5.0, Zigbee, Matter, Thread, onboard Antenna and External Antenna Interface",
    "brand": "Seeed Studio",
@@ -515,8 +465,8 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 145,
-   "score": 73,
+   "reviews_count": 150,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant"
@@ -555,6 +505,56 @@
    "image": "https://m.media-amazon.com/images/I/51hL10Vv9EL._AC_SL1400_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DJ6N55FX?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DJ6N55FX"
+  },
+  {
+   "rank": 9,
+   "asin": "B0DRNSV5CS",
+   "name": "Seeed Studio XIAO ESP32C3 Mini Board with Wi-Fi and BLE, Pre-Soldered Headers",
+   "brand": "Seeed Studio",
+   "model": "XIAO ESP32C3 (pre-soldered)",
+   "price": 10.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 81,
+   "score": 70,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "The cheapest board here, with an external antenna connector for extra range.",
+   "pros": [
+    "$10.99",
+    "External antenna for 100 m range, per the listing",
+    "4.6 stars"
+   ],
+   "cons": [
+    "No case",
+    "Single-core chip",
+    "Needs your own ESPHome config"
+   ],
+   "specs": {
+    "chip": "ESP32-C3",
+    "connection": "Wi-Fi",
+    "case": false,
+    "setup": "ESPHome (custom config)",
+    "pack": "1"
+   },
+   "features": {
+    "case": false,
+    "ready_firmware": false,
+    "ethernet": false,
+    "usb_c": true
+   },
+   "image": "https://m.media-amazon.com/images/I/6136W+7SIIL._AC_SL1400_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DRNSV5CS?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/bluetooth-proxies.html#B0DRNSV5CS"
   },
   {
    "rank": 10,

@@ -14,7 +14,7 @@
  },
  "product_type": "Hubs and controllers",
  "data_captured": "2026-12-26",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 192 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 194 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aeotec Z-Stick 10 Pro",
     "price": 59.99,
     "rating": 4.5,
-    "reviews_count": 192,
+    "reviews_count": 194,
     "reason": "Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.",
     "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "HomeSeer SmartStick G8",
     "price": 39.95,
     "rating": 4.4,
-    "reviews_count": 101,
+    "reviews_count": 106,
     "reason": "An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.",
     "amazon_url": "https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -76,7 +76,7 @@
    "asin": "B0DV9RFSR9",
    "name": "Aeotec Z-Stick 10 Pro",
    "price": 59.99,
-   "why": "Highest score (84) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 192 reviews, $59.99.",
+   "why": "Highest score (84) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 194 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0D29Y1L5H",
    "name": "HomeSeer SmartStick G8",
    "price": 39.95,
-   "why": "Highest score (75) among picks that work with Home Assistant: 4.4 stars from 101 reviews, $39.95.",
+   "why": "Highest score (75) among picks that work with Home Assistant: 4.4 stars from 106 reviews, $39.95.",
    "amazon_url": "https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -124,7 +124,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.",
    "pros": [
     "Automations run locally on the hub",
@@ -163,7 +163,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 192,
+   "reviews_count": 194,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -269,7 +269,7 @@
    "price": 39.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 101,
+   "reviews_count": 106,
    "score": 75,
    "awards": [
     "Best for Home Assistant"
@@ -283,7 +283,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.",
    "pros": [
     "Runs mesh and Long Range devices at once",
@@ -291,7 +291,7 @@
     "Works with HomeSeer or Home Assistant"
    ],
    "cons": [
-    "Only 101 reviews",
+    "Only 106 reviews",
     "4.4 stars",
     "Not a standalone hub"
    ],
@@ -321,7 +321,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 256,
+   "reviews_count": 257,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -333,7 +333,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A dependable 700 Series stick that works on a Raspberry Pi, Windows, Mac, or Linux.",
    "pros": [
     "Works with Raspberry Pi, Windows, Mac, and Linux",
@@ -379,6 +379,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

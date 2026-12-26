@@ -14,7 +14,7 @@
  },
  "product_type": "Tank monitors",
  "data_captured": "2026-12-26",
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,889 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,905 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Mopeka Pro Check",
     "price": 65.99,
     "rating": 4.3,
-    "reviews_count": 2889,
+    "reviews_count": 2905,
     "reason": "The standard for grill and RV tanks: it reads the level through the steel.",
     "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    "asin": "B09J6MXJKT",
    "name": "Mopeka Pro Check",
    "price": 65.99,
-   "why": "Highest score on the page (80): 4.3 stars from 2,889 reviews, $65.99.",
+   "why": "Highest score on the page (80): 4.3 stars from 2,905 reviews, $65.99.",
    "amazon_url": "https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -71,7 +71,7 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 2889,
+   "reviews_count": 2905,
    "score": 80,
    "awards": [
     "Best Overall"
@@ -83,10 +83,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The standard for grill and RV tanks: it reads the level through the steel.",
    "pros": [
-    "2,889 reviews",
+    "2,905 reviews",
     "No tools to install",
     "Works with Mopeka's Wi-Fi bridge"
    ],
@@ -120,7 +120,7 @@
    "price": 72.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1040,
+   "reviews_count": 1048,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -167,8 +167,8 @@
    "price": 69.0,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 30,
-   "score": 59,
+   "reviews_count": 31,
+   "score": 60,
    "awards": [],
    "works_with": [],
    "works_with_note": "Senso4s app",
@@ -186,7 +186,7 @@
    ],
    "cons": [
     "3.7 stars",
-    "Only 30 reviews",
+    "Only 31 reviews",
     "$69"
    ],
    "specs": {
@@ -222,6 +222,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [

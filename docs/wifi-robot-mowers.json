@@ -14,7 +14,7 @@
  },
  "product_type": "Robot lawn mowers",
  "data_captured": "2026-12-26",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,15 +35,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-26",
-  "lead": "Our top pick is the HOOKII Neomow X SE at $999.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 26, 2026).",
+  "lead": "Our top pick is the HOOKII Neomow X SE at $999.00, rated 4.2 stars from 13 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0G1SCJ18P",
     "name": "HOOKII Neomow X SE",
     "price": 999.0,
-    "rating": 4.6,
-    "reviews_count": 10,
+    "rating": 4.2,
+    "reviews_count": 13,
     "reason": "LiDAR and three-quarter-acre coverage for $999.00.",
     "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    "asin": "B0G1SCJ18P",
    "name": "HOOKII Neomow X SE",
    "price": 999.0,
-   "why": "Highest score on the page (74): 4.6 stars from 10 reviews, $999.00.",
+   "why": "Highest score on the page (71): 4.2 stars from 13 reviews, $999.00.",
    "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -70,9 +70,9 @@
    "model": "Neomow X SE",
    "price": 999.0,
    "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 10,
-   "score": 74,
+   "rating": 4.2,
+   "reviews_count": 13,
+   "score": 71,
    "awards": [
     "Best Overall"
    ],
@@ -88,11 +88,11 @@
    "pros": [
     "0.75 acre",
     "3D LiDAR, no RTK station",
-    "4.6 stars"
+    "4.2 stars"
    ],
    "cons": [
-    "Only 10 reviews",
-    "Only 10 left at capture time",
+    "Only 13 reviews",
+    "Only 13 left at capture time",
     "New brand"
    ],
    "specs": {
@@ -109,52 +109,6 @@
    "image": "https://m.media-amazon.com/images/I/71Xzf1V9fzL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0G1SCJ18P"
-  },
-  {
-   "rank": 2,
-   "asin": "B0GQMG6ZJ3",
-   "name": "ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre",
-   "brand": "ECOVACS",
-   "model": "Goat O1000 RTK",
-   "price": 999.99,
-   "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 84,
-   "score": 63,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "ECOVACS app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "A quarter-acre RTK mower from ECOVACS.",
-   "pros": [
-    "$999.99",
-    "Sold by Amazon",
-    "RTK navigation"
-   ],
-   "cons": [
-    "3.8 stars",
-    "Ships in 2+ days",
-    "1/4 acre"
-   ],
-   "specs": {
-    "area": "1/4 acre",
-    "nav": "RTK",
-    "drive": "2WD"
-   },
-   "features": {
-    "big_yard": false,
-    "lidar": false,
-    "awd": false,
-    "rating": false
-   },
-   "image": "https://m.media-amazon.com/images/I/612myC1EKLL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-robot-mowers.html#B0GQMG6ZJ3"
   }
  ],
  "avoid": [],
@@ -173,6 +127,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Dropped ECOVACS Goat O1000 RTK.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

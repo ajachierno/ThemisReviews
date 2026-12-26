@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-robot-mowers.csv
 
 ## Quick answer
 
-Our top pick is the HOOKII Neomow X SE at $999.00, rated 4.6 stars from 10 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the HOOKII Neomow X SE at $999.00, rated 4.2 stars from 13 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $999.00, 4.6 stars (10 reviews). LiDAR and three-quarter-acre coverage for $999.00.
+- Best Overall: [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1), $999.00, 4.2 stars (13 reviews). LiDAR and three-quarter-acre coverage for $999.00.
 
 We pulled the robot lawn mowers on Amazon and scored them on rating, review volume, and features: wire-free navigation, lawn size, and all-wheel drive.
 
@@ -20,8 +20,7 @@ We pulled the robot lawn mowers on Amazon and scored them on rating, review volu
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $999.00 | 4.6 | 10 | 74 | Best Overall |
-| 2 | [ECOVACS Goat O1000 RTK](https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1) | $999.99 | 3.8 | 84 | 63 |  |
+| 1 | [HOOKII Neomow X SE](https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1) | $999.00 | 4.2 | 13 | 71 | Best Overall |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -29,7 +28,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Neomow X SE 360° 3D LiDAR Navigation Robot Lawn Mower for 0.75 Acre
 
-Price $999.00, 4.6 stars from 10 Amazon reviews, score 74. 50+ bought in past month.
+Price $999.00, 4.2 stars from 13 Amazon reviews, score 71. 50+ bought in past month.
 
 LiDAR and three-quarter-acre coverage for $999.00.
 
@@ -37,43 +36,18 @@ Pros:
 
 - 0.75 acre
 - 3D LiDAR, no RTK station
-- 4.6 stars
+- 4.2 stars
 
 Cons:
 
-- Only 10 reviews
-- Only 10 left at capture time
+- Only 13 reviews
+- Only 13 left at capture time
 - New brand
 
 Specs: area: Up to 0.75 acre; nav: 360° 3D LiDAR; drive: 2WD
 
 Buy on Amazon: https://www.amazon.com/dp/B0G1SCJ18P?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-robot-mowers.html#B0G1SCJ18P
-
-### 2. ECOVACS Goat O1000 RTK
-
-ECOVACS Goat O1000 RTK Care Robot Lawn Mower, RTK Navigation, 1/4 Acre
-
-Price $999.99, 3.8 stars from 84 Amazon reviews, score 63. 50+ bought in past month.
-
-A quarter-acre RTK mower from ECOVACS.
-
-Pros:
-
-- $999.99
-- Sold by Amazon
-- RTK navigation
-
-Cons:
-
-- 3.8 stars
-- Ships in 2+ days
-- 1/4 acre
-
-Specs: area: 1/4 acre; nav: RTK; drive: 2WD
-
-Buy on Amazon: https://www.amazon.com/dp/B0GQMG6ZJ3?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-robot-mowers.html#B0GQMG6ZJ3
 
 ## Buyer's guide
 
@@ -91,6 +65,7 @@ Robot mowers have lift and obstacle sensors and stop the blades, but keep kids a
 
 ## What changed
 
+- 2026-12-26: Dropped ECOVACS Goat O1000 RTK. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Roborock RockMow X115H.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

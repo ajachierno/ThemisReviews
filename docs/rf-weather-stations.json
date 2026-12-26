@@ -14,7 +14,7 @@
  },
  "product_type": "Weather stations",
  "data_captured": "2026-12-26",
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -53,7 +53,7 @@
     "name": "Newentor Color weather station",
     "price": 39.99,
     "rating": 4.3,
-    "reviews_count": 28941,
+    "reviews_count": 29818,
     "reason": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
     "amazon_url": "https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -84,7 +84,7 @@
    "asin": "B0836CM7KY",
    "name": "Newentor Color weather station",
    "price": 39.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $58.47 each): 4.3 stars from 28,941 reviews, $39.99.",
+   "why": "Highest score (79) among the cheapest third of picks (up to $58.47 each): 4.3 stars from 29,818 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -127,7 +127,7 @@
    "verdict": "A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.",
    "pros": [
     "Wind, rain, UV, and solar radiation from one array",
-    "13,221 reviews, 8K+ bought in the past month",
+    "13,227 reviews, 8K+ bought in the past month",
     "Alexa, Google Home, and IFTTT",
     "Official Home Assistant integration"
    ],
@@ -217,7 +217,7 @@
    "price": 153.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7173,
+   "reviews_count": 7183,
    "score": 83,
    "awards": [],
    "works_with": [],
@@ -227,12 +227,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "The most popular full weather station: wind, rain, and a personalized forecast on a color screen.",
    "pros": [
     "Wind speed, direction, and rainfall",
     "Color display with dimmer",
-    "7,173 reviews, sold by Amazon"
+    "7,183 reviews, sold by Amazon"
    ],
    "cons": [
     "No Wi-Fi",
@@ -265,7 +265,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 28941,
+   "reviews_count": 29818,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -280,7 +280,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
    "pros": [
-    "28,941 reviews, 10K+ bought in the past month",
+    "29,818 reviews, 10K+ bought in the past month",
     "Supports 3 sensors",
     "Always-on display with included adapter"
    ],
@@ -315,7 +315,7 @@
    "price": 33.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3177,
+   "reviews_count": 3191,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -364,7 +364,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1719,
+   "reviews_count": 1722,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -460,7 +460,7 @@
    "price": 68.91,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 22241,
+   "reviews_count": 22247,
    "score": 75,
    "awards": [],
    "works_with": [],
@@ -473,7 +473,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "A plug-in color forecast station with an atomic clock, custom high/low alerts, and dew point and heat index readings.",
    "pros": [
-    "22,241 reviews, 3K+ bought in the past month",
+    "22,247 reviews, 3K+ bought in the past month",
     "High/low alerts for temperature and humidity",
     "Atomic clock with automatic daylight saving",
     "Sold by Amazon"
@@ -509,7 +509,7 @@
    "price": 58.47,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6612,
+   "reviews_count": 6616,
    "score": 74,
    "awards": [],
    "works_with": [],
@@ -519,11 +519,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "5K+ bought in past month",
+   "bought_last_month": "4K+ bought in past month",
    "verdict": "A cheap color station with a 12-hour forecast and moon phase.",
    "pros": [
     "$58.47",
-    "6,612 reviews, sold by Amazon",
+    "6,616 reviews, sold by Amazon",
     "433 MHz stated"
    ],
    "cons": [
@@ -565,6 +565,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [
