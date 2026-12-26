@@ -13,7 +13,7 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Door and window sensors",
- "data_captured": "2026-12-25",
+ "data_captured": "2026-12-26",
  "updated": "2026-12-25",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
@@ -33,18 +33,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 92 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0G52D5CY6",
-    "name": "Shelly BLU Door/Window ZB",
-    "price": 22.99,
-    "rating": 4.6,
-    "reviews_count": 92,
-    "reason": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
-    "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B095TPSQ3S",
+    "name": "Aeotec SmartThings Multipurpose Sensor",
+    "price": 38.99,
+    "rating": 4.5,
+    "reviews_count": 369,
+    "reason": "The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.",
+    "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
@@ -68,13 +68,13 @@
    },
    {
     "label": "Best Multi-Sensor",
-    "asin": "B095TPSQ3S",
-    "name": "Aeotec SmartThings Multipurpose Sensor",
-    "price": 38.99,
-    "rating": 4.5,
-    "reviews_count": 369,
-    "reason": "The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.",
-    "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0G52D5CY6",
+    "name": "Shelly BLU Door/Window ZB",
+    "price": 22.99,
+    "rating": 4.6,
+    "reviews_count": 92,
+    "reason": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
+    "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": [
@@ -89,11 +89,11 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0G52D5CY6",
-   "name": "Shelly BLU Door/Window ZB",
-   "price": 22.99,
-   "why": "Highest score on the page (90): 4.6 stars from 92 reviews, $22.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B095TPSQ3S",
+   "name": "Aeotec SmartThings Multipurpose Sensor",
+   "price": 38.99,
+   "why": "Highest score on the page (89): 4.5 stars from 369 reviews, $38.99.",
+   "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
@@ -113,71 +113,17 @@
   },
   {
    "label": "Best Multi-Sensor",
-   "asin": "B095TPSQ3S",
-   "name": "Aeotec SmartThings Multipurpose Sensor",
-   "price": 38.99,
-   "why": "Highest score of the picks that fit this award (89): 4.5 stars from 369 reviews, $38.99.",
-   "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0G52D5CY6",
+   "name": "Shelly BLU Door/Window ZB",
+   "price": 22.99,
+   "why": "Highest score of the picks that fit this award (89): 4.6 stars from 92 reviews, $22.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
  "products": [
   {
    "rank": 1,
-   "asin": "B0G52D5CY6",
-   "name": "Shelly BLU Door/Window ZB Black, Zigbee & Bluetooth Operated Sensor",
-   "brand": "Shelly",
-   "model": "BLU Door/Window ZB",
-   "price": 22.99,
-   "currency": "USD",
-   "rating": 4.6,
-   "reviews_count": 92,
-   "score": 90,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
-   "pros": [
-    "Measures tilt angle and light level",
-    "Up to 5-year battery",
-    "Zigbee or Bluetooth"
-   ],
-   "cons": [
-    "Only 3 left in stock at capture time",
-    "92 reviews",
-    "$22.99"
-   ],
-   "specs": {
-    "hub": "Zigbee hub or Bluetooth gateway",
-    "battery": "Up to 5 years",
-    "extras": "Tilt angle, light level",
-    "pack": "1 sensor"
-   },
-   "features": {
-    "open_hub": true,
-    "tamper": false,
-    "extra_sensors": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71P8DYMFeVL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6"
-  },
-  {
-   "rank": 2,
    "asin": "B095TPSQ3S",
    "name": "Aeotec SmartThings Multipurpose Sensor - Zigbee - Door/Window & Temperature Sensor, Perfect with Aeotec Smart Home Hub",
    "brand": "Aeotec",
@@ -188,7 +134,7 @@
    "reviews_count": 369,
    "score": 89,
    "awards": [
-    "Best Multi-Sensor"
+    "Best Overall"
    ],
    "works_with": [
     "Home Assistant",
@@ -231,6 +177,60 @@
    "image": "https://m.media-amazon.com/images/I/51LxVWdZMnL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B095TPSQ3S"
+  },
+  {
+   "rank": 2,
+   "asin": "B0G52D5CY6",
+   "name": "Shelly BLU Door/Window ZB Black, Zigbee & Bluetooth Operated Sensor",
+   "brand": "Shelly",
+   "model": "BLU Door/Window ZB",
+   "price": 22.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 92,
+   "score": 89,
+   "awards": [
+    "Best Multi-Sensor"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
+   "pros": [
+    "Measures tilt angle and light level",
+    "Up to 5-year battery",
+    "Zigbee or Bluetooth"
+   ],
+   "cons": [
+    "Only 3 left in stock at capture time",
+    "92 reviews",
+    "$22.99"
+   ],
+   "specs": {
+    "hub": "Zigbee hub or Bluetooth gateway",
+    "battery": "Up to 5 years",
+    "extras": "Tilt angle, light level",
+    "pack": "1 sensor"
+   },
+   "features": {
+    "open_hub": true,
+    "tamper": false,
+    "extra_sensors": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71P8DYMFeVL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6"
   },
   {
    "rank": 3,

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "IR blasters and remotes",
- "data_captured": "2026-12-25",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-26",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the BroadLink RM4 Pro at $42.49, rated 4.0 stars from 3,405 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the BroadLink RM4 Pro at $42.49, rated 4.0 stars from 3,408 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "BroadLink RM4 Pro",
     "price": 42.49,
     "rating": 4.0,
-    "reviews_count": 3405,
+    "reviews_count": 3408,
     "reason": "Adds RF, so it can also run RF ceiling fans, shades, and outlets.",
     "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,7 +51,7 @@
     "label": "Best for Apple Home",
     "asin": "B0FNXCFN6J",
     "name": "Tapo H110 IR & IoT Hub",
-    "price": 29.99,
+    "price": 26.99,
     "rating": 4.2,
     "reviews_count": 246,
     "reason": "A Matter IR hub with a built-in chime that also runs Tapo sensors.",
@@ -76,15 +76,15 @@
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 42.49,
-   "why": "Highest score on the page (84): 4.0 stars from 3,405 reviews, $42.49.",
+   "why": "Highest score on the page (84): 4.0 stars from 3,408 reviews, $42.49.",
    "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Apple Home",
    "asin": "B0FNXCFN6J",
    "name": "Tapo H110 IR & IoT Hub",
-   "price": 29.99,
-   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 246 reviews, $29.99.",
+   "price": 26.99,
+   "why": "Highest score (82) among picks that work with Apple Home: 4.2 stars from 246 reviews, $26.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 42.49,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 3405,
+   "reviews_count": 3408,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -128,7 +128,7 @@
    "pros": [
     "IR and 433 MHz RF",
     "Sensor cable included",
-    "3,405 reviews"
+    "3,408 reviews"
    ],
    "cons": [
     "No rolling-code RF (garage doors)",
@@ -156,7 +156,7 @@
    "name": "Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote",
    "brand": "Tapo",
    "model": "H110 IR & IoT Hub",
-   "price": 29.99,
+   "price": 26.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 246,
@@ -364,7 +364,7 @@
    "name": "Broadlink RM Mini 3 2.4G Wi-Fi IR Smart Hub Learning Remote for TV",
    "brand": "BroadLink",
    "model": "RM mini 3",
-   "price": 16.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1513,
@@ -384,7 +384,7 @@
    "bought_last_month": "200+ bought in past month",
    "verdict": "The older BroadLink, still fine for basic TV and AC control.",
    "pros": [
-    "$16.99",
+    "$19.99",
     "Local Home Assistant integration",
     "1,513 reviews"
    ],
@@ -625,6 +625,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

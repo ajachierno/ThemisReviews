@@ -2,7 +2,7 @@
 
 Wi-Fi in-ground irrigation controllers, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-sprinkler-controllers.html  
 Data (JSON): https://themisreviews.com/wifi-sprinkler-controllers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-sprinkler-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Rachio Rachio 3 (8-zone) at $186.00, rated 4.5 stars from 8,493 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Rachio Rachio 3 (8-zone) at $186.00, rated 4.5 stars from 8,493 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Rachio Rachio 3 (8-zone)](https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1), $186.00, 4.5 stars (8,493 reviews). An 8-zone smart controller with an easy app, accurate weather skips, and wide smart-home support.
 - Best Budget: [HiOazo 4-zone Wi-Fi controller](https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (495 reviews). A $39.99 controller with weather skips and soak cycles for small yards.
@@ -25,10 +25,10 @@ We pulled the smart sprinkler controllers selling on Amazon and scored them on r
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Rachio Rachio 3 (8-zone)](https://www.amazon.com/dp/B07CZ864Y9?tag=themisreviews-20&linkCode=ll1) | $186.00 | 4.5 | 8493 | 90 | Best Overall |
 | 2 | [Rachio Rachio 3 (16-zone)](https://www.amazon.com/dp/B07CZ5K355?tag=themisreviews-20&linkCode=ll1) | $230.00 | 4.5 | 3130 | 90 | Best for Big Yards |
-| 3 | [Rain Bird ARC6](https://www.amazon.com/dp/B0CYN2D41N?tag=themisreviews-20&linkCode=ll1) | $88.13 | 4.1 | 477 | 82 |  |
+| 3 | [Rain Bird ARC6](https://www.amazon.com/dp/B0CYN2D41N?tag=themisreviews-20&linkCode=ll1) | $83.00 | 4.1 | 477 | 82 |  |
 | 4 | [Orbit B-hyve 12-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOTU?tag=themisreviews-20&linkCode=ll1) | $112.07 | 4.4 | 6923 | 80 | Best Outdoor |
 | 5 | [HiOazo 4-zone Wi-Fi controller](https://www.amazon.com/dp/B0F883P8N1?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 495 | 77 | Best Budget |
-| 6 | [Orbit B-hyve 6-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOIQ?tag=themisreviews-20&linkCode=ll1) | $113.79 | 4.5 | 9470 | 76 |  |
+| 6 | [Orbit B-hyve 6-zone indoor/outdoor](https://www.amazon.com/dp/B01D15HOIQ?tag=themisreviews-20&linkCode=ll1) | $109.00 | 4.5 | 9470 | 76 |  |
 | 7 | [HiOazo 6-zone indoor Wi-Fi controller](https://www.amazon.com/dp/B0F2HV721R?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.3 | 130 | 76 |  |
 | 8 | [Orbit B-hyve 8-zone indoor](https://www.amazon.com/dp/B07DJ628XH?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 2970 | 75 |  |
 | 9 | [Orbit B-hyve 4-zone indoor (57915)](https://www.amazon.com/dp/B07DJ2QTW9?tag=themisreviews-20&linkCode=ll1) | $52.67 | 4.5 | 3771 | 70 |  |
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-sprinkler-controllers.html#B07CZ5K355
 
 Rain Bird ARC6 Irrigation Controller, Smart WiFi, Indoor, 6-Station
 
-Price $88.13, 4.1 stars from 477 Amazon reviews, score 82. 100+ bought in past month.
+Price $83.00, 4.1 stars from 477 Amazon reviews, score 82. 100+ bought in past month.
 
 Rain Bird's Wi-Fi controller, easy to share with a landscaper.
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/wifi-sprinkler-controllers.html#B0F883P8N1
 
 Orbit B-hyve Smart Sprinkler Controller, 6-Zone - 57946
 
-Price $113.79, 4.5 stars from 9470 Amazon reviews, score 76. 600+ bought in past month.
+Price $109.00, 4.5 stars from 9470 Amazon reviews, score 76. 600+ bought in past month.
 
 The 6-zone weatherproof B-hyve for average yards.
 
@@ -179,7 +179,7 @@ Pros:
 
 - Indoor or outdoor
 - 9,470 reviews at 4.5 stars
-- $113.79
+- $109.00
 
 Cons:
 
@@ -283,6 +283,7 @@ Indoor models mount in a garage. If your current controller is outside, buy an o
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

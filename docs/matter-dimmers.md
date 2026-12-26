@@ -2,7 +2,7 @@
 
 Dimmers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-dimmers.html  
 Data (JSON): https://themisreviews.com/matter-dimmers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.96, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.96, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $56.96, 4.6 stars (333 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 - Best Budget: [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1), $18.90, 4.6 stars (1,108 reviews). Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.
@@ -24,15 +24,15 @@ We pulled the Matter dimmers selling on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $56.96 | 4.6 | 333 | 85 | Best Overall |
-| 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $40.49 | 4.4 | 467 | 83 |  |
+| 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $41.99 | 4.4 | 467 | 83 |  |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 | Best No-Neutral |
 | 4 | [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1) | $18.90 | 4.6 | 1108 | 71 | Best Budget |
 | 5 | [Tapo S505D](https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 852 | 71 |  |
-| 6 | [Tapo S505D (2-pack)](https://www.amazon.com/dp/B0CBNXTBSY?tag=themisreviews-20&linkCode=ll1) | $30.99 | 4.6 | 852 | 71 |  |
+| 6 | [Tapo S505D (2-pack)](https://www.amazon.com/dp/B0CBNXTBSY?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.6 | 852 | 71 |  |
 | 7 | [Leviton D2710-1BW (0-10V)](https://www.amazon.com/dp/B0F63SKQXF?tag=themisreviews-20&linkCode=ll1) | $71.99 | 4.8 | 36 | 70 |  |
 | 8 | [GE Cync Paddle dimmer](https://www.amazon.com/dp/B0DTZ3QGL7?tag=themisreviews-20&linkCode=ll1) | $19.47 | 3.8 | 76 | 59 |  |
 | 9 | [Enbrighten Matter smart dimmer](https://www.amazon.com/dp/B0HFKB8KR7?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 13 | 55 |  |
-| 10 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.3 | 59 | 54 |  |
+| 10 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.3 | 59 | 53 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -69,7 +69,7 @@ Review: https://themisreviews.com/matter-dimmers.html#B0BVKYKKRK
 
 Tapo Matter Smart 3-Way Dimmer Switch Kit, S515D KIT
 
-Price $40.49, 4.4 stars from 467 Amazon reviews, score 83. 2K+ bought in past month.
+Price $41.99, 4.4 stars from 467 Amazon reviews, score 83. 2K+ bought in past month.
 
 The Matter dimmer to get for a light you control from two places. It tracks energy use too.
 
@@ -180,15 +180,15 @@ Review: https://themisreviews.com/matter-dimmers.html#B0C2B8SP3W
 
 Tapo Matter Smart Dimmer Switch S505D(2-Pack), Single Pole
 
-Price $30.99, 4.6 stars from 852 Amazon reviews, score 71. 3K+ bought in past month.
+Price $25.99, 4.6 stars from 852 Amazon reviews, score 71. 3K+ bought in past month.
 
-Two S505D dimmers for about $15.50 each, and it's selling faster than the single.
+Two S505D dimmers for about $13 each, and it's selling faster than the single.
 
 Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- About $15.50 per dimmer
+- About $13 per dimmer
 - 3K+ bought in the past month
 - Same 4.6-star dimmer as the single
 
@@ -289,7 +289,7 @@ Review: https://themisreviews.com/matter-dimmers.html#B0HFKB8KR7
 
 Eve Dimmer Switch (Matter over Thread), Single-Pole, Neutral Wire Required
 
-Price $44.99, 3.3 stars from 59 Amazon reviews, score 54. 100+ bought in past month.
+Price $44.99, 3.3 stars from 59 Amazon reviews, score 53. 100+ bought in past month.
 
 Eve's local-only Thread dimmer, with a touch-and-rocker design. Reviews are mixed.
 
@@ -361,6 +361,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-24",
- "updated": "2026-12-24",
+ "data_captured": "2026-12-26",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-24",
-  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.96, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 24, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.96, rated 4.6 stars from 333 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -170,7 +170,7 @@
    "name": "Tapo Matter Smart 3-Way Dimmer Switch Kit, S515D KIT",
    "brand": "Tapo",
    "model": "S515D kit",
-   "price": 40.49,
+   "price": 41.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 467,
@@ -397,7 +397,7 @@
    "name": "Tapo Matter Smart Dimmer Switch S505D(2-Pack), Single Pole",
    "brand": "Tapo",
    "model": "S505D (2-pack)",
-   "price": 30.99,
+   "price": 25.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 852,
@@ -419,9 +419,9 @@
     "subscription": true
    },
    "bought_last_month": "3K+ bought in past month",
-   "verdict": "Two S505D dimmers for about $15.50 each, and it's selling faster than the single.",
+   "verdict": "Two S505D dimmers for about $13 each, and it's selling faster than the single.",
    "pros": [
-    "About $15.50 per dimmer",
+    "About $13 per dimmer",
     "3K+ bought in the past month",
     "Same 4.6-star dimmer as the single"
    ],
@@ -622,7 +622,7 @@
    "currency": "USD",
    "rating": 3.3,
    "reviews_count": 59,
-   "score": 54,
+   "score": 53,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -732,6 +732,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-24",
    "notes": [

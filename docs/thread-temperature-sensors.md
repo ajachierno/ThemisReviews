@@ -2,7 +2,7 @@
 
 Thread temperature and humidity sensors for Apple Home, Google Home, Alexa, and more, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Thread; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Thread; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/thread-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/thread-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.0 stars from 36 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the mirsz Matter Temperature Humidity Sensor at $29.99, rated 4.0 stars from 36 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [mirsz Matter Temperature Humidity Sensor](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1), $29.99, 4.0 stars (36 reviews). A simple, accurate display sensor for any Matter system.
 
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
-Price $39.99, 3.8 stars from 152 Amazon reviews, score 88. 700+ bought in past month.
+Price $39.99, 3.8 stars from 152 Amazon reviews, score 88. 600+ bought in past month.
 
 A wall-mounted display and scene controller that also measures the room.
 

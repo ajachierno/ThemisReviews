@@ -2,7 +2,7 @@
 
 Wi-Fi automatic feeders for cats and dogs, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Pet feeders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-feeders.html  
 Data (JSON): https://themisreviews.com/wifi-pet-feeders.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-pet-feeders.csv
 
 ## Quick answer
 
-Our top pick is the Frienhund Feeder with 2K camera (7 L) at $59.99, rated 4.4 stars from 2,846 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Frienhund Feeder with 2K camera (7 L) at $59.99, rated 4.4 stars from 2,846 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1), $59.99, 4.4 stars (2,846 reviews). The best value camera feeder: 2K video and dual-band Wi-Fi for $59.99.
 - Best Budget: [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1), $56.69, 4.4 stars (152 reviews). A big camera feeder with an elevated bowl and removable legs.
@@ -28,7 +28,7 @@ We pulled the Wi-Fi automatic pet feeders on Amazon and scored them on rating, r
 | 3 | [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1) | $123.49 | 4.5 | 502 | 84 | Best for Two Pets |
 | 4 | [Yuposl YPF05 Feeder with 1080p camera](https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 426 | 84 |  |
 | 5 | [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1) | $104.49 | 4.1 | 12131 | 82 | Most Popular |
-| 6 | [oneisall Feeder for 2 cats (5 L)](https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 2719 | 81 |  |
+| 6 | [oneisall Feeder for 2 cats (5 L)](https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 2719 | 81 |  |
 | 7 | [IMIPAW 5G Wi-Fi feeder](https://www.amazon.com/dp/B0F1Y6NLT2?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.4 | 161 | 81 |  |
 | 8 | [iPettie Camera feeder and water dispenser](https://www.amazon.com/dp/B0GJS115H7?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.1 | 61 | 79 |  |
 | 9 | [PAPIFEED 6 L Wi-Fi feeder](https://www.amazon.com/dp/B09TKH9Q31?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 4308 | 74 |  |
@@ -165,7 +165,7 @@ Review: https://themisreviews.com/wifi-pet-feeders.html#B0B5ZJY9MT
 
 oneisall 5G WiFi Automatic Cat Feeder for 2 Cats, App Control, 20 Cups/5L
 
-Price $69.99, 4.4 stars from 2719 Amazon reviews, score 81. 3K+ bought in past month.
+Price $62.99, 4.4 stars from 2719 Amazon reviews, score 81. 3K+ bought in past month.
 
 A no-camera feeder that splits each meal between two bowls.
 
@@ -179,7 +179,7 @@ Cons:
 
 - No camera
 - 4.4 stars
-- $69.99
+- $62.99
 
 Specs: capacity: 5 L / 20 cups; camera: No; wifi: 2.4 + 5 GHz
 
@@ -302,6 +302,7 @@ A camera lets you watch your pet eat and confirms the food actually dropped. If 
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: New Best Overall: Frienhund Feeder with 2K camera (7 L). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

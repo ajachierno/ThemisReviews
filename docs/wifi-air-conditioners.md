@@ -2,7 +2,7 @@
 
 Window air conditioners with Wi-Fi, app control, and voice control, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-conditioners.html  
 Data (JSON): https://themisreviews.com/wifi-air-conditioners.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the Midea U Smart Inverter 6,000 BTU at $289.99, rated 4.5 stars from 333 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Midea U Smart Inverter 6,000 BTU at $289.99, rated 4.5 stars from 333 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1), $289.99, 4.5 stars (333 reviews). The U shape keeps the noisy part outside and lets you still open the window.
 

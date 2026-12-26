@@ -2,7 +2,7 @@
 
 Caseta plug-in lamp dimmers and switches, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Lutron Clear Connect; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-plug-in-dimmers.html  
 Data (JSON): https://themisreviews.com/lutron-plug-in-dimmers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/lutron-plug-in-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $232.17, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Lutron Caseta Deluxe Lamp Dimmer Starter Kit at $214.95, rated 4.4 stars from 79 Amazon reviews (prices checked Dec 26, 2026).
 
-- Best Overall: [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1), $232.17, 4.4 stars (79 reviews). Two lamp dimmers plus the hub, for a living room and bedroom.
+- Best Overall: [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1), $214.95, 4.4 stars (79 reviews). Two lamp dimmers plus the hub, for a living room and bedroom.
 - Best Starter Kit: [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1), $114.95, 4.6 stars (147 reviews). Everything to start a Caseta system with a lamp, no wiring at all.
 - Best Outdoor: [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1), $94.95, 4.6 stars (144 reviews). Caseta's reliability for patio lights and fountains.
 
@@ -22,7 +22,7 @@ We pulled Lutron's Caseta plug-in lamp dimmers and switches on Amazon and scored
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1) | $232.17 | 4.4 | 79 | 86 | Best Overall |
+| 1 | [Lutron Caseta Deluxe Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B011PHGURS?tag=themisreviews-20&linkCode=ll1) | $214.95 | 4.4 | 79 | 86 | Best Overall |
 | 2 | [Lutron Caseta Lamp Dimmer Starter Kit](https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1) | $114.95 | 4.6 | 147 | 85 | Best Starter Kit |
 | 3 | [Lutron Caseta Smart Outdoor Plug & Remote](https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1) | $94.95 | 4.6 | 144 | 81 | Best Outdoor |
 | 4 | [Lutron Caseta Lamp Dimmer Kit (dimmer + Pico)](https://www.amazon.com/dp/B00JJY1QG0?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.7 | 1832 | 80 |  |
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lutron Caseta Deluxe Smart Lamp Dimmer Starter Kit: 2 Lamp Dimmes & More
 
-Price $232.17, 4.4 stars from 79 Amazon reviews, score 86.
+Price $214.95, 4.4 stars from 79 Amazon reviews, score 86.
 
 Two lamp dimmers plus the hub, for a living room and bedroom.
 
@@ -48,7 +48,7 @@ Pros:
 
 Cons:
 
-- $232.17
+- $214.95
 - 4.4 stars
 - Only 79 reviews
 
@@ -181,6 +181,7 @@ Dimmable LED and incandescent bulbs. Check the wattage limit on the listing.
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-05: Prices, ratings, and review counts refreshed from Amazon.

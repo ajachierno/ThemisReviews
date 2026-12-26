@@ -2,7 +2,7 @@
 
 Cheap Zigbee climate sensors for every room, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-temperature-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (958 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
 - Best Budget: [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1), $15.90, 4.3 stars (3,676 reviews). An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.
@@ -233,7 +233,7 @@ Review: https://themisreviews.com/zigbee-temperature-sensors.html#B0BF9W3WMK
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
-Price $39.99, 3.8 stars from 152 Amazon reviews, score 81. 700+ bought in past month.
+Price $39.99, 3.8 stars from 152 Amazon reviews, score 81. 600+ bought in past month.
 
 A climate display with three programmable buttons that works over Zigbee or Matter over Thread.
 

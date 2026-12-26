@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0F5LNYTR7",
-      "why": "Highest score on the page (96): 4.6 stars from 395 reviews, $44.99."
+      "why": "Highest score on the page (96): 4.6 stars from 395 reviews, $59.99."
     },
     {
       "label": "Best Budget",
@@ -68,8 +68,18 @@
       "rule": {
         "type": "budget"
       },
+      "asin": "B0B9WQL3FD",
+      "why": "Highest score (76) among the cheapest third of picks (up to $34.99 each): 4.4 stars from 1,766 reviews, $29.99."
+    },
+    {
+      "label": "Best for Apple Home",
+      "kind": "premium",
+      "rule": {
+        "type": "system",
+        "key": "apple-home"
+      },
       "asin": "B0CYGSFFFW",
-      "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 685 reviews, $34.99."
+      "why": "Highest score (84) among picks that work with Apple Home: 4.5 stars from 685 reviews, $39.99."
     }
   ],
   "products": [
@@ -102,12 +112,12 @@
       ],
       "cons": [
         "No Apple Home",
-        "$42.99",
+        "$49.99",
         "Joule rating isn't in the bullets"
       ],
       "name": "Kasa Smart Plug Power Strip HS300, Smart Outlet, No Hub Required",
       "image": "https://m.media-amazon.com/images/I/61PI8akrKOL._AC_SL1500_.jpg",
-      "price": 42.99,
+      "price": 49.99,
       "rating": 4.6,
       "reviews_count": 25065,
       "bought": "8K+ bought in past month"
@@ -150,7 +160,7 @@
       ],
       "name": "Tapo Smart Wi-Fi Power Strip, Matter, P316M, Energy Monitoring",
       "image": "https://m.media-amazon.com/images/I/611LrgoYkvL._SL1500_.jpg",
-      "price": 44.99,
+      "price": 59.99,
       "rating": 4.6,
       "reviews_count": 395,
       "bought": "2K+ bought in past month"
@@ -185,12 +195,12 @@
       ],
       "cons": [
         "Surge protection isn't in the bullets",
-        "$34.99",
+        "$39.99",
         "Only 685 reviews"
       ],
       "name": "Tapo Smart Plug Outlet Extender, P306, 3 Individual Smart Outlets",
       "image": "https://m.media-amazon.com/images/I/61dqJe+2c8L._SL1254_.jpg",
-      "price": 34.99,
+      "price": 39.99,
       "rating": 4.5,
       "reviews_count": 685,
       "bought": "1K+ bought in past month"

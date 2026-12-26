@@ -2,7 +2,7 @@
 
 Permanent roofline lights and smart string lights you control from your phone, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-lights.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-lights.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.3 stars from 2,753 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.3 stars from 2,753 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $399.99, 4.3 stars (2,753 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
 - Best Budget: [eufy Permanent Outdoor Lights E22 (100 ft)](https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (1,420 reviews). Triple-LED lights bright enough to use as everyday exterior lighting.
@@ -29,7 +29,7 @@ We pulled the best-selling smart outdoor lights on Amazon, from permanent eave l
 | 5 | [Linkind HP5 Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.2 | 411 | 87 |  |
 | 6 | [Govee Permanent Outdoor Lights 2 (100 ft)](https://www.amazon.com/dp/B0D14WP9TB?tag=themisreviews-20&linkCode=ll1) | $279.99 | 4.5 | 3564 | 82 |  |
 | 7 | [Govee S14 Bulb Outdoor String Lights 2 (96 ft)](https://www.amazon.com/dp/B0F21SVF9R?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 1533 | 82 |  |
-| 8 | [Govee Smart Outdoor String Lights 2 (144 ft)](https://www.amazon.com/dp/B0CT4ZR4Y9?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.0 | 1983 | 78 |  |
+| 8 | [Govee Smart Outdoor String Lights 2 (144 ft)](https://www.amazon.com/dp/B0CT4ZR4Y9?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.0 | 1983 | 78 |  |
 | 9 | [XMCOSY+ Smart Patio Lights (50 ft, 25 G40 bulbs)](https://www.amazon.com/dp/B093DFSHN8?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 2317 | 77 |  |
 | 10 | [Cync GE Dynamic Effects Smart Cafe Lights (48 ft)](https://www.amazon.com/dp/B0DT7LMJJN?tag=themisreviews-20&linkCode=ll1) | $44.09 | 4.2 | 211 | 68 |  |
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-outdoor-lights.html#B0F21SVF9R
 
 Govee Smart Outdoor String Lights 2, 144ft RGBIC Patio Lights with 45 Bulbs
 
-Price $189.99, 4.0 stars from 1983 Amazon reviews, score 78. 1K+ bought in past month.
+Price $139.99, 4.0 stars from 1983 Amazon reviews, score 78. 1K+ bought in past month.
 
 Long color string lights for a big patio or fence line.
 
@@ -244,7 +244,7 @@ Cons:
 
 - 4.0 stars
 - Adapter must stay indoors or in a covered box
-- $189.99
+- $139.99
 
 Specs: type: String lights, 45 bulbs; length: 144 ft; weather: IP65; light: RGBICW, up to 100 lm per bulb
 
@@ -321,6 +321,7 @@ Most outdoor light kits connect over Wi-Fi with Bluetooth for setup, so no hub. 
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: New Best Premium: Enbrighten Eternity Permanent Outdoor Lights (100 ft). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

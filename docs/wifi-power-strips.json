@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart power strips",
- "data_captured": "2026-12-25",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-26",
+ "updated": "2026-12-26",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,14 +34,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the Tapo P316M Smart Power Strip at $44.99, rated 4.6 stars from 395 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-26",
+  "lead": "Our top pick is the Tapo P316M Smart Power Strip at $59.99, rated 4.6 stars from 395 Amazon reviews (prices checked Dec 26, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0F5LNYTR7",
     "name": "Tapo P316M Smart Power Strip",
-    "price": 44.99,
+    "price": 59.99,
     "rating": 4.6,
     "reviews_count": 395,
     "reason": "Matter and energy monitoring on every outlet, for less than the Kasa.",
@@ -49,9 +49,19 @@
    },
    {
     "label": "Best Budget",
+    "asin": "B0B9WQL3FD",
+    "name": "GHome Smart Outlet Extender",
+    "price": 29.99,
+    "rating": 4.4,
+    "reviews_count": 1766,
+    "reason": "A cheaper wall-plug extender with smart USB ports.",
+    "amazon_url": "https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Apple Home",
     "asin": "B0CYGSFFFW",
     "name": "Tapo P306 Outlet Extender",
-    "price": 34.99,
+    "price": 39.99,
     "rating": 4.5,
     "reviews_count": 685,
     "reason": "A wall-plug extender with smart outlets and smart USB ports, and HomeKit.",
@@ -65,16 +75,24 @@
    "label": "Best Overall",
    "asin": "B0F5LNYTR7",
    "name": "Tapo P316M Smart Power Strip",
-   "price": 44.99,
-   "why": "Highest score on the page (96): 4.6 stars from 395 reviews, $44.99.",
+   "price": 59.99,
+   "why": "Highest score on the page (96): 4.6 stars from 395 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
+   "asin": "B0B9WQL3FD",
+   "name": "GHome Smart Outlet Extender",
+   "price": 29.99,
+   "why": "Highest score (76) among the cheapest third of picks (up to $34.99 each): 4.4 stars from 1,766 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best for Apple Home",
    "asin": "B0CYGSFFFW",
    "name": "Tapo P306 Outlet Extender",
-   "price": 34.99,
-   "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 685 reviews, $34.99.",
+   "price": 39.99,
+   "why": "Highest score (84) among picks that work with Apple Home: 4.5 stars from 685 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -86,7 +104,7 @@
    "name": "Tapo Smart Wi-Fi Power Strip, Matter, P316M, Energy Monitoring",
    "brand": "Tapo",
    "model": "P316M Smart Power Strip",
-   "price": 44.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 395,
@@ -143,7 +161,7 @@
    "name": "Kasa Smart Plug Power Strip HS300, Smart Outlet, No Hub Required",
    "brand": "Kasa",
    "model": "HS300 Smart Power Strip",
-   "price": 42.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 25065,
@@ -169,7 +187,7 @@
    ],
    "cons": [
     "No Apple Home",
-    "$42.99",
+    "$49.99",
     "Joule rating isn't in the bullets"
    ],
    "specs": {
@@ -194,13 +212,13 @@
    "name": "Tapo Smart Plug Outlet Extender, P306, 3 Individual Smart Outlets",
    "brand": "Tapo",
    "model": "P306 Outlet Extender",
-   "price": 34.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 685,
    "score": 84,
    "awards": [
-    "Best Budget"
+    "Best for Apple Home"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -223,7 +241,7 @@
    ],
    "cons": [
     "Surge protection isn't in the bullets",
-    "$34.99",
+    "$39.99",
     "Only 685 reviews"
    ],
    "specs": {
@@ -353,7 +371,9 @@
    "rating": 4.4,
    "reviews_count": 1766,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -509,6 +529,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "New Best Budget: GHome Smart Outlet Extender.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

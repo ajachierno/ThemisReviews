@@ -2,7 +2,7 @@
 
 Robot vacuums and mops, from budget to self-emptying, ranked from live Amazon data.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-robot-vacuums.html  
 Data (JSON): https://themisreviews.com/wifi-robot-vacuums.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the eufy E25 at $569.99, rated 4.3 stars from 14,569 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the eufy E25 at $569.99, rated 4.3 stars from 14,569 Amazon reviews (prices checked Dec 26, 2026).
 
 - Best Overall: [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1), $569.99, 4.3 stars (14,569 reviews). eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.
 - Best Mopping: [dreame D30 Ultra CE](https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1), $399.96, 4.5 stars (457 reviews). A full self-maintaining dock and 25,000 Pa suction for $399.96, sold by Amazon.
@@ -24,7 +24,7 @@ We pulled the best-selling robot vacuums on Amazon and scored them on rating, re
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [eufy E25](https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1) | $569.99 | 4.3 | 14569 | 94 | Best Overall |
 | 2 | [dreame D30 Ultra CE](https://www.amazon.com/dp/B0GQSGPQZ9?tag=themisreviews-20&linkCode=ll1) | $399.96 | 4.5 | 457 | 89 | Best Mopping |
-| 3 | [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.2 | 585 | 87 |  |
+| 3 | [dreame D20 Air Plus](https://www.amazon.com/dp/B0G5Y3LN8M?tag=themisreviews-20&linkCode=ll1) | $276.71 | 4.2 | 585 | 87 |  |
 | 4 | [roborock Qrevo S Pro](https://www.amazon.com/dp/B0GGRSMXKN?tag=themisreviews-20&linkCode=ll1) | $549.99 | 4.1 | 2485 | 86 |  |
 | 5 | [Lefant M210 OMNI](https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1) | $219.98 | 4.0 | 27494 | 84 | Best Budget |
 | 6 | [SwitchBot K11+ (Matter)](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $199.49 | 3.7 | 354 | 83 |  |
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/wifi-robot-vacuums.html#B0GQSGPQZ9
 
 dreame D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction
 
-Price $269.99, 4.2 stars from 585 Amazon reviews, score 87. 4K+ bought in past month.
+Price $276.71, 4.2 stars from 585 Amazon reviews, score 87. 4K+ bought in past month.
 
 A low-priced self-emptying vacuum and mop with 20,000 Pa suction and LiDAR mapping.
 
@@ -101,7 +101,7 @@ Pros:
 - 20,000 Pa suction
 - Up to 120 days per dust bag
 - 4.2 stars from 585 reviews
-- $269.99
+- $276.71
 
 Cons:
 
@@ -296,6 +296,7 @@ Most robot vacuums use their maker's Wi-Fi app with Alexa and Google voice comma
 
 ## What changed
 
+- 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: eufy E25. New Best Mopping: dreame D30 Ultra CE.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
