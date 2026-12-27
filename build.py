@@ -2422,10 +2422,16 @@ def build_builds(site, today):
                 f'<script>location.replace("../{target}" + location.search + location.hash);</script>\n'
                 f'</head><body><p><a href="../{target}">{esc(title)}</a></p></body></html>\n')
 
+    # Growth freeze (Adam, 2026-12-27): while data/builds-indexed.json exists, only the build pages it lists
+    # stay indexable and in the sitemap. A build page added later is still built and linked from its video,
+    # but carries noindex and stays out of the sitemap. Delete the file to end the freeze.
+    _keep = DATA / "builds-indexed.json"
+    indexed = set(json.loads(_keep.read_text(encoding="utf-8"))["slugs"]) if _keep.exists() else None
     urls, cards = [], []
     for f in src:
         b = json.loads(f.read_text(encoding="utf-8"))
         slug, name = b["slug"], f"build-{b['slug']}"
+        hidden = indexed is not None and slug not in indexed
         # one row per device: name and job on the left, price and buy button on the right (fits a phone,
         # which is where people arrive from a Short)
         rows = "".join(
@@ -2462,9 +2468,10 @@ def build_builds(site, today):
         (OUT / f"{name}.html").write_text(
             page(site, f"{b['title']} build list ({b['platform']}) | {site['brand']}", body,
                  description=f"{b['hook']} Every device, price and {b['platform']} automation from the video.",
-                 canonical=url, updated=nice_date(b["checked"])), encoding="utf-8")
+                 canonical=url, updated=nice_date(b["checked"]), noindex=hidden), encoding="utf-8")
         (OUT / "build" / f"{slug}.html").write_text(redirect(f"{name}.html", f"{b['title']} build list"), encoding="utf-8")
-        urls.append((url, b["checked"]))
+        if not hidden:
+            urls.append((url, b["checked"]))
         cards.append(f'<li><a href="{name}.html" style="color:#6ea8ff;text-decoration:underline;text-underline-offset:2px"><b>{esc(b["title"])}</b></a> ({esc(b["platform"])}, '
                      f'{money(b["total"])}): {esc(b["hook"])}</li>')
     hub = f"""
