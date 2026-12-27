@@ -2,7 +2,7 @@
 
 Mesh routers that keep dozens of smart devices online, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Mesh Wi-Fi routers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Mesh Wi-Fi routers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mesh-routers.html  
 Data (JSON): https://themisreviews.com/wifi-mesh-routers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-mesh-routers.csv
 
 ## Quick answer
 
-Our top pick is the eero 7 (2-pack) at $229.99, rated 4.4 stars from 2,419 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the eero 7 (2-pack) at $229.99, rated 4.4 stars from 2,422 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1), $229.99, 4.4 stars (2,419 reviews). Wi-Fi 7 from eero for multi-gig internet plans.
+- Best Overall: [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1), $229.99, 4.4 stars (2,422 reviews). Wi-Fi 7 from eero for multi-gig internet plans.
 - Best Wi-Fi 7: [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1), $473.33, 4.3 stars (2,538 reviews). The most capable mesh here, with a 10G WAN and four 2.5G ports.
 - Best High-End: [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1), $289.99, 4.3 stars (2,483 reviews). Affordable Wi-Fi 7 with 2.5G Ethernet backhaul.
 
@@ -22,7 +22,7 @@ We pulled the best-selling mesh Wi-Fi systems on Amazon and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 2419 | 86 | Best Overall |
+| 1 | [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 2422 | 86 | Best Overall |
 | 2 | [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1) | $473.33 | 4.3 | 2538 | 85 | Best Wi-Fi 7 |
 | 3 | [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.3 | 2483 | 85 | Best High-End |
 | 4 | [eero 6 (1-pack)](https://www.amazon.com/dp/B085VM9ZDD?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 29691 | 78 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Amazon eero 7 dual-band mesh Wi-Fi 7 router (newest model) - Supports internet plans up to 2.5 Gbps, Coverage up to 4,000 sq. ft., 2-pack
 
-Price $229.99, 4.4 stars from 2419 Amazon reviews, score 86. 3K+ bought in past month.
+Price $229.99, 4.4 stars from 2422 Amazon reviews, score 86. 3K+ bought in past month.
 
 Wi-Fi 7 from eero for multi-gig internet plans.
 
@@ -283,6 +283,7 @@ Some can. eero 6 and later models include a Thread border router and a Zigbee hu
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

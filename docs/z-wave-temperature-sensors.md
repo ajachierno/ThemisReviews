@@ -2,7 +2,7 @@
 
 Z-Wave climate sensors and multisensors, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Z-Wave; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-temperature-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.0 stars (136 reviews). The best dedicated Z-Wave climate sensor: extra small, with Long Range.
-- Best Budget: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (17 reviews). A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.
+- Best Budget: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (18 reviews). A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.
 - Best Multisensor: [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1), $69.99, 3.8 stars (115 reviews). Six sensors in one small puck, and it can run on USB power so you never change batteries.
 - Skip: Trane ZSENS930 Z-Wave sensor. It says Z-Wave in the title, but the listing says it only pairs with Trane ComfortLink and AccuLink systems, and you can't return it.
 
@@ -25,7 +25,7 @@ Dedicated Z-Wave temperature sensors are rare, so this list includes multisensor
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.0 | 136 | 80 | Best Overall |
 | 2 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 79 | Best Multisensor |
-| 3 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 17 | 75 | Best Budget |
+| 3 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 18 | 75 | Best Budget |
 | 4 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 8 | 75 |  |
 | 5 | [Zooz ZSE70 Outdoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 69 | 73 |  |
 | 6 | [Aeotec aërQ](https://www.amazon.com/dp/B0987MNJZ1?tag=themisreviews-20&linkCode=ll1) | $30.99 | 3.5 | 173 | 69 |  |
@@ -92,7 +92,7 @@ Review: https://themisreviews.com/z-wave-temperature-sensors.html#B08XHZP7NV
 
 Aeotec Door Window Sensor 8, Z-Wave 800 Series Long Range, Temperature & Humidity
 
-Price $39.99, 4.1 stars from 17 Amazon reviews, score 75. 50+ bought in past month.
+Price $39.99, 4.1 stars from 18 Amazon reviews, score 75.
 
 A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.
 
@@ -106,7 +106,7 @@ Pros:
 
 Cons:
 
-- Only 17 reviews
+- Only 18 reviews
 - 4.1 stars
 - Overkill if you only need temperature
 
@@ -255,6 +255,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Dropped Zooz Q Sensor ZSE11 800LR. New Best Multisensor: Aeotec MultiSensor 7. Prices, ratings, and review counts refreshed from Amazon.

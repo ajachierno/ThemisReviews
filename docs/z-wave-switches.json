@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-21",
- "updated": "2026-12-21",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-21",
-  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 219 Amazon reviews (prices checked Dec 21, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 222 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZEN76 800LR",
     "price": 43.95,
     "rating": 4.4,
-    "reviews_count": 219,
+    "reviews_count": 222,
     "reason": "The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.",
     "amazon_url": "https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0GHZN4M22",
     "name": "Enbrighten 800 Series LR paddle",
     "price": 39.99,
-    "rating": 4.2,
-    "reviews_count": 70,
+    "rating": 4.3,
+    "reviews_count": 72,
     "reason": "Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.",
     "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,7 +73,7 @@
    "asin": "B0921F1KVY",
    "name": "Zooz ZEN76 800LR",
    "price": 43.95,
-   "why": "Highest score on the page (95): 4.4 stars from 219 reviews, $43.95.",
+   "why": "Highest score on the page (95): 4.4 stars from 222 reviews, $43.95.",
    "amazon_url": "https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -81,7 +81,7 @@
    "asin": "B0GHZN4M22",
    "name": "Enbrighten 800 Series LR paddle",
    "price": 39.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $39.99 each): 4.2 stars from 70 reviews, $39.99.",
+   "why": "Highest score (88) among the cheapest third of picks (up to $39.99 each): 4.3 stars from 72 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -96,7 +96,7 @@
    "price": 43.95,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 219,
+   "reviews_count": 222,
    "score": 95,
    "awards": [
     "Best Overall"
@@ -152,9 +152,9 @@
    "model": "800 Series LR paddle",
    "price": 39.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 70,
-   "score": 87,
+   "rating": 4.3,
+   "reviews_count": 72,
+   "score": 88,
    "awards": [
     "Best Budget"
    ],
@@ -170,7 +170,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.",
    "pros": [
     "Up to 1,300 ft. range when paired as Z-Wave Long Range",
@@ -373,7 +373,7 @@
    "price": 44.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 335,
+   "reviews_count": 336,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -552,9 +552,9 @@
     "subscription": true
    },
    "bought_last_month": null,
-   "verdict": "A dependable Z-Wave Plus switch from a big electrical brand, with a 4.5-star rating. It's older tech, and 3-way needs Eaton's accessory switch.",
+   "verdict": "A dependable Z-Wave Plus switch from a big electrical brand, with a 4.6-star rating. It's older tech, and 3-way needs Eaton's accessory switch.",
    "pros": [
-    "4.5-star rating",
+    "4.6-star rating",
     "Can control up to 5 other Z-Wave Plus devices directly through association",
     "Status LED you can dim"
    ],
@@ -691,6 +691,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-21",
    "notes": [

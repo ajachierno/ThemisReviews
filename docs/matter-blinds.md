@@ -2,7 +2,7 @@
 
 Matter shades and blind motors for Apple Home, Google Home, Alexa, SmartThings, and Home Assistant, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Matter; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-blinds.html  
 Data (JSON): https://themisreviews.com/matter-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 85 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the SwitchBot Blind Tilt 3-pack + Hub Mini Matter at $159.99, rated 4.6 stars from 86 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1), $159.99, 4.6 stars (85 reviews). Three tilt motors and the Matter hub they need, in one box.
+- Best Overall: [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1), $159.99, 4.6 stars (86 reviews). Three tilt motors and the Matter hub they need, in one box.
 - Best Complete Shades: [MUSCLEAREA Blackout shades with Matter motor](https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1), $107.99, 4.6 stars (37 reviews). Blackout shades with a hub-free Matter motor and solar charging.
 
 We pulled the smart blinds, shades, and motors on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
@@ -21,7 +21,7 @@ We pulled the smart blinds, shades, and motors on Amazon whose listings name Mat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 85 | 81 | Best Overall |
+| 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini Matter](https://www.amazon.com/dp/B0FKGZTR9S?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.6 | 86 | 81 | Best Overall |
 | 2 | [MUSCLEAREA Blackout shades with Matter motor](https://www.amazon.com/dp/B0DJNKYKJG?tag=themisreviews-20&linkCode=ll1) | $107.99 | 4.6 | 37 | 81 | Best Complete Shades |
 | 3 | [Eve MotionBlinds Upgrade Kit (roller blinds)](https://www.amazon.com/dp/B0D54KR9W7?tag=themisreviews-20&linkCode=ll1) | $219.95 | 4.4 | 47 | 74 |  |
 | 4 | [TeFei Matter over Thread blinds motor (1.5 in.)](https://www.amazon.com/dp/B0FG2C8W67?tag=themisreviews-20&linkCode=ll1) | $112.88 | 4.4 | 14 | 74 |  |
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri
 
-Price $159.99, 4.6 stars from 85 Amazon reviews, score 81. 200+ bought in past month.
+Price $159.99, 4.6 stars from 86 Amazon reviews, score 81. 200+ bought in past month.
 
 Three tilt motors and the Matter hub they need, in one box.
 
@@ -50,7 +50,7 @@ Cons:
 
 - Tilt only, doesn't raise blinds
 - $159.99
-- Only 85 reviews
+- Only 86 reviews
 
 Specs: type: Tilt motors for horizontal blinds; radio: Bluetooth, Matter through the included Hub Mini; power: Solar + battery; extras: Hub Mini also an IR remote
 
@@ -208,6 +208,7 @@ Matter shades work with Apple Home, Google Home, Alexa, SmartThings, and Home As
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Yoolax Smart Blinds (Matter).
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

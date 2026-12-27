@@ -2,7 +2,7 @@
 
 Zigbee sensors that detect knocks, tilts, and appliances finishing, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Zigbee; product type: Vibration sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Vibration sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-vibration-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-vibration-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-vibration-sensors.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.1 stars from 664 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.2 stars from 669 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $15.99, 4.1 stars (664 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
+- Best Overall: [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1), $15.99, 4.2 stars (669 reviews). The best all-round vibration sensor: works with open hubs and sounds its own alarm.
 - Best for Aqara Homes: [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1), $19.99, 3.8 stars (1,943 reviews). The most capable sensor here, for homes with an Aqara hub.
 
 We pulled the Zigbee vibration sensors on Amazon and scored them on rating, review volume, and features: tilt and drop detection, adjustable sensitivity, and battery life.
@@ -21,12 +21,12 @@ We pulled the Zigbee vibration sensors on Amazon and scored them on rating, revi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 664 | 86 | Best Overall |
+| 1 | [THIRDREALITY Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.2 | 669 | 87 | Best Overall |
 | 2 | [THIRDREALITY Smart Vibration Sensor (3-pack)](https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.1 | 664 | 86 |  |
 | 3 | [frient Vibration Sensor](https://www.amazon.com/dp/B0FNF8VNNK?tag=themisreviews-20&linkCode=ll1) | $43.95 | 5.0 | 6 | 76 |  |
 | 4 | [Haozee Smart Vibration Sensor](https://www.amazon.com/dp/B0DPQL94K8?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 40 | 73 |  |
 | 5 | [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.8 | 1943 | 70 | Best for Aqara Homes |
-| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $25.49 | 3.2 | 160 | 65 |  |
+| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 162 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required
 
-Price $15.99, 4.1 stars from 664 Amazon reviews, score 86. 1K+ bought in past month.
+Price $15.99, 4.2 stars from 669 Amazon reviews, score 87. 900+ bought in past month.
 
 The best all-round vibration sensor: works with open hubs and sounds its own alarm.
 
@@ -44,11 +44,11 @@ Pros:
 
 - Built-in 110 dB alarm
 - Works with Echo, Home Assistant, SmartThings
-- 1K+ bought in the past month
+- 900+ bought in the past month
 
 Cons:
 
-- 4.1 stars
+- 4.2 stars
 - No tilt detection listed
 - Sensitivity set by switches
 
@@ -169,7 +169,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B07PJT939B
 
 Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White
 
-Price $25.49, 3.2 stars from 160 Amazon reviews, score 65.
+Price $29.99, 3.3 stars from 162 Amazon reviews, score 66.
 
 A door sensor that switches to object monitoring on an Aqara hub.
 
@@ -208,6 +208,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

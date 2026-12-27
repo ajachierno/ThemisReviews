@@ -2,7 +2,7 @@
 
 Zigbee shade motors and motorized blinds, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Zigbee; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-blinds.html  
 Data (JSON): https://themisreviews.com/zigbee-blinds.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-blinds.csv
 
 ## Quick answer
 
-Our top pick is the JaeJaes Smart roller shades 23" x 72" at $119.99, rated 4.2 stars from 100 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the JaeJaes Smart roller shades 23" x 72" at $119.99, rated 4.4 stars from 92 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1), $119.99, 4.2 stars (100 reviews). A ready-made roller shade that pairs to an Echo with no extra gateway.
+- Best Overall: [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1), $119.99, 4.4 stars (92 reviews). A ready-made roller shade that pairs to an Echo with no extra gateway.
 - Best Custom Shades: [Yoolax Motorized blackout shades (custom size)](https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1), $119.00, 4.4 stars (1,227 reviews). The most-reviewed custom shades here; choose the Zigbee motor at checkout.
 - Best Premium: [Graywind Motorized blackout roller shades](https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1), $148.99, 4.3 stars (70 reviews). Blackout roller shades with a 15-channel remote and a Zigbee motor option.
 
@@ -22,7 +22,7 @@ We pulled the Zigbee blinds and roller shade motors on Amazon and scored them on
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.2 | 100 | 91 | Best Overall |
+| 1 | [JaeJaes Smart roller shades 23" x 72"](https://www.amazon.com/dp/B0FF4YL1MW?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 92 | 92 | Best Overall |
 | 2 | [Yoolax Motorized blackout shades (custom size)](https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1) | $119.00 | 4.4 | 1227 | 87 | Best Custom Shades |
 | 3 | [THIRDREALITY ZigBee Smart Blind (honeycomb)](https://www.amazon.com/dp/B09STSWQCB?tag=themisreviews-20&linkCode=ll1) | $118.99 | 4.0 | 108 | 80 |  |
 | 4 | [Graywind Motorized blackout roller shades](https://www.amazon.com/dp/B07TDHMCLB?tag=themisreviews-20&linkCode=ll1) | $148.99 | 4.3 | 70 | 80 | Best Premium |
@@ -37,9 +37,9 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 ### 1. JaeJaes Smart roller shades 23" x 72" (Best Overall)
 
-Smart Roller Shades for Windows, Works with Alexa, 23" W x 72" H, Black
+Smart Roller Shades for Windows, Works with Alexa, 23"W x 72"H, Black
 
-Price $119.99, 4.2 stars from 100 Amazon reviews, score 91.
+Price $119.99, 4.4 stars from 92 Amazon reviews, score 92.
 
 A ready-made roller shade that pairs to an Echo with no extra gateway.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- 4.2 stars
+- 4.4 stars
 - One fixed size
 - Only 7 left at capture time
 
@@ -321,6 +321,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: New Best Premium: Graywind Motorized blackout roller shades. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

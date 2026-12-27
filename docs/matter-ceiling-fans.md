@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Ceiling Fan with Lights, 20'' RGBIC Fandelier Ceiling Fan with Light
 
-Price $189.99, 4.2 stars from 180 Amazon reviews, score 87. 1K+ bought in past month.
+Price $189.99, 4.2 stars from 180 Amazon reviews, score 87. 500+ bought in past month.
 
 A compact fan light that oscillates, for bedrooms and offices.
 

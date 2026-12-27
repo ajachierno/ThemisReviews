@@ -2,7 +2,7 @@
 
 Wi-Fi humidifiers that hold a humidity target and alert you when they need water, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Humidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-humidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-humidifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-humidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,074 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,074 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Dreo HM717S Smart Humidifier 8L](https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1), $99.92, 4.5 stars (1,074 reviews). The large-room pick: 8 liters, warm or cool, and voice control.
 - Best Budget: [GoveeLife Smart Humidifier 3L](https://www.amazon.com/dp/B0BT93MJ4G?tag=themisreviews-20&linkCode=ll1), $32.99, 4.2 stars (3,737 reviews). A cheap top-fill humidifier with auto humidity and voice control.
@@ -25,7 +25,7 @@ We pulled the smart humidifiers on Amazon and scored them on rating, review volu
 | 1 | [Dreo HM717S Smart Humidifier 8L](https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1) | $99.92 | 4.5 | 1074 | 96 | Best Overall |
 | 2 | [GoveeLife Smart Humidifier 6L](https://www.amazon.com/dp/B0DHRD584W?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 615 | 95 | Best for Large Rooms |
 | 3 | [Levoit LV600S (warm and cool)](https://www.amazon.com/dp/B095KGXPW5?tag=themisreviews-20&linkCode=ll1) | $98.99 | 4.3 | 12743 | 87 |  |
-| 4 | [Dreo Smart Humidifier 6L (warm and cool)](https://www.amazon.com/dp/B0CB4CK3ZS?tag=themisreviews-20&linkCode=ll1) | $79.90 | 4.3 | 4598 | 87 |  |
+| 4 | [Dreo Smart Humidifier 6L (warm and cool)](https://www.amazon.com/dp/B0CB4CK3ZS?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 4598 | 87 |  |
 | 5 | [Dreo 747S Smart Humidifier 11L](https://www.amazon.com/dp/B0GZWKMDLF?tag=themisreviews-20&linkCode=ll1) | $99.95 | 4.6 | 368 | 84 |  |
 | 6 | [GoveeLife Smart Humidifier 3L](https://www.amazon.com/dp/B0BT93MJ4G?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.2 | 3737 | 80 | Best Budget |
 | 7 | [Levoit Smart Humidifier 6.2L](https://www.amazon.com/dp/B0GR99R7XD?tag=themisreviews-20&linkCode=ll1) | $67.98 | 4.2 | 181 | 80 |  |
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-humidifiers.html#B095KGXPW5
 
 DREO 6L Smart Humidifiers for Bedroom, Warm & Cool Mist for Large Room
 
-Price $79.90, 4.3 stars from 4598 Amazon reviews, score 87. 5K+ bought in past month.
+Price $89.99, 4.3 stars from 4598 Amazon reviews, score 87. 5K+ bought in past month.
 
 Warm or cool mist for a large room, with auto humidity.
 
@@ -134,7 +134,7 @@ Cons:
 
 - Voice control isn't in the bullets
 - 4.3 stars
-- $79.90
+- $89.99
 
 Specs: tank: 6 L; coverage: Up to 550 sq. ft.; mist: Warm and cool; auto: Yes
 
@@ -317,6 +317,7 @@ Remote control, schedules, a humidity target, refill and filter alerts, and voic
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: New Best Budget: GoveeLife Smart Humidifier 3L. Prices, ratings, and review counts refreshed from Amazon. All 10 picks kept. Amazon split the Levoit review pools: the 6.2L model now shows 4.2 stars from 181 reviews and the LV600S 4.3 stars from 12,743. Best Budget moved from the Levoit 6.2L to the GoveeLife 3L at $32.99. The Levoit Superior Studio rose from $118.99 to $139.99.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

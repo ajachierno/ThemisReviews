@@ -2,7 +2,7 @@
 
 Cheap Zigbee climate sensors for every room, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-temperature-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 958 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 1,000 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (958 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
-- Best Budget: [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1), $15.90, 4.3 stars (3,676 reviews). An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.
+- Best Overall: [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (1,000 reviews). A big, readable display with daily highs and lows, and it can show a second room's sensor too.
+- Best Budget: [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1), $15.90, 4.3 stars (3,702 reviews). An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.
 - Skip: PersianCat Zigbee temperature and humidity sensor. The bullets were copied from a door sensor listing, so you can't tell what this temperature sensor actually does.
 
 We pulled the Zigbee temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: built-in displays, probes, and open Zigbee 3.0 pairing.
@@ -22,11 +22,11 @@ We pulled the Zigbee temperature and humidity sensors selling on Amazon and scor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.5 | 958 | 96 | Best Overall |
+| 1 | [SONOFF SNZB-02DR2 AirGuard TH](https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.5 | 1000 | 96 | Best Overall |
 | 2 | [SONOFF SNZB-02UL (E-Ink)](https://www.amazon.com/dp/B0HGQXF2W1?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.4 | 275 | 95 |  |
-| 3 | [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.3 | 3676 | 89 | Best Budget |
+| 3 | [SONOFF SNZB-02D](https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.3 | 3702 | 89 | Best Budget |
 | 4 | [SONOFF SNZB-02WD](https://www.amazon.com/dp/B0FCG88WW6?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.3 | 701 | 89 |  |
-| 5 | [SONOFF SNZB-02LD (probe)](https://www.amazon.com/dp/B0FCG8N5NC?tag=themisreviews-20&linkCode=ll1) | $26.54 | 4.1 | 1246 | 87 |  |
+| 5 | [SONOFF SNZB-02LD (probe)](https://www.amazon.com/dp/B0FCG8N5NC?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.1 | 1246 | 87 |  |
 | 6 | [SONOFF SNZB-02M AirGuard TH Pressure](https://www.amazon.com/dp/B0H5Q5C76J?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.0 | 317 | 84 |  |
 | 7 | [THIRDREALITY Temperature and Humidity Sensor (LCD)](https://www.amazon.com/dp/B0BF9W3WMK?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.2 | 472 | 83 |  |
 | 8 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 152 | 81 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF SNZB-02DR2 AirGuard TH Zigbee Temperature and Humidity Sensor, 3.6-Inch LCD
 
-Price $14.90, 4.5 stars from 958 Amazon reviews, score 96. 700+ bought in past month.
+Price $14.90, 4.5 stars from 1000 Amazon reviews, score 96. 600+ bought in past month.
 
 A big, readable display with daily highs and lows, and it can show a second room's sensor too.
 
@@ -50,12 +50,12 @@ Pros:
 - 3.6 in. display, readable from across a room
 - Can display another sensor's readings
 - 6 months of history in the app
-- $14.90, 700+ bought in the past month
+- $14.90, 600+ bought in the past month
 
 Cons:
 
 - Bigger than a mini sensor
-- Only 958 reviews
+- Only 1,000 reviews
 - Needs a Zigbee hub
 
 Specs: display: 3.6 in. LCD; accuracy: ±0.4°F, ±2% RH; extras: Daily highs and lows, can show another sensor; power: Battery; hub: Zigbee hub
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/zigbee-temperature-sensors.html#B0HGQXF2W1
 
 SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor, Zigbee 3.0 Hub Required
 
-Price $15.90, 4.3 stars from 3676 Amazon reviews, score 89. 400+ bought in past month.
+Price $15.90, 4.3 stars from 3702 Amazon reviews, score 89. 400+ bought in past month.
 
 An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.
 
@@ -104,7 +104,7 @@ Pros:
 
 - ±0.4°F and ±2% RH stated accuracy
 - LCD display
-- 3,676 reviews at 4.3 stars
+- 3,702 reviews at 4.3 stars
 - $15.90
 
 Cons:
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/zigbee-temperature-sensors.html#B0FCG88WW6
 
 SONOFF SNZB-02LD Zigbee Waterproof Temperature Sensor with 1.5 m Stainless Steel Probe, LCD
 
-Price $26.54, 4.1 stars from 1246 Amazon reviews, score 87. 1K+ bought in past month.
+Price $19.90, 4.1 stars from 1246 Amazon reviews, score 87. 1K+ bought in past month.
 
 A probe sensor for fridges, freezers, pools, and ducts that a room sensor can't reach.
 
@@ -244,7 +244,7 @@ Pros:
 - Zigbee or Thread, Matter compatible
 - 3 buttons with 9 actions
 - Large display
-- 700+ bought in the past month
+- 600+ bought in the past month
 
 Cons:
 
@@ -345,6 +345,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

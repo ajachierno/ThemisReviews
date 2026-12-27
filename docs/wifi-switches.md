@@ -2,7 +2,7 @@
 
 No-hub smart switches that connect straight to your router.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-switches.html  
 Data (JSON): https://themisreviews.com/wifi-switches.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-switches.csv
 
 ## Quick answer
 
-Our top pick is the Kasa HS210 kit at $40.48, rated 4.6 stars from 20,038 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Kasa HS210 kit at $51.58, rated 4.6 stars from 20,038 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1), $40.48, 4.6 stars (20,038 reviews). The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.
+- Best Overall: [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1), $51.58, 4.6 stars (20,038 reviews). The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.
 - Best Budget: [Kasa HS200](https://www.amazon.com/dp/B01EZV35QU?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (43,418 reviews). The best-selling smart switch on Amazon for good reason: it's cheap, reliable, and the Kasa app is easy to live with.
 - Best for 3-Way: [MOES Smart toggle switch](https://www.amazon.com/dp/B0D2X8HCQD?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (81 reviews). One of the few Wi-Fi switches with a real toggle that stays in place, and it handles 3-way.
 - Skip: Bkiyougo 10A wireless smart switch (2-pack). It's listed as a Wi-Fi light switch, but it's a bare relay module meant to be wired into a circuit, and its own ratings don't agree with each other.
@@ -23,7 +23,7 @@ We pulled the best-selling Wi-Fi light switches on Amazon and scored them on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1) | $40.48 | 4.6 | 20038 | 96 | Best Overall |
+| 1 | [Kasa HS210 kit](https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1) | $51.58 | 4.6 | 20038 | 96 | Best Overall |
 | 2 | [Kasa HS200](https://www.amazon.com/dp/B01EZV35QU?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 43418 | 86 | Best Budget |
 | 3 | [Tapo S500 (4-pack)](https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 923 | 86 |  |
 | 4 | [GHome SW5](https://www.amazon.com/dp/B0BS3LG9TX?tag=themisreviews-20&linkCode=ll1) | $14.49 | 4.2 | 1027 | 83 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Kasa Smart 3 Way Switch, HS210 KIT, Need Neutral Wire
 
-Price $40.48, 4.6 stars from 20038 Amazon reviews, score 96. 3K+ bought in past month.
+Price $51.58, 4.6 stars from 20038 Amazon reviews, score 96. 3K+ bought in past month.
 
 The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.
 
@@ -357,6 +357,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

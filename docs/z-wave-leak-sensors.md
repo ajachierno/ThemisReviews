@@ -66,7 +66,7 @@ Review: https://themisreviews.com/z-wave-leak-sensors.html#B0716YVPLG
 
 Aeotec Water Sensor 7 Pro, Z-Wave Plus Flood, Temperature and Humidity Sensor, Z-Wave Hub Required
 
-Price $29.99, 4.1 stars from 118 Amazon reviews, score 75.
+Price $29.99, 4.1 stars from 118 Amazon reviews, score 75. 50+ bought in past month.
 
 A sensitive leak sensor with temperature and humidity for bathrooms and laundry rooms.
 

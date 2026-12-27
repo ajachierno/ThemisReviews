@@ -2,7 +2,7 @@
 
 Wi-Fi and app-controlled garden hose timers, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-hose-timers.html  
 Data (JSON): https://themisreviews.com/wifi-hose-timers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-hose-timers.csv
 
 ## Quick answer
 
-Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 68 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 69 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1), $95.99, 4.9 stars (68 reviews). Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
+- Best Overall: [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1), $95.99, 4.9 stars (69 reviews). Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
 - Best Budget: [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (155 reviews). A weather-smart hose timer with brass fittings and long gateway range.
 - Best Water Tracking: [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (955 reviews). A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
 - Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $72.98, 4.0 stars (1,941 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
@@ -24,7 +24,7 @@ We pulled the smart hose and faucet timers selling on Amazon and scored them on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1) | $95.99 | 4.9 | 68 | 97 | Best Overall |
+| 1 | [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1) | $95.99 | 4.9 | 69 | 97 | Best Overall |
 | 2 | [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 955 | 89 | Best Water Tracking |
 | 3 | [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1) | $72.98 | 4.0 | 1941 | 80 | Best Multi-Zone |
 | 4 | [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 155 | 80 | Best Budget |
@@ -41,7 +41,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 RAINPOINT 2 Zone WiFi Water Timer for Garden Hose, Sprinkler Hose Timer
 
-Price $95.99, 4.9 stars from 68 Amazon reviews, score 97. 50+ bought in past month.
+Price $95.99, 4.9 stars from 69 Amazon reviews, score 97. 50+ bought in past month.
 
 Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- Only 68 reviews
+- Only 69 reviews
 - $95.99
 
 Specs: zones: 2; connection: Gateway (820 ft.) on Wi-Fi; inlet: Brass; extras: Flow meter, 12-month history
@@ -333,6 +333,7 @@ Bring timers inside before the first hard freeze. Water left inside can crack th
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

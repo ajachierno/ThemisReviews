@@ -2,7 +2,7 @@
 
 In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-switches.html  
 Data (JSON): https://themisreviews.com/zigbee-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-switches.csv
 
 ## Quick answer
 
-Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 69 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 70 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (69 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
-- Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (96 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
+- Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (70 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
+- Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (97 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
 
 We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, and scored them on rating, review volume, and features that matter on Zigbee: no-neutral support, 3-way support, and whether a brand-specific hub is required. Wall-mount remotes and in-wall relays aren't on this list.
 
@@ -22,8 +22,8 @@ We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, a
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 85 |  |
-| 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 69 | 80 | Best Overall |
-| 3 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 96 | 78 | Best Budget |
+| 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 70 | 80 | Best Overall |
+| 3 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 97 | 78 | Best Budget |
 | 4 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 534 | 77 |  |
 | 5 | [SONOFF ZBM5-1C-120W](https://www.amazon.com/dp/B0DNHLKWYV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.7 | 67 | 75 |  |
 | 6 | [MOES Zigbee 3-way, 1 gang](https://www.amazon.com/dp/B0D4DGJ32V?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.9 | 58 | 74 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0DN1H69ZP
 
 MOES Zigbee Smart Touch Wall Light Switch, No Neutral Wire, Tuya Zigbee Hub Required
 
-Price $29.99, 4.3 stars from 69 Amazon reviews, score 80.
+Price $29.99, 4.3 stars from 70 Amazon reviews, score 80.
 
 A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B08X3JJD3Z
 
 Martin Jerry Zigbee Smart Switch, No Neutral Required, 1-Channel Rocker Paddle (RP-ZB-S01)
 
-Price $24.99, 3.7 stars from 96 Amazon reviews, score 78.
+Price $24.99, 3.7 stars from 97 Amazon reviews, score 78.
 
 A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
 
@@ -309,6 +309,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Removed Youngzuth 3way Zigbee switch from the avoid list. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-09: Prices, ratings, and review counts refreshed from Amazon.

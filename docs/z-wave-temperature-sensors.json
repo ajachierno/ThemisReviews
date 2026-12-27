@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-26",
- "updated": "2026-12-26",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-26",
-  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 26, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -53,7 +53,7 @@
     "name": "Aeotec Door Window Sensor 8",
     "price": 39.99,
     "rating": 4.1,
-    "reviews_count": 17,
+    "reviews_count": 18,
     "reason": "A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.",
     "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
    },
@@ -91,7 +91,7 @@
    "asin": "B0GR6BB2YT",
    "name": "Aeotec Door Window Sensor 8",
    "price": 39.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $39.99 each): 4.1 stars from 17 reviews, $39.99.",
+   "why": "Highest score (75) among the cheapest third of picks (up to $39.99 each): 4.1 stars from 18 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -222,7 +222,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 17,
+   "reviews_count": 18,
    "score": 75,
    "awards": [
     "Best Budget"
@@ -239,7 +239,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.",
    "pros": [
     "Temperature, humidity, and mold-hazard alerts",
@@ -247,7 +247,7 @@
     "Names SmartThings, Homey, Home Assistant, and Hubitat"
    ],
    "cons": [
-    "Only 17 reviews",
+    "Only 18 reviews",
     "4.1 stars",
     "Overkill if you only need temperature"
    ],
@@ -514,6 +514,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-26",
    "notes": [

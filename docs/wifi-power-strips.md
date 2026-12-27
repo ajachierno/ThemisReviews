@@ -2,7 +2,7 @@
 
 Wi-Fi power strips with individually controlled outlets, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Smart power strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Smart power strips. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-power-strips.html  
 Data (JSON): https://themisreviews.com/wifi-power-strips.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-power-strips.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P316M Smart Power Strip at $59.99, rated 4.6 stars from 398 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Tapo P316M Smart Power Strip at $59.99, rated 4.6 stars from 398 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Tapo P316M Smart Power Strip](https://www.amazon.com/dp/B0F5LNYTR7?tag=themisreviews-20&linkCode=ll1), $59.99, 4.6 stars (398 reviews). Matter and energy monitoring on every outlet, for less than the Kasa.
-- Best Budget: [GHome Smart Outlet Extender](https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1), $29.99, 4.4 stars (1,772 reviews). A cheaper wall-plug extender with smart USB ports.
+- Best Budget: [GHome Smart Outlet Extender](https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1), $38.99, 4.4 stars (1,772 reviews). A cheaper wall-plug extender with smart USB ports.
 - Best for Apple Home: [Tapo P306 Outlet Extender](https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (688 reviews). A wall-plug extender with smart outlets and smart USB ports, and HomeKit.
 
 We pulled the smart power strips on Amazon and scored them on rating, review volume, and features: outlet count, independent control, USB ports, surge protection, and energy monitoring.
@@ -27,7 +27,7 @@ We pulled the smart power strips on Amazon and scored them on rating, review vol
 | 3 | [Tapo P306 Outlet Extender](https://www.amazon.com/dp/B0CYGSFFFW?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 688 | 84 | Best for Apple Home |
 | 4 | [Geeni Surge Ultra Smart 8-Outlet](https://www.amazon.com/dp/B0CP4D62RX?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 559 | 82 |  |
 | 5 | [BN-LINK Smart Power Strip (6 outlets)](https://www.amazon.com/dp/B097NJ8Y4N?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.0 | 637 | 78 |  |
-| 6 | [GHome Smart Outlet Extender](https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 1772 | 76 | Best Budget |
+| 6 | [GHome Smart Outlet Extender](https://www.amazon.com/dp/B0B9WQL3FD?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.4 | 1772 | 76 | Best Budget |
 | 7 | [Amazon Basics Smart Power Strip (6 outlets)](https://www.amazon.com/dp/B0C453CLSY?tag=themisreviews-20&linkCode=ll1) | $34.79 | 4.4 | 739 | 76 |  |
 | 8 | [Yozisital Smart Power Strip (6 smart + 2)](https://www.amazon.com/dp/B0DZWLRKGW?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 399 | 75 |  |
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/wifi-power-strips.html#B097NJ8Y4N
 
 GHome Smart Outlet Extender, 3 Smart Outlets and 3 Smart USB Ports, Works with Alexa and Google Home, 15A
 
-Price $29.99, 4.4 stars from 1772 Amazon reviews, score 76. 2K+ bought in past month.
+Price $38.99, 4.4 stars from 1772 Amazon reviews, score 76. 2K+ bought in past month.
 
 A cheaper wall-plug extender with smart USB ports.
 
@@ -180,7 +180,7 @@ Works with: Amazon Alexa, Google Home (GHome app)
 
 Pros:
 
-- $29.99
+- $38.99
 - 1,772 reviews
 - Smart USB ports
 
@@ -265,6 +265,7 @@ On most smart strips, yes: each outlet appears as its own switch in the app and 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: New Best Budget: GHome Smart Outlet Extender. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 804 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.5 stars from 825 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (804 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
-- Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,651 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
+- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.5 stars (825 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
+- Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,737 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
 - Best for Mixed Households: [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.1 stars (612 reviews). A credit-card tracker for wallets and passports that charges wirelessly.
 
 We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.
@@ -22,10 +22,10 @@ We pulled the Bluetooth item trackers selling on Amazon and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12651 | 90 | Best for Samsung |
+| 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12737 | 90 | Best for Samsung |
 | 2 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.1 | 612 | 86 | Best for Mixed Households |
-| 3 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 804 | 84 | Best Budget |
-| 4 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 6638 | 83 |  |
+| 3 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.5 | 825 | 84 | Best Budget |
+| 4 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.4 | 6638 | 83 |  |
 | 5 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $29.00 | 4.0 | 1518 | 78 |  |
 | 6 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 17455 | 75 |  |
 | 7 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.2 | 17686 | 73 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Samsung Galaxy SmartTag2 Bluetooth Tracker, for Android 11 or Later, 1 Pack, Black
 
-Price $24.99, 4.4 stars from 12651 Amazon reviews, score 90. 3K+ bought in past month.
+Price $24.99, 4.4 stars from 12737 Amazon reviews, score 90. 1K+ bought in past month.
 
 The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FVYDTHZ3
 
 Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67
 
-Price $14.39, 4.5 stars from 804 Amazon reviews, score 84. 1K+ bought in past month.
+Price $14.39, 4.5 stars from 825 Amazon reviews, score 84. 1K+ bought in past month.
 
 An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 
@@ -103,7 +103,7 @@ Pros:
 Cons:
 
 - iPhone only
-- Only 804 reviews
+- Only 825 reviews
 - Sold by a reseller
 
 Specs: network: Apple Find My; phones: iPhone, iPad; battery: Replaceable; extras: MFi certified; pack: 4
@@ -115,13 +115,13 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FSKPVR91
 
 UGREEN FineTrack Air Tracker Tags (iOS Only), 4-Pack, Works with Apple Find My
 
-Price $23.99, 4.4 stars from 6638 Amazon reviews, score 83. 10K+ bought in past month.
+Price $20.99, 4.4 stars from 6638 Amazon reviews, score 83. 10K+ bought in past month.
 
-Four Find My tags with longer battery life than an AirTag, for $23.99.
+Four Find My tags with longer battery life than an AirTag, for $20.99.
 
 Pros:
 
-- $23.99 for 4
+- $20.99 for 4
 - Replaceable battery up to 2 years
 - Built-in keyring hole
 - 10K+ bought in the past month
@@ -230,6 +230,7 @@ Mostly no. Trackers report to their phone network, not to Apple Home, Alexa, or 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Chipolo LOOP. New Best for Mixed Households: Pebblebee Card 5.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

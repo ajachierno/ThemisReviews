@@ -2,7 +2,7 @@
 
 Temperature and humidity sensors that work across every major smart home system, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/matter-temperature-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,557 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $79.55, rated 4.2 stars from 10,606 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1), $79.55, 4.2 stars (10,557 reviews). Four weatherproof sensors and the hub that brings them into Matter.
+- Best Overall: [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1), $79.55, 4.2 stars (10,606 reviews). Four weatherproof sensors and the hub that brings them into Matter.
 - Best Outdoor: [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1), $87.95, 3.8 stars (84 reviews). An outdoor Thread weather sensor you can ask Siri, Alexa, or Google about.
 
 We pulled the temperature and humidity sensors on Amazon whose listings name Matter support and scored them on rating, review volume, and features: display, accuracy, and battery life.
@@ -21,10 +21,10 @@ We pulled the temperature and humidity sensors on Amazon whose listings name Mat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10557 | 87 | Best Overall |
+| 1 | [SwitchBot 4 outdoor sensors + Hub 2 (Matter)](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $79.55 | 4.2 | 10606 | 87 | Best Overall |
 | 2 | [Eve Weather (Matter)](https://www.amazon.com/dp/B0D81BVH6P?tag=themisreviews-20&linkCode=ll1) | $87.95 | 3.8 | 84 | 84 | Best Outdoor |
 | 3 | [Aqara Climate Sensor W100](https://www.amazon.com/dp/B0DWSK5H33?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 152 | 82 |  |
-| 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.0 | 36 | 73 |  |
+| 4 | [mirsz Matter Temperature Humidity Sensor (LCD)](https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.0 | 36 | 73 |  |
 | 5 | [arre Temperature Humidity Air Pressure Sensor](https://www.amazon.com/dp/B0DB8TJ2HH?tag=themisreviews-20&linkCode=ll1) | $39.99 | 2.7 | 54 | 59 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter Enabled), IP65 Indoor/Outdoor Thermometer
 
-Price $79.55, 4.2 stars from 10557 Amazon reviews, score 87. 100+ bought in past month.
+Price $79.55, 4.2 stars from 10606 Amazon reviews, score 87. 50+ bought in past month.
 
 Four weatherproof sensors and the hub that brings them into Matter.
 
@@ -87,7 +87,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0D81BVH6P
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
-Price $39.99, 3.8 stars from 152 Amazon reviews, score 82. 700+ bought in past month.
+Price $39.99, 3.8 stars from 152 Amazon reviews, score 82. 600+ bought in past month.
 
 A sensor and scene remote in one, on Thread or Zigbee.
 
@@ -114,7 +114,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0DWSK5H33
 
 Matter Over Thread Temperature and Humidity Sensor with LCD
 
-Price $29.99, 4.0 stars from 36 Amazon reviews, score 73. 50+ bought in past month.
+Price $33.99, 4.0 stars from 36 Amazon reviews, score 73. 50+ bought in past month.
 
 A cheap Thread sensor with a display and good stated accuracy.
 
@@ -122,7 +122,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $29.99
+- $33.99
 - ±0.2°C stated accuracy
 - LCD display
 
@@ -180,6 +180,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Removed Eve Weather (Matter), reseller listing from the avoid list.

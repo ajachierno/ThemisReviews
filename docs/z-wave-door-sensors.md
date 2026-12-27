@@ -2,7 +2,7 @@
 
 Battery Z-Wave contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-door-sensors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1), $39.75, 4.1 stars (187 reviews). The best general-purpose Z-Wave contact sensor: small, Long Range, and easy to hide.
 - Best for Ring Alarm: [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1), $14.99, 4.7 stars (29,724 reviews). The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.
-- Best Multi-Sensor: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (17 reviews). A contact sensor that also tracks tilt, vibration, temperature, and humidity, with mold-risk alerts.
+- Best Multi-Sensor: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (18 reviews). A contact sensor that also tracks tilt, vibration, temperature, and humidity, with mold-risk alerts.
 - Best Hidden: [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1), $37.99, 3.8 stars (354 reviews). A hidden sensor that fits in a hole drilled into the door frame, for doors where a stick-on sensor looks wrong.
 
 We pulled the Z-Wave door and window sensors selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, extra sensors, and recessed designs. The list is short because few makers still sell standalone Z-Wave contact sensors.
@@ -24,7 +24,7 @@ We pulled the Z-Wave door and window sensors selling on Amazon and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1) | $39.75 | 4.1 | 187 | 77 | Best Overall |
-| 2 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 17 | 73 | Best Multi-Sensor |
+| 2 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 18 | 74 | Best Multi-Sensor |
 | 3 | [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.7 | 29724 | 72 | Best for Ring Alarm |
 | 4 | [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.8 | 354 | 69 | Best Hidden |
 | 5 | [Aeotec Door/Window Sensor 7 Pro](https://www.amazon.com/dp/B08LDJJWSY?tag=themisreviews-20&linkCode=ll1) | $47.99 | 3.6 | 113 | 69 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz 800 Series Z-Wave Long Range Open/Close XS Sensor ZSE41 800LR, Hub Required
 
-Price $39.75, 4.1 stars from 187 Amazon reviews, score 77. 200+ bought in past month.
+Price $39.75, 4.1 stars from 187 Amazon reviews, score 77. 100+ bought in past month.
 
 The best general-purpose Z-Wave contact sensor: small, Long Range, and easy to hide.
 
@@ -48,7 +48,7 @@ Pros:
 - Extra small, fits most frames
 - 800 Series Long Range
 - Rubber-coated against splashes; outdoor case sold separately
-- 200+ bought in the past month
+- 100+ bought in the past month
 
 Cons:
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/z-wave-door-sensors.html#B09JKKLRLW
 
 Aeotec Door Window Sensor 8, Z-Wave Long Range 800 Series, Open/Close, Temperature and Humidity
 
-Price $39.99, 4.1 stars from 17 Amazon reviews, score 73. 50+ bought in past month.
+Price $39.99, 4.1 stars from 18 Amazon reviews, score 74.
 
 A contact sensor that also tracks tilt, vibration, temperature, and humidity, with mold-risk alerts.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- Only 17 reviews
+- Only 18 reviews
 - Larger than single-purpose sensors
 - $39.99
 
@@ -241,6 +241,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

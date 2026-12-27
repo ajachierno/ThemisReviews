@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-25",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the Eve Energy (Matter) at $43.95, rated 4.2 stars from 788 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the Eve Energy (Matter) at $43.95, rated 4.2 stars from 790 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -41,7 +41,7 @@
     "name": "Eve Energy (Matter)",
     "price": 43.95,
     "rating": 4.2,
-    "reviews_count": 788,
+    "reviews_count": 790,
     "reason": "The Thread plug most people should get. It meters power, runs locally, and has the most reviews here.",
     "amazon_url": "https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,7 +51,7 @@
     "name": "Onvis Thread plug with energy monitoring",
     "price": 19.99,
     "rating": 4.3,
-    "reviews_count": 51,
+    "reviews_count": 52,
     "reason": "Onvis's energy-monitoring Thread plug, cheaper than Eve Energy.",
     "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1"
    },
@@ -81,7 +81,7 @@
    "asin": "B0BZBGD87V",
    "name": "Eve Energy (Matter)",
    "price": 43.95,
-   "why": "Highest score on the page (83): 4.2 stars from 788 reviews, $43.95.",
+   "why": "Highest score on the page (83): 4.2 stars from 790 reviews, $43.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BZBGD87V?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -89,7 +89,7 @@
    "asin": "B0H7X7T22R",
    "name": "Onvis Thread plug with energy monitoring",
    "price": 19.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $19.99 each): 4.3 stars from 51 reviews, $19.99.",
+   "why": "Highest score (80) among the cheapest third of picks (up to $19.99 each): 4.3 stars from 52 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H7X7T22R?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -112,7 +112,7 @@
    "price": 43.95,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 788,
+   "reviews_count": 790,
    "score": 83,
    "awards": [
     "Best Overall"
@@ -279,7 +279,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 51,
+   "reviews_count": 52,
    "score": 80,
    "awards": [
     "Best Budget"
@@ -307,7 +307,7 @@
     "$19.99"
    ],
    "cons": [
-    "Only 51 reviews",
+    "Only 52 reviews",
     "Needs a Thread border router",
     "Sold by the brand, not Amazon"
    ],
@@ -481,6 +481,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

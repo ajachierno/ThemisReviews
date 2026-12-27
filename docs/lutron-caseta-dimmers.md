@@ -2,7 +2,7 @@
 
 Caseta switches and dimmers on Lutron's Clear Connect RF, ranked.
 
-Data captured 2026-12-22 from Amazon listings; protocol: Lutron Clear Connect; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Lutron Clear Connect; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/lutron-caseta-dimmers.html  
 Data (JSON): https://themisreviews.com/lutron-caseta-dimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/lutron-caseta-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,078 Amazon reviews (prices checked Dec 22, 2026).
+Our top pick is the Lutron Caseta 3-way dimmer kit at $74.95, rated 4.7 stars from 3,080 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,078 reviews). The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.
-- Best Budget: [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1), $69.20, 4.8 stars (1,058 reviews). The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.
+- Best Overall: [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (3,080 reviews). The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.
+- Best Budget: [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1), $69.20, 4.8 stars (1,059 reviews). The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.
 - Best Starter Kit: [Lutron Caseta smart switch starter kit](https://www.amazon.com/dp/B08FRPJFXQ?tag=themisreviews-20&linkCode=ll1), $104.95, 4.6 stars (295 reviews). Everything you need for your first Caseta switch, including the Smart Hub that every other product here requires.
 - Best On/Off Switch: [Lutron Caseta 3-way switch kit](https://www.amazon.com/dp/B08FRN8FK5?tag=themisreviews-20&linkCode=ll1), $74.95, 4.7 stars (1,474 reviews). The on/off version of the 3-way kit, popular for porch, patio, and garage lights.
 
@@ -23,9 +23,9 @@ We pulled the Lutron Caseta switches, dimmers, and kits selling on Amazon and sc
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.7 | 3078 | 92 | Best Overall |
+| 1 | [Lutron Caseta 3-way dimmer kit](https://www.amazon.com/dp/B07HM6L48C?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.7 | 3080 | 92 | Best Overall |
 | 2 | [Lutron Caseta 3-way Diva dimmer kit](https://www.amazon.com/dp/B0CJ6DFMT7?tag=themisreviews-20&linkCode=ll1) | $84.95 | 4.7 | 179 | 92 |  |
-| 3 | [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1) | $69.20 | 4.8 | 1058 | 86 | Best Budget |
+| 3 | [Lutron Caseta smart dimmer with wallplate](https://www.amazon.com/dp/B07SJJBTYY?tag=themisreviews-20&linkCode=ll1) | $69.20 | 4.8 | 1059 | 86 | Best Budget |
 | 4 | [Lutron Caseta smart dimmer](https://www.amazon.com/dp/B00KLAXFQA?tag=themisreviews-20&linkCode=ll1) | $64.95 | 4.7 | 5683 | 85 |  |
 | 5 | [Lutron Caseta Diva smart dimmer](https://www.amazon.com/dp/B0BSHKS26L?tag=themisreviews-20&linkCode=ll1) | $74.20 | 4.7 | 711 | 85 |  |
 | 6 | [Lutron Caseta 3-way switch kit](https://www.amazon.com/dp/B08FRN8FK5?tag=themisreviews-20&linkCode=ll1) | $74.95 | 4.7 | 1474 | 80 | Best On/Off Switch |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Lutron Caseta 3-Way Smart Dimmer Kit; LED Dimmer, Wireless Remote & Bracket
 
-Price $74.95, 4.7 stars from 3078 Amazon reviews, score 92. 1K+ bought in past month.
+Price $74.95, 4.7 stars from 3080 Amazon reviews, score 92. 1K+ bought in past month.
 
 The kit most people should start with. It installs in old boxes without a neutral, and the Pico gives you a second switch location without running wire.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/lutron-caseta-dimmers.html#B0CJ6DFMT7
 
 Lutron Caseta Smart Dimmer Switch (Smart Hub Required), with Wallplate
 
-Price $69.20, 4.8 stars from 1058 Amazon reviews, score 86. 50+ bought in past month.
+Price $69.20, 4.8 stars from 1059 Amazon reviews, score 86. 50+ bought in past month.
 
 The standard Caseta dimmer bundled with a wallplate. It has the highest rating on this list.
 
@@ -103,7 +103,7 @@ Works with: Apple Home, Google Home, Amazon Alexa, SmartThings, Home Assistant
 
 Pros:
 
-- 4.8 stars from 1,058 reviews
+- 4.8 stars from 1,059 reviews
 - No neutral wire needed
 - Wallplate included
 
@@ -233,7 +233,7 @@ Review: https://themisreviews.com/lutron-caseta-dimmers.html#B0CJGL5QKX
 
 Lutron Caseta Smart Switch Starter Kit; Smart Light Switch, Hub & Wallplate
 
-Price $104.95, 4.6 stars from 295 Amazon reviews, score 76. 400+ bought in past month.
+Price $104.95, 4.6 stars from 295 Amazon reviews, score 76. 300+ bought in past month.
 
 Everything you need for your first Caseta switch, including the Smart Hub that every other product here requires.
 
@@ -333,6 +333,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.

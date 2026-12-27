@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Vibration sensors",
- "data_captured": "2026-12-25",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.1 stars from 664 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.2 stars from 669 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0C9DP249C",
     "name": "THIRDREALITY Smart Vibration Sensor",
     "price": 15.99,
-    "rating": 4.1,
-    "reviews_count": 664,
+    "rating": 4.2,
+    "reviews_count": 669,
     "reason": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
     "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
    },
@@ -66,7 +66,7 @@
    "asin": "B0C9DP249C",
    "name": "THIRDREALITY Smart Vibration Sensor",
    "price": 15.99,
-   "why": "Highest score on the page (86): 4.1 stars from 664 reviews, $15.99.",
+   "why": "Highest score on the page (87): 4.2 stars from 669 reviews, $15.99.",
    "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -88,9 +88,9 @@
    "model": "Smart Vibration Sensor",
    "price": 15.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 664,
-   "score": 86,
+   "rating": 4.2,
+   "reviews_count": 669,
+   "score": 87,
    "awards": [
     "Best Overall"
    ],
@@ -107,15 +107,15 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "900+ bought in past month",
    "verdict": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
    "pros": [
     "Built-in 110 dB alarm",
     "Works with Echo, Home Assistant, SmartThings",
-    "1K+ bought in the past month"
+    "900+ bought in the past month"
    ],
    "cons": [
-    "4.1 stars",
+    "4.2 stars",
     "No tilt detection listed",
     "Sensitivity set by switches"
    ],
@@ -349,11 +349,11 @@
    "name": "Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White",
    "brand": "Aqara",
    "model": "Multi-State Sensor P100",
-   "price": 25.49,
+   "price": 29.99,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 160,
-   "score": 65,
+   "rating": 3.3,
+   "reviews_count": 162,
+   "score": 66,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -415,6 +415,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

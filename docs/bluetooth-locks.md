@@ -2,7 +2,7 @@
 
 App-controlled locks that talk to your phone directly.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Bluetooth; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-locks.html  
 Data (JSON): https://themisreviews.com/bluetooth-locks.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-locks.csv
 
 ## Quick answer
 
-Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,405 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Sifely Fingerprint lock with handle at $69.99, rated 4.4 stars from 4,406 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (4,405 reviews). A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
+- Best Overall: [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (4,406 reviews). A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
 - Skip: Yale Digital Keypad Deadbolt. It's a decent keypad deadbolt, but it isn't a smart lock. It appears in smart lock search results with no connectivity at all.
 
 We pulled the Bluetooth smart locks selling on Amazon and scored them on rating, review volume, and features: fingerprint readers, keypads, and handles. Bluetooth locks work when you're nearby; remote access needs a separate Wi-Fi gateway.
@@ -21,12 +21,12 @@ We pulled the Bluetooth smart locks selling on Amazon and scored them on rating,
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 4405 | 95 | Best Overall |
+| 1 | [Sifely Fingerprint lock with handle](https://www.amazon.com/dp/B08D29XQS7?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 4406 | 95 | Best Overall |
 | 2 | [Ulecoce U68 with knob](https://www.amazon.com/dp/B0D6B4JZCT?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.3 | 860 | 94 |  |
 | 3 | [Wyze Auto-Lock Bolt](https://www.amazon.com/dp/B09R38VVXF?tag=themisreviews-20&linkCode=ll1) | $68.98 | 4.5 | 3257 | 87 |  |
 | 4 | [Yamiry Fingerprint handle lock](https://www.amazon.com/dp/B0C66NCTXX?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.3 | 3806 | 86 |  |
-| 5 | [Yamiry Fingerprint keypad knob](https://www.amazon.com/dp/B0DGQ8HCVB?tag=themisreviews-20&linkCode=ll1) | $87.98 | 4.4 | 2421 | 86 |  |
-| 6 | [Veise VE017](https://www.amazon.com/dp/B0DCJYTLFX?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.3 | 1605 | 86 |  |
+| 5 | [Yamiry Fingerprint keypad knob](https://www.amazon.com/dp/B0DGQ8HCVB?tag=themisreviews-20&linkCode=ll1) | $64.50 | 4.4 | 2421 | 86 |  |
+| 6 | [Veise VE017](https://www.amazon.com/dp/B0DCJYTLFX?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 1605 | 86 |  |
 | 7 | [DESLOC B200](https://www.amazon.com/dp/B0D9JX1Y9Z?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 1792 | 85 |  |
 | 8 | [Yamiry Fingerprint keypad deadbolt](https://www.amazon.com/dp/B0FMY3JLDR?tag=themisreviews-20&linkCode=ll1) | $52.99 | 4.3 | 449 | 85 |  |
 | 9 | [Yale Bluetooth keypad deadbolt](https://www.amazon.com/dp/B0B9HY417C?tag=themisreviews-20&linkCode=ll1) | $140.00 | 4.3 | 297 | 76 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Bluetooth Fingerprint Smart Lock with Handle and Keypad, Keyless Entry by Code, Fob or Auto-Lock, Fits Most US Doors, Alexa and Google Compatible
 
-Price $69.99, 4.4 stars from 4405 Amazon reviews, score 95. 300+ bought in past month.
+Price $69.99, 4.4 stars from 4406 Amazon reviews, score 95. 300+ bought in past month.
 
 A handle lock with fingerprint, fob, and auto-lock, popular with Airbnb hosts.
 
@@ -45,7 +45,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- 4.4 stars from 4,405 reviews
+- 4.4 stars from 4,406 reviews
 - Auto-lock
 - Time-limited codes for guests and cleaners
 
@@ -144,7 +144,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0C66NCTXX
 
 Keypad Smart Door Knob Lock, Yamiry Fingerprint Keyless Entry Handle Lock
 
-Price $87.98, 4.4 stars from 2421 Amazon reviews, score 86. 3K+ bought in past month.
+Price $64.50, 4.4 stars from 2421 Amazon reviews, score 86. 3K+ bought in past month.
 
 A fingerprint door knob for interior or side doors, with auto lock.
 
@@ -169,7 +169,7 @@ Review: https://themisreviews.com/bluetooth-locks.html#B0DGQ8HCVB
 
 Veise VE017 Fingerprint Smart Door Lock with App Control, Matte Black
 
-Price $49.98, 4.3 stars from 1605 Amazon reviews, score 86. 3K+ bought in past month.
+Price $49.99, 4.3 stars from 1605 Amazon reviews, score 86. 3K+ bought in past month.
 
 The best value in Bluetooth fingerprint deadbolts: cheap, popular, and well rated.
 
@@ -177,7 +177,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- $49.98 with 4.3 stars from 1,605 reviews
+- $49.99 with 4.3 stars from 1,605 reviews
 - Swedish FPC fingerprint sensor
 - USB-C emergency power
 - 3K+ bought in the past month, sold by Amazon
@@ -303,6 +303,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

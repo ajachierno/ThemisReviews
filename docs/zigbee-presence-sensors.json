@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-25",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-25",
-  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 299 Amazon reviews (prices checked Dec 25, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 309 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF SNZB-06P24",
     "price": 24.9,
     "rating": 4.0,
-    "reviews_count": 299,
+    "reviews_count": 309,
     "reason": "Detects breathing-level movement and lets you set up to seven zones.",
     "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara FP300",
     "price": 49.99,
     "rating": 3.6,
-    "reviews_count": 1127,
+    "reviews_count": 1140,
     "reason": "A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,9 +61,9 @@
     "label": "Best for Aqara Homes",
     "asin": "B0D5QPH3T6",
     "name": "Aqara FP1E",
-    "price": 39.99,
+    "price": 49.99,
     "rating": 4.0,
-    "reviews_count": 527,
+    "reviews_count": 529,
     "reason": "Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.",
     "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0GZVPQQRX",
    "name": "SONOFF SNZB-06P24",
    "price": 24.9,
-   "why": "Highest score on the page (86): 4.0 stars from 299 reviews, $24.90.",
+   "why": "Highest score on the page (86): 4.0 stars from 309 reviews, $24.90.",
    "amazon_url": "https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,15 +84,15 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,127 reviews, $49.99.",
+   "why": "Highest score of the picks that fit this award (81): 3.6 stars from 1,140 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Aqara Homes",
    "asin": "B0D5QPH3T6",
    "name": "Aqara FP1E",
-   "price": 39.99,
-   "why": "Highest score (66) among Aqara picks: 4.0 stars from 527 reviews, $39.99.",
+   "price": 49.99,
+   "why": "Highest score (66) among Aqara picks: 4.0 stars from 529 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 24.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 299,
+   "reviews_count": 309,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -163,7 +163,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 1127,
+   "reviews_count": 1140,
    "score": 81,
    "awards": [
     "Best Battery-Powered"
@@ -221,7 +221,7 @@
    "price": 17.9,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 558,
+   "reviews_count": 569,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -375,10 +375,10 @@
    "name": "Aqara Zigbee Presence Sensor FP1E, mmWave Radar Wired Motion Sensor",
    "brand": "Aqara",
    "model": "FP1E",
-   "price": 39.99,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 527,
+   "reviews_count": 529,
    "score": 66,
    "awards": [
     "Best for Aqara Homes"
@@ -643,6 +643,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

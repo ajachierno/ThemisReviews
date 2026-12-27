@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-26",
- "updated": "2026-12-26",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-26",
-  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 253 Amazon reviews (prices checked Dec 26, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 253 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,7 +52,7 @@
     "name": "THIRDREALITY Smart Color Bulb ZL1 (4-pack)",
     "price": 26.99,
     "rating": 4.3,
-    "reviews_count": 691,
+    "reviews_count": 694,
     "reason": "Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.",
     "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1"
    },
@@ -93,7 +93,7 @@
    "asin": "B0DHFSDV46",
    "name": "THIRDREALITY Smart Color Bulb ZL1 (4-pack)",
    "price": 26.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $6.75 each): 4.3 stars from 691 reviews, $26.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $6.75 each): 4.3 stars from 694 reviews, $26.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -175,6 +175,61 @@
   },
   {
    "rank": 2,
+   "asin": "B0DHFSDV46",
+   "name": "THIRDREALITY Zigbee Smart Color Bulb ZL1 4-Pack, A19 RGBCW, 2700K-6500K, 800 Lumens",
+   "brand": "THIRDREALITY",
+   "model": "Smart Color Bulb ZL1 (4-pack)",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 694,
+   "score": 86,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.",
+   "pros": [
+    "About $6.75 per color bulb",
+    "2K+ bought in the past month",
+    "Zigbee repeaters"
+   ],
+   "cons": [
+    "800 lumens, dimmer than the 1,100 lm color bulbs here",
+    "Shares its review count with the single",
+    "Needs a Zigbee hub"
+   ],
+   "specs": {
+    "light": "Color + white",
+    "lumens": "800 lm",
+    "shape": "A19",
+    "hub": "Echo with Zigbee, or any Zigbee 3.0 hub",
+    "pack": "4 bulbs"
+   },
+   "features": {
+    "color": true,
+    "bright": false,
+    "open_hub": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61X+ACNuJGL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-bulbs.html#B0DHFSDV46"
+  },
+  {
+   "rank": 3,
    "asin": "B0DHCJ67XX",
    "name": "THIRDREALITY Smart Color Bulb ZL1, Zigbee, A19 RGBCW, 800 Lumens, Zigbee Hub Required",
    "brand": "THIRDREALITY",
@@ -226,61 +281,6 @@
    "image": "https://m.media-amazon.com/images/I/61RYtqaKfeL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DHCJ67XX?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-bulbs.html#B0DHCJ67XX"
-  },
-  {
-   "rank": 3,
-   "asin": "B0DHFSDV46",
-   "name": "THIRDREALITY Zigbee Smart Color Bulb ZL1 4-Pack, A19 RGBCW, 2700K-6500K, 800 Lumens",
-   "brand": "THIRDREALITY",
-   "model": "Smart Color Bulb ZL1 (4-pack)",
-   "price": 26.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 691,
-   "score": 86,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "Four ZL1 bulbs for about $6.75 each, selling 2K+ a month.",
-   "pros": [
-    "About $6.75 per color bulb",
-    "2K+ bought in the past month",
-    "Zigbee repeaters"
-   ],
-   "cons": [
-    "800 lumens, dimmer than the 1,100 lm color bulbs here",
-    "Shares its review count with the single",
-    "Needs a Zigbee hub"
-   ],
-   "specs": {
-    "light": "Color + white",
-    "lumens": "800 lm",
-    "shape": "A19",
-    "hub": "Echo with Zigbee, or any Zigbee 3.0 hub",
-    "pack": "4 bulbs"
-   },
-   "features": {
-    "color": true,
-    "bright": false,
-    "open_hub": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61X+ACNuJGL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DHFSDV46?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-bulbs.html#B0DHFSDV46"
   },
   {
    "rank": 4,
@@ -505,7 +505,7 @@
    "name": "Sengled Zigbee Smart Light Bulbs, Daylight 60W Equivalent A19, Smart Hub Required, 8 Pack",
    "brand": "Sengled",
    "model": "Zigbee bulb (daylight, 8-pack)",
-   "price": 23.43,
+   "price": 23.45,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 3863,
@@ -624,6 +624,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-26",
    "notes": [

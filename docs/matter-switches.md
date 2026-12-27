@@ -2,7 +2,7 @@
 
 Switches that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-switches.html  
 Data (JSON): https://themisreviews.com/matter-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-switches.csv
 
 ## Quick answer
 
-Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 643 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 644 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (643 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
-- Best Budget: [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (619 reviews). One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
+- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (644 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
+- Best Budget: [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (630 reviews). One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
 - Skip: MOES Matter-WiFi 1 gang switch. You can't tell from this listing what you're buying. The title says a single 1-gang switch, and the bullets describe a double switch that controls two fixtures.
 
 We pulled the Matter light switches selling on Amazon and scored them on rating, review volume, and features: 3-way support, Thread versus Wi-Fi, and no-neutral options. The comparison table shows whether each switch runs Matter over Wi-Fi or over Thread.
@@ -22,11 +22,11 @@ We pulled the Matter light switches selling on Amazon and scored them on rating,
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 643 | 88 | Best Overall |
+| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 644 | 88 | Best Overall |
 | 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 85 |  |
-| 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.8 | 90 | 72 |  |
+| 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 92 | 72 |  |
 | 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.6 | 1238 | 71 |  |
-| 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 619 | 71 | Best Budget |
+| 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 630 | 71 | Best Budget |
 | 6 | [Leviton D315S-1RW](https://www.amazon.com/dp/B0GR1TR26Y?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 303 | 71 |  |
 | 7 | [Tapo S505 (2-pack)](https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.5 | 942 | 70 |  |
 | 8 | [SONOFF TX Gen2 T6-1C-120M](https://www.amazon.com/dp/B0FSRR5K9J?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 109 | 70 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Smart Switch, S515, Single-Pole/3-Way/4-Way, Matter Compatible
 
-Price $15.99, 4.4 stars from 643 Amazon reviews, score 88. 4K+ bought in past month.
+Price $15.99, 4.4 stars from 644 Amazon reviews, score 88. 3K+ bought in past month.
 
 The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 
@@ -50,7 +50,7 @@ Pros:
 - Works single-pole, 3-way, or 4-way
 - Tracks energy use of the connected lights
 - Matter certified, plus Alexa, Siri, Google, and Bixby
-- 4K+ bought in the past month, sold by Amazon
+- 3K+ bought in the past month, sold by Amazon
 
 Cons:
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DN1H69ZP
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
-Price $44.99, 3.8 stars from 90 Amazon reviews, score 72.
+Price $49.95, 3.8 stars from 92 Amazon reviews, score 72.
 
 The privacy pick. Eve runs entirely local over Thread with no Eve cloud or account, and it handles 3-way by replacing one switch.
 
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/matter-switches.html#B0CC8NP7ZD
 
 Tapo Matter Smart Light Switch, S505, Single Pole, Need Neutral Wire
 
-Price $14.39, 4.6 stars from 619 Amazon reviews, score 71. 1K+ bought in past month.
+Price $14.39, 4.6 stars from 630 Amazon reviews, score 71. 500+ bought in past month.
 
 One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
 
@@ -158,7 +158,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $14.39 with 4.6 stars from 619 reviews
+- $14.39 with 4.6 stars from 630 reviews
 - Matter multi-admin across Apple Home, Alexa, Google, and SmartThings
 - Local control when the internet is down
 - Sold by Amazon
@@ -359,6 +359,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: New Best Budget: Tapo S505. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

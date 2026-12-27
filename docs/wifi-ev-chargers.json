@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "EV chargers",
- "data_captured": "2026-12-26",
- "updated": "2026-12-25",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-26",
-  "lead": "Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 267 Amazon reviews (prices checked Dec 26, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the IYILO 48 A hardwired at $399.99, rated 4.6 stars from 271 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "IYILO 48 A hardwired",
     "price": 399.99,
     "rating": 4.6,
-    "reviews_count": 267,
+    "reviews_count": 271,
     "reason": "48 A with power sharing, so two chargers can run on one breaker.",
     "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,9 +51,9 @@
     "label": "Best Budget",
     "asin": "B0CG8D445Q",
     "name": "AIMILER 32 A Wi-Fi charger",
-    "price": 229.99,
+    "price": 239.99,
     "rating": 4.6,
-    "reviews_count": 1400,
+    "reviews_count": 1403,
     "reason": "A cheap plug-in charger with app scheduling and a touch screen.",
     "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
    }
@@ -66,15 +66,15 @@
    "asin": "B0FP886BVQ",
    "name": "IYILO 48 A hardwired",
    "price": 399.99,
-   "why": "Highest score on the page (91): 4.6 stars from 267 reviews, $399.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 271 reviews, $399.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CG8D445Q",
    "name": "AIMILER 32 A Wi-Fi charger",
-   "price": 229.99,
-   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,400 reviews, $229.99.",
+   "price": 239.99,
+   "why": "Highest score (83) among the cheapest third of picks (up to $309.96 each): 4.6 stars from 1,403 reviews, $239.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -89,7 +89,7 @@
    "price": 399.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 267,
+   "reviews_count": 271,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -101,7 +101,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "48 A with power sharing, so two chargers can run on one breaker.",
    "pros": [
     "Power sharing and dynamic load balancing",
@@ -109,7 +109,7 @@
     "Energy Star"
    ],
    "cons": [
-    "Only 267 reviews",
+    "Only 271 reviews",
     "Sold as EVRA Energy",
     "Needs an electrician"
    ],
@@ -227,10 +227,10 @@
    "name": "Level 2 EV Charger, 32 A, Wi-Fi App, 25 ft Cable, NEMA 14-50P Plug, J1772, ETL Certified",
    "brand": "AIMILER",
    "model": "32 A Wi-Fi charger",
-   "price": 229.99,
+   "price": 239.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1400,
+   "reviews_count": 1403,
    "score": 83,
    "awards": [
     "Best Budget"
@@ -242,10 +242,10 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A cheap plug-in charger with app scheduling and a touch screen.",
    "pros": [
-    "$229.99",
+    "$239.99",
     "4.6 stars from 1,364 reviews",
     "NEMA Type 4 rated"
    ],
@@ -564,6 +564,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [

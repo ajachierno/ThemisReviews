@@ -2,7 +2,7 @@
 
 In-wall on/off switches for Z-Wave hubs, ranked from live Amazon data.
 
-Data captured 2026-12-21 from Amazon listings; protocol: Z-Wave; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Z-Wave; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-switches.html  
 Data (JSON): https://themisreviews.com/z-wave-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-switches.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 219 Amazon reviews (prices checked Dec 21, 2026).
+Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 222 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (219 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
-- Best Budget: [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1), $39.99, 4.2 stars (70 reviews). Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.
+- Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (222 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
+- Best Budget: [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (72 reviews). Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.
 - Skip: Ecolink STLS2-ZWAVE5. Despite "Smart Switch" in the title, this isn't an in-wall switch. It's a battery-powered motor that clips over your existing toggle and flips it.
 
 We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each listing's specs, and scored them on rating, review volume, and the features that matter on a Z-Wave network: 800 Series Long Range radios, 3-way support without extra hardware, and S2 security. Dimmers get their own page.
@@ -22,12 +22,12 @@ We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each lis
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) | $43.95 | 4.4 | 219 | 95 | Best Overall |
-| 2 | [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 70 | 87 | Best Budget |
+| 1 | [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) | $43.95 | 4.4 | 222 | 95 | Best Overall |
+| 2 | [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 72 | 88 | Best Budget |
 | 3 | [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 101 | 86 |  |
 | 4 | [Enbrighten 800 Series LR toggle](https://www.amazon.com/dp/B0G1N7R29W?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 51 | 86 |  |
 | 5 | [Zooz ZEN75 800LR](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.5 | 18 | 82 |  |
-| 6 | [Zooz ZEN30 800LR Double Switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 335 | 81 |  |
+| 6 | [Zooz ZEN30 800LR Double Switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 336 | 81 |  |
 | 7 | [Leviton ZW15S-1RW](https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1) | $39.90 | 4.5 | 169 | 70 |  |
 | 8 | [Enbrighten On/Off toggle (Z-Wave Plus)](https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 246 | 67 |  |
 | 9 | [Eaton RF9601DW](https://www.amazon.com/dp/B07NLVFL2Q?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.6 | 89 | 67 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz ZEN76 800LR Z-Wave Long Range S2 On/Off Switch, White, Works with Regular 3-Way Switches
 
-Price $43.95, 4.4 stars from 219 Amazon reviews, score 95. 400+ bought in past month.
+Price $43.95, 4.4 stars from 222 Amazon reviews, score 95. 400+ bought in past month.
 
 The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
 
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0921F1KVY
 
 Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Paddle
 
-Price $39.99, 4.2 stars from 70 Amazon reviews, score 87. 1K+ bought in past month.
+Price $39.99, 4.3 stars from 72 Amazon reviews, score 88. 500+ bought in past month.
 
 Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.
 
@@ -182,7 +182,7 @@ Review: https://themisreviews.com/z-wave-switches.html#B0FB2VN95Q
 
 Zooz ZEN30 800LR Z-Wave Long Range Double Switch for Fan and Light (No Speed Control), White
 
-Price $44.95, 4.3 stars from 335 Amazon reviews, score 81. 100+ bought in past month.
+Price $44.95, 4.3 stars from 336 Amazon reviews, score 81. 100+ bought in past month.
 
 Two controls in one gang: the paddle dims a light and the button switches a fan on or off. Good for a bathroom or bedroom where the light and fan share one box.
 
@@ -270,13 +270,13 @@ Eaton Z-Wave Plus RF9601DW Wireless Switch, Single Pole, 3-Way, White
 
 Price $49.99, 4.6 stars from 89 Amazon reviews, score 67.
 
-A dependable Z-Wave Plus switch from a big electrical brand, with a 4.5-star rating. It's older tech, and 3-way needs Eaton's accessory switch.
+A dependable Z-Wave Plus switch from a big electrical brand, with a 4.6-star rating. It's older tech, and 3-way needs Eaton's accessory switch.
 
 Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- 4.5-star rating
+- 4.6-star rating
 - Can control up to 5 other Z-Wave Plus devices directly through association
 - Status LED you can dim
 
@@ -364,6 +364,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

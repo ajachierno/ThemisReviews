@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Multipurpose Sensor at $38.99, rated 4.5 stars from 369 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 97 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
-- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (427 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+- Best Overall: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (97 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
+- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (440 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 - Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $17.99, 4.4 stars (7,839 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
-- Best Multi-Sensor: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (92 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
+- Best Multi-Sensor: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 - Skip: Visonic / Xfinity MCT-350 (XHS2). It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.
 
 We pulled the Zigbee door and window sensors selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing and size. Zigbee is the cheapest way to cover every door and window.
@@ -24,10 +24,10 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Overall |
-| 2 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 92 | 89 | Best Multi-Sensor |
+| 1 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 97 | 90 | Best Overall |
+| 2 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Multi-Sensor |
 | 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 123 | 87 |  |
-| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 427 | 85 | Best Budget |
+| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 440 | 85 | Best Budget |
 | 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 803 | 81 |  |
 | 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 208 | 81 |  |
 | 7 | [Haozee Door and window sensor](https://www.amazon.com/dp/B0FHH6WTD6?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 73 | 77 |  |
@@ -37,7 +37,34 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Aeotec SmartThings Multipurpose Sensor (Best Overall)
+### 1. Shelly BLU Door/Window ZB (Best Overall)
+
+Shelly BLU Door/Window ZB Black, Zigbee & Bluetooth Operated Sensor
+
+Price $22.99, 4.6 stars from 97 Amazon reviews, score 90. 100+ bought in past month.
+
+A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
+
+Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Measures tilt angle and light level
+- Up to 5-year battery
+- Zigbee or Bluetooth
+
+Cons:
+
+- Only 3 left in stock at capture time
+- 97 reviews
+- $22.99
+
+Specs: hub: Zigbee hub or Bluetooth gateway; battery: Up to 5 years; extras: Tilt angle, light level; pack: 1 sensor
+
+Buy on Amazon: https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6
+
+### 2. Aeotec SmartThings Multipurpose Sensor (Best Multi-Sensor)
 
 Aeotec SmartThings Multipurpose Sensor - Zigbee - Door/Window & Temperature Sensor, Perfect with Aeotec Smart Home Hub
 
@@ -63,33 +90,6 @@ Specs: hub: SmartThings or Aeotec hub; other Zigbee hubs per the listing; open h
 
 Buy on Amazon: https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-door-sensors.html#B095TPSQ3S
-
-### 2. Shelly BLU Door/Window ZB (Best Multi-Sensor)
-
-Shelly BLU Door/Window ZB Black, Zigbee & Bluetooth Operated Sensor
-
-Price $22.99, 4.6 stars from 92 Amazon reviews, score 89. 100+ bought in past month.
-
-A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
-
-Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Measures tilt angle and light level
-- Up to 5-year battery
-- Zigbee or Bluetooth
-
-Cons:
-
-- Only 3 left in stock at capture time
-- 92 reviews
-- $22.99
-
-Specs: hub: Zigbee hub or Bluetooth gateway; battery: Up to 5 years; extras: Tilt angle, light level; pack: 1 sensor
-
-Buy on Amazon: https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-door-sensors.html#B0G52D5CY6
 
 ### 3. SONOFF SNZB-04PR1
 
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1
 
 SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack
 
-Price $13.90, 4.2 stars from 427 Amazon reviews, score 85. 500+ bought in past month.
+Price $13.90, 4.2 stars from 440 Amazon reviews, score 85. 500+ bought in past month.
 
 A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Shelly BLU Door/Window ZB. New Best Multi-Sensor: Aeotec SmartThings Multipurpose Sensor.
