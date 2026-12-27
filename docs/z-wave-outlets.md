@@ -22,7 +22,7 @@ Z-Wave in-wall outlets are a small category. We scored the ones on Amazon on rat
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Enbrighten Z-Wave duplex outlet](https://www.amazon.com/dp/B0CQKPYZM9?tag=themisreviews-20&linkCode=ll1) | $26.81 | 4.5 | 110 | 92 | Best Overall |
 | 2 | [Leviton Decora Smart ZW15R](https://www.amazon.com/dp/B08GQLBXTX?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 120 | 68 |  |
-| 3 | [Enbrighten Z-Wave duplex outlet (newer listing)](https://www.amazon.com/dp/B0CNDCMN5T?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 37 | 64 |  |
+| 3 | [Enbrighten Z-Wave duplex outlet (newer listing)](https://www.amazon.com/dp/B0CNDCMN5T?tag=themisreviews-20&linkCode=ll1) | $44.99 | 3.9 | 38 | 65 |  |
 | 4 | [J Cross Z-Wave Plus duplex receptacle](https://www.amazon.com/dp/B07NLYX72X?tag=themisreviews-20&linkCode=ll1) | $20.76 | 4.0 | 15 | 52 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/z-wave-outlets.html#B08GQLBXTX
 
 Enbrighten Z-Wave Duplex Outlet, Tamper Resistant, White & Light Almond
 
-Price $44.99, 3.9 stars from 37 Amazon reviews, score 64. 100+ bought in past month.
+Price $44.99, 3.9 stars from 38 Amazon reviews, score 65. 50+ bought in past month.
 
 One switched socket and one always-on, with Alexa and Google through a hub.
 
@@ -99,7 +99,7 @@ Pros:
 
 Cons:
 
-- 3.9 stars from 37 reviews
+- 3.9 stars from 38 reviews
 - $44.99
 - Neutral required
 

@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/bluetooth-padlocks.csv
 
 ## Quick answer
 
-Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 624 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 626 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1), $38.99, 4.2 stars (624 reviews). A small fingerprint padlock for lockers and bags.
-- Best Budget: [Dhiedas Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1), $26.99, 4.1 stars (699 reviews). A cheap fingerprint lock for gym lockers and luggage.
-- Best for Sharing Access: [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1), $184.99, 4.1 stars (321 reviews). Share time-limited codes with contractors or guests from anywhere.
+- Best Overall: [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1), $38.99, 4.2 stars (626 reviews). A small fingerprint padlock for lockers and bags.
+- Best Budget: [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1), $55.99, 4.1 stars (277 reviews). Every unlock method in one gate lock.
+- Best for Sharing Access: [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1), $184.99, 4.1 stars (319 reviews). Share time-limited codes with contractors or guests from anywhere.
 
 We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, review volume, and features: fingerprint unlock, weatherproofing, backup access, and battery life.
 
@@ -22,15 +22,15 @@ We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, revi
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.2 | 624 | 87 | Best Overall |
-| 2 | [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 300 | 87 |  |
-| 3 | [Dhiedas Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.1 | 699 | 86 | Best Budget |
-| 4 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $55.99 | 4.1 | 277 | 86 |  |
-| 5 | [Anweller Heavy Duty Fingerprint Padlock](https://www.amazon.com/dp/B0G1YLTMSR?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.0 | 67 | 82 |  |
-| 6 | [eLinkSmart Heavy Duty Smart Padlock (keypad)](https://www.amazon.com/dp/B0CXSH6LHD?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 432 | 79 |  |
-| 7 | [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1) | $184.99 | 4.1 | 321 | 79 | Best for Sharing Access |
-| 8 | [Pothunder Fingerprint Padlock (locker)](https://www.amazon.com/dp/B09D7F2GBQ?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.0 | 1307 | 78 |  |
-| 9 | [ABUS Everox One 61/45 Bluetooth Padlock](https://www.amazon.com/dp/B0D8L7B3L3?tag=themisreviews-20&linkCode=ll1) | $134.00 | 4.2 | 68 | 68 |  |
+| 1 | [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.2 | 626 | 87 | Best Overall |
+| 2 | [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 304 | 87 |  |
+| 3 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $55.99 | 4.1 | 277 | 86 | Best Budget |
+| 4 | [Dhiedas Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.0 | 704 | 85 |  |
+| 5 | [Anweller Heavy Duty Fingerprint Padlock](https://www.amazon.com/dp/B0G1YLTMSR?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.0 | 69 | 82 |  |
+| 6 | [eLinkSmart Heavy Duty Smart Padlock (keypad)](https://www.amazon.com/dp/B0CXSH6LHD?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 438 | 80 |  |
+| 7 | [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1) | $184.99 | 4.1 | 319 | 79 | Best for Sharing Access |
+| 8 | [Pothunder Fingerprint Padlock (locker)](https://www.amazon.com/dp/B09D7F2GBQ?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.0 | 1314 | 78 |  |
+| 9 | [ABUS Everox One 61/45 Bluetooth Padlock](https://www.amazon.com/dp/B0D8L7B3L3?tag=themisreviews-20&linkCode=ll1) | $134.00 | 4.2 | 69 | 68 |  |
 | 10 | [Master Lock Bluetooth Smart Padlock 4401LHEC](https://www.amazon.com/dp/B0CB9DXDKB?tag=themisreviews-20&linkCode=ll1) | $125.55 | 3.7 | 92 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -39,14 +39,14 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Fingerprint Gym Locker Lock, Keyless Biometric Padlock, Bluetooth App, Weatherproof, Black
 
-Price $38.99, 4.2 stars from 624 Amazon reviews, score 87. 500+ bought in past month.
+Price $38.99, 4.2 stars from 626 Amazon reviews, score 87. 500+ bought in past month.
 
 A small fingerprint padlock for lockers and bags.
 
 Pros:
 
 - $38.99
-- 624 reviews
+- 626 reviews
 - Fingerprint
 
 Cons:
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B0D228BZJM
 
 Fingerprint Padlock with Key Backup, Heavy Duty, Weatherproof, Bluetooth App
 
-Price $69.99, 4.2 stars from 300 Amazon reviews, score 87. 100+ bought in past month.
+Price $69.99, 4.2 stars from 304 Amazon reviews, score 87. 100+ bought in past month.
 
 A smart padlock with three ways in, built for outdoors.
 
@@ -85,32 +85,7 @@ Specs: unlock: Fingerprint, app; backup: Key; weather: Weatherproof; power: USB 
 Buy on Amazon: https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-padlocks.html#B0CCXR9ZVN
 
-### 3. Dhiedas Fingerprint Gym Locker Lock (Best Budget)
-
-Dhiedas Fingerprint Gym Locker Lock with Bluetooth App, Keyless Biometric Padlock, Waterproof
-
-Price $26.99, 4.1 stars from 699 Amazon reviews, score 86. 300+ bought in past month.
-
-A cheap fingerprint lock for gym lockers and luggage.
-
-Pros:
-
-- $26.99
-- 699 reviews
-- Fingerprint
-
-Cons:
-
-- 4.1 stars
-- Small shackle
-- Lesser-known brand
-
-Specs: unlock: Fingerprint, app; backup: Key; weather: Water resistant; power: USB rechargeable
-
-Buy on Amazon: https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/bluetooth-padlocks.html#B0CNCN7RKY
-
-### 4. Pothunder Heavy Duty Smart Padlock
+### 3. Pothunder Heavy Duty Smart Padlock (Best Budget)
 
 Heavy Duty Smart Padlock with Key, Code and RFID, Weatherproof, Biometric
 
@@ -135,11 +110,36 @@ Specs: unlock: Fingerprint, code, RFID, app; backup: Key; weather: Weatherproof;
 Buy on Amazon: https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/bluetooth-padlocks.html#B0D8DNHRM8
 
+### 4. Dhiedas Fingerprint Gym Locker Lock
+
+Dhiedas Fingerprint Gym Locker Lock with Bluetooth App, Keyless Biometric Padlock, Waterproof
+
+Price $26.99, 4.0 stars from 704 Amazon reviews, score 85. 300+ bought in past month.
+
+A cheap fingerprint lock for gym lockers and luggage.
+
+Pros:
+
+- $26.99
+- 704 reviews
+- Fingerprint
+
+Cons:
+
+- 4.0 stars
+- Small shackle
+- Lesser-known brand
+
+Specs: unlock: Fingerprint, app; backup: Key; weather: Water resistant; power: USB rechargeable
+
+Buy on Amazon: https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/bluetooth-padlocks.html#B0CNCN7RKY
+
 ### 5. Anweller Heavy Duty Fingerprint Padlock
 
 Anweller Heavy Duty Fingerprint Padlock with Key and Keypad, Bluetooth, Weatherproof
 
-Price $75.99, 4.0 stars from 67 Amazon reviews, score 82. 50+ bought in past month.
+Price $75.99, 4.0 stars from 69 Amazon reviews, score 82. 50+ bought in past month.
 
 Fingerprint and a code keypad on a heavy-duty body.
 
@@ -151,7 +151,7 @@ Pros:
 
 Cons:
 
-- Only 67 reviews
+- Only 69 reviews
 - $75.99
 - Lesser-known brand
 
@@ -164,7 +164,7 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B0G1YLTMSR
 
 Heavy Duty Smart Padlock with Key, Keypad and RFID, Bluetooth, Weatherproof
 
-Price $69.99, 4.1 stars from 432 Amazon reviews, score 79. 300+ bought in past month.
+Price $69.99, 4.2 stars from 438 Amazon reviews, score 80. 300+ bought in past month.
 
 A heavy-duty keypad padlock for gates and sheds.
 
@@ -172,12 +172,12 @@ Pros:
 
 - Keypad and RFID
 - Key backup
-- 432 reviews
+- 438 reviews
 
 Cons:
 
 - No fingerprint
-- 4.1 stars
+- 4.2 stars
 - $69.99
 
 Specs: unlock: Code keypad, RFID, app; backup: Key; weather: Weatherproof; power: USB rechargeable
@@ -189,7 +189,7 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B0CXSH6LHD
 
 igloohome Smart Padlock 2 (SP2), Bluetooth App Access Sharing, Waterproof, Rechargeable
 
-Price $184.99, 4.1 stars from 321 Amazon reviews, score 79. 300+ bought in past month.
+Price $184.99, 4.1 stars from 319 Amazon reviews, score 79. 200+ bought in past month.
 
 Share time-limited codes with contractors or guests from anywhere.
 
@@ -197,7 +197,7 @@ Pros:
 
 - Remote access sharing
 - Toughened build
-- 321 reviews
+- 319 reviews
 
 Cons:
 
@@ -214,13 +214,13 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B0BYYR57GQ
 
 Fingerprint Padlock, Pothunder Smart Padlock, Locker Lock, Fingerprint Lock with APP Unlock, USB Rechargeable, Suitable for Gym Locker, Door(Black)
 
-Price $26.99, 4.0 stars from 1307 Amazon reviews, score 78. 500+ bought in past month.
+Price $26.99, 4.0 stars from 1314 Amazon reviews, score 78. 500+ bought in past month.
 
 The most-reviewed fingerprint padlock here, for indoor lockers.
 
 Pros:
 
-- 1,307 reviews
+- 1,314 reviews
 - $26.99
 - Fingerprint
 
@@ -239,7 +239,7 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B09D7F2GBQ
 
 ABUS Everox One 61/45 Bluetooth Padlock
 
-Price $134.00, 4.2 stars from 68 Amazon reviews, score 68.
+Price $134.00, 4.2 stars from 69 Amazon reviews, score 68.
 
 A Bluetooth padlock from a long-established German lock maker.
 
@@ -252,7 +252,7 @@ Pros:
 Cons:
 
 - $134
-- Only 68 reviews
+- Only 69 reviews
 - App only
 
 Specs: unlock: App; backup: Not stated in bullets; weather: Weatherproof; power: Not stated in bullets
@@ -301,7 +301,7 @@ Most warn you well before and charge over USB. Many also have a key or jump-star
 
 ## What changed
 
-- 2026-12-27: New Best Budget: Dhiedas Fingerprint Gym Locker Lock. Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Pothunder Heavy Duty Smart Padlock.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices, ratings and reviews re-checked; no listing changed price, and the ABUS Everox One is still in stock from ABUS.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

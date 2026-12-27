@@ -42,7 +42,7 @@ Pros:
 - Bluetooth control when Wi-Fi is unavailable
 - Alexa and Google voice control
 - Physical push button instead of a touch panel
-- 200+ bought in the past month
+- 100+ bought in the past month
 
 Cons:
 
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/bluetooth-switches.html#B0DX7762RF
 
 GE CYNC Smart Paddle Light Switch, Wi-Fi & Bluetooth, 1 Pack
 
-Price $20.69, 4.2 stars from 288 Amazon reviews, score 75. 100+ bought in past month.
+Price $20.69, 4.2 stars from 288 Amazon reviews, score 75. 50+ bought in past month.
 
 A normal in-wall smart switch that uses Bluetooth alongside Wi-Fi. Wi-Fi handles remote access and voice control.
 

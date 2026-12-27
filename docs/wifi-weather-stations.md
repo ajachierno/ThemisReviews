@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-weather-stations.csv
 Our top pick is the Ambient Weather WS-2902 at $199.99, rated 4.4 stars from 13,227 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1), $199.99, 4.4 stars (13,227 reviews). The best-known home weather station, and a Home Assistant favorite.
-- Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $149.99, 4.2 stars (585 reviews). A cheaper Ambient station with wind and rain.
+- Best Budget: [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1), $149.99, 4.2 stars (586 reviews). A cheaper Ambient station with wind and rain.
 
 We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review volume, and features: wind and rain sensors, an indoor display, and Weather Underground or Home Assistant support.
 
@@ -23,12 +23,12 @@ We pulled the Wi-Fi weather stations on Amazon and scored them on rating, review
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Ambient Weather WS-2902](https://www.amazon.com/dp/B01N5TEHLI?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.4 | 13227 | 95 | Best Overall |
 | 2 | [Ambient Weather WS-2000](https://www.amazon.com/dp/B07GRBY9NP?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.4 | 3018 | 95 |  |
-| 3 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.2 | 585 | 88 | Best Budget |
-| 4 | [Tempest Weather System](https://www.amazon.com/dp/B0868WY7NY?tag=themisreviews-20&linkCode=ll1) | $349.00 | 4.2 | 2250 | 87 |  |
-| 5 | [AcuRite Iris 5-in-1 with Wi-Fi](https://www.amazon.com/dp/B07D9D6CXW?tag=themisreviews-20&linkCode=ll1) | $135.65 | 4.0 | 3028 | 86 |  |
-| 6 | [Sainlogic 12-in-1 Dual-Band Wi-Fi Weather Station](https://www.amazon.com/dp/B0H7RQPHBR?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 1081 | 81 |  |
-| 7 | [La Crosse Technology Professional Smart Wi-Fi Weather Station](https://www.amazon.com/dp/B0BL53M5HR?tag=themisreviews-20&linkCode=ll1) | $211.99 | 4.2 | 1420 | 80 |  |
-| 8 | [Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)](https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1) | $169.98 | 4.2 | 521 | 80 |  |
+| 3 | [Ambient Weather WS-1965](https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.2 | 586 | 88 | Best Budget |
+| 4 | [Tempest Weather System](https://www.amazon.com/dp/B0868WY7NY?tag=themisreviews-20&linkCode=ll1) | $349.00 | 4.2 | 2260 | 87 |  |
+| 5 | [AcuRite Iris 5-in-1 with Wi-Fi](https://www.amazon.com/dp/B07D9D6CXW?tag=themisreviews-20&linkCode=ll1) | $135.65 | 4.0 | 3032 | 86 |  |
+| 6 | [Sainlogic 12-in-1 Dual-Band Wi-Fi Weather Station](https://www.amazon.com/dp/B0H7RQPHBR?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.3 | 1097 | 81 |  |
+| 7 | [Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)](https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1) | $169.98 | 4.3 | 525 | 81 |  |
+| 8 | [La Crosse Technology Professional Smart Wi-Fi Weather Station](https://www.amazon.com/dp/B0BL53M5HR?tag=themisreviews-20&linkCode=ll1) | $211.99 | 4.2 | 1421 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Ambient Weather WS-2902 Wi-Fi Smart Weather Station
 
-Price $199.99, 4.4 stars from 13227 Amazon reviews, score 95. 8K+ bought in past month.
+Price $199.99, 4.4 stars from 13227 Amazon reviews, score 95. 7K+ bought in past month.
 
 The best-known home weather station, and a Home Assistant favorite.
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B01N5TEHLI
 
 Ambient Weather WS-2000 Smart Weather Station
 
-Price $299.99, 4.4 stars from 3018 Amazon reviews, score 95. 3K+ bought in past month.
+Price $299.99, 4.4 stars from 3018 Amazon reviews, score 95. 2K+ bought in past month.
 
 The step-up Ambient with a larger, more detailed console.
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B07GRBY9NP
 
 Ambient Weather WS-1965 Wi-Fi Weather Station
 
-Price $149.99, 4.2 stars from 585 Amazon reviews, score 88. 900+ bought in past month.
+Price $149.99, 4.2 stars from 586 Amazon reviews, score 88. 900+ bought in past month.
 
 A cheaper Ambient station with wind and rain.
 
@@ -105,7 +105,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- Only 585 reviews
+- Only 586 reviews
 - No UV or solar sensor listed
 
 Specs: sensors: Wind, rain, temperature, humidity; display: Console; online: Ambient Weather Network; power: Not stated in bullets
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B0BBH688XG
 
 Tempest Weather Station with Built-in Wind Meter, Rain Gauge, and Accurate Weather Forecasts, Wireless, App and Alexa Enabled
 
-Price $349.00, 4.2 stars from 2250 Amazon reviews, score 87. 2K+ bought in past month.
+Price $349.00, 4.2 stars from 2260 Amazon reviews, score 87. 2K+ bought in past month.
 
 A single sensor with no moving parts and forecasts tuned to your backyard.
 
@@ -144,14 +144,14 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B0868WY7NY
 
 AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi to Weather Underground (01540M)
 
-Price $135.65, 4.0 stars from 3028 Amazon reviews, score 86. 2K+ bought in past month.
+Price $135.65, 4.0 stars from 3032 Amazon reviews, score 86. 2K+ bought in past month.
 
 AcuRite's popular 5-in-1, connected to Weather Underground.
 
 Pros:
 
 - Weather Underground
-- 3,028 reviews
+- 3,032 reviews
 - Sold by Amazon
 
 Cons:
@@ -169,13 +169,13 @@ Review: https://themisreviews.com/wifi-weather-stations.html#B07D9D6CXW
 
 Sainlogic 5GHz/2.4GHz Dual-Band WiFi Weather Station, 12-in-1, Supports WU
 
-Price $139.99, 4.3 stars from 1081 Amazon reviews, score 81. 1K+ bought in past month.
+Price $139.99, 4.3 stars from 1097 Amazon reviews, score 81. 1K+ bought in past month.
 
 A full wind and rain station that connects over 5 GHz or 2.4 GHz Wi-Fi and stores two years of data on the device.
 
 Pros:
 
-- 4.3 stars from 1,081 reviews
+- 4.3 stars from 1,097 reviews
 - 5 GHz or 2.4 GHz Wi-Fi
 - Two years of local data with Excel export
 - Phone alerts for temperature, humidity, and pressure
@@ -191,18 +191,43 @@ Specs: sensors: Wind speed and direction, rain, pressure, temperature, humidity;
 Buy on Amazon: https://www.amazon.com/dp/B0H7RQPHBR?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-weather-stations.html#B0H7RQPHBR
 
-### 7. La Crosse Technology Professional Smart Wi-Fi Weather Station
+### 7. Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)
+
+Sainlogic 5GHz/2.4GHz WiFi Weather Station with Hurricane Tracking
+
+Price $169.98, 4.3 stars from 525 Amazon reviews, score 81. 100+ bought in past month.
+
+Works on 5 GHz Wi-Fi as well as 2.4 GHz.
+
+Pros:
+
+- Dual-band Wi-Fi
+- 4.3 stars
+- AI forecasts
+
+Cons:
+
+- $169.98
+- Only 525 reviews
+- Forecast service details aren't in the bullets
+
+Specs: sensors: Wind, rain, temperature, humidity; display: Color display; online: AI forecast; power: Not stated in bullets
+
+Buy on Amazon: https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-weather-stations.html#B0GXFBT2D6
+
+### 8. La Crosse Technology Professional Smart Wi-Fi Weather Station
 
 La Crosse Technology Professional Smart Wi-Fi Weather Station, Wind and Rain Gauges, 400 ft Range
 
-Price $211.99, 4.2 stars from 1420 Amazon reviews, score 80. 300+ bought in past month.
+Price $211.99, 4.2 stars from 1421 Amazon reviews, score 80. 300+ bought in past month.
 
 A 400-foot-range station with remote monitoring in La Crosse's app.
 
 Pros:
 
 - 400 ft range
-- 1,420 reviews
+- 1,421 reviews
 - Sold by Amazon
 
 Cons:
@@ -215,31 +240,6 @@ Specs: sensors: Wind, rain, temperature, humidity; display: Color display; onlin
 
 Buy on Amazon: https://www.amazon.com/dp/B0BL53M5HR?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-weather-stations.html#B0BL53M5HR
-
-### 8. Sainlogic 5G/2.4G Wi-Fi Weather Station (AI forecast)
-
-Sainlogic 5GHz/2.4GHz WiFi Weather Station with Hurricane Tracking
-
-Price $169.98, 4.2 stars from 521 Amazon reviews, score 80. 200+ bought in past month.
-
-Works on 5 GHz Wi-Fi as well as 2.4 GHz.
-
-Pros:
-
-- Dual-band Wi-Fi
-- 4.2 stars
-- AI forecasts
-
-Cons:
-
-- $169.98
-- Only 521 reviews
-- Forecast service details aren't in the bullets
-
-Specs: sensors: Wind, rain, temperature, humidity; display: Color display; online: AI forecast; power: Not stated in bullets
-
-Buy on Amazon: https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-weather-stations.html#B0GXFBT2D6
 
 ## Buyer's guide
 

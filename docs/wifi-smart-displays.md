@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-smart-displays.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 10,810 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 10,853 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (10,810 reviews). An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
-- Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (75,791 reviews). A cheap, compact display for nightstands and desks.
-- Best for Kitchens: [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1), $154.99, 4.3 stars (10,621 reviews). The bigger Echo Show with a Full HD screen, for watching shows and cameras.
-- Best Control Panel: [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1), $129.99, 3.9 stars (1,891 reviews). Not a TV, but a wall-mounted smart home control panel for Alexa homes.
+- Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (10,853 reviews). An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
+- Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (75,828 reviews). A cheap, compact display for nightstands and desks.
+- Best for Kitchens: [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1), $154.99, 4.3 stars (10,853 reviews). The bigger Echo Show with a Full HD screen, for watching shows and cameras.
+- Best Control Panel: [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1), $129.99, 3.9 stars (1,895 reviews). Not a TV, but a wall-mounted smart home control panel for Alexa homes.
 - Skip: Google Nest Hub Max (Japan model). It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for $299.99.
 
 We pulled the smart displays selling on Amazon and scored them on rating, review volume, and features: screen size, a built-in smart home hub, and a camera for video calls.
@@ -24,14 +24,14 @@ We pulled the smart displays selling on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 10810 | 94 | Best Overall |
-| 2 | [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.3 | 10621 | 94 | Best for Kitchens |
-| 3 | [Amazon Echo Show 15 (newest)](https://www.amazon.com/dp/B0C5DPSW5Y?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 7011 | 81 |  |
-| 4 | [Amazon Echo Show 21 (newest)](https://www.amazon.com/dp/B0CDWWS127?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.4 | 7011 | 81 |  |
-| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1891 | 78 | Best Control Panel |
-| 6 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 75791 | 73 | Best Budget |
-| 7 | [eufy Smart Display E10](https://www.amazon.com/dp/B0GQH6134D?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.2 | 526 | 73 |  |
-| 8 | [Amazon Echo Show 5 Kids](https://www.amazon.com/dp/B09B2SB77Q?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.1 | 3750 | 67 |  |
+| 1 | [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 10853 | 94 | Best Overall |
+| 2 | [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.3 | 10853 | 94 | Best for Kitchens |
+| 3 | [Amazon Echo Show 15 (newest)](https://www.amazon.com/dp/B0C5DPSW5Y?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 7064 | 81 |  |
+| 4 | [Amazon Echo Show 21 (newest)](https://www.amazon.com/dp/B0CDWWS127?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.4 | 7064 | 81 |  |
+| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1895 | 78 | Best Control Panel |
+| 6 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 75828 | 73 | Best Budget |
+| 7 | [eufy Smart Display E10](https://www.amazon.com/dp/B0GQH6134D?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.1 | 535 | 72 |  |
+| 8 | [Amazon Echo Show 5 Kids](https://www.amazon.com/dp/B09B2SB77Q?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.1 | 3766 | 67 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Amazon Echo Show 8 (newest model), Vibrant HD 8.7" display with spatial audio, Designed for Alexa+, Graphite
 
-Price $99.99, 4.3 stars from 10810 Amazon reviews, score 94. 10K+ bought in past month.
+Price $99.99, 4.3 stars from 10853 Amazon reviews, score 94. 10K+ bought in past month.
 
 An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0DC8ZMR1P
 
 Amazon Echo Show 11 (newest model), Vibrant Full-HD 11" display with more viewing area and spatial audio, Designed for Alexa+, Graphite
 
-Price $154.99, 4.3 stars from 10621 Amazon reviews, score 94. 10K+ bought in past month.
+Price $154.99, 4.3 stars from 10853 Amazon reviews, score 94. 10K+ bought in past month.
 
 The bigger Echo Show with a Full HD screen, for watching shows and cameras.
 
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0DC91H3JK
 
 Amazon Echo Show 15, Full HD 15.6" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+
 
-Price $229.99, 4.4 stars from 7011 Amazon reviews, score 81. 10K+ bought in past month.
+Price $229.99, 4.4 stars from 7064 Amazon reviews, score 81. 10K+ bought in past month.
 
 A family command center for the kitchen wall, with calendars, lists, and Fire TV.
 
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0C5DPSW5Y
 
 Amazon Echo Show 21 (newest model), Full HD 21" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+
 
-Price $349.99, 4.4 stars from 7011 Amazon reviews, score 81. 10K+ bought in past month.
+Price $349.99, 4.4 stars from 7064 Amazon reviews, score 81. 10K+ bought in past month.
 
 Amazon's largest display, basically a kitchen TV with Alexa.
 
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0CDWWS127
 
 Amazon Echo Hub (newest model), 8", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices
 
-Price $129.99, 3.9 stars from 1891 Amazon reviews, score 78.
+Price $129.99, 3.9 stars from 1895 Amazon reviews, score 78.
 
 Not a TV, but a wall-mounted smart home control panel for Alexa homes.
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0BCR7M9KX
 
 Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal
 
-Price $64.99, 4.2 stars from 75791 Amazon reviews, score 73. 10K+ bought in past month.
+Price $64.99, 4.2 stars from 75828 Amazon reviews, score 73. 10K+ bought in past month.
 
 A cheap, compact display for nightstands and desks.
 
@@ -185,7 +185,7 @@ Works with: Amazon Alexa
 Pros:
 
 - $64.99
-- 75,791 reviews
+- 75,826 reviews
 - Views compatible cameras
 - 10K+ bought in the past month
 
@@ -204,7 +204,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B09B2SBHQK
 
 eufy Security eufy Smart Display E10, Smart Home Hub, 8" Control Panel
 
-Price $249.99, 4.2 stars from 526 Amazon reviews, score 73. 1K+ bought in past month.
+Price $249.99, 4.1 stars from 535 Amazon reviews, score 72. 1K+ bought in past month.
 
 A dedicated screen for eufy cameras and doorbells, with four views at once.
 
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0GQH6134D
 
 Amazon Echo Show 5 Kids (newest model), Designed for kids, Designed for Alexa+, parental controls, Includes 1 year of Amazon Kids+, Galaxy
 
-Price $64.99, 4.1 stars from 3750 Amazon reviews, score 67. 10K+ bought in past month.
+Price $64.99, 4.1 stars from 3766 Amazon reviews, score 67. 10K+ bought in past month.
 
 An Echo Show 5 for a kid's room, with parental controls and a year of Kids+.
 
@@ -265,7 +265,7 @@ It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for
 
 - The title says "Japan Model" and the bundle includes a universal power adapter and an international manual.
 - Sold by a third-party reseller, not Google.
-- 4.0 stars from 63 reviews.
+- 4.0 stars from 65 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0FP69CPG6?tag=themisreviews-20&linkCode=ll1
 

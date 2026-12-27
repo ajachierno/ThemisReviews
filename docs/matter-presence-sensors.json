@@ -34,15 +34,15 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the Aqara FP300 at $49.99, rated 3.6 stars from 1,140 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the Aqara FP300 at $49.99, rated 3.7 stars from 1,148 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FG2MD3YP",
     "name": "Aqara FP300",
     "price": 49.99,
-    "rating": 3.6,
-    "reviews_count": 1140,
+    "rating": 3.7,
+    "reviews_count": 1148,
     "reason": "The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,8 +51,8 @@
     "asin": "B0G8HN5THR",
     "name": "meross MS605",
     "price": 51.99,
-    "rating": 3.4,
-    "reviews_count": 32,
+    "rating": 3.5,
+    "reviews_count": 33,
     "reason": "An IP67 battery presence sensor on Matter over Thread, usable outdoors.",
     "amazon_url": "https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1"
    }
@@ -65,7 +65,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 49.99,
-   "why": "Highest score on the page (80): 3.6 stars from 1,140 reviews, $49.99.",
+   "why": "Highest score on the page (81): 3.7 stars from 1,148 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -73,7 +73,7 @@
    "asin": "B0G8HN5THR",
    "name": "meross MS605",
    "price": 51.99,
-   "why": "Highest star rating on the page: 3.4 stars from 32 reviews, $51.99.",
+   "why": "Highest star rating on the page: 3.5 stars from 33 reviews, $51.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -87,9 +87,9 @@
    "model": "FP300",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.6,
-   "reviews_count": 1140,
-   "score": 80,
+   "rating": 3.7,
+   "reviews_count": 1148,
+   "score": 81,
    "awards": [
     "Best Overall"
    ],
@@ -117,7 +117,7 @@
     "1,031 reviews"
    ],
    "cons": [
-    "3.6 stars",
+    "3.7 stars",
     "$49.99",
     "Needs a Thread border router for Matter"
    ],
@@ -144,9 +144,9 @@
    "model": "MS605",
    "price": 51.99,
    "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 32,
-   "score": 63,
+   "rating": 3.5,
+   "reviews_count": 33,
+   "score": 64,
    "awards": [
     "Best Rated"
    ],
@@ -173,9 +173,9 @@
     "Matter over Thread"
    ],
    "cons": [
-    "3.4 stars",
+    "3.5 stars",
     "$51.99",
-    "Only 32 reviews"
+    "Only 33 reviews"
    ],
    "specs": {
     "radar": "mmWave",

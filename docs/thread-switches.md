@@ -79,7 +79,7 @@ Pros:
 
 Cons:
 
-- 3.8-star rating
+- 3.9-star rating
 - Power monitoring needs a neutral
 - Two-button layout looks different from a standard paddle
 

@@ -53,7 +53,7 @@
     "name": "Ambient Weather WS-1965",
     "price": 149.99,
     "rating": 4.2,
-    "reviews_count": 585,
+    "reviews_count": 586,
     "reason": "A cheaper Ambient station with wind and rain.",
     "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
    }
@@ -74,7 +74,7 @@
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
    "price": 149.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 585 reviews, $149.99.",
+   "why": "Highest score (88) among the cheapest third of picks (up to $149.99 each): 4.2 stars from 586 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -104,7 +104,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "The best-known home weather station, and a Home Assistant favorite.",
    "pros": [
     "13,227 reviews",
@@ -153,7 +153,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The step-up Ambient with a larger, more detailed console.",
    "pros": [
     "Bigger console",
@@ -190,7 +190,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 585,
+   "reviews_count": 586,
    "score": 88,
    "awards": [
     "Best Budget"
@@ -214,7 +214,7 @@
    ],
    "cons": [
     "4.2 stars",
-    "Only 585 reviews",
+    "Only 586 reviews",
     "No UV or solar sensor listed"
    ],
    "specs": {
@@ -242,7 +242,7 @@
    "price": 349.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2250,
+   "reviews_count": 2260,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -292,7 +292,7 @@
    "price": 135.65,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 3028,
+   "reviews_count": 3032,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -306,7 +306,7 @@
    "verdict": "AcuRite's popular 5-in-1, connected to Weather Underground.",
    "pros": [
     "Weather Underground",
-    "3,028 reviews",
+    "3,032 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -339,7 +339,7 @@
    "price": 139.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1081,
+   "reviews_count": 1097,
    "score": 81,
    "awards": [],
    "works_with": [],
@@ -352,7 +352,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "A full wind and rain station that connects over 5 GHz or 2.4 GHz Wi-Fi and stores two years of data on the device.",
    "pros": [
-    "4.3 stars from 1,081 reviews",
+    "4.3 stars from 1,097 reviews",
     "5 GHz or 2.4 GHz Wi-Fi",
     "Two years of local data with Excel export",
     "Phone alerts for temperature, humidity, and pressure"
@@ -380,6 +380,53 @@
   },
   {
    "rank": 7,
+   "asin": "B0GXFBT2D6",
+   "name": "Sainlogic 5GHz/2.4GHz WiFi Weather Station with Hurricane Tracking",
+   "brand": "Sainlogic",
+   "model": "5G/2.4G Wi-Fi Weather Station (AI forecast)",
+   "price": 169.98,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 525,
+   "score": 81,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Sainlogic app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "Works on 5 GHz Wi-Fi as well as 2.4 GHz.",
+   "pros": [
+    "Dual-band Wi-Fi",
+    "4.3 stars",
+    "AI forecasts"
+   ],
+   "cons": [
+    "$169.98",
+    "Only 525 reviews",
+    "Forecast service details aren't in the bullets"
+   ],
+   "specs": {
+    "sensors": "Wind, rain, temperature, humidity",
+    "display": "Color display",
+    "online": "AI forecast",
+    "power": "Not stated in bullets"
+   },
+   "features": {
+    "wind_rain": true,
+    "solar": false,
+    "integrations": false,
+    "display": true
+   },
+   "image": "https://m.media-amazon.com/images/I/71+p-kjNY-L._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-weather-stations.html#B0GXFBT2D6"
+  },
+  {
+   "rank": 8,
    "asin": "B0BL53M5HR",
    "name": "La Crosse Technology Professional Smart Wi-Fi Weather Station, Wind and Rain Gauges, 400 ft Range",
    "brand": "La Crosse Technology",
@@ -387,7 +434,7 @@
    "price": 211.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 1420,
+   "reviews_count": 1421,
    "score": 80,
    "awards": [],
    "works_with": [],
@@ -401,7 +448,7 @@
    "verdict": "A 400-foot-range station with remote monitoring in La Crosse's app.",
    "pros": [
     "400 ft range",
-    "1,420 reviews",
+    "1,421 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -424,53 +471,6 @@
    "image": "https://m.media-amazon.com/images/I/81OX4afhGEL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0BL53M5HR?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-weather-stations.html#B0BL53M5HR"
-  },
-  {
-   "rank": 8,
-   "asin": "B0GXFBT2D6",
-   "name": "Sainlogic 5GHz/2.4GHz WiFi Weather Station with Hurricane Tracking",
-   "brand": "Sainlogic",
-   "model": "5G/2.4G Wi-Fi Weather Station (AI forecast)",
-   "price": 169.98,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 521,
-   "score": 80,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Sainlogic app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "Works on 5 GHz Wi-Fi as well as 2.4 GHz.",
-   "pros": [
-    "Dual-band Wi-Fi",
-    "4.2 stars",
-    "AI forecasts"
-   ],
-   "cons": [
-    "$169.98",
-    "Only 521 reviews",
-    "Forecast service details aren't in the bullets"
-   ],
-   "specs": {
-    "sensors": "Wind, rain, temperature, humidity",
-    "display": "Color display",
-    "online": "AI forecast",
-    "power": "Not stated in bullets"
-   },
-   "features": {
-    "wind_rain": true,
-    "solar": false,
-    "integrations": false,
-    "display": true
-   },
-   "image": "https://m.media-amazon.com/images/I/71+p-kjNY-L._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GXFBT2D6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-weather-stations.html#B0GXFBT2D6"
   }
  ],
  "avoid": [],

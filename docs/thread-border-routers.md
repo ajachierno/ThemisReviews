@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/thread-border-routers.csv
 Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,805 Amazon reviews (prices checked Dec 27, 2026).
 
 - Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $159.99, 4.1 stars (1,805 reviews). A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
-- Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,144 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
-- Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (473 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
+- Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,148 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
+- Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (475 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
 - Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.4 stars (861 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
 
 We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.
@@ -24,10 +24,10 @@ We pulled the Thread border routers selling on Amazon, including mesh routers an
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.1 | 1805 | 92 | Best Overall |
-| 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 473 | 92 | Best Standalone Hub |
-| 3 | [eero 6+](https://www.amazon.com/dp/B08ZK39NSL?tag=themisreviews-20&linkCode=ll1) | $94.99 | 4.4 | 10672 | 87 |  |
-| 4 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1891 | 86 |  |
-| 5 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1144 | 85 | Best Budget |
+| 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 475 | 92 | Best Standalone Hub |
+| 3 | [eero 6+](https://www.amazon.com/dp/B08ZK39NSL?tag=themisreviews-20&linkCode=ll1) | $94.99 | 4.4 | 10678 | 87 |  |
+| 4 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1895 | 86 |  |
+| 5 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1148 | 85 | Best Budget |
 | 6 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.4 | 861 | 78 | Best for Home Assistant |
 | 7 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 920 | 76 |  |
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0CWLHSKYC
 
 Aqara Smart Hub M200, Matter Controller, Featuring Aqara Zigbee, Wi-Fi, IR
 
-Price $69.99, 4.1 stars from 473 Amazon reviews, score 92. 1K+ bought in past month.
+Price $69.99, 4.1 stars from 475 Amazon reviews, score 92. 1K+ bought in past month.
 
 A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
 
@@ -82,7 +82,7 @@ Cons:
 
 - Up to 40 Thread devices, fewer than the M3's 127
 - Zigbee for Aqara devices only
-- 4.1 stars from 473 reviews
+- 4.1 stars from 475 reviews
 
 Specs: type: Hub; controller: True; radios: Aqara Zigbee, IR; needs: Aqara app
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0FLXXF4YW
 
 Amazon eero 6+ mesh wifi router - Supports internet plans up to a gigabit, Coverage up to 1,500 sq. ft., Connects 75+ devices, 1-pack
 
-Price $94.99, 4.4 stars from 10672 Amazon reviews, score 87.
+Price $94.99, 4.4 stars from 10678 Amazon reviews, score 87.
 
 If you need a new router anyway, this one adds Thread and Zigbee without another box.
 
@@ -103,7 +103,7 @@ Pros:
 
 - Thread and Zigbee hub built in, per the listing
 - Gigabit Wi-Fi 6
-- 4.4 stars from 10,672 reviews
+- 4.4 stars from 10,678 reviews
 - Sold by Amazon
 
 Cons:
@@ -121,7 +121,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B08ZK39NSL
 
 Amazon Echo Hub (newest model), 8", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices
 
-Price $129.99, 3.9 stars from 1891 Amazon reviews, score 86.
+Price $129.99, 3.9 stars from 1895 Amazon reviews, score 86.
 
 An Alexa wall panel that's also a Thread border router and Matter controller.
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0BCR7M9KX
 
 Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi
 
-Price $49.99, 3.8 stars from 1144 Amazon reviews, score 85. 500+ bought in past month.
+Price $49.99, 3.8 stars from 1148 Amazon reviews, score 85. 500+ bought in past month.
 
 The cheapest standalone Thread border router here, and it plugs into any USB port.
 

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-20",
- "updated": "2026-12-20",
+ "data_captured": "2026-12-27",
+ "updated": "2026-12-27",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-20",
-  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 20, 2026).",
+  "as_of": "2026-12-27",
+  "lead": "Our top pick is the Zooz ZEN16 MultiRelay 800LR at $42.95, rated 4.6 stars from 508 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -216,7 +216,7 @@
    "price": 37.95,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 138,
+   "reviews_count": 140,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -240,7 +240,7 @@
    "cons": [
     "4.3 stars",
     "Mechanical or momentary switches only",
-    "Only 138 reviews"
+    "Only 140 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -337,7 +337,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Two channels with power metering and UL certification, for appliances and lights.",
    "pros": [
     "Power metering per channel",
@@ -375,8 +375,8 @@
    "price": 32.95,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 17,
-   "score": 73,
+   "reviews_count": 19,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -398,7 +398,7 @@
    ],
    "cons": [
     "3 A limit",
-    "Only 17 reviews",
+    "Only 19 reviews",
     "You need to understand dry contacts"
    ],
    "specs": {
@@ -648,6 +648,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-27",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-20",
    "notes": [

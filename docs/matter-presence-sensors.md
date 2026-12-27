@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara FP300 at $49.99, rated 3.6 stars from 1,140 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Aqara FP300 at $49.99, rated 3.7 stars from 1,148 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.6 stars (1,140 reviews). The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
-- Best Rated: [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1), $51.99, 3.4 stars (32 reviews). An IP67 battery presence sensor on Matter over Thread, usable outdoors.
+- Best Overall: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.7 stars (1,148 reviews). The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
+- Best Rated: [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1), $51.99, 3.5 stars (33 reviews). An IP67 battery presence sensor on Matter over Thread, usable outdoors.
 
 Matter presence sensors are new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -21,8 +21,8 @@ Matter presence sensors are new, so this list is short. We scored the ones on Am
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.6 | 1140 | 80 | Best Overall |
-| 2 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.4 | 32 | 63 | Best Rated |
+| 1 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 1148 | 81 | Best Overall |
+| 2 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.5 | 33 | 64 | Best Rated |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $49.99, 3.6 stars from 1140 Amazon reviews, score 80. 3K+ bought in past month.
+Price $49.99, 3.7 stars from 1148 Amazon reviews, score 81. 3K+ bought in past month.
 
 The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - $49.99
 - Needs a Thread border router for Matter
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/matter-presence-sensors.html#B0FG2MD3YP
 
 meross Presence Sensor MS605, Matter Over Thread, IP67 and Battery-Powered
 
-Price $51.99, 3.4 stars from 32 Amazon reviews, score 63. 50+ bought in past month.
+Price $51.99, 3.5 stars from 33 Amazon reviews, score 64. 50+ bought in past month.
 
 An IP67 battery presence sensor on Matter over Thread, usable outdoors.
 
@@ -72,9 +72,9 @@ Pros:
 
 Cons:
 
-- 3.4 stars
+- 3.5 stars
 - $51.99
-- Only 32 reviews
+- Only 33 reviews
 
 Specs: radar: mmWave; power: Battery; extras: IP67, foldable stand; hub: Thread border router
 

@@ -21,7 +21,7 @@ We pulled the Z-Wave smoke and carbon monoxide alarms on Amazon and scored them 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN55 DC Signal Sensor (800 Series LR)](https://www.amazon.com/dp/B0C7HVF4SJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.9 | 63 | 86 | Best Overall |
-| 2 | [First Alert 10-Year Battery Smoke & CO Alarm (Z-Wave Plus)](https://www.amazon.com/dp/B0DY21V8MG?tag=themisreviews-20&linkCode=ll1) | $64.93 | 3.8 | 312 | 79 |  |
+| 2 | [First Alert 10-Year Battery Smoke & CO Alarm (Z-Wave Plus)](https://www.amazon.com/dp/B0DY21V8MG?tag=themisreviews-20&linkCode=ll1) | $64.98 | 3.8 | 316 | 79 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -56,7 +56,7 @@ Review: https://themisreviews.com/z-wave-smoke-detectors.html#B0C7HVF4SJ
 
 First Alert 10-Year Battery Combination Smoke & Carbon Monoxide Alarm
 
-Price $64.93, 3.8 stars from 312 Amazon reviews, score 79. 1K+ bought in past month.
+Price $64.98, 3.8 stars from 316 Amazon reviews, score 79. 1K+ bought in past month.
 
 Replaces a ceiling alarm and reports smoke and CO to your hub.
 
@@ -72,7 +72,7 @@ Cons:
 
 - 3.8 stars
 - Not interconnected with wired alarms
-- $64.93
+- $64.98
 
 Specs: type: Standalone alarm; power: 10-year sealed battery; detects: Smoke and CO; extras: Works with Ring Alarm
 
@@ -95,6 +95,7 @@ Combination alarms detect both, which saves ceiling space. Install CO alarms nea
 
 ## What changed
 
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.
