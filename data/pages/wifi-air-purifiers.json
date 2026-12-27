@@ -50,8 +50,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0DG5QLWP6",
-      "why": "Highest score on the page (96): 4.5 stars from 765 reviews, $80.99."
+      "asin": "B08R794ZMX",
+      "why": "Highest score on the page (89): 4.7 stars from 17,652 reviews, $189.96."
     },
     {
       "label": "Best Budget",
@@ -59,8 +59,18 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B08FJ678YK",
-      "why": "Highest score (80) among the cheapest third of picks (up to $80.99 each): 4.7 stars from 36,177 reviews, $69.99."
+      "asin": "B0CYHBHRHW",
+      "why": "Highest score (89) among the cheapest third of picks (up to $99.99 each): 4.7 stars from 1,293 reviews, $99.99."
+    },
+    {
+      "label": "Best for Apple Home",
+      "kind": "special",
+      "rule": {
+        "type": "system",
+        "key": "apple-home"
+      },
+      "asin": "B0DG5QLWP6",
+      "why": "Highest score (83) among picks that work with Apple Home: 4.4 stars from 24 reviews, $169.99."
     }
   ],
   "products": [
@@ -86,7 +96,7 @@
       },
       "verdict": "An all-round smart purifier with schedules and a pet mode.",
       "pros": [
-        "4.7 stars from 12,246 reviews",
+        "4.7 stars from 12,267 reviews",
         "Sleep mode down to 25 dB",
         "Pet, auto, and sleep modes"
       ],
@@ -99,7 +109,7 @@
       "image": "https://m.media-amazon.com/images/I/71DTJ31s80L._AC_SL1500_.jpg",
       "price": 119.98,
       "rating": 4.7,
-      "reviews_count": 12246,
+      "reviews_count": 12267,
       "bought": "10K+ bought in past month",
       "first_available": "2023-03-01"
     },
@@ -125,7 +135,7 @@
       },
       "verdict": "A small, quiet bedroom purifier with app and voice control.",
       "pros": [
-        "36,177 reviews, 4.7 stars",
+        "36,204 reviews, 4.7 stars",
         "27 dB",
         "$69.99"
       ],
@@ -138,7 +148,7 @@
       "image": "https://m.media-amazon.com/images/I/61YVFzh9kLL._AC_SL1500_.jpg",
       "price": 69.99,
       "rating": 4.7,
-      "reviews_count": 36177,
+      "reviews_count": 36204,
       "bought": "20K+ bought in past month",
       "first_available": "2020-10-26"
     },
@@ -163,7 +173,7 @@
       "verdict": "A small bedroom purifier with app control, Alexa, and filter reminders.",
       "pros": [
         "$34.99",
-        "4.7 stars from 4,077 reviews",
+        "4.7 stars from 4,092 reviews",
         "Energy Star"
       ],
       "cons": [
@@ -175,8 +185,8 @@
       "image": "https://m.media-amazon.com/images/I/71UwRqtlo7L._AC_SL1500_.jpg",
       "price": 34.99,
       "rating": 4.7,
-      "reviews_count": 4077,
-      "bought": "6K+ bought in past month",
+      "reviews_count": 4092,
+      "bought": "5K+ bought in past month",
       "first_available": "2023-09-13"
     },
     {
@@ -205,15 +215,15 @@
       ],
       "cons": [
         "Alexa only",
-        "Only 1,286 reviews",
+        "Only 1,293 reviews",
         "No Apple Home"
       ],
       "name": "GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²",
       "image": "https://m.media-amazon.com/images/I/61kdKjgTJaL._AC_SL1500_.jpg",
       "price": 99.99,
       "rating": 4.7,
-      "reviews_count": 1286,
-      "bought": "3K+ bought in past month",
+      "reviews_count": 1293,
+      "bought": "2K+ bought in past month",
       "first_available": "2024-05-08"
     },
     {
@@ -239,7 +249,7 @@
       "pros": [
         "Alexa and Google",
         "24 dB sleep mode",
-        "2K+ bought in the past month"
+        "1K+ bought in the past month"
       ],
       "cons": [
         "$129.99",
@@ -251,7 +261,7 @@
       "price": 129.99,
       "rating": 4.7,
       "reviews_count": 653,
-      "bought": "2K+ bought in past month",
+      "bought": "1K+ bought in past month",
       "first_available": "2024-08-31"
     },
     {
@@ -281,19 +291,19 @@
       "pros": [
         "Matter",
         "20 dB",
-        "$80.99"
+        "Washable pre-filter"
       ],
       "cons": [
-        "4.5 stars",
-        "Only 765 reviews",
+        "4.4 stars",
+        "Only 24 reviews",
         "2.4 GHz Wi-Fi"
       ],
       "name": "SwitchBot Air Purifier with Matter, Up to 3,620 sq ft, Washable Pre-Filter, Pet Mode, Alexa, HomeKit, Google Home",
-      "image": "https://m.media-amazon.com/images/I/61g96yVYRQL._AC_SL1500_.jpg",
-      "price": 80.99,
-      "rating": 4.5,
-      "reviews_count": 765,
-      "bought": "600+ bought in past month",
+      "image": "https://m.media-amazon.com/images/I/715IktE4VPL._AC_SL1500_.jpg",
+      "price": 169.99,
+      "rating": 4.4,
+      "reviews_count": 24,
+      "bought": null,
       "first_available": "2024-09-06"
     },
     {
@@ -315,7 +325,7 @@
       "verdict": "Fast, quiet cleaning for medium rooms, with auto mode.",
       "pros": [
         "Auto mode from built-in sensors",
-        "4.5 stars from 2,698 reviews",
+        "4.5 stars from 2,706 reviews",
         "Captures 99.97% down to 0.1 microns"
       ],
       "cons": [
@@ -327,8 +337,8 @@
       "image": "https://m.media-amazon.com/images/I/717L1lcSQCL._AC_SL1500_.jpg",
       "price": 229.99,
       "rating": 4.5,
-      "reviews_count": 2698,
-      "bought": "7K+ bought in past month",
+      "reviews_count": 2706,
+      "bought": "6K+ bought in past month",
       "first_available": "2022-11-21"
     },
     {
@@ -362,7 +372,7 @@
       "image": "https://m.media-amazon.com/images/I/71rgLAkXG0L._AC_SL1500_.jpg",
       "price": 179.99,
       "rating": 4.7,
-      "reviews_count": 288,
+      "reviews_count": 297,
       "bought": "1K+ bought in past month",
       "first_available": "2026-03-17"
     },
@@ -390,14 +400,14 @@
       ],
       "cons": [
         "App only",
-        "Only 247 reviews",
+        "Only 248 reviews",
         "No voice control listed"
       ],
       "name": "SereneLife Smart Wi-Fi HEPA Air Purifier, App Control, Up to 1,800 sq ft, White",
       "image": "https://m.media-amazon.com/images/I/81Xz+xznI9L._AC_SL1500_.jpg",
       "price": 49.9,
       "rating": 4.5,
-      "reviews_count": 247,
+      "reviews_count": 248,
       "bought": "100+ bought in past month",
       "first_available": "2025-02-06"
     },
@@ -423,7 +433,7 @@
       },
       "verdict": "A large-room Levoit that shows live PM2.5 readings and adjusts its fan speed to match.",
       "pros": [
-        "4.7 stars from 17,638 reviews",
+        "4.7 stars from 17,652 reviews",
         "Laser dust sensor with a PM2.5 display",
         "Sleep mode down to 24 dB"
       ],
@@ -436,7 +446,7 @@
       "image": "https://m.media-amazon.com/images/I/71twSqT5ZYL._AC_SL1500_.jpg",
       "price": 189.96,
       "rating": 4.7,
-      "reviews_count": 17638,
+      "reviews_count": 17652,
       "bought": "4K+ bought in past month"
     }
   ],

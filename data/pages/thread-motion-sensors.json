@@ -59,8 +59,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0FG2MD3YP",
-      "why": "Highest score on the page (82): 3.6 stars from 1,140 reviews, $49.99."
+      "asin": "B0HMQYTH7D",
+      "why": "Highest score (76) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 31 reviews, $24.90."
     },
     {
       "label": "Best Budget",
@@ -70,6 +70,16 @@
       },
       "asin": "B0GS5F4V6R",
       "why": "Highest score (72) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 58 reviews, $21.99."
+    },
+    {
+      "label": "Best Presence Sensor",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "presence"
+      },
+      "asin": "B0FG2MD3YP",
+      "why": "Highest score of the picks that fit this award (83): 3.7 stars from 1,148 reviews, $49.99."
     }
   ],
   "products": [
@@ -106,15 +116,15 @@
         "3K+ bought in the past month"
       ],
       "cons": [
-        "3.6 stars",
+        "3.7 stars",
         "$49.99",
         "Some features need an Aqara hub"
       ],
       "name": "Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor",
       "image": "https://m.media-amazon.com/images/I/61rVKe4shTL._AC_SL1500_.jpg",
       "price": 49.99,
-      "rating": 3.6,
-      "reviews_count": 1140,
+      "rating": 3.7,
+      "reviews_count": 1148,
       "bought": "3K+ bought in past month"
     },
     {
@@ -238,7 +248,7 @@
         "Matter over Thread"
       ],
       "cons": [
-        "Only 28 reviews",
+        "Only 29 reviews",
         "Motion only",
         "Lesser-known brand"
       ],
@@ -246,7 +256,7 @@
       "image": "https://m.media-amazon.com/images/I/61rpJMSSzLL._AC_SL1500_.jpg",
       "price": 29.99,
       "rating": 4.4,
-      "reviews_count": 28,
+      "reviews_count": 29,
       "bought": "50+ bought in past month"
     },
     {
@@ -277,15 +287,145 @@
       ],
       "cons": [
         "Apple Home only, no Matter claim",
-        "3.6 stars",
-        "Only 25 reviews"
+        "3.7 stars",
+        "Only 26 reviews"
       ],
       "name": "Smart Motion Sensor, Wireless Home Security System, PIR Motion Detector, Hygrometer, Thermometer,Works with Apple HomeKit-Thread",
       "image": "https://m.media-amazon.com/images/I/417xXz2NgmL._AC_SL1500_.jpg",
       "price": 25.99,
-      "rating": 3.6,
-      "reviews_count": 25,
+      "rating": 3.7,
+      "reviews_count": 26,
       "bought": null
+    },
+    {
+      "asin": "B0BZT5W3V5",
+      "brand": "Eve",
+      "model": "Motion (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "Eve app",
+      "specs": {
+        "type": "Motion sensor",
+        "sensing": "PIR motion, light level",
+        "power": "Battery",
+        "extras": "IPX3, 120° view, 9 m range"
+      },
+      "features": {
+        "presence": false,
+        "matter": true,
+        "extra": true,
+        "outdoor": true
+      },
+      "verdict": "Eve's water-resistant sensor for porches and covered outdoor spots.",
+      "pros": [
+        "IPX3 water resistance",
+        "9 m range",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "3.6 stars",
+        "$49.95",
+        "Needs a hub from your chosen platform"
+      ],
+      "name": "Eve Motion (Matter) - Smart Motion Sensor with Light Sensor, IPX3 Water Resistance, Automatic Activation of Lights and Devices, Thread",
+      "image": "https://m.media-amazon.com/images/I/41YoKtzkbSL._AC_SL1000_.jpg",
+      "price": 49.95,
+      "rating": 3.6,
+      "reviews_count": 369,
+      "bought": null
+    },
+    {
+      "asin": "B0G8HN5THR",
+      "brand": "meross",
+      "model": "MS605",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "type": "Presence sensor",
+        "sensing": "mmWave presence, PIR motion, light level",
+        "power": "Battery (CR123A)",
+        "extras": "IP67, folding stand, three zones"
+      },
+      "features": {
+        "presence": true,
+        "matter": true,
+        "extra": true,
+        "outdoor": true
+      },
+      "verdict": "An IP67 battery presence sensor on Matter over Thread, with three detection zones.",
+      "pros": [
+        "IP67",
+        "mmWave presence detection",
+        "Battery powered"
+      ],
+      "cons": [
+        "3.5 stars",
+        "Only 33 reviews",
+        "$51.99"
+      ],
+      "name": "meross Presence Sensor MS605, Matter Over Thread, IP67 and Battery-Powered",
+      "image": "https://m.media-amazon.com/images/I/71EmNzZWsaL._AC_SL1500_.jpg",
+      "price": 51.99,
+      "rating": 3.5,
+      "reviews_count": 33,
+      "bought": "50+ bought in past month"
+    },
+    {
+      "asin": "B0HMQYTH7D",
+      "brand": "SONOFF",
+      "model": "SNZT-03P",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "type": "Motion sensor",
+        "sensing": "PIR motion, light level",
+        "power": "Battery",
+        "extras": "Zigbee or Thread, 120° view, 6 m range"
+      },
+      "features": {
+        "presence": false,
+        "matter": true,
+        "extra": true,
+        "outdoor": false
+      },
+      "verdict": "A low-cost PIR sensor that can join over Zigbee or Matter over Thread.",
+      "pros": [
+        "Zigbee or Matter over Thread",
+        "Separate light sensor",
+        "4.4 stars"
+      ],
+      "cons": [
+        "Only 31 reviews",
+        "Fewer functions over Matter than in the eWeLink app",
+        "No water-resistance rating in the listing"
+      ],
+      "name": "SONOFF SenseGuard Motion Gen3 Zigbee/Thread Motion Sensor | SNZT-03P",
+      "image": "https://m.media-amazon.com/images/I/61GPV9w+lCL._AC_SL1500_.jpg",
+      "price": 24.9,
+      "rating": 4.4,
+      "reviews_count": 31,
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [],

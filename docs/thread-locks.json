@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-27",
-  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,419 Amazon reviews (prices checked Dec 27, 2026).",
+  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,420 Amazon reviews (prices checked Dec 27, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,8 +43,8 @@
     "name": "ULTRALOQ Bolt SE",
     "price": 79.99,
     "rating": 4.3,
-    "reviews_count": 10419,
-    "reason": "The best-selling Thread lock, with every unlock method and no separate bridge.",
+    "reviews_count": 10420,
+    "reason": "A Thread lock with every unlock method and no separate bridge.",
     "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
    },
    {
@@ -53,9 +53,19 @@
     "name": "Aqara UWB Smart Lock U400",
     "price": 269.99,
     "rating": 4.1,
-    "reviews_count": 526,
+    "reviews_count": 538,
     "reason": "Walk up with your iPhone or Apple Watch and it unlocks.",
     "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Retrofit",
+    "asin": "B0F8RC3YRF",
+    "name": "Level Bolt",
+    "price": 199.0,
+    "rating": 3.6,
+    "reviews_count": 107,
+    "reason": "Replaces only the bolt, so nothing changes on the outside of your door.",
+    "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -66,7 +76,7 @@
    "asin": "B0FQC6VCDW",
    "name": "ULTRALOQ Bolt SE",
    "price": 79.99,
-   "why": "Highest score on the page (81): 4.3 stars from 10,419 reviews, $79.99.",
+   "why": "Highest score on the page (81): 4.3 stars from 10,420 reviews, $79.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -74,8 +84,16 @@
    "asin": "B0FRS6T6HL",
    "name": "Aqara UWB Smart Lock U400",
    "price": 269.99,
-   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 526 reviews, $269.99.",
+   "why": "Highest score of the picks that fit this award (79): 4.1 stars from 538 reviews, $269.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Retrofit",
+   "asin": "B0F8RC3YRF",
+   "name": "Level Bolt",
+   "price": 199.0,
+   "why": "Highest score of the picks that fit this award (67): 3.6 stars from 107 reviews, $199.00.",
+   "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Only listings that name Thread are included; Aqara's U100 and U50 reach Matter through an Aqara hub instead. All of these need a Thread border router for Matter.",
@@ -89,7 +107,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 10419,
+   "reviews_count": 10420,
    "score": 81,
    "awards": [
     "Best Overall"
@@ -110,9 +128,9 @@
     "subscription": true
    },
    "bought_last_month": "2K+ bought in past month",
-   "verdict": "The best-selling Thread lock, with every unlock method and no separate bridge.",
+   "verdict": "A Thread lock with every unlock method and no separate bridge.",
    "pros": [
-    "10,419 reviews",
+    "10,420 reviews",
     "Fingerprint and keypad",
     "$79.99"
    ],
@@ -145,7 +163,7 @@
    "price": 269.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 526,
+   "reviews_count": 538,
    "score": 79,
    "awards": [
     "Best Hands-Free"
@@ -165,12 +183,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "Walk up with your iPhone or Apple Watch and it unlocks.",
    "pros": [
     "UWB hands-free unlock",
     "Apple Home Key",
-    "4K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "$269.99",
@@ -201,7 +219,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 52,
+   "reviews_count": 53,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -226,7 +244,7 @@
     "Touchscreen keypad"
    ],
    "cons": [
-    "Only 52 reviews",
+    "Only 53 reviews",
     "4.3 stars",
     "Newer brand in locks"
    ],
@@ -308,7 +326,7 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 3.5,
-   "reviews_count": 102,
+   "reviews_count": 104,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -331,12 +349,13 @@
    "pros": [
     "BHMA certified",
     "Geofence auto-unlock",
-    "Sold by Amazon"
+    "Matter over Thread and Bluetooth"
    ],
    "cons": [
     "3.5 stars",
-    "Only 102 reviews",
-    "$129.00"
+    "Only 104 reviews",
+    "$129.00",
+    "Sold by Knox Gear, not Amazon or Kwikset"
    ],
    "specs": {
     "type": "Keypad deadbolt",
@@ -416,7 +435,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 97,
+   "reviews_count": 98,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -443,7 +462,7 @@
    ],
    "cons": [
     "3.9 stars",
-    "Only 97 reviews",
+    "Only 98 reviews",
     "Apple features need a Thread Apple hub"
    ],
    "specs": {
@@ -470,7 +489,7 @@
    "price": 159.0,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 327,
+   "reviews_count": 333,
    "score": 69,
    "awards": [],
    "works_with": [
@@ -517,6 +536,62 @@
   },
   {
    "rank": 9,
+   "asin": "B0F8RC3YRF",
+   "name": "Level Bolt Smart Deadbolt - Make Your Lock Smart, Keep Your Keys & Hardware",
+   "brand": "Level",
+   "model": "Bolt",
+   "price": 199.0,
+   "currency": "USD",
+   "rating": 3.6,
+   "reviews_count": 107,
+   "score": 67,
+   "awards": [
+    "Best Retrofit"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Level Home app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "Replaces only the bolt, so nothing changes on the outside of your door.",
+   "pros": [
+    "Keeps your keys and hardware",
+    "Invisible install",
+    "Matter over Thread"
+   ],
+   "cons": [
+    "3.6 stars",
+    "No keypad",
+    "$199.00"
+   ],
+   "specs": {
+    "type": "Retrofit, inside the door",
+    "unlock": "App, phone, existing keys",
+    "extras": "Invisible from outside"
+   },
+   "features": {
+    "hands_free": false,
+    "fingerprint": false,
+    "keypad": false,
+    "retrofit": true
+   },
+   "image": "https://m.media-amazon.com/images/I/718d6IRtn+L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-locks.html#B0F8RC3YRF"
+  },
+  {
+   "rank": 10,
    "asin": "B0FKLBYHD2",
    "name": "Level Lock Pro - World’s Smallest, Most Innovative Smart Lock (Matte Black)",
    "brand": "Level",
@@ -524,7 +599,7 @@
    "price": 349.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 180,
+   "reviews_count": 183,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -593,7 +668,9 @@
   {
    "date": "2026-12-27",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Level Bolt.",
+    "Added the Level Bolt back at $199.00 now that Level sells it on Amazon again; it had no buy box on December 22. The other nine locks stay, with prices unchanged. The Kwikset Aura Reach is now sold by Knox Gear, not Amazon, at the same $129.00."
    ]
   },
   {

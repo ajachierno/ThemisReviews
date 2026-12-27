@@ -10,10 +10,11 @@ Data (CSV): https://themisreviews.com/thread-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Presence Sensor FP300 at $49.99, rated 3.6 stars from 1,140 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.4 stars from 31 Amazon reviews (prices checked Dec 27, 2026).
 
-- Best Overall: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.6 stars (1,140 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
+- Best Overall: [SONOFF SNZT-03P](https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1), $24.90, 4.4 stars (31 reviews). A low-cost PIR sensor that can join over Zigbee or Matter over Thread.
 - Best Budget: [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1), $21.99, 3.6 stars (58 reviews). A night light that also works as a motion sensor and Thread repeater.
+- Best Presence Sensor: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.7 stars (1,148 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
 
 We pulled the motion sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -21,19 +22,22 @@ We pulled the motion sensors on Amazon whose listings name Thread and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.6 | 1140 | 82 | Best Overall |
-| 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.5 | 702 | 74 |  |
-| 3 | [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1) | $21.99 | 3.6 | 58 | 72 | Best Budget |
-| 4 | [mirsz Matter Motion Sensor (PIR)](https://www.amazon.com/dp/B0H9RV4BL4?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 28 | 65 |  |
-| 5 | [Onvis Smart Motion Sensor](https://www.amazon.com/dp/B0CT8Q9X39?tag=themisreviews-20&linkCode=ll1) | $25.99 | 3.6 | 25 | 57 |  |
+| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.7 | 1148 | 83 | Best Presence Sensor |
+| 2 | [Eve Motion (Matter)](https://www.amazon.com/dp/B0BZT5W3V5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.6 | 369 | 80 |  |
+| 3 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.5 | 33 | 80 |  |
+| 4 | [SONOFF SNZT-03P](https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.4 | 31 | 76 | Best Overall |
+| 5 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.5 | 702 | 74 |  |
+| 6 | [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1) | $21.99 | 3.6 | 58 | 72 | Best Budget |
+| 7 | [mirsz Matter Motion Sensor (PIR)](https://www.amazon.com/dp/B0H9RV4BL4?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 29 | 65 |  |
+| 8 | [Onvis Smart Motion Sensor](https://www.amazon.com/dp/B0CT8Q9X39?tag=themisreviews-20&linkCode=ll1) | $25.99 | 3.7 | 26 | 58 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Aqara Presence Sensor FP300 (Best Overall)
+### 1. Aqara Presence Sensor FP300 (Best Presence Sensor)
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $49.99, 3.6 stars from 1140 Amazon reviews, score 82. 3K+ bought in past month.
+Price $49.99, 3.7 stars from 1148 Amazon reviews, score 83. 3K+ bought in past month.
 
 Knows you're still in the room, not just that you walked in, without a power cord.
 
@@ -47,7 +51,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars
+- 3.7 stars
 - $49.99
 - Some features need an Aqara hub
 
@@ -56,7 +60,88 @@ Specs: type: Presence sensor, battery; sensing: mmWave presence, PIR motion, and
 Buy on Amazon: https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0FG2MD3YP
 
-### 2. Aqara Motion and Light Sensor P2
+### 2. Eve Motion (Matter)
+
+Eve Motion (Matter) - Smart Motion Sensor with Light Sensor, IPX3 Water Resistance, Automatic Activation of Lights and Devices, Thread
+
+Price $49.95, 3.6 stars from 369 Amazon reviews, score 80.
+
+Eve's water-resistant sensor for porches and covered outdoor spots.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro (Eve app)
+
+Pros:
+
+- IPX3 water resistance
+- 9 m range
+- Sold by Amazon
+
+Cons:
+
+- 3.6 stars
+- $49.95
+- Needs a hub from your chosen platform
+
+Specs: type: Motion sensor; sensing: PIR motion, light level; power: Battery; extras: IPX3, 120° view, 9 m range
+
+Buy on Amazon: https://www.amazon.com/dp/B0BZT5W3V5?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/thread-motion-sensors.html#B0BZT5W3V5
+
+### 3. meross MS605
+
+meross Presence Sensor MS605, Matter Over Thread, IP67 and Battery-Powered
+
+Price $51.99, 3.5 stars from 33 Amazon reviews, score 80. 50+ bought in past month.
+
+An IP67 battery presence sensor on Matter over Thread, with three detection zones.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- IP67
+- mmWave presence detection
+- Battery powered
+
+Cons:
+
+- 3.5 stars
+- Only 33 reviews
+- $51.99
+
+Specs: type: Presence sensor; sensing: mmWave presence, PIR motion, light level; power: Battery (CR123A); extras: IP67, folding stand, three zones
+
+Buy on Amazon: https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/thread-motion-sensors.html#B0G8HN5THR
+
+### 4. SONOFF SNZT-03P (Best Overall)
+
+SONOFF SenseGuard Motion Gen3 Zigbee/Thread Motion Sensor | SNZT-03P
+
+Price $24.90, 4.4 stars from 31 Amazon reviews, score 76. 50+ bought in past month.
+
+A low-cost PIR sensor that can join over Zigbee or Matter over Thread.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Zigbee or Matter over Thread
+- Separate light sensor
+- 4.4 stars
+
+Cons:
+
+- Only 31 reviews
+- Fewer functions over Matter than in the eWeLink app
+- No water-resistance rating in the listing
+
+Specs: type: Motion sensor; sensing: PIR motion, light level; power: Battery; extras: Zigbee or Thread, 120° view, 6 m range
+
+Buy on Amazon: https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/thread-motion-sensors.html#B0HMQYTH7D
+
+### 5. Aqara Motion and Light Sensor P2
 
 Aqara Motion and Light Sensor P2, Motion Detector with Light Sensor
 
@@ -83,7 +168,7 @@ Specs: type: Motion sensor; sensing: PIR motion, light level; power: Battery; ex
 Buy on Amazon: https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0CT8W9NRB
 
-### 3. THIRDREALITY Smart Night Light-T (Best Budget)
+### 6. THIRDREALITY Smart Night Light-T (Best Budget)
 
 THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor
 
@@ -110,11 +195,11 @@ Specs: type: Plug-in night light; sensing: Motion, light level; power: Plug-in; 
 Buy on Amazon: https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0GS5F4V6R
 
-### 4. mirsz Matter Motion Sensor (PIR)
+### 7. mirsz Matter Motion Sensor (PIR)
 
 Matter Motion Sensor, PIR Movement Sensor, Thread Indoor Sensor
 
-Price $29.99, 4.4 stars from 28 Amazon reviews, score 65. 50+ bought in past month.
+Price $29.99, 4.4 stars from 29 Amazon reviews, score 65. 50+ bought in past month.
 
 A plain, cheap Thread motion sensor.
 
@@ -128,7 +213,7 @@ Pros:
 
 Cons:
 
-- Only 28 reviews
+- Only 29 reviews
 - Motion only
 - Lesser-known brand
 
@@ -137,11 +222,11 @@ Specs: type: Motion sensor; sensing: PIR motion; power: Battery; extras: Matter 
 Buy on Amazon: https://www.amazon.com/dp/B0H9RV4BL4?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-motion-sensors.html#B0H9RV4BL4
 
-### 5. Onvis Smart Motion Sensor
+### 8. Onvis Smart Motion Sensor
 
 Smart Motion Sensor, Wireless Home Security System, PIR Motion Detector, Hygrometer, Thermometer,Works with Apple HomeKit-Thread
 
-Price $25.99, 3.6 stars from 25 Amazon reviews, score 57.
+Price $25.99, 3.7 stars from 26 Amazon reviews, score 58.
 
 A HomeKit Thread sensor that also logs temperature and humidity.
 
@@ -156,8 +241,8 @@ Pros:
 Cons:
 
 - Apple Home only, no Matter claim
-- 3.6 stars
-- Only 25 reviews
+- 3.7 stars
+- Only 26 reviews
 
 Specs: type: Motion sensor; sensing: PIR motion, temperature, humidity, light; power: Battery; extras: HomeKit over Thread
 
@@ -184,7 +269,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
-- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-27: Prices, ratings, and review counts refreshed from Amazon. Added Eve Motion (Matter), meross MS605, SONOFF SNZT-03P. New Best Overall: SONOFF SNZT-03P. Added three sensors that name Matter over Thread in their listings: the Eve Motion ($49.95, now sold by Amazon), the meross MS605 presence sensor ($51.99) and the SONOFF SNZT-03P ($24.90). All five earlier picks stay at the same prices.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: New Best Budget: THIRDREALITY Smart Night Light-T. Prices, ratings, and review counts refreshed from Amazon.

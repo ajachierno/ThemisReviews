@@ -2623,19 +2623,27 @@
    "awards": [
     {
      "label": "Best Overall",
-     "asin": "B0DG5QLWP6",
-     "name": "SwitchBot Air Purifier",
-     "price": 80.99,
-     "why": "Highest score on the page (96): 4.5 stars from 765 reviews, $80.99.",
-     "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
+     "asin": "B08R794ZMX",
+     "name": "Levoit Core 400S-P",
+     "price": 189.96,
+     "why": "Highest score on the page (89): 4.7 stars from 17,652 reviews, $189.96.",
+     "amazon_url": "https://www.amazon.com/dp/B08R794ZMX?tag=themisreviews-20&linkCode=ll1"
     },
     {
      "label": "Best Budget",
-     "asin": "B08FJ678YK",
-     "name": "Levoit Core 200S-P",
-     "price": 69.99,
-     "why": "Highest score (80) among the cheapest third of picks (up to $80.99 each): 4.7 stars from 36,177 reviews, $69.99.",
-     "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
+     "asin": "B0CYHBHRHW",
+     "name": "GoveeLife Smart Air Purifier (1046 sq. ft.)",
+     "price": 99.99,
+     "why": "Highest score (89) among the cheapest third of picks (up to $99.99 each): 4.7 stars from 1,293 reviews, $99.99.",
+     "amazon_url": "https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best for Apple Home",
+     "asin": "B0DG5QLWP6",
+     "name": "SwitchBot Air Purifier",
+     "price": 169.99,
+     "why": "Highest score (83) among picks that work with Apple Home: 4.4 stars from 24 reviews, $169.99.",
+     "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -4534,15 +4542,15 @@
    "product_type": "Motion sensors",
    "data_captured": "2026-12-27",
    "updated": "2026-12-27",
-   "products": 5,
+   "products": 8,
    "awards": [
     {
      "label": "Best Overall",
-     "asin": "B0FG2MD3YP",
-     "name": "Aqara Presence Sensor FP300",
-     "price": 49.99,
-     "why": "Highest score on the page (82): 3.6 stars from 1,140 reviews, $49.99.",
-     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
+     "asin": "B0HMQYTH7D",
+     "name": "SONOFF SNZT-03P",
+     "price": 24.9,
+     "why": "Highest score (76) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 31 reviews, $24.90.",
+     "amazon_url": "https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1"
     },
     {
      "label": "Best Budget",
@@ -4551,6 +4559,14 @@
      "price": 21.99,
      "why": "Highest score (72) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 58 reviews, $21.99.",
      "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Presence Sensor",
+     "asin": "B0FG2MD3YP",
+     "name": "Aqara Presence Sensor FP300",
+     "price": 49.99,
+     "why": "Highest score of the picks that fit this award (83): 3.7 stars from 1,148 reviews, $49.99.",
+     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -4613,14 +4629,14 @@
    "product_type": "Smart locks",
    "data_captured": "2026-12-27",
    "updated": "2026-12-27",
-   "products": 9,
+   "products": 10,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0FQC6VCDW",
      "name": "ULTRALOQ Bolt SE",
      "price": 79.99,
-     "why": "Highest score on the page (81): 4.3 stars from 10,419 reviews, $79.99.",
+     "why": "Highest score on the page (81): 4.3 stars from 10,420 reviews, $79.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1"
     },
     {
@@ -4628,8 +4644,16 @@
      "asin": "B0FRS6T6HL",
      "name": "Aqara UWB Smart Lock U400",
      "price": 269.99,
-     "why": "Highest score of the picks that fit this award (79): 4.1 stars from 526 reviews, $269.99.",
+     "why": "Highest score of the picks that fit this award (79): 4.1 stars from 538 reviews, $269.99.",
      "amazon_url": "https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1"
+    },
+    {
+     "label": "Best Retrofit",
+     "asin": "B0F8RC3YRF",
+     "name": "Level Bolt",
+     "price": 199.0,
+     "why": "Highest score of the picks that fit this award (67): 3.6 stars from 107 reviews, $199.00.",
+     "amazon_url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1"
     }
    ]
   },
@@ -5081,16 +5105,16 @@
    "json": "https://themisreviews.com/matter-air-purifiers.json",
    "protocol": "Matter",
    "product_type": "Air purifiers",
-   "data_captured": "2026-12-26",
-   "updated": "2026-12-26",
+   "data_captured": "2026-12-27",
+   "updated": "2026-12-27",
    "products": 2,
    "awards": [
     {
      "label": "Best Overall",
      "asin": "B0DG5QLWP6",
      "name": "SwitchBot Air Purifier",
-     "price": 80.99,
-     "why": "Highest score on the page (88): 4.5 stars from 765 reviews, $80.99.",
+     "price": 169.99,
+     "why": "Highest score on the page (75): 4.4 stars from 24 reviews, $169.99.",
      "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
     }
    ]
@@ -6446,7 +6470,11 @@
    "url": "https://themisreviews.com/thread-border-routers-home-assistant.html"
   },
   {
-   "title": "The 9 Best Thread Smart Locks for Home Assistant",
+   "title": "The 7 Best Thread Motion Sensors for Home Assistant",
+   "url": "https://themisreviews.com/thread-motion-sensors-home-assistant.html"
+  },
+  {
+   "title": "The 10 Best Thread Smart Locks for Home Assistant",
    "url": "https://themisreviews.com/thread-locks-home-assistant.html"
   },
   {

@@ -96,7 +96,7 @@
         "3K+ bought in the past month"
       ],
       "cons": [
-        "3.6 stars",
+        "3.7 stars",
         "$49.99",
         "Some features need an Aqara hub"
       ]
@@ -211,7 +211,7 @@
         "Matter over Thread"
       ],
       "cons": [
-        "Only 28 reviews",
+        "Only 29 reviews",
         "Motion only",
         "Lesser-known brand"
       ]
@@ -244,8 +244,120 @@
       ],
       "cons": [
         "Apple Home only, no Matter claim",
+        "3.7 stars",
+        "Only 26 reviews"
+      ]
+    },
+    {
+      "asin": "B0BZT5W3V5",
+      "brand": "Eve",
+      "model": "Motion (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "Eve app",
+      "specs": {
+        "type": "Motion sensor",
+        "sensing": "PIR motion, light level",
+        "power": "Battery",
+        "extras": "IPX3, 120° view, 9 m range"
+      },
+      "features": {
+        "presence": false,
+        "matter": true,
+        "extra": true,
+        "outdoor": true
+      },
+      "verdict": "Eve's water-resistant sensor for porches and covered outdoor spots.",
+      "pros": [
+        "IPX3 water resistance",
+        "9 m range",
+        "Sold by Amazon"
+      ],
+      "cons": [
         "3.6 stars",
-        "Only 25 reviews"
+        "$49.95",
+        "Needs a hub from your chosen platform"
+      ]
+    },
+    {
+      "asin": "B0G8HN5THR",
+      "brand": "meross",
+      "model": "MS605",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "type": "Presence sensor",
+        "sensing": "mmWave presence, PIR motion, light level",
+        "power": "Battery (CR123A)",
+        "extras": "IP67, folding stand, three zones"
+      },
+      "features": {
+        "presence": true,
+        "matter": true,
+        "extra": true,
+        "outdoor": true
+      },
+      "verdict": "An IP67 battery presence sensor on Matter over Thread, with three detection zones.",
+      "pros": [
+        "IP67",
+        "mmWave presence detection",
+        "Battery powered"
+      ],
+      "cons": [
+        "3.5 stars",
+        "Only 33 reviews",
+        "$51.99"
+      ]
+    },
+    {
+      "asin": "B0HMQYTH7D",
+      "brand": "SONOFF",
+      "model": "SNZT-03P",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "type": "Motion sensor",
+        "sensing": "PIR motion, light level",
+        "power": "Battery",
+        "extras": "Zigbee or Thread, 120° view, 6 m range"
+      },
+      "features": {
+        "presence": false,
+        "matter": true,
+        "extra": true,
+        "outdoor": false
+      },
+      "verdict": "A low-cost PIR sensor that can join over Zigbee or Matter over Thread.",
+      "pros": [
+        "Zigbee or Matter over Thread",
+        "Separate light sensor",
+        "4.4 stars"
+      ],
+      "cons": [
+        "Only 31 reviews",
+        "Fewer functions over Matter than in the eWeLink app",
+        "No water-resistance rating in the listing"
       ]
     }
   ],

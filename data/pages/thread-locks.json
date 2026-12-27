@@ -52,7 +52,7 @@
         "type": "overall"
       },
       "asin": "B0FQC6VCDW",
-      "why": "Highest score on the page (81): 4.3 stars from 10,419 reviews, $79.99."
+      "why": "Highest score on the page (81): 4.3 stars from 10,420 reviews, $79.99."
     },
     {
       "label": "Best Hands-Free",
@@ -62,7 +62,17 @@
         "key": "hands_free"
       },
       "asin": "B0FRS6T6HL",
-      "why": "Highest score of the picks that fit this award (79): 4.1 stars from 526 reviews, $269.99."
+      "why": "Highest score of the picks that fit this award (79): 4.1 stars from 538 reviews, $269.99."
+    },
+    {
+      "label": "Best Retrofit",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "retrofit"
+      },
+      "asin": "B0F8RC3YRF",
+      "why": "Highest score of the picks that fit this award (68): 3.6 stars from 107 reviews, $199.00."
     }
   ],
   "products": [
@@ -91,9 +101,9 @@
         "keypad": true,
         "retrofit": false
       },
-      "verdict": "The best-selling Thread lock, with every unlock method and no separate bridge.",
+      "verdict": "A Thread lock with every unlock method and no separate bridge.",
       "pros": [
-        "10,419 reviews",
+        "10,420 reviews",
         "Fingerprint and keypad",
         "$79.99"
       ],
@@ -106,7 +116,7 @@
       "image": "https://m.media-amazon.com/images/I/61TZMukfPyL._AC_SL1500_.jpg",
       "price": 79.99,
       "rating": 4.3,
-      "reviews_count": 10419,
+      "reviews_count": 10420,
       "bought": "2K+ bought in past month"
     },
     {
@@ -140,7 +150,7 @@
         "Touchscreen keypad"
       ],
       "cons": [
-        "Only 52 reviews",
+        "Only 53 reviews",
         "4.3 stars",
         "Newer brand in locks"
       ],
@@ -148,7 +158,7 @@
       "image": "https://m.media-amazon.com/images/I/71DcynVeYJL._AC_SL1500_.jpg",
       "price": 99.99,
       "rating": 4.3,
-      "reviews_count": 52,
+      "reviews_count": 53,
       "bought": "50+ bought in past month"
     },
     {
@@ -180,7 +190,7 @@
       "pros": [
         "UWB hands-free unlock",
         "Apple Home Key",
-        "4K+ bought in the past month"
+        "3K+ bought in the past month"
       ],
       "cons": [
         "$269.99",
@@ -191,8 +201,8 @@
       "image": "https://m.media-amazon.com/images/I/61STzCIW1TL._AC_SL1500_.jpg",
       "price": 269.99,
       "rating": 4.1,
-      "reviews_count": 526,
-      "bought": "4K+ bought in past month"
+      "reviews_count": 538,
+      "bought": "3K+ bought in past month"
     },
     {
       "asin": "B0FXWGYDQW",
@@ -227,14 +237,14 @@
       ],
       "cons": [
         "3.9 stars",
-        "Only 97 reviews",
+        "Only 98 reviews",
         "Apple features need a Thread Apple hub"
       ],
       "name": "Aqara Smart Lock with Handle U300, Apple Home Key, Smart Lever Lock, Black",
       "image": "https://m.media-amazon.com/images/I/61TnI6V3PRL._AC_SL1500_.jpg",
       "price": 199.99,
       "rating": 3.9,
-      "reviews_count": 97,
+      "reviews_count": 98,
       "bought": "500+ bought in past month"
     },
     {
@@ -277,7 +287,7 @@
       "image": "https://m.media-amazon.com/images/I/71CFNJdkUfL._AC_SL1500_.jpg",
       "price": 159.0,
       "rating": 3.6,
-      "reviews_count": 327,
+      "reviews_count": 333,
       "bought": "500+ bought in past month"
     },
     {
@@ -320,7 +330,7 @@
       "image": "https://m.media-amazon.com/images/I/71Wgm3UElaL._AC_SL1500_.jpg",
       "price": 349.0,
       "rating": 3.9,
-      "reviews_count": 180,
+      "reviews_count": 183,
       "bought": null
     },
     {
@@ -352,18 +362,19 @@
       "pros": [
         "BHMA certified",
         "Geofence auto-unlock",
-        "Sold by Amazon"
+        "Matter over Thread and Bluetooth"
       ],
       "cons": [
         "3.5 stars",
-        "Only 102 reviews",
-        "$129.00"
+        "Only 104 reviews",
+        "$129.00",
+        "Sold by Knox Gear, not Amazon or Kwikset"
       ],
       "name": "Kwikset Aura Reach Smart Lock, Matter over Thread and Bluetooth Keyless Entry Deadbolt, Satin Nickel",
       "image": "https://m.media-amazon.com/images/I/71YZ4WvKEBL._AC_SL1500_.jpg",
       "price": 129.0,
       "rating": 3.5,
-      "reviews_count": 102,
+      "reviews_count": 104,
       "bought": "100+ bought in past month"
     },
     {
@@ -451,6 +462,49 @@
       "rating": 4.2,
       "reviews_count": 1374,
       "bought": null
+    },
+    {
+      "asin": "B0F8RC3YRF",
+      "brand": "Level",
+      "model": "Bolt",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "Level Home app",
+      "specs": {
+        "type": "Retrofit, inside the door",
+        "unlock": "App, phone, existing keys",
+        "extras": "Invisible from outside"
+      },
+      "features": {
+        "hands_free": false,
+        "fingerprint": false,
+        "keypad": false,
+        "retrofit": true
+      },
+      "verdict": "Replaces only the bolt, so nothing changes on the outside of your door.",
+      "pros": [
+        "Keeps your keys and hardware",
+        "Invisible install",
+        "Matter over Thread"
+      ],
+      "cons": [
+        "3.6 stars",
+        "No keypad",
+        "$199.00"
+      ],
+      "name": "Level Bolt Smart Deadbolt - Make Your Lock Smart, Keep Your Keys & Hardware",
+      "image": "https://m.media-amazon.com/images/I/718d6IRtn+L._AC_SL1500_.jpg",
+      "price": 199.0,
+      "rating": 3.6,
+      "reviews_count": 107,
+      "bought": "400+ bought in past month"
     }
   ],
   "avoid": [],
