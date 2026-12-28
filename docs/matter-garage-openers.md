@@ -10,10 +10,9 @@ Data (CSV): https://themisreviews.com/matter-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Smart Garage Door Opener with Remote (Matter) at $40.16, rated 3.9 stars from 90 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the THIRDREALITY Smart Garage Door Opener (Matter) at $49.99, rated 3.8 stars from 100 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [SwitchBot Smart Garage Door Opener with Remote (Matter)](https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1), $40.16, 3.9 stars (90 reviews). The same controller plus a handheld remote for family members.
-- Best No-Wiring Install: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). Installs with your existing remote, so there's nothing to wire to the opener.
+- Best Overall: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (100 reviews). Installs with your existing remote, so there's nothing to wire to the opener.
 
 We pulled the smart garage door controllers on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -21,40 +20,12 @@ We pulled the smart garage door controllers on Amazon whose listings name Matter
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Smart Garage Door Opener with Remote (Matter)](https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1) | $40.16 | 3.9 | 90 | 78 | Best Overall |
-| 2 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 100 | 72 | Best No-Wiring Install |
-| 3 | [SwitchBot Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 90 | 71 |  |
+| 1 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 100 | 72 | Best Overall |
+| 2 | [SwitchBot Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 90 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. SwitchBot Smart Garage Door Opener with Remote (Matter) (Best Overall)
-
-SwitchBot Smart Garage Door Opener with Remote, Wi-Fi, Matter Certified, Alexa, Google, Siri, SmartThings
-
-Price $40.16, 3.9 stars from 90 Amazon reviews, score 78.
-
-The same controller plus a handheld remote for family members.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Remote included
-- Auto-close schedules
-- Names Home Assistant
-
-Cons:
-
-- $40.16
-- 3.9 stars
-- Wires to the opener
-
-Specs: type: Wired controller + remote; radio: Wi-Fi (Matter); extras: Remote included, auto-close schedules
-
-Buy on Amazon: https://www.amazon.com/dp/B0F38C31H2?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-garage-openers.html#B0F38C31H2
-
-### 2. THIRDREALITY Smart Garage Door Opener (Matter) (Best No-Wiring Install)
+### 1. THIRDREALITY Smart Garage Door Opener (Matter) (Best Overall)
 
 THIRDREALITY Smart Garage Door Opener, Matter Certified, Alexa, Apple Home, Google Home, SmartThings, Home Assistant
 
@@ -81,7 +52,7 @@ Specs: type: Retrofit using your existing remote; radio: Wi-Fi (Matter); extras:
 Buy on Amazon: https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-garage-openers.html#B0FX4G3ML2
 
-### 3. SwitchBot Smart Garage Door Opener (Matter)
+### 2. SwitchBot Smart Garage Door Opener (Matter)
 
 SwitchBot Smart Garage Door Opener, Wi-Fi, Matter Certified, Alexa, Google, Siri, SmartThings, No Hub Needed
 
@@ -124,7 +95,7 @@ Z-Wave controllers need a Z-Wave hub. Matter controllers work with Apple Home, G
 
 ## What changed
 
-- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Dropped SwitchBot Smart Garage Door Opener with Remote (Matter). New Best Overall: THIRDREALITY Smart Garage Door Opener (Matter).
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-15: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

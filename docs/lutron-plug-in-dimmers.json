@@ -14,7 +14,7 @@
  },
  "product_type": "Dimmers",
  "data_captured": "2026-12-28",
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -53,7 +53,7 @@
     "name": "Lutron Caseta Lamp Dimmer Starter Kit",
     "price": 114.95,
     "rating": 4.6,
-    "reviews_count": 147,
+    "reviews_count": 148,
     "reason": "Everything to start a Caseta system with a lamp, no wiring at all.",
     "amazon_url": "https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Lutron Caseta Smart Outdoor Plug & Remote",
     "price": 94.95,
     "rating": 4.6,
-    "reviews_count": 144,
+    "reviews_count": 145,
     "reason": "Caseta's reliability for patio lights and fountains.",
     "amazon_url": "https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,7 +84,7 @@
    "asin": "B0777TC8QZ",
    "name": "Lutron Caseta Lamp Dimmer Starter Kit",
    "price": 114.95,
-   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 147 reviews, $114.95.",
+   "why": "Highest score of the picks that fit this award (85): 4.6 stars from 148 reviews, $114.95.",
    "amazon_url": "https://www.amazon.com/dp/B0777TC8QZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B08Z4HK39S",
    "name": "Lutron Caseta Smart Outdoor Plug & Remote",
    "price": 94.95,
-   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 144 reviews, $94.95.",
+   "why": "Highest score of the picks that fit this award (81): 4.6 stars from 145 reviews, $94.95.",
    "amazon_url": "https://www.amazon.com/dp/B08Z4HK39S?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -161,7 +161,7 @@
    "price": 114.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 147,
+   "reviews_count": 148,
    "score": 85,
    "awards": [
     "Best Starter Kit"
@@ -188,7 +188,7 @@
    ],
    "cons": [
     "$114.95",
-    "Only 147 reviews",
+    "Only 148 reviews",
     "One dimmer"
    ],
    "specs": {
@@ -215,7 +215,7 @@
    "price": 94.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 144,
+   "reviews_count": 145,
    "score": 81,
    "awards": [
     "Best Outdoor"
@@ -269,7 +269,7 @@
    "price": 54.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1832,
+   "reviews_count": 1833,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -289,7 +289,7 @@
    "verdict": "A lamp dimmer and a remote that work together right out of the box.",
    "pros": [
     "Pico remote included",
-    "4.7 stars from 1,832 reviews",
+    "4.7 stars from 1,833 reviews",
     "Works without the bridge"
    ],
    "cons": [
@@ -321,7 +321,7 @@
    "price": 49.95,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1426,
+   "reviews_count": 1429,
    "score": 72,
    "awards": [],
    "works_with": [
@@ -337,7 +337,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The dimmer on its own, for homes that already have the Smart Bridge.",
    "pros": [
     "4.7 stars",
@@ -381,6 +381,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-26",
    "notes": [

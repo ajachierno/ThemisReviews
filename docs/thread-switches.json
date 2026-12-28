@@ -52,7 +52,7 @@
     "name": "Eve Light Switch (Matter)",
     "price": 49.95,
     "rating": 3.8,
-    "reviews_count": 92,
+    "reviews_count": 93,
     "reason": "The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.",
     "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
    },
@@ -100,7 +100,7 @@
    "asin": "B0DCK65T2Y",
    "name": "Eve Light Switch (Matter)",
    "price": 49.95,
-   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.8 stars from 92 reviews, $49.95.",
+   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.8 stars from 93 reviews, $49.95.",
    "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -149,7 +149,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "200+ bought in past month",
+   "bought_last_month": "100+ bought in past month",
    "verdict": "A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.",
    "pros": [
     "No wiring, installs in minutes",
@@ -265,7 +265,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.",
    "pros": [
     "Works with or without a neutral",
@@ -296,6 +296,62 @@
   },
   {
    "rank": 4,
+   "asin": "B0DN1KS9MR",
+   "name": "Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 2 Channels)",
+   "brand": "Aqara",
+   "model": "H2 switch (2 channels)",
+   "price": 49.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 73,
+   "score": 73,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": true,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "The two-load version of the H2: one switch runs two circuits over Thread or Zigbee, with or without a neutral.",
+   "pros": [
+    "Controls two loads from one box",
+    "Works with or without a neutral",
+    "Matter over Thread, or Zigbee with an Aqara hub",
+    "4.4 stars"
+   ],
+   "cons": [
+    "Only 73 reviews",
+    "Power monitoring needs a neutral",
+    "Two-button layout looks different from a standard paddle"
+   ],
+   "specs": {
+    "type": "In-wall on/off, 2 loads",
+    "neutral": "Optional",
+    "three_way_text": "Not stated in bullets",
+    "also": "Zigbee",
+    "extras": "Two relays, decoupled button mode"
+   },
+   "features": {
+    "three_way": false,
+    "no_neutral": true,
+    "dimming": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61cTpAEGXHL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/thread-switches.html#B0DN1KS9MR"
+  },
+  {
+   "rank": 5,
    "asin": "B0DCK65T2Y",
    "name": "Eve Light Switch (Matter) – Smart Wall Switch",
    "brand": "Eve",
@@ -303,7 +359,7 @@
    "price": 49.95,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 92,
+   "reviews_count": 93,
    "score": 69,
    "awards": [
     "Best Budget"
@@ -353,16 +409,16 @@
    "page_url": "https://themisreviews.com/thread-switches.html#B0DCK65T2Y"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "asin": "B0F18PM6JK",
    "name": "Eve Dimmer Switch (Matter over Thread), Single-Pole, Neutral Wire Required",
    "brand": "Eve",
    "model": "Dimmer Switch (Matter)",
    "price": 54.95,
    "currency": "USD",
-   "rating": 3.3,
-   "reviews_count": 59,
-   "score": 61,
+   "rating": 3.4,
+   "reviews_count": 60,
+   "score": 62,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -387,7 +443,7 @@
     "UL certified, sold by Amazon"
    ],
    "cons": [
-    "3.3-star rating",
+    "3.4-star rating",
     "Single-pole only",
     "Needs a neutral and a Thread border router"
    ],
@@ -414,7 +470,7 @@
    "name": "Wemo Smart Light Switch with Thread for Apple HomeKit, 3-Way Compatible",
    "brand": "Wemo",
    "model": "Smart Light Switch with Thread",
-   "price": 19.25,
+   "price": 20.0,
    "currency": "USD",
    "rating": 2.9,
    "reviews_count": 237,
@@ -457,7 +513,9 @@
   {
    "date": "2026-12-28",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Aqara H2 switch (2 channels).",
+    "Added the Aqara H2 2-channel switch ($49.99, 4.4 stars from 73 reviews), which runs two loads over Thread or Zigbee. The Aqara H2 1-channel is back in stock at $49.99 after a short stockout. All five earlier picks kept; prices and ratings re-checked."
    ]
   },
   {

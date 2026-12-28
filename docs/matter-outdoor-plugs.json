@@ -53,19 +53,19 @@
     "name": "Kasa EP40M",
     "price": 23.99,
     "rating": 4.6,
-    "reviews_count": 472,
+    "reviews_count": 474,
     "reason": "The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.",
     "amazon_url": "https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Holiday Lights",
-    "asin": "B0GTZWZTMK",
-    "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
-    "price": 25.99,
-    "rating": 4.7,
-    "reviews_count": 75,
-    "reason": "A well-rated two-outlet Matter plug, sold by Amazon.",
-    "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0GV124HC3",
+    "name": "Enbrighten Matter Outdoor Yard Stake (6 outlets)",
+    "price": 29.99,
+    "rating": 4.6,
+    "reviews_count": 37,
+    "reason": "Six outlets on a stake for a holiday display, over Matter.",
+    "amazon_url": "https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -84,16 +84,16 @@
    "asin": "B0CVMXZMDM",
    "name": "Kasa EP40M",
    "price": 23.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $23.99 each): 4.6 stars from 472 reviews, $23.99.",
+   "why": "Highest score (86) among the cheapest third of picks (up to $23.99 each): 4.6 stars from 474 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Holiday Lights",
-   "asin": "B0GTZWZTMK",
-   "name": "Enbrighten Matter Outdoor Smart Plug (2 outlets)",
-   "price": 25.99,
-   "why": "Highest score of the picks that fit this award (79): 4.7 stars from 75 reviews, $25.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0GV124HC3",
+   "name": "Enbrighten Matter Outdoor Yard Stake (6 outlets)",
+   "price": 29.99,
+   "why": "Highest score of the picks that fit this award (80): 4.6 stars from 37 reviews, $29.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -132,7 +132,7 @@
    "pros": [
     "Matter: Apple Home, Google, Alexa, SmartThings",
     "IP65",
-    "9K+ bought in the past month"
+    "8K+ bought in the past month"
    ],
    "cons": [
     "No energy monitoring",
@@ -164,7 +164,7 @@
    "price": 23.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 472,
+   "reviews_count": 474,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -187,7 +187,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.",
    "pros": [
-    "4.6 stars from 472 reviews",
+    "4.6 stars from 474 reviews",
     "Two outlets controlled separately",
     "500+ bought in the past month"
    ],
@@ -221,7 +221,7 @@
    "price": 21.59,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 155,
+   "reviews_count": 162,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -239,16 +239,16 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "4K+ bought in past month",
+   "bought_last_month": "3K+ bought in past month",
    "verdict": "A Matter plug that dims outdoor string lights and tracks their energy use.",
    "pros": [
     "Dims LED and CFL dimmable lights",
     "Energy monitoring",
-    "4K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "For dimmable lights, with a 2.4 A rating",
-    "Only 155 reviews",
+    "Only 162 reviews",
     "Rated down to -4°F"
    ],
    "specs": {
@@ -269,63 +269,6 @@
   },
   {
    "rank": 4,
-   "asin": "B0GTZWZTMK",
-   "name": "Enbrighten Matter Outdoor Smart Plug, 2 Individual Grounded Outlets, Black",
-   "brand": "Enbrighten",
-   "model": "Matter Outdoor Smart Plug (2 outlets)",
-   "price": 25.99,
-   "currency": "USD",
-   "rating": 4.7,
-   "reviews_count": 75,
-   "score": 79,
-   "awards": [
-    "Best for Holiday Lights"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A well-rated two-outlet Matter plug, sold by Amazon.",
-   "pros": [
-    "4.7 stars",
-    "Independent outlets",
-    "2K+ bought in the past month"
-   ],
-   "cons": [
-    "Only 75 reviews",
-    "Weather rating isn't in the bullets",
-    "$25.99"
-   ],
-   "specs": {
-    "outlets": "2, independent",
-    "weather": "Not stated in bullets",
-    "radio": "Wi-Fi (Matter)",
-    "extras": "Grouping in the app"
-   },
-   "features": {
-    "multi": true,
-    "rated": false,
-    "extra": false,
-    "thread": false
-   },
-   "image": "https://m.media-amazon.com/images/I/81LcddZarIL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0GTZWZTMK"
-  },
-  {
-   "rank": 5,
    "asin": "B0GV124HC3",
    "name": "Enbrighten Matter Outdoor Smart Plug Yard Stake, 6 Grounded Outlets, Green",
    "brand": "Enbrighten",
@@ -333,9 +276,11 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 36,
-   "score": 79,
-   "awards": [],
+   "reviews_count": 37,
+   "score": 80,
+   "awards": [
+    "Best for Holiday Lights"
+   ],
    "works_with": [
     "Home Assistant",
     "Google Home",
@@ -358,7 +303,7 @@
     "Matter"
    ],
    "cons": [
-    "Only 36 reviews",
+    "Only 37 reviews",
     "Apple Home isn't named in the bullets",
     "Outlets switch together"
    ],
@@ -377,6 +322,61 @@
    "image": "https://m.media-amazon.com/images/I/817R7oX3AuL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0GV124HC3"
+  },
+  {
+   "rank": 5,
+   "asin": "B0GTZWZTMK",
+   "name": "Enbrighten Matter Outdoor Smart Plug, 2 Individual Grounded Outlets, Black",
+   "brand": "Enbrighten",
+   "model": "Matter Outdoor Smart Plug (2 outlets)",
+   "price": 25.99,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 76,
+   "score": 79,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A well-rated two-outlet Matter plug, sold by Amazon.",
+   "pros": [
+    "4.6 stars",
+    "Independent outlets",
+    "1K+ bought in the past month"
+   ],
+   "cons": [
+    "Only 76 reviews",
+    "Weather rating isn't in the bullets",
+    "$25.99"
+   ],
+   "specs": {
+    "outlets": "2, independent",
+    "weather": "Not stated in bullets",
+    "radio": "Wi-Fi (Matter)",
+    "extras": "Grouping in the app"
+   },
+   "features": {
+    "multi": true,
+    "rated": false,
+    "extra": false,
+    "thread": false
+   },
+   "image": "https://m.media-amazon.com/images/I/81LcddZarIL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-outdoor-plugs.html#B0GTZWZTMK"
   },
   {
    "rank": 6,
@@ -409,7 +409,7 @@
    "verdict": "A cheap single-outlet Matter plug with thousands of reviews.",
    "pros": [
     "$17.99",
-    "3,859 reviews",
+    "3,860 reviews",
     "IP65"
    ],
    "cons": [
@@ -496,9 +496,9 @@
    "model": "Matter Outdoor Smart Plug",
    "price": 26.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 31,
-   "score": 70,
+   "rating": 4.6,
+   "reviews_count": 33,
+   "score": 71,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -515,15 +515,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A cheap IP65 Matter plug that also works from its own app.",
    "pros": [
     "$26.99",
     "IP65",
-    "4.5 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 31 reviews",
+    "Only 33 reviews",
     "One outlet",
     "2.4 GHz Wi-Fi"
    ],
@@ -618,7 +618,8 @@
   {
    "date": "2026-12-28",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best for Holiday Lights: Enbrighten Matter Outdoor Yard Stake (6 outlets)."
    ]
   },
   {

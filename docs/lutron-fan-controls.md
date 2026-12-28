@@ -21,7 +21,7 @@ Lutron sells one Caseta fan control (in a few colors) and a matching Pico remote
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Lutron Pico remote for fan control](https://www.amazon.com/dp/B07NQDT39V?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.8 | 636 | 98 | Best Overall |
-| 2 | [Lutron Caseta Smart Fan Control (PD-FSQN)](https://www.amazon.com/dp/B07N1GXM38?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.7 | 1964 | 85 |  |
+| 2 | [Lutron Caseta Smart Fan Control (PD-FSQN)](https://www.amazon.com/dp/B07N1GXM38?tag=themisreviews-20&linkCode=ll1) | $69.95 | 4.7 | 1965 | 85 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -56,7 +56,7 @@ Review: https://themisreviews.com/lutron-fan-controls.html#B07NQDT39V
 
 Lutron Caseta Smart Fan Control (Smart Hub Required) 4-Speed for Paddle Fan
 
-Price $69.95, 4.7 stars from 1964 Amazon reviews, score 85. 500+ bought in past month.
+Price $69.95, 4.7 stars from 1965 Amazon reviews, score 85. 400+ bought in past month.
 
 The Caseta fan speed control, with the best ratings of any smart fan switch we found.
 
@@ -65,7 +65,7 @@ Works with: Amazon Alexa, Apple Home, Google Home, SmartThings, Home Assistant
 Pros:
 
 - 4 speeds plus off
-- 4.7 stars from 1,964 reviews
+- 4.7 stars from 1,965 reviews
 - Works with Alexa, Apple Home, and Google through the Smart Hub
 - Sold by Amazon
 
@@ -96,6 +96,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

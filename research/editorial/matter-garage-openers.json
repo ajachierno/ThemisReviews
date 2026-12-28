@@ -33,8 +33,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best No-Wiring Install", "kind": "special", "rule": {"type": "feature", "key": "no_wiring"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best No-Wiring Install",
+      "kind": "special",
+      "rule": {
+        "type": "feature",
+        "key": "no_wiring"
+      }
+    }
   ],
   "products": [
     {
@@ -69,42 +82,6 @@
       ],
       "cons": [
         "Only 90 reviews",
-        "3.9 stars",
-        "Wires to the opener"
-      ]
-    },
-    {
-      "name": "SwitchBot Smart Garage Door Opener with Remote, Wi-Fi, Matter Certified, Alexa, Google, Siri, SmartThings",
-      "asin": "B0F38C31H2",
-      "brand": "SwitchBot",
-      "model": "Smart Garage Door Opener with Remote (Matter)",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "type": "Wired controller + remote",
-        "radio": "Wi-Fi (Matter)",
-        "extras": "Remote included, auto-close schedules"
-      },
-      "features": {
-        "remote": true,
-        "no_wiring": false,
-        "rating": true
-      },
-      "verdict": "The same controller plus a handheld remote for family members.",
-      "pros": [
-        "Remote included",
-        "Auto-close schedules",
-        "Names Home Assistant"
-      ],
-      "cons": [
-        "$40.16",
         "3.9 stars",
         "Wires to the opener"
       ]

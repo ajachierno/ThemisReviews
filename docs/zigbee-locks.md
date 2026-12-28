@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/zigbee-locks.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Lock U100 at $149.99, rated 4.1 stars from 2,652 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Aqara Smart Lock U100 at $149.99, rated 4.1 stars from 2,658 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1), $149.99, 4.1 stars (2,652 reviews). The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
+- Best Overall: [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1), $149.99, 4.1 stars (2,658 reviews). The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
 - Best Retrofit: [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1), $90.00, 3.7 stars (53 reviews). Makes your current deadbolt smart by replacing just the inside half, so the outside looks the same.
 
 Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks. We pulled what's selling on Amazon and scored it on rating, review volume, and features.
@@ -21,8 +21,8 @@ Zigbee locks are mostly Kwikset's Zigbee 3.0 models and Aqara's hub-based locks.
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.1 | 2652 | 84 | Best Overall |
-| 2 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $214.11 | 4.0 | 139 | 64 |  |
+| 1 | [Aqara Smart Lock U100](https://www.amazon.com/dp/B0BZSD2L1W?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.1 | 2658 | 84 | Best Overall |
+| 2 | [Kwikset 916 SmartCode (Zigbee 3.0)](https://www.amazon.com/dp/B08XXVND8V?tag=themisreviews-20&linkCode=ll1) | $219.00 | 4.0 | 139 | 64 |  |
 | 3 | [Kwikset Convert (Zigbee 3.0)](https://www.amazon.com/dp/B09HYYZH6R?tag=themisreviews-20&linkCode=ll1) | $90.00 | 3.7 | 53 | 63 | Best Retrofit |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Lock U100, Apple Home Key, Fingerprint Deadbolt, Gray
 
-Price $149.99, 4.1 stars from 2652 Amazon reviews, score 84. 1K+ bought in past month.
+Price $149.99, 4.1 stars from 2658 Amazon reviews, score 84. 1K+ bought in past month.
 
 The most popular lock on Zigbee: fingerprint, Apple Home Key, and auto lock.
 
@@ -41,7 +41,7 @@ Pros:
 
 - Fingerprint reader, up to 50 prints
 - Apple Home Key tap to unlock
-- 2,652 reviews, 1K+ bought in the past month
+- 2,658 reviews, 1K+ bought in the past month
 
 Cons:
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/zigbee-locks.html#B0BZSD2L1W
 
 Kwikset 916 Touchscreen SmartCode Deadbolt with SmartKey and Zigbee 3.0, Satin Nickel
 
-Price $214.11, 4.0 stars from 139 Amazon reviews, score 64.
+Price $219.00, 4.0 stars from 139 Amazon reviews, score 64.
 
 Kwikset's touchscreen deadbolt on Zigbee 3.0, BHMA Grade 2, with the broadest hub list here.
 
@@ -73,7 +73,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- $214.11
+- $219.00
 - Up to 30 user codes
 
 Specs: type: Deadbolt; entry: Touchscreen, key; hub: Echo, SmartThings, Tuya, Abode, others; rating: Grade 2; extras: SmartKey

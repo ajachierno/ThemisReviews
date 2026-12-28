@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-presence-sensors.csv
 Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1), $22.99, 4.4 stars (60 reviews). A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.
-- Best for Home Assistant: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (207 reviews). A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.
+- Best for Home Assistant: [Akamatis Presence Sensor v1.3](https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1), $27.99, 4.8 stars (30 reviews). A plug-in ESPHome presence sensor for Home Assistant that sits right on a USB-A port, with no cable or battery.
 
 We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review volume, and features: zones, local Home Assistant support, and extra sensors.
 
@@ -22,8 +22,8 @@ We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.4 | 60 | 84 | Best Overall |
-| 2 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 207 | 83 | Best for Home Assistant |
-| 3 | [Akamatis Litos v3](https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 49 | 81 |  |
+| 2 | [Akamatis Presence Sensor v1.3](https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.8 | 30 | 84 | Best for Home Assistant |
+| 3 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 207 | 83 |  |
 | 4 | [Aqara FP2](https://www.amazon.com/dp/B0BXWZMQJ3?tag=themisreviews-20&linkCode=ll1) | $82.99 | 3.6 | 2577 | 80 |  |
 | 5 | [SwitchBot mmWave Radar Motion Sensor](https://www.amazon.com/dp/B0FSRJT4KW?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.5 | 504 | 79 |  |
 | 6 | [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 274 | 76 |  |
@@ -57,7 +57,34 @@ Specs: radar: 24 GHz (HLK-LD2410B); power: USB-C; extras: External Wi-Fi antenna
 Buy on Amazon: https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-presence-sensors.html#B0FX7FXQGB
 
-### 2. meross MS600 (Best for Home Assistant)
+### 2. Akamatis Presence Sensor v1.3 (Best for Home Assistant)
+
+Akamatis Human Presence Sensor v1.3, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant
+
+Price $27.99, 4.8 stars from 30 Amazon reviews, score 84.
+
+A plug-in ESPHome presence sensor for Home Assistant that sits right on a USB-A port, with no cable or battery.
+
+Works with: Home Assistant (ESPHome)
+
+Pros:
+
+- Arrives flashed with ESPHome firmware
+- Fully local
+- $27.99, 4.8 stars
+
+Cons:
+
+- Home Assistant only
+- Only 30 reviews
+- No zones
+
+Specs: radar: 24 GHz (HLK-LD2410B); power: USB-A plug; extras: External Wi-Fi antenna; hub: Home Assistant
+
+Buy on Amazon: https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-presence-sensors.html#B0H1TJD88B
+
+### 3. meross MS600
 
 meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor
 
@@ -84,33 +111,6 @@ Specs: radar: mmWave + PIR; power: Wired (1.5 m cord); extras: Light, pet shield
 
 Buy on Amazon: https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-presence-sensors.html#B0DYC9235W
-
-### 3. Akamatis Litos v3
-
-Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant
-
-Price $26.99, 4.2 stars from 49 Amazon reviews, score 81. 100+ bought in past month.
-
-Akamatis's newer sensor adds a proper ambient light sensor.
-
-Works with: Home Assistant (ESPHome)
-
-Pros:
-
-- Light sensor for dark-only automations
-- Fully local
-- 4.2 stars
-
-Cons:
-
-- Home Assistant only
-- Only 49 reviews
-- $26.99
-
-Specs: radar: 24 GHz (HLK-LD2401); power: USB; extras: Light (VEML7700); hub: Home Assistant
-
-Buy on Amazon: https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-presence-sensors.html#B0H2QYVWZ7
 
 ### 4. Aqara FP2
 
@@ -210,7 +210,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
-- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Added Akamatis Presence Sensor v1.3. Dropped Akamatis Litos v3. New Best for Home Assistant: Akamatis Presence Sensor v1.3.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: New Best for Home Assistant: meross MS600. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

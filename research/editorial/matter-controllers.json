@@ -285,40 +285,6 @@
       ]
     },
     {
-      "asin": "B0G3YCFLJT",
-      "brand": "Aeotec",
-      "model": "Smart Home Hub 2 (V4)",
-      "systems": [
-        "smartthings",
-        "alexa",
-        "google-home"
-      ],
-      "specs": {
-        "thread_br": false,
-        "radios": "Zigbee, Wi-Fi, Ethernet",
-        "role": "Controller",
-        "extras": "No Z-Wave"
-      },
-      "features": {
-        "thread_br": false,
-        "extra_radios": true,
-        "local": true,
-        "screen": false
-      },
-      "verdict": "The newer SmartThings hub, with Matter and Zigbee but no Z-Wave.",
-      "pros": [
-        "SmartThings with Matter and Zigbee",
-        "Local automation on the hub",
-        "Wi-Fi or Ethernet",
-        "$129.99"
-      ],
-      "cons": [
-        "No Z-Wave",
-        "3.9 stars from 54 reviews",
-        "A Thread border router isn't mentioned in the listing"
-      ]
-    },
-    {
       "asin": "B0G52DX5M3",
       "name": "Homey Pro (2026) Smart Home Hub with Z-Wave Plus, Zigbee, Wi-Fi, BLE, Infrared, Matter & Thread",
       "brand": "Homey",

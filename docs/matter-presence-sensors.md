@@ -41,7 +41,7 @@ Pros:
 - Matter over Thread or Zigbee
 - 5 sensors in one
 - Battery powered
-- 1,031 reviews
+- 1,148 reviews
 
 Cons:
 

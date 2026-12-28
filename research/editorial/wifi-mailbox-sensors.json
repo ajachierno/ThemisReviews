@@ -39,8 +39,21 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Long-Range", "kind": "premium", "rule": {"type": "feature", "key": "range"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Long-Range",
+      "kind": "premium",
+      "rule": {
+        "type": "feature",
+        "key": "range"
+      }
+    }
   ],
   "products": [
     {
@@ -133,37 +146,6 @@
         "3.2 stars",
         "2.4 GHz Wi-Fi only",
         "Only 62 reviews"
-      ]
-    },
-    {
-      "asin": "B0G529M45T",
-      "name": "Briidea Wi-Fi Mailbox Alert with LoRa, Up to 1200ft Range, 2.4 and 5GHz Dual-Band Wi-Fi",
-      "brand": "Briidea",
-      "model": "WiFi Mailbox Alert with LoRa",
-      "systems": [],
-      "systems_label": "Companion app",
-      "specs": {
-        "range": "Up to 1,200 ft (LoRa)",
-        "alerts": "App, chime, LED",
-        "power": "Battery",
-        "extras": "Works with metal mailboxes"
-      },
-      "features": {
-        "range": true,
-        "chime": true,
-        "battery": false,
-        "weather": false
-      },
-      "verdict": "The longest range here, for long driveways.",
-      "pros": [
-        "1,200 ft range",
-        "Works in metal mailboxes",
-        "Adjustable chime volume"
-      ],
-      "cons": [
-        "3.0 stars",
-        "Only 35 reviews",
-        "$38.99"
       ]
     }
   ],

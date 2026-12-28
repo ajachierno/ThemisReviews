@@ -14,7 +14,7 @@
  },
  "product_type": "Blinds and shades",
  "data_captured": "2026-12-28",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -52,7 +52,7 @@
     "name": "Yoolax Motorized blackout shades (custom size)",
     "price": 119.0,
     "rating": 4.4,
-    "reviews_count": 1227,
+    "reviews_count": 1228,
     "reason": "The most-reviewed custom shades here; choose the Zigbee motor at checkout.",
     "amazon_url": "https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B07F817HJT",
    "name": "Yoolax Motorized blackout shades (custom size)",
    "price": 119.0,
-   "why": "Highest score of the picks that fit this award (87): 4.4 stars from 1,227 reviews, $119.00.",
+   "why": "Highest score of the picks that fit this award (87): 4.4 stars from 1,228 reviews, $119.00.",
    "amazon_url": "https://www.amazon.com/dp/B07F817HJT?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -159,7 +159,7 @@
    "price": 119.0,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1227,
+   "reviews_count": 1228,
    "score": 87,
    "awards": [
     "Best Custom Shades"
@@ -177,10 +177,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "The most-reviewed custom shades here; choose the Zigbee motor at checkout.",
    "pros": [
-    "1,227 reviews, 4.4 stars",
+    "1,228 reviews, 4.4 stars",
     "Custom sizes",
     "Thermal blackout backing"
    ],
@@ -212,7 +212,7 @@
    "price": 118.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 108,
+   "reviews_count": 109,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -367,7 +367,7 @@
    "price": 99.79,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 45,
+   "reviews_count": 46,
    "score": 68,
    "awards": [],
    "works_with": [
@@ -390,7 +390,7 @@
    ],
    "cons": [
     "Tuya Zigbee gateway needed",
-    "Only 45 reviews",
+    "Only 46 reviews",
     "Measure your tube first"
    ],
    "specs": {
@@ -620,6 +620,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-27",
    "notes": [

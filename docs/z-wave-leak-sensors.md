@@ -2,7 +2,7 @@
 
 Z-Wave flood sensors for your hub, ranked from live Amazon data.
 
-Data captured 2026-12-24 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Z-Wave; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-leak-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-leak-sensors.json  
@@ -10,12 +10,11 @@ Data (CSV): https://themisreviews.com/z-wave-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Ecolink FLF-ZWAVE5-ECO at $31.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 24, 2026).
+Our top pick is the Ecolink FLF-ZWAVE5-ECO at $34.99, rated 4.3 stars from 381 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1), $31.99, 4.3 stars (381 reviews). The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
+- Best Overall: [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1), $34.99, 4.3 stars (381 reviews). The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
 - Best Budget: [Aeotec Water Sensor 7 Pro](https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1), $29.99, 4.1 stars (118 reviews). A sensitive leak sensor with temperature and humidity for bathrooms and laundry rooms.
-- Best Long Range: [Zooz ZSE42 800LR](https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1), $39.95, 3.8 stars (157 reviews). A tiny, fully sealed Long Range leak sensor for tight spots under appliances.
-- Best Multi-Sensor: [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1), $39.95, 4.2 stars (8 reviews). A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.
+- Best Long Range: [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1), $39.99, 4.4 stars (10 reviews). A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.
 
 We pulled the Z-Wave water leak sensors selling on Amazon and scored them on rating, review volume, and features: 800 Series Long Range radios, probes and cables, and freeze or temperature alerts.
 
@@ -23,11 +22,11 @@ We pulled the Z-Wave water leak sensors selling on Amazon and scored them on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.3 | 381 | 86 | Best Overall |
+| 1 | [Ecolink FLF-ZWAVE5-ECO](https://www.amazon.com/dp/B0716YVPLG?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.3 | 381 | 86 | Best Overall |
 | 2 | [Aeotec Water Sensor 7 Pro](https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 118 | 75 | Best Budget |
-| 3 | [Zooz ZSE42 800LR](https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1) | $39.95 | 3.8 | 157 | 70 | Best Long Range |
-| 4 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 8 | 69 | Best Multi-Sensor |
-| 5 | [Ezlo Water leak detector (LR)](https://www.amazon.com/dp/B0GXW53RZP?tag=themisreviews-20&linkCode=ll1) | $28.95 | 3.7 | 11 | 61 |  |
+| 3 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 10 | 72 | Best Long Range |
+| 4 | [Zooz ZSE42 800LR](https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1) | $39.95 | 3.8 | 157 | 70 |  |
+| 5 | [Ezlo Water leak detector (LR)](https://www.amazon.com/dp/B0GXW53RZP?tag=themisreviews-20&linkCode=ll1) | $24.61 | 3.7 | 11 | 61 |  |
 | 6 | [NEO Z-Wave Plus 700 leak sensor](https://www.amazon.com/dp/B0FSKFCKTB?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.0 | 15 | 58 |  |
 | 7 | [HomeSeer LS100 G8](https://www.amazon.com/dp/B0D7MZK7N6?tag=themisreviews-20&linkCode=ll1) | $39.95 | 3.9 | 11 | 57 |  |
 | 8 | [Aeotec Water Sensor 7 (basic)](https://www.amazon.com/dp/B0BYFPP6HM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.4 | 33 | 56 |  |
@@ -36,9 +35,9 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 ### 1. Ecolink FLF-ZWAVE5-ECO (Best Overall)
 
-Ecolink FLF-ZWAVE5-ECO Z-Wave Plus Flood/Freeze Sensor, White, Smart Home
+Ecolink Zwave Plus Flood & Freeze Sensor, White (FLF-ZWAVE5-ECO)
 
-Price $31.99, 4.3 stars from 381 Amazon reviews, score 86.
+Price $34.99, 4.3 stars from 381 Amazon reviews, score 86.
 
 The best all-rounder: it catches leaks and warns you before pipes freeze, and the battery lasts years.
 
@@ -89,7 +88,33 @@ Specs: series: 700 Series; detect: 0.02 in. of water; extras: Temperature, humid
 Buy on Amazon: https://www.amazon.com/dp/B08VJ9TWBB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-leak-sensors.html#B08VJ9TWBB
 
-### 3. Zooz ZSE42 800LR (Best Long Range)
+### 3. Aeotec Water Sensor 8 (Best Long Range)
+
+Aeotec Water Sensor 8, Z-Wave Plus 800 Series Long Range Leak Detector with Temperature and Humidity
+
+Price $39.99, 4.4 stars from 10 Amazon reviews, score 72. 100+ bought in past month.
+
+A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Temperature, humidity, and mold-risk alerts
+- Z-Wave Long Range
+- Battery up to 4 years, or USB-C
+
+Cons:
+
+- Only 10 reviews
+- $39.99
+
+Specs: series: 800 Series; detect: Built-in; extras: Temperature, humidity, mold risk; power: Battery up to 4 yrs or USB-C
+
+Buy on Amazon: https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-leak-sensors.html#B0GYZRCWCB
+
+### 4. Zooz ZSE42 800LR
 
 Zooz 800 Series Z-Wave Long Range Water Leak XS Sensor ZSE42 800LR, Hub Required
 
@@ -116,37 +141,11 @@ Specs: series: 800 Series; detect: Built-in contacts; extras: None listed; power
 Buy on Amazon: https://www.amazon.com/dp/B09JKJNFMX?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-leak-sensors.html#B09JKJNFMX
 
-### 4. Aeotec Water Sensor 8 (Best Multi-Sensor)
-
-Aeotec Water Sensor 8, Z-Wave Plus 800 Series Long Range Leak Detector with Temperature and Humidity
-
-Price $39.95, 4.2 stars from 8 Amazon reviews, score 69. 100+ bought in past month.
-
-A leak sensor that also watches temperature, humidity, and mold risk, with Long Range.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Temperature, humidity, and mold-risk alerts
-- Z-Wave Long Range
-- Battery up to 4 years, or USB-C
-
-Cons:
-
-- Only 8 reviews
-- $39.99
-
-Specs: series: 800 Series; detect: Built-in; extras: Temperature, humidity, mold risk; power: Battery up to 4 yrs or USB-C
-
-Buy on Amazon: https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-leak-sensors.html#B0GYZRCWCB
-
 ### 5. Ezlo Water leak detector (LR)
 
 Z-Wave Smart Water Leak Detector, Long Range, Z-Wave Hub required
 
-Price $28.95, 3.7 stars from 11 Amazon reviews, score 61.
+Price $24.61, 3.7 stars from 11 Amazon reviews, score 61.
 
 A Long Range sensor with both a probe and built-in prongs, for awkward spots.
 
@@ -156,7 +155,7 @@ Pros:
 
 - Probe or direct placement
 - 800 Series
-- $28.95
+- $24.61
 
 Cons:
 
@@ -270,6 +269,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-28: New Best Long Range: Aeotec Water Sensor 8. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Prices, ratings, and review counts refreshed from Amazon.

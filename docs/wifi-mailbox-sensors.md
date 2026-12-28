@@ -23,8 +23,7 @@ We pulled the mailbox sensors on Amazon with app alerts and scored them on ratin
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1601 | 76 | Best Overall |
 | 2 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 | Best Long-Range |
-| 3 | [Briidea WiFi Mailbox Alert with LoRa](https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1) | $38.99 | 3.0 | 35 | 65 |  |
-| 4 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 62 | 61 |  |
+| 3 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 62 | 61 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -78,32 +77,7 @@ Specs: range: Up to 800 ft open air, 30–200 ft indoors; alerts: App and hub ch
 Buy on Amazon: https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0CL6431MV
 
-### 3. Briidea WiFi Mailbox Alert with LoRa
-
-Briidea Wi-Fi Mailbox Alert with LoRa, Up to 1200ft Range, 2.4 and 5GHz Dual-Band Wi-Fi
-
-Price $38.99, 3.0 stars from 35 Amazon reviews, score 65. 50+ bought in past month.
-
-The longest range here, for long driveways.
-
-Pros:
-
-- 1,200 ft range
-- Works in metal mailboxes
-- Adjustable chime volume
-
-Cons:
-
-- 3.0 stars
-- Only 35 reviews
-- $38.99
-
-Specs: range: Up to 1,200 ft (LoRa); alerts: App, chime, LED; power: Battery; extras: Works with metal mailboxes
-
-Buy on Amazon: https://www.amazon.com/dp/B0G529M45T?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0G529M45T
-
-### 4. linkshow Smart Mailbox Sensor with WiFi
+### 3. linkshow Smart Mailbox Sensor with WiFi
 
 linkshow Wi-Fi Smart Mailbox Sensor, 500 ft Long Range Mailbox Alarm with LED and Sound
 
@@ -144,7 +118,7 @@ Most do. The hub plugs in indoors and passes alerts to the app.
 
 ## What changed
 
-- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Dropped Briidea WiFi Mailbox Alert with LoRa.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Bistee WiFi Mail Chime. New Best Overall: X-Sense Smart Mailbox Alarm. New Best Long-Range: Evernary Tuya Smart Mailbox Chime.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

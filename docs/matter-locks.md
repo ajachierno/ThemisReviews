@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/matter-locks.csv
 Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,420 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,420 reviews). A fingerprint Matter lock with Wi-Fi for the app and Matter over Thread, for under $90.
-- Best Budget Home Key: [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1), $119.99, 4.0 stars (707 reviews). The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.
-- Most Advanced: [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1), $302.59, 3.7 stars (128 reviews). The Halo Select with a touchscreen and Apple Home Key. Pricey, and reviews are mixed.
+- Best Budget Home Key: [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1), $119.99, 4.0 stars (708 reviews). The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.
+- Most Advanced: [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1), $302.59, 3.6 stars (131 reviews). The Halo Select with a touchscreen and Apple Home Key. Pricey, and reviews are mixed.
 
 We pulled the Matter smart locks selling on Amazon and scored them on rating, review volume, and features: Apple Home Key, fingerprint readers, and auto-lock. Most run Matter over Thread and need a Thread border router.
 
@@ -24,10 +24,10 @@ We pulled the Matter smart locks selling on Amazon and scored them on rating, re
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 10420 | 85 | Best Overall |
 | 2 | [Aqara Smart Lock U400 (UWB)](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.1 | 538 | 83 |  |
-| 3 | [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1) | $302.59 | 3.7 | 128 | 81 | Most Advanced |
-| 4 | [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.0 | 707 | 75 | Best Budget Home Key |
-| 5 | [TCL Palm vein deadbolt](https://www.amazon.com/dp/B0GX14GPT3?tag=themisreviews-20&linkCode=ll1) | $179.99 | 5.0 | 11 | 75 |  |
-| 6 | [Kwikset Halo Select](https://www.amazon.com/dp/B0DJPTB7KG?tag=themisreviews-20&linkCode=ll1) | $209.00 | 3.9 | 306 | 74 |  |
+| 3 | [Kwikset Halo Select Plus](https://www.amazon.com/dp/B0FP7PBL1F?tag=themisreviews-20&linkCode=ll1) | $302.59 | 3.6 | 131 | 80 | Most Advanced |
+| 4 | [Aqara Smart Lock U50](https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.0 | 708 | 75 | Best Budget Home Key |
+| 5 | [Kwikset Halo Select](https://www.amazon.com/dp/B0DJPTB7KG?tag=themisreviews-20&linkCode=ll1) | $209.00 | 4.0 | 313 | 75 |  |
+| 6 | [TCL Palm vein deadbolt](https://www.amazon.com/dp/B0GX14GPT3?tag=themisreviews-20&linkCode=ll1) | $179.99 | 5.0 | 11 | 75 |  |
 | 7 | [Philips Matter over Thread lock](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 72 |  |
 | 8 | [Yale Smart Lock with Matter (Google)](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $159.00 | 3.6 | 333 | 62 |  |
 
@@ -48,7 +48,7 @@ Pros:
 - $79.99 with 10,396 reviews
 - Fingerprint reader, up to 50 prints
 - Built-in Wi-Fi plus Matter over Thread
-- 2K+ bought in the past month
+- 1K+ bought in the past month
 
 Cons:
 
@@ -76,7 +76,7 @@ Pros:
 - UWB detects presence and direction for hands-free unlocking
 - Fingerprint and Apple Home Key
 - Matter over Thread
-- 3K+ bought in the past month
+- 2K+ bought in the past month
 
 Cons:
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/matter-locks.html#B0FRS6T6HL
 
 Kwikset Halo Select Plus Wi-Fi and Matter Enabled, Touchscreen Smart Lock
 
-Price $302.59, 3.7 stars from 128 Amazon reviews, score 81. 100+ bought in past month.
+Price $302.59, 3.6 stars from 131 Amazon reviews, score 80. 100+ bought in past month.
 
 The Halo Select with a touchscreen and Apple Home Key. Pricey, and reviews are mixed.
 
@@ -108,7 +108,7 @@ Pros:
 Cons:
 
 - $302.59, the most expensive here
-- 3.7 stars
+- 3.6 stars
 - No fingerprint reader
 
 Specs: radio: Wi-Fi and Matter; entry: Touchscreen, NFC, Home Key, app; rating: Not listed; extras: Geofencing
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/matter-locks.html#B0FP7PBL1F
 
 Aqara Smart Lock U50, Apple Home Key, Keyless Entry Deadbolt, Black
 
-Price $119.99, 4.0 stars from 707 Amazon reviews, score 75. 400+ bought in past month.
+Price $119.99, 4.0 stars from 708 Amazon reviews, score 75. 300+ bought in past month.
 
 The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.
 
@@ -144,7 +144,35 @@ Specs: radio: Zigbee to a Matter-compatible Aqara hub; entry: Keypad, Home Key, 
 Buy on Amazon: https://www.amazon.com/dp/B0CZNZGGS7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-locks.html#B0CZNZGGS7
 
-### 5. TCL Palm vein deadbolt
+### 5. Kwikset Halo Select
+
+Kwikset Halo Select Smart Lock, Wi-Fi and Matter Keyless Entry Deadbolt, No Hub Needed, Satin Nickel
+
+Price $209.00, 4.0 stars from 313 Amazon reviews, score 75. 100+ bought in past month.
+
+Kwikset's Wi-Fi and Matter deadbolt with geofence Auto-Unlock and a Grade AAA claim.
+
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Wi-Fi and Matter, no hub required
+- Geofence Auto-Unlock
+- Works with Alexa, Apple Home, and Google
+- Sold by Amazon
+
+Cons:
+
+- 4.0 stars
+- $209.00
+- No fingerprint reader
+
+Specs: radio: Thread (plus Wi-Fi); entry: Keypad, app, geofence Auto-Unlock; rating: Grade AAA (per title); extras: No hub needed
+
+Buy on Amazon: https://www.amazon.com/dp/B0DJPTB7KG?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-locks.html#B0DJPTB7KG
+
+### 6. TCL Palm vein deadbolt
 
 TCL Smart Lock, Palm Vein Keyless Entry Deadbolt with Matter Over Thread
 
@@ -170,34 +198,6 @@ Specs: radio: Thread (plus Wi-Fi); entry: Palm vein, fingerprint, app; rating: N
 
 Buy on Amazon: https://www.amazon.com/dp/B0GX14GPT3?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-locks.html#B0GX14GPT3
-
-### 6. Kwikset Halo Select
-
-Kwikset Halo Select Smart Lock, Wi-Fi and Matter Keyless Entry Deadbolt, No Hub Needed, Satin Nickel
-
-Price $209.00, 3.9 stars from 306 Amazon reviews, score 74. 100+ bought in past month.
-
-Kwikset's Wi-Fi and Matter deadbolt with geofence Auto-Unlock and a Grade AAA claim.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Wi-Fi and Matter, no hub required
-- Geofence Auto-Unlock
-- Works with Alexa, Apple Home, and Google
-- Sold by Amazon
-
-Cons:
-
-- 3.9 stars
-- $209.00
-- No fingerprint reader
-
-Specs: radio: Thread (plus Wi-Fi); entry: Keypad, app, geofence Auto-Unlock; rating: Grade AAA (per title); extras: No hub needed
-
-Buy on Amazon: https://www.amazon.com/dp/B0DJPTB7KG?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-locks.html#B0DJPTB7KG
 
 ### 7. Philips Matter over Thread lock
 

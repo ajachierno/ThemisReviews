@@ -6,7 +6,7 @@
   "rating": "3.9 out of 5 stars",
   "reviews": "(315)",
   "bought": "100+ bought in past month",
-  "availability": "In Stock",
+  "availability": "In Stock                 {\"isInternal\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"ATVPDKIKX0DER\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B08428GDS8\",\"showBadge\":false,\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "Amazon.com",
   "image": "https://m.media-amazon.com/images/I/81VZfzh+W4L._AC_SL1500_.jpg",
   "bullets": [
@@ -30,9 +30,7 @@
   },
   "first_available": null,
   "asin": "B08428GDS8",
-  "captured": "2026-12-28",
-  "rating_captured": "2026-12-27",
-  "price_source": "creators_api"
+  "captured": "2026-12-28"
  },
  "B0F2N68K3C": {
   "title": "Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol",
@@ -40,8 +38,8 @@
   "price": "$49.99",
   "rating": "3.8 out of 5 stars",
   "reviews": "(71)",
-  "bought": "300+ bought in past month",
-  "availability": "In Stock",
+  "bought": "200+ bought in past month",
+  "availability": "In Stock                 {\"isInternal\":false,\"isRobot\":false,\"showFaceout\":true,\"merchantId\":\"A35PXP61BJ01A2\",\"availableBadges\":\"\",\"loggedIn\":false,\"asin\":\"B0F2N68K3C\",\"showBadge\":false,\"availableFaceouts\":\"TK_BOUGHT\"}",
   "seller": "AqaraDirect",
   "image": "https://m.media-amazon.com/images/I/61JIjLOZd8L._SL1500_.jpg",
   "bullets": [
@@ -51,19 +49,28 @@
    "Extensive Light Compatibility: The dimmer switch offers wide light compatibility, supporting incandescent, halogen, dimmable CFL/LED, and ELV types of non-smart lamps. Compatible with both forward and reverse phase dimming can easily match existing lamps, bring a stable dimming experience, ready for future lighting upgrades",
    "Custom Brightness Limits: Set your preferred maximum and minimum brightness levels to prevent flickering or power loss. Maximum Brightness ensures smooth performance for low-power lights, while Minimum Brightness prevents flickering or failure at low levels. Once configured, the lights cannot be brightened above or dimmed below that setting"
   ],
-  "specs": {},
+  "specs": {
+   "Operation Mode": "ON-OFF",
+   "Current Rating": "5 A",
+   "Operating Voltage": "120 volts_of_alternating_current",
+   "Contact Type": "Normally Closed",
+   "Connector Type": "Clamp",
+   "Brand": "Aqara",
+   "Switch Type": "Toggle",
+   "Terminal": "Screw",
+   "Material": "Acrylonitrile Butadiene Styrene",
+   "Item dimensions L x W x H": "1.65 x 4.69 x 2.91 inches"
+  },
   "first_available": null,
   "asin": "B0F2N68K3C",
-  "captured": "2026-12-28",
-  "rating_captured": "2026-12-26",
-  "price_source": "creators_api"
+  "captured": "2026-12-28"
  },
  "B091L1912K": {
   "title": "GLEDOPTO Triac AC Dimmer Light Switch Touch Control Brightness Zigbee 3.0 Home Smart LED Light Dimmer Hub APP/Voice/2.4G RF Remote Control Compatible with Amazon Ehco Plus",
   "byline": "Brand: GLEDOPTO",
   "price": "$29.99",
-  "rating": "3.4 out of 5 stars",
-  "reviews": "(16)",
+  "rating": "3.2 out of 5 stars",
+  "reviews": "(17)",
   "bought": null,
   "availability": "In Stock",
   "seller": "Bescar",
@@ -83,8 +90,6 @@
   },
   "first_available": null,
   "asin": "B091L1912K",
-  "captured": "2026-12-28",
-  "rating_captured": "2026-12-21",
-  "price_source": "creators_api"
+  "captured": "2026-12-28"
  }
 }

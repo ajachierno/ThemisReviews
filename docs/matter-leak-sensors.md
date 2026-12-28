@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Shelly Flood Gen4 at $39.99, rated 4.2 stars from 380 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Shelly Flood Gen4 at $39.99, rated 4.2 stars from 383 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Shelly Flood Gen4](https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1), $39.99, 4.2 stars (380 reviews). The most flexible leak sensor here: it speaks Wi-Fi, Bluetooth, Zigbee, and Matter, and comes with a sensing cable.
-- Best Budget: [Shelly Flood S Gen4](https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1), $27.99, 4.4 stars (103 reviews). A slim, cheaper Shelly sensor that slides under washers and dishwashers.
+- Best Overall: [Shelly Flood Gen4](https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1), $39.99, 4.2 stars (383 reviews). The most flexible leak sensor here: it speaks Wi-Fi, Bluetooth, Zigbee, and Matter, and comes with a sensing cable.
+- Best Budget: [Shelly Flood S Gen4](https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1), $27.99, 4.4 stars (106 reviews). A slim, cheaper Shelly sensor that slides under washers and dishwashers.
 
 Matter leak sensors are new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -21,8 +21,8 @@ Matter leak sensors are new, so this list is short. We scored the ones on Amazon
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Shelly Flood Gen4](https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 380 | 85 | Best Overall |
-| 2 | [Shelly Flood S Gen4](https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 103 | 77 | Best Budget |
+| 1 | [Shelly Flood Gen4](https://www.amazon.com/dp/B0FPG9SGLJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 383 | 85 | Best Overall |
+| 2 | [Shelly Flood S Gen4](https://www.amazon.com/dp/B0H3QG45XL?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 106 | 77 | Best Budget |
 | 3 | [THIRDREALITY KM1 (Matter over Wi-Fi)](https://www.amazon.com/dp/B0GJCYV2LD?tag=themisreviews-20&linkCode=ll1) | $28.99 | 3.2 | 38 | 61 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Shelly Gen4 Smart Flood Sensor, WiFi, Bluetooth, Zigbee, Matter
 
-Price $39.99, 4.2 stars from 380 Amazon reviews, score 85. 400+ bought in past month.
+Price $39.99, 4.2 stars from 383 Amazon reviews, score 85. 400+ bought in past month.
 
 The most flexible leak sensor here: it speaks Wi-Fi, Bluetooth, Zigbee, and Matter, and comes with a sensing cable.
 
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/matter-leak-sensors.html#B0FPG9SGLJ
 
 Shelly Flood S Gen4, WiFi, Bluetooth, Zigbee, Matter Smart Flood Sensor
 
-Price $27.99, 4.4 stars from 103 Amazon reviews, score 77. 300+ bought in past month.
+Price $27.99, 4.4 stars from 106 Amazon reviews, score 77. 300+ bought in past month.
 
 A slim, cheaper Shelly sensor that slides under washers and dishwashers.
 
@@ -73,7 +73,7 @@ Pros:
 
 Cons:
 
-- Only 103 reviews
+- Only 106 reviews
 - No cable
 - No built-in siren listed
 

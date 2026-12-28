@@ -26,7 +26,7 @@ We pulled the Zigbee vibration sensors on Amazon and scored them on rating, revi
 | 3 | [frient Vibration Sensor](https://www.amazon.com/dp/B0FNF8VNNK?tag=themisreviews-20&linkCode=ll1) | $43.95 | 5.0 | 6 | 76 |  |
 | 4 | [Haozee Smart Vibration Sensor](https://www.amazon.com/dp/B0DPQL94K8?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 40 | 73 |  |
 | 5 | [Aqara Vibration Sensor](https://www.amazon.com/dp/B07PJT939B?tag=themisreviews-20&linkCode=ll1) | $18.99 | 3.8 | 1943 | 70 | Best for Aqara Homes |
-| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 162 | 66 |  |
+| 6 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 164 | 66 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -169,7 +169,7 @@ Review: https://themisreviews.com/zigbee-vibration-sensors.html#B07PJT939B
 
 Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White
 
-Price $29.99, 3.3 stars from 162 Amazon reviews, score 66.
+Price $29.99, 3.3 stars from 164 Amazon reviews, score 66.
 
 A door sensor that switches to object monitoring on an Aqara hub.
 
@@ -185,7 +185,7 @@ Cons:
 
 - 3.2 stars
 - Vibration mode needs an Aqara hub
-- $25.49
+- $29.99
 
 Specs: detects: Open/close, or vibration and tilt; sensitivity: Not stated in bullets; hub: Thread (Matter) or Aqara Zigbee hub; extras: 2-in-1
 

@@ -22,7 +22,7 @@ Z-Wave thermostats are rare now; most makers moved to Wi-Fi. We scored the ones 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Honeywell T6 Pro Z-Wave (TH6320ZW2003)](https://www.amazon.com/dp/B07HFL7R44?tag=themisreviews-20&linkCode=ll1) | $142.99 | 4.2 | 726 | 80 | Best Overall |
 | 2 | [2GIG STZ-1](https://www.amazon.com/dp/B0BDGP3NFR?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.7 | 7 | 79 |  |
-| 3 | [2GIG STZ1-345](https://www.amazon.com/dp/B08VDT7P77?tag=themisreviews-20&linkCode=ll1) | $89.99 | 3.8 | 31 | 54 |  |
+| 3 | [2GIG STZ1-345](https://www.amazon.com/dp/B08VDT7P77?tag=themisreviews-20&linkCode=ll1) | $89.99 | 3.8 | 32 | 54 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +40,7 @@ Pros:
 
 - 725 reviews at 4.2 stars
 - Works with most Z-Wave controllers
-- 200+ bought in the past month
+- 100+ bought in the past month
 
 Cons:
 
@@ -84,7 +84,7 @@ Review: https://themisreviews.com/z-wave-thermostats.html#B0BDGP3NFR
 
 2GIG STZ1-345 Z-Wave 700 Thermostat for Security Panels GC2, GC3, GC2e
 
-Price $89.99, 3.8 stars from 31 Amazon reviews, score 54.
+Price $89.99, 3.8 stars from 32 Amazon reviews, score 54.
 
 A 700 Series thermostat designed for 2GIG alarm panels.
 
@@ -98,7 +98,7 @@ Pros:
 
 Cons:
 
-- 3.8 stars from 31 reviews
+- 3.8 stars from 32 reviews
 - Made mainly for security panels
 - Sold by a reseller
 

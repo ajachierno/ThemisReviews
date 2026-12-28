@@ -122,18 +122,18 @@
       ]
     },
     {
-      "name": "Akamatis Litos v3 Human Presence and Light Sensor, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
-      "asin": "B0H2QYVWZ7",
+      "name": "Akamatis Human Presence Sensor v1.3, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
+      "asin": "B0H1TJD88B",
       "brand": "Akamatis",
-      "model": "Litos v3",
+      "model": "Presence Sensor v1.3",
       "systems": [
         "home-assistant"
       ],
       "systems_label": "ESPHome",
       "specs": {
-        "radar": "24 GHz (HLK-LD2401)",
-        "power": "USB",
-        "extras": "Light (VEML7700)",
+        "radar": "24 GHz (HLK-LD2410B)",
+        "power": "USB-A plug",
+        "extras": "External Wi-Fi antenna",
         "hub": "Home Assistant"
       },
       "features": {
@@ -141,16 +141,16 @@
         "local": true,
         "consumer": true
       },
-      "verdict": "Akamatis's newer sensor adds a proper ambient light sensor.",
+      "verdict": "A plug-in ESPHome presence sensor for Home Assistant that sits right on a USB-A port, with no cable or battery.",
       "pros": [
-        "Light sensor for dark-only automations",
+        "Arrives flashed with ESPHome firmware",
         "Fully local",
-        "4.2 stars"
+        "$27.99, 4.8 stars"
       ],
       "cons": [
         "Home Assistant only",
-        "Only 49 reviews",
-        "$26.99"
+        "Only 30 reviews",
+        "No zones"
       ]
     },
     {

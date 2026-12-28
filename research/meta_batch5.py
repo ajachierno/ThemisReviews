@@ -44,7 +44,7 @@ PAGES = {
         "Zigbee USB coordinators and standalone hubs, ranked from live Amazon data.",
         "We pulled the Zigbee coordinators and hubs selling on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, Thread support on the same radio, and network (Ethernet or PoE) connections. The table shows whether each is a stick or a hub.",
         6000, HUB_GUIDE),
-    "matter-controllers": _p("hubs", "Hubs and controllers", "hub", "The 10 Best Matter Hubs and Controllers",
+    "matter-controllers": _p("hubs", "Hubs and controllers", "hub", "The Best Matter Hubs and Controllers",
         "Hubs that run Matter devices, many with a Thread border router built in.",
         "We pulled the Matter hubs and controllers selling on Amazon and scored them on rating, review volume, and features: a built-in Thread border router, extra radios like Zigbee or IR, and a screen. Smart speakers that double as controllers are covered on our Thread border router page.",
         3000, HUB_GUIDE),

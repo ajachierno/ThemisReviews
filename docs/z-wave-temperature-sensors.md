@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 137 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.0 stars (136 reviews). The best dedicated Z-Wave climate sensor: extra small, with Long Range.
-- Best Budget: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (18 reviews). A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.
+- Best Overall: [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1), $44.95, 4.0 stars (137 reviews). The best dedicated Z-Wave climate sensor: extra small, with Long Range.
+- Best Budget: [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1), $39.99, 4.4 stars (10 reviews). A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.
 - Best Multisensor: [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1), $69.99, 3.8 stars (115 reviews). Six sensors in one small puck, and it can run on USB power so you never change batteries.
 - Skip: Trane ZSENS930 Z-Wave sensor. It says Z-Wave in the title, but the listing says it only pairs with Trane ComfortLink and AccuLink systems, and you can't return it.
 
@@ -23,12 +23,12 @@ Dedicated Z-Wave temperature sensors are rare, so this list includes multisensor
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.0 | 136 | 80 | Best Overall |
+| 1 | [Zooz ZSE44 800LR](https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.0 | 137 | 80 | Best Overall |
 | 2 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 79 | Best Multisensor |
-| 3 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 18 | 75 | Best Budget |
-| 4 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.2 | 8 | 75 |  |
-| 5 | [Zooz ZSE70 Outdoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 4.0 | 69 | 73 |  |
-| 6 | [Aeotec aërQ](https://www.amazon.com/dp/B0987MNJZ1?tag=themisreviews-20&linkCode=ll1) | $34.99 | 3.5 | 173 | 69 |  |
+| 3 | [Aeotec Water Sensor 8](https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 10 | 78 | Best Budget |
+| 4 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 18 | 75 |  |
+| 5 | [Zooz ZSE70 Outdoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 3.9 | 70 | 72 |  |
+| 6 | [Aeotec aërQ](https://www.amazon.com/dp/B0987MNJZ1?tag=themisreviews-20&linkCode=ll1) | $30.99 | 3.5 | 173 | 69 |  |
 | 7 | [Aeotec TriSensor 8](https://www.amazon.com/dp/B0D47WR1S2?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.8 | 41 | 68 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz ZSE44 800LR Z-Wave Long Range Temperature and Humidity XS Sensor
 
-Price $44.95, 4.0 stars from 136 Amazon reviews, score 80. 100+ bought in past month.
+Price $44.95, 4.0 stars from 137 Amazon reviews, score 80. 100+ bought in past month.
 
 The best dedicated Z-Wave climate sensor: extra small, with Long Range.
 
@@ -88,7 +88,34 @@ Specs: series: 700 Series; long range: False; measures: Temperature, humidity, m
 Buy on Amazon: https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-temperature-sensors.html#B08XHZP7NV
 
-### 3. Aeotec Door Window Sensor 8 (Best Budget)
+### 3. Aeotec Water Sensor 8 (Best Budget)
+
+Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity
+
+Price $39.99, 4.4 stars from 10 Amazon reviews, score 78. 100+ bought in past month.
+
+A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.
+
+Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
+
+Pros:
+
+- Leak, temperature, humidity, and mold risk
+- Long Range
+- Battery up to 4 years or USB-C
+
+Cons:
+
+- Only 10 reviews
+- $39.99
+- Bigger than a plain climate sensor
+
+Specs: series: 800 Series; long range: True; measures: Temperature, humidity, leak, mold risk; power: Battery up to 4 yrs or USB-C
+
+Buy on Amazon: https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0GYZRCWCB
+
+### 4. Aeotec Door Window Sensor 8
 
 Aeotec Door Window Sensor 8, Z-Wave 800 Series Long Range, Temperature & Humidity
 
@@ -115,38 +142,11 @@ Specs: series: 800 Series; long range: True; measures: Temperature, humidity, op
 Buy on Amazon: https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0GR6BB2YT
 
-### 4. Aeotec Water Sensor 8
-
-Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity
-
-Price $39.95, 4.2 stars from 8 Amazon reviews, score 75. 100+ bought in past month.
-
-A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Leak, temperature, humidity, and mold risk
-- Long Range
-- Battery up to 4 years or USB-C
-
-Cons:
-
-- Only 8 reviews
-- $39.95
-- Bigger than a plain climate sensor
-
-Specs: series: 800 Series; long range: True; measures: Temperature, humidity, leak, mold risk; power: Battery up to 4 yrs or USB-C
-
-Buy on Amazon: https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0GYZRCWCB
-
 ### 5. Zooz ZSE70 Outdoor Motion Sensor
 
 Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range
 
-Price $47.95, 4.0 stars from 69 Amazon reviews, score 73. 100+ bought in past month.
+Price $47.95, 3.9 stars from 70 Amazon reviews, score 72. 100+ bought in past month.
 
 An outdoor motion sensor that also reports temperature, for porches and yards.
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/z-wave-temperature-sensors.html#B0DCL43CS2
 
 Aeotec aërQ Temperature, Humidity, Dew Point Sensor - Wireless, Battery Powered, Z-Wave Hub Required (White)
 
-Price $34.99, 3.5 stars from 173 Amazon reviews, score 69.
+Price $30.99, 3.5 stars from 173 Amazon reviews, score 69.
 
 A tiny sensor that adds dew point to temperature and humidity, for the lowest price here.
 
@@ -181,7 +181,7 @@ Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
 
 Pros:
 
-- $34.99
+- $30.99
 - Dew point and alerts
 - 1.38 in. square
 
@@ -255,7 +255,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
-- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Aeotec Water Sensor 8.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

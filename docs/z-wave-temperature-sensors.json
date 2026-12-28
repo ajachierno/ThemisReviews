@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 136 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 137 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,19 +43,19 @@
     "name": "Zooz ZSE44 800LR",
     "price": 44.95,
     "rating": 4.0,
-    "reviews_count": 136,
+    "reviews_count": 137,
     "reason": "The best dedicated Z-Wave climate sensor: extra small, with Long Range.",
     "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0GR6BB2YT",
-    "name": "Aeotec Door Window Sensor 8",
+    "asin": "B0GYZRCWCB",
+    "name": "Aeotec Water Sensor 8",
     "price": 39.99,
-    "rating": 4.1,
-    "reviews_count": 18,
-    "reason": "A door sensor that doubles as a climate sensor, with mold-hazard and dew point reports.",
-    "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
+    "rating": 4.4,
+    "reviews_count": 10,
+    "reason": "A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.",
+    "amazon_url": "https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Multisensor",
@@ -83,16 +83,16 @@
    "asin": "B0B3G9Z4LJ",
    "name": "Zooz ZSE44 800LR",
    "price": 44.95,
-   "why": "Highest score on the page (80): 4.0 stars from 136 reviews, $44.95.",
+   "why": "Highest score on the page (80): 4.0 stars from 137 reviews, $44.95.",
    "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0GR6BB2YT",
-   "name": "Aeotec Door Window Sensor 8",
+   "asin": "B0GYZRCWCB",
+   "name": "Aeotec Water Sensor 8",
    "price": 39.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $39.99 each): 4.1 stars from 18 reviews, $39.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1"
+   "why": "Highest score (78) among the cheapest third of picks (up to $39.99 each): 4.4 stars from 10 reviews, $39.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Multisensor",
@@ -114,7 +114,7 @@
    "price": 44.95,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 136,
+   "reviews_count": 137,
    "score": 80,
    "awards": [
     "Best Overall"
@@ -215,6 +215,60 @@
   },
   {
    "rank": 3,
+   "asin": "B0GYZRCWCB",
+   "name": "Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity",
+   "brand": "Aeotec",
+   "model": "Water Sensor 8",
+   "price": 39.99,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 10,
+   "score": 78,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "100+ bought in past month",
+   "verdict": "A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.",
+   "pros": [
+    "Leak, temperature, humidity, and mold risk",
+    "Long Range",
+    "Battery up to 4 years or USB-C"
+   ],
+   "cons": [
+    "Only 10 reviews",
+    "$39.99",
+    "Bigger than a plain climate sensor"
+   ],
+   "specs": {
+    "series": "800 Series",
+    "long_range": true,
+    "measures": "Temperature, humidity, leak, mold risk",
+    "power": "Battery up to 4 yrs or USB-C"
+   },
+   "features": {
+    "humidity": true,
+    "long_range": true,
+    "multi": true,
+    "usb_power": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61r0vROq5YL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0GYZRCWCB"
+  },
+  {
+   "rank": 4,
    "asin": "B0GR6BB2YT",
    "name": "Aeotec Door Window Sensor 8, Z-Wave 800 Series Long Range, Temperature & Humidity",
    "brand": "Aeotec",
@@ -224,9 +278,7 @@
    "rating": 4.1,
    "reviews_count": 18,
    "score": 75,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "SmartThings",
@@ -268,58 +320,6 @@
    "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0GR6BB2YT"
   },
   {
-   "rank": 4,
-   "asin": "B0GYZRCWCB",
-   "name": "Aeotec Water Sensor 8, Z-Wave 800 Series Long Range Leak Detector with Temperature & Humidity",
-   "brand": "Aeotec",
-   "model": "Water Sensor 8",
-   "price": 39.95,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 8,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A leak sensor that also reports temperature, humidity, and mold risk, for basements and crawl spaces.",
-   "pros": [
-    "Leak, temperature, humidity, and mold risk",
-    "Long Range",
-    "Battery up to 4 years or USB-C"
-   ],
-   "cons": [
-    "Only 8 reviews",
-    "$39.95",
-    "Bigger than a plain climate sensor"
-   ],
-   "specs": {
-    "series": "800 Series",
-    "long_range": true,
-    "measures": "Temperature, humidity, leak, mold risk",
-    "power": "Battery up to 4 yrs or USB-C"
-   },
-   "features": {
-    "humidity": true,
-    "long_range": true,
-    "multi": true,
-    "usb_power": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61r0vROq5YL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GYZRCWCB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-temperature-sensors.html#B0GYZRCWCB"
-  },
-  {
    "rank": 5,
    "asin": "B0DCL43CS2",
    "name": "Zooz Outdoor/Indoor Motion Sensor ZSE70, Z-Wave Long Range, Temperature Monitoring, 800 LR Range",
@@ -327,9 +327,9 @@
    "model": "ZSE70 Outdoor Motion Sensor",
    "price": 47.95,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 69,
-   "score": 73,
+   "rating": 3.9,
+   "reviews_count": 70,
+   "score": 72,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -376,7 +376,7 @@
    "name": "Aeotec aërQ Temperature, Humidity, Dew Point Sensor - Wireless, Battery Powered, Z-Wave Hub Required (White)",
    "brand": "Aeotec",
    "model": "aërQ",
-   "price": 34.99,
+   "price": 30.99,
    "currency": "USD",
    "rating": 3.5,
    "reviews_count": 173,
@@ -397,7 +397,7 @@
    "bought_last_month": null,
    "verdict": "A tiny sensor that adds dew point to temperature and humidity, for the lowest price here.",
    "pros": [
-    "$34.99",
+    "$30.99",
     "Dew point and alerts",
     "1.38 in. square"
    ],
@@ -517,7 +517,8 @@
   {
    "date": "2026-12-28",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Budget: Aeotec Water Sensor 8."
    ]
   },
   {

@@ -58,7 +58,7 @@ Review: https://themisreviews.com/zigbee-dimmers.html#B08428GDS8
 
 Aqara Smart Dimmer Switch H2, 2-in-1 Neutral, Thread/Zigbee Protocol
 
-Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 300+ bought in past month.
+Price $49.99, 3.8 stars from 71 Amazon reviews, score 76. 200+ bought in past month.
 
 A Zigbee or Thread dimmer that works without a neutral and lets you cap brightness to stop LED flicker.
 
@@ -95,7 +95,7 @@ The listing has no product bullets at all, so there's no load rating, wiring req
 - There are no feature bullets on the listing, only a long keyword title.
 - Nothing says whether it needs a neutral or how many watts of LED it can handle.
 - The title misspells the Echo it claims to work with ("Amazon Ehco Plus").
-- 3.4 stars from 16 reviews.
+- 3.2 stars from 17 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B091L1912K?tag=themisreviews-20&linkCode=ll1
 
@@ -127,6 +127,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-13: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-04: Prices, ratings, and review counts refreshed from Amazon.

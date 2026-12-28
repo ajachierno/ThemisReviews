@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-28",
-  "lead": "Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 97 Amazon reviews (prices checked Dec 28, 2026).",
+  "lead": "Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 99 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Shelly BLU Door/Window ZB",
     "price": 22.99,
     "rating": 4.6,
-    "reviews_count": 97,
+    "reviews_count": 99,
     "reason": "A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.",
     "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "SONOFF SNZB-04PR2",
     "price": 13.9,
     "rating": 4.2,
-    "reviews_count": 441,
+    "reviews_count": 444,
     "reason": "A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.",
     "amazon_url": "https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,7 +62,7 @@
     "name": "Aqara Door and Window Sensor",
     "price": 17.99,
     "rating": 4.4,
-    "reviews_count": 7839,
+    "reviews_count": 7846,
     "reason": "The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.",
     "amazon_url": "https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1"
    },
@@ -92,7 +92,7 @@
    "asin": "B0G52D5CY6",
    "name": "Shelly BLU Door/Window ZB",
    "price": 22.99,
-   "why": "Highest score on the page (90): 4.6 stars from 97 reviews, $22.99.",
+   "why": "Highest score on the page (90): 4.6 stars from 99 reviews, $22.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -100,7 +100,7 @@
    "asin": "B0GKFB3XCL",
    "name": "SONOFF SNZB-04PR2",
    "price": 13.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $13.99 each): 4.2 stars from 441 reviews, $13.90.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $13.99 each): 4.2 stars from 444 reviews, $13.90.",
    "amazon_url": "https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -108,7 +108,7 @@
    "asin": "B07D37VDM3",
    "name": "Aqara Door and Window Sensor",
    "price": 17.99,
-   "why": "Highest score (70) among Aqara picks: 4.4 stars from 7,839 reviews, $17.99.",
+   "why": "Highest score (70) among Aqara picks: 4.4 stars from 7,846 reviews, $17.99.",
    "amazon_url": "https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -131,7 +131,7 @@
    "price": 22.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 97,
+   "reviews_count": 99,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -158,7 +158,7 @@
    ],
    "cons": [
     "Only 3 left in stock at capture time",
-    "97 reviews",
+    "99 reviews",
     "$22.99"
    ],
    "specs": {
@@ -203,7 +203,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.",
    "pros": [
     "Vibration, tilt angle, and temperature on top of open/close",
@@ -241,7 +241,7 @@
    "price": 15.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 123,
+   "reviews_count": 139,
    "score": 87,
    "awards": [],
    "works_with": [
@@ -265,7 +265,7 @@
     "100+ bought in the past month"
    ],
    "cons": [
-    "4.4 stars from 123 reviews",
+    "4.4 stars from 139 reviews",
     "Costs more than the PR2",
     "Battery type isn't listed"
    ],
@@ -293,7 +293,7 @@
    "price": 13.9,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 441,
+   "reviews_count": 444,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -347,7 +347,7 @@
    "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 803,
+   "reviews_count": 807,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -363,13 +363,13 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The most flexible Zigbee door sensor: it pairs to Echo hubs and every major open Zigbee platform.",
    "pros": [
     "Works with Echo (4th gen) and other Echo Zigbee hubs",
     "Lists Home Assistant, SmartThings, Hubitat, and Homey",
     "AAA batteries, rated up to 2 years",
-    "500+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "Bigger than coin-cell sensors",
@@ -400,7 +400,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 208,
+   "reviews_count": 213,
    "score": 81,
    "awards": [],
    "works_with": [
@@ -416,7 +416,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The same ThirdReality sensor in a two-pack, for a front and back door.",
    "pros": [
     "Two sensors",
@@ -452,7 +452,7 @@
    "price": 9.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 73,
+   "reviews_count": 74,
    "score": 77,
    "awards": [],
    "works_with": [
@@ -476,7 +476,7 @@
     "Low-battery alerts"
    ],
    "cons": [
-    "Only 73 reviews",
+    "Only 74 reviews",
     "Battery type isn't listed",
     "Sold by the brand"
    ],
@@ -504,7 +504,7 @@
    "price": 17.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7839,
+   "reviews_count": 7846,
    "score": 70,
    "awards": [
     "Best for Aqara Homes"
@@ -520,12 +520,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.",
    "pros": [
-    "4.4 stars from 7,839 reviews",
+    "4.4 stars from 7,846 reviews",
     "Very small",
-    "500+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "Designed for the Aqara hub",
@@ -556,7 +556,7 @@
    "price": 44.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7839,
+   "reviews_count": 7846,
    "score": 70,
    "awards": [],
    "works_with": [
@@ -570,11 +570,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "Three of the Aqara sensors for $44.99, about $15 each, if you already run an Aqara hub.",
    "pros": [
     "About $15 per sensor",
-    "4.4 stars from 7,839 reviews, 2K+ bought in the past month",
+    "4.4 stars from 7,846 reviews, 1K+ bought in the past month",
     "Apple Home and Alexa through the Aqara hub"
    ],
    "cons": [
@@ -607,9 +607,9 @@
    "model": "Zigbee mini contact sensor",
    "price": 9.99,
    "currency": "USD",
-   "rating": 3.2,
-   "reviews_count": 14,
-   "score": 44,
+   "rating": 3.4,
+   "reviews_count": 15,
+   "score": 46,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -629,7 +629,7 @@
     "Can trigger alarms on Alexa or HomePod through the brand's hubs"
    ],
    "cons": [
-    "3.2 stars from 14 reviews",
+    "3.4 stars from 15 reviews",
     "Needs a Colorpanda or Tuya hub",
     "Smart Life is a cloud-based app"
    ],

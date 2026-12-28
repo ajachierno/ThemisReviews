@@ -52,6 +52,18 @@ CONNECT = {
 PAGES = []  # filled by collect(), written by build_all()
 
 
+def _frozen_slugs():
+    """Growth freeze (2026-12-27): while data/system-pages-frozen.json exists, only the review
+    pages it lists get a Home Assistant page. Returns None when the file is gone (no freeze)."""
+    import json
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "system-pages-frozen.json")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        return set(json.load(f).get("slugs", []))
+
+
 def slug_for(sub_slug):
     return f"{sub_slug}-{SUFFIX}"
 
@@ -70,6 +82,9 @@ def collect(b, site, proto, sub, cat, ranked):
     fit = [p for p in ranked if SYSTEM in p.get("systems", [])]
     if len(fit) < MIN_PICKS:
         return ""
+    frozen = _frozen_slugs()
+    if frozen is not None and sub["slug"] not in frozen:
+        return ""  # growth freeze: no new Home Assistant pages
     picks = []
     for i, p in enumerate(fit, 1):
         q = copy.copy(p)

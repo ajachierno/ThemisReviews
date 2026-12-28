@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/thread-door-sensors.csv
 Our top pick is the Eve Door & Window (Matter) at $40.99, rated 4.2 stars from 157 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $40.99, 4.2 stars (157 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
-- Best Budget: [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1), $29.99, 3.3 stars (162 reviews). One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
+- Best Budget: [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1), $29.99, 3.3 stars (164 reviews). One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
 
 We pulled the door and window sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -21,7 +21,7 @@ We pulled the door and window sensors on Amazon whose listings name Thread and s
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 162 | 78 | Best Budget |
+| 1 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 164 | 78 | Best Budget |
 | 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.2 | 157 | 74 | Best Overall |
 | 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1183 | 70 |  |
 | 4 | [arre Contact Sensor (Matter over Thread)](https://www.amazon.com/dp/B0DR3C9D17?tag=themisreviews-20&linkCode=ll1) | $29.99 | 2.9 | 21 | 51 |  |
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Multi-State Sensor P100, Door and Window & Vibration Sensor, White
 
-Price $29.99, 3.3 stars from 162 Amazon reviews, score 78.
+Price $29.99, 3.3 stars from 164 Amazon reviews, score 78.
 
 One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
 
@@ -42,12 +42,12 @@ Pros:
 
 - Door and vibration in one
 - Thread or Zigbee
-- $25.49
+- $29.99
 
 Cons:
 
 - 3.2 stars
-- Only 160 reviews
+- Only 162 reviews
 - Vibration tuning takes trial and error
 
 Specs: type: Contact and vibration sensor; sensing: Open and closed, vibration; power: Not stated in bullets; extras: Thread or Zigbee
