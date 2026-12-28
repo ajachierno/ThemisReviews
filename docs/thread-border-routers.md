@@ -2,7 +2,7 @@
 
 The speakers, routers, hubs, and USB sticks that put Thread devices on your network.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Thread; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Thread; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-border-routers.html  
 Data (JSON): https://themisreviews.com/thread-border-routers.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/thread-border-routers.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,805 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,805 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $159.99, 4.1 stars (1,805 reviews). A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
 - Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,148 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
 - Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (475 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
-- Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.4 stars (861 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
+- Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.4 stars (865 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
 
 We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.
 
@@ -28,8 +28,8 @@ We pulled the Thread border routers selling on Amazon, including mesh routers an
 | 3 | [eero 6+](https://www.amazon.com/dp/B08ZK39NSL?tag=themisreviews-20&linkCode=ll1) | $94.99 | 4.4 | 10678 | 87 |  |
 | 4 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1895 | 86 |  |
 | 5 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1148 | 85 | Best Budget |
-| 6 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.4 | 861 | 78 | Best for Home Assistant |
-| 7 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 920 | 76 |  |
+| 6 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.4 | 865 | 78 | Best for Home Assistant |
+| 7 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 924 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0DWK8318H
 
 SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)
 
-Price $42.90, 4.4 stars from 861 Amazon reviews, score 78. 1K+ bought in past month.
+Price $42.90, 4.4 stars from 865 Amazon reviews, score 78. 1K+ bought in past month.
 
 A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
 
@@ -202,7 +202,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0FMJH4DPN
 
 SONOFF Zigbee 3.0 USB Dongle Plus MG24 (Dongle-PMG24)
 
-Price $35.90, 4.6 stars from 920 Amazon reviews, score 76. 2K+ bought in past month.
+Price $35.90, 4.6 stars from 924 Amazon reviews, score 76. 2K+ bought in past month.
 
 A cheap way to add Thread to Home Assistant: flash it as a Thread radio and run the border router add-on.
 
@@ -241,6 +241,7 @@ They're supposed to, and it's getting better, but mixing ecosystems can still cr
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon. Removed Google Nest Hub (2nd Gen) "global" bundle from the avoid list.

@@ -2,7 +2,7 @@
 
 In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-switches.html  
 Data (JSON): https://themisreviews.com/zigbee-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-switches.csv
 
 ## Quick answer
 
-Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 70 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 70 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (70 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
 - Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (97 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
@@ -21,7 +21,7 @@ We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.9 | 79 | 85 |  |
+| 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 80 | 84 |  |
 | 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 70 | 80 | Best Overall |
 | 3 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 97 | 78 | Best Budget |
 | 4 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 534 | 77 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 1 Channel)
 
-Price $49.99, 3.9 stars from 79 Amazon reviews, score 85. 300+ bought in past month.
+Price $49.99, 3.8 stars from 80 Amazon reviews, score 84. 200+ bought in past month.
 
 Aqara's newer switch runs on Zigbee or Matter over Thread, wires with or without a neutral, and handles 3-way. The second button works as a wireless scene switch.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- 3.9-star rating
+- 3.8-star rating
 - Power monitoring and overload protection need a neutral
 - Most expensive Zigbee switch here
 
@@ -309,6 +309,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-14: Removed Youngzuth 3way Zigbee switch from the avoid list. Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Motion and presence sensors that work with every major platform.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-motion-sensors.html  
 Data (JSON): https://themisreviews.com/matter-motion-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the meross MS600 at $26.99, rated 3.9 stars from 206 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the meross MS600 at $26.99, rated 3.9 stars from 207 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (206 reviews). A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
+- Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (207 reviews). A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
 - Best Presence Sensor: [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1), $39.99, 3.1 stars (154 reviews). The earlier GL presence sensor, splashproof for bathrooms.
 
 We pulled the Matter motion and presence sensors selling on Amazon and scored them on rating, review volume, and features. Most run Matter over Thread and need a Thread border router; the table shows which.
@@ -21,7 +21,7 @@ We pulled the Matter motion and presence sensors selling on Amazon and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 206 | 83 | Best Overall |
+| 1 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 207 | 83 | Best Overall |
 | 2 | [Aqara Motion and Light Sensor P2](https://www.amazon.com/dp/B0CT8W9NRB?tag=themisreviews-20&linkCode=ll1) | $33.99 | 3.5 | 702 | 76 |  |
 | 3 | [GL Technologies LWR01](https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.1 | 154 | 75 | Best Presence Sensor |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor
 
-Price $26.99, 3.9 stars from 206 Amazon reviews, score 83. 100+ bought in past month.
+Price $26.99, 3.9 stars from 207 Amazon reviews, score 83. 100+ bought in past month.
 
 A corded presence sensor over Matter Wi-Fi, so it works without a Thread border router.
 
@@ -124,6 +124,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

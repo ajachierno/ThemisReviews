@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Relays and modules",
- "data_captured": "2026-12-27",
- "updated": "2026-12-27",
+ "data_captured": "2026-12-28",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,070 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,082 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Shelly 2PM Gen4",
     "price": 38.99,
     "rating": 4.6,
-    "reviews_count": 1070,
+    "reviews_count": 1082,
     "reason": "Two metered channels on Matter, with the most reviews of any multi-channel relay here.",
     "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,7 +51,7 @@
     "label": "Best With Power Metering",
     "asin": "B0DNQ9DKBV",
     "name": "SwitchBot Relay Switch 1PM",
-    "price": 9.44,
+    "price": 14.99,
     "rating": 4.4,
     "reviews_count": 559,
     "reason": "A metered Matter relay that also extends SwitchBot's Bluetooth range.",
@@ -76,15 +76,15 @@
    "asin": "B0DZJ1W814",
    "name": "Shelly 2PM Gen4",
    "price": 38.99,
-   "why": "Highest score on the page (91): 4.6 stars from 1,070 reviews, $38.99.",
+   "why": "Highest score on the page (91): 4.6 stars from 1,082 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With Power Metering",
    "asin": "B0DNQ9DKBV",
    "name": "SwitchBot Relay Switch 1PM",
-   "price": 9.44,
-   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 559 reviews, $9.44.",
+   "price": 14.99,
+   "why": "Highest score of the picks that fit this award (85): 4.4 stars from 559 reviews, $14.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 38.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1070,
+   "reviews_count": 1082,
    "score": 91,
    "awards": [
     "Best Overall"
@@ -161,7 +161,7 @@
    "name": "SwitchBot Relay Switch 1PM, Wi-Fi and Bluetooth, Power-Measuring Relay Module, 16 A",
    "brand": "SwitchBot",
    "model": "Relay Switch 1PM",
-   "price": 9.44,
+   "price": 14.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 559,
@@ -189,7 +189,7 @@
    "pros": [
     "Power measuring",
     "Bluetooth repeater for SwitchBot devices",
-    "$9.44, 4.4 stars"
+    "$14.99, 4.4 stars"
    ],
    "cons": [
     "Only 559 reviews",
@@ -331,7 +331,7 @@
    "name": "SwitchBot Wi-Fi Relay Switch with Dry Contact, Power Measuring, Matter via Hub, 16 A",
    "brand": "SwitchBot",
    "model": "Relay Switch (Matter via hub)",
-   "price": 8.39,
+   "price": 11.74,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 258,
@@ -355,7 +355,7 @@
    "bought_last_month": "50+ bought in past month",
    "verdict": "A cheaper SwitchBot relay; Wi-Fi works alone, but Matter needs a SwitchBot hub.",
    "pros": [
-    "$8.39",
+    "$11.74",
     "Power measuring",
     "Local Bluetooth control if the internet drops"
    ],
@@ -507,6 +507,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-27",
    "notes": [

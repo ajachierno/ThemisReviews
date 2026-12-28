@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-27",
- "updated": "2026-12-27",
+ "data_captured": "2026-12-28",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 644 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 646 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Tapo S515",
     "price": 15.99,
     "rating": 4.4,
-    "reviews_count": 644,
+    "reviews_count": 646,
     "reason": "The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.",
     "amazon_url": "https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Tapo S505",
     "price": 14.39,
     "rating": 4.6,
-    "reviews_count": 630,
+    "reviews_count": 633,
     "reason": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
     "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
    }
@@ -72,7 +72,7 @@
    "asin": "B0DKHCF53T",
    "name": "Tapo S515",
    "price": 15.99,
-   "why": "Highest score on the page (88): 4.4 stars from 644 reviews, $15.99.",
+   "why": "Highest score on the page (88): 4.4 stars from 646 reviews, $15.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -80,7 +80,7 @@
    "asin": "B0C2B6RSDX",
    "name": "Tapo S505",
    "price": 14.39,
-   "why": "Highest score (71) among the cheapest third of picks (up to $15.99 each): 4.6 stars from 630 reviews, $14.39.",
+   "why": "Highest score (71) among the cheapest third of picks (up to $15.99 each): 4.6 stars from 633 reviews, $14.39.",
    "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -95,7 +95,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 644,
+   "reviews_count": 646,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -152,9 +152,9 @@
    "model": "H2 (1 channel)",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 79,
-   "score": 85,
+   "rating": 3.8,
+   "reviews_count": 80,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -171,7 +171,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The only Matter switch here that installs without a neutral. It runs Matter over Thread or Zigbee and handles 3-way.",
    "pros": [
     "Works with or without a neutral wire",
@@ -180,7 +180,7 @@
     "Power monitoring when a neutral is connected"
    ],
    "cons": [
-    "3.9-star rating",
+    "3.8-star rating",
     "Needs a Thread border router for Matter",
     "Power monitoring and overload protection need a neutral"
    ],
@@ -262,7 +262,7 @@
    "name": "Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire",
    "brand": "Kasa",
    "model": "KS205",
-   "price": 21.99,
+   "price": 21.51,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1238,
@@ -320,7 +320,7 @@
    "price": 14.39,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 630,
+   "reviews_count": 633,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -343,7 +343,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.",
    "pros": [
-    "$14.39 with 4.6 stars from 630 reviews",
+    "$14.39 with 4.6 stars from 633 reviews",
     "Matter multi-admin across Apple Home, Alexa, Google, and SmartThings",
     "Local control when the internet is down",
     "Sold by Amazon"
@@ -710,6 +710,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-27",
    "notes": [

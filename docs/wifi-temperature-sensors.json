@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-27",
- "updated": "2026-12-26",
+ "data_captured": "2026-12-28",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $89.99, rated 4.6 stars from 226 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the GoveeLife 5-in-1 LCD 3-pack + gateway at $69.99, rated 4.6 stars from 227 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0GTV1R5JY",
     "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
-    "price": 89.99,
+    "price": 69.99,
     "rating": 4.6,
-    "reviews_count": 226,
+    "reviews_count": 227,
     "reason": "Three big-screen sensors with weather and a 1,640 ft. range through the gateway.",
     "amazon_url": "https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,8 +52,8 @@
     "asin": "B0G7VC5D3F",
     "name": "X-Sense Temperature and humidity monitor kit",
     "price": 38.99,
-    "rating": 4.4,
-    "reviews_count": 601,
+    "rating": 4.5,
+    "reviews_count": 603,
     "reason": "The best value here: three accurate sensors and a long-range base station for about $39.",
     "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
    },
@@ -82,8 +82,8 @@
    "label": "Best Overall",
    "asin": "B0GTV1R5JY",
    "name": "GoveeLife 5-in-1 LCD 3-pack + gateway",
-   "price": 89.99,
-   "why": "Highest score on the page (96): 4.6 stars from 226 reviews, $89.99.",
+   "price": 69.99,
+   "why": "Highest score on the page (96): 4.6 stars from 227 reviews, $69.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GTV1R5JY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0G7VC5D3F",
    "name": "X-Sense Temperature and humidity monitor kit",
    "price": 38.99,
-   "why": "Highest score (88) among the cheapest third of picks (up to $39.99 each): 4.4 stars from 601 reviews, $38.99.",
+   "why": "Highest score (89) among the cheapest third of picks (up to $39.99 each): 4.5 stars from 603 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -111,10 +111,10 @@
    "name": "GoveeLife WiFi Thermometer Hygrometer 5-in-1, Large LCD 3-Pack with Gateway",
    "brand": "GoveeLife",
    "model": "5-in-1 LCD 3-pack + gateway",
-   "price": 89.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 226,
+   "reviews_count": 227,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -135,8 +135,8 @@
     "4.6 stars"
    ],
    "cons": [
-    "$89.99",
-    "Only 226 reviews",
+    "$69.99",
+    "Only 227 reviews",
     "Weather forecast needs the gateway"
    ],
    "specs": {
@@ -215,9 +215,9 @@
    "model": "Temperature and humidity monitor kit",
    "price": 38.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 601,
-   "score": 88,
+   "rating": 4.5,
+   "reviews_count": 603,
+   "score": 89,
    "awards": [
     "Best Budget"
    ],
@@ -234,12 +234,12 @@
     "$38.99 for 3 sensors",
     "±0.36°F, ±2% RH",
     "Base links up to 50 X-Sense devices",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
     "Up to 1 year on AAA batteries",
     "Voice assistants aren't named",
-    "Only 601 reviews"
+    "Only 603 reviews"
    ],
    "specs": {
     "connection": "Base station on Wi-Fi",
@@ -314,7 +314,7 @@
    "name": "GoveeLife 2.0 WiFi Hygrometer Thermometer with Gateway, Mini Sensor 3-Pack",
    "brand": "GoveeLife",
    "model": "2.0 Gateway + 3 mini sensors",
-   "price": 49.98,
+   "price": 49.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 818,
@@ -465,10 +465,10 @@
    "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
    "brand": "SwitchBot",
    "model": "4 outdoor sensors + Hub 2",
-   "price": 79.55,
+   "price": 88.39,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10606,
+   "reviews_count": 10611,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -491,10 +491,10 @@
    "pros": [
     "IP65 for indoors or out",
     "Hub 2 bridges the sensors to Matter",
-    "10,606 reviews"
+    "10,611 reviews"
    ],
    "cons": [
-    "$79.55",
+    "$88.39",
     "Accuracy isn't in the bullets",
     "No displays on the sensors"
    ],
@@ -655,6 +655,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-26",
    "notes": [

@@ -2,7 +2,7 @@
 
 Wi-Fi IR blasters that bring TVs, ACs, and fans into your smart home, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ir-remotes.html  
 Data (JSON): https://themisreviews.com/wifi-ir-remotes.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-ir-remotes.csv
 
 ## Quick answer
 
-Our top pick is the BroadLink RM4 Pro at $42.49, rated 4.0 stars from 3,410 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the BroadLink RM4 Pro at $42.49, rated 4.0 stars from 3,413 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $42.49, 4.0 stars (3,410 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
+- Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $42.49, 4.0 stars (3,413 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
 - Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $26.99, 4.2 stars (246 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
-- Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $25.49, 4.2 stars (3,626 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
+- Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (3,626 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
 
 We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored them on rating, review volume, and features: RF support, temperature sensors, and Matter.
 
@@ -22,14 +22,14 @@ We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored t
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $42.49 | 4.0 | 3410 | 84 | Best Overall |
+| 1 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $42.49 | 4.0 | 3413 | 84 | Best Overall |
 | 2 | [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 246 | 82 | Best for Apple Home |
-| 3 | [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1) | $25.49 | 4.2 | 3626 | 80 | Best for Home Assistant |
+| 3 | [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 3626 | 80 | Best for Home Assistant |
 | 4 | [BroadLink RM4 mini](https://www.amazon.com/dp/B07ZSF46BX?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 3308 | 74 |  |
 | 5 | [BroadLink RM4C mini](https://www.amazon.com/dp/B0CNCKFZK9?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.2 | 328 | 74 |  |
 | 6 | [BroadLink RM mini 3](https://www.amazon.com/dp/B07K2DHXB6?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.0 | 1513 | 72 |  |
 | 7 | [MOES Wi-Fi Smart IR remote](https://www.amazon.com/dp/B07QH1X7PX?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 1258 | 69 |  |
-| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.2 | 56021 | 68 |  |
+| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.2 | 56021 | 68 |  |
 | 9 | [Frankever Wi-Fi IR blaster](https://www.amazon.com/dp/B07ZP5NQWF?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 692 | 67 |  |
 | 10 | [Xinji Wi-Fi Smart IR remote](https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 250 | 67 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Broadlink Rm4 Pro Universal Remote with Sensor Cable,RF/IR Smart Remote
 
-Price $42.49, 4.0 stars from 3410 Amazon reviews, score 84. 100+ bought in past month.
+Price $42.49, 4.0 stars from 3413 Amazon reviews, score 84. 100+ bought in past month.
 
 Adds RF, so it can also run RF ceiling fans, shades, and outlets.
 
@@ -49,7 +49,7 @@ Pros:
 
 - IR and 433 MHz RF
 - Sensor cable included
-- 3,410 reviews
+- 3,413 reviews
 
 Cons:
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0FNXCFN6J
 
 BroadLink RM4mini IR Smart Home Hub AC Univeral Remote with Sensor Cable
 
-Price $25.49, 4.2 stars from 3626 Amazon reviews, score 80. 300+ bought in past month.
+Price $29.99, 4.2 stars from 3626 Amazon reviews, score 80. 300+ bought in past month.
 
 The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
 
@@ -107,7 +107,7 @@ Pros:
 
 Cons:
 
-- $25.49
+- $29.99
 - IR only
 - Needs line of sight
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07QH1X7PX
 
 SwitchBot Hub Mini Wi-Fi IR Blaster Universal Remote for TV and Air Conditioner, Alexa and Google Home
 
-Price $27.99, 4.2 stars from 56021 Amazon reviews, score 68. 300+ bought in past month.
+Price $35.99, 4.2 stars from 56021 Amazon reviews, score 68. 300+ bought in past month.
 
 The most-reviewed IR blaster, and it brings SwitchBot curtains and bots online too.
 
@@ -243,7 +243,7 @@ Pros:
 Cons:
 
 - 4.2 stars
-- $27.99
+- $35.99
 - IR only
 
 Specs: signals: IR; extras: Hub for SwitchBot Bluetooth devices; app: SwitchBot
@@ -321,6 +321,7 @@ IR covers most TVs and AC units. Some ceiling fans, shades, and outlets use radi
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Zigbee relays that make any switch or appliance smart, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Zigbee; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-relays.html  
 Data (JSON): https://themisreviews.com/zigbee-relays.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/zigbee-relays.csv
 
 ## Quick answer
 
-Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 218 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the Mic Technology 4-channel 12 V dry contact relay at $23.90, rated 4.3 stars from 218 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1), $23.90, 4.3 stars (218 reviews). Four dry-contact channels for gates, shutters, and blinds, with three operating modes.
-- Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (339 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
-- Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,070 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
+- Best Budget: [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1), $14.90, 4.5 stars (343 reviews). A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
+- Best With Power Metering: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,082 reviews). Two metered channels on any of three radios, for lights, shades, or appliances.
 - Best Multi-Channel: [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1), $31.99, 4.5 stars (122 reviews). A two-channel Aqara relay that can run tubular shade motors with interlock.
 
 We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rating, review volume, and features: open Zigbee 3.0 pairing, dry contacts, and no-neutral options.
@@ -24,10 +24,10 @@ We pulled the Zigbee relays and in-wall modules on Amazon and scored them on rat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Mic Technology 4-channel 12 V dry contact relay](https://www.amazon.com/dp/B091GS6J5W?tag=themisreviews-20&linkCode=ll1) | $23.90 | 4.3 | 218 | 87 | Best Overall |
-| 2 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1070 | 85 | Best With Power Metering |
+| 2 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1082 | 85 | Best With Power Metering |
 | 3 | [Mic Technology 1-channel dry contact relay](https://www.amazon.com/dp/B08X218VMR?tag=themisreviews-20&linkCode=ll1) | $16.90 | 4.4 | 492 | 81 |  |
 | 4 | [Aqara Dual Relay Module T2](https://www.amazon.com/dp/B0D5XCFPTR?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.5 | 122 | 81 | Best Multi-Channel |
-| 5 | [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.5 | 339 | 77 | Best Budget |
+| 5 | [SONOFF MINI-ZBD dry contact](https://www.amazon.com/dp/B0GXZWRZXX?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.5 | 343 | 77 | Best Budget |
 | 6 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 63 | 74 |  |
 | 7 | [SONOFF ZBMINIL2 no-neutral (2-pack)](https://www.amazon.com/dp/B0BYNRF8GV?tag=themisreviews-20&linkCode=ll1) | $29.90 | 4.2 | 1090 | 73 |  |
 | 8 | [SONOFF ZBMINIR2 (4-pack)](https://www.amazon.com/dp/B0DFLR468J?tag=themisreviews-20&linkCode=ll1) | $45.90 | 4.6 | 1813 | 71 |  |
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B091GS6J5W
 
 Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel
 
-Price $38.99, 4.6 stars from 1070 Amazon reviews, score 85. 100+ bought in past month.
+Price $38.99, 4.6 stars from 1082 Amazon reviews, score 85. 100+ bought in past month.
 
 Two metered channels on any of three radios, for lights, shades, or appliances.
 
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/zigbee-relays.html#B0D5XCFPTR
 
 SONOFF MINI-ZBD Zigbee 3.0 Dry Contact Relay, AC/DC Input, Zigbee Hub Required
 
-Price $14.90, 4.5 stars from 339 Amazon reviews, score 77. 300+ bought in past month.
+Price $14.90, 4.5 stars from 343 Amazon reviews, score 77. 300+ bought in past month.
 
 A cheap Zigbee dry-contact relay for garage doors, gates, and boilers.
 
@@ -164,7 +164,7 @@ Cons:
 
 - Motor loads limited to 8 W
 - 4.5 stars
-- Only 339 reviews
+- Only 343 reviews
 
 Specs: channels: 1; rating: Dry contact, NO/NC; extras: 110-240 V AC or 12-48 V DC input; neutral: Not needed on DC
 
@@ -295,6 +295,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Smart ceiling fans that work across every major smart home system, ranked.
 
-Data captured 2026-12-25 from Amazon listings; protocol: Matter; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-ceiling-fans.html  
 Data (JSON): https://themisreviews.com/matter-ceiling-fans.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-ceiling-fans.csv
 
 ## Quick answer
 
-Our top pick is the Govee 20-inch RGBIC Fandelier at $189.99, rated 4.2 stars from 180 Amazon reviews (prices checked Dec 25, 2026).
+Our top pick is the Govee 20-inch RGBIC Fandelier at $189.99, rated 4.2 stars from 180 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Govee 20-inch RGBIC Fandelier](https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1), $189.99, 4.2 stars (180 reviews). A compact fan light that oscillates, for bedrooms and offices.
-- Best Budget: [Linkind Matter 52-inch Smart Ceiling Fan](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $139.99, 4.6 stars (47 reviews). The cheapest Matter-certified fan, with a DC motor and a reverse mode.
+- Best Budget: [Linkind Matter 52-inch Smart Ceiling Fan](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $139.99, 4.6 stars (48 reviews). The cheapest Matter-certified fan, with a DC motor and a reverse mode.
 
 We pulled the ceiling fans on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ We pulled the ceiling fans on Amazon whose listings name Matter support and scor
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Govee 20-inch RGBIC Fandelier](https://www.amazon.com/dp/B0GSXQFW4C?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.2 | 180 | 87 | Best Overall |
-| 2 | [Linkind Matter 52-inch Smart Ceiling Fan](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.6 | 47 | 80 | Best Budget |
+| 2 | [Linkind Matter 52-inch Smart Ceiling Fan](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.6 | 48 | 80 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/matter-ceiling-fans.html#B0GSXQFW4C
 
 Linkind Matter 52" Smart Ceiling Fan with Lights and Remote, Black
 
-Price $139.99, 4.6 stars from 47 Amazon reviews, score 80. 100+ bought in past month.
+Price $139.99, 4.6 stars from 48 Amazon reviews, score 80. 100+ bought in past month.
 
 The cheapest Matter-certified fan, with a DC motor and a reverse mode.
 
@@ -96,6 +96,7 @@ Roughly 42-48 inches for a bedroom up to 150 square feet, 52 inches for a typica
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-17: Prices, ratings, and review counts refreshed from Amazon.

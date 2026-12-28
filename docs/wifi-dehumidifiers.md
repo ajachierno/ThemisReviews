@@ -2,7 +2,7 @@
 
 Wi-Fi dehumidifiers for basements and damp rooms, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Dehumidifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dehumidifiers.html  
 Data (JSON): https://themisreviews.com/wifi-dehumidifiers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-dehumidifiers.csv
 
 ## Quick answer
 
-Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 190 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Midea 50 Pint Dehumidifier with Pump at $294.99, rated 4.2 stars from 190 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1), $294.99, 4.2 stars (190 reviews). The same Midea with a pump, for basements without a floor drain.
 - Best for Large Basements: [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1), $209.99, 4.4 stars (305 reviews). Midea's large-basement model with voice control.
-- Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $422.47, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
+- Best With a Pump: [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1), $419.72, 4.3 stars (134 reviews). A low-profile crawlspace dehumidifier with a pump and remote monitoring.
 - Best Compact: [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (7,279 reviews). An all-round smart dehumidifier for a bedroom or small basement.
 
 We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: capacity, continuous drainage, a built-in pump, and full-bucket alerts.
@@ -25,9 +25,9 @@ We pulled the dehumidifiers on Amazon with Wi-Fi app control and scored them on 
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Midea 50 Pint Dehumidifier with Pump](https://www.amazon.com/dp/B0GL7R3RJV?tag=themisreviews-20&linkCode=ll1) | $294.99 | 4.2 | 190 | 93 | Best Overall |
 | 2 | [Midea 50 Pint Dehumidifier](https://www.amazon.com/dp/B0GL7QFBJ9?tag=themisreviews-20&linkCode=ll1) | $209.99 | 4.4 | 305 | 88 | Best for Large Basements |
-| 3 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.95 | 4.7 | 120 | 85 |  |
+| 3 | [Dreo Smart Dehumidifier, 4,500 sq. ft. (Energy Star 2025)](https://www.amazon.com/dp/B0HFJ8WRRL?tag=themisreviews-20&linkCode=ll1) | $199.94 | 4.7 | 120 | 85 |  |
 | 4 | [Midea 22 Pint Dehumidifier](https://www.amazon.com/dp/B07NRDBBH5?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 7279 | 82 | Best Compact |
-| 5 | [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1) | $422.47 | 4.3 | 134 | 81 | Best With a Pump |
+| 5 | [ALORAIR Smart Wi-Fi 70 Pint Crawlspace](https://www.amazon.com/dp/B0GWQDR1PK?tag=themisreviews-20&linkCode=ll1) | $419.72 | 4.3 | 134 | 81 | Best With a Pump |
 | 6 | [Frigidaire 22-Pint Wi-Fi Dehumidifier](https://www.amazon.com/dp/B0DFZHBSZX?tag=themisreviews-20&linkCode=ll1) | $198.00 | 4.2 | 177 | 80 |  |
 | 7 | [Midea Cube 20 Pint](https://www.amazon.com/dp/B08ZMY8BC8?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.1 | 2623 | 79 |  |
 | 8 | [GoveeLife Dehumidifier (50-137 pints)](https://www.amazon.com/dp/B0BR7RHQB9?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.0 | 1638 | 78 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B0GL7QFBJ9
 
 DREO 4500 Sq Ft Smart Dehumidifier, 1.85 Gal Water Tank, Energy Star 2025
 
-Price $199.95, 4.7 stars from 120 Amazon reviews, score 85. 2K+ bought in past month.
+Price $199.94, 4.7 stars from 120 Amazon reviews, score 85. 2K+ bought in past month.
 
 Dreo's current listing of its Energy Star dehumidifier, with real-time energy tracking and a 41 dB low setting in the app.
 
@@ -101,7 +101,7 @@ Pros:
 
 - Energy tracking in the app
 - Energy Star 2025 certified
-- $199.95, sold by Amazon
+- $199.94, sold by Amazon
 
 Cons:
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-dehumidifiers.html#B07NRDBBH5
 
 ALORAIR Smart Wi-Fi 70 Pints Crawlspace Dehumidifier with Pump Compact Unit
 
-Price $422.47, 4.3 stars from 134 Amazon reviews, score 81.
+Price $419.72, 4.3 stars from 134 Amazon reviews, score 81.
 
 A low-profile crawlspace dehumidifier with a pump and remote monitoring.
 
@@ -157,7 +157,7 @@ Pros:
 
 Cons:
 
-- $422.47
+- $419.72
 - Only 134 reviews
 - 4.3 stars
 
@@ -288,6 +288,7 @@ A full-bucket alert on your phone, a humidity target, schedules, and remote cont
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon. Dropped LG PuriCare 50-Pint WiFi Dehumidifier.

@@ -2,7 +2,7 @@
 
 Panel-mounted monitors that show what your home and each circuit use, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-energy-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-energy-monitors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-energy-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $134.99, rated 4.3 stars from 244 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $134.99, rated 4.3 stars from 245 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1), $134.99, 4.3 stars (244 reviews). Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
+- Best Overall: [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1), $134.99, 4.3 stars (245 reviews). Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
 - Best Budget: [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.5 stars (254 reviews). Whole-home totals for $99.99, with room to add circuit sensors later.
 - Best for Home Assistant: [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1), $169.99, 4.3 stars (91 reviews). Local monitoring of 18 circuits at ±1% precision, per the listing.
 
@@ -22,7 +22,7 @@ We pulled the whole-home energy monitors on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.3 | 244 | 90 | Best Overall |
+| 1 | [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.3 | 245 | 90 | Best Overall |
 | 2 | [Emporia Vue 3 with 16 circuit sensors](https://www.amazon.com/dp/B0C79PNK84?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.6 | 936 | 89 |  |
 | 3 | [Emporia Vue 3 with 8 circuit sensors](https://www.amazon.com/dp/B0C79TVH4Y?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.6 | 343 | 89 |  |
 | 4 | [Refoss Monitor with 16 x 60 A sensors](https://www.amazon.com/dp/B0FQ9ZNKBL?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.3 | 91 | 89 | Best for Home Assistant |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Smart Home Energy Monitor with 16 x 50 A Circuit Sensors, Real-Time Usage and Cost Tracking, Home Assistant Compatible
 
-Price $134.99, 4.3 stars from 244 Amazon reviews, score 90. 400+ bought in past month.
+Price $134.99, 4.3 stars from 245 Amazon reviews, score 90. 300+ bought in past month.
 
 Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
 
@@ -197,7 +197,7 @@ Review: https://themisreviews.com/wifi-energy-monitors.html#B0FSZYR7V4
 
 Emporia Vue 3 Smart Home Energy Monitor, Real-Time Electricity Usage, Solar and Net Metering, UL Certified
 
-Price $99.99, 4.5 stars from 254 Amazon reviews, score 79. 500+ bought in past month.
+Price $99.99, 4.5 stars from 254 Amazon reviews, score 79. 400+ bought in past month.
 
 Whole-home totals for $99.99, with room to add circuit sensors later.
 
@@ -286,6 +286,7 @@ Many monitors can track solar production and net metering with extra sensors. Ch
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

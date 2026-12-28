@@ -2,7 +2,7 @@
 
 Robot vacuums that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Robot vacuums. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-robot-vacuums.html  
 Data (JSON): https://themisreviews.com/matter-robot-vacuums.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 84 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 84 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (84 reviews). The K11+ with twice the suction, for pet hair in small apartments.
 - Best High-Suction: [SwitchBot S20](https://www.amazon.com/dp/B0F6CJ6G2Z?tag=themisreviews-20&linkCode=ll1), $359.99, 2.9 stars (83 reviews). Built around mopping: a roller mop that rinses itself as it goes.
@@ -22,7 +22,7 @@ We pulled the robot vacuums on Amazon whose listings name Matter support and sco
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.2 | 84 | 92 | Best Overall |
-| 2 | [SwitchBot K11+](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $199.49 | 3.7 | 354 | 83 |  |
+| 2 | [SwitchBot K11+](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $239.99 | 3.7 | 354 | 83 |  |
 | 3 | [SwitchBot S20](https://www.amazon.com/dp/B0F6CJ6G2Z?tag=themisreviews-20&linkCode=ll1) | $359.99 | 2.9 | 83 | 73 | Best High-Suction |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/matter-robot-vacuums.html#B0H7XCFZP8
 
 SwitchBot K11+ Robot Vacuum and Mop with Matter, 6000Pa Suction, 90-Day Self-Emptying, LDS Navigation, 3.6 in. Ultra-Slim
 
-Price $199.49, 3.7 stars from 354 Amazon reviews, score 83.
+Price $239.99, 3.7 stars from 354 Amazon reviews, score 83.
 
 A small, slim robot that shows up natively in Apple Home, Google, and Alexa.
 
@@ -68,7 +68,7 @@ Pros:
 
 - Matter, no extra hub
 - 90 days between emptying
-- $199.49
+- $239.99
 
 Cons:
 
@@ -124,6 +124,7 @@ Yes, if you don't want to empty the bin every run. A base holds weeks of dust in
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Dropped ECOVACS DEEBOT T50 MAX PRO OMNI. New Best High-Suction: SwitchBot S20. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-18: Prices, ratings, and review counts refreshed from Amazon.

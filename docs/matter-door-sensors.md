@@ -2,7 +2,7 @@
 
 Matter-over-Thread contact sensors for every major platform.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-door-sensors.html  
 Data (JSON): https://themisreviews.com/matter-door-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $39.99, rated 4.5 stars from 417 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub) at $39.99, rated 4.5 stars from 422 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)](https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (417 reviews). Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.
+- Best Overall: [Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)](https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (422 reviews). Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.
 - Best Budget: [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1), $29.99, 3.6 stars (1,183 reviews). Aqara's native Matter sensor, the most-reviewed one here, with mixed ratings.
 - Skip: arre Contact sensor (Matter). The listing is a list of logos: no battery type, no battery life, no size, and no mounting details.
 
@@ -22,8 +22,8 @@ Matter door and window sensors run over Thread, so every one here needs a Thread
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)](https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 417 | 83 | Best Overall |
-| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.00 | 4.2 | 157 | 79 |  |
+| 1 | [Tapo T31 Door Sensor Starter Kit (3 sensors + H100 hub)](https://www.amazon.com/dp/B0F5LYZRVL?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 422 | 83 | Best Overall |
+| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.2 | 157 | 79 |  |
 | 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1183 | 75 | Best Budget |
 | 4 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 162 | 60 |  |
 
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Door Sensor Starter Kit T31 KIT, Matter Compatible, 3 Door/Window Contact Sensors and 1 Smart Hub with Built-in Chime
 
-Price $39.99, 4.5 stars from 417 Amazon reviews, score 83. 1K+ bought in past month.
+Price $39.99, 4.5 stars from 422 Amazon reviews, score 83. 1K+ bought in past month.
 
 Three sensors and a hub with a built-in chime. The hub is the Matter device, so the sensors reach every platform through it.
 
@@ -41,7 +41,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 4.5 stars from 417 reviews, 1K+ bought last month, sold by Amazon
+- 4.5 stars from 422 reviews, 1K+ bought last month, sold by Amazon
 - 90 dB alarm and chime in the hub
 - Hub takes up to 64 Tapo sensors and buttons
 
@@ -60,7 +60,7 @@ Review: https://themisreviews.com/matter-door-sensors.html#B0F5LYZRVL
 
 Eve Door & Window (Matter), Smart Contact Sensor, Matter over Thread, Apple Home, Alexa, Google Home, SmartThings
 
-Price $40.00, 4.2 stars from 157 Amazon reviews, score 79. 200+ bought in past month.
+Price $40.99, 4.2 stars from 157 Amazon reviews, score 79. 200+ bought in past month.
 
 The Matter door sensor to get. Local only, no account, and it works on every major platform.
 
@@ -170,6 +170,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: New Best Budget: Aqara Door and Window Sensor P2. Prices, ratings, and review counts refreshed from Amazon.

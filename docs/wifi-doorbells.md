@@ -2,7 +2,7 @@
 
 Wi-Fi video doorbells, wired and battery, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Video doorbells. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-doorbells.html  
 Data (JSON): https://themisreviews.com/wifi-doorbells.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
 ## Quick answer
 
-Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,451 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,455 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (2,451 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
-- Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (2,290 reviews). A no-subscription battery doorbell with 8 GB of local storage.
+- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (2,455 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
+- Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (2,296 reviews). A no-subscription battery doorbell with 8 GB of local storage.
 - Skip: Orbitell M52. It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.
 
 We pulled the best-selling video doorbells on Amazon and scored them on rating, review volume, and features: local storage, wired or battery power, and resolution.
@@ -22,16 +22,16 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 2451 | 95 | Best Overall |
+| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 2455 | 95 | Best Overall |
 | 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $101.99 | 4.4 | 1630 | 95 |  |
 | 3 | [Aqara Doorbell Camera G410](https://www.amazon.com/dp/B0F6CJ93GS?tag=themisreviews-20&linkCode=ll1) | $144.99 | 3.9 | 1675 | 90 |  |
 | 4 | [aosu 5MP Video Doorbell (battery or wired)](https://www.amazon.com/dp/B09H2T18WD?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.4 | 10708 | 87 |  |
-| 5 | [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2290 | 86 | Best Budget |
+| 5 | [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2296 | 86 | Best Budget |
 | 6 | [Blink Wired Doorbell 2K+](https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.2 | 2596 | 84 |  |
 | 7 | [Ring Wired Doorbell 4K Pro](https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.4 | 2239 | 78 |  |
 | 8 | [Ring Battery Doorbell 2K (newest)](https://www.amazon.com/dp/B0G2D1R15Q?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 12130 | 77 |  |
 | 9 | [Ring Wired Doorbell 2K (newest)](https://www.amazon.com/dp/B0FJJ66YZ1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 4075 | 77 |  |
-| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.2 | 2276 | 77 |  |
+| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 2276 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225
 
-Price $99.99, 4.4 stars from 2451 Amazon reviews, score 95. 3K+ bought in past month.
+Price $99.99, 4.4 stars from 2455 Amazon reviews, score 95. 3K+ bought in past month.
 
 The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B09H2T18WD
 
 BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD
 
-Price $49.99, 4.3 stars from 2290 Amazon reviews, score 86. 4K+ bought in past month.
+Price $49.99, 4.3 stars from 2296 Amazon reviews, score 86. 4K+ bought in past month.
 
 A no-subscription battery doorbell with 8 GB of local storage.
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0FJJ66YZ1
 
 Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam
 
-Price $49.99, 4.2 stars from 2276 Amazon reviews, score 77. 8K+ bought in past month.
+Price $39.99, 4.2 stars from 2276 Amazon reviews, score 77. 8K+ bought in past month.
 
 A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.
 
@@ -295,7 +295,7 @@ Pros:
 
 - Wired or battery
 - Apple Home, Alexa, and Google
-- $49.99, 8K+ bought last month
+- $39.99, 8K+ bought last month
 
 Cons:
 
@@ -338,6 +338,7 @@ Many cameras store clips in the cloud only with a monthly plan. Others record to
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: New Best Budget: BOIFUN Wireless video doorbell. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

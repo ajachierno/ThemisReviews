@@ -2,7 +2,7 @@
 
 Wi-Fi desk and table lamps with app and voice control, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Lamps. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-desk-lamps.html  
 Data (JSON): https://themisreviews.com/wifi-desk-lamps.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-desk-lamps.csv
 
 ## Quick answer
 
-Our top pick is the Govee RGBIC Smart Table Lamp 2 at $69.99, rated 4.7 stars from 2,803 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Govee RGBIC Smart Table Lamp 2 at $69.99, rated 4.7 stars from 2,821 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $69.99, 4.7 stars (2,803 reviews). The best-selling smart table lamp, with real white light and Matter.
-- Best Budget: [Hifree Smart Table Lamp](https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,531 reviews). A simple night lamp for a kid's room, controlled by touch, voice, or app.
-- Best Cordless: [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1), $59.99, 4.1 stars (240 reviews). Carry it to the patio or dinner table; it charges over USB-C.
+- Best Overall: [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1), $69.99, 4.7 stars (2,821 reviews). The best-selling smart table lamp, with real white light and Matter.
+- Best Budget: [meross Smart Table Lamp](https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1), $35.98, 4.3 stars (1,786 reviews). The cheapest way to get a lamp into Apple Home, and it keeps schedules even offline.
+- Best Cordless: [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1), $79.99, 4.1 stars (240 reviews). Carry it to the patio or dinner table; it charges over USB-C.
 
 We pulled the smart desk and table lamps on Amazon and scored them on rating, review volume, and features: tunable white, color, brightness, and voice control.
 
@@ -22,11 +22,11 @@ We pulled the smart desk and table lamps on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 2803 | 86 | Best Overall |
-| 2 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.1 | 240 | 86 | Best Cordless |
+| 1 | [Govee RGBIC Smart Table Lamp 2](https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 2821 | 86 | Best Overall |
+| 2 | [Govee Cordless Table Lamp Classic](https://www.amazon.com/dp/B0GLM9BBQT?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.1 | 240 | 86 | Best Cordless |
 | 3 | [Govee Table Lamp 2 Pro x Sound by JBL](https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.0 | 600 | 77 |  |
-| 4 | [meross Smart Table Lamp](https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1) | $46.99 | 4.3 | 1786 | 76 |  |
-| 5 | [Hifree Smart Table Lamp](https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1531 | 76 | Best Budget |
+| 4 | [meross Smart Table Lamp](https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1) | $35.98 | 4.3 | 1786 | 76 | Best Budget |
+| 5 | [Hifree Smart Table Lamp](https://www.amazon.com/dp/B099MV5XMX?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1531 | 76 |  |
 | 6 | [Peteme Bedroom Lamp with Smart RGB Bulb](https://www.amazon.com/dp/B0936C6SBW?tag=themisreviews-20&linkCode=ll1) | $28.49 | 4.3 | 655 | 76 |  |
 | 7 | [WiZ Hero v2 Portable Table Lamp](https://www.amazon.com/dp/B09G6S3QX1?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.3 | 80 | 76 |  |
 | 8 | [Lepro TB2 AI Smart Table Lamp](https://www.amazon.com/dp/B0DDX2CY1Q?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 104 | 65 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee RGBIC Smart Table Lamp 2, Touch Bedside Small Table Lamp (Corded)
 
-Price $69.99, 4.7 stars from 2803 Amazon reviews, score 86. 10K+ bought in past month.
+Price $69.99, 4.7 stars from 2821 Amazon reviews, score 86. 10K+ bought in past month.
 
 The best-selling smart table lamp, with real white light and Matter.
 
@@ -45,7 +45,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 4.7 stars from 2,803 reviews
+- 4.7 stars from 2,821 reviews
 - 10K+ bought in the past month
 - Matter, so it works in Apple Home
 
@@ -64,7 +64,7 @@ Review: https://themisreviews.com/wifi-desk-lamps.html#B0D41XL87F
 
 Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp
 
-Price $59.99, 4.1 stars from 240 Amazon reviews, score 86. 3K+ bought in past month.
+Price $79.99, 4.1 stars from 240 Amazon reviews, score 86. 3K+ bought in past month.
 
 Carry it to the patio or dinner table; it charges over USB-C.
 
@@ -114,11 +114,11 @@ Specs: style: Cordless table lamp with speaker; brightness: Not stated in bullet
 Buy on Amazon: https://www.amazon.com/dp/B0F3D8RB4H?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-desk-lamps.html#B0F3D8RB4H
 
-### 4. meross Smart Table Lamp
+### 4. meross Smart Table Lamp (Best Budget)
 
 meross Smart Table Lamp, Compatible with Apple HomeKit and Amazon Alexa
 
-Price $46.99, 4.3 stars from 1786 Amazon reviews, score 76. 300+ bought in past month.
+Price $35.98, 4.3 stars from 1786 Amazon reviews, score 76. 300+ bought in past month.
 
 The cheapest way to get a lamp into Apple Home, and it keeps schedules even offline.
 
@@ -141,7 +141,7 @@ Specs: style: Bedside table lamp; brightness: Not stated in bullets; color: 16M 
 Buy on Amazon: https://www.amazon.com/dp/B08CKGXVL3?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-desk-lamps.html#B08CKGXVL3
 
-### 5. Hifree Smart Table Lamp (Best Budget)
+### 5. Hifree Smart Table Lamp
 
 Smart Table Lamp, Dimmable Desk Lamp with App/Voice Control, LED RGB Color Changing Touch Lamp, Night Lamp for Bedroom Compatible with Alexa
 
@@ -265,6 +265,7 @@ Floor lamps with 1,000+ lumens can. Many color lamps are accent lights, so check
 
 ## What changed
 
+- 2026-12-28: New Best Budget: meross Smart Table Lamp. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Lepro TB1 AI Smart Table Lamp. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: New Best Budget: Hifree Smart Table Lamp. Prices, ratings, and review counts refreshed from Amazon.

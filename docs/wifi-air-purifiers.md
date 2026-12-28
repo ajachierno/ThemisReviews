@@ -2,7 +2,7 @@
 
 Wi-Fi air purifiers with app control and air quality sensors, ranked from live Amazon data.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-air-purifiers.html  
 Data (JSON): https://themisreviews.com/wifi-air-purifiers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the Levoit Core 400S-P at $189.96, rated 4.7 stars from 17,652 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Levoit Core 400S-P at $189.96, rated 4.7 stars from 17,652 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Levoit Core 400S-P](https://www.amazon.com/dp/B08R794ZMX?tag=themisreviews-20&linkCode=ll1), $189.96, 4.7 stars (17,652 reviews). A large-room Levoit that shows live PM2.5 readings and adjusts its fan speed to match.
-- Best Budget: [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.7 stars (1,293 reviews). A large-room Govee with real-time air-quality readings in the app.
-- Best for Apple Home: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $169.99, 4.4 stars (24 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
+- Best Budget: [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1), $84.99, 4.7 stars (653 reviews). Govee's bigger purifier adds Google and a 24 dB sleep mode.
+- Best for Apple Home: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $89.99, 4.4 stars (24 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
 
 We pulled the best-selling smart air purifiers on Amazon and scored them on rating, review volume, and features: room coverage, a built-in air quality sensor, and smart home support.
 
@@ -24,9 +24,9 @@ We pulled the best-selling smart air purifiers on Amazon and scored them on rati
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Levoit Core 400S-P](https://www.amazon.com/dp/B08R794ZMX?tag=themisreviews-20&linkCode=ll1) | $189.96 | 4.7 | 17652 | 89 | Best Overall |
 | 2 | [Levoit Vital 100S-P](https://www.amazon.com/dp/B0BNDM2RNG?tag=themisreviews-20&linkCode=ll1) | $119.98 | 4.7 | 12267 | 89 |  |
-| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.7 | 1293 | 89 | Best Budget |
-| 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.7 | 653 | 89 |  |
-| 5 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.4 | 24 | 83 | Best for Apple Home |
+| 3 | [GoveeLife Smart Air Purifier (1046 sq. ft.)](https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.7 | 1293 | 89 |  |
+| 4 | [GoveeLife Air Purifier (1162 sq. ft.)](https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.7 | 653 | 89 | Best Budget |
+| 5 | [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 24 | 83 | Best for Apple Home |
 | 6 | [Blueair Signature SP1i](https://www.amazon.com/dp/B0GSX69MTH?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.7 | 297 | 81 |  |
 | 7 | [Levoit Core 200S-P](https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.7 | 36204 | 80 |  |
 | 8 | [GoveeLife Smart Mini Air Purifier](https://www.amazon.com/dp/B0C3QQMMRJ?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.7 | 4092 | 80 |  |
@@ -89,7 +89,7 @@ Specs: coverage: AHAM verified, 4.8 air changes per hour; filter: HEPA, washable
 Buy on Amazon: https://www.amazon.com/dp/B0BNDM2RNG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-purifiers.html#B0BNDM2RNG
 
-### 3. GoveeLife Smart Air Purifier (1046 sq. ft.) (Best Budget)
+### 3. GoveeLife Smart Air Purifier (1046 sq. ft.)
 
 GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²
 
@@ -116,11 +116,11 @@ Specs: coverage: 1,046 sq. ft. once per hour, 135 CFM; filter: Not stated in bul
 Buy on Amazon: https://www.amazon.com/dp/B0CYHBHRHW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-air-purifiers.html#B0CYHBHRHW
 
-### 4. GoveeLife Air Purifier (1162 sq. ft.)
+### 4. GoveeLife Air Purifier (1162 sq. ft.) (Best Budget)
 
 GoveeLife Air Purifier for Home Large Room, Up to 1162ft², 360° Air Intake
 
-Price $129.99, 4.7 stars from 653 Amazon reviews, score 89. 1K+ bought in past month.
+Price $84.99, 4.7 stars from 653 Amazon reviews, score 89. 1K+ bought in past month.
 
 Govee's bigger purifier adds Google and a 24 dB sleep mode.
 
@@ -134,7 +134,7 @@ Pros:
 
 Cons:
 
-- $129.99
+- $84.99
 - Only 653 reviews
 - No Apple Home
 
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/wifi-air-purifiers.html#B0D1QNCRFH
 
 SwitchBot Air Purifier with Matter, Up to 3,620 sq ft, Washable Pre-Filter, Pet Mode, Alexa, HomeKit, Google Home
 
-Price $169.99, 4.4 stars from 24 Amazon reviews, score 83.
+Price $89.99, 4.4 stars from 24 Amazon reviews, score 83.
 
 A Matter purifier that works natively with Apple Home, Alexa, and Google.
 
@@ -315,6 +315,7 @@ Replacement filters usually run $15 to $60 and last 6 to 12 months. Check the fi
 
 ## What changed
 
+- 2026-12-28: New Best Budget: GoveeLife Air Purifier (1162 sq. ft.). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: Levoit Core 400S-P. New Best Budget: GoveeLife Smart Air Purifier (1046 sq. ft.).
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: New Best Budget: Levoit Core 200S-P. Prices, ratings, and review counts refreshed from Amazon. Added Levoit Core 400S-P. Added the Levoit Core 400S-P ($189.96), a large-room purifier with a PM2.5 display. The other nine picks were kept, with prices and ratings re-checked.

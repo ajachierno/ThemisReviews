@@ -2,7 +2,7 @@
 
 Wi-Fi and Bluetooth mmWave presence sensors, including Home Assistant favorites, ranked.
 
-Data captured 2026-12-26 from Amazon listings; protocol: Wi-Fi; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-presence-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-presence-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 26, 2026).
+Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1), $22.99, 4.4 stars (60 reviews). A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.
-- Best for Home Assistant: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (206 reviews). A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.
+- Best for Home Assistant: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.9 stars (207 reviews). A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.
 
 We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review volume, and features: zones, local Home Assistant support, and extra sensors.
 
@@ -22,10 +22,10 @@ We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.4 | 60 | 84 | Best Overall |
-| 2 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 206 | 83 | Best for Home Assistant |
+| 2 | [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.9 | 207 | 83 | Best for Home Assistant |
 | 3 | [Akamatis Litos v3](https://www.amazon.com/dp/B0H2QYVWZ7?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 49 | 81 |  |
 | 4 | [Aqara FP2](https://www.amazon.com/dp/B0BXWZMQJ3?tag=themisreviews-20&linkCode=ll1) | $82.99 | 3.6 | 2577 | 80 |  |
-| 5 | [SwitchBot mmWave Radar Motion Sensor](https://www.amazon.com/dp/B0FSRJT4KW?tag=themisreviews-20&linkCode=ll1) | $17.99 | 3.5 | 504 | 79 |  |
+| 5 | [SwitchBot mmWave Radar Motion Sensor](https://www.amazon.com/dp/B0FSRJT4KW?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.5 | 504 | 79 |  |
 | 6 | [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 274 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/wifi-presence-sensors.html#B0FX7FXQGB
 
 meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor
 
-Price $26.99, 3.9 stars from 206 Amazon reviews, score 83. 100+ bought in past month.
+Price $26.99, 3.9 stars from 207 Amazon reviews, score 83. 100+ bought in past month.
 
 A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.
 
@@ -144,7 +144,7 @@ Review: https://themisreviews.com/wifi-presence-sensors.html#B0BXWZMQJ3
 
 SwitchBot Smart mmWave Radar Motion Sensor, Bluetooth Presence Sensor with Zone Positioning, Alexa and Apple Home
 
-Price $17.99, 3.5 stars from 504 Amazon reviews, score 79. 300+ bought in past month.
+Price $19.99, 3.5 stars from 504 Amazon reviews, score 79. 300+ bought in past month.
 
 A battery presence sensor with zones, for SwitchBot homes.
 
@@ -210,6 +210,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: New Best for Home Assistant: meross MS600. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-11: Prices, ratings, and review counts refreshed from Amazon.

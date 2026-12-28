@@ -2,7 +2,7 @@
 
 Weatherproof plugs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/matter-outdoor-plugs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Tapo P400M at $25.99, rated 4.5 stars from 1,232 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Tapo P400M at $25.99, rated 4.5 stars from 1,234 Amazon reviews (prices checked Dec 28, 2026).
 
-- Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $25.99, 4.5 stars (1,232 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
-- Best Budget: [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1), $23.99, 4.6 stars (470 reviews). The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
+- Best Overall: [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1), $25.99, 4.5 stars (1,234 reviews). The Matter outdoor plug to buy: two outlets, IP65, and low price.
+- Best Budget: [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1), $23.99, 4.6 stars (472 reviews). The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
 - Best for Holiday Lights: [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1), $25.99, 4.7 stars (75 reviews). A well-rated two-outlet Matter plug, sold by Amazon.
 
 We pulled the outdoor smart plugs on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
@@ -22,8 +22,8 @@ We pulled the outdoor smart plugs on Amazon whose listings name Matter support a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.5 | 1232 | 86 | Best Overall |
-| 2 | [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.6 | 470 | 86 | Best Budget |
+| 1 | [Tapo P400M](https://www.amazon.com/dp/B0CVN3CNCD?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.5 | 1234 | 86 | Best Overall |
+| 2 | [Kasa EP40M](https://www.amazon.com/dp/B0CVMXZMDM?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.6 | 472 | 86 | Best Budget |
 | 3 | [Tapo P430M outdoor dimmer plug](https://www.amazon.com/dp/B0F5M2S8VJ?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.3 | 155 | 80 |  |
 | 4 | [Enbrighten Matter Outdoor Smart Plug (2 outlets)](https://www.amazon.com/dp/B0GTZWZTMK?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.7 | 75 | 79 | Best for Holiday Lights |
 | 5 | [Enbrighten Matter Outdoor Yard Stake (6 outlets)](https://www.amazon.com/dp/B0GV124HC3?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.6 | 36 | 79 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Matter Outdoor Smart Plug, 2 Individual Outlets, P400M
 
-Price $25.99, 4.5 stars from 1232 Amazon reviews, score 86. 10K+ bought in past month.
+Price $25.99, 4.5 stars from 1234 Amazon reviews, score 86. 9K+ bought in past month.
 
 The Matter outdoor plug to buy: two outlets, IP65, and low price.
 
@@ -48,7 +48,7 @@ Pros:
 
 - Matter: Apple Home, Google, Alexa, SmartThings
 - IP65
-- 10K+ bought in the past month
+- 9K+ bought in the past month
 
 Cons:
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/matter-outdoor-plugs.html#B0CVN3CNCD
 
 Kasa Matter Smart Outdoor Plug, Dual Outlet, EP40M, No Hub Required
 
-Price $23.99, 4.6 stars from 470 Amazon reviews, score 86. 1K+ bought in past month.
+Price $23.99, 4.6 stars from 472 Amazon reviews, score 86. 500+ bought in past month.
 
 The Matter version of Kasa's two-outlet outdoor plug, back in stock and sold by Amazon.
 
@@ -73,9 +73,9 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 4.6 stars from 470 reviews
+- 4.6 stars from 472 reviews
 - Two outlets controlled separately
-- 1K+ bought in the past month
+- 500+ bought in the past month
 
 Cons:
 
@@ -293,6 +293,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: New Best Budget: Kasa EP40M. New Best for Holiday Lights: Enbrighten Matter Outdoor Smart Plug (2 outlets). Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

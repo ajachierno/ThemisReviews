@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Weather stations",
- "data_captured": "2026-12-27",
- "updated": "2026-12-27",
+ "data_captured": "2026-12-28",
+ "updated": "2026-12-28",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the Ambient Weather WS-2902 at $199.99, rated 4.4 stars from 13,227 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-28",
+  "lead": "Our top pick is the Ambient Weather WS-2902 at $199.99, rated 4.4 stars from 13,227 Amazon reviews (prices checked Dec 28, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -51,9 +51,9 @@
     "label": "Best Budget",
     "asin": "B0836CM7KY",
     "name": "Newentor Color weather station",
-    "price": 39.99,
+    "price": 43.99,
     "rating": 4.3,
-    "reviews_count": 29818,
+    "reviews_count": 29830,
     "reason": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
     "amazon_url": "https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Ambient Weather WS-1965",
     "price": 149.99,
     "rating": 4.2,
-    "reviews_count": 585,
+    "reviews_count": 586,
     "reason": "A complete Wi-Fi weather station that plugs into Alexa, Google Home, IFTTT, and Home Assistant.",
     "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
    }
@@ -83,8 +83,8 @@
    "label": "Best Budget",
    "asin": "B0836CM7KY",
    "name": "Newentor Color weather station",
-   "price": 39.99,
-   "why": "Highest score (79) among the cheapest third of picks (up to $58.47 each): 4.3 stars from 29,818 reviews, $39.99.",
+   "price": 43.99,
+   "why": "Highest score (79) among the cheapest third of picks (up to $58.47 each): 4.3 stars from 29,830 reviews, $43.99.",
    "amazon_url": "https://www.amazon.com/dp/B0836CM7KY?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0BBH688XG",
    "name": "Ambient Weather WS-1965",
    "price": 149.99,
-   "why": "Highest score of the picks that fit this award (88): 4.2 stars from 585 reviews, $149.99.",
+   "why": "Highest score of the picks that fit this award (88): 4.2 stars from 586 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BBH688XG?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -123,11 +123,11 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "8K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "A full Osprey sensor array with a color display that uploads over Wi-Fi to Ambient Weather Network and works with Alexa, Google Home, and IFTTT.",
    "pros": [
     "Wind, rain, UV, and solar radiation from one array",
-    "13,227 reviews, 8K+ bought in the past month",
+    "13,227 reviews, 7K+ bought in the past month",
     "Alexa, Google Home, and IFTTT",
     "Official Home Assistant integration"
    ],
@@ -162,7 +162,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 585,
+   "reviews_count": 586,
    "score": 88,
    "awards": [
     "Best Smart Home Station"
@@ -262,10 +262,10 @@
    "name": "Newentor Weather Station Wireless Indoor Outdoor Thermometer,Black,1Sensor",
    "brand": "Newentor",
    "model": "Color weather station",
-   "price": 39.99,
+   "price": 43.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 29818,
+   "reviews_count": 29830,
    "score": 79,
    "awards": [
     "Best Budget"
@@ -280,7 +280,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "The most-reviewed station here, with an atomic clock and up to 3 sensors.",
    "pros": [
-    "29,818 reviews, 10K+ bought in the past month",
+    "29,830 reviews, 10K+ bought in the past month",
     "Supports 3 sensors",
     "Always-on display with included adapter"
    ],
@@ -312,7 +312,7 @@
    "name": "DreamSky Weather Station Indoor Outdoor Thermometer Wireless, Atomic Clock",
    "brand": "DreamSky",
    "model": "Atomic clock weather station",
-   "price": 33.99,
+   "price": 39.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 3191,
@@ -326,9 +326,9 @@
     "subscription": true
    },
    "bought_last_month": "3K+ bought in past month",
-   "verdict": "A $33.99 color station with WWVB atomic time, alerts, and up to 3 sensors.",
+   "verdict": "A $39.99 color station with WWVB atomic time, alerts, and up to 3 sensors.",
    "pros": [
-    "$33.99",
+    "$39.99",
     "High/low temperature alerts",
     "WWVB atomic clock with auto DST",
     "4.3 stars"
@@ -565,6 +565,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-28",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-27",
    "notes": [

@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that put a gas fireplace on your phone and voice assistant, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Fireplace controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fireplace-controls.html  
 Data (JSON): https://themisreviews.com/wifi-fireplace-controls.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-fireplace-controls.csv
 
 ## Quick answer
 
-Our top pick is the Durablow SH3002D-RH at $49.46, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the Durablow SH3002D-RH at $49.46, rated 4.3 stars from 59 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [Durablow SH3002D-RH](https://www.amazon.com/dp/B0C745GDKB?tag=themisreviews-20&linkCode=ll1), $49.46, 4.3 stars (59 reviews). Durablow's most complete fireplace kit: thermostat, handheld remote, and Wi-Fi that also connects on 5 GHz.
 - Best Budget: [Durablow SH3001-RH](https://www.amazon.com/dp/B07WJSYBMK?tag=themisreviews-20&linkCode=ll1), $40.46, 4.5 stars (167 reviews). The SH3001 with an extra on/off handset, so guests can light the fireplace without the app.
 - Best with Thermostat: [Durablow SH3002-RH](https://www.amazon.com/dp/B07WHQF18C?tag=themisreviews-20&linkCode=ll1), $44.96, 4.0 stars (199 reviews). The SH3002 with a handheld remote added: thermostat, schedules, app and a button for anyone in the room.
-- Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $80.96, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
+- Best with Blower Control: [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1), $76.46, 4.8 stars (7 reviews). Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
 
 We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's ratings, and scored them on rating, review volume, and features: a built-in thermostat, a handheld remote in the box, 5 GHz Wi-Fi support, and blower fan control. Each needs a millivolt valve or a compatible ignition module, so check your fireplace before you buy.
 
@@ -30,7 +30,7 @@ We pulled the Wi-Fi gas fireplace controllers on Amazon, read each listing's rat
 | 5 | [BOND BOND Bridge](https://www.amazon.com/dp/B071GVGVVH?tag=themisreviews-20&linkCode=ll1) | $129.00 | 4.2 | 4134 | 74 |  |
 | 6 | [Durablow SH3001](https://www.amazon.com/dp/B07DDCL8P5?tag=themisreviews-20&linkCode=ll1) | $35.96 | 4.6 | 499 | 71 |  |
 | 7 | [TV xStream Fireplace Wi-Fi Smart Switch](https://www.amazon.com/dp/B086DWWL14?tag=themisreviews-20&linkCode=ll1) | $28.94 | 4.2 | 208 | 68 |  |
-| 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $80.96 | 4.8 | 7 | 66 | Best with Blower Control |
+| 8 | [Durablow SH4001D](https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1) | $76.46 | 4.8 | 7 | 66 | Best with Blower Control |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -227,7 +227,7 @@ Review: https://themisreviews.com/wifi-fireplace-controls.html#B086DWWL14
 
 Durablow SH4001D On/Off Dual Wi-Fi (2.4G+5G) Gas Fireplace Valve + Blower Remote Control
 
-Price $80.96, 4.8 stars from 7 Amazon reviews, score 66.
+Price $76.46, 4.8 stars from 7 Amazon reviews, score 66.
 
 Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.
 
@@ -274,6 +274,7 @@ Only turn it on when someone is home to watch it. Durablow's listings tell you n
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

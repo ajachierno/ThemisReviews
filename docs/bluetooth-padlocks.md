@@ -2,7 +2,7 @@
 
 Padlocks you open with your phone or a fingerprint, ranked.
 
-Data captured 2026-12-27 from Amazon listings; protocol: Bluetooth; product type: Padlocks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-28 from Amazon listings; protocol: Bluetooth; product type: Padlocks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-padlocks.html  
 Data (JSON): https://themisreviews.com/bluetooth-padlocks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/bluetooth-padlocks.csv
 
 ## Quick answer
 
-Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 626 Amazon reviews (prices checked Dec 27, 2026).
+Our top pick is the eLinkSmart Fingerprint Gym Locker Lock at $38.99, rated 4.2 stars from 626 Amazon reviews (prices checked Dec 28, 2026).
 
 - Best Overall: [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1), $38.99, 4.2 stars (626 reviews). A small fingerprint padlock for lockers and bags.
-- Best Budget: [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1), $55.99, 4.1 stars (277 reviews). Every unlock method in one gate lock.
+- Best Budget: [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1), $53.19, 4.1 stars (277 reviews). Every unlock method in one gate lock.
 - Best for Sharing Access: [igloohome Smart Padlock 2 (SP2)](https://www.amazon.com/dp/B0BYYR57GQ?tag=themisreviews-20&linkCode=ll1), $184.99, 4.1 stars (319 reviews). Share time-limited codes with contractors or guests from anywhere.
 
 We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, review volume, and features: fingerprint unlock, weatherproofing, backup access, and battery life.
@@ -24,7 +24,7 @@ We pulled the Bluetooth smart padlocks on Amazon and scored them on rating, revi
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [eLinkSmart Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0D228BZJM?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.2 | 626 | 87 | Best Overall |
 | 2 | [eLinkSmart Fingerprint Padlock with Key Backup](https://www.amazon.com/dp/B0CCXR9ZVN?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 304 | 87 |  |
-| 3 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $55.99 | 4.1 | 277 | 86 | Best Budget |
+| 3 | [Pothunder Heavy Duty Smart Padlock](https://www.amazon.com/dp/B0D8DNHRM8?tag=themisreviews-20&linkCode=ll1) | $53.19 | 4.1 | 277 | 86 | Best Budget |
 | 4 | [Dhiedas Fingerprint Gym Locker Lock](https://www.amazon.com/dp/B0CNCN7RKY?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.0 | 704 | 85 |  |
 | 5 | [Anweller Heavy Duty Fingerprint Padlock](https://www.amazon.com/dp/B0G1YLTMSR?tag=themisreviews-20&linkCode=ll1) | $75.99 | 4.0 | 69 | 82 |  |
 | 6 | [eLinkSmart Heavy Duty Smart Padlock (keypad)](https://www.amazon.com/dp/B0CXSH6LHD?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 438 | 80 |  |
@@ -89,7 +89,7 @@ Review: https://themisreviews.com/bluetooth-padlocks.html#B0CCXR9ZVN
 
 Heavy Duty Smart Padlock with Key, Code and RFID, Weatherproof, Biometric
 
-Price $55.99, 4.1 stars from 277 Amazon reviews, score 86. 50+ bought in past month.
+Price $53.19, 4.1 stars from 277 Amazon reviews, score 86. 50+ bought in past month.
 
 Every unlock method in one gate lock.
 
@@ -97,7 +97,7 @@ Pros:
 
 - Fingerprint, code, RFID, and key
 - Weatherproof
-- $55.99
+- $53.19
 
 Cons:
 
@@ -301,6 +301,7 @@ Most warn you well before and charge over USB. Many also have a key or jump-star
 
 ## What changed
 
+- 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon. New Best Budget: Pothunder Heavy Duty Smart Padlock.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon. All picks kept. Prices, ratings and reviews re-checked; no listing changed price, and the ABUS Everox One is still in stock from ABUS.
