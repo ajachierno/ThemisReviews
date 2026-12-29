@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-28",
- "updated": "2026-12-28",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -32,8 +32,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $11.69, rated 4.4 stars from 283 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the THIRDREALITY Zigbee smart plug (power monitoring) at $11.69, rated 4.4 stars from 283 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -61,8 +61,8 @@
     "name": "Philips Hue Smart Plug (2-pack)",
     "price": 74.99,
     "rating": 4.7,
-    "reviews_count": 5425,
-    "reason": "The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+    "reviews_count": 5436,
+    "reason": "The plug for Hue households, with 5,436 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
     "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
    }
   ],
@@ -97,7 +97,7 @@
    "asin": "B08CRYGLGN",
    "name": "Philips Hue Smart Plug (2-pack)",
    "price": 74.99,
-   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,425 reviews, $74.99.",
+   "why": "Highest score (72) among Philips Hue picks: 4.7 stars from 5,436 reviews, $74.99.",
    "amazon_url": "https://www.amazon.com/dp/B08CRYGLGN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -235,7 +235,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "Two outlets, each with its own control and energy readings, and the broadest hub list here.",
    "pros": [
     "Two independently controlled outlets",
@@ -269,9 +269,9 @@
    "model": "Zigbee smart plug",
    "price": 32.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 718,
-   "score": 82,
+   "rating": 4.5,
+   "reviews_count": 721,
+   "score": 83,
    "awards": [],
    "works_with": [
     "Apple Home",
@@ -284,11 +284,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A solid energy-monitoring plug for homes already running an Aqara hub.",
    "pros": [
     "Energy monitoring and overload protection",
-    "718 reviews, 1K+ bought in the past month",
+    "721 reviews, 500+ bought in the past month",
     "Works with Apple Home, Alexa, and Google through the Aqara hub"
    ],
    "cons": [
@@ -368,7 +368,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 208,
+   "reviews_count": 210,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -419,7 +419,7 @@
    "price": 74.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 5425,
+   "reviews_count": 5436,
    "score": 72,
    "awards": [
     "Best for Hue Homes"
@@ -437,10 +437,10 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
-   "verdict": "The plug for Hue households, with 5,425 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "The plug for Hue households, with 5,436 reviews. Works over Bluetooth without a bridge, or Zigbee with one.",
    "pros": [
-    "4.7 stars from 5,425 reviews",
+    "4.7 stars from 5,436 reviews",
     "Works with Alexa, Google, and Apple Home through the Hue Bridge",
     "Bluetooth control without a bridge"
    ],
@@ -511,6 +511,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

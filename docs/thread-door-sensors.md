@@ -23,8 +23,8 @@ We pulled the door and window sensors on Amazon whose listings name Thread and s
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 164 | 78 | Best Budget |
 | 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.2 | 159 | 74 | Best Overall |
-| 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1186 | 70 |  |
-| 4 | [arre Contact Sensor (Matter over Thread)](https://www.amazon.com/dp/B0DR3C9D17?tag=themisreviews-20&linkCode=ll1) | $29.99 | 2.9 | 21 | 51 |  |
+| 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1187 | 70 |  |
+| 4 | [arre Contact Sensor (Matter over Thread)](https://www.amazon.com/dp/B0DR3C9D17?tag=themisreviews-20&linkCode=ll1) | $29.99 | 2.8 | 22 | 50 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/thread-door-sensors.html#B0BZSY26WP
 
 Aqara Door and Window Sensor P2, Contact Sensor with Remote Alarm
 
-Price $29.99, 3.6 stars from 1186 Amazon reviews, score 70. 500+ bought in past month.
+Price $29.99, 3.6 stars from 1187 Amazon reviews, score 70. 500+ bought in past month.
 
 Aqara's Thread sensor, which needs no Aqara hub.
 
@@ -95,7 +95,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - $29.99
-- 1,186 reviews
+- 1,187 reviews
 - No Aqara hub needed
 
 Cons:
@@ -113,7 +113,7 @@ Review: https://themisreviews.com/thread-door-sensors.html#B0BTL8B72D
 
 arre Contact Sensor, Matter over Thread, Works with Apple Home, Google Home and SmartThings
 
-Price $29.99, 2.9 stars from 21 Amazon reviews, score 51.
+Price $29.99, 2.8 stars from 22 Amazon reviews, score 50.
 
 A Matter-certified contact sensor from a smaller brand.
 
@@ -127,8 +127,8 @@ Pros:
 
 Cons:
 
-- 2.9 stars
-- Only 21 reviews
+- 2.8 stars
+- Only 22 reviews
 - $29.99
 
 Specs: type: Contact sensor; sensing: Open and closed; power: Not stated in bullets; extras: Matter certified

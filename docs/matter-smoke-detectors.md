@@ -14,7 +14,7 @@ Our top pick is the Heiman S1-TM at $42.73, rated 4.1 stars from 32 Amazon revie
 
 - Best Overall: [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1), $42.73, 4.1 stars (32 reviews). A Matter smoke alarm that doubles as a temperature and humidity sensor.
 - Best Budget: [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1), $37.99, 3.6 stars (102 reviews). The basic Heiman Matter smoke alarm, which can also trigger lights or cut power in a fire.
-- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $43.31, 3.8 stars (32 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
+- Best CO Alarm: [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1), $43.31, 3.7 stars (33 reviews). A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
 
 Matter smoke alarms are brand new, so this list is short. We scored the ones on Amazon on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ Matter smoke alarms are brand new, so this list is short. We scored the ones on 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $43.31 | 3.8 | 32 | 74 | Best CO Alarm |
+| 1 | [Heiman C1-M CO alarm](https://www.amazon.com/dp/B0G135MZJY?tag=themisreviews-20&linkCode=ll1) | $43.31 | 3.7 | 33 | 73 | Best CO Alarm |
 | 2 | [Heiman S1-TM](https://www.amazon.com/dp/B0GV4CWB6D?tag=themisreviews-20&linkCode=ll1) | $42.73 | 4.1 | 32 | 69 | Best Overall |
 | 3 | [Heiman Matter smoke detector](https://www.amazon.com/dp/B0FVSVNJBY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.6 | 102 | 62 | Best Budget |
 
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Heiman Smart Carbon Monoxide Detectors, Matter Over Thread CO Alarm, C1-M
 
-Price $43.31, 3.8 stars from 32 Amazon reviews, score 74. 200+ bought in past month.
+Price $43.31, 3.7 stars from 33 Amazon reviews, score 73. 200+ bought in past month.
 
 A dedicated Matter CO alarm for near furnaces, water heaters, and garages.
 
@@ -47,7 +47,7 @@ Pros:
 Cons:
 
 - CO only
-- 3.8 stars from 32 reviews
+- 3.7 stars from 33 reviews
 - Needs a Thread border router
 
 Specs: detects: Carbon monoxide; power: CR123A, up to 10 years; cert: UL 2034 5th Ed.; extras: Figaro TGS5141 sensor

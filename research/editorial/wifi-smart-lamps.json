@@ -91,7 +91,7 @@
       "pros": [
         "Matter and SmartThings",
         "Tunable white for daily use",
-        "10K+ bought in the past month"
+        "7K+ bought in the past month"
       ],
       "cons": [
         "$169.99",
@@ -133,7 +133,7 @@
       ],
       "cons": [
         "$169.99",
-        "Only 826 reviews",
+        "Only 842 reviews",
         "Takes more floor space"
       ]
     },
@@ -170,7 +170,7 @@
         "Matter"
       ],
       "cons": [
-        "Only 525 reviews",
+        "Only 528 reviews",
         "$129.99",
         "Decor light more than reading light"
       ]
@@ -208,7 +208,7 @@
         "$84.99"
       ],
       "cons": [
-        "Only 273 reviews",
+        "Only 283 reviews",
         "4.5 stars",
         "Corner use only"
       ]
@@ -236,7 +236,7 @@
       },
       "verdict": "The best-selling color corner lamp, for mood lighting behind a TV or desk.",
       "pros": [
-        "12,605 reviews",
+        "12,710 reviews",
         "$79.99",
         "Music sync"
       ],
@@ -271,7 +271,7 @@
       "pros": [
         "$49.99",
         "Anti-tip base",
-        "1,280 reviews"
+        "1,281 reviews"
       ],
       "cons": [
         "Brightness isn't in the bullets",
@@ -343,7 +343,7 @@
       ],
       "cons": [
         "Brightness isn't in the bullets",
-        "Only 441 reviews",
+        "Only 445 reviews",
         "Sold by a third party"
       ]
     },
@@ -379,6 +379,43 @@
         "800 lm",
         "4.1 stars",
         "Surplife app"
+      ]
+    },
+    {
+      "asin": "B0FQ5GBZZ6",
+      "brand": "SwitchBot",
+      "model": "Smart Floor Lamp (RGBICWW)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "SwitchBot app",
+      "specs": {
+        "style": "Corner pole, stands or lies flat",
+        "brightness": "1,200 lm",
+        "color": "RGBICWW + 2,700K–6,500K",
+        "extras": "Music sync, 26 dynamic presets"
+      },
+      "features": {
+        "matter": true,
+        "bright": true,
+        "white": true,
+        "ic": true
+      },
+      "verdict": "A Matter corner lamp with separate warm and cool white LEDs that can also lie flat as an indirect light.",
+      "pros": [
+        "Matter with no hub, per the listing",
+        "Separate warm and cool white LEDs, up to 1,200 lm",
+        "1,109 reviews"
+      ],
+      "cons": [
+        "4.1 stars",
+        "$69.99"
       ]
     }
   ],

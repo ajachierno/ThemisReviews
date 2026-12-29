@@ -2,7 +2,7 @@
 
 In-wall Zigbee switches for SmartThings, Echo, Hubitat, and Home Assistant.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Zigbee; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-switches.html  
 Data (JSON): https://themisreviews.com/zigbee-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-switches.csv
 
 ## Quick answer
 
-Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 70 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the MOES Zigbee touch switch (no neutral) at $29.99, rated 4.3 stars from 70 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (70 reviews). A glass touch switch that installs with or without a neutral. Its 3-way is done by linking two smart switches in the app, not by wiring.
 - Best Budget: [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1), $24.99, 3.7 stars (97 reviews). A no-neutral rocker that pairs with standard Zigbee 3.0 hubs such as SmartThings and Hubitat. Single-pole only.
@@ -24,12 +24,12 @@ We pulled the in-wall Zigbee switches selling on Amazon, checked each listing, a
 | 1 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 80 | 84 |  |
 | 2 | [MOES Zigbee touch switch (no neutral)](https://www.amazon.com/dp/B08X3JJD3Z?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 70 | 80 | Best Overall |
 | 3 | [Martin Jerry RP-ZB-S01](https://www.amazon.com/dp/B0F6T5JCZL?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.7 | 97 | 78 | Best Budget |
-| 4 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 534 | 77 |  |
+| 4 | [Aqara Smart Light Switch (no neutral, single rocker)](https://www.amazon.com/dp/B081ZQWX1F?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 535 | 77 |  |
 | 5 | [SONOFF ZBM5-1C-120W](https://www.amazon.com/dp/B0DNHLKWYV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.7 | 67 | 75 |  |
-| 6 | [MOES Zigbee 3-way, 1 gang](https://www.amazon.com/dp/B0D4DGJ32V?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.9 | 58 | 74 |  |
-| 7 | [MOES Zigbee 1 gang (neutral)](https://www.amazon.com/dp/B0CTZRTS12?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.1 | 79 | 70 |  |
-| 8 | [Aqara Smart Light Switch (neutral, double rocker)](https://www.amazon.com/dp/B081ZRBPLC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 157 | 68 |  |
-| 9 | [Aqara Smart Light Switch (neutral, single rocker)](https://www.amazon.com/dp/B081ZRND3K?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 272 | 67 |  |
+| 6 | [MOES Zigbee 3-way, 1 gang](https://www.amazon.com/dp/B0D4DGJ32V?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.8 | 59 | 74 |  |
+| 7 | [MOES Zigbee 1 gang (neutral)](https://www.amazon.com/dp/B0CTZRTS12?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.1 | 79 | 70 |  |
+| 8 | [Aqara Smart Light Switch (neutral, double rocker)](https://www.amazon.com/dp/B081ZRBPLC?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 159 | 68 |  |
+| 9 | [Aqara Smart Light Switch (neutral, single rocker)](https://www.amazon.com/dp/B081ZRND3K?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.1 | 273 | 67 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0F6T5JCZL
 
 Aqara Smart Light Switch (No Neutral, Single Rocker), Requires AQARA HUB
 
-Price $39.99, 4.2 stars from 534 Amazon reviews, score 77. 300+ bought in past month.
+Price $39.99, 4.3 stars from 535 Amazon reviews, score 77. 200+ bought in past month.
 
 A switch for older boxes without a neutral, with the most reviews on this list. It's built around Aqara's hub and app.
 
@@ -131,7 +131,7 @@ Works with: Apple Home, Google Home, Amazon Alexa, SmartThings
 Pros:
 
 - Installs without a neutral wire
-- 534 reviews and 300+ bought in the past month
+- 535 reviews and 200+ bought in the past month
 - Works with Apple Home, Google, Alexa, and SmartThings through the Aqara hub
 - Cuts power if it overheats
 
@@ -177,7 +177,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0DNHLKWYV
 
 MOES Zigbee 3 Way Light Switch 1 Gang, Need Neutral Wire & MOES Zigbee Hub
 
-Price $19.99, 3.9 stars from 58 Amazon reviews, score 74. 50+ bought in past month.
+Price $19.99, 3.8 stars from 59 Amazon reviews, score 74. 50+ bought in past month.
 
 A cheap switch that handles 3-way properly and works locally with Home Assistant through Zigbee2MQTT.
 
@@ -204,9 +204,9 @@ Review: https://themisreviews.com/zigbee-switches.html#B0D4DGJ32V
 
 ### 7. MOES Zigbee 1 gang (neutral)
 
-MOES Zigbee Smart Switch 1 Gang, Need MOES Zigbee Hub & Neutral Wire, White
+MOES Zigbee Smart Switch 2 Gang, Need MOES Zigbee Hub & Neutral Wire, White
 
-Price $25.99, 4.1 stars from 79 Amazon reviews, score 70.
+Price $23.99, 4.1 stars from 79 Amazon reviews, score 70.
 
 An inexpensive glass touch switch that also extends your Zigbee mesh. Works locally with Home Assistant.
 
@@ -233,7 +233,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B0CTZRTS12
 
 Aqara Zigbee Smart Light Switch (with Neutral, Double Rocker)
 
-Price $39.99, 4.4 stars from 157 Amazon reviews, score 68.
+Price $39.99, 4.4 stars from 159 Amazon reviews, score 68.
 
 Two independent switches in one gang, for a box where you want separate control of a light and a fan, or two lights.
 
@@ -261,7 +261,7 @@ Review: https://themisreviews.com/zigbee-switches.html#B081ZRBPLC
 
 Aqara Zigbee Smart Light Switch (with Neutral, Single Rocker)
 
-Price $35.99, 4.1 stars from 272 Amazon reviews, score 67. 200+ bought in past month.
+Price $35.99, 4.1 stars from 273 Amazon reviews, score 67. 100+ bought in past month.
 
 The neutral-wire version of Aqara's single switch. Pick it over the no-neutral model when you have a neutral, since it's a little cheaper.
 
@@ -270,7 +270,7 @@ Works with: Apple Home, Google Home, Amazon Alexa
 Pros:
 
 - Cheaper than the no-neutral version
-- 272 reviews
+- 273 reviews
 - Apple Home, Google, and Alexa through the Aqara hub
 - Overheat protection
 
@@ -309,6 +309,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

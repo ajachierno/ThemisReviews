@@ -14,7 +14,7 @@ Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rate
 
 - Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,420 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 - Best Budget: [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (38 reviews). A 30 A relay that learns several remotes, with the longest listed range of the three.
-- Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (535 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
+- Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (541 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
 
 We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V rating at 30 A, and scored them on rating, review volume, and features: an outdoor-rated box, remotes in the box, and switchable operating modes. 240 V work belongs with a licensed electrician or under your local code.
 
@@ -23,7 +23,7 @@ We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V ra
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2420 | 87 | Best Overall |
-| 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 535 | 84 | Best Outdoor |
+| 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 541 | 84 | Best Outdoor |
 | 3 | [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 38 | 69 | Best Budget |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -57,7 +57,7 @@ Review: https://themisreviews.com/rf-240v-relays.html#B098RSF6X3
 
 DieseRC IP65 Waterproof Wireless Remote Control Switch, 30A, AC 110V 240V
 
-Price $19.99, 4.2 stars from 535 Amazon reviews, score 84.
+Price $19.99, 4.2 stars from 541 Amazon reviews, score 84.
 
 The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
 

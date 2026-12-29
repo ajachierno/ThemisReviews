@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 710 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 712 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (710 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
-- Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (4,005 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
-- Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (255 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
+- Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (712 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
+- Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (4,009 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
+- Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $69.99, 4.5 stars (263 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
 - Best Matter Pick: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (102 reviews). A Matter opener that presses a spare remote instead of wiring to the motor, so brand lock-in doesn't matter.
 
 We pulled the best-selling smart garage door controllers on Amazon and scored them on rating, review volume, and features: door position sensors, Apple Home support, and Matter. Matter models here use Wi-Fi, so they belong on this page too.
@@ -23,16 +23,16 @@ We pulled the best-selling smart garage door controllers on Amazon and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 710 | 87 | Best Overall |
-| 2 | [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 255 | 85 | Best for Apple Home |
-| 3 | [meross MSG100HK](https://www.amazon.com/dp/B084Z5QZR2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 6810 | 84 |  |
+| 1 | [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 712 | 87 | Best Overall |
+| 2 | [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.5 | 263 | 86 | Best for Apple Home |
+| 3 | [meross MSG100HK](https://www.amazon.com/dp/B084Z5QZR2?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.3 | 6830 | 84 |  |
 | 4 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 102 | 83 | Best Matter Pick |
-| 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $61.00 | 4.3 | 61170 | 82 |  |
-| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $49.35 | 4.7 | 263 | 81 |  |
-| 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 4005 | 79 | Best Budget |
-| 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $28.79 | 4.4 | 5924 | 78 |  |
+| 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $61.73 | 4.3 | 61248 | 82 |  |
+| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $49.35 | 4.7 | 285 | 81 |  |
+| 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 4009 | 79 | Best Budget |
+| 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 5932 | 78 |  |
 | 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 90 | 74 |  |
-| 10 | [AGSHOME Smart Wi-Fi Garage Door Opener](https://www.amazon.com/dp/B07TCW1WJ1?tag=themisreviews-20&linkCode=ll1) | $23.59 | 4.3 | 1374 | 69 |  |
+| 10 | [AGSHOME Smart Wi-Fi Garage Door Opener](https://www.amazon.com/dp/B07TCW1WJ1?tag=themisreviews-20&linkCode=ll1) | $23.59 | 4.3 | 1378 | 69 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 meross Smart Garage Door Opener Remote with External Antenna
 
-Price $69.99, 4.1 stars from 710 Amazon reviews, score 87. 500+ bought in past month.
+Price $69.99, 4.1 stars from 712 Amazon reviews, score 87. 500+ bought in past month.
 
 One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
 
@@ -68,7 +68,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08JYSXXSK
 
 meross Smart Garage Door Opener Remote, Apple HomeKit Support, MSG150HK
 
-Price $69.99, 4.4 stars from 255 Amazon reviews, score 85. 1K+ bought in past month.
+Price $69.99, 4.5 stars from 263 Amazon reviews, score 86. 1K+ bought in past month.
 
 A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
 
@@ -84,7 +84,7 @@ Cons:
 
 - Chamberlain, LiftMaster, and Craftsman openers only
 - $69.99
-- Only 255 reviews
+- Only 263 reviews
 
 Specs: sensor: No wired sensor needed; openers: Chamberlain, LiftMaster, Craftsman only; doors: 1; app: meross
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0FMXX1W7D
 
 meross Smart Garage Door Opener Remote Work with HomeKit, Alexa and Google
 
-Price $49.99, 4.3 stars from 6810 Amazon reviews, score 84.
+Price $42.48, 4.3 stars from 6830 Amazon reviews, score 84.
 
 Built for Apple homes: native HomeKit, a wired sensor, and wide opener support.
 
@@ -106,7 +106,7 @@ Pros:
 - Apple HomeKit, Alexa, and Google
 - Wired sensor for accurate status
 - Security+ 1.0 and 2.0 openers
-- 6,810 reviews, sold by Amazon
+- 6,830 reviews, sold by Amazon
 
 Cons:
 
@@ -150,13 +150,13 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0FX4G3ML2
 
 CHAMBERLAIN Smart Garage Control - Wireless Garage Hub and Sensor with Wifi & Bluetooth - Smartphone Controlled, myQ-G0401-ES, White
 
-Price $61.00, 4.3 stars from 61170 Amazon reviews, score 82. 8K+ bought in past month.
+Price $61.73, 4.3 stars from 61248 Amazon reviews, score 82. 8K+ bought in past month.
 
 The most popular smart garage controller by far, and the one Amazon Key in-garage delivery is built around.
 
 Pros:
 
-- 61,170 reviews, 8K+ bought in the past month
+- 61,248 reviews, 8K+ bought in the past month
 - Wireless door sensor, no wiring to the opener
 - Amazon Key in-garage delivery
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08GD3D9YJ
 
 Genie Aladdin Connect Smart Garage Door Controller, Single Door Kit ALKT2-R
 
-Price $49.35, 4.7 stars from 263 Amazon reviews, score 81. 8K+ bought in past month.
+Price $49.35, 4.7 stars from 285 Amazon reviews, score 81. 4K+ bought in past month.
 
 Genie's universal kit, with Alexa, Ring, and Amazon Key support and no monthly fee.
 
@@ -187,11 +187,11 @@ Pros:
 - 4.7 stars
 - Works with Alexa, Ring, and Amazon Key
 - No monthly fees
-- 8K+ bought in the past month
+- 4K+ bought in the past month
 
 Cons:
 
-- Only 263 reviews
+- Only 285 reviews
 - Single door
 - Google and Apple Home aren't named
 - Sold by a third-party seller, not Amazon or Genie, at our latest check
@@ -205,7 +205,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0GV57H4YQ
 
 Smart Wi-Fi Garage Door Opener Remote Controller, Alexa, Google Home, Siri, Door Left Open Alert
 
-Price $34.99, 4.5 stars from 4005 Amazon reviews, score 79. 1K+ bought in past month.
+Price $34.99, 4.5 stars from 4009 Amazon reviews, score 79. 1K+ bought in past month.
 
 A highly rated, cheap controller with voice control and auto-close and no monthly fees.
 
@@ -216,7 +216,7 @@ Pros:
 - 4.5 stars from 3,993 reviews
 - Alexa, Google, and Siri
 - Auto-close and scheduling with no fees
-- 2K+ bought in the past month
+- 1K+ bought in the past month
 
 Cons:
 
@@ -233,16 +233,16 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B07TZJYSR7
 
 meross Smart WiFi Garage Door Opener Remote Work with Alexa and Google
 
-Price $28.79, 4.4 stars from 5924 Amazon reviews, score 78.
+Price $31.99, 4.4 stars from 5932 Amazon reviews, score 78.
 
-The non-HomeKit meross MSG100: the same wired-sensor controller as the HK model for about $21 less, with Alexa, Google, and SmartThings.
+The non-HomeKit meross MSG100: the same wired-sensor controller as the HK model for about $10 less, with Alexa, Google, and SmartThings.
 
 Works with: Amazon Alexa, Google Home, SmartThings
 
 Pros:
 
-- $28.79, sold by Meross
-- 4.4 stars from 5,924 reviews
+- $31.99, sold by Meross
+- 4.4 stars from 5,932 reviews
 - Works with Security+ 1.0 and 2.0 openers, with an adapter if needed
 
 Cons:
@@ -288,7 +288,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0FF4VHCJV
 
 AGSHOME Smart Wi-Fi Garage Door Opener Remote, APP Control, Compatible with Alexa, Google Assistant, No Hub Needed with Smartphone Control
 
-Price $23.59, 4.3 stars from 1374 Amazon reviews, score 69. 50+ bought in past month.
+Price $23.59, 4.3 stars from 1378 Amazon reviews, score 69. 100+ bought in past month.
 
 Among the cheapest picks here, running on the Smart Life app with Alexa, Google, and SmartThings.
 
@@ -298,7 +298,7 @@ Pros:
 
 - $23.59
 - Alexa, Google, and SmartThings
-- 1,374 reviews
+- 1,378 reviews
 
 Cons:
 

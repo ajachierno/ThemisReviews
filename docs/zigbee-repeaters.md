@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aeotec Range Extender Zi - Zigbee Network Extender - Improves Range and Stability of Zigbee Network
 
-Price $29.49, 4.5 stars from 190 Amazon reviews, score 90. 400+ bought in past month.
+Price $29.49, 4.5 stars from 190 Amazon reviews, score 90. 300+ bought in past month.
 
 The simplest fix for Zigbee dead spots.
 
@@ -44,7 +44,7 @@ Pros:
 
 - Purpose-built repeater
 - 4.5 stars
-- 400+ bought in the past month
+- 300+ bought in the past month
 
 Cons:
 
@@ -115,7 +115,7 @@ Review: https://themisreviews.com/zigbee-repeaters.html#B0G4VZB6NC
 
 THIRDREALITY Multi-Function Night Light, Zigbee Repeater with Motion Sensor and RGB Light
 
-Price $20.99, 4.3 stars from 262 Amazon reviews, score 82. 500+ bought in past month.
+Price $20.99, 4.3 stars from 262 Amazon reviews, score 82. 400+ bought in past month.
 
 Three devices in one plug: night light, motion sensor, and repeater.
 

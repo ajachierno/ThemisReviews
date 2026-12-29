@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,720 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,720 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
-- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,205 reviews). A cheap starter alarm for apartments, with 4,205 reviews.
-- Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (32 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
+- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,210 reviews). A cheap starter alarm for apartments, with 4,210 reviews.
+- Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.2 stars (33 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
 - Skip: ADT Blu Starter Kit. Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.
 
 We pulled the DIY home security kits on Amazon and scored them on rating, review volume, and features: optional professional monitoring, cellular backup, and smart home support.
@@ -24,10 +24,10 @@ We pulled the DIY home security kits on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $167.99 | 4.5 | 2720 | 90 | Best Overall |
-| 2 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4205 | 82 | Best Budget |
-| 3 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
-| 4 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 936 | 75 |  |
-| 5 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 32 | 75 | Best With 4G Backup |
+| 2 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4210 | 82 | Best Budget |
+| 3 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.2 | 33 | 77 | Best With 4G Backup |
+| 4 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1236 | 76 |  |
+| 5 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 939 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -63,16 +63,16 @@ Review: https://themisreviews.com/wifi-security-systems.html#B07C38HT49
 
 WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors
 
-Price $59.99, 4.2 stars from 4205 Amazon reviews, score 82. 200+ bought in past month.
+Price $59.99, 4.2 stars from 4210 Amazon reviews, score 82. 200+ bought in past month.
 
-A cheap starter alarm for apartments, with 4,205 reviews.
+A cheap starter alarm for apartments, with 4,210 reviews.
 
 Works with: Amazon Alexa, Google Home
 
 Pros:
 
 - $59.99
-- 4,205 reviews
+- 4,210 reviews
 - Add water, motion, and doorbell sensors later
 
 Cons:
@@ -86,11 +86,38 @@ Specs: kit: 8 pieces with door sensors; monitoring: App alerts, no monthly fees;
 Buy on Amazon: https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B08LKXCL65
 
-### 3. eufy 5-Piece Home Alarm Kit
+### 3. LWOHSI PG108 (Best With 4G Backup)
+
+LWOHSI PG108 Home Alarm System, Wi-Fi + 4G GSM DIY Alarm Kit with App Alerts, Door/Window Sensor and Remote
+
+Price $139.99, 4.2 stars from 33 Amazon reviews, score 77.
+
+A Wi-Fi plus 4G panel that can text and call up to five numbers.
+
+Works with: Amazon Alexa, Google Home
+
+Pros:
+
+- Calls 5 numbers, texts 2
+- Wi-Fi and 4G
+- Alexa and Google
+
+Cons:
+
+- 4.2 stars
+- 4G needs your own SIM
+- Lesser-known brand
+
+Specs: kit: Panel, door and motion sensors; monitoring: App push, SMS, and phone calls; backup: 4G GSM (your SIM)
+
+Buy on Amazon: https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-security-systems.html#B0D3LC2HNV
+
+### 4. eufy 5-Piece Home Alarm Kit
 
 eufy Security 5-Piece Home Alarm Kit, Home Security System
 
-Price $259.99, 4.3 stars from 1233 Amazon reviews, score 76.
+Price $259.99, 4.3 stars from 1236 Amazon reviews, score 76.
 
 A no-fee alarm that fits best if you already have eufy cameras.
 
@@ -98,7 +125,7 @@ Pros:
 
 - No monthly fees
 - Installs in minutes
-- 1,233 reviews
+- 1,236 reviews
 
 Cons:
 
@@ -111,11 +138,11 @@ Specs: kit: 5 pieces incl. keypad, entry and motion sensors; monitoring: App ale
 Buy on Amazon: https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B083KC44TG
 
-### 4. tolviviov 15-Piece Wi-Fi Alarm Kit
+### 5. tolviviov 15-Piece Wi-Fi Alarm Kit
 
 15-Piece WiFi Home Security System, DIY Wireless Alarm Kit, No Subscription
 
-Price $114.99, 4.2 stars from 936 Amazon reviews, score 75. 100+ bought in past month.
+Price $114.99, 4.2 stars from 939 Amazon reviews, score 75. 50+ bought in past month.
 
 Fifteen pieces and a loud siren for $114.99, with no monthly fees.
 
@@ -138,38 +165,11 @@ Specs: kit: 15 pieces with 120 dB siren; monitoring: App alerts, no monthly fees
 Buy on Amazon: https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-security-systems.html#B0CZLL7BPT
 
-### 5. LWOHSI PG108 (Best With 4G Backup)
-
-LWOHSI PG108 Home Alarm System, Wi-Fi + 4G GSM DIY Alarm Kit with App Alerts, Door/Window Sensor and Remote
-
-Price $139.99, 4.1 stars from 32 Amazon reviews, score 75.
-
-A Wi-Fi plus 4G panel that can text and call up to five numbers.
-
-Works with: Amazon Alexa, Google Home
-
-Pros:
-
-- Calls 5 numbers, texts 2
-- Wi-Fi and 4G
-- Alexa and Google
-
-Cons:
-
-- 4.1 stars
-- 4G needs your own SIM
-- Lesser-known brand
-
-Specs: kit: Panel, door and motion sensors; monitoring: App push, SMS, and phone calls; backup: 4G GSM (your SIM)
-
-Buy on Amazon: https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-security-systems.html#B0D3LC2HNV
-
 ## Listing to avoid
 
 ### ADT Blu Starter Kit
 
-ADT Blu Home Security System Starter Kit, DIY Home Alarm System, ADT+ App
+ADT Blu Home Security System Starter Kit, DIY Home Alarm, Plan Required
 
 Why we flag it: Paid plan required
 
@@ -177,7 +177,7 @@ Unlike every other kit here, this one needs a monitoring plan to work, and it's 
 
 - Title: "DIY Wireless Alarm, Plan Required."
 - Bullet: "30 Days Free Monitoring with paid subscription."
-- 3.6 stars from 56 reviews.
+- 3.7 stars from 57 reviews.
 
 Amazon listing: https://www.amazon.com/dp/B0GQNT6SD7?tag=themisreviews-20&linkCode=ll1
 

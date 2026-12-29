@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-29",
-  "lead": "Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 323 Amazon reviews (prices checked Dec 29, 2026).",
+  "lead": "Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 331 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Aqara Smart Thermostat W200",
     "price": 159.99,
     "rating": 4.2,
-    "reviews_count": 323,
+    "reviews_count": 331,
     "reason": "A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.",
     "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "meross Matter baseboard thermostat",
     "price": 65.99,
     "rating": 4.3,
-    "reviews_count": 162,
+    "reviews_count": 164,
     "reason": "A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.",
     "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -60,9 +60,9 @@
     "label": "Most Capable",
     "asin": "B0D5BGST5N",
     "name": "Google Nest Learning Thermostat (4th gen)",
-    "price": 219.99,
+    "price": 229.99,
     "rating": 4.4,
-    "reviews_count": 2782,
+    "reviews_count": 2813,
     "reason": "Nest's flagship, with a room sensor in the box and Matter for every platform.",
     "amazon_url": "https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1"
    }
@@ -75,7 +75,7 @@
    "asin": "B0G25F5XC1",
    "name": "Aqara Smart Thermostat W200",
    "price": 159.99,
-   "why": "Highest score on the page (85): 4.2 stars from 323 reviews, $159.99.",
+   "why": "Highest score on the page (85): 4.2 stars from 331 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,15 +83,15 @@
    "asin": "B0FCY3Z1S5",
    "name": "meross Matter baseboard thermostat",
    "price": 65.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 162 reviews, $65.99.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 164 reviews, $65.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Most Capable",
    "asin": "B0D5BGST5N",
    "name": "Google Nest Learning Thermostat (4th gen)",
-   "price": 219.99,
-   "why": "Most of this page's scored features: 4.4 stars from 2,782 reviews, $219.99.",
+   "price": 229.99,
+   "why": "Most of this page's scored features: 4.4 stars from 2,813 reviews, $229.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,7 +106,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 323,
+   "reviews_count": 331,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -160,10 +160,10 @@
    "name": "Google Nest Learning Thermostat (4th gen) + Nest Temperature Sensor (2nd gen) - Silver",
    "brand": "Google",
    "model": "Nest Learning Thermostat (4th gen)",
-   "price": 219.99,
+   "price": 229.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 2782,
+   "reviews_count": 2813,
    "score": 80,
    "awards": [
     "Most Capable"
@@ -183,15 +183,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "Nest's flagship, with a room sensor in the box and Matter for every platform.",
    "pros": [
     "Temperature sensor included",
     "Matter support, works with Siri and Alexa",
-    "4.4 stars, 3K+ bought in the past month"
+    "4.4 stars, 2K+ bought in the past month"
    ],
    "cons": [
-    "$219.99",
+    "$229.99",
     "Learning features work best in the Google Home app",
     "Check C-wire needs"
    ],
@@ -219,7 +219,7 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 162,
+   "reviews_count": 164,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -247,7 +247,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 162 reviews",
+    "Only 164 reviews",
     "Only for line-voltage heaters",
     "One heater circuit per thermostat"
    ],
@@ -275,7 +275,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 29962,
+   "reviews_count": 30034,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -296,7 +296,7 @@
    "bought_last_month": "1K+ bought in past month",
    "verdict": "The best-selling smart thermostat on Amazon, and it reaches every platform through Matter.",
    "pros": [
-    "29,962 reviews",
+    "30,034 reviews",
     "Matter support",
     "Energy Star",
     "Sold by Amazon"
@@ -323,14 +323,68 @@
   },
   {
    "rank": 5,
+   "asin": "B0DSGGCGG4",
+   "name": "Honeywell Home X2S Smart Wi-Fi Thermostat, White",
+   "brand": "Honeywell Home",
+   "model": "X2S",
+   "price": 61.9,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 160,
+   "score": 67,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.",
+   "pros": [
+    "$61.90",
+    "Matter plus Apple Home, Alexa, and Google",
+    "4.2 stars"
+   ],
+   "cons": [
+    "Only 160 reviews",
+    "Sold by a third-party seller",
+    "Not for electric baseboard heat"
+   ],
+   "specs": {
+    "radio": "Wi-Fi",
+    "system_type": "24 V (not baseboard)",
+    "c_wire": "Listed",
+    "extras": "Energy Star"
+   },
+   "features": {
+    "sensors": false,
+    "thread": false,
+    "line_voltage": false
+   },
+   "image": "https://m.media-amazon.com/images/I/614xEHmc7gL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-thermostats.html#B0DSGGCGG4"
+  },
+  {
+   "rank": 6,
    "asin": "B0GQCTS6PH",
    "name": "Honeywell Home X7B Smart Wi-Fi Programmable Thermostat",
    "brand": "Honeywell Home",
    "model": "X7B",
-   "price": 145.0,
+   "price": 145.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 88,
+   "reviews_count": 90,
    "score": 67,
    "awards": [],
    "works_with": [
@@ -356,8 +410,8 @@
     "300+ bought in the past month"
    ],
    "cons": [
-    "4.2 stars from 88 reviews",
-    "$145.00",
+    "4.2 stars from 90 reviews",
+    "$145.99",
     "Sold by a third-party seller"
    ],
    "specs": {
@@ -376,60 +430,6 @@
    "page_url": "https://themisreviews.com/matter-thermostats.html#B0GQCTS6PH"
   },
   {
-   "rank": 6,
-   "asin": "B0DSGGCGG4",
-   "name": "Honeywell Home X2S Smart Wi-Fi Thermostat, White",
-   "brand": "Honeywell Home",
-   "model": "X2S",
-   "price": 61.96,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 156,
-   "score": 66,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.",
-   "pros": [
-    "$61.96",
-    "Matter plus Apple Home, Alexa, and Google",
-    "4.2 stars"
-   ],
-   "cons": [
-    "Only 156 reviews",
-    "Sold by a third-party seller",
-    "Not for electric baseboard heat"
-   ],
-   "specs": {
-    "radio": "Wi-Fi",
-    "system_type": "24 V (not baseboard)",
-    "c_wire": "Listed",
-    "extras": "Energy Star"
-   },
-   "features": {
-    "sensors": false,
-    "thread": false,
-    "line_voltage": false
-   },
-   "image": "https://m.media-amazon.com/images/I/614xEHmc7gL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-thermostats.html#B0DSGGCGG4"
-  },
-  {
    "rank": 7,
    "asin": "B0D8SW5B2G",
    "name": "meross Matter Smart Thermostat for Home, Programmble WiFi Thermostat",
@@ -438,7 +438,7 @@
    "price": 55.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 830,
+   "reviews_count": 850,
    "score": 65,
    "awards": [],
    "works_with": [
@@ -461,7 +461,7 @@
    "pros": [
     "$55.99",
     "Apple Home, Alexa, Google, and SmartThings",
-    "830 reviews"
+    "850 reviews"
    ],
    "cons": [
     "3.9 stars",

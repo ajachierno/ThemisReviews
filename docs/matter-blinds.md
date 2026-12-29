@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Blind Tilt Motorized Blinds Kit with Hub Mini Matter, Solar Powered, Alexa, Google Home, Siri
 
-Price $179.99, 4.6 stars from 86 Amazon reviews, score 81. 200+ bought in past month.
+Price $179.99, 4.6 stars from 86 Amazon reviews, score 81. 100+ bought in past month.
 
 Three tilt motors and the Matter hub they need, in one box.
 
@@ -102,7 +102,7 @@ Pros:
 
 Cons:
 
-- $219.95
+- $199.99
 - Only 48 reviews
 - Power source isn't in the bullets
 
