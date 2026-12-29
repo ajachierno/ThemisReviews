@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-28",
- "updated": "2026-12-28",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $22.99, rated 4.4 stars from 60 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $24.99, rated 4.4 stars from 61 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FX7FXQGB",
     "name": "AKAMATIS Presence Sensor v2.2",
-    "price": 22.99,
+    "price": 24.99,
     "rating": 4.4,
-    "reviews_count": 60,
+    "reviews_count": 61,
     "reason": "A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.",
     "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
    },
@@ -64,8 +64,8 @@
    "label": "Best Overall",
    "asin": "B0FX7FXQGB",
    "name": "AKAMATIS Presence Sensor v2.2",
-   "price": 22.99,
-   "why": "Highest score on the page (84): 4.4 stars from 60 reviews, $22.99.",
+   "price": 24.99,
+   "why": "Highest score on the page (84): 4.4 stars from 61 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -85,10 +85,10 @@
    "name": "AKAMATIS Human Presence Sensor v2.2 for Home Assistant, mmWave Radar, Wi-Fi, External Antenna, LD2410B",
    "brand": "AKAMATIS",
    "model": "Presence Sensor v2.2",
-   "price": 22.99,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 60,
+   "reviews_count": 61,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -125,7 +125,7 @@
     "local": true,
     "consumer": true
    },
-   "image": "https://m.media-amazon.com/images/I/51S9FE1+csL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/319lnEhVA4L._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0FX7FXQGB"
   },
@@ -188,7 +188,7 @@
    "price": 26.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 207,
+   "reviews_count": 209,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -206,7 +206,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
    "pros": [
     "Matter over Wi-Fi with local control",
@@ -346,7 +346,7 @@
    "price": 27.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 274,
+   "reviews_count": 276,
    "score": 76,
    "awards": [],
    "works_with": [
@@ -403,6 +403,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

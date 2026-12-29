@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-27",
- "updated": "2026-12-27",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-27",
-  "lead": "Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.4 stars from 31 Amazon reviews (prices checked Dec 27, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.4 stars from 31 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -53,7 +53,7 @@
     "name": "THIRDREALITY Smart Night Light-T",
     "price": 21.99,
     "rating": 3.6,
-    "reviews_count": 58,
+    "reviews_count": 59,
     "reason": "A night light that also works as a motion sensor and Thread repeater.",
     "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Aqara Presence Sensor FP300",
     "price": 49.99,
     "rating": 3.7,
-    "reviews_count": 1148,
+    "reviews_count": 1155,
     "reason": "Knows you're still in the room, not just that you walked in, without a power cord.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,7 +84,7 @@
    "asin": "B0GS5F4V6R",
    "name": "THIRDREALITY Smart Night Light-T",
    "price": 21.99,
-   "why": "Highest score (72) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 58 reviews, $21.99.",
+   "why": "Highest score (72) among the cheapest third of picks (up to $25.99 each): 3.6 stars from 59 reviews, $21.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (83): 3.7 stars from 1,148 reviews, $49.99.",
+   "why": "Highest score of the picks that fit this award (83): 3.7 stars from 1,155 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.7,
-   "reviews_count": 1148,
+   "reviews_count": 1155,
    "score": 83,
    "awards": [
     "Best Presence Sensor"
@@ -127,12 +127,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "Knows you're still in the room, not just that you walked in, without a power cord.",
    "pros": [
     "mmWave presence plus PIR",
     "Battery powered",
-    "3K+ bought in the past month"
+    "2K+ bought in the past month"
    ],
    "cons": [
     "3.7 stars",
@@ -386,7 +386,7 @@
    "price": 21.99,
    "currency": "USD",
    "rating": 3.6,
-   "reviews_count": 58,
+   "reviews_count": 59,
    "score": 72,
    "awards": [
     "Best Budget"
@@ -415,7 +415,7 @@
    ],
    "cons": [
     "3.6 stars",
-    "Only 58 reviews",
+    "Only 59 reviews",
     "Placement limited to outlets"
    ],
    "specs": {
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-27",
    "notes": [

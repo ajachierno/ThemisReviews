@@ -2,7 +2,7 @@
 
 Alarm kits with sensors, keypads, and sirens you install yourself, ranked from live Amazon data.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Security systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-security-systems.html  
 Data (JSON): https://themisreviews.com/wifi-security-systems.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-security-systems.csv
 
 ## Quick answer
 
-Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,720 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the SimpliSafe 8-Piece System at $167.99, rated 4.5 stars from 2,720 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1), $167.99, 4.5 stars (2,720 reviews). A cheaper whole-home kit that works with Alexa and Google, with no contract.
-- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,202 reviews). A cheap starter alarm for apartments, with 4,202 reviews.
+- Best Budget: [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1), $59.99, 4.2 stars (4,205 reviews). A cheap starter alarm for apartments, with 4,205 reviews.
 - Best With 4G Backup: [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (32 reviews). A Wi-Fi plus 4G panel that can text and call up to five numbers.
 - Skip: ADT Blu Starter Kit. Unlike every other kit here, this one needs a monitoring plan to work, and it's the lowest-rated alarm we found.
 
@@ -24,7 +24,7 @@ We pulled the DIY home security kits on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SimpliSafe 8-Piece System](https://www.amazon.com/dp/B07C38HT49?tag=themisreviews-20&linkCode=ll1) | $167.99 | 4.5 | 2720 | 90 | Best Overall |
-| 2 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4202 | 82 | Best Budget |
+| 2 | [tolviviov 8-Piece Door Alarm Kit](https://www.amazon.com/dp/B08LKXCL65?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.2 | 4205 | 82 | Best Budget |
 | 3 | [eufy 5-Piece Home Alarm Kit](https://www.amazon.com/dp/B083KC44TG?tag=themisreviews-20&linkCode=ll1) | $259.99 | 4.3 | 1233 | 76 |  |
 | 4 | [tolviviov 15-Piece Wi-Fi Alarm Kit](https://www.amazon.com/dp/B0CZLL7BPT?tag=themisreviews-20&linkCode=ll1) | $114.99 | 4.2 | 936 | 75 |  |
 | 5 | [LWOHSI PG108](https://www.amazon.com/dp/B0D3LC2HNV?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 32 | 75 | Best With 4G Backup |
@@ -63,16 +63,16 @@ Review: https://themisreviews.com/wifi-security-systems.html#B07C38HT49
 
 WiFi Door Alarm System, 8-Piece DIY Wireless Alarm Kit with Door Sensors
 
-Price $59.99, 4.2 stars from 4202 Amazon reviews, score 82. 200+ bought in past month.
+Price $59.99, 4.2 stars from 4205 Amazon reviews, score 82. 200+ bought in past month.
 
-A cheap starter alarm for apartments, with 4,202 reviews.
+A cheap starter alarm for apartments, with 4,205 reviews.
 
 Works with: Amazon Alexa, Google Home
 
 Pros:
 
 - $59.99
-- 4,202 reviews
+- 4,205 reviews
 - Add water, motion, and doorbell sensors later
 
 Cons:
@@ -197,6 +197,7 @@ The base station's siren still works. Some systems include a cellular backup tha
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Dropped Ring Alarm 14-Piece Kit.

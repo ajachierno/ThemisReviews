@@ -2,7 +2,7 @@
 
 The speakers, routers, hubs, and USB sticks that put Thread devices on your network.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Thread; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Thread; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-border-routers.html  
 Data (JSON): https://themisreviews.com/thread-border-routers.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/thread-border-routers.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,805 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,812 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $159.99, 4.1 stars (1,805 reviews). A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
-- Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,148 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
+- Best Overall: [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1), $159.99, 4.1 stars (1,812 reviews). A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
+- Best Budget: [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,150 reviews). The cheapest standalone Thread border router here, and it plugs into any USB port.
 - Best Standalone Hub: [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (475 reviews). A smaller Aqara hub that's a Thread border router, Matter controller, and Matter bridge, with an IR blaster and PoE.
-- Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.4 stars (865 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
+- Best for Home Assistant: [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1), $42.90, 4.4 stars (869 reviews). A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
 
 We pulled the Thread border routers selling on Amazon, including mesh routers and hubs that have one built in, and scored them on rating, review volume, and features. You may already own one; the guide below explains how to check.
 
@@ -23,12 +23,12 @@ We pulled the Thread border routers selling on Amazon, including mesh routers an
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.1 | 1805 | 92 | Best Overall |
+| 1 | [Aqara Hub M3](https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.1 | 1812 | 92 | Best Overall |
 | 2 | [Aqara Hub M200](https://www.amazon.com/dp/B0FLXXF4YW?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 475 | 92 | Best Standalone Hub |
 | 3 | [eero 6+](https://www.amazon.com/dp/B08ZK39NSL?tag=themisreviews-20&linkCode=ll1) | $94.99 | 4.4 | 10678 | 87 |  |
 | 4 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1895 | 86 |  |
-| 5 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1148 | 85 | Best Budget |
-| 6 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.4 | 865 | 78 | Best for Home Assistant |
+| 5 | [Aqara Hub M100](https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1150 | 85 | Best Budget |
+| 6 | [SONOFF Dongle Max (Dongle-M)](https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1) | $42.90 | 4.4 | 869 | 78 | Best for Home Assistant |
 | 7 | [SONOFF Dongle Plus MG24](https://www.amazon.com/dp/B0FMJD288B?tag=themisreviews-20&linkCode=ll1) | $35.90 | 4.6 | 924 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Home Hub M3 for Advanced Automation, Matter Controller, IR
 
-Price $159.99, 4.1 stars from 1805 Amazon reviews, score 92. 1K+ bought in past month.
+Price $159.99, 4.1 stars from 1812 Amazon reviews, score 92. 500+ bought in past month.
 
 A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.
 
@@ -48,7 +48,7 @@ Pros:
 - Supports 127 Thread devices, per the listing
 - Ethernet with PoE or dual-band Wi-Fi
 - IR blaster
-- 1,805 reviews
+- 1,812 reviews
 
 Cons:
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0BCR7M9KX
 
 Aqara Smart Hub M100 for Home Automation, Matter Controller, Wi-Fi
 
-Price $49.99, 3.8 stars from 1148 Amazon reviews, score 85. 500+ bought in past month.
+Price $49.99, 3.8 stars from 1150 Amazon reviews, score 85. 500+ bought in past month.
 
 The cheapest standalone Thread border router here, and it plugs into any USB port.
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/thread-border-routers.html#B0DWK8318H
 
 SONOFF Zigbee/Thread PoE Dongle Max (Dongle-M)
 
-Price $42.90, 4.4 stars from 865 Amazon reviews, score 78. 1K+ bought in past month.
+Price $42.90, 4.4 stars from 869 Amazon reviews, score 78. 1K+ bought in past month.
 
 A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.
 
@@ -241,6 +241,7 @@ They're supposed to, and it's getting better, but mixing ecosystems can still cr
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

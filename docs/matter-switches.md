@@ -2,7 +2,7 @@
 
 Switches that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-switches.html  
 Data (JSON): https://themisreviews.com/matter-switches.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-switches.csv
 
 ## Quick answer
 
-Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 646 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Tapo S515 at $15.99, rated 4.4 stars from 646 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $15.99, 4.4 stars (646 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 - Best Budget: [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (634 reviews). One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
@@ -25,7 +25,7 @@ We pulled the Matter light switches selling on Amazon and scored them on rating,
 | 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 646 | 88 | Best Overall |
 | 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 80 | 84 |  |
 | 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 93 | 72 |  |
-| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $21.51 | 4.6 | 1241 | 71 |  |
+| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $21.52 | 4.6 | 1241 | 71 |  |
 | 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 634 | 71 | Best Budget |
 | 6 | [Leviton D315S-1RW](https://www.amazon.com/dp/B0GR1TR26Y?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 323 | 71 |  |
 | 7 | [Tapo S505 (2-pack)](https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1) | $21.59 | 4.5 | 967 | 70 |  |
@@ -123,7 +123,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DCK65T2Y
 
 Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire
 
-Price $21.51, 4.6 stars from 1241 Amazon reviews, score 71. 500+ bought in past month.
+Price $21.52, 4.6 stars from 1241 Amazon reviews, score 71. 500+ bought in past month.
 
 Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
 
@@ -186,7 +186,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 5K+ bought in the past month
+- 4K+ bought in the past month
 - Works with Alexa, Google, Apple Home, SmartThings, and Home Assistant
 - Decora styling from a major electrical brand
 - Sold by Amazon
@@ -359,6 +359,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. All 10 picks kept. Prices and ratings re-checked: the Enbrighten Matter switch slipped from 3.9 to 3.7 stars (22 reviews) and the Leviton D315S-1RW passed 320 reviews.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

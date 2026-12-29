@@ -2,7 +2,7 @@
 
 Thread contact sensors that work through Matter with every major smart home system, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Thread; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Thread; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-door-sensors.html  
 Data (JSON): https://themisreviews.com/thread-door-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/thread-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Eve Door & Window (Matter) at $40.99, rated 4.2 stars from 157 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Eve Door & Window (Matter) at $40.99, rated 4.2 stars from 159 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $40.99, 4.2 stars (157 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
+- Best Overall: [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1), $40.99, 4.2 stars (159 reviews). Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
 - Best Budget: [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1), $29.99, 3.3 stars (164 reviews). One sensor for doors, windows, and knocks or tilts on objects like a mailbox or safe.
 
 We pulled the door and window sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
@@ -22,8 +22,8 @@ We pulled the door and window sensors on Amazon whose listings name Thread and s
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara Multi-State Sensor P100](https://www.amazon.com/dp/B0G6ZH853W?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.3 | 164 | 78 | Best Budget |
-| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.2 | 157 | 74 | Best Overall |
-| 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1183 | 70 |  |
+| 2 | [Eve Door & Window (Matter)](https://www.amazon.com/dp/B0BZSY26WP?tag=themisreviews-20&linkCode=ll1) | $40.99 | 4.2 | 159 | 74 | Best Overall |
+| 3 | [Aqara Door and Window Sensor P2](https://www.amazon.com/dp/B0BTL8B72D?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.6 | 1186 | 70 |  |
 | 4 | [arre Contact Sensor (Matter over Thread)](https://www.amazon.com/dp/B0DR3C9D17?tag=themisreviews-20&linkCode=ll1) | $29.99 | 2.9 | 21 | 51 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -59,7 +59,7 @@ Review: https://themisreviews.com/thread-door-sensors.html#B0G6ZH853W
 
 Eve Door & Window (Matter) Smart Contact Sensor, Matter over Thread, Apple Home, Alexa, Google Home, SmartThings
 
-Price $40.99, 4.2 stars from 157 Amazon reviews, score 74. 200+ bought in past month.
+Price $40.99, 4.2 stars from 159 Amazon reviews, score 74. 200+ bought in past month.
 
 Eve's local-only Matter-over-Thread contact sensor, with no cloud account needed.
 
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/thread-door-sensors.html#B0BZSY26WP
 
 Aqara Door and Window Sensor P2, Contact Sensor with Remote Alarm
 
-Price $29.99, 3.6 stars from 1183 Amazon reviews, score 70. 500+ bought in past month.
+Price $29.99, 3.6 stars from 1186 Amazon reviews, score 70. 500+ bought in past month.
 
 Aqara's Thread sensor, which needs no Aqara hub.
 
@@ -95,7 +95,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - $29.99
-- 1,183 reviews
+- 1,186 reviews
 - No Aqara hub needed
 
 Cons:
@@ -156,6 +156,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

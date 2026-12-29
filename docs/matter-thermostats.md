@@ -2,7 +2,7 @@
 
 Thermostats that work with every major smart home platform.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Matter; product type: Thermostats. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-thermostats.html  
 Data (JSON): https://themisreviews.com/matter-thermostats.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-thermostats.csv
 
 ## Quick answer
 
-Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 322 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 323 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1), $159.99, 4.2 stars (322 reviews). A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.
-- Best Budget: [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1), $65.99, 4.3 stars (161 reviews). A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.
+- Best Overall: [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1), $159.99, 4.2 stars (323 reviews). A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.
+- Best Budget: [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1), $65.99, 4.3 stars (162 reviews). A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.
 - Most Capable: [Google Nest Learning Thermostat (4th gen)](https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1), $219.99, 4.4 stars (2,782 reviews). Nest's flagship, with a room sensor in the box and Matter for every platform.
 
 We pulled the Matter smart thermostats selling on Amazon and scored them on rating, review volume, and features. Matter thermostats can be controlled from Apple Home, Google Home, Alexa, SmartThings, and Home Assistant at once.
@@ -22,13 +22,13 @@ We pulled the Matter smart thermostats selling on Amazon and scored them on rati
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.2 | 322 | 85 | Best Overall |
+| 1 | [Aqara Smart Thermostat W200](https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.2 | 323 | 85 | Best Overall |
 | 2 | [Google Nest Learning Thermostat (4th gen)](https://www.amazon.com/dp/B0D5BGST5N?tag=themisreviews-20&linkCode=ll1) | $219.99 | 4.4 | 2782 | 80 | Most Capable |
-| 3 | [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1) | $65.99 | 4.3 | 161 | 76 | Best Budget |
+| 3 | [meross Matter baseboard thermostat](https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1) | $65.99 | 4.3 | 162 | 76 | Best Budget |
 | 4 | [Google Nest Thermostat](https://www.amazon.com/dp/B08HRWWCTR?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 29962 | 67 |  |
-| 5 | [Honeywell Home X7B](https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1) | $142.99 | 4.2 | 88 | 67 |  |
-| 6 | [Honeywell Home X2S](https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1) | $61.97 | 4.2 | 156 | 66 |  |
-| 7 | [meross Matter smart thermostat](https://www.amazon.com/dp/B0D8SW5B2G?tag=themisreviews-20&linkCode=ll1) | $58.99 | 3.9 | 830 | 65 |  |
+| 5 | [Honeywell Home X7B](https://www.amazon.com/dp/B0GQCTS6PH?tag=themisreviews-20&linkCode=ll1) | $145.00 | 4.2 | 88 | 67 |  |
+| 6 | [Honeywell Home X2S](https://www.amazon.com/dp/B0DSGGCGG4?tag=themisreviews-20&linkCode=ll1) | $61.96 | 4.2 | 156 | 66 |  |
+| 7 | [meross Matter smart thermostat](https://www.amazon.com/dp/B0D8SW5B2G?tag=themisreviews-20&linkCode=ll1) | $55.99 | 3.9 | 830 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Smart Thermostat W200 with Apple Adaptive Temperature
 
-Price $159.99, 4.2 stars from 322 Amazon reviews, score 85. 3K+ bought in past month.
+Price $159.99, 4.2 stars from 323 Amazon reviews, score 85. 2K+ bought in past month.
 
 A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.
 
@@ -47,7 +47,7 @@ Pros:
 - Matter over Thread
 - Supports Apple Adaptive Temperature
 - Works with Home Assistant, SmartThings, Alexa, and Google
-- 3K+ bought in the past month
+- 2K+ bought in the past month
 
 Cons:
 
@@ -91,7 +91,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B0D5BGST5N
 
 meross Matter Smart Thermostat for Electric Baseboard Heaters
 
-Price $65.99, 4.3 stars from 161 Amazon reviews, score 76. 500+ bought in past month.
+Price $65.99, 4.3 stars from 162 Amazon reviews, score 76. 500+ bought in past month.
 
 A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- Only 161 reviews
+- Only 162 reviews
 - Only for line-voltage heaters
 - One heater circuit per thermostat
 
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B08HRWWCTR
 
 Honeywell Home X7B Smart Wi-Fi Programmable Thermostat
 
-Price $142.99, 4.2 stars from 88 Amazon reviews, score 67. 300+ bought in past month.
+Price $145.00, 4.2 stars from 88 Amazon reviews, score 67. 300+ bought in past month.
 
 Honeywell's higher-end Matter thermostat. Newer, with mixed reviews.
 
@@ -161,7 +161,7 @@ Pros:
 Cons:
 
 - 4.2 stars from 88 reviews
-- $142.99
+- $145.00
 - Sold by a third-party seller
 
 Specs: radio: Wi-Fi; system type: 24 V (not baseboard); c wire: Listed; extras: Energy Star
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B0GQCTS6PH
 
 Honeywell Home X2S Smart Wi-Fi Thermostat, White
 
-Price $61.97, 4.2 stars from 156 Amazon reviews, score 66. 1K+ bought in past month.
+Price $61.96, 4.2 stars from 156 Amazon reviews, score 66. 1K+ bought in past month.
 
 A cheap Honeywell thermostat with Matter, Apple Home, Alexa, and Google.
 
@@ -181,7 +181,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $61.97
+- $61.96
 - Matter plus Apple Home, Alexa, and Google
 - 4.2 stars
 
@@ -200,7 +200,7 @@ Review: https://themisreviews.com/matter-thermostats.html#B0DSGGCGG4
 
 meross Matter Smart Thermostat for Home, Programmble WiFi Thermostat
 
-Price $58.99, 3.9 stars from 830 Amazon reviews, score 65. 300+ bought in past month.
+Price $55.99, 3.9 stars from 830 Amazon reviews, score 65. 300+ bought in past month.
 
 The cheapest Matter thermostat here, working with Apple Home, Alexa, Google, and SmartThings.
 
@@ -208,7 +208,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- $58.99
+- $55.99
 - Apple Home, Alexa, Google, and SmartThings
 - 830 reviews
 
@@ -239,6 +239,7 @@ If some rooms run hotter or colder than where the thermostat hangs, yes. Remote 
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

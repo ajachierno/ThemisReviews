@@ -2,7 +2,7 @@
 
 Cheap Zigbee leak sensors, many with built-in alarms, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-leak-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-leak-sensors.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/zigbee-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 535 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 535 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (535 reviews). SmartThings' official leak sensor, with temperature monitoring and the best rating here.
 - Best Budget: [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.2 stars (51 reviews). ThirdReality's newer, cheaper sensor with a 3-year battery.
 - Best with Alarm: [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1), $17.99, 4.2 stars (364 reviews). A leak sensor with its own 120 dB siren, so you hear it even with the internet down.
-- Best for SmartThings: [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1), $24.49, 4.5 stars (487 reviews). A well-rated Zigbee leak sensor with long battery life, and it catches drips.
+- Best for SmartThings: [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1), $24.99, 4.5 stars (487 reviews). A well-rated Zigbee leak sensor with long battery life, and it catches drips.
 
 We pulled the Zigbee water leak sensors selling on Amazon and scored them on rating, review volume, and features: built-in sirens, sensing cables, and open Zigbee 3.0 pairing.
 
@@ -24,7 +24,7 @@ We pulled the Zigbee water leak sensors selling on Amazon and scored them on rat
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 535 | 88 | Best Overall |
-| 2 | [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) | $24.49 | 4.5 | 487 | 87 | Best for SmartThings |
+| 2 | [SONOFF SNZB-05P](https://www.amazon.com/dp/B0DFVY6HS9?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.5 | 487 | 87 | Best for SmartThings |
 | 3 | [SONOFF SNZB-05P with cable](https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1) | $22.90 | 4.4 | 275 | 86 |  |
 | 4 | [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.2 | 364 | 85 | Best with Alarm |
 | 5 | [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.2 | 51 | 80 | Best Budget |
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/zigbee-leak-sensors.html#B095TR9NYR
 
 SONOFF SNZB-05P Zigbee Wireless Water Leak Sensor, 1 Pack
 
-Price $24.49, 4.5 stars from 487 Amazon reviews, score 87. 100+ bought in past month.
+Price $24.99, 4.5 stars from 487 Amazon reviews, score 87. 100+ bought in past month.
 
 A well-rated Zigbee leak sensor with long battery life, and it catches drips.
 
@@ -272,6 +272,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

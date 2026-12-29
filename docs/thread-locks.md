@@ -2,7 +2,7 @@
 
 Smart locks that run on Thread for fast, low-power control through Matter, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Thread; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-locks.html  
 Data (JSON): https://themisreviews.com/thread-locks.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/thread-locks.csv
 
 ## Quick answer
 
-Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,420 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,423 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,420 reviews). A Thread lock with every unlock method and no separate bridge.
-- Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $269.99, 4.1 stars (538 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
+- Best Overall: [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (10,423 reviews). A Thread lock with every unlock method and no separate bridge.
+- Best Hands-Free: [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1), $269.99, 4.1 stars (542 reviews). Walk up with your iPhone or Apple Watch and it unlocks.
 - Best Retrofit: [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1), $199.00, 3.6 stars (107 reviews). Replaces only the bolt, so nothing changes on the outside of your door.
 
 We pulled the smart locks on Amazon whose listings name Thread and scored them on rating, review volume, and features.
@@ -22,14 +22,14 @@ We pulled the smart locks on Amazon whose listings name Thread and scored them o
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 10420 | 81 | Best Overall |
-| 2 | [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.1 | 538 | 79 | Best Hands-Free |
+| 1 | [ULTRALOQ Bolt SE](https://www.amazon.com/dp/B0FQC6VCDW?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 10423 | 81 | Best Overall |
+| 2 | [Aqara UWB Smart Lock U400](https://www.amazon.com/dp/B0FRS6T6HL?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.1 | 542 | 79 | Best Hands-Free |
 | 3 | [Philips Smart Lock (Matter over Thread)](https://www.amazon.com/dp/B0FXM1QCVT?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 53 | 77 |  |
 | 4 | [ULTRALOQ Bolt Mission (UWB)](https://www.amazon.com/dp/B0H1LG78QW?tag=themisreviews-20&linkCode=ll1) | $254.99 | 4.2 | 1374 | 74 |  |
 | 5 | [Kwikset Aura Reach](https://www.amazon.com/dp/B0G3CPVSZW?tag=themisreviews-20&linkCode=ll1) | $132.87 | 3.5 | 104 | 74 |  |
-| 6 | [Schlage Sense Pro (UWB)](https://www.amazon.com/dp/B0GZWVC674?tag=themisreviews-20&linkCode=ll1) | $330.00 | 3.4 | 79 | 72 |  |
+| 6 | [Schlage Sense Pro (UWB)](https://www.amazon.com/dp/B0GZWVC674?tag=themisreviews-20&linkCode=ll1) | $330.06 | 3.4 | 79 | 72 |  |
 | 7 | [Aqara Smart Lock with Handle U300](https://www.amazon.com/dp/B0FXWGYDQW?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.9 | 98 | 71 |  |
-| 8 | [Yale Smart Lock Deadbolt with Matter](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $159.00 | 3.6 | 333 | 69 |  |
+| 8 | [Yale Smart Lock Deadbolt with Matter](https://www.amazon.com/dp/B0BCGH7D8H?tag=themisreviews-20&linkCode=ll1) | $159.00 | 3.6 | 335 | 69 |  |
 | 9 | [Level Bolt](https://www.amazon.com/dp/B0F8RC3YRF?tag=themisreviews-20&linkCode=ll1) | $199.00 | 3.6 | 107 | 67 | Best Retrofit |
 | 10 | [Level Lock Pro](https://www.amazon.com/dp/B0FKLBYHD2?tag=themisreviews-20&linkCode=ll1) | $349.00 | 3.9 | 183 | 65 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 ULTRALOQ Bolt SE WiFi Smart Deadbolt Lock, Supports Matter, Remote Control
 
-Price $79.99, 4.3 stars from 10420 Amazon reviews, score 81. 2K+ bought in past month.
+Price $79.99, 4.3 stars from 10423 Amazon reviews, score 81. 1K+ bought in past month.
 
 A Thread lock with every unlock method and no separate bridge.
 
@@ -47,7 +47,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 10,420 reviews
+- 10,423 reviews
 - Fingerprint and keypad
 - $79.99
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/thread-locks.html#B0FQC6VCDW
 
 Aqara UWB Smart Lock U400, Keyless Entry Door Lock, Front Deadbolt, Black
 
-Price $269.99, 4.1 stars from 538 Amazon reviews, score 79. 3K+ bought in past month.
+Price $269.99, 4.1 stars from 542 Amazon reviews, score 79. 2K+ bought in past month.
 
 Walk up with your iPhone or Apple Watch and it unlocks.
 
@@ -76,7 +76,7 @@ Pros:
 
 - UWB hands-free unlock
 - Apple Home Key
-- 3K+ bought in the past month
+- 2K+ bought in the past month
 
 Cons:
 
@@ -174,7 +174,7 @@ Review: https://themisreviews.com/thread-locks.html#B0G3CPVSZW
 
 Schlage Sense Pro UWB Smart Deadbolt Lock, Hands-Free Unlock, Matte Black
 
-Price $330.00, 3.4 stars from 79 Amazon reviews, score 72. 500+ bought in past month.
+Price $330.06, 3.4 stars from 79 Amazon reviews, score 72. 500+ bought in past month.
 
 Schlage's hands-free lock for a sturdy front door.
 
@@ -188,7 +188,7 @@ Pros:
 
 Cons:
 
-- $330.00
+- $330.06
 - 3.4 stars
 - Needs a Thread hub
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/thread-locks.html#B0FXWGYDQW
 
 Yale Smart Lock Deadbolt with Google Matter, Keyless Entry, Matte Black
 
-Price $159.00, 3.6 stars from 333 Amazon reviews, score 69. 500+ bought in past month.
+Price $159.00, 3.6 stars from 335 Amazon reviews, score 69. 500+ bought in past month.
 
 Yale's Matter lock, built to slot into Google Home.
 
@@ -325,6 +325,7 @@ Look for encrypted radios (Z-Wave S2, Matter, Thread, or the maker's encrypted B
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon. Added Level Bolt. Added the Level Bolt back at $199.00 now that Level sells it on Amazon again; it had no buy box on December 22. The other nine locks stay, with prices unchanged. The Kwikset Aura Reach is now sold by Knox Gear, not Amazon, at the same $129.00.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

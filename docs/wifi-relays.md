@@ -2,7 +2,7 @@
 
 Shelly and other Wi-Fi relays for hidden smart switching, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Relays and modules. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-relays.html  
 Data (JSON): https://themisreviews.com/wifi-relays.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-relays.csv
 
 ## Quick answer
 
-Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,082 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,085 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,082 reviews). Two metered channels for two lights, shades, or appliances.
-- Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,286 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
+- Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,085 reviews). Two metered channels for two lights, shades, or appliances.
+- Best Budget: [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1), $14.90, 4.7 stars (1,291 reviews). A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
 - Best With Power Metering: [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1), $54.86, 4.6 stars (538 reviews). Two small metered relays to track what lights and gadgets use.
 - Best for Low-Voltage DIY: [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (1,606 reviews). An all-round Wi-Fi relay: 16 A dry contacts and Matter for under $25.
 
@@ -23,8 +23,8 @@ We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rati
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1082 | 90 | Best Overall |
-| 2 | [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.7 | 1286 | 85 | Best Budget |
+| 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1085 | 90 | Best Overall |
+| 2 | [SONOFF MINI-D (Matter)](https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1) | $14.90 | 4.7 | 1291 | 85 | Best Budget |
 | 3 | [Shelly 1 Gen3](https://www.amazon.com/dp/B0D8YPW46Y?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 1606 | 84 | Best for Low-Voltage DIY |
 | 4 | [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1) | $54.86 | 4.6 | 538 | 84 | Best With Power Metering |
 | 5 | [MHCOZY 4-channel Wi-Fi/RF/Bluetooth relay](https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1) | $21.90 | 4.5 | 362 | 83 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Shelly 2PM Gen4, Smart Relay Switch, WiFi, Matter & Zigbee, 2-Channel
 
-Price $38.99, 4.6 stars from 1082 Amazon reviews, score 90. 100+ bought in past month.
+Price $38.99, 4.6 stars from 1085 Amazon reviews, score 90. 100+ bought in past month.
 
 Two metered channels for two lights, shades, or appliances.
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-relays.html#B0DZJ1W814
 
 SONOFF MINI-D Wi-Fi Smart Switch with Matter, Dry Contact Output, AC or DC Input, Alexa and Google
 
-Price $14.90, 4.7 stars from 1286 Amazon reviews, score 85. 200+ bought in past month.
+Price $14.90, 4.7 stars from 1291 Amazon reviews, score 85. 200+ bought in past month.
 
 A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.
 
@@ -77,7 +77,7 @@ Pros:
 - Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant
 - Normally open and normally closed outputs
 - Takes AC or DC input
-- 4.7 stars from 1,286 reviews
+- 4.7 stars from 1,291 reviews
 
 Cons:
 
@@ -296,6 +296,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Multi-camera NVR systems that record 24/7 without a subscription, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-camera-systems.html  
 Data (JSON): https://themisreviews.com/wifi-camera-systems.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-camera-systems.csv
 
 ## Quick answer
 
-Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,069.99, rated 4.4 stars from 1,598 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,259.99, rated 4.4 stars from 1,598 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,069.99, 4.4 stars (1,598 reviews). A large-property system with room to double the cameras.
+- Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,259.99, 4.4 stars (1,598 reviews). A large-property system with room to double the cameras.
 - Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (575 reviews). Six pan-tilt cameras that follow people, for $349.99.
 - Best 4K: [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1), $889.99, 4.4 stars (919 reviews). Six 4K cameras for faces and plates at a distance.
 
@@ -22,14 +22,14 @@ We pulled the security camera systems on Amazon and scored them on rating, revie
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1) | $1,069.99 | 4.4 | 1598 | 95 | Best Overall |
+| 1 | [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1) | $1,259.99 | 4.4 | 1598 | 95 | Best Overall |
 | 2 | [Reolink RLK8-800B6 (8-channel, 6 x 4K)](https://www.amazon.com/dp/B07W4WBKKJ?tag=themisreviews-20&linkCode=ll1) | $889.99 | 4.4 | 919 | 95 | Best 4K |
 | 3 | [Reolink RLK8-410B6 (8-channel, 6 x 5MP)](https://www.amazon.com/dp/B07VPMX7Q5?tag=themisreviews-20&linkCode=ll1) | $599.99 | 4.5 | 615 | 89 |  |
 | 4 | [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.2 | 575 | 87 | Best Budget |
 | 5 | [Reolink RLK8-410B4 (8-channel, 4 x 5MP)](https://www.amazon.com/dp/B016UCNP3A?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.4 | 2904 | 82 |  |
 | 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $459.98 | 4.4 | 2813 | 82 |  |
 | 7 | [ANNKE Wireless 4K NVR System (4 dual-lens PT cameras)](https://www.amazon.com/dp/B0H6G9MT1M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.5 | 37 | 77 |  |
-| 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $479.99 | 4.3 | 2317 | 75 |  |
+| 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $599.99 | 4.3 | 2317 | 75 |  |
 | 9 | [Hiseeu 5MP Wi-Fi Camera System](https://www.amazon.com/dp/B07QM5996S?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.3 | 876 | 69 |  |
 | 10 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.2 | 4399 | 68 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 REOLINK 16CH 4K Security Bullet Camera System with 4TB HDD RLK16-800B8
 
-Price $1,069.99, 4.4 stars from 1598 Amazon reviews, score 95. 400+ bought in past month.
+Price $1,259.99, 4.4 stars from 1598 Amazon reviews, score 95. 300+ bought in past month.
 
 A large-property system with room to double the cameras.
 
@@ -53,7 +53,7 @@ Pros:
 
 Cons:
 
-- $1,069.99
+- $1,259.99
 - Professional-scale install
 - 4.4 stars
 
@@ -224,7 +224,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B0H6G9MT1M
 
 Hiseeu Wireless Security Camera System, 4K NVR Kit with 12 5MP Cameras, 3TB HDD, 2.4/5 GHz Wi-Fi, IP66
 
-Price $479.99, 4.3 stars from 2317 Amazon reviews, score 75. 50+ bought in past month.
+Price $599.99, 4.3 stars from 2317 Amazon reviews, score 75. 50+ bought in past month.
 
 Twelve cameras for a big property on a budget.
 
@@ -311,6 +311,7 @@ Many NVR systems support RTSP streams, and Reolink has an official Home Assistan
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Sensors that alert your phone when the mail arrives, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Mailbox sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mailbox-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-mailbox-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-mailbox-sensors.csv
 
 ## Quick answer
 
-Our top pick is the X-Sense Smart Mailbox Alarm at $29.99, rated 4.3 stars from 1,601 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the X-Sense Smart Mailbox Alarm at $29.99, rated 4.3 stars from 1,602 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,601 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
+- Best Overall: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,602 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
 - Best Long-Range: [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1), $36.99, 3.8 stars (54 reviews). A Tuya sensor that shares alerts with the whole family.
 
 We pulled the mailbox sensors on Amazon with app alerts and scored them on rating, review volume, and features: range, battery life, and smart home support.
@@ -21,7 +21,7 @@ We pulled the mailbox sensors on Amazon with app alerts and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1601 | 76 | Best Overall |
+| 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1602 | 76 | Best Overall |
 | 2 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 | Best Long-Range |
 | 3 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 62 | 61 |  |
 
@@ -31,13 +31,13 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 X-Sense Smart Mailbox Alarm for Delivered Mail, APP Alerts
 
-Price $29.99, 4.3 stars from 1601 Amazon reviews, score 76. 500+ bought in past month.
+Price $29.99, 4.3 stars from 1602 Amazon reviews, score 76. 500+ bought in past month.
 
 The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
 
 Pros:
 
-- 1,601 reviews
+- 1,602 reviews
 - Base station included
 - $29.99
 
@@ -118,6 +118,7 @@ Most do. The hub plugs in indoors and passes alerts to the app.
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Dropped Briidea WiFi Mailbox Alert with LoRa.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Dropped Bistee WiFi Mail Chime. New Best Overall: X-Sense Smart Mailbox Alarm. New Best Long-Range: Evernary Tuya Smart Mailbox Chime.

@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0B1QWVQPY
 
 GoveeLife H5901 Smart WiFi Sprinkler Timer with Gateway, 1 Water Outlet
 
-Price $59.99, 4.2 stars from 157 Amazon reviews, score 80. 300+ bought in past month.
+Price $59.99, 4.2 stars from 157 Amazon reviews, score 80. 200+ bought in past month.
 
 A weather-smart hose timer with brass fittings and long gateway range.
 
@@ -128,7 +128,7 @@ Pros:
 - Adjusts to rain, light, temperature, and humidity
 - Brass inlets, IP67
 - Gateway reaches 1,640 ft.
-- 300+ bought in the past month
+- 200+ bought in the past month
 
 Cons:
 

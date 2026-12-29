@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Smart bulbs",
- "data_captured": "2026-12-28",
- "updated": "2026-12-28",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.1 stars from 254 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.0 stars from 255 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DN63SFWL",
     "name": "Aqara LED Bulb T2",
     "price": 23.99,
-    "rating": 4.1,
-    "reviews_count": 254,
+    "rating": 4.0,
+    "reviews_count": 255,
     "reason": "A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
    },
@@ -85,7 +85,7 @@
    "asin": "B0DN63SFWL",
    "name": "Aqara LED Bulb T2",
    "price": 23.99,
-   "why": "Highest score on the page (92): 4.1 stars from 254 reviews, $23.99.",
+   "why": "Highest score on the page (91): 4.0 stars from 255 reviews, $23.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -123,9 +123,9 @@
    "model": "LED Bulb T2",
    "price": 23.99,
    "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 254,
-   "score": 92,
+   "rating": 4.0,
+   "reviews_count": 255,
+   "score": 91,
    "awards": [
     "Best Overall"
    ],
@@ -144,16 +144,16 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A bright 1,100 lm bulb that runs on Zigbee or Matter over Thread.",
    "pros": [
     "Zigbee or Matter over Thread",
     "1,100 lumens",
     "16 million colors",
-    "500+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
-    "4.1 stars",
+    "4.0 stars",
     "Zigbee mode features need an Aqara hub",
     "$23.99 for one"
    ],
@@ -624,6 +624,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

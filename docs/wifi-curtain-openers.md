@@ -2,7 +2,7 @@
 
 Curtain robots and motors you can control from your phone or voice, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Curtain motors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Curtain motors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-curtain-openers.html  
 Data (JSON): https://themisreviews.com/wifi-curtain-openers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-curtain-openers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Curtain Opener 2-pack with Hub Mini at $199.99, rated 4.4 stars from 61 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the SwitchBot Curtain Opener 2-pack with Hub Mini at $199.99, rated 4.4 stars from 64 Amazon reviews (prices checked Dec 29, 2026).
 
-- Best Overall: [SwitchBot Curtain Opener 2-pack with Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $199.99, 4.4 stars (61 reviews). Everything you need for one window, ready for Wi-Fi and voice.
+- Best Overall: [SwitchBot Curtain Opener 2-pack with Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $199.99, 4.4 stars (64 reviews). Everything you need for one window, ready for Wi-Fi and voice.
 - Best Budget: [SwitchBot Curtain Opener 2-pack with Remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1), $152.99, 4.0 stars (274 reviews). A pair with a remote, for split curtains.
 
 We pulled the smart curtain openers on Amazon and scored them on rating, review volume, and features: easy installation, voice control, and light-sensor or schedule automation.
@@ -21,7 +21,7 @@ We pulled the smart curtain openers on Amazon and scored them on rating, review 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Curtain Opener 2-pack with Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.4 | 61 | 90 | Best Overall |
+| 1 | [SwitchBot Curtain Opener 2-pack with Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.4 | 64 | 90 | Best Overall |
 | 2 | [SwitchBot Curtain Opener 2-pack with Remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $152.99 | 4.0 | 274 | 84 | Best Budget |
 | 3 | [SwitchBot Curtain Opener 3 (Rod, 2025)](https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 187 | 82 |  |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Automatic Curtain Opener 2-Pack with Hub Mini, Wi-Fi Remote Control, Alexa, Google Home, HomeKit
 
-Price $199.99, 4.4 stars from 61 Amazon reviews, score 90. 300+ bought in past month.
+Price $199.99, 4.4 stars from 64 Amazon reviews, score 90. 200+ bought in past month.
 
 Everything you need for one window, ready for Wi-Fi and voice.
 
@@ -46,7 +46,7 @@ Pros:
 Cons:
 
 - $199.99
-- Only 61 reviews
+- Only 64 reviews
 - Rod curtains only
 
 Specs: type: Rod robot; hub: Hub Mini included; load: Up to 15 kg / 33 lbs; extras: Silent mode under 25 dB, no tools
@@ -124,6 +124,7 @@ Bluetooth robots need the maker's hub for voice control and away-from-home contr
 
 ## What changed
 
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: New Best Budget: SwitchBot Curtain Opener 2-pack with Remote. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-16: Prices, ratings, and review counts refreshed from Amazon.

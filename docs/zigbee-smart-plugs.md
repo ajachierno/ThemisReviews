@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 THIRDREALITY Zigbee Smart Plug with Real-Time Power Monitoring, 15A, Zigbee Repeater
 
-Price $11.69, 4.4 stars from 283 Amazon reviews, score 95. 800+ bought in past month.
+Price $11.69, 4.4 stars from 283 Amazon reviews, score 95. 700+ bought in past month.
 
 The Zigbee plug to buy. Cheap, ETL certified, monitors power, and pairs directly with Echo devices that have a Zigbee hub.
 
@@ -48,7 +48,7 @@ Pros:
 - Real-time power monitoring
 - Pairs with Echo (4th gen), Echo Show 10, and other Zigbee hubs
 - Doesn't block the second outlet
-- 800+ bought in the past month
+- 700+ bought in the past month
 
 Cons:
 

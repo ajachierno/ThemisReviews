@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Air purifiers",
- "data_captured": "2026-12-28",
- "updated": "2026-12-28",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,38 +33,28 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the Levoit Core 400S-P at $189.96, rated 4.7 stars from 17,652 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the SwitchBot Air Purifier at $89.99, rated 4.5 stars from 772 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B08R794ZMX",
-    "name": "Levoit Core 400S-P",
-    "price": 189.96,
-    "rating": 4.7,
-    "reviews_count": 17652,
-    "reason": "A large-room Levoit that shows live PM2.5 readings and adjusts its fan speed to match.",
-    "amazon_url": "https://www.amazon.com/dp/B08R794ZMX?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B0D1QNCRFH",
-    "name": "GoveeLife Air Purifier (1162 sq. ft.)",
-    "price": 84.99,
-    "rating": 4.7,
-    "reviews_count": 653,
-    "reason": "Govee's bigger purifier adds Google and a 24 dB sleep mode.",
-    "amazon_url": "https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best for Apple Home",
     "asin": "B0DG5QLWP6",
     "name": "SwitchBot Air Purifier",
     "price": 89.99,
-    "rating": 4.4,
-    "reviews_count": 24,
+    "rating": 4.5,
+    "reviews_count": 772,
     "reason": "A Matter purifier that works natively with Apple Home, Alexa, and Google.",
     "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best Budget",
+    "asin": "B08FJ678YK",
+    "name": "Levoit Core 200S-P",
+    "price": 69.99,
+    "rating": 4.7,
+    "reviews_count": 36204,
+    "reason": "A small, quiet bedroom purifier with app and voice control.",
+    "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -72,33 +62,80 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B08R794ZMX",
-   "name": "Levoit Core 400S-P",
-   "price": 189.96,
-   "why": "Highest score on the page (89): 4.7 stars from 17,652 reviews, $189.96.",
-   "amazon_url": "https://www.amazon.com/dp/B08R794ZMX?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Budget",
-   "asin": "B0D1QNCRFH",
-   "name": "GoveeLife Air Purifier (1162 sq. ft.)",
-   "price": 84.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $84.99 each): 4.7 stars from 653 reviews, $84.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best for Apple Home",
    "asin": "B0DG5QLWP6",
    "name": "SwitchBot Air Purifier",
    "price": 89.99,
-   "why": "Highest score (83) among picks that work with Apple Home: 4.4 stars from 24 reviews, $89.99.",
+   "why": "Highest score on the page (96): 4.5 stars from 772 reviews, $89.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best Budget",
+   "asin": "B08FJ678YK",
+   "name": "Levoit Core 200S-P",
+   "price": 69.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $89.99 each): 4.7 stars from 36,204 reviews, $69.99.",
+   "amazon_url": "https://www.amazon.com/dp/B08FJ678YK?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Levoit (VeSync) purifiers have an official Home Assistant integration. Blueair's listings don't name a voice assistant in the bullets.",
  "products": [
   {
    "rank": 1,
+   "asin": "B0DG5QLWP6",
+   "name": "SwitchBot Air Purifier with Matter, Up to 3,620 sq ft, Washable Pre-Filter, Pet Mode, Alexa, HomeKit, Google Home",
+   "brand": "SwitchBot",
+   "model": "Air Purifier",
+   "price": 89.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 772,
+   "score": 96,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "400+ bought in past month",
+   "verdict": "A Matter purifier that works natively with Apple Home, Alexa, and Google.",
+   "pros": [
+    "Matter",
+    "20 dB",
+    "Washable pre-filter"
+   ],
+   "cons": [
+    "4.5 stars",
+    "Only 772 reviews",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specs": {
+    "coverage": "Up to 3,620 sq. ft.",
+    "filter": "HEPA, washable pre-filter",
+    "app": "SwitchBot"
+   },
+   "features": {
+    "voice": true,
+    "auto": true,
+    "matter": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61g96yVYRQL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0DG5QLWP6"
+  },
+  {
+   "rank": 2,
    "asin": "B08R794ZMX",
    "name": "Levoit Core 400S-P Smart Air Purifier, Up to 1,718 sq ft, 3-in-1 Filter, Auto Mode, Air Quality Monitor, White",
    "brand": "Levoit",
@@ -106,11 +143,9 @@
    "price": 189.96,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 17652,
+   "reviews_count": 17660,
    "score": 89,
-   "awards": [
-    "Best Overall"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -125,7 +160,7 @@
    "bought_last_month": "4K+ bought in past month",
    "verdict": "A large-room Levoit that shows live PM2.5 readings and adjusts its fan speed to match.",
    "pros": [
-    "4.7 stars from 17,652 reviews",
+    "4.7 stars from 17,660 reviews",
     "Laser dust sensor with a PM2.5 display",
     "Sleep mode down to 24 dB"
    ],
@@ -149,7 +184,7 @@
    "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B08R794ZMX"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "asin": "B0BNDM2RNG",
    "name": "LEVOIT Air Purifier for Home Pets Bedroom Washable Pre-Filter",
    "brand": "Levoit",
@@ -198,7 +233,7 @@
    "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0BNDM2RNG"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "asin": "B0CYHBHRHW",
    "name": "GoveeLife Smart Air Purifier for Home Large Rooms, Covers up to 1046 ft²",
    "brand": "GoveeLife",
@@ -245,19 +280,17 @@
    "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0CYHBHRHW"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "asin": "B0D1QNCRFH",
    "name": "GoveeLife Air Purifier for Home Large Room, Up to 1162ft², 360° Air Intake",
    "brand": "GoveeLife",
    "model": "Air Purifier (1162 sq. ft.)",
-   "price": 84.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 653,
+   "reviews_count": 654,
    "score": 89,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -276,8 +309,8 @@
     "1K+ bought in the past month"
    ],
    "cons": [
-    "$84.99",
-    "Only 653 reviews",
+    "$99.99",
+    "Only 654 reviews",
     "No Apple Home"
    ],
    "specs": {
@@ -293,61 +326,6 @@
    "image": "https://m.media-amazon.com/images/I/719A+1HWJOL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0D1QNCRFH?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0D1QNCRFH"
-  },
-  {
-   "rank": 5,
-   "asin": "B0DG5QLWP6",
-   "name": "SwitchBot Air Purifier with Matter, Up to 3,620 sq ft, Washable Pre-Filter, Pet Mode, Alexa, HomeKit, Google Home",
-   "brand": "SwitchBot",
-   "model": "Air Purifier",
-   "price": 89.99,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 24,
-   "score": 83,
-   "awards": [
-    "Best for Apple Home"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A Matter purifier that works natively with Apple Home, Alexa, and Google.",
-   "pros": [
-    "Matter",
-    "20 dB",
-    "Washable pre-filter"
-   ],
-   "cons": [
-    "4.4 stars",
-    "Only 24 reviews",
-    "2.4 GHz Wi-Fi"
-   ],
-   "specs": {
-    "coverage": "Up to 3,620 sq. ft.",
-    "filter": "HEPA, washable pre-filter",
-    "app": "SwitchBot"
-   },
-   "features": {
-    "voice": true,
-    "auto": true,
-    "matter": true
-   },
-   "image": "https://m.media-amazon.com/images/I/715IktE4VPL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-air-purifiers.html#B0DG5QLWP6"
   },
   {
    "rank": 6,
@@ -405,7 +383,9 @@
    "rating": 4.7,
    "reviews_count": 36204,
    "score": 80,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -597,6 +577,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "New Best Overall: SwitchBot Air Purifier.",
+    "New Best Budget: Levoit Core 200S-P.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

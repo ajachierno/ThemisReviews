@@ -2,7 +2,7 @@
 
 Ceiling fans with Wi-Fi built in, so you control the fan and light from your phone or voice, ranked.
 
-Data captured 2026-12-28 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Ceiling fans. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ceiling-fans.html  
 Data (JSON): https://themisreviews.com/wifi-ceiling-fans.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ceiling-fans.csv
 
 ## Quick answer
 
-Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 28, 2026).
+Our top pick is the Lumary Smart Wi-Fi Ceiling Fan (low profile) at $127.99, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Lumary Smart Wi-Fi Ceiling Fan (low profile)](https://www.amazon.com/dp/B0F1MVQ4HT?tag=themisreviews-20&linkCode=ll1), $127.99, 4.4 stars (214 reviews). A flush-mount Matter fan with a reversible DC motor.
 - Best for Apple Home: [Linkind Matter Smart Ceiling Fan 52 in.](https://www.amazon.com/dp/B0GR3WJL89?tag=themisreviews-20&linkCode=ll1), $139.99, 4.6 stars (48 reviews). A highly rated Matter fan, though new to the market.
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/wifi-ceiling-fans.html#B0F1MVQ4HT
 
 Linkind Matter 52" Smart Ceiling Fan with Lights and Remote, Black
 
-Price $139.99, 4.6 stars from 48 Amazon reviews, score 92. 100+ bought in past month.
+Price $139.99, 4.6 stars from 48 Amazon reviews, score 92. 50+ bought in past month.
 
 A highly rated Matter fan, though new to the market.
 
