@@ -49,7 +49,7 @@ PAGES = {
         500, WIFI_GUIDE),
     "z-wave-240v-relays": _p("240v-relays", "240-volt relays", "relay", "The Best Z-Wave 240V Relays",
         "Z-Wave switches whose listings give a 240 V rating, ranked from live Amazon data.",
-        "We pulled the Z-Wave relays and switches on Amazon whose listings give a 240 V rating, and scored them on rating, review volume, and features: Long Range, power metering, and a 40 A rating. Only two qualify today. 240 V work belongs with a licensed electrician or under your local code.",
+        "We pulled the Z-Wave relays and switches on Amazon whose listings give a 240 V rating, and scored them on rating, review volume, and features: Long Range, power metering, and a 40 A rating. Only one is in stock today. 240 V work belongs with a licensed electrician or under your local code.",
         100, ZWAVE_GUIDE),
     "rf-240v-relays": _p("240v-relays", "240-volt relays", "relay", "The Best 433 MHz 240V Remote Relays",
         "Key fob remote relays rated for 240 V pumps and motors, ranked.",

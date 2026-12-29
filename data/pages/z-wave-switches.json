@@ -9,7 +9,7 @@
     "reviews": 0.3,
     "features": 0.25
   },
-  "title": "The 10 Best Z-Wave Light Switches",
+  "title": "The Best Z-Wave Light Switches",
   "subtitle": "In-wall on/off switches for Z-Wave hubs, ranked from live Amazon data.",
   "intro": "We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each listing's specs, and scored them on rating, review volume, and the features that matter on a Z-Wave network: 800 Series Long Range radios, 3-way support without extra hardware, and S2 security. Dimmers get their own page.",
   "reviews_ceiling": 1500,
@@ -81,8 +81,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0GHZN4M22",
-      "why": "Highest score (88) among the cheapest third of picks (up to $39.99 each): 4.3 stars from 73 reviews, $39.99."
+      "asin": "B0FX3CTLW2",
+      "why": "Highest score (87) among the cheapest third of picks (up to $39.90 each): 4.0 stars from 105 reviews, $24.99."
     }
   ],
   "products": [
@@ -382,49 +382,6 @@
       "rating": 4.1,
       "reviews_count": 248,
       "bought": "50+ bought in past month"
-    },
-    {
-      "asin": "B0FB2VN95Q",
-      "brand": "Zooz",
-      "model": "ZEN75 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "style": "Paddle",
-        "three_way": "Existing 3-way switch",
-        "neutral": "Required",
-        "extras": "120-277 V, 1 HP motors"
-      },
-      "features": {
-        "long_range": true,
-        "direct_3way": true,
-        "scene_control": true,
-        "custom_led": true
-      },
-      "verdict": "A heavy-duty version of Zooz's on/off switch for big lighting loads, fans, pumps, and 277 V commercial circuits.",
-      "pros": [
-        "Up to 600 W of LED lighting and motors up to 1 HP",
-        "Runs on 120 to 277 V",
-        "Direct 3-way with a regular 3-way switch",
-        "Pigtails included",
-        "Scene control and adjustable LED"
-      ],
-      "cons": [
-        "One leg stays hot when off, so it isn't a disconnect for service work",
-        "Costs more than the ZEN76 for a typical light",
-        "Few reviews so far"
-      ],
-      "name": "Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required",
-      "image": "https://m.media-amazon.com/images/I/51zPYibu6SL._SX342_SY445_QL70_FMwebp_.jpg",
-      "price": 49.95,
-      "rating": 4.5,
-      "reviews_count": 18,
-      "bought": "100+ bought in past month"
     },
     {
       "asin": "B0FQPKFWNH",

@@ -6,15 +6,15 @@
  "slug": "z-wave-240v-relays",
  "title": "The Best Z-Wave 240V Relays",
  "subtitle": "Z-Wave switches whose listings give a 240 V rating, ranked from live Amazon data.",
- "intro": "We pulled the Z-Wave relays and switches on Amazon whose listings give a 240 V rating, and scored them on rating, review volume, and features: Long Range, power metering, and a 40 A rating. Only two qualify today. 240 V work belongs with a licensed electrician or under your local code.",
+ "intro": "We pulled the Z-Wave relays and switches on Amazon whose listings give a 240 V rating, and scored them on rating, review volume, and features: Long Range, power metering, and a 40 A rating. Only one is in stock today. 240 V work belongs with a licensed electrician or under your local code.",
  "protocol": {
   "slug": "z-wave",
   "name": "Z-Wave",
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "240-volt relays",
- "data_captured": "2026-12-28",
- "updated": "2026-12-19",
+ "data_captured": "2026-12-29",
+ "updated": "2026-12-29",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the Zooz ZEN78 800LR High Power Relay at $89.75, rated 4.8 stars from 9 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-29",
+  "lead": "Our top pick is the Zooz ZEN78 800LR High Power Relay at $89.75, rated 4.8 stars from 9 Amazon reviews (prices checked Dec 29, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -45,16 +45,6 @@
     "reviews_count": 9,
     "reason": "A 40 A Z-Wave relay for 240 V appliances such as pool pumps, mini-splits and EV chargers, with live power reports.",
     "amazon_url": "https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Budget",
-    "asin": "B0FB2VN95Q",
-    "name": "Zooz ZEN75 800LR Heavy Duty On/Off Switch",
-    "price": 49.95,
-    "rating": 4.5,
-    "reviews_count": 18,
-    "reason": "A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.",
-    "amazon_url": "https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -67,14 +57,6 @@
    "price": 89.75,
    "why": "Highest score on the page (83): 4.8 stars from 9 reviews, $89.75.",
    "amazon_url": "https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Budget",
-   "asin": "B0FB2VN95Q",
-   "name": "Zooz ZEN75 800LR Heavy Duty On/Off Switch",
-   "price": 49.95,
-   "why": "Highest score (67) among the cheapest third of picks (up to $49.95 each): 4.5 stars from 18 reviews, $49.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": null,
@@ -131,59 +113,6 @@
    "image": "https://m.media-amazon.com/images/I/416cKBqGSuL._SX342_SY445_QL70_FMwebp_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0G4SVTJ3F?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/z-wave-240v-relays.html#B0G4SVTJ3F"
-  },
-  {
-   "rank": 2,
-   "asin": "B0FB2VN95Q",
-   "name": "Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required",
-   "brand": "Zooz",
-   "model": "ZEN75 800LR Heavy Duty On/Off Switch",
-   "price": 49.95,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 18,
-   "score": 67,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "SmartThings",
-    "Hubitat Elevation"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A Decora-style wall switch that Zooz lists as a controller for 240 V and 277 V well pumps, motors and HVAC gear.",
-   "pros": [
-    "Fits a standard switch box",
-    "Motors up to 1 HP",
-    "ETL certified"
-   ],
-   "cons": [
-    "Controller, not a disconnect: one leg stays live",
-    "No power metering",
-    "Z-Wave hub required"
-   ],
-   "specs": {
-    "rating": "Motors up to 1 HP, 120-277 V",
-    "form": "Decora wall switch",
-    "poles": "Single-pole (one leg stays live when off)",
-    "series": "800 Series LR",
-    "extras": "Direct 3-way with a neutral"
-   },
-   "features": {
-    "long_range": true,
-    "power_meter": false,
-    "high_amp": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51zPYibu6SL._SX342_SY445_QL70_FMwebp_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/z-wave-240v-relays.html#B0FB2VN95Q"
   }
  ],
  "avoid": [],
@@ -214,6 +143,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-29",
+   "notes": [
+    "Dropped Zooz ZEN75 800LR Heavy Duty On/Off Switch."
+   ]
+  },
   {
    "date": "2026-12-19",
    "notes": [

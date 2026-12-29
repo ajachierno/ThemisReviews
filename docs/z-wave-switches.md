@@ -1,4 +1,4 @@
-# The 10 Best Z-Wave Light Switches
+# The Best Z-Wave Light Switches
 
 In-wall on/off switches for Z-Wave hubs, ranked from live Amazon data.
 
@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/z-wave-switches.csv
 Our top pick is the Zooz ZEN76 800LR at $43.95, rated 4.4 stars from 223 Amazon reviews (prices checked Dec 29, 2026).
 
 - Best Overall: [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1), $43.95, 4.4 stars (223 reviews). The easiest way to make a 3-way or 4-way circuit smart. You wire it in the box with power and leave the other switches alone.
-- Best Budget: [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1), $39.99, 4.3 stars (73 reviews). Enbrighten's newest Long Range switch. It's easy to wire thanks to auto-detecting line and load terminals.
+- Best Budget: [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1), $24.99, 4.0 stars (105 reviews). The cheapest way into 800 Series Long Range. Flying leads make it easy to connect with wire nuts.
 - Skip: Ecolink STLS2-ZWAVE5. Despite "Smart Switch" in the title, this isn't an in-wall switch. It's a battery-powered motor that clips over your existing toggle and flips it.
 
 We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each listing's specs, and scored them on rating, review volume, and the features that matter on a Z-Wave network: 800 Series Long Range radios, 3-way support without extra hardware, and S2 security. Dimmers get their own page.
@@ -23,15 +23,14 @@ We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each lis
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN76 800LR](https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1) | $43.95 | 4.4 | 223 | 95 | Best Overall |
-| 2 | [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 73 | 88 | Best Budget |
-| 3 | [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.0 | 105 | 87 |  |
+| 2 | [Enbrighten 800 Series LR paddle](https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 73 | 88 |  |
+| 3 | [UltraPro 800 Series LR paddle](https://www.amazon.com/dp/B0FX3CTLW2?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.0 | 105 | 87 | Best Budget |
 | 4 | [Enbrighten 800 Series LR toggle](https://www.amazon.com/dp/B0G1N7R29W?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 53 | 86 |  |
-| 5 | [Zooz ZEN75 800LR](https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1) | $49.95 | 4.5 | 18 | 82 |  |
-| 6 | [Zooz ZEN30 800LR Double Switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 336 | 81 |  |
-| 7 | [Leviton ZW15S-1RW](https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1) | $39.90 | 4.5 | 169 | 70 |  |
-| 8 | [Enbrighten On/Off toggle (Z-Wave Plus)](https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 248 | 67 |  |
-| 9 | [Eaton RF9601DW](https://www.amazon.com/dp/B07NLVFL2Q?tag=themisreviews-20&linkCode=ll1) | $45.65 | 4.6 | 89 | 67 |  |
-| 10 | [HomeSeer WS300](https://www.amazon.com/dp/B0FQPKFWNH?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.6 | 18 | 65 |  |
+| 5 | [Zooz ZEN30 800LR Double Switch](https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1) | $44.95 | 4.3 | 336 | 81 |  |
+| 6 | [Leviton ZW15S-1RW](https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1) | $39.90 | 4.5 | 169 | 70 |  |
+| 7 | [Enbrighten On/Off toggle (Z-Wave Plus)](https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.1 | 248 | 67 |  |
+| 8 | [Eaton RF9601DW](https://www.amazon.com/dp/B07NLVFL2Q?tag=themisreviews-20&linkCode=ll1) | $45.65 | 4.6 | 89 | 67 |  |
+| 9 | [HomeSeer WS300](https://www.amazon.com/dp/B0FQPKFWNH?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.6 | 18 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -64,7 +63,7 @@ Specs: series: 800 Series; style: Paddle; three way: Existing 3-, 4-, 5-way swit
 Buy on Amazon: https://www.amazon.com/dp/B0921F1KVY?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B0921F1KVY
 
-### 2. Enbrighten 800 Series LR paddle (Best Budget)
+### 2. Enbrighten 800 Series LR paddle
 
 Enbrighten Z-Wave Long Range On/Off Switch, 800 Series, Paddle
 
@@ -93,7 +92,7 @@ Specs: series: 800 Series; style: Paddle; three way: Standard 3-way or up to 4 a
 Buy on Amazon: https://www.amazon.com/dp/B0GHZN4M22?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B0GHZN4M22
 
-### 3. UltraPro 800 Series LR paddle
+### 3. UltraPro 800 Series LR paddle (Best Budget)
 
 UltraPro Z-Wave Long Range On/Off Switch, 800 Series, Paddle, 1 Pack
 
@@ -149,36 +148,7 @@ Specs: series: 800 Series; style: Toggle; three way: Standard 3-way or up to 4 a
 Buy on Amazon: https://www.amazon.com/dp/B0G1N7R29W?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B0G1N7R29W
 
-### 5. Zooz ZEN75 800LR
-
-Zooz 800 Series Z-Wave Long Range Heavy Duty On/Off Wall Switch ZEN75 800LR, White | Direct 3-Way (No Add-On Switch Needed) | Z-Wave Hub Required
-
-Price $49.95, 4.5 stars from 18 Amazon reviews, score 82. 100+ bought in past month.
-
-A heavy-duty version of Zooz's on/off switch for big lighting loads, fans, pumps, and 277 V commercial circuits.
-
-Works with: Home Assistant, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Up to 600 W of LED lighting and motors up to 1 HP
-- Runs on 120 to 277 V
-- Direct 3-way with a regular 3-way switch
-- Pigtails included
-- Scene control and adjustable LED
-
-Cons:
-
-- One leg stays hot when off, so it isn't a disconnect for service work
-- Costs more than the ZEN76 for a typical light
-- Few reviews so far
-
-Specs: series: 800 Series; style: Paddle; three way: Existing 3-way switch; neutral: Required; extras: 120-277 V, 1 HP motors
-
-Buy on Amazon: https://www.amazon.com/dp/B0FB2VN95Q?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/z-wave-switches.html#B0FB2VN95Q
-
-### 6. Zooz ZEN30 800LR Double Switch
+### 5. Zooz ZEN30 800LR Double Switch
 
 Zooz ZEN30 800LR Z-Wave Long Range Double Switch for Fan and Light (No Speed Control), White
 
@@ -208,7 +178,7 @@ Specs: series: 800 Series; style: Paddle dimmer plus relay button; three way: Vi
 Buy on Amazon: https://www.amazon.com/dp/B0846CJTRN?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B0846CJTRN
 
-### 7. Leviton ZW15S-1RW
+### 6. Leviton ZW15S-1RW
 
 Leviton Decora Smart Switch, Z-Wave 800 Series, ZW15S-1RW, White
 
@@ -236,7 +206,7 @@ Specs: series: 800 Series; style: Decora paddle; three way: DD0SR companion swit
 Buy on Amazon: https://www.amazon.com/dp/B0D2DRSXC1?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B0D2DRSXC1
 
-### 8. Enbrighten On/Off toggle (Z-Wave Plus)
+### 7. Enbrighten On/Off toggle (Z-Wave Plus)
 
 Enbrighten Z-Wave On/Off Switch, Toggle, Light Almond, 1 Pack
 
@@ -264,7 +234,7 @@ Specs: series: Z-Wave Plus; style: Toggle; three way: Not listed; neutral: Requi
 Buy on Amazon: https://www.amazon.com/dp/B08562D7X8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B08562D7X8
 
-### 9. Eaton RF9601DW
+### 8. Eaton RF9601DW
 
 Eaton Z-Wave Plus RF9601DW Wireless Switch, Single Pole, 3-Way, White
 
@@ -291,7 +261,7 @@ Specs: series: Z-Wave Plus; style: Paddle; three way: RF9642 accessory switch; n
 Buy on Amazon: https://www.amazon.com/dp/B07NLVFL2Q?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/z-wave-switches.html#B07NLVFL2Q
 
-### 10. HomeSeer WS300
+### 9. HomeSeer WS300
 
 HomeSeer WS300 Smart Light Switch, 800 Series Z-Wave Long Range, RGB LED Indicator
 
@@ -364,7 +334,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
-- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-29: Prices, ratings, and review counts refreshed from Amazon. Dropped Zooz ZEN75 800LR. New Best Budget: UltraPro 800 Series LR paddle.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-21: Prices, ratings, and review counts refreshed from Amazon.

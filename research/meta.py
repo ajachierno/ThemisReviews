@@ -15,7 +15,7 @@ SHARED = {
 
 PAGES = {
     "z-wave-switches": {
-        "title": "The 10 Best Z-Wave Light Switches",
+        "title": "The Best Z-Wave Light Switches",
         "subtitle": "In-wall on/off switches for Z-Wave hubs, ranked from live Amazon data.",
         "intro": "We pulled the in-wall Z-Wave on/off switches selling on Amazon, checked each listing's specs, and scored them on rating, review volume, and the features that matter on a Z-Wave network: 800 Series Long Range radios, 3-way support without extra hardware, and S2 security. Dimmers get their own page.",
         "reviews_ceiling": 1500,

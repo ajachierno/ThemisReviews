@@ -52,12 +52,25 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    }
   ],
   "products": [
     {
-      "asin": "B0921F1KVY", "name": "Zooz ZEN76 800LR Z-Wave Long Range S2 On/Off Switch, White, Works with Regular 3-Way Switches",
+      "asin": "B0921F1KVY",
+      "name": "Zooz ZEN76 800LR Z-Wave Long Range S2 On/Off Switch, White, Works with Regular 3-Way Switches",
       "brand": "Zooz",
       "model": "ZEN76 800LR",
       "systems": [
@@ -94,7 +107,8 @@
       ]
     },
     {
-      "asin": "B0846CJTRN", "name": "Zooz ZEN30 800LR Z-Wave Long Range Double Switch for Fan and Light (No Speed Control), White",
+      "asin": "B0846CJTRN",
+      "name": "Zooz ZEN30 800LR Z-Wave Long Range Double Switch for Fan and Light (No Speed Control), White",
       "brand": "Zooz",
       "model": "ZEN30 800LR Double Switch",
       "systems": [
@@ -312,44 +326,8 @@
       ]
     },
     {
-      "asin": "B0FB2VN95Q",
-      "brand": "Zooz",
-      "model": "ZEN75 800LR",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "800 Series",
-        "style": "Paddle",
-        "three_way": "Existing 3-way switch",
-        "neutral": "Required",
-        "extras": "120-277 V, 1 HP motors"
-      },
-      "features": {
-        "long_range": true,
-        "direct_3way": true,
-        "scene_control": true,
-        "custom_led": true
-      },
-      "verdict": "A heavy-duty version of Zooz's on/off switch for big lighting loads, fans, pumps, and 277 V commercial circuits.",
-      "pros": [
-        "Up to 600 W of LED lighting and motors up to 1 HP",
-        "Runs on 120 to 277 V",
-        "Direct 3-way with a regular 3-way switch",
-        "Pigtails included",
-        "Scene control and adjustable LED"
-      ],
-      "cons": [
-        "One leg stays hot when off, so it isn't a disconnect for service work",
-        "Costs more than the ZEN76 for a typical light",
-        "Few reviews so far"
-      ]
-    },
-    {
-      "asin": "B0FQPKFWNH", "name": "HomeSeer WS300 Smart Light Switch, 800 Series Z-Wave Long Range, RGB LED Indicator",
+      "asin": "B0FQPKFWNH",
+      "name": "HomeSeer WS300 Smart Light Switch, 800 Series Z-Wave Long Range, RGB LED Indicator",
       "brand": "HomeSeer",
       "model": "WS300",
       "systems": [
@@ -421,7 +399,8 @@
   ],
   "avoid": [
     {
-      "asin": "B0716YVRCV", "name": "Ecolink Z-Wave Plus Smart Toggle Light Switch, White (STLS2-ZWAVE5)",
+      "asin": "B0716YVRCV",
+      "name": "Ecolink Z-Wave Plus Smart Toggle Light Switch, White (STLS2-ZWAVE5)",
       "brand": "Ecolink",
       "model": "STLS2-ZWAVE5",
       "systems": [
