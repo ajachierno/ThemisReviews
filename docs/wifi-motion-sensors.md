@@ -13,9 +13,9 @@ Data (CSV): https://themisreviews.com/wifi-motion-sensors.csv
 Our top pick is the GoveeLife Human Presence Sensor at $27.99, rated 4.0 stars from 276 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1), $27.99, 4.0 stars (276 reviews). A wired presence sensor that combines radar and infrared to tell the difference between people and moving appliances.
-- Best Budget: [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1), $13.99, 3.6 stars (1,041 reviews). A mini Tuya sensor with a rotating bracket and Alexa routines.
+- Best Budget: [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1), $13.99, 3.6 stars (1,044 reviews). A mini Tuya sensor with a rotating bracket and Alexa routines.
 - Best Presence Sensor: [Akamatis Presence Sensor v1.3](https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1), $27.99, 4.8 stars (30 reviews). A small ESP32 presence sensor made only for Home Assistant. It plugs straight into a USB-A port and runs fully local.
-- Best for Home Assistant: [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1), $39.99, 3.5 stars (1,033 reviews). Four Jiestar sensors for about $10 each.
+- Best for Home Assistant: [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1), $39.99, 3.6 stars (1,044 reviews). Four Jiestar sensors for about $10 each.
 
 We pulled the Wi-Fi motion and presence sensors selling on Amazon and scored them on rating, review volume, and features. Battery Wi-Fi motion sensors tend to react slower than Zigbee or Z-Wave ones, because they sleep between events to save power.
 
@@ -26,9 +26,9 @@ We pulled the Wi-Fi motion and presence sensors selling on Amazon and scored the
 | 1 | [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 276 | 84 | Best Overall |
 | 2 | [Akamatis Presence Sensor v1.3](https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.8 | 30 | 84 | Best Presence Sensor |
 | 3 | [Cotinse Wi-Fi PIR motion sensor](https://www.amazon.com/dp/B0GD6ND4C7?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.0 | 356 | 81 |  |
-| 4 | [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1) | $13.99 | 3.6 | 1041 | 70 | Best Budget |
-| 5 | [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.5 | 1033 | 69 | Best for Home Assistant |
-| 6 | [Gaoducash Wi-Fi PIR motion sensor](https://www.amazon.com/dp/B0DDBR4Z9V?tag=themisreviews-20&linkCode=ll1) | $12.34 | 3.7 | 95 | 67 |  |
+| 4 | [Jiestar Wi-Fi motion sensor](https://www.amazon.com/dp/B0CLY75LMK?tag=themisreviews-20&linkCode=ll1) | $13.99 | 3.6 | 1044 | 70 | Best Budget |
+| 5 | [Jiestar Wi-Fi motion sensor (4-pack)](https://www.amazon.com/dp/B0CQR8TDZV?tag=themisreviews-20&linkCode=ll1) | $39.99 | 3.6 | 1044 | 70 | Best for Home Assistant |
+| 6 | [Gaoducash Wi-Fi PIR motion sensor](https://www.amazon.com/dp/B0DDBR4Z9V?tag=themisreviews-20&linkCode=ll1) | $12.34 | 3.7 | 96 | 67 |  |
 | 7 | [Gaoducash Smart PIR motion sensor](https://www.amazon.com/dp/B0CPXYJK2F?tag=themisreviews-20&linkCode=ll1) | $20.99 | 3.3 | 135 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-motion-sensors.html#B0GD6ND4C7
 
 WiFi Motion Sensor, Smart Motion Detector for Home Security, Wireless Motion Sensor App Remote Monitor, Voice Command Compatible with Alexa. 1 Pack
 
-Price $13.99, 3.6 stars from 1041 Amazon reviews, score 70. 50+ bought in past month.
+Price $13.99, 3.6 stars from 1044 Amazon reviews, score 70. 50+ bought in past month.
 
 A mini Tuya sensor with a rotating bracket and Alexa routines.
 
@@ -128,7 +128,7 @@ Pros:
 
 - Mini size with rotating bracket
 - Alexa routines
-- 1,041 reviews
+- 1,044 reviews
 
 Cons:
 
@@ -145,7 +145,7 @@ Review: https://themisreviews.com/wifi-motion-sensors.html#B0CLY75LMK
 
 WiFi Motion Sensor, Smart Motion Detector for Home Security, Wireless Motion Sensor App Remote Monitor, Voice Command Compatible with Alexa. 4 Pack
 
-Price $39.99, 3.5 stars from 1033 Amazon reviews, score 69.
+Price $39.99, 3.6 stars from 1044 Amazon reviews, score 70.
 
 Four Jiestar sensors for about $10 each.
 
@@ -159,7 +159,7 @@ Pros:
 
 Cons:
 
-- 3.5 stars
+- 3.6 stars
 - Shares its review count with the single
 - Cloud-based app
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/wifi-motion-sensors.html#B0CQR8TDZV
 
 WiFi Smart PIR Motion Sensor with App Alerts, Works with Alexa (1-Pack)
 
-Price $12.34, 3.7 stars from 95 Amazon reviews, score 67.
+Price $12.34, 3.7 stars from 96 Amazon reviews, score 67.
 
 The cheapest Tuya motion sensor with Alexa support.
 
@@ -238,7 +238,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
-- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon. All seven picks kept. Prices and ratings re-checked; the Jiestar 4-pack is now at 3.6 stars from 1,044 reviews.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Added Akamatis Presence Sensor v1.3. Dropped Akamatis Litos v3. New Best Presence Sensor: Akamatis Presence Sensor v1.3.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
