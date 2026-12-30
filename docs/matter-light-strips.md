@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/matter-light-strips.csv
 
 ## Quick answer
 
-Our top pick is the Govee COB Strip Lights 2 32.8 ft at $169.99, rated 4.6 stars from 140 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Govee COB Strip Lights 2 32.8 ft at $169.99, rated 4.6 stars from 145 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1), $169.99, 4.6 stars (140 reviews). Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
+- Best Overall: [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1), $169.99, 4.6 stars (145 reviews). Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
 - Best Budget: [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1), $36.99, 4.3 stars (335 reviews). A Matter-certified Wi-Fi strip with separate white LEDs and multicolor effects, for TV backlights and room accents.
-- Best Premium: [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1), $119.99, 4.6 stars (1,376 reviews). A long Matter strip with smooth neon light and plenty of effects.
+- Best Premium: [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1), $119.99, 4.6 stars (1,390 reviews). A long Matter strip with smooth neon light and plenty of effects.
 
 We pulled the LED light strips on Amazon whose listings name Matter support and scored them on rating, review volume, and features.
 
@@ -22,11 +22,11 @@ We pulled the LED light strips on Amazon whose listings name Matter support and 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 140 | 96 | Best Overall |
-| 2 | [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.6 | 1376 | 89 | Best Premium |
+| 1 | [Govee COB Strip Lights 2 32.8 ft](https://www.amazon.com/dp/B0H6MDZC4R?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.6 | 145 | 96 | Best Overall |
+| 2 | [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.6 | 1390 | 89 | Best Premium |
 | 3 | [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1) | $36.99 | 4.3 | 335 | 89 | Best Budget |
-| 4 | [Govee Strip Light 2 Pro 6.56 ft](https://www.amazon.com/dp/B0D7MHL8YB?tag=themisreviews-20&linkCode=ll1) | $47.99 | 4.4 | 669 | 85 |  |
-| 5 | [LIFX Lightstrip 20 ft](https://www.amazon.com/dp/B0GFH6QWCT?tag=themisreviews-20&linkCode=ll1) | $39.98 | 3.9 | 69 | 76 |  |
+| 4 | [Govee Strip Light 2 Pro 6.56 ft](https://www.amazon.com/dp/B0D7MHL8YB?tag=themisreviews-20&linkCode=ll1) | $47.99 | 4.4 | 674 | 85 |  |
+| 5 | [LIFX Lightstrip 20 ft](https://www.amazon.com/dp/B0GFH6QWCT?tag=themisreviews-20&linkCode=ll1) | $39.98 | 3.9 | 71 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee COB LED Strip Lights 2, RGBIC, 840 LEDs/m, 1000K-10000K, 32.8ft
 
-Price $169.99, 4.6 stars from 140 Amazon reviews, score 96. 2K+ bought in past month.
+Price $169.99, 4.6 stars from 145 Amazon reviews, score 96. 2K+ bought in past month.
 
 Dense COB LEDs give a smooth, glare-free line of light that fits narrow cabinet gaps.
 
@@ -45,12 +45,12 @@ Pros:
 - 840 LEDs per meter, no hotspots
 - Wide white range
 - Slim enough for under cabinets
-- 4.6 stars, 3K+ bought in the past month
+- 4.6 stars, 2K+ bought in the past month
 
 Cons:
 
 - $169.99
-- Only 140 reviews
+- Only 145 reviews
 - New model
 
 Specs: length: 32.8 ft; color: RGBIC, 1000-10000K; extras: 840 LEDs/m COB, slim 12.6 mm
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/matter-light-strips.html#B0H6MDZC4R
 
 Govee RGBIC Neon Lights 32.8ft Works with Matter, Alexa, Google Assistant
 
-Price $119.99, 4.6 stars from 1376 Amazon reviews, score 89. 1K+ bought in past month.
+Price $119.99, 4.6 stars from 1390 Amazon reviews, score 89. 1K+ bought in past month.
 
 A long Matter strip with smooth neon light and plenty of effects.
 
@@ -73,7 +73,7 @@ Pros:
 - Matter, Alexa, and Google
 - 32.8 ft of soft neon
 - 64 preset effects
-- 4.6 stars from 1,376 reviews
+- 4.6 stars from 1,390 reviews
 
 Cons:
 
@@ -116,7 +116,7 @@ Review: https://themisreviews.com/matter-light-strips.html#B0FQ5GXB6H
 
 Govee RGBWWIC LED Strip Light 2 Pro 6.56ft, Smart Control, APP, WiFi
 
-Price $47.99, 4.4 stars from 669 Amazon reviews, score 85. 500+ bought in past month.
+Price $47.99, 4.4 stars from 674 Amazon reviews, score 85. 500+ bought in past month.
 
 The short version of Govee's best strip, for desks and TV backlights.
 
@@ -131,7 +131,7 @@ Pros:
 Cons:
 
 - 6.56 ft
-- Only 669 reviews
+- Only 674 reviews
 - Exposed LEDs, no diffuser
 
 Specs: length: 6.56 ft; color: RGBWWIC, 1000-10000K; extras: LuminBlend color mixing
@@ -143,7 +143,7 @@ Review: https://themisreviews.com/matter-light-strips.html#B0D7MHL8YB
 
 LIFX Everyday Lightstrip, RGB Tunable White, Matter, 20 ft
 
-Price $39.98, 3.9 stars from 69 Amazon reviews, score 76. 300+ bought in past month.
+Price $39.98, 3.9 stars from 71 Amazon reviews, score 76. 200+ bought in past month.
 
 A bright, cuttable LIFX strip on Matter with no hub required.
 
@@ -157,7 +157,7 @@ Pros:
 
 Cons:
 
-- Only 69 reviews
+- Only 71 reviews
 - 3.9 stars
 - One color at a time
 

@@ -14,7 +14,7 @@
  },
  "product_type": "In-wall outlets",
  "data_captured": "2026-12-30",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -231,8 +231,8 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 21,
-   "score": 54,
+   "reviews_count": 22,
+   "score": 55,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -257,7 +257,7 @@
     "Matter"
    ],
    "cons": [
-    "Only 21 reviews",
+    "Only 22 reviews",
     "4.1 stars",
     "Unknown brand"
    ],
@@ -292,6 +292,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-29",
    "notes": [

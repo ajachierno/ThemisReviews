@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/rf-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.3 stars from 122 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the TempPro TempAir 500 FT (3 sensors) at $29.99, rated 4.3 stars from 124 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (122 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
-- Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $23.99, 4.3 stars (2,900 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
+- Best Overall: [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (124 reviews). The three-sensor version, with alerts and ±0.5°F stated accuracy.
+- Best Multi-Room Kit: [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1), $23.99, 4.3 stars (2,918 reviews). A 433 MHz display kit that shows four locations at once, with max/min and alarms.
 
 We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored them on rating, review volume, and features. These are standalone sensors and displays; the guide below explains how hobbyists read them in Home Assistant.
 
@@ -21,11 +21,11 @@ We pulled the 433 MHz wireless temperature sensors selling on Amazon and scored 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 122 | 91 | Best Overall |
-| 2 | [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.3 | 2900 | 89 | Best Multi-Room Kit |
-| 3 | [TempPro TempAir 500 FT](https://www.amazon.com/dp/B06XKH666P?tag=themisreviews-20&linkCode=ll1) | $18.98 | 4.2 | 36376 | 85 |  |
-| 4 | [La Crosse TX141TH-BV4](https://www.amazon.com/dp/B0BLX7RQRG?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.3 | 2412 | 81 |  |
-| 5 | [AcuRite 06002M / 592TXR sensor](https://www.amazon.com/dp/B00T0K8NXC?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 12172 | 79 |  |
+| 1 | [TempPro TempAir 500 FT (3 sensors)](https://www.amazon.com/dp/B0DQPT4BP1?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 124 | 91 | Best Overall |
+| 2 | [Geevon Indoor/outdoor thermometer (3 sensors)](https://www.amazon.com/dp/B09R1TP7HF?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.3 | 2918 | 89 | Best Multi-Room Kit |
+| 3 | [TempPro TempAir 500 FT](https://www.amazon.com/dp/B06XKH666P?tag=themisreviews-20&linkCode=ll1) | $18.98 | 4.2 | 36454 | 85 |  |
+| 4 | [La Crosse TX141TH-BV4](https://www.amazon.com/dp/B0BLX7RQRG?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.3 | 2440 | 81 |  |
+| 5 | [AcuRite 06002M / 592TXR sensor](https://www.amazon.com/dp/B00T0K8NXC?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.6 | 12193 | 79 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 TempPro TempAir 500FT Indoor Outdoor Thermometer Wireless with 3 Sensors
 
-Price $29.99, 4.3 stars from 122 Amazon reviews, score 91. 700+ bought in past month.
+Price $29.99, 4.3 stars from 124 Amazon reviews, score 91. 700+ bought in past month.
 
 The three-sensor version, with alerts and ±0.5°F stated accuracy.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- Only 122 reviews
+- Only 124 reviews
 - $29.99
 - Frequency isn't stated
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B0DQPT4BP1
 
 Geevon Wireless Indoor Outdoor Thermometer with 3 Remote Sensors, Hygrometer, 200 ft Range
 
-Price $23.99, 4.3 stars from 2900 Amazon reviews, score 89. 400+ bought in past month.
+Price $23.99, 4.3 stars from 2918 Amazon reviews, score 89. 300+ bought in past month.
 
 A 433 MHz display kit that shows four locations at once, with max/min and alarms.
 
@@ -67,7 +67,7 @@ Pros:
 - 3 sensors included
 - 433 MHz stated in the listing
 - Max/min and alarm functions
-- 2,900 reviews
+- 2,918 reviews
 
 Cons:
 
@@ -84,14 +84,14 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B09R1TP7HF
 
 TempPro TempAir 500 FT Indoor Outdoor Thermometer Wireless with Sensor
 
-Price $18.98, 4.2 stars from 36376 Amazon reviews, score 85. 10K+ bought in past month.
+Price $18.98, 4.2 stars from 36454 Amazon reviews, score 85. 10K+ bought in past month.
 
 The most popular indoor-outdoor thermometer, with a long 500 ft. range.
 
 Pros:
 
 - 500 ft. range
-- 36,376 reviews, 10K+ bought in the past month
+- 36,454 reviews, 10K+ bought in the past month
 - Min/max records and trend arrows
 - $18.98
 
@@ -110,7 +110,7 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B06XKH666P
 
 TX141TH-BV4 Wireless Weather-resistant Temperature/Humidity Sensor
 
-Price $20.99, 4.3 stars from 2412 Amazon reviews, score 81. 2K+ bought in past month.
+Price $20.99, 4.3 stars from 2440 Amazon reviews, score 81. 2K+ bought in past month.
 
 A weather-resistant replacement sensor for a long list of La Crosse stations.
 
@@ -135,13 +135,13 @@ Review: https://themisreviews.com/rf-temperature-sensors.html#B0BLX7RQRG
 
 AcuRite Wireless Indoor Outdoor Temperature and Humidity Sensor with A-B-C Switch (06002M / 592TXR)
 
-Price $17.99, 4.6 stars from 12172 Amazon reviews, score 79. 2K+ bought in past month.
+Price $17.99, 4.6 stars from 12193 Amazon reviews, score 79. 2K+ bought in past month.
 
 The replacement sensor for most AcuRite weather stations, with an A-B-C channel switch.
 
 Pros:
 
-- 4.6 stars from 12,172 reviews
+- 4.6 stars from 12,193 reviews
 - A-B-C channel switch
 - Sold by Amazon
 
@@ -172,6 +172,7 @@ In the shade, out of direct sun and rain, and a few feet off the ground. A senso
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

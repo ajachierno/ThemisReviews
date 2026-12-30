@@ -22,10 +22,10 @@ We pulled the Wi-Fi smart blinds and curtain systems on Amazon and scored them o
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [SwitchBot Blind Tilt 3-pack + Hub Mini](https://www.amazon.com/dp/B0BNHQJ95L?tag=themisreviews-20&linkCode=ll1) | $164.99 | 4.4 | 848 | 85 | Best Overall |
-| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $260.99 | 4.2 | 79 | 84 |  |
-| 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.5 | 47 | 84 |  |
+| 2 | [Remac M1 curtain track (66-114")](https://www.amazon.com/dp/B0FX9BVZNW?tag=themisreviews-20&linkCode=ll1) | $260.99 | 4.2 | 83 | 84 |  |
+| 3 | [Remac M1 Pro curtain track](https://www.amazon.com/dp/B0H49FSJR5?tag=themisreviews-20&linkCode=ll1) | $286.99 | 4.4 | 47 | 83 |  |
 | 4 | [Sortfle Wi-Fi tubular motor (1.5")](https://www.amazon.com/dp/B0CSFCCQC6?tag=themisreviews-20&linkCode=ll1) | $79.88 | 5.0 | 9 | 76 | Best Budget Motor |
-| 5 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.6 | 35 | 74 |  |
+| 5 | [Aura SmartShade beaded-chain motor](https://www.amazon.com/dp/B0H6ZQ6WVN?tag=themisreviews-20&linkCode=ll1) | $99.00 | 3.7 | 38 | 75 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -60,7 +60,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0BNHQJ95L
 
 Remac M1 Motorized Smart Electric Curtain Track with Remote 66"-114"
 
-Price $260.99, 4.2 stars from 79 Amazon reviews, score 84. 200+ bought in past month.
+Price $260.99, 4.2 stars from 83 Amazon reviews, score 84. 100+ bought in past month.
 
 A Matter curtain track that adds straight to Apple Home, Alexa, or Google.
 
@@ -76,7 +76,7 @@ Pros:
 Cons:
 
 - $260.99
-- Only 79 reviews
+- Only 83 reviews
 - Replaces your curtain rod
 
 Specs: type: Motorized curtain track; power: Wired; hub: None (Matter over Wi-Fi)
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0FX9BVZNW
 
 M1 Pro Matter Smart Motorized Curtain Track Ceiling & Wall Mounted 66"-114"
 
-Price $286.99, 4.5 stars from 47 Amazon reviews, score 84. 50+ bought in past month.
+Price $286.99, 4.4 stars from 47 Amazon reviews, score 83.
 
 The Pro version mounts on the ceiling or wall for patio doors and wide windows.
 
@@ -97,7 +97,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 Pros:
 
 - Ceiling or wall mount
-- 4.5 stars
+- 4.4 stars
 - No cutting needed
 
 Cons:
@@ -142,7 +142,7 @@ Review: https://themisreviews.com/wifi-blinds.html#B0CSFCCQC6
 
 SmartShade Driver, Remote Control & WiFi Dongle, White
 
-Price $99.00, 3.6 stars from 35 Amazon reviews, score 74. 100+ bought in past month.
+Price $99.00, 3.7 stars from 38 Amazon reviews, score 75. 100+ bought in past month.
 
 Motorizes beaded-chain roller and zebra shades without replacing them.
 
@@ -156,7 +156,7 @@ Pros:
 
 Cons:
 
-- 3.6 stars from 35 reviews
+- 3.7 stars from 38 reviews
 - Shades up to 6.6 lb
 - Dongle must stay plugged in
 

@@ -39,9 +39,28 @@
     }
   ],
   "awards": [
-    {"label": "Best Overall", "kind": "overall", "rule": {"type": "overall"}},
-    {"label": "Best Budget", "kind": "budget", "rule": {"type": "budget"}},
-    {"label": "Best for Home Assistant", "kind": "special", "rule": {"type": "system", "key": "home-assistant"}}
+    {
+      "label": "Best Overall",
+      "kind": "overall",
+      "rule": {
+        "type": "overall"
+      }
+    },
+    {
+      "label": "Best Budget",
+      "kind": "budget",
+      "rule": {
+        "type": "budget"
+      }
+    },
+    {
+      "label": "Best for Home Assistant",
+      "kind": "special",
+      "rule": {
+        "type": "system",
+        "key": "home-assistant"
+      }
+    }
   ],
   "products": [
     {
@@ -165,41 +184,9 @@
         "Solar surplus automation"
       ],
       "cons": [
-        "4.1 stars",
+        "4.2 stars",
         "Sensor count isn't in the bullets",
         "$159.99"
-      ]
-    },
-    {
-      "asin": "B0FQ9ZNKBL",
-      "brand": "Refoss",
-      "model": "Monitor with 16 x 60 A sensors",
-      "systems": [
-        "home-assistant"
-      ],
-      "systems_label": "Refoss app",
-      "specs": {
-        "sensors": "16 x 60 A (18 circuits total)",
-        "local": "Web UI, open API, MQTT, WebSocket",
-        "solar": "Yes",
-        "cert": "Not stated in bullets"
-      },
-      "features": {
-        "circuits": true,
-        "local": true,
-        "solar": true,
-        "ul": false
-      },
-      "verdict": "Local monitoring of 18 circuits at ±1% precision, per the listing.",
-      "pros": [
-        "18 circuits",
-        "±1% precision, per the listing",
-        "Local API and MQTT"
-      ],
-      "cons": [
-        "Only 91 reviews",
-        "4.3 stars",
-        "$169.99"
       ]
     },
     {
@@ -229,7 +216,7 @@
         "Usage-spike alerts"
       ],
       "cons": [
-        "Only 204 reviews",
+        "Only 54 reviews",
         "Circuit sensors aren't detailed",
         "$159.98"
       ]
@@ -259,7 +246,7 @@
       "pros": [
         "16 circuit sensors",
         "Names Home Assistant",
-        "$139.99, 4.3 stars"
+        "$139.99, 4.4 stars"
       ],
       "cons": [
         "Lesser-known brand",

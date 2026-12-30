@@ -303,7 +303,7 @@ Pros:
 
 Cons:
 
-- 3.3 stars
+- 3.4 stars
 - Single-pole only
 - Needs a neutral and a Thread border router
 

@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-robot-vacuums.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.2 stars from 86 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SwitchBot K11+ Pro at $269.99, rated 4.1 stars from 88 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.2 stars (86 reviews). The K11+ with twice the suction, for pet hair in small apartments.
+- Best Overall: [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1), $269.99, 4.1 stars (88 reviews). The K11+ with twice the suction, for pet hair in small apartments.
 - Best High-Suction: [SwitchBot S20](https://www.amazon.com/dp/B0F6CJ6G2Z?tag=themisreviews-20&linkCode=ll1), $359.99, 2.9 stars (83 reviews). Built around mopping: a roller mop that rinses itself as it goes.
 
 We pulled the robot vacuums on Amazon whose listings name Matter support and scored them on rating, review volume, and features: mopping, self-emptying bases, LiDAR navigation, and suction.
@@ -21,7 +21,7 @@ We pulled the robot vacuums on Amazon whose listings name Matter support and sco
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.2 | 86 | 92 | Best Overall |
+| 1 | [SwitchBot K11+ Pro](https://www.amazon.com/dp/B0H7XCFZP8?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.1 | 88 | 91 | Best Overall |
 | 2 | [SwitchBot K11+](https://www.amazon.com/dp/B0FBRK76L8?tag=themisreviews-20&linkCode=ll1) | $239.99 | 3.7 | 354 | 83 |  |
 | 3 | [SwitchBot S20](https://www.amazon.com/dp/B0F6CJ6G2Z?tag=themisreviews-20&linkCode=ll1) | $359.99 | 2.9 | 83 | 73 | Best High-Suction |
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot K11+ Pro Compact Robot Vacuum and Mop, 12,000Pa, LiDAR Navigation, 90-Day Self-Emptying, Matter-Compatible
 
-Price $269.99, 4.2 stars from 86 Amazon reviews, score 92. 50+ bought in past month.
+Price $269.99, 4.1 stars from 88 Amazon reviews, score 91. 50+ bought in past month.
 
 The K11+ with twice the suction, for pet hair in small apartments.
 
@@ -45,7 +45,7 @@ Pros:
 
 Cons:
 
-- Only 86 reviews
+- Only 88 reviews
 - $269.99
 - Small bin for big homes
 
@@ -72,9 +72,9 @@ Pros:
 
 Cons:
 
-- 3.7 stars
+- 3.8 stars
 - 6,000 Pa is modest
-- Only 354 reviews
+- Only 357 reviews
 
 Specs: suction: 6,000 Pa; dock: Self-emptying, 4 L bag, about 90 days; nav: LiDAR; extras: 3.6 in tall, anti-tangle brushes
 
@@ -124,6 +124,7 @@ Yes, if you don't want to empty the bin every run. A base holds weeks of dust in
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

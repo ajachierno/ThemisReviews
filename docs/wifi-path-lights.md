@@ -123,13 +123,13 @@ Pros:
 
 - Alexa and Google
 - Tunable white
-- $89.99
+- $76.49
 
 Cons:
 
 - 4.0 stars
 - Weather rating isn't in the bullets
-- Only 184 reviews
+- Only 211 reviews
 
 Specs: type: Spotlights; pack: 6-pack; brightness: Not stated in bullets; extras: RGBAIWW, remote included
 

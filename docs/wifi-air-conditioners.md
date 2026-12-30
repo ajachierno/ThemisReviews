@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the Midea U Smart Inverter 6,000 BTU at $289.99, rated 4.4 stars from 334 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Midea U Smart Inverter 6,000 BTU at $289.99, rated 4.5 stars from 335 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1), $289.99, 4.4 stars (334 reviews). The U shape keeps the noisy part outside and lets you still open the window.
+- Best Overall: [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1), $289.99, 4.5 stars (335 reviews). The U shape keeps the noisy part outside and lets you still open the window.
 
 We pulled the window air conditioners on Amazon with Wi-Fi control and scored them on rating, review volume, and features: quiet U-shaped designs, Energy Star, and Alexa and Google support.
 
@@ -20,10 +20,10 @@ We pulled the window air conditioners on Amazon with Wi-Fi control and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.4 | 334 | 88 | Best Overall |
-| 2 | [Midea U Smart Inverter 10,000 BTU](https://www.amazon.com/dp/B0FDQLNGHZ?tag=themisreviews-20&linkCode=ll1) | $410.59 | 4.3 | 645 | 87 |  |
-| 3 | [Frigidaire 8,000 BTU Smart Inverter](https://www.amazon.com/dp/B0CFYFCNBW?tag=themisreviews-20&linkCode=ll1) | $449.99 | 4.3 | 40 | 78 |  |
-| 4 | [TCL 10,000 BTU Smart Window AC](https://www.amazon.com/dp/B0CRJXS26V?tag=themisreviews-20&linkCode=ll1) | $301.51 | 4.4 | 119 | 72 |  |
+| 1 | [Midea U Smart Inverter 6,000 BTU](https://www.amazon.com/dp/B0G34M7C1M?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.5 | 335 | 89 | Best Overall |
+| 2 | [Midea U Smart Inverter 10,000 BTU](https://www.amazon.com/dp/B0FDQLNGHZ?tag=themisreviews-20&linkCode=ll1) | $410.59 | 4.3 | 646 | 87 |  |
+| 3 | [Frigidaire 8,000 BTU Smart Inverter](https://www.amazon.com/dp/B0CFYFCNBW?tag=themisreviews-20&linkCode=ll1) | $449.99 | 4.3 | 42 | 79 |  |
+| 4 | [TCL 10,000 BTU Smart Window AC](https://www.amazon.com/dp/B0CRJXS26V?tag=themisreviews-20&linkCode=ll1) | $301.51 | 4.4 | 122 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -31,7 +31,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Midea 6,000 BTU U Shaped Window Air Conditioner, Cools up to 250 Sq Ft
 
-Price $289.99, 4.4 stars from 334 Amazon reviews, score 88. 500+ bought in past month.
+Price $289.99, 4.5 stars from 335 Amazon reviews, score 89. 500+ bought in past month.
 
 The U shape keeps the noisy part outside and lets you still open the window.
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/wifi-air-conditioners.html#B0G34M7C1M
 
 Midea 10,000 BTU U-Shaped Smart Inverter Window AC, Cools 450 Sq Ft, Ultra Quiet, Alexa/Google Compatible, 35% Energy Savings
 
-Price $410.59, 4.3 stars from 645 Amazon reviews, score 87.
+Price $410.59, 4.3 stars from 646 Amazon reviews, score 87.
 
 The U design for living rooms.
 
@@ -85,7 +85,7 @@ Review: https://themisreviews.com/wifi-air-conditioners.html#B0FDQLNGHZ
 
 Frigidaire 8,000 BTU Smart Inverter Window Air Conditioner with Wi-Fi, Energy Star, Cools up to 350 Sq. Ft., White
 
-Price $449.99, 4.3 stars from 40 Amazon reviews, score 78.
+Price $449.99, 4.3 stars from 42 Amazon reviews, score 79.
 
 An Energy Star inverter AC with filter reminders in the app.
 
@@ -99,7 +99,7 @@ Pros:
 
 Cons:
 
-- Only 40 reviews
+- Only 42 reviews
 - $449.99
 - Low stock
 
@@ -112,7 +112,7 @@ Review: https://themisreviews.com/wifi-air-conditioners.html#B0CFYFCNBW
 
 TCL 10,000 BTU Smart Window Air Conditioner, Fan, & Dehumidifier, Wi-Fi
 
-Price $301.51, 4.4 stars from 119 Amazon reviews, score 72. 100+ bought in past month.
+Price $301.51, 4.4 stars from 122 Amazon reviews, score 72. 100+ bought in past month.
 
 A big-room window AC with Alexa and Google, sold by Amazon.
 
@@ -127,7 +127,7 @@ Pros:
 Cons:
 
 - Not inverter
-- Only 119 reviews
+- Only 122 reviews
 - Noise level isn't in the bullets
 
 Specs: type: Window; btu: 10,000 BTU; room: Up to 450 sq ft; extras: Fan and dehumidifier modes

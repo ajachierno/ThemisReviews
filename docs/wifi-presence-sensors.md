@@ -44,7 +44,7 @@ Pros:
 
 - Plug and play with Home Assistant
 - Fully local
-- $22.99, 4.4 stars
+- $24.99, 4.4 stars
 
 Cons:
 

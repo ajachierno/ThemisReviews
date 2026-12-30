@@ -59,7 +59,7 @@
         "type": "overall"
       },
       "asin": "B0GLM9BBQT",
-      "why": "Highest score on the page (87): 4.2 stars from 248 reviews, $79.99."
+      "why": "Highest score on the page (87): 4.2 stars from 250 reviews, $79.99."
     },
     {
       "label": "Best Budget",
@@ -67,8 +67,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B08CKGXVL3",
-      "why": "Highest score (76) among the cheapest third of picks (up to $35.98 each): 4.3 stars from 1,795 reviews, $35.98."
+      "asin": "B0936C6SBW",
+      "why": "Highest score (77) among the cheapest third of picks (up to $35.98 each): 4.4 stars from 655 reviews, $29.99."
     },
     {
       "label": "Best Cordless",
@@ -78,7 +78,7 @@
         "key": "cordless"
       },
       "asin": "B0F3D8RB4H",
-      "why": "Highest score of the picks that fit this award (77): 4.0 stars from 600 reviews, $179.99."
+      "why": "Highest score of the picks that fit this award (77): 4.0 stars from 605 reviews, $179.99."
     }
   ],
   "products": [
@@ -111,7 +111,7 @@
       },
       "verdict": "The best-selling smart table lamp, with real white light and Matter.",
       "pros": [
-        "4.7 stars from 2,838 reviews",
+        "4.7 stars from 2,846 reviews",
         "10K+ bought in the past month",
         "Matter, so it works in Apple Home"
       ],
@@ -124,7 +124,7 @@
       "image": "https://m.media-amazon.com/images/I/618yTEtHltL._AC_SL1500_.jpg",
       "price": 69.99,
       "rating": 4.7,
-      "reviews_count": 2838,
+      "reviews_count": 2846,
       "bought": "10K+ bought in past month"
     },
     {
@@ -158,18 +158,18 @@
       "pros": [
         "Cordless, 5 to 30 hours per charge",
         "Matter and SmartThings",
-        "3K+ bought in the past month"
+        "2K+ bought in the past month"
       ],
       "cons": [
         "Power adapter not included",
         "Dims itself on battery",
-        "Only 248 reviews"
+        "Only 250 reviews"
       ],
       "name": "Govee Smart Cordless Table Lamp Classic (No Adapter), RGBIC Desk Lamp",
       "image": "https://m.media-amazon.com/images/I/61VGyq646AL._AC_SL1500_.jpg",
       "price": 79.99,
       "rating": 4.2,
-      "reviews_count": 248,
+      "reviews_count": 250,
       "bought": "2K+ bought in past month"
     },
     {
@@ -209,7 +209,7 @@
       "image": "https://m.media-amazon.com/images/I/51dBD+myDDL._AC_SL1500_.jpg",
       "price": 35.98,
       "rating": 4.3,
-      "reviews_count": 1795,
+      "reviews_count": 1796,
       "bought": "200+ bought in past month"
     },
     {
@@ -248,46 +248,7 @@
       "image": "https://m.media-amazon.com/images/I/51nx4ZZbhrL._AC_SL1472_.jpg",
       "price": 29.99,
       "rating": 4.3,
-      "reviews_count": 1531,
-      "bought": null
-    },
-    {
-      "asin": "B0DDX2CY1Q",
-      "brand": "Lepro",
-      "model": "TB2 AI Smart Table Lamp",
-      "systems": [
-        "alexa",
-        "google-home"
-      ],
-      "systems_label": "Lepro app",
-      "specs": {
-        "style": "Spiral desk lamp",
-        "brightness": "Not stated in bullets",
-        "color": "RGB+IC, 152 LEDs",
-        "extras": "AI scene designer"
-      },
-      "features": {
-        "matter": false,
-        "white": false,
-        "cordless": false,
-        "bright": false
-      },
-      "verdict": "A spiral desk lamp with 152 addressable LEDs and lighting scenes an AI designs for you.",
-      "pros": [
-        "Addressable LEDs",
-        "Alexa and Google",
-        "AI lighting scenes"
-      ],
-      "cons": [
-        "Only 104 reviews",
-        "4.3 stars",
-        "Decor light only"
-      ],
-      "name": "Lepro TB2 AI Smart Table Lamp, RGB+IC Modern Treble Clef Spiral Desk Light",
-      "image": "https://m.media-amazon.com/images/I/61nWhgSSCoL._AC_SL1500_.jpg",
-      "price": 59.99,
-      "rating": 4.3,
-      "reviews_count": 104,
+      "reviews_count": 1533,
       "bought": null
     },
     {
@@ -319,7 +280,7 @@
         "No hub needed"
       ],
       "cons": [
-        "Only 80 reviews",
+        "Only 81 reviews",
         "Siri through Shortcuts only",
         "$44.99"
       ],
@@ -327,7 +288,7 @@
       "image": "https://m.media-amazon.com/images/I/61MD8uMMd0L._AC_SL1500_.jpg",
       "price": 44.99,
       "rating": 4.3,
-      "reviews_count": 80,
+      "reviews_count": 81,
       "bought": "50+ bought in past month"
     },
     {
@@ -364,7 +325,7 @@
       "name": "Bedroom Table Lamp with Smart RGB LED Bulb, 2 USB Ports, Dimmable, Works with Alexa, Music Sync, 2.4 GHz Wi-Fi",
       "image": "https://m.media-amazon.com/images/I/61UPHWjfGZL._AC_SL1500_.jpg",
       "price": 29.99,
-      "rating": 4.3,
+      "rating": 4.4,
       "reviews_count": 655,
       "bought": "200+ bought in past month"
     },
@@ -409,7 +370,7 @@
       "image": "https://m.media-amazon.com/images/I/71lINT5EVbL._AC_SL1500_.jpg",
       "price": 179.99,
       "rating": 4.0,
-      "reviews_count": 600,
+      "reviews_count": 605,
       "bought": "1K+ bought in past month"
     }
   ],

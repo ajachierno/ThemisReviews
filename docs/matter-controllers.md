@@ -248,7 +248,7 @@ Pros:
 
 Cons:
 
-- Only 246 reviews
+- Only 255 reviews
 - No Thread border router
 - Hub features center on Tapo devices
 

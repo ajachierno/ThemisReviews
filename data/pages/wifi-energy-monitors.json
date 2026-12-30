@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0D6VZQBPF",
-      "why": "Highest score on the page (90): 4.3 stars from 245 reviews, $139.99."
+      "why": "Highest score on the page (91): 4.4 stars from 247 reviews, $139.99."
     },
     {
       "label": "Best Budget",
@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0C7B1LKDW",
-      "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.5 stars from 255 reviews, $99.99."
+      "why": "Highest score (79) among the cheapest third of picks (up to $139.99 each): 4.5 stars from 256 reviews, $99.99."
     },
     {
       "label": "Best for Home Assistant",
@@ -78,8 +78,8 @@
         "type": "system",
         "key": "home-assistant"
       },
-      "asin": "B0FQ9ZNKBL",
-      "why": "Highest score (89) among picks that work with Home Assistant: 4.3 stars from 91 reviews, $169.99."
+      "asin": "B0DJNV3GPR",
+      "why": "Highest score (89) among picks that work with Home Assistant: 4.2 stars from 213 reviews, $159.99."
     }
   ],
   "products": [
@@ -117,7 +117,7 @@
       "image": "https://m.media-amazon.com/images/I/51+b2R+UWsL._SL1000_.jpg",
       "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 936,
+      "reviews_count": 952,
       "bought": "1K+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -154,7 +154,7 @@
       "image": "https://m.media-amazon.com/images/I/518wmq8r5SL._SL1000_.jpg",
       "price": 149.99,
       "rating": 4.6,
-      "reviews_count": 343,
+      "reviews_count": 350,
       "bought": "500+ bought in past month"
     },
     {
@@ -190,7 +190,7 @@
       "image": "https://m.media-amazon.com/images/I/51WSkqqndKL._SL1000_.jpg",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 255,
+      "reviews_count": 256,
       "bought": "400+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -221,56 +221,17 @@
         "Solar surplus automation"
       ],
       "cons": [
-        "4.1 stars",
+        "4.2 stars",
         "Sensor count isn't in the bullets",
         "$159.99"
       ],
       "name": "Refoss Smart Home Energy Monitor with Open API, Home Assistant, No Cloud",
       "image": "https://m.media-amazon.com/images/I/71BkferqpzL._AC_SL1500_.jpg",
       "price": 159.99,
-      "rating": 4.1,
-      "reviews_count": 202,
-      "bought": "500+ bought in past month",
+      "rating": 4.2,
+      "reviews_count": 213,
+      "bought": "400+ bought in past month",
       "first_available": "2024-10-31"
-    },
-    {
-      "asin": "B0FQ9ZNKBL",
-      "brand": "Refoss",
-      "model": "Monitor with 16 x 60 A sensors",
-      "systems": [
-        "home-assistant"
-      ],
-      "systems_label": "Refoss app",
-      "specs": {
-        "sensors": "16 x 60 A (18 circuits total)",
-        "local": "Web UI, open API, MQTT, WebSocket",
-        "solar": "Yes",
-        "cert": "Not stated in bullets"
-      },
-      "features": {
-        "circuits": true,
-        "local": true,
-        "solar": true,
-        "ul": false
-      },
-      "verdict": "Local monitoring of 18 circuits at ±1% precision, per the listing.",
-      "pros": [
-        "18 circuits",
-        "±1% precision, per the listing",
-        "Local API and MQTT"
-      ],
-      "cons": [
-        "Only 91 reviews",
-        "4.3 stars",
-        "$169.99"
-      ],
-      "name": "Refoss Smart Home Energy Monitor with 16 60A Circuit Sensor, Local Control",
-      "image": "https://m.media-amazon.com/images/I/71g3s9RonoL._SL1500_.jpg",
-      "price": 169.99,
-      "rating": 4.3,
-      "reviews_count": 91,
-      "bought": "300+ bought in past month",
-      "first_available": "2025-12-11"
     },
     {
       "asin": "B0FSZYR7V4",
@@ -299,7 +260,7 @@
         "Usage-spike alerts"
       ],
       "cons": [
-        "Only 204 reviews",
+        "Only 54 reviews",
         "Circuit sensors aren't detailed",
         "$159.98"
       ],
@@ -307,7 +268,7 @@
       "image": "https://m.media-amazon.com/images/I/71K3rwKlrqL._AC_SL1500_.jpg",
       "price": 159.98,
       "rating": 4.4,
-      "reviews_count": 204,
+      "reviews_count": 54,
       "bought": "100+ bought in past month",
       "first_available": "2025-11-24"
     },
@@ -335,7 +296,7 @@
       "pros": [
         "16 circuit sensors",
         "Names Home Assistant",
-        "$139.99, 4.3 stars"
+        "$139.99, 4.4 stars"
       ],
       "cons": [
         "Lesser-known brand",
@@ -345,8 +306,8 @@
       "name": "Smart Home Energy Monitor with 16 x 50 A Circuit Sensors, Real-Time Usage and Cost Tracking, Home Assistant Compatible",
       "image": "https://m.media-amazon.com/images/I/71xlIJjC+pL._SL1500_.jpg",
       "price": 139.99,
-      "rating": 4.3,
-      "reviews_count": 245,
+      "rating": 4.4,
+      "reviews_count": 247,
       "bought": "200+ bought in past month"
     },
     {
@@ -382,7 +343,7 @@
       "image": "https://m.media-amazon.com/images/I/71U0Mbd6iML._AC_SL1500_.jpg",
       "price": 139.99,
       "rating": 3.6,
-      "reviews_count": 132,
+      "reviews_count": 133,
       "bought": "50+ bought in past month",
       "first_available": "2023-07-28"
     },

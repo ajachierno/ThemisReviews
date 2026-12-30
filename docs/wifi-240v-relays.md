@@ -14,8 +14,8 @@ Our top pick is the DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal at 
 
 - Best Overall: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1), $57.99, 4.4 stars (214 reviews). A 240 V-only timer box in a metal housing that can run one or two devices up to 3 HP.
 - Best Budget: [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1), $41.50, 4.4 stars (109 reviews). Switches its load through an AC contactor instead of a relay, rated for 3 HP pool equipment at 240 V.
-- Best 3 HP Timer Box: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1), $51.99, 4.3 stars (1,059 reviews). A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
-- Best Metal Timer Box: [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1), $56.99, 4.2 stars (132 reviews). A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.
+- Best 3 HP Timer Box: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1), $51.99, 3.8 stars (103 reviews). A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
+- Best Metal Timer Box: [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1), $56.99, 4.2 stars (133 reviews). A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.
 - Skip: BN-LINK Smart Wi-Fi Timer Box 40 A (mixed-up listing). The title sells a smart Wi-Fi timer box, but one bullet describes a motorized dial timer with 96 pins, so you can't tell which box ships.
 
 We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 A or more, read each listing's ratings, and scored them on rating, review volume, and features: a 3 HP motor rating, a metal enclosure, a UL or ETL listing, and a sunrise/sunset timer. 240 V work belongs with a licensed electrician or under your local code.
@@ -25,12 +25,12 @@ We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1) | $57.99 | 4.4 | 214 | 95 | Best Overall |
-| 2 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) | $51.99 | 4.3 | 1059 | 87 | Best 3 HP Timer Box |
-| 3 | [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 132 | 83 | Best Metal Timer Box |
-| 4 | [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) | $41.50 | 4.4 | 109 | 80 | Best Budget |
-| 5 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $59.99 | 3.8 | 2931 | 75 |  |
-| 6 | [DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP](https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1) | $44.59 | 4.4 | 393 | 75 |  |
-| 7 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $40.84 | 4.1 | 124 | 75 |  |
+| 2 | [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 133 | 83 | Best Metal Timer Box |
+| 3 | [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) | $41.50 | 4.4 | 109 | 80 | Best Budget |
+| 4 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.8 | 103 | 80 | Best 3 HP Timer Box |
+| 5 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $40.84 | 4.1 | 125 | 76 |  |
+| 6 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $59.99 | 3.8 | 2934 | 75 |  |
+| 7 | [DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP](https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1) | $44.59 | 4.4 | 393 | 75 |  |
 | 8 | [SURAIELEC Wi-Fi Pool Timer 40 A (ETL)](https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1) | $44.64 | 4.3 | 658 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -62,38 +62,11 @@ Specs: rating: 40 A; motor: 3 HP at 240 V; voltage: 240 V; housing: Metal, IP44;
 Buy on Amazon: https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-240v-relays.html#B0CZP682FR
 
-### 2. DEWENWILS Outdoor Wi-Fi Timer Box 40 A (Best 3 HP Timer Box)
-
-DEWENWILS Outdoor Pool Pump Timer, Heavy Duty WiFi Timer Box, 40A 120V~240V
-
-Price $51.99, 4.3 stars from 1059 Amazon reviews, score 87. 100+ bought in past month.
-
-A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
-
-Works with: Home Assistant, Amazon Alexa, Google Home (DEWENWILS / Smart Life)
-
-Pros:
-
-- 3 HP at 240 V
-- Sunrise/sunset timer mode
-- ETL certified
-
-Cons:
-
-- Plastic housing
-- Single load only
-- 2.4 GHz Wi-Fi only
-
-Specs: rating: 40 A; motor: 3 HP at 240 V, 2 HP at 120 V; voltage: 120-240 V; housing: PC plastic, IP44; app: DEWENWILS or Smart Life
-
-Buy on Amazon: https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-240v-relays.html#B0F2FVK19P
-
-### 3. SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control (Best Metal Timer Box)
+### 2. SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control (Best Metal Timer Box)
 
 SURAIELEC WiFi Pool Timer, 40A, 120/240/277VAC, 2-Speed Pump Control
 
-Price $56.99, 4.2 stars from 132 Amazon reviews, score 83.
+Price $56.99, 4.2 stars from 133 Amazon reviews, score 83.
 
 A metal-cased 40 A timer that can also act as the high/low switch for a 120 V two-speed pump.
 
@@ -116,7 +89,7 @@ Specs: rating: 40 A resistive, 20 A ballast; motor: 2 HP at 240 V, 1 HP at 120 V
 Buy on Amazon: https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-240v-relays.html#B0C1R5255D
 
-### 4. SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor) (Best Budget)
+### 3. SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor) (Best Budget)
 
 SURAIELEC WiFi Pool Timer, 40AMP 240V 3HP, Heavy Duty Smart Pool Pump Timer
 
@@ -143,65 +116,38 @@ Specs: rating: 40 A, AC contactor; motor: 3 HP at 240 V; voltage: 240 V; housing
 Buy on Amazon: https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-240v-relays.html#B0DQL8GRD8
 
-### 5. DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)
+### 4. DEWENWILS Outdoor Wi-Fi Timer Box 40 A (Best 3 HP Timer Box)
 
-DEWENWILS Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box - 40A 120-277V 2HP
+DEWENWILS Outdoor Pool Pump Timer, Heavy Duty WiFi Timer Box, 40A 120V~240V
 
-Price $59.99, 3.8 stars from 2931 Amazon reviews, score 75. 100+ bought in past month.
+Price $51.99, 3.8 stars from 103 Amazon reviews, score 80. 50+ bought in past month.
 
-The older DEWENWILS box, which uses the ECO Plugs app instead of Smart Life.
+A 40 A Wi-Fi timer box rated for a 3 HP motor at 240 V, with a simplified wiring layout.
 
-Works with: Amazon Alexa, Google Home (ECO Plugs app)
-
-Pros:
-
-- UL listed
-- Metal sealed cover
-- Alexa and Google voice control
-
-Cons:
-
-- 3.8 stars
-- ECO Plugs app, no Home Assistant integration
-- Up to 12 on/off settings
-
-Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Metal sealed cover; app: ECO Plugs
-
-Buy on Amazon: https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-240v-relays.html#B07PP2KNNH
-
-### 6. DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP
-
-DEWENWILS Heavy Duty Pool Timer, WiFi Smart Timer Box - 40A 120-277VAC 2HP
-
-Price $44.59, 4.4 stars from 393 Amazon reviews, score 75. 50+ bought in past month.
-
-DEWENWILS' 120-277 V timer box with up to 15 on/off schedules, run from the Smart Life app.
-
-Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+Works with: Home Assistant, Amazon Alexa, Google Home (DEWENWILS / Smart Life)
 
 Pros:
 
-- UL listed
-- Up to 15 on/off settings
-- Jumper wires included
+- 3 HP at 240 V
+- Sunrise/sunset timer mode
+- ETL certified
 
 Cons:
 
-- 2 HP limit
-- No sunrise/sunset mode listed
+- Plastic housing
+- Single load only
 - 2.4 GHz Wi-Fi only
 
-Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Sealed cover, waterproof pad; app: Smart Life
+Specs: rating: 40 A; motor: 3 HP at 240 V, 2 HP at 120 V; voltage: 120-240 V; housing: PC plastic, IP44; app: DEWENWILS or Smart Life
 
-Buy on Amazon: https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-240v-relays.html#B09D91MP9D
+Buy on Amazon: https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B0F2FVK19P
 
-### 7. SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure
+### 5. SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure
 
 SURAIELEC WiFi Pool Timer, 40Amp 2HP, 120/240/277VAC, Metal Enclosure
 
-Price $40.84, 4.1 stars from 124 Amazon reviews, score 75. 50+ bought in past month.
+Price $40.84, 4.1 stars from 125 Amazon reviews, score 76. 50+ bought in past month.
 
 The same 40 A Smart Life timer in a lockable metal box for an exposed outdoor wall.
 
@@ -224,11 +170,65 @@ Specs: rating: 40 A resistive; motor: 2 HP at 240 V, 1 HP at 120 V; voltage: 120
 Buy on Amazon: https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-240v-relays.html#B0BHY69T8K
 
+### 6. DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)
+
+DEWENWILS Pool Pump Timer, Outdoor Smart Wi-Fi Timer Box - 40A 120-277V 2HP
+
+Price $59.99, 3.8 stars from 2934 Amazon reviews, score 75. 100+ bought in past month.
+
+The older DEWENWILS box, which uses the ECO Plugs app instead of Smart Life.
+
+Works with: Amazon Alexa, Google Home (ECO Plugs app)
+
+Pros:
+
+- UL listed
+- Metal sealed cover
+- Alexa and Google voice control
+
+Cons:
+
+- 3.8 stars
+- ECO Plugs app, no Home Assistant integration
+- Up to 12 on/off settings
+
+Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Metal sealed cover; app: ECO Plugs
+
+Buy on Amazon: https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B07PP2KNNH
+
+### 7. DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP
+
+DEWENWILS Heavy Duty Pool Timer, WiFi Smart Timer Box - 40A 120-277VAC 2HP
+
+Price $44.59, 4.4 stars from 393 Amazon reviews, score 75.
+
+DEWENWILS' 120-277 V timer box with up to 15 on/off schedules, run from the Smart Life app.
+
+Works with: Home Assistant, Amazon Alexa, Google Home (Tuya Smart Life)
+
+Pros:
+
+- UL listed
+- Up to 15 on/off settings
+- Jumper wires included
+
+Cons:
+
+- 2 HP limit
+- No sunrise/sunset mode listed
+- 2.4 GHz Wi-Fi only
+
+Specs: rating: 40 A; motor: 2 HP; voltage: 120-277 V; housing: Sealed cover, waterproof pad; app: Smart Life
+
+Buy on Amazon: https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-240v-relays.html#B09D91MP9D
+
 ### 8. SURAIELEC Wi-Fi Pool Timer 40 A (ETL)
 
 SURAIELEC WiFi Pool Timer, 40 AMP, 1HP 120V, 2HP 240V, ETL Listed
 
-Price $44.64, 4.3 stars from 658 Amazon reviews, score 74. 100+ bought in past month.
+Price $44.64, 4.3 stars from 658 Amazon reviews, score 74. 50+ bought in past month.
 
 A 40 A Wi-Fi timer box that runs a 2 HP pump or a water heater on a 240 V circuit from the Smart Life app.
 

@@ -23,7 +23,7 @@ Matter in-wall outlets are new, so this list is short. We scored the ones on Ama
 | 1 | [Eve Energy Outlet](https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.1 | 185 | 91 | Best Overall |
 | 2 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 470 | 87 |  |
 | 3 | [Legrand Radiant Wi-Fi Matter outlet](https://www.amazon.com/dp/B0CLVR6GSH?tag=themisreviews-20&linkCode=ll1) | $28.35 | 4.0 | 63 | 60 |  |
-| 4 | [JUNLIT Matter in-wall outlet (4-pack)](https://www.amazon.com/dp/B0CPLKGMQ3?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 21 | 54 |  |
+| 4 | [JUNLIT Matter in-wall outlet (4-pack)](https://www.amazon.com/dp/B0CPLKGMQ3?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 22 | 55 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -112,7 +112,7 @@ Review: https://themisreviews.com/matter-outlets.html#B0CLVR6GSH
 
 Matter Smart in-Wall Outlet, Apple&Google Home, Alexa, 2.4Ghz 15A, 4Pack
 
-Price $49.99, 4.1 stars from 21 Amazon reviews, score 54.
+Price $49.99, 4.1 stars from 22 Amazon reviews, score 55.
 
 Four Matter outlets for $49.99, about $12.50 each.
 
@@ -126,7 +126,7 @@ Pros:
 
 Cons:
 
-- Only 21 reviews
+- Only 22 reviews
 - 4.1 stars
 - Unknown brand
 
@@ -151,6 +151,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

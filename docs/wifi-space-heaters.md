@@ -12,7 +12,7 @@ Data (CSV): https://themisreviews.com/wifi-space-heaters.csv
 
 Our top pick is the FLANUR Smart Space Heater 1500W at $55.98, rated 4.3 stars from 1,002 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $55.98, 4.3 stars (1,002 reviews). Thermostat, ETL listing, and both voice assistants for $69.99.
+- Best Overall: [FLANUR Smart Space Heater 1500W](https://www.amazon.com/dp/B0H93JB64R?tag=themisreviews-20&linkCode=ll1), $55.98, 4.3 stars (1,002 reviews). Thermostat, ETL listing, and both voice assistants for $55.98.
 - Best Budget: [MORENTO Smart Space Heater](https://www.amazon.com/dp/B0DHZ7HYQC?tag=themisreviews-20&linkCode=ll1), $58.99, 4.1 stars (247 reviews). A cheap thermostat heater with voice control.
 
 We pulled the space heaters on Amazon with Wi-Fi app control and scored them on rating, review volume, and features: thermostat control, tip-over protection, and voice control.
@@ -38,13 +38,13 @@ FLANUR Space Heater for Indoor Use, 1500W Smart Electric Heater, Black
 
 Price $55.98, 4.3 stars from 1002 Amazon reviews, score 89.
 
-Thermostat, ETL listing, and both voice assistants for $69.99.
+Thermostat, ETL listing, and both voice assistants for $55.98.
 
 Works with: Amazon Alexa, Google Home (Companion app)
 
 Pros:
 
-- $69.99
+- $55.98
 - Alexa and Google
 - Thermostat
 
