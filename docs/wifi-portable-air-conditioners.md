@@ -2,7 +2,7 @@
 
 Portable air conditioners with Wi-Fi app and voice control, ranked.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Air conditioners. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-portable-air-conditioners.html  
 Data (JSON): https://themisreviews.com/wifi-portable-air-conditioners.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-portable-air-conditioners.csv
 
 ## Quick answer
 
-Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $439.99, rated 4.6 stars from 96 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the GrowthWing 14,000 BTU Smart WiFi Portable AC at $439.99, rated 4.6 stars from 96 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1), $439.99, 4.6 stars (96 reviews). Self-evaporating, so you rarely drain it.
-- Best Budget: [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1), $395.00, 3.9 stars (9,209 reviews). A popular big portable AC whose remote acts as the thermostat.
+- Best Budget: [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1), $395.00, 3.9 stars (9,211 reviews). A popular big portable AC whose remote acts as the thermostat.
 - Best for Big Rooms: [Temprium 14,000 BTU Smart Portable AC](https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1), $409.99, 4.3 stars (72 reviews). The quietest big portable AC here.
 
 We pulled the portable air conditioners on Amazon with Wi-Fi control and scored them on rating, review volume, and features: quiet modes, self-evaporation, heat mode, and voice control.
@@ -25,7 +25,7 @@ We pulled the portable air conditioners on Amazon with Wi-Fi control and scored 
 | 1 | [GrowthWing 14,000 BTU Smart WiFi Portable AC](https://www.amazon.com/dp/B0HCYKKLLG?tag=themisreviews-20&linkCode=ll1) | $439.99 | 4.6 | 96 | 90 | Best Overall |
 | 2 | [Temprium 14,000 BTU Smart Portable AC](https://www.amazon.com/dp/B0GMGR4BJV?tag=themisreviews-20&linkCode=ll1) | $409.99 | 4.3 | 72 | 86 | Best for Big Rooms |
 | 3 | [BLACK+DECKER BPACT12WT 12,000 BTU](https://www.amazon.com/dp/B01DLPUWGW?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.1 | 7517 | 79 |  |
-| 4 | [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1) | $395.00 | 3.9 | 9209 | 78 | Best Budget |
+| 4 | [BLACK+DECKER BPACT14WT 14,000 BTU](https://www.amazon.com/dp/B01DLPUWHQ?tag=themisreviews-20&linkCode=ll1) | $395.00 | 3.9 | 9211 | 78 | Best Budget |
 | 5 | [BLACK+DECKER 14,000 BTU with Heat](https://www.amazon.com/dp/B01DLPUWJ4?tag=themisreviews-20&linkCode=ll1) | $499.99 | 3.9 | 6104 | 78 |  |
 | 6 | [SereneLife 8,000 BTU Portable AC with WiFi](https://www.amazon.com/dp/B0H1YF1LCT?tag=themisreviews-20&linkCode=ll1) | $329.90 | 3.6 | 24 | 51 |  |
 
@@ -114,7 +114,7 @@ Review: https://themisreviews.com/wifi-portable-air-conditioners.html#B01DLPUWGW
 
 BLACK+DECKER Smart Portable Air Conditioner, 14,000 BTU, BPACT14WT, White
 
-Price $395.00, 3.9 stars from 9209 Amazon reviews, score 78. 100+ bought in past month.
+Price $395.00, 3.9 stars from 9211 Amazon reviews, score 78. 100+ bought in past month.
 
 A popular big portable AC whose remote acts as the thermostat.
 
@@ -122,7 +122,7 @@ Works with: Amazon Alexa, Google Home (BLACK+DECKER app)
 
 Pros:
 
-- 9,209 reviews
+- 9,211 reviews
 - Sold by Amazon
 - Follow Me remote
 
@@ -204,6 +204,7 @@ Cool the room before you get home, schedules, and Alexa or Google voice control.
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

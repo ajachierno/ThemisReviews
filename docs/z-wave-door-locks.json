@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-29",
- "updated": "2026-12-29",
+ "data_captured": "2026-12-30",
+ "updated": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-29",
-  "lead": "Our top pick is the Kwikset HomeConnect 918 at $243.94, rated 4.1 stars from 91 Amazon reviews (prices checked Dec 29, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the Kwikset HomeConnect 918 at $213.00, rated 4.1 stars from 92 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DTBJJ8KR",
     "name": "Kwikset HomeConnect 918",
-    "price": 243.94,
+    "price": 213.0,
     "rating": 4.1,
-    "reviews_count": 91,
+    "reviews_count": 92,
     "reason": "Kwikset's touchscreen Z-Wave lock with Long Range and a contemporary look.",
     "amazon_url": "https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Kwikset HomeConnect 620",
     "price": 114.99,
     "rating": 4.1,
-    "reviews_count": 396,
+    "reviews_count": 398,
     "reason": "The cheapest Long Range Z-Wave lock here, with S2 and SmartStart.",
     "amazon_url": "https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,7 +61,7 @@
     "label": "Best Long Range",
     "asin": "B0GT9NHTNB",
     "name": "ULTRALOQ Bolt Z-Wave",
-    "price": 139.99,
+    "price": 149.99,
     "rating": 4.3,
     "reviews_count": 64,
     "reason": "A current 800 Series Long Range lock that names Home Assistant, SmartThings, and Alarm.com in the listing.",
@@ -85,8 +85,8 @@
    "label": "Best Overall",
    "asin": "B0DTBJJ8KR",
    "name": "Kwikset HomeConnect 918",
-   "price": 243.94,
-   "why": "Highest score on the page (75): 4.1 stars from 91 reviews, $243.94.",
+   "price": 213.0,
+   "why": "Highest score on the page (75): 4.1 stars from 92 reviews, $213.00.",
    "amazon_url": "https://www.amazon.com/dp/B0DTBJJ8KR?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,15 +94,15 @@
    "asin": "B0DWGXFS8H",
    "name": "Kwikset HomeConnect 620",
    "price": 114.99,
-   "why": "Highest score (74) among the cheapest third of picks (up to $193.33 each): 4.1 stars from 396 reviews, $114.99.",
+   "why": "Highest score (74) among the cheapest third of picks (up to $193.33 each): 4.1 stars from 398 reviews, $114.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWGXFS8H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Long Range",
    "asin": "B0GT9NHTNB",
    "name": "ULTRALOQ Bolt Z-Wave",
-   "price": 139.99,
-   "why": "Highest score (74) among picks marked Yes for Long Range: 4.3 stars from 64 reviews, $139.99.",
+   "price": 149.99,
+   "why": "Highest score (74) among picks marked Yes for Long Range: 4.3 stars from 64 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GT9NHTNB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -122,10 +122,10 @@
    "name": "Kwikset HomeConnect 918 Contemporary Z-Wave Long Range Touchscreen Lock, Matte Black",
    "brand": "Kwikset",
    "model": "HomeConnect 918",
-   "price": 243.94,
+   "price": 213.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 91,
+   "reviews_count": 92,
    "score": 75,
    "awards": [
     "Best Overall"
@@ -150,8 +150,8 @@
     "100+ bought in the past month, sold by Amazon"
    ],
    "cons": [
-    "$243.94",
-    "Only 91 reviews",
+    "$213.00",
+    "Only 92 reviews",
     "Needs a Z-Wave hub"
    ],
    "specs": {
@@ -179,7 +179,7 @@
    "price": 114.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 396,
+   "reviews_count": 398,
    "score": 74,
    "awards": [
     "Best Budget"
@@ -229,7 +229,7 @@
    "name": "ULTRALOQ Bolt Z-Wave Deadbolt Smart Lock with 800 Series Z-Wave Long Range",
    "brand": "ULTRALOQ",
    "model": "Bolt Z-Wave",
-   "price": 139.99,
+   "price": 149.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 64,
@@ -259,7 +259,7 @@
    "cons": [
     "Only 64 reviews",
     "Sold by the brand",
-    "$139.99"
+    "$149.99"
    ],
    "specs": {
     "series": "800 Series (ZG28)",
@@ -283,7 +283,7 @@
    "name": "Yale Assure Lock Touchscreen Deadbolt with Z-Wave, Black Suede",
    "brand": "Yale",
    "model": "Assure Lock Touchscreen (Z-Wave)",
-   "price": 229.41,
+   "price": 229.28,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 227,
@@ -310,7 +310,7 @@
    ],
    "cons": [
     "No physical key",
-    "$229.41",
+    "$229.28",
     "Older Assure generation"
    ],
    "specs": {
@@ -558,6 +558,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-29",
    "notes": [

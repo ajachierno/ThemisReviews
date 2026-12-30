@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-29",
- "updated": "2026-12-29",
+ "data_captured": "2026-12-30",
+ "updated": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-29",
-  "lead": "Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 49,073 Amazon reviews (prices checked Dec 29, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 49,086 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Govee H5075",
     "price": 12.99,
     "rating": 4.5,
-    "reviews_count": 49073,
+    "reviews_count": 49086,
     "reason": "The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.",
     "amazon_url": "https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1"
    }
@@ -56,7 +56,7 @@
    "asin": "B07Y36FWTT",
    "name": "Govee H5075",
    "price": 12.99,
-   "why": "Highest score on the page (96): 4.5 stars from 49,073 reviews, $12.99.",
+   "why": "Highest score on the page (96): 4.5 stars from 49,086 reviews, $12.99.",
    "amazon_url": "https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -71,7 +71,7 @@
    "price": 12.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 49073,
+   "reviews_count": 49086,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -89,7 +89,7 @@
    "verdict": "The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.",
    "pros": [
     "$12.99",
-    "49,073 reviews, 10K+ bought in the past month",
+    "49,086 reviews, 10K+ bought in the past month",
     "3 in. LCD with min/max and comfort indicator",
     "Official Home Assistant support"
    ],
@@ -580,6 +580,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-29",
    "notes": [

@@ -2,7 +2,7 @@
 
 Wi-Fi pet fountains with low-water and filter alerts, ranked.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Pet fountains. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-pet-fountains.html  
 Data (JSON): https://themisreviews.com/wifi-pet-fountains.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-pet-fountains.csv
 
 ## Quick answer
 
-Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,205 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the PETLIBRO Dockstream 2 Cordless (3 L) at $76.49, rated 4.2 stars from 4,205 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1), $76.49, 4.2 stars (4,205 reviews). The Dockstream 2 without the cord: the same drinking scale, on a battery that lasts up to a month.
 - Best Budget: [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1), $61.35, 3.9 stars (184 reviews). A 10 L fountain for big dogs or multi-pet homes.
 - Best Cordless: [PETKIT Eversweet Max 2 Cordless (3 L)](https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1), $84.99, 4.2 stars (198 reviews). A cordless fountain whose parts are dishwasher safe, except the battery pack.
-- Best Premium: [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1), $210.99, 4.1 stars (191 reviews). Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.
+- Best Premium: [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1), $229.99, 4.1 stars (191 reviews). Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.
 
 We pulled the smart pet water fountains on Amazon and scored them on rating, review volume, and features: wireless pumps, capacity, drinking tracking, and app alerts.
 
@@ -25,7 +25,7 @@ We pulled the smart pet water fountains on Amazon and scored them on rating, rev
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [PETLIBRO Dockstream 2 Cordless (3 L)](https://www.amazon.com/dp/B0FDKVJNXB?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.2 | 4205 | 88 | Best Overall |
 | 2 | [PETKIT Eversweet Max 2 Cordless (3 L)](https://www.amazon.com/dp/B0FHQC19RV?tag=themisreviews-20&linkCode=ll1) | $84.99 | 4.2 | 198 | 88 | Best Cordless |
-| 3 | [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1) | $210.99 | 4.1 | 191 | 86 | Best Premium |
+| 3 | [PETKIT Eversweet Ultra (5 L, AI camera)](https://www.amazon.com/dp/B0GWJ2QWXF?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.1 | 191 | 86 | Best Premium |
 | 4 | [Vacqueen Smart Dog Water Fountain (10 L)](https://www.amazon.com/dp/B0G52BXW5H?tag=themisreviews-20&linkCode=ll1) | $61.35 | 3.9 | 184 | 85 | Best Budget |
 | 5 | [PETLIBRO Dockstream 2 (3 L, plug-in)](https://www.amazon.com/dp/B0FDKQGRCK?tag=themisreviews-20&linkCode=ll1) | $67.98 | 4.3 | 18927 | 82 |  |
 | 6 | [PETLIBRO Dog Water Fountain (3 L)](https://www.amazon.com/dp/B0GQ9MV5R4?tag=themisreviews-20&linkCode=ll1) | $71.99 | 4.2 | 404 | 82 |  |
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/wifi-pet-fountains.html#B0FHQC19RV
 
 PETKIT Eversweet Ultra Cat Water Fountain with AI Camera, Filterless
 
-Price $210.99, 4.1 stars from 191 Amazon reviews, score 86. 1K+ bought in past month.
+Price $229.99, 4.1 stars from 191 Amazon reviews, score 86. 1K+ bought in past month.
 
 Separate clean and dirty tanks plus a camera with night vision, for two weeks per refill.
 
@@ -100,7 +100,7 @@ Pros:
 
 Cons:
 
-- $210.99
+- $229.99
 - Only 191 reviews
 - 4.1 stars
 
@@ -251,6 +251,7 @@ Usually every two to four weeks, depending on how many pets drink from it. The a
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: PETLIBRO Dockstream 2 Cordless (3 L). New Best Cordless: PETKIT Eversweet Max 2 Cordless (3 L).
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: PETKIT Eversweet Max 2 Cordless (3 L). New Best Cordless: PETLIBRO Dockstream 2 Cordless (3 L).
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

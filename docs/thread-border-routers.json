@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-29",
- "updated": "2026-12-29",
+ "data_captured": "2026-12-30",
+ "updated": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-29",
-  "lead": "Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,812 Amazon reviews (prices checked Dec 29, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the Aqara Hub M3 at $159.99, rated 4.1 stars from 1,816 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Hub M3",
     "price": 159.99,
     "rating": 4.1,
-    "reviews_count": 1812,
+    "reviews_count": 1816,
     "reason": "A full Thread and Matter hub with an IR blaster and PoE, for up to 127 Thread devices.",
     "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara Hub M100",
     "price": 49.99,
     "rating": 3.8,
-    "reviews_count": 1150,
+    "reviews_count": 1152,
     "reason": "The cheapest standalone Thread border router here, and it plugs into any USB port.",
     "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "SONOFF Dongle Max (Dongle-M)",
     "price": 42.9,
     "rating": 4.4,
-    "reviews_count": 869,
+    "reviews_count": 873,
     "reason": "A network-connected Thread or Zigbee radio you can place anywhere you have Ethernet.",
     "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 159.99,
-   "why": "Highest score on the page (92): 4.1 stars from 1,812 reviews, $159.99.",
+   "why": "Highest score on the page (92): 4.1 stars from 1,816 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,7 +94,7 @@
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,150 reviews, $49.99.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $49.99 each): 3.8 stars from 1,152 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,7 +110,7 @@
    "asin": "B0FMJH4DPN",
    "name": "SONOFF Dongle Max (Dongle-M)",
    "price": 42.9,
-   "why": "Highest score (78) among picks that work with Home Assistant: 4.4 stars from 869 reviews, $42.90.",
+   "why": "Highest score (78) among picks that work with Home Assistant: 4.4 stars from 873 reviews, $42.90.",
    "amazon_url": "https://www.amazon.com/dp/B0FMJH4DPN?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1812,
+   "reviews_count": 1816,
    "score": 92,
    "awards": [
     "Best Overall"
@@ -151,7 +151,7 @@
     "Supports 127 Thread devices, per the listing",
     "Ethernet with PoE or dual-band Wi-Fi",
     "IR blaster",
-    "1,812 reviews"
+    "1,816 reviews"
    ],
    "cons": [
     "$159.99",
@@ -340,7 +340,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1150,
+   "reviews_count": 1152,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -397,7 +397,7 @@
    "price": 42.9,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 869,
+   "reviews_count": 873,
    "score": 78,
    "awards": [
     "Best for Home Assistant"
@@ -505,6 +505,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-29",
    "notes": [

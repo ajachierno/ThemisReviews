@@ -2,7 +2,7 @@
 
 Bulbs that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Matter; product type: Smart bulbs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-bulbs.html  
 Data (JSON): https://themisreviews.com/matter-bulbs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-bulbs.csv
 
 ## Quick answer
 
-Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.0 stars from 255 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Aqara LED Bulb T2 at $23.99, rated 4.0 stars from 255 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1), $23.99, 4.0 stars (255 reviews). The Thread option: a bright Matter-over-Thread bulb that doesn't touch your Wi-Fi.
-- Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $24.58, 4.3 stars (1,794 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
+- Best Budget: [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1), $24.69, 4.3 stars (1,803 reviews). A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
 - Best Bright Bulb: [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1), $31.99, 4.6 stars (188 reviews). The brightest Matter bulb here, for rooms with one main light.
 
 We pulled the Matter smart bulbs selling on Amazon and scored them on rating, review volume, and features: full color, brightness, and Thread versus Wi-Fi. The table shows which radio each bulb uses.
@@ -24,7 +24,7 @@ We pulled the Matter smart bulbs selling on Amazon and scored them on rating, re
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Aqara LED Bulb T2](https://www.amazon.com/dp/B0DN63SFWL?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.0 | 255 | 85 | Best Overall |
 | 2 | [Linkind Matter 1600 lm](https://www.amazon.com/dp/B0CW1RBHGS?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.6 | 188 | 84 | Best Bright Bulb |
-| 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $24.58 | 4.3 | 1794 | 81 | Best Budget |
+| 3 | [Tapo L535E (2-pack)](https://www.amazon.com/dp/B0CFG9SHPQ?tag=themisreviews-20&linkCode=ll1) | $24.69 | 4.3 | 1803 | 81 | Best Budget |
 | 4 | [Nanoleaf Essentials A19 (2-pack)](https://www.amazon.com/dp/B0FGK5D33V?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.1 | 1625 | 79 |  |
 | 5 | [Linkind Matter Edison ST19 (4-pack)](https://www.amazon.com/dp/B0BVB24KYL?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.4 | 219 | 76 |  |
 | 6 | [Linkind Matter BR30 (4-pack)](https://www.amazon.com/dp/B0BJTFQKB9?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.2 | 591 | 74 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/matter-bulbs.html#B0CW1RBHGS
 
 Tapo Multicolor Dimmable Smart Light Bulbs, L535E(2-Pack), A19 E26, 1100LM
 
-Price $24.58, 4.3 stars from 1794 Amazon reviews, score 81. 2K+ bought in past month.
+Price $24.69, 4.3 stars from 1803 Amazon reviews, score 81. 2K+ bought in past month.
 
 A bright Matter bulb that's cheap per bulb, from a brand with a solid app.
 
@@ -103,7 +103,7 @@ Pros:
 
 - 1,100 lumens
 - Matter multi-admin
-- 1,794 reviews, 2K+ bought in the past month
+- 1,803 reviews, 2K+ bought in the past month
 - Sold by Amazon
 
 Cons:
@@ -321,6 +321,7 @@ Wi-Fi and Matter-over-Wi-Fi bulbs connect to your router directly. Zigbee bulbs 
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

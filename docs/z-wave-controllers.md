@@ -2,7 +2,7 @@
 
 Z-Wave USB sticks and all-in-one hubs, ranked from live Amazon data.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Z-Wave; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Z-Wave; product type: Hubs and controllers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-controllers.html  
 Data (JSON): https://themisreviews.com/z-wave-controllers.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/z-wave-controllers.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 194 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (194 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
+- Best Overall: [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.5 stars (195 reviews). Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
 - Best for Home Assistant: [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1), $39.95, 4.4 stars (106 reviews). An 800 Series Long Range stick that runs mesh and Long Range devices together and migrates older networks.
 - Best Multi-Radio: [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1), $209.95, 3.9 stars (426 reviews). A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.
 
@@ -23,7 +23,7 @@ We pulled the Z-Wave USB controllers and hubs selling on Amazon and scored them 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Hubitat Elevation C-8 Pro](https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1) | $209.95 | 3.9 | 426 | 86 | Best Multi-Radio |
-| 2 | [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 194 | 84 | Best Overall |
+| 2 | [Aeotec Z-Stick 10 Pro](https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 195 | 84 | Best Overall |
 | 3 | [Homey Pro (2026)](https://www.amazon.com/dp/B0G52DX5M3?tag=themisreviews-20&linkCode=ll1) | $449.00 | 4.0 | 79 | 77 |  |
 | 4 | [HomeSeer SmartStick G8](https://www.amazon.com/dp/B0D29Y1L5H?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.4 | 106 | 75 | Best for Home Assistant |
 | 5 | [Aeotec Z-Stick 7 Plus](https://www.amazon.com/dp/B094NW5B68?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.5 | 257 | 70 |  |
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/z-wave-controllers.html#B0CR4G1G8M
 
 Aeotec Z-Stick 10 Pro, Zigbee 3.0 and Z-Wave 800 Series Long Range USB Adapter for Home Assistant
 
-Price $59.99, 4.5 stars from 194 Amazon reviews, score 84. 500+ bought in past month.
+Price $59.99, 4.5 stars from 195 Amazon reviews, score 84. 500+ bought in past month.
 
 Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.
 
@@ -183,6 +183,7 @@ Somewhere central and out in the open, not in a metal cabinet or right next to t
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-19: Prices, ratings, and review counts refreshed from Amazon.

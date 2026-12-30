@@ -2,7 +2,7 @@
 
 Cheap Bluetooth thermometer-hygrometers you can read on your phone, ranked.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Bluetooth; product type: Temperature sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-temperature-sensors.html  
 Data (JSON): https://themisreviews.com/bluetooth-temperature-sensors.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-temperature-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 49,073 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Govee H5075 at $12.99, rated 4.5 stars from 49,086 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (49,073 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
+- Best Overall: [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (49,086 reviews). The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
 We pulled the Bluetooth temperature and humidity sensors selling on Amazon and scored them on rating, review volume, and features: displays, range, and how easily Home Assistant can read them with a Bluetooth adapter or proxy.
 
@@ -20,7 +20,7 @@ We pulled the Bluetooth temperature and humidity sensors selling on Amazon and s
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 49073 | 96 | Best Overall |
+| 1 | [Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 49086 | 96 | Best Overall |
 | 2 | [Govee H5100 (3-pack)](https://www.amazon.com/dp/B09DPCW47P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 1075 | 95 |  |
 | 3 | [Govee H5074](https://www.amazon.com/dp/B07R586J37?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 13414 | 87 |  |
 | 4 | [SwitchBot Indoor/Outdoor Thermo-Hygrometer (3-pack)](https://www.amazon.com/dp/B0BVZC9Q31?tag=themisreviews-20&linkCode=ll1) | $31.59 | 4.2 | 10611 | 87 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control
 
-Price $12.99, 4.5 stars from 49073 Amazon reviews, score 96. 10K+ bought in past month.
+Price $12.99, 4.5 stars from 49086 Amazon reviews, score 96. 10K+ bought in past month.
 
 The best Bluetooth sensor for most rooms: cheap, accurate, readable, and wildly popular.
 
@@ -46,7 +46,7 @@ Works with: Home Assistant (Govee Home app)
 Pros:
 
 - $12.99
-- 49,073 reviews, 10K+ bought in the past month
+- 49,086 reviews, 10K+ bought in the past month
 - 3 in. LCD with min/max and comfort indicator
 - Official Home Assistant support
 
@@ -318,6 +318,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

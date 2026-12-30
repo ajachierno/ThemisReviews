@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo MagCam C425 at $80.95, rated 4.2 stars from 4,017 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Tapo MagCam C425 at $89.99, rated 4.2 stars from 4,024 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $80.95, 4.2 stars (4,017 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
+- Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $89.99, 4.2 stars (4,024 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
 - Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $87.98, 4.3 stars (34,235 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
 - Best Image: [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1), $99.99, 4.2 stars (1,579 reviews). 4K solar camera with on-device facial recognition and local storage.
 
@@ -22,7 +22,7 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) | $80.95 | 4.2 | 4017 | 93 | Best Overall |
+| 1 | [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 4024 | 93 | Best Overall |
 | 2 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 1579 | 93 | Best Image |
 | 3 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 7036 | 92 |  |
 | 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 6699 | 86 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425
 
-Price $80.95, 4.2 stars from 4017 Amazon reviews, score 93. 2K+ bought in past month.
+Price $89.99, 4.2 stars from 4024 Amazon reviews, score 93. 2K+ bought in past month.
 
 A magnetic, battery-powered 2K camera that sticks anywhere.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $80.95
+- $89.99
 - 4.2 stars
 - Battery needs recharging without the solar panel
 
@@ -317,6 +317,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

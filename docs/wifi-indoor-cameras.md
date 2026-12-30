@@ -2,7 +2,7 @@
 
 Indoor cameras for home security, pets, and babies, ranked from live Amazon data.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Indoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-indoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-indoor-cameras.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-indoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,539 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Tapo C211 (2-pack) at $44.99, rated 4.5 stars from 24,583 Amazon reviews (prices checked Dec 30, 2026).
 
-- Best Overall: [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (24,539 reviews). The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
-- Best Budget: [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (34,797 reviews). A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
+- Best Overall: [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1), $44.99, 4.5 stars (24,583 reviews). The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
+- Best Budget: [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (34,813 reviews). A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
 - Best for Alexa: [eufy Indoor Cam E30 (4K)](https://www.amazon.com/dp/B0DJVGZQW7?tag=themisreviews-20&linkCode=ll1), $59.99, 4.4 stars (3,085 reviews). 4K with pan, local storage, no subscription, and Apple HomeKit support.
 - Best No Subscription: [Reolink E1 (4MP)](https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1), $30.59, 4.2 stars (19,011 reviews). The camera for local-control fans: ONVIF and RTSP streams, local storage, and Home Assistant support.
 - Skip: Funstorm B11 "4K" mini cam. It promises 4K and 100 days on a battery for $29.97, but never names its app and offers only a cloud storage trial.
@@ -24,11 +24,11 @@ We pulled the best-selling indoor Wi-Fi cameras on Amazon and scored them on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 24539 | 96 | Best Overall |
+| 1 | [Tapo C211 (2-pack)](https://www.amazon.com/dp/B0D7XPXCSL?tag=themisreviews-20&linkCode=ll1) | $44.99 | 4.5 | 24583 | 96 | Best Overall |
 | 2 | [eufy Indoor Cam E30 (4K)](https://www.amazon.com/dp/B0DJVGZQW7?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 3085 | 95 | Best for Alexa |
 | 3 | [Reolink E1 (4MP)](https://www.amazon.com/dp/B07X81M2D2?tag=themisreviews-20&linkCode=ll1) | $30.59 | 4.2 | 19011 | 93 | Best No Subscription |
 | 4 | [Aqara Camera E1](https://www.amazon.com/dp/B0CCHQ38D2?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 1903 | 93 |  |
-| 5 | [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 34797 | 86 | Best Budget |
+| 5 | [Kasa EC71](https://www.amazon.com/dp/B0BXMSS8Z7?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 34813 | 86 | Best Budget |
 | 6 | [aosu 2K indoor camera](https://www.amazon.com/dp/B0B28H2DFZ?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 5976 | 86 |  |
 | 7 | [Tapo C100](https://www.amazon.com/dp/B0866S3D82?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 30090 | 78 |  |
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo 2K Pan Tilt Security Camera for Baby Monitor, Dog Camera,C211(2-Pack)
 
-Price $44.99, 4.5 stars from 24539 Amazon reviews, score 96. 5K+ bought in past month.
+Price $44.99, 4.5 stars from 24583 Amazon reviews, score 96. 4K+ bought in past month.
 
 The best value indoor camera: two 2K pan-and-tilt cameras with free local recording.
 
@@ -48,7 +48,7 @@ Pros:
 
 - 2K with pan and tilt
 - microSD recording, no subscription needed
-- 24,539 reviews, 5K+ bought in the past month
+- 24,583 reviews, 5K+ bought in the past month
 - Sold by Amazon
 
 Cons:
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/wifi-indoor-cameras.html#B0CCHQ38D2
 
 Kasa 1080p Indoor Pan/Tilt Wired Security Camera, Baby & Pet Monitor, EC71
 
-Price $24.99, 4.4 stars from 34797 Amazon reviews, score 86. 5K+ bought in past month.
+Price $24.99, 4.4 stars from 34813 Amazon reviews, score 86. 5K+ bought in past month.
 
 A pan-and-tilt camera with microSD recording, popular as a baby and pet monitor.
 
@@ -159,7 +159,7 @@ Pros:
 
 - Pan and tilt
 - microSD recording
-- 34,797 reviews
+- 34,813 reviews
 
 Cons:
 
@@ -259,6 +259,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

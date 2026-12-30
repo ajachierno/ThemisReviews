@@ -2,7 +2,7 @@
 
 Tiny, cheap Zigbee contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Zigbee; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-door-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-door-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 99 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Shelly BLU Door/Window ZB at $22.99, rated 4.6 stars from 99 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1), $22.99, 4.6 stars (99 reviews). A Zigbee and Bluetooth sensor that also reads tilt and light level, with a 5-year battery.
-- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (444 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
+- Best Budget: [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1), $13.90, 4.2 stars (445 reviews). A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 - Best for Aqara Homes: [Aqara Door and Window Sensor](https://www.amazon.com/dp/B07D37VDM3?tag=themisreviews-20&linkCode=ll1), $17.99, 4.4 stars (7,846 reviews). The most-reviewed Zigbee contact sensor. Tiny, cheap, and built around Aqara's hub.
 - Best Multi-Sensor: [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1), $38.99, 4.5 stars (369 reviews). The SmartThings-era multipurpose sensor: open/close plus vibration, tilt, and temperature in one Zigbee unit.
 - Skip: Visonic / Xfinity MCT-350 (XHS2). It's a sensor made for Comcast's Xfinity Home alarm system, resold by a third party with no description at all.
@@ -27,7 +27,7 @@ We pulled the Zigbee door and window sensors selling on Amazon and scored them o
 | 1 | [Shelly BLU Door/Window ZB](https://www.amazon.com/dp/B0G52D5CY6?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.6 | 99 | 90 | Best Overall |
 | 2 | [Aeotec SmartThings Multipurpose Sensor](https://www.amazon.com/dp/B095TPSQ3S?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.5 | 369 | 89 | Best Multi-Sensor |
 | 3 | [SONOFF SNZB-04PR1](https://www.amazon.com/dp/B0HB933HR1?tag=themisreviews-20&linkCode=ll1) | $15.90 | 4.4 | 139 | 87 |  |
-| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 444 | 85 | Best Budget |
+| 4 | [SONOFF SNZB-04PR2](https://www.amazon.com/dp/B0GKFB3XCL?tag=themisreviews-20&linkCode=ll1) | $13.90 | 4.2 | 445 | 85 | Best Budget |
 | 5 | [THIRDREALITY Zigbee contact sensor](https://www.amazon.com/dp/B08R9PH4JT?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 807 | 81 |  |
 | 6 | [THIRDREALITY Zigbee contact sensor (2-pack)](https://www.amazon.com/dp/B09XCWRHCT?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 213 | 81 |  |
 | 7 | [Haozee Door and window sensor](https://www.amazon.com/dp/B0FHH6WTD6?tag=themisreviews-20&linkCode=ll1) | $9.99 | 4.4 | 74 | 77 |  |
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/zigbee-door-sensors.html#B0HB933HR1
 
 SONOFF SenseGuard DW Gen2 SNZB-04PR2 Zigbee Door/Window Contact Sensor, Tamper Proof, Works with Alexa, Home Assistant and SmartThings, 1-Pack
 
-Price $13.90, 4.2 stars from 444 Amazon reviews, score 85. 400+ bought in past month.
+Price $13.90, 4.2 stars from 445 Amazon reviews, score 85. 400+ bought in past month.
 
 A cheap, AAA-powered sensor with a tamper alert if someone pulls it off the frame.
 
@@ -341,6 +341,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

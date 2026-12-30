@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart plugs",
- "data_captured": "2026-12-28",
- "updated": "2026-12-28",
+ "data_captured": "2026-12-30",
+ "updated": "2026-12-30",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,17 +33,17 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-28",
-  "lead": "Our top pick is the Kasa EP25 (2-pack) at $21.98, rated 4.2 stars from 5,221 Amazon reviews (prices checked Dec 28, 2026).",
+  "as_of": "2026-12-30",
+  "lead": "Our top pick is the Kasa EP25 (2-pack) at $24.99, rated 4.2 stars from 5,235 Amazon reviews (prices checked Dec 30, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0CHDCYSW7",
     "name": "Kasa EP25 (2-pack)",
-    "price": 21.98,
+    "price": 24.99,
     "rating": 4.2,
-    "reviews_count": 5221,
-    "reason": "Two mini plugs that work with Apple Home and track energy use, for about $11 each.",
+    "reviews_count": 5235,
+    "reason": "Two mini plugs that work with Apple Home and track energy use, for about $12.50 each.",
     "amazon_url": "https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1"
    },
    {
@@ -53,7 +53,7 @@
     "price": 15.99,
     "rating": 4.5,
     "reviews_count": 17817,
-    "reason": "A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $6 more and adds Apple Home.",
+    "reason": "A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $9 more and adds Apple Home.",
     "amazon_url": "https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1"
    },
    {
@@ -81,8 +81,8 @@
    "label": "Best Overall",
    "asin": "B0CHDCYSW7",
    "name": "Kasa EP25 (2-pack)",
-   "price": 21.98,
-   "why": "Highest score on the page (85): 4.2 stars from 5,221 reviews, $21.98.",
+   "price": 24.99,
+   "why": "Highest score on the page (85): 4.2 stars from 5,235 reviews, $24.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,10 +110,10 @@
    "name": "Kasa Smart Plug Mini 15A, EP25P2, Apple HomeKit Supported",
    "brand": "Kasa",
    "model": "EP25 (2-pack)",
-   "price": 21.98,
+   "price": 24.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 5221,
+   "reviews_count": 5235,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -131,12 +131,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
-   "verdict": "Two mini plugs that work with Apple Home and track energy use, for about $11 each.",
+   "bought_last_month": "2K+ bought in past month",
+   "verdict": "Two mini plugs that work with Apple Home and track energy use, for about $12.50 each.",
    "pros": [
     "Works with Apple Home, Alexa, Google, and SmartThings",
     "Real-time and historical energy monitoring",
-    "$21.98 for two plugs, 5,221 reviews",
+    "$24.99 for two plugs, 5,235 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -185,7 +185,7 @@
     "subscription": true
    },
    "bought_last_month": "3K+ bought in past month",
-   "verdict": "A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $6 more and adds Apple Home.",
+   "verdict": "A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $9 more and adds Apple Home.",
    "pros": [
     "Energy monitoring",
     "$15.99 with 17,817 reviews",
@@ -217,7 +217,7 @@
    "name": "Tapo Smart Plug Wi-Fi, Energy Monitoring, P115(2-Pack), 15A",
    "brand": "Tapo",
    "model": "P115 (2-pack)",
-   "price": 17.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 1500,
@@ -235,10 +235,10 @@
     "subscription": true
    },
    "bought_last_month": "4K+ bought in past month",
-   "verdict": "Two energy-monitoring plugs for about $9 each, with bill estimates and an auto-shutoff for devices that draw too much power.",
+   "verdict": "Two energy-monitoring plugs for about $10 each, with bill estimates and an auto-shutoff for devices that draw too much power.",
    "pros": [
     "Energy monitoring with cost estimates",
-    "$17.99 for two plugs, 1,500 reviews",
+    "$19.99 for two plugs, 1,500 reviews",
     "Sold by Amazon"
    ],
    "cons": [
@@ -367,7 +367,7 @@
    "name": "Kasa Smart Plug HS103P2, Wi-Fi Outlet Works with Alexa, 2-Pack",
    "brand": "Kasa",
    "model": "HS103P2 (2-pack)",
-   "price": 19.37,
+   "price": 21.03,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 151193,
@@ -387,7 +387,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "Kasa's classic plug in a two-pack, with 151,193 reviews behind it.",
    "pros": [
-    "Two plugs for $19.37",
+    "Two plugs for $21.03",
     "4.6 stars from 151,193 reviews",
     "10K+ bought in the past month"
    ],
@@ -658,6 +658,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

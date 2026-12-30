@@ -2,7 +2,7 @@
 
 Z-Wave repeaters that strengthen a weak mesh, ranked.
 
-Data captured 2026-12-29 from Amazon listings; protocol: Z-Wave; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-30 from Amazon listings; protocol: Z-Wave; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-range-extenders.html  
 Data (JSON): https://themisreviews.com/z-wave-range-extenders.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-range-extenders.csv
 
 ## Quick answer
 
-Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 519 Amazon reviews (prices checked Dec 29, 2026).
+Our top pick is the Minoston Mini Z-Wave 800 plug (repeater) at $28.99, rated 4.6 stars from 519 Amazon reviews (prices checked Dec 30, 2026).
 
 - Best Overall: [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1), $28.99, 4.6 stars (519 reviews). A cheap 800 Series plug sold as a repeater and range extender.
-- Best Long Range Plug: [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (85 reviews). A Long Range smart plug that strengthens the mesh while it switches a lamp.
+- Best Long Range Plug: [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (86 reviews). A Long Range smart plug that strengthens the mesh while it switches a lamp.
 - Best for Ring Alarm: [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1), $14.99, 4.3 stars (4,227 reviews). Only for Ring Alarm: it boosts the Ring Base Station's network and nothing else.
 
 We pulled the Z-Wave range extenders on Amazon and scored them on rating, review volume, and features: 800 Series and Long Range support, and a pass-through outlet.
@@ -23,7 +23,7 @@ We pulled the Z-Wave range extenders on Amazon and scored them on rating, review
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Minoston Mini Z-Wave 800 plug (repeater)](https://www.amazon.com/dp/B0CQX4JFV2?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.6 | 519 | 89 | Best Overall |
-| 2 | [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) | $35.95 | 4.8 | 85 | 86 | Best Long Range Plug |
+| 2 | [Zooz ZEN04 800LR Smart Plug](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) | $35.95 | 4.8 | 86 | 86 | Best Long Range Plug |
 | 3 | [Aeotec Range Extender 7](https://www.amazon.com/dp/B081G97TLB?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.2 | 850 | 82 |  |
 | 4 | [New One Z-Wave 800 smart plug (repeater)](https://www.amazon.com/dp/B0CQS4SS9F?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.7 | 35 | 80 |  |
 | 5 | [Ring Alarm Range Extender (2nd Gen)](https://www.amazon.com/dp/B07ZB2VP4K?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.3 | 4227 | 76 | Best for Ring Alarm |
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/z-wave-range-extenders.html#B0CQX4JFV2
 
 Zooz 800 Series Z-Wave Long Range Smart Plug ZEN04 800LR | Hub Required | Works with the Z-Box Hub, Home Assistant, and Hubitat
 
-Price $35.95, 4.8 stars from 85 Amazon reviews, score 86. 300+ bought in past month.
+Price $35.95, 4.8 stars from 86 Amazon reviews, score 86. 300+ bought in past month.
 
 A Long Range smart plug that strengthens the mesh while it switches a lamp.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- Only 85 reviews
+- Only 86 reviews
 - $35.95
 - Not a dimmer
 
@@ -181,6 +181,7 @@ Z-Wave extenders work with any Z-Wave controller in your region. Zigbee repeater
 
 ## What changed
 
+- 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-12: Prices, ratings, and review counts refreshed from Amazon.
