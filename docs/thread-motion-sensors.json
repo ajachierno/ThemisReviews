@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Motion sensors",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.4 stars from 35 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.5 stars from 38 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0HMQYTH7D",
     "name": "SONOFF SNZT-03P",
     "price": 24.9,
-    "rating": 4.4,
-    "reviews_count": 35,
+    "rating": 4.5,
+    "reviews_count": 38,
     "reason": "A low-cost PIR sensor that can join over Zigbee or Matter over Thread.",
     "amazon_url": "https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1"
    },
@@ -62,8 +62,8 @@
     "asin": "B0FG2MD3YP",
     "name": "Aqara Presence Sensor FP300",
     "price": 49.99,
-    "rating": 3.7,
-    "reviews_count": 1161,
+    "rating": 3.8,
+    "reviews_count": 1167,
     "reason": "Knows you're still in the room, not just that you walked in, without a power cord.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0HMQYTH7D",
    "name": "SONOFF SNZT-03P",
    "price": 24.9,
-   "why": "Highest score (76) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 35 reviews, $24.90.",
+   "why": "Highest score (78) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 38 reviews, $24.90.",
    "amazon_url": "https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara Presence Sensor FP300",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (83): 3.7 stars from 1,161 reviews, $49.99.",
+   "why": "Highest score of the picks that fit this award (84): 3.8 stars from 1,167 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -106,9 +106,9 @@
    "model": "Presence Sensor FP300",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 1161,
-   "score": 83,
+   "rating": 3.8,
+   "reviews_count": 1167,
+   "score": 84,
    "awards": [
     "Best Presence Sensor"
    ],
@@ -135,7 +135,7 @@
     "2K+ bought in the past month"
    ],
    "cons": [
-    "3.7 stars",
+    "3.8 stars",
     "$49.99",
     "Some features need an Aqara hub"
    ],
@@ -273,9 +273,9 @@
    "model": "SNZT-03P",
    "price": 24.9,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 35,
-   "score": 76,
+   "rating": 4.5,
+   "reviews_count": 38,
+   "score": 78,
    "awards": [
     "Best Overall"
    ],
@@ -299,10 +299,10 @@
    "pros": [
     "Zigbee or Matter over Thread",
     "Separate light sensor",
-    "4.4 stars"
+    "4.5 stars"
    ],
    "cons": [
-    "Only 35 reviews",
+    "Only 38 reviews",
     "Fewer functions over Matter than in the eWeLink app",
     "No water-resistance rating in the listing"
    ],
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#thread"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,28 +33,28 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 70 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Aqara H2 switch (2 channels) at $49.99, rated 4.4 stars from 73 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0F3JD2SK3",
-    "name": "THIRDREALITY MT1",
-    "price": 34.99,
-    "rating": 4.0,
-    "reviews_count": 70,
-    "reason": "A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.",
-    "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0DN1KS9MR",
+    "name": "Aqara H2 switch (2 channels)",
+    "price": 49.99,
+    "rating": 4.4,
+    "reviews_count": 73,
+    "reason": "The two-load version of the H2: one switch runs two circuits over Thread or Zigbee, with or without a neutral.",
+    "amazon_url": "https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0DCK65T2Y",
-    "name": "Eve Light Switch (Matter)",
-    "price": 49.95,
-    "rating": 3.8,
-    "reviews_count": 93,
-    "reason": "The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.",
-    "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0F3JD2SK3",
+    "name": "THIRDREALITY MT1",
+    "price": 34.99,
+    "rating": 3.9,
+    "reviews_count": 71,
+    "reason": "A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.",
+    "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for No-Neutral Boxes",
@@ -89,19 +89,19 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0F3JD2SK3",
-   "name": "THIRDREALITY MT1",
-   "price": 34.99,
-   "why": "Highest score on the page (79): 4.0 stars from 70 reviews, $34.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DN1KS9MR",
+   "name": "Aqara H2 switch (2 channels)",
+   "price": 49.99,
+   "why": "Highest score (73) among picks with at least 4.0 stars and 30 reviews: 4.4 stars from 73 reviews, $49.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0DCK65T2Y",
-   "name": "Eve Light Switch (Matter)",
-   "price": 49.95,
-   "why": "Highest score (69) among the cheapest third of picks (up to $49.95 each): 3.8 stars from 93 reviews, $49.95.",
-   "amazon_url": "https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0F3JD2SK3",
+   "name": "THIRDREALITY MT1",
+   "price": 34.99,
+   "why": "Highest score (78) among the cheapest third of picks (up to $49.95 each): 3.9 stars from 71 reviews, $34.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for No-Neutral Boxes",
@@ -130,11 +130,11 @@
    "model": "MT1",
    "price": 34.99,
    "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 70,
-   "score": 79,
+   "rating": 3.9,
+   "reviews_count": 71,
+   "score": 78,
    "awards": [
-    "Best Overall"
+    "Best Budget"
    ],
    "works_with": [
     "Apple Home",
@@ -305,7 +305,9 @@
    "rating": 4.4,
    "reviews_count": 73,
    "score": 73,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -361,9 +363,7 @@
    "rating": 3.8,
    "reviews_count": 93,
    "score": 69,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -510,6 +510,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "New Best Overall: Aqara H2 switch (2 channels).",
+    "New Best Budget: THIRDREALITY MT1.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

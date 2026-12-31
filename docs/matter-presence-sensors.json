@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Aqara FP300 at $49.99, rated 3.7 stars from 1,161 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Aqara FP300 at $49.99, rated 3.8 stars from 1,167 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0FG2MD3YP",
     "name": "Aqara FP300",
     "price": 49.99,
-    "rating": 3.7,
-    "reviews_count": 1161,
+    "rating": 3.8,
+    "reviews_count": 1167,
     "reason": "The most popular Matter presence sensor, and it can run on Zigbee instead if you prefer.",
     "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
    },
@@ -65,7 +65,7 @@
    "asin": "B0FG2MD3YP",
    "name": "Aqara FP300",
    "price": 49.99,
-   "why": "Highest score on the page (81): 3.7 stars from 1,161 reviews, $49.99.",
+   "why": "Highest score on the page (82): 3.8 stars from 1,167 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -87,9 +87,9 @@
    "model": "FP300",
    "price": 49.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 1161,
-   "score": 81,
+   "rating": 3.8,
+   "reviews_count": 1167,
+   "score": 82,
    "awards": [
     "Best Overall"
    ],
@@ -114,10 +114,10 @@
     "Matter over Thread or Zigbee",
     "5 sensors in one",
     "Battery powered",
-    "1,161 reviews"
+    "1,167 reviews"
    ],
    "cons": [
-    "3.7 stars",
+    "3.8 stars",
     "$49.99",
     "Needs a Thread border router for Matter"
    ],
@@ -209,6 +209,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Dimmers",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $56.95, rated 4.6 stars from 335 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Leviton D26HD-1RW (2nd gen) at $57.24, rated 4.6 stars from 336 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0BVKYKKRK",
     "name": "Leviton D26HD-1RW (2nd gen)",
-    "price": 56.95,
+    "price": 57.24,
     "rating": 4.6,
-    "reviews_count": 335,
+    "reviews_count": 336,
     "reason": "The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.",
     "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,9 +51,9 @@
     "label": "Best Budget",
     "asin": "B0CC8KRB2N",
     "name": "Kasa KS225",
-    "price": 24.99,
+    "price": 21.68,
     "rating": 4.6,
-    "reviews_count": 1128,
+    "reviews_count": 1129,
     "reason": "Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.",
     "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
    },
@@ -82,16 +82,16 @@
    "label": "Best Overall",
    "asin": "B0BVKYKKRK",
    "name": "Leviton D26HD-1RW (2nd gen)",
-   "price": 56.95,
-   "why": "Highest score on the page (85): 4.6 stars from 335 reviews, $56.95.",
+   "price": 57.24,
+   "why": "Highest score on the page (85): 4.6 stars from 336 reviews, $57.24.",
    "amazon_url": "https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0CC8KRB2N",
    "name": "Kasa KS225",
-   "price": 24.99,
-   "why": "Highest score (71) among the cheapest third of picks (up to $24.99 each): 4.6 stars from 1,128 reviews, $24.99.",
+   "price": 21.68,
+   "why": "Highest score (71) among the cheapest third of picks (up to $21.68 each): 4.6 stars from 1,129 reviews, $21.68.",
    "amazon_url": "https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -111,10 +111,10 @@
    "name": "Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW",
    "brand": "Leviton",
    "model": "D26HD-1RW (2nd gen)",
-   "price": 56.95,
+   "price": 57.24,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 335,
+   "reviews_count": 336,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -284,10 +284,10 @@
    "name": "Kasa Matter Smart Dimmer Switch, KS225, Single Pole, Need Neutral Wire",
    "brand": "Kasa",
    "model": "KS225",
-   "price": 24.99,
+   "price": 21.68,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1128,
+   "reviews_count": 1129,
    "score": 71,
    "awards": [
     "Best Budget"
@@ -732,6 +732,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

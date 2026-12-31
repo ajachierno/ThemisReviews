@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#433-mhz-rf"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 360 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Nooelec NESDR Nano 2+ at $47.95, rated 4.3 stars from 360 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best SDR Receiver",
@@ -53,7 +53,7 @@
     "name": "RTL-SDR Blog V3 (dongle only)",
     "price": 37.95,
     "rating": 4.6,
-    "reviews_count": 3162,
+    "reviews_count": 3170,
     "reason": "The V3 dongle by itself, for when you already have an antenna.",
     "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "BroadLink RM4 Pro",
     "price": 49.99,
     "rating": 4.0,
-    "reviews_count": 3414,
+    "reviews_count": 3415,
     "reason": "The most popular RF bridge: it learns fixed-code 433 MHz remotes and IR, and Home Assistant supports it.",
     "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
    },
@@ -101,7 +101,7 @@
    "asin": "B0BMKZCKTF",
    "name": "RTL-SDR Blog V3 (dongle only)",
    "price": 37.95,
-   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,162 reviews, $37.95.",
+   "why": "Highest score (78) among the cheapest third of picks (up to $44.95 each): 4.6 stars from 3,170 reviews, $37.95.",
    "amazon_url": "https://www.amazon.com/dp/B0BMKZCKTF?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,7 +109,7 @@
    "asin": "B0872P4HX7",
    "name": "BroadLink RM4 Pro",
    "price": 49.99,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 3,414 reviews, $49.99.",
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 3,415 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -132,7 +132,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 3414,
+   "reviews_count": 3415,
    "score": 80,
    "awards": [
     "Best RF Bridge"
@@ -284,7 +284,7 @@
    "price": 37.95,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3162,
+   "reviews_count": 3170,
    "score": 78,
    "awards": [
     "Best Budget SDR"
@@ -296,11 +296,11 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "The V3 dongle by itself, for when you already have an antenna.",
    "pros": [
     "$37.95",
-    "4.6 stars, 300+ bought in the past month",
+    "4.6 stars, 400+ bought in the past month",
     "Aluminum case"
    ],
    "cons": [
@@ -560,6 +560,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

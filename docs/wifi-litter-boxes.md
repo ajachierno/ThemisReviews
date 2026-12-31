@@ -2,7 +2,7 @@
 
 App-connected self-cleaning litter boxes that track every visit, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Litter boxes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-litter-boxes.html  
 Data (JSON): https://themisreviews.com/wifi-litter-boxes.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-litter-boxes.csv
 
 ## Quick answer
 
-Our top pick is the PETKIT PuraMax 2 at $389.99, rated 4.2 stars from 2,845 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the PETKIT PuraMax 2 at $389.99, rated 4.2 stars from 2,851 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $389.99, 4.2 stars (2,845 reviews). The best-known smart litter box, with odor control and health tracking.
-- Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $174.00, 4.1 stars (329 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
+- Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $389.99, 4.2 stars (2,851 reviews). The best-known smart litter box, with odor control and health tracking.
+- Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $175.00, 4.1 stars (895 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
 - Best for Big Cats: [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1), $239.99, 4.0 stars (1,427 reviews). An extra-large open-top box for cats that won't use a covered one.
 
 We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored them on rating, review volume, and features: cat safety sensors, waste drawer size, health tracking, and odor control.
@@ -22,8 +22,8 @@ We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1) | $389.99 | 4.2 | 2845 | 88 | Best Overall |
-| 2 | [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1) | $174.00 | 4.1 | 329 | 87 | Best Budget |
+| 1 | [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1) | $389.99 | 4.2 | 2851 | 88 | Best Overall |
+| 2 | [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1) | $175.00 | 4.1 | 895 | 87 | Best Budget |
 | 3 | [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.0 | 1427 | 86 | Best for Big Cats |
 | 4 | [Fumoi Automatic Litter Box (washable tray)](https://www.amazon.com/dp/B0HGWT16KH?tag=themisreviews-20&linkCode=ll1) | $189.98 | 4.5 | 382 | 83 |  |
 | 5 | [Cumrige Automatic Litter Box (95 L)](https://www.amazon.com/dp/B0DFM4Z71X?tag=themisreviews-20&linkCode=ll1) | $199.92 | 4.3 | 5062 | 81 |  |
@@ -36,13 +36,13 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 PETKIT PuraMax 2 Odor Free Automatic Cat Litter Box,with 2-Year Coverage
 
-Price $389.99, 4.2 stars from 2845 Amazon reviews, score 88. 3K+ bought in past month.
+Price $389.99, 4.2 stars from 2851 Amazon reviews, score 88. 3K+ bought in past month.
 
 The best-known smart litter box, with odor control and health tracking.
 
 Pros:
 
-- 2,845 reviews
+- 2,851 reviews
 - Weight and visit tracking
 - 2-year coverage
 
@@ -59,9 +59,9 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0DFYF2D7D
 
 ### 2. CATLINK Open-X (Best Budget)
 
-CATLINK Self Cleaning Cat Litter Box Open-X, 5G & 2.4G WiFi, Safe
+CATLINK Open-X Open-Top Automatic Litter Box
 
-Price $174.00, 4.1 stars from 329 Amazon reviews, score 87. 700+ bought in past month.
+Price $175.00, 4.1 stars from 895 Amazon reviews, score 87. 600+ bought in past month.
 
 An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
 
@@ -74,8 +74,8 @@ Pros:
 Cons:
 
 - 4.1 stars
-- Only 329 reviews
-- $174.00
+- Only 895 reviews
+- $175.00
 
 Specs: design: Open top; capacity: Not stated in bullets; safety: Safety sensors; tracking: Weight
 
@@ -223,6 +223,7 @@ Most work with clumping clay litter; some also take tofu or mixed litters. Avoid
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

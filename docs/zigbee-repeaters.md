@@ -2,7 +2,7 @@
 
 Zigbee repeaters that strengthen a weak mesh, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Zigbee; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Zigbee; product type: Range extenders. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-repeaters.html  
 Data (JSON): https://themisreviews.com/zigbee-repeaters.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-repeaters.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 190 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 190 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Aeotec Range Extender Zi](https://www.amazon.com/dp/B0BXFBH6JR?tag=themisreviews-20&linkCode=ll1), $29.49, 4.5 stars (190 reviews). The simplest fix for Zigbee dead spots.
 - Best Budget: [THIRDREALITY Zigbee Smart Plug (power monitoring)](https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1), $11.69, 4.4 stars (283 reviews). Repeat the mesh and switch a lamp, with energy tracking, for $11.69.
@@ -34,7 +34,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aeotec Range Extender Zi - Zigbee Network Extender - Improves Range and Stability of Zigbee Network
 
-Price $29.49, 4.5 stars from 190 Amazon reviews, score 90. 300+ bought in past month.
+Price $29.49, 4.5 stars from 190 Amazon reviews, score 90. 400+ bought in past month.
 
 The simplest fix for Zigbee dead spots.
 
@@ -44,7 +44,7 @@ Pros:
 
 - Purpose-built repeater
 - 4.5 stars
-- 300+ bought in the past month
+- 400+ bought in the past month
 
 Cons:
 

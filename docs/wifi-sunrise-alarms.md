@@ -2,7 +2,7 @@
 
 Sunrise alarm clocks with app control and sleep sounds, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Sunrise alarms. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-sunrise-alarms.html  
 Data (JSON): https://themisreviews.com/wifi-sunrise-alarms.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-sunrise-alarms.csv
 
 ## Quick answer
 
-Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 68 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock at $32.99, rated 4.0 stars from 69 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1), $32.99, 4.0 stars (68 reviews). A sleep trainer with personalized plans and surround color lighting.
+- Best Overall: [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1), $32.99, 4.0 stars (69 reviews). A sleep trainer with personalized plans and surround color lighting.
 - Best Budget: [ANJANK App Smart Sunrise Alarm Clock](https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1), $26.99, 3.6 stars (39 reviews). Separate weekday and weekend alarms, set from anywhere.
 - Best Voice Control: [NEEWER NF03 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H3NSFQ5K?tag=themisreviews-20&linkCode=ll1), $56.99, 3.6 stars (65 reviews). A wake-up light that doubles as a creative RGB lamp.
 - Best Premium: [REACHER Smart Sunrise Alarm Clock (R7)](https://www.amazon.com/dp/B0FNMM6X65?tag=themisreviews-20&linkCode=ll1), $79.99, 4.0 stars (78 reviews). A full sleep routine in the app with every feature free.
@@ -24,10 +24,10 @@ We pulled the sunrise alarm clocks on Amazon with app control and scored them on
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [NEEWER NF03 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H3NSFQ5K?tag=themisreviews-20&linkCode=ll1) | $56.99 | 3.6 | 65 | 85 | Best Voice Control |
-| 2 | [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.0 | 68 | 83 | Best Overall |
+| 2 | [ecozy Lumo Nova 3-in-1 Sunrise Alarm Clock](https://www.amazon.com/dp/B0H1QWLZTD?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.0 | 69 | 83 | Best Overall |
 | 3 | [REACHER Smart Sunrise Alarm Clock (R7)](https://www.amazon.com/dp/B0FNMM6X65?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.0 | 78 | 75 | Best Premium |
 | 4 | [ANJANK App Smart Sunrise Alarm Clock](https://www.amazon.com/dp/B0FRRXBZ3W?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.6 | 39 | 75 | Best Budget |
-| 5 | [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1) | $99.99 | 2.7 | 28 | 62 |  |
+| 5 | [Dekala Arches Gradual Sunrise Alarm Clock](https://www.amazon.com/dp/B0HKVSB8K1?tag=themisreviews-20&linkCode=ll1) | $129.99 | 2.7 | 28 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -62,7 +62,7 @@ Review: https://themisreviews.com/wifi-sunrise-alarms.html#B0H3NSFQ5K
 
 ecozy 3 in 1 Sunrise Alarm Clock White Noise Machine with Smart App Control
 
-Price $32.99, 4.0 stars from 68 Amazon reviews, score 83. 200+ bought in past month.
+Price $32.99, 4.0 stars from 69 Amazon reviews, score 83. 200+ bought in past month.
 
 A sleep trainer with personalized plans and surround color lighting.
 
@@ -75,7 +75,7 @@ Pros:
 Cons:
 
 - 4.0 stars
-- Only 68 reviews
+- Only 69 reviews
 - 2.4 GHz Wi-Fi only
 
 Specs: light: Simulated sunrise, 360° RGB; sounds: 26 sounds; control: App over 2.4 GHz Wi-Fi; extras: Bluetooth audio, sleep plans
@@ -137,7 +137,7 @@ Review: https://themisreviews.com/wifi-sunrise-alarms.html#B0FRRXBZ3W
 
 Dekala Arches Sunrise Alarm Clock with Wireless Charging, White Noise, App/Touch Control, 2.4G Wi-Fi
 
-Price $99.99, 2.7 stars from 28 Amazon reviews, score 62. 100+ bought in past month.
+Price $129.99, 2.7 stars from 28 Amazon reviews, score 62. 100+ bought in past month.
 
 A bedside hub that charges your phone and plays music too.
 
@@ -149,7 +149,7 @@ Pros:
 
 Cons:
 
-- $99.99
+- $129.99
 - Only 28 reviews
 - Bulky
 
@@ -174,6 +174,7 @@ Yes. Many double as a sound machine and a stay-in-bed light that turns green whe
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: New Best Premium: REACHER Smart Sunrise Alarm Clock (R7). Prices, ratings, and review counts refreshed from Amazon.

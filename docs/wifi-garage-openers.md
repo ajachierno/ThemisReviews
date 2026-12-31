@@ -2,7 +2,7 @@
 
 Wi-Fi controllers that add phone and voice control to the opener you already have.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Garage door openers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-garage-openers.html  
 Data (JSON): https://themisreviews.com/wifi-garage-openers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-garage-openers.csv
 
 ## Quick answer
 
-Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.1 stars from 712 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the meross MSG200 (external antenna) at $69.99, rated 4.2 stars from 713 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.1 stars (712 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
-- Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (4,009 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
+- Best Overall: [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1), $69.99, 4.2 stars (713 reviews). One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
+- Best Budget: [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (4,013 reviews). A highly rated, cheap controller with voice control and auto-close and no monthly fees.
 - Best for Apple Home: [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1), $69.99, 4.5 stars (263 reviews). A HomeKit controller made for Chamberlain, LiftMaster, and Craftsman openers, with no adapter or sensor wiring.
 - Best Matter Pick: [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (102 reviews). A Matter opener that presses a spare remote instead of wiring to the motor, so brand lock-in doesn't matter.
 
@@ -23,13 +23,13 @@ We pulled the best-selling smart garage door controllers on Amazon and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.1 | 712 | 87 | Best Overall |
+| 1 | [meross MSG200 (external antenna)](https://www.amazon.com/dp/B08JYSXXSK?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 713 | 88 | Best Overall |
 | 2 | [meross MSG150HK](https://www.amazon.com/dp/B0FMXX1W7D?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.5 | 263 | 86 | Best for Apple Home |
 | 3 | [meross MSG100HK](https://www.amazon.com/dp/B084Z5QZR2?tag=themisreviews-20&linkCode=ll1) | $42.48 | 4.3 | 6830 | 84 |  |
 | 4 | [THIRDREALITY Smart Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FX4G3ML2?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 102 | 83 | Best Matter Pick |
 | 5 | [Chamberlain myQ Smart Garage Control](https://www.amazon.com/dp/B08GD3D9YJ?tag=themisreviews-20&linkCode=ll1) | $61.00 | 4.3 | 61248 | 82 |  |
-| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $48.41 | 4.7 | 285 | 81 |  |
-| 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 4009 | 79 | Best Budget |
+| 6 | [Genie Aladdin Connect ALKT2-R](https://www.amazon.com/dp/B0GV57H4YQ?tag=themisreviews-20&linkCode=ll1) | $47.07 | 4.7 | 285 | 81 |  |
+| 7 | [eKyro Smart Garage Door Opener](https://www.amazon.com/dp/B07TZJYSR7?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 4013 | 79 | Best Budget |
 | 8 | [meross MSG100](https://www.amazon.com/dp/B07L5DPK8P?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.4 | 5932 | 78 |  |
 | 9 | [SwitchBot Garage Door Opener (Matter)](https://www.amazon.com/dp/B0FF4VHCJV?tag=themisreviews-20&linkCode=ll1) | $24.99 | 3.9 | 90 | 74 |  |
 | 10 | [AGSHOME Smart Wi-Fi Garage Door Opener](https://www.amazon.com/dp/B07TCW1WJ1?tag=themisreviews-20&linkCode=ll1) | $23.59 | 4.3 | 1378 | 69 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 meross Smart Garage Door Opener Remote with External Antenna
 
-Price $69.99, 4.1 stars from 712 Amazon reviews, score 87. 500+ bought in past month.
+Price $69.99, 4.2 stars from 713 Amazon reviews, score 88. 500+ bought in past month.
 
 One controller for up to three doors, with an external antenna for garages with weak Wi-Fi.
 
@@ -55,7 +55,7 @@ Pros:
 
 Cons:
 
-- 4.1 stars
+- 4.2 stars
 - Third door sensor sold separately
 - 2.4 GHz Wi-Fi only
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B08GD3D9YJ
 
 Genie Aladdin Connect Smart Garage Door Controller, Single Door Kit ALKT2-R
 
-Price $48.41, 4.7 stars from 285 Amazon reviews, score 81. 4K+ bought in past month.
+Price $47.07, 4.7 stars from 285 Amazon reviews, score 81. 4K+ bought in past month.
 
 Genie's universal kit, with Alexa, Ring, and Amazon Key support and no monthly fee.
 
@@ -205,7 +205,7 @@ Review: https://themisreviews.com/wifi-garage-openers.html#B0GV57H4YQ
 
 Smart Wi-Fi Garage Door Opener Remote Controller, Alexa, Google Home, Siri, Door Left Open Alert
 
-Price $34.99, 4.5 stars from 4009 Amazon reviews, score 79. 1K+ bought in past month.
+Price $34.99, 4.5 stars from 4013 Amazon reviews, score 79. 1K+ bought in past month.
 
 A highly rated, cheap controller with voice control and auto-close and no monthly fees.
 
@@ -327,6 +327,7 @@ Openers sold in the US must stop and reverse if the safety sensors detect someth
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

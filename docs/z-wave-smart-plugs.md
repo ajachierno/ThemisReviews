@@ -2,7 +2,7 @@
 
 Plug-in Z-Wave outlets that also strengthen your mesh, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Z-Wave; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Z-Wave; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-smart-plugs.html  
 Data (JSON): https://themisreviews.com/z-wave-smart-plugs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 86 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Zooz ZEN04 800LR at $35.95, rated 4.8 stars from 86 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Zooz ZEN04 800LR](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1), $35.95, 4.8 stars (86 reviews). The Z-Wave plug to buy. Long Range, energy monitoring, and the best rating on this list.
-- Best Budget: [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1), $27.99, 4.5 stars (124 reviews). Minoston's mini plug with Z-Wave Long Range.
+- Best Budget: [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1), $27.99, 4.5 stars (125 reviews). Minoston's mini plug with Z-Wave Long Range.
 - Best Outdoor: [Zooz ZEN14 outdoor double](https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1), $39.95, 4.3 stars (116 reviews). Two outdoor outlets controlled separately, in an IP65 housing.
 - Best Dual Outlet: [Minoston Dual outlet plug (800 Series LR)](https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1), $34.99, 4.5 stars (62 reviews). Two independently controlled outlets in one plug, with Long Range.
 
@@ -26,7 +26,7 @@ We pulled the Z-Wave smart plugs selling on Amazon and scored them on rating, re
 | 1 | [Zooz ZEN04 800LR](https://www.amazon.com/dp/B0BHL9MBRZ?tag=themisreviews-20&linkCode=ll1) | $35.95 | 4.8 | 86 | 86 | Best Overall |
 | 2 | [Zooz ZEN14 outdoor double](https://www.amazon.com/dp/B0BHC73DLB?tag=themisreviews-20&linkCode=ll1) | $39.95 | 4.3 | 116 | 82 | Best Outdoor |
 | 3 | [Minoston MP22Z outdoor plug (800 Series LR)](https://www.amazon.com/dp/B081DWCYP3?tag=themisreviews-20&linkCode=ll1) | $31.99 | 4.3 | 885 | 81 |  |
-| 4 | [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 124 | 77 | Best Budget |
+| 4 | [Minoston Mini plug (800 Series LR)](https://www.amazon.com/dp/B0CGHR5NV1?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 125 | 77 | Best Budget |
 | 5 | [Minoston Dual outlet plug (800 Series LR)](https://www.amazon.com/dp/B0CRL5F1QY?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.5 | 62 | 76 | Best Dual Outlet |
 | 6 | [NEO Smart mini plug (3-pack)](https://www.amazon.com/dp/B0BWY63YVX?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.3 | 107 | 74 |  |
 | 7 | [Zooz ZEN05 outdoor](https://www.amazon.com/dp/B0BHF6MPNK?tag=themisreviews-20&linkCode=ll1) | $34.95 | 4.2 | 61 | 74 |  |
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/z-wave-smart-plugs.html#B081DWCYP3
 
 Zwave Outlet Mini, Compact Size, 800 Series Z-Wave Long Range, ETL
 
-Price $27.99, 4.5 stars from 124 Amazon reviews, score 77. 100+ bought in past month.
+Price $27.99, 4.5 stars from 125 Amazon reviews, score 77. 100+ bought in past month.
 
 Minoston's mini plug with Z-Wave Long Range.
 
@@ -137,7 +137,7 @@ Pros:
 Cons:
 
 - No energy monitoring
-- 124 reviews
+- 125 reviews
 - Load rating isn't in the listing
 
 Specs: series: 800 Series; location: Indoor; outlets: 1; load: Not listed
@@ -328,6 +328,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-22: Prices, ratings, and review counts refreshed from Amazon.

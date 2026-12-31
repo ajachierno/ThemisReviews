@@ -2,7 +2,7 @@
 
 Echo Show and Nest Hub screens for your kitchen, nightstand, and smart home, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Smart displays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Smart displays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-displays.html  
 Data (JSON): https://themisreviews.com/wifi-smart-displays.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-smart-displays.csv
 
 ## Quick answer
 
-Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 10,946 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 11,004 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (10,946 reviews). An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
-- Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (75,935 reviews). A cheap, compact display for nightstands and desks.
+- Best Overall: [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (11,004 reviews). An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
+- Best Budget: [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1), $64.99, 4.2 stars (75,986 reviews). A cheap, compact display for nightstands and desks.
 - Best for Kitchens: [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1), $154.99, 4.3 stars (10,853 reviews). The bigger Echo Show with a Full HD screen, for watching shows and cameras.
-- Best Control Panel: [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1), $129.99, 3.9 stars (1,895 reviews). Not a TV, but a wall-mounted smart home control panel for Alexa homes.
+- Best Control Panel: [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1), $129.99, 3.9 stars (1,901 reviews). Not a TV, but a wall-mounted smart home control panel for Alexa homes.
 - Skip: Google Nest Hub Max (Japan model). It's a Japan-model Nest Hub Max sold by a reseller with a universal adapter, for $299.99.
 
 We pulled the smart displays selling on Amazon and scored them on rating, review volume, and features: screen size, a built-in smart home hub, and a camera for video calls.
@@ -24,12 +24,12 @@ We pulled the smart displays selling on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 10946 | 94 | Best Overall |
+| 1 | [Amazon Echo Show 8 (newest)](https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 11004 | 94 | Best Overall |
 | 2 | [Amazon Echo Show 11 (newest)](https://www.amazon.com/dp/B0DC91H3JK?tag=themisreviews-20&linkCode=ll1) | $154.99 | 4.3 | 10853 | 94 | Best for Kitchens |
 | 3 | [Amazon Echo Show 15 (newest)](https://www.amazon.com/dp/B0C5DPSW5Y?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 7064 | 81 |  |
 | 4 | [Amazon Echo Show 21 (newest)](https://www.amazon.com/dp/B0CDWWS127?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.4 | 7064 | 81 |  |
-| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1895 | 78 | Best Control Panel |
-| 6 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 75935 | 73 | Best Budget |
+| 5 | [Amazon Echo Hub](https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1) | $129.99 | 3.9 | 1901 | 78 | Best Control Panel |
+| 6 | [Amazon Echo Show 5 (newest)](https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.2 | 75986 | 73 | Best Budget |
 | 7 | [eufy Smart Display E10](https://www.amazon.com/dp/B0GQH6134D?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.1 | 535 | 72 |  |
 | 8 | [Amazon Echo Show 5 Kids](https://www.amazon.com/dp/B09B2SB77Q?tag=themisreviews-20&linkCode=ll1) | $64.99 | 4.1 | 3766 | 67 |  |
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Amazon Echo Show 8 (newest model), Vibrant HD 8.7" display with spatial audio, Designed for Alexa+, Graphite
 
-Price $99.99, 4.3 stars from 10946 Amazon reviews, score 94. 10K+ bought in past month.
+Price $99.99, 4.3 stars from 11004 Amazon reviews, score 94. 10K+ bought in past month.
 
 An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.
 
@@ -149,7 +149,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0CDWWS127
 
 Amazon Echo Hub (newest model), 8", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices
 
-Price $129.99, 3.9 stars from 1895 Amazon reviews, score 78.
+Price $129.99, 3.9 stars from 1901 Amazon reviews, score 78.
 
 Not a TV, but a wall-mounted smart home control panel for Alexa homes.
 
@@ -176,7 +176,7 @@ Review: https://themisreviews.com/wifi-smart-displays.html#B0BCR7M9KX
 
 Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal
 
-Price $64.99, 4.2 stars from 75935 Amazon reviews, score 73. 10K+ bought in past month.
+Price $64.99, 4.2 stars from 75986 Amazon reviews, score 73. 10K+ bought in past month.
 
 A cheap, compact display for nightstands and desks.
 
@@ -285,6 +285,7 @@ Most displays have a camera shutter and a microphone off switch. Put one with a 
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

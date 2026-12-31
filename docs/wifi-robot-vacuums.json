@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Robot vacuums",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the eufy E25 at $569.99, rated 4.3 stars from 14,588 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the eufy E25 at $569.99, rated 4.3 stars from 14,596 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "eufy E25",
     "price": 569.99,
     "rating": 4.3,
-    "reviews_count": 14588,
+    "reviews_count": 14596,
     "reason": "eufy's flagship, with a self-rinsing roller mop and 20,000 Pa suction.",
     "amazon_url": "https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Lefant M210 OMNI",
     "price": 219.98,
     "rating": 4.0,
-    "reviews_count": 27553,
+    "reviews_count": 27561,
     "reason": "A roller-mop robot with a washing and drying base for about $220.",
     "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0FK2HPNCB",
    "name": "eufy E25",
    "price": 569.99,
-   "why": "Highest score on the page (94): 4.3 stars from 14,588 reviews, $569.99.",
+   "why": "Highest score on the page (94): 4.3 stars from 14,596 reviews, $569.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FK2HPNCB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0H7QWPWGH",
    "name": "Lefant M210 OMNI",
    "price": 219.98,
-   "why": "Highest score (84) among the cheapest third of picks (up to $249.99 each): 4.0 stars from 27,553 reviews, $219.98.",
+   "why": "Highest score (84) among the cheapest third of picks (up to $249.99 each): 4.0 stars from 27,561 reviews, $219.98.",
    "amazon_url": "https://www.amazon.com/dp/B0H7QWPWGH?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -107,7 +107,7 @@
    "price": 569.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 14588,
+   "reviews_count": 14596,
    "score": 94,
    "awards": [
     "Best Overall"
@@ -205,7 +205,7 @@
    "name": "dreame D20 Air Plus Robot Vacuum and Mop, 20,000Pa Powerful Suction",
    "brand": "dreame",
    "model": "D20 Air Plus",
-   "price": 280.27,
+   "price": 285.2,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 612,
@@ -224,7 +224,7 @@
     "20,000 Pa suction",
     "Up to 120 days per dust bag",
     "4.2 stars from 612 reviews",
-    "$280.27"
+    "$285.20"
    ],
    "cons": [
     "Mop pad isn't washed by the dock",
@@ -304,7 +304,7 @@
    "price": 219.98,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 27553,
+   "reviews_count": 27561,
    "score": 84,
    "awards": [
     "Best Budget"
@@ -330,7 +330,7 @@
    "cons": [
     "Base doesn't empty the dustbin",
     "ToF navigation, not LiDAR",
-    "27,553 reviews"
+    "27,561 reviews"
    ],
    "specs": {
     "suction": "20,000 Pa",
@@ -355,9 +355,9 @@
    "model": "K11+ (Matter)",
    "price": 239.99,
    "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 354,
-   "score": 83,
+   "rating": 3.8,
+   "reviews_count": 357,
+   "score": 84,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -382,7 +382,7 @@
     "3.6 in. tall for under furniture"
    ],
    "cons": [
-    "3.7 stars from 335 reviews",
+    "3.8 stars from 335 reviews",
     "6,000 Pa",
     "Basic mopping"
    ],
@@ -570,6 +570,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

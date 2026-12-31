@@ -2,7 +2,7 @@
 
 Panel-mounted monitors that show what your home and each circuit use, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Energy monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-energy-monitors.html  
 Data (JSON): https://themisreviews.com/wifi-energy-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-energy-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 247 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Fusion Energy Monitor with 16 x 50 A sensors at $139.99, rated 4.4 stars from 247 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Fusion Energy Monitor with 16 x 50 A sensors](https://www.amazon.com/dp/B0D6VZQBPF?tag=themisreviews-20&linkCode=ll1), $139.99, 4.4 stars (247 reviews). Sixteen circuit sensors and Home Assistant support for less than the Emporia 16-sensor kit.
 - Best Budget: [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1), $99.99, 4.5 stars (256 reviews). Whole-home totals for $99.99, with room to add circuit sensors later.
@@ -29,7 +29,7 @@ We pulled the whole-home energy monitors on Amazon and scored them on rating, re
 | 5 | [Meross Smart Home Energy Monitor](https://www.amazon.com/dp/B0FSZYR7V4?tag=themisreviews-20&linkCode=ll1) | $159.98 | 4.4 | 54 | 82 |  |
 | 6 | [Emporia Vue 3 (whole-home only)](https://www.amazon.com/dp/B0C7B1LKDW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 256 | 79 | Best Budget |
 | 7 | [Emporia Vue with 16 sensors + 4 smart plugs](https://www.amazon.com/dp/B0FGYLV8QC?tag=themisreviews-20&linkCode=ll1) | $225.58 | 4.8 | 10 | 71 |  |
-| 8 | [Eyedro 200 A Wi-Fi/Ethernet monitor](https://www.amazon.com/dp/B0CD2SZX35?tag=themisreviews-20&linkCode=ll1) | $139.99 | 3.6 | 133 | 65 |  |
+| 8 | [Eyedro 200 A Wi-Fi/Ethernet monitor](https://www.amazon.com/dp/B0CD2SZX35?tag=themisreviews-20&linkCode=ll1) | $149.89 | 3.6 | 133 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -221,7 +221,7 @@ Review: https://themisreviews.com/wifi-energy-monitors.html#B0FGYLV8QC
 
 Smart Home Energy Monitor 200A 2.4GHz WiFi/Ethernet Net Metering
 
-Price $139.99, 3.6 stars from 133 Amazon reviews, score 65. 50+ bought in past month.
+Price $149.89, 3.6 stars from 133 Amazon reviews, score 65. 50+ bought in past month.
 
 A mains-only monitor with Wi-Fi or wired Ethernet.
 
@@ -258,6 +258,7 @@ Many monitors can track solar production and net metering with extra sensors. Ch
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon. Dropped Refoss Monitor with 16 x 60 A sensors. New Best for Home Assistant: Refoss EM16P.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Outdoor lights",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,16 +34,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,796 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $659.99, rated 4.2 stars from 2,812 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DX1WPB9J",
     "name": "Govee Permanent Outdoor Lights Pro (200 ft)",
-    "price": 399.99,
+    "price": 659.99,
     "rating": 4.2,
-    "reviews_count": 2796,
+    "reviews_count": 2812,
     "reason": "The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.",
     "amazon_url": "https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "eufy Permanent Outdoor Lights E22 (100 ft)",
     "price": 99.99,
     "rating": 4.3,
-    "reviews_count": 1445,
+    "reviews_count": 1457,
     "reason": "Triple-LED lights bright enough to use as everyday exterior lighting.",
     "amazon_url": "https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -75,8 +75,8 @@
    "label": "Best Overall",
    "asin": "B0DX1WPB9J",
    "name": "Govee Permanent Outdoor Lights Pro (200 ft)",
-   "price": 399.99,
-   "why": "Highest score on the page (93): 4.2 stars from 2,796 reviews, $399.99.",
+   "price": 659.99,
+   "why": "Highest score on the page (93): 4.2 stars from 2,812 reviews, $659.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B0D4DW6BXC",
    "name": "eufy Permanent Outdoor Lights E22 (100 ft)",
    "price": 99.99,
-   "why": "Highest score (87) among the cheapest third of picks (up to $99.99 each): 4.3 stars from 1,445 reviews, $99.99.",
+   "why": "Highest score (87) among the cheapest third of picks (up to $99.99 each): 4.3 stars from 1,457 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -104,10 +104,10 @@
    "name": "Govee Permanent Outdoor Lights Pro, 200ft with 120 RGBIC LED Lights, White",
    "brand": "Govee",
    "model": "Permanent Outdoor Lights Pro (200 ft)",
-   "price": 399.99,
+   "price": 659.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2796,
+   "reviews_count": 2812,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -136,7 +136,7 @@
     "10K+ bought in the past month"
    ],
    "cons": [
-    "$399.99",
+    "$659.99",
     "4.2 stars",
     "Weather rating isn't in the bullets"
    ],
@@ -264,7 +264,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 1445,
+   "reviews_count": 1457,
    "score": 87,
    "awards": [
     "Best Budget"
@@ -284,7 +284,7 @@
    "pros": [
     "Up to 90 lumens per light",
     "Dedicated warm and cool white",
-    "2K+ bought in the past month"
+    "1K+ bought in the past month"
    ],
    "cons": [
     "$99.99",
@@ -330,7 +330,7 @@
     "subscription": true
    },
    "bought_last_month": null,
-   "verdict": "A 100 ft tunable-white permanent set for $110 less than Govee's Permanent Outdoor Lights 2.",
+   "verdict": "A 100 ft tunable-white permanent set for $130 less than Govee's Permanent Outdoor Lights 2.",
    "pros": [
     "Tunable white",
     "IP67 lights",
@@ -363,7 +363,7 @@
    "name": "Govee Permanent Outdoor Lights 2, 100ft RGBIC Outdoor Lights with 100 Modes",
    "brand": "Govee",
    "model": "Permanent Outdoor Lights 2 (100 ft)",
-   "price": 279.99,
+   "price": 299.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 3582,
@@ -391,7 +391,7 @@
    "cons": [
     "RGBIC, no dedicated white LEDs",
     "No Matter",
-    "$279.99"
+    "$299.99"
    ],
    "specs": {
     "type": "Permanent eave lights",
@@ -415,7 +415,7 @@
    "name": "Govee S14 Bulb Outdoor String Lights 2, 96ft RGBICWW, 30 LED Bulbs, IP66",
    "brand": "Govee",
    "model": "S14 Bulb Outdoor String Lights 2 (96 ft)",
-   "price": 69.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 1540,
@@ -632,6 +632,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

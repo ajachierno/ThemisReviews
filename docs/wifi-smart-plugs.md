@@ -2,7 +2,7 @@
 
 No-hub smart plugs that connect straight to your router.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smart-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-smart-plugs.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-smart-plugs.csv
 
 ## Quick answer
 
-Our top pick is the Kasa EP25 (2-pack) at $24.99, rated 4.2 stars from 5,235 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Kasa EP25 (2-pack) at $24.99, rated 4.2 stars from 5,247 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [Kasa EP25 (2-pack)](https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1), $24.99, 4.2 stars (5,235 reviews). Two mini plugs that work with Apple Home and track energy use, for about $12.50 each.
+- Best Overall: [Kasa EP25 (2-pack)](https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1), $24.99, 4.2 stars (5,247 reviews). Two mini plugs that work with Apple Home and track energy use, for about $12.50 each.
 - Best Energy Monitoring: [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (17,817 reviews). A single mini plug with real-time and historical energy monitoring. Kasa's EP25 2-pack costs $9 more and adds Apple Home.
 - Best Outdoor: [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1), $24.99, 4.6 stars (17,718 reviews). An outdoor plug with two outlets controlled separately, 15 A each, and a weather cover.
 - Skip: MOOEGG 10A Wi-Fi smart plug. It's cheap, but it's rated for 10 A. The Kasa EP10 2-pack works out to $8.50 a plug and handles 15 A.
@@ -23,7 +23,7 @@ We pulled the best-selling Wi-Fi smart plugs on Amazon and scored them on rating
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kasa EP25 (2-pack)](https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 5235 | 85 | Best Overall |
+| 1 | [Kasa EP25 (2-pack)](https://www.amazon.com/dp/B0CHDCYSW7?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 5247 | 85 | Best Overall |
 | 2 | [Kasa KP115](https://www.amazon.com/dp/B08LN3C7WK?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 17817 | 80 | Best Energy Monitoring |
 | 3 | [Tapo P115 (2-pack)](https://www.amazon.com/dp/B0D7FQ93QN?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.5 | 1500 | 80 |  |
 | 4 | [Kasa EP40 outdoor](https://www.amazon.com/dp/B091FXH2FR?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 17718 | 79 | Best Outdoor |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Kasa Smart Plug Mini 15A, EP25P2, Apple HomeKit Supported
 
-Price $24.99, 4.2 stars from 5235 Amazon reviews, score 85. 2K+ bought in past month.
+Price $24.99, 4.2 stars from 5247 Amazon reviews, score 85. 2K+ bought in past month.
 
 Two mini plugs that work with Apple Home and track energy use, for about $12.50 each.
 
@@ -50,7 +50,7 @@ Pros:
 
 - Works with Apple Home, Alexa, Google, and SmartThings
 - Real-time and historical energy monitoring
-- $24.99 for two plugs, 5,235 reviews
+- $24.99 for two plugs, 5,247 reviews
 - Sold by Amazon
 
 Cons:
@@ -345,6 +345,7 @@ Only if the plug's rating covers the appliance's draw and the maker allows it. M
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

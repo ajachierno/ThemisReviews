@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1), $57.99, 4.2 stars (579 reviews). A wall switch with a built-in motion sensor, for lights that should switch themselves on and off.

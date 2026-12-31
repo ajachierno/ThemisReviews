@@ -2,7 +2,7 @@
 
 Stick-on RF switches and receivers that add a light switch without running wires.
 
-Data captured 2026-12-30 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: 433 MHz RF; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-light-switches.html  
 Data (JSON): https://themisreviews.com/rf-light-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/rf-light-switches.csv
 
 ## Quick answer
 
-Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,448 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SURAIELEC Wireless light switch kit at $19.99, rated 4.6 stars from 1,450 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $19.99, 4.6 stars (1,448 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
-- Best Budget: [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1), $11.99, 4.8 stars (224 reviews). An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.
+- Best Overall: [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1), $19.99, 4.6 stars (1,450 reviews). A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
+- Best Budget: [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1), $11.99, 4.8 stars (225 reviews). An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.
 - Best Battery-Free: [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1), $32.99, 4.6 stars (23 reviews). The press itself powers the switch, so there's no battery to replace. Good for bathrooms and spots you'll forget about.
 - Skip: Sunmerit Wireless dimmer switch kit. The listing can't keep its story straight about how this kit connects, and its own spec table rates it far below the loads it advertises.
 
@@ -23,11 +23,11 @@ These kits pair a battery or self-powered wall switch with a receiver wired in a
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.6 | 1448 | 91 | Best Overall |
-| 2 | [SURAIELEC 3-way wireless switch kit](https://www.amazon.com/dp/B0CKMTSTQ5?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 310 | 83 |  |
+| 1 | [SURAIELEC Wireless light switch kit](https://www.amazon.com/dp/B09YHBHP8T?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.6 | 1450 | 91 | Best Overall |
+| 2 | [SURAIELEC 3-way wireless switch kit](https://www.amazon.com/dp/B0CKMTSTQ5?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.4 | 310 | 83 |  |
 | 3 | [treewell Wireless switch kit, decorator rocker](https://www.amazon.com/dp/B0FHKR3MFG?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.6 | 227 | 79 |  |
 | 4 | [treewell 3-way wireless switch kit](https://www.amazon.com/dp/B0FHJLT9RH?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.6 | 227 | 79 |  |
-| 5 | [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.8 | 224 | 79 | Best Budget |
+| 5 | [Thinkbee Add-on wireless switch](https://www.amazon.com/dp/B087443H8K?tag=themisreviews-20&linkCode=ll1) | $11.99 | 4.8 | 225 | 79 | Best Budget |
 | 6 | [Thinkbee Wireless light switch kit](https://www.amazon.com/dp/B08SJKLCMZ?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 4007 | 78 |  |
 | 7 | [DEWENWILS 15A wireless switch kit](https://www.amazon.com/dp/B0D4LMTZVR?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.6 | 83 | 74 |  |
 | 8 | [cerhot Self-powered kinetic switch kit](https://www.amazon.com/dp/B0CW9XNFPK?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.6 | 23 | 71 | Best Battery-Free |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Wireless Light Switch Kit with Receiver, 15A RF Remote Control
 
-Price $19.99, 4.6 stars from 1448 Amazon reviews, score 91. 1K+ bought in past month.
+Price $19.99, 4.6 stars from 1450 Amazon reviews, score 91. 1K+ bought in past month.
 
 A 15 A kit with dynamic codes, so several sets in one house won't trigger each other. Selling fast at 1K+ a month.
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/rf-light-switches.html#B09YHBHP8T
 
 3 Way Wireless Remote Light Switch Kit, Neutral Wire Required
 
-Price $25.99, 4.4 stars from 310 Amazon reviews, score 83. 300+ bought in past month.
+Price $23.99, 4.4 stars from 310 Amazon reviews, score 83. 300+ bought in past month.
 
 The neatest way to add a second switch location. The receiver replaces your existing wall switch, and the wireless switch goes wherever you want the second one.
 
@@ -80,7 +80,7 @@ Pros:
 Cons:
 
 - Needs a neutral in the switch box
-- $25.99, the priciest battery kit here
+- $23.99, the priciest battery kit here
 - Frequency isn't listed
 
 Specs: in box: Rocker receiver + wireless switch; range: 100 ft; load: 15 A / 1,875 W; frequency: Not listed; power: Battery; neutral: Required
@@ -143,14 +143,14 @@ Review: https://themisreviews.com/rf-light-switches.html#B0FHJLT9RH
 
 Thinkbee Wireless Light Switch, Outdoor 984ft Indoor 656ft Remote Control
 
-Price $11.99, 4.8 stars from 224 Amazon reviews, score 79.
+Price $11.99, 4.8 stars from 225 Amazon reviews, score 79.
 
 An extra switch for a Thinkbee kit you already own. Pair up to 8 with one receiver for stairs, basements, and garages.
 
 Pros:
 
 - $11.99
-- 4.8 stars from 224 reviews
+- 4.8 stars from 225 reviews
 - IP66 waterproof
 - 36-month warranty
 
@@ -331,6 +331,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

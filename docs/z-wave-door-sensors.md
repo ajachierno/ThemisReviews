@@ -2,7 +2,7 @@
 
 Battery Z-Wave contact sensors, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Z-Wave; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-door-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-door-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/z-wave-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Zooz ZSE41 800LR at $39.75, rated 4.1 stars from 187 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1), $39.75, 4.1 stars (187 reviews). The best general-purpose Z-Wave contact sensor: small, Long Range, and easy to hide.
-- Best for Ring Alarm: [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1), $14.99, 4.7 stars (29,734 reviews). The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.
+- Best for Ring Alarm: [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1), $19.99, 4.7 stars (29,734 reviews). The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.
 - Best Multi-Sensor: [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1), $39.99, 4.1 stars (18 reviews). A contact sensor that also tracks tilt, vibration, temperature, and humidity, with mold-risk alerts.
 - Best Hidden: [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1), $37.99, 3.8 stars (355 reviews). A hidden sensor that fits in a hole drilled into the door frame, for doors where a stick-on sensor looks wrong.
 
@@ -25,7 +25,7 @@ We pulled the Z-Wave door and window sensors selling on Amazon and scored them o
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZSE41 800LR](https://www.amazon.com/dp/B09JKKLRLW?tag=themisreviews-20&linkCode=ll1) | $39.75 | 4.1 | 187 | 77 | Best Overall |
 | 2 | [Aeotec Door Window Sensor 8](https://www.amazon.com/dp/B0GR6BB2YT?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 18 | 74 | Best Multi-Sensor |
-| 3 | [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.7 | 29734 | 72 | Best for Ring Alarm |
+| 3 | [Ring Alarm Contact Sensor (2nd gen)](https://www.amazon.com/dp/B07ZB2QLC2?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.7 | 29734 | 72 | Best for Ring Alarm |
 | 4 | [Aeotec Recessed Door Sensor 7](https://www.amazon.com/dp/B082PT71MM?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.8 | 355 | 69 | Best Hidden |
 | 5 | [Aeotec Door/Window Sensor 7 Pro](https://www.amazon.com/dp/B08LDJJWSY?tag=themisreviews-20&linkCode=ll1) | $47.99 | 3.6 | 113 | 69 |  |
 | 6 | [Shelly Wave Door/Window LR](https://www.amazon.com/dp/B0G8J8F7HS?tag=themisreviews-20&linkCode=ll1) | $34.99 | 3.5 | 21 | 69 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/z-wave-door-sensors.html#B0GR6BB2YT
 
 Ring Alarm Contact Sensor (2nd Gen), Window and Door Alerts, Base Station Required
 
-Price $14.99, 4.7 stars from 29734 Amazon reviews, score 72. 3K+ bought in past month.
+Price $19.99, 4.7 stars from 29734 Amazon reviews, score 72. 3K+ bought in past month.
 
 The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.
 
@@ -102,7 +102,7 @@ Works with: Amazon Alexa
 Pros:
 
 - 4.7 stars from 29,734 reviews
-- $14.99, about 3-year battery
+- $19.99, about 3-year battery
 - Tool-free installation
 - Sold by Amazon
 
@@ -241,6 +241,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-20: Prices, ratings, and review counts refreshed from Amazon.

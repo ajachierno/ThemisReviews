@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Presence sensors",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,11 +33,21 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the AKAMATIS Presence Sensor v2.2 at $24.99, rated 4.4 stars from 61 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the meross MS600 at $26.99, rated 4.0 stars from 211 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
+    "asin": "B0DYC9235W",
+    "name": "meross MS600",
+    "price": 26.99,
+    "rating": 4.0,
+    "reviews_count": 211,
+    "reason": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
+    "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Home Assistant",
     "asin": "B0FX7FXQGB",
     "name": "AKAMATIS Presence Sensor v2.2",
     "price": 24.99,
@@ -45,16 +55,6 @@
     "reviews_count": 61,
     "reason": "A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.",
     "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best for Home Assistant",
-    "asin": "B0H1TJD88B",
-    "name": "Akamatis Presence Sensor v1.3",
-    "price": 27.99,
-    "rating": 4.8,
-    "reviews_count": 30,
-    "reason": "A plug-in ESPHome presence sensor for Home Assistant that sits right on a USB-A port, with no cable or battery.",
-    "amazon_url": "https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -62,25 +62,82 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0FX7FXQGB",
-   "name": "AKAMATIS Presence Sensor v2.2",
-   "price": 24.99,
-   "why": "Highest score on the page (84): 4.4 stars from 61 reviews, $24.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DYC9235W",
+   "name": "meross MS600",
+   "price": 26.99,
+   "why": "Highest score on the page (84): 4.0 stars from 211 reviews, $26.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Home Assistant",
-   "asin": "B0H1TJD88B",
-   "name": "Akamatis Presence Sensor v1.3",
-   "price": 27.99,
-   "why": "Highest score (84) among picks that work with Home Assistant: 4.8 stars from 30 reviews, $27.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0FX7FXQGB",
+   "name": "AKAMATIS Presence Sensor v2.2",
+   "price": 24.99,
+   "why": "Highest score (84) among picks that work with Home Assistant: 4.4 stars from 61 reviews, $24.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "The Akamatis sensors run ESPHome and work only with Home Assistant. SwitchBot's sensor is Bluetooth and reaches Wi-Fi through a SwitchBot hub. GoveeLife's listing says it doesn't support Home Assistant.",
  "products": [
   {
    "rank": 1,
+   "asin": "B0DYC9235W",
+   "name": "meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor",
+   "brand": "meross",
+   "model": "MS600",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 211,
+   "score": 84,
+   "awards": [
+    "Best Overall"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
+   "pros": [
+    "Matter over Wi-Fi with local control",
+    "Radar, PIR, and light in one sensor",
+    "Pet shield included",
+    "$26.99"
+   ],
+   "cons": [
+    "4.0 stars from 199 reviews",
+    "Needs constant power",
+    "No detection zones"
+   ],
+   "specs": {
+    "radar": "mmWave + PIR",
+    "power": "Wired (1.5 m cord)",
+    "extras": "Light, pet shield",
+    "hub": "None for the Meross app; Matter controller for Matter"
+   },
+   "features": {
+    "zones": false,
+    "local": true,
+    "consumer": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61q6s201paL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0DYC9235W"
+  },
+  {
+   "rank": 2,
    "asin": "B0FX7FXQGB",
    "name": "AKAMATIS Human Presence Sensor v2.2 for Home Assistant, mmWave Radar, Wi-Fi, External Antenna, LD2410B",
    "brand": "AKAMATIS",
@@ -91,7 +148,7 @@
    "reviews_count": 61,
    "score": 84,
    "awards": [
-    "Best Overall"
+    "Best for Home Assistant"
    ],
    "works_with": [
     "Home Assistant"
@@ -130,7 +187,7 @@
    "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0FX7FXQGB"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "asin": "B0H1TJD88B",
    "name": "Akamatis Human Presence Sensor v1.3, mmWave, 2.4 GHz Wi-Fi, Requires Home Assistant",
    "brand": "Akamatis",
@@ -140,9 +197,7 @@
    "rating": 4.8,
    "reviews_count": 30,
    "score": 84,
-   "awards": [
-    "Best for Home Assistant"
-   ],
+   "awards": [],
    "works_with": [
     "Home Assistant"
    ],
@@ -178,61 +233,6 @@
    "image": "https://m.media-amazon.com/images/I/41W2EC1a5AL._AC_SL1000_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0H1TJD88B"
-  },
-  {
-   "rank": 3,
-   "asin": "B0DYC9235W",
-   "name": "meross Presence Sensor MS600, Matter Over Wi-Fi, 1.5m Corded Motion Sensor",
-   "brand": "meross",
-   "model": "MS600",
-   "price": 26.99,
-   "currency": "USD",
-   "rating": 3.9,
-   "reviews_count": 210,
-   "score": 83,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.",
-   "pros": [
-    "Matter over Wi-Fi with local control",
-    "Radar, PIR, and light in one sensor",
-    "Pet shield included",
-    "$26.99"
-   ],
-   "cons": [
-    "3.9 stars from 199 reviews",
-    "Needs constant power",
-    "No detection zones"
-   ],
-   "specs": {
-    "radar": "mmWave + PIR",
-    "power": "Wired (1.5 m cord)",
-    "extras": "Light, pet shield",
-    "hub": "None for the Meross app; Matter controller for Matter"
-   },
-   "features": {
-    "zones": false,
-    "local": true,
-    "consumer": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61q6s201paL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-presence-sensors.html#B0DYC9235W"
   },
   {
    "rank": 4,
@@ -403,6 +403,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "New Best Overall: meross MS600.",
+    "New Best for Home Assistant: AKAMATIS Presence Sensor v2.2.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

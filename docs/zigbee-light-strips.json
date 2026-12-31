@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 115 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Philips Hue Flux 16 ft at $109.99, rated 4.4 stars from 115 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,8 +52,8 @@
     "asin": "B0D326FYQ4",
     "name": "Philips Hue Solo Lightstrip 16 ft",
     "price": 78.95,
-    "rating": 4.3,
-    "reviews_count": 1250,
+    "rating": 4.4,
+    "reviews_count": 1254,
     "reason": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
     "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
    },
@@ -91,7 +91,7 @@
    "asin": "B0D326FYQ4",
    "name": "Philips Hue Solo Lightstrip 16 ft",
    "price": 78.95,
-   "why": "Highest score (82) among the cheapest third of picks (up to $78.95 each): 4.3 stars from 1,250 reviews, $78.95.",
+   "why": "Highest score (83) among the cheapest third of picks (up to $78.95 each): 4.4 stars from 1,254 reviews, $78.95.",
    "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -277,6 +277,63 @@
   },
   {
    "rank": 4,
+   "asin": "B0D326FYQ4",
+   "name": "Philips Hue Indoor 16 Ft Smart LED Solo Lightstrip Base Kit, 1 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
+   "brand": "Philips Hue",
+   "model": "Solo Lightstrip 16 ft",
+   "price": 78.95,
+   "currency": "USD",
+   "rating": 4.4,
+   "reviews_count": 1254,
+   "score": 83,
+   "awards": [
+    "Best Budget"
+   ],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": "Hue app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
+   "pros": [
+    "1,700 lumens",
+    "RGBWW for true whites",
+    "1,254 reviews"
+   ],
+   "cons": [
+    "Sold by a reseller, 9 left at capture time",
+    "One color at a time",
+    "$78.95"
+   ],
+   "specs": {
+    "type": "Strip",
+    "length": "16 ft",
+    "color": "RGBWW, 1,700 lm",
+    "hub": "Hue Bridge"
+   },
+   "features": {
+    "multicolor": false,
+    "white": true,
+    "bridge_free": false,
+    "long": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61byZcAoCCL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-light-strips.html#B0D326FYQ4"
+  },
+  {
+   "rank": 5,
    "asin": "B09BDK76R2",
    "name": "Philips Hue Indoor 6-Foot Smart LED Light Strip Base Kit with Plug, Flowing Multicolor Effect, Works with Alexa, Google and Apple HomeKit",
    "brand": "Philips Hue",
@@ -329,63 +386,6 @@
    "image": "https://m.media-amazon.com/images/I/610F1of3PrL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B09BDK76R2?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-light-strips.html#B09BDK76R2"
-  },
-  {
-   "rank": 5,
-   "asin": "B0D326FYQ4",
-   "name": "Philips Hue Indoor 16 Ft Smart LED Solo Lightstrip Base Kit, 1 Pack, Works with Alexa, Google Assistant and Apple HomeKit",
-   "brand": "Philips Hue",
-   "model": "Solo Lightstrip 16 ft",
-   "price": 78.95,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 1250,
-   "score": 82,
-   "awards": [
-    "Best Budget"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "Hue app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "A 16 ft Hue strip with real white LEDs at a lower price than Flux.",
-   "pros": [
-    "1,700 lumens",
-    "RGBWW for true whites",
-    "1,250 reviews"
-   ],
-   "cons": [
-    "Sold by a reseller, 9 left at capture time",
-    "One color at a time",
-    "$78.95"
-   ],
-   "specs": {
-    "type": "Strip",
-    "length": "16 ft",
-    "color": "RGBWW, 1,700 lm",
-    "hub": "Hue Bridge"
-   },
-   "features": {
-    "multicolor": false,
-    "white": true,
-    "bridge_free": false,
-    "long": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61byZcAoCCL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0D326FYQ4?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-light-strips.html#B0D326FYQ4"
   },
   {
    "rank": 6,
@@ -701,6 +701,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

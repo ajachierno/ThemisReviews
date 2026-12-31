@@ -202,7 +202,7 @@ Review: https://themisreviews.com/lutron-bridges.html#B0777TC8QZ
 
 Lutron Caseta Smart Switch Starter Kit; Smart Light Switch, Hub & Wallplate
 
-Price $104.95, 4.6 stars from 296 Amazon reviews, score 86. 300+ bought in past month.
+Price $104.95, 4.6 stars from 296 Amazon reviews, score 86. 200+ bought in past month.
 
 A starter kit with an on/off switch for fans and lights that shouldn't be dimmed.
 

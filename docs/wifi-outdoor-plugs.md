@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi plugs for holiday lights, pumps, and patio lights, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Outdoor smart plugs. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-plugs.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-plugs.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-plugs.csv
 
 ## Quick answer
 
-Our top pick is the meross Outdoor Smart Plug (2 sockets) at $23.39, rated 4.4 stars from 3,998 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the meross Outdoor Smart Plug (2 sockets) at $23.39, rated 4.4 stars from 3,998 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [meross Outdoor Smart Plug (2 sockets)](https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1), $23.39, 4.4 stars (3,998 reviews). Two outlets with HomeKit, Alexa, Google, and SmartThings.
-- Best Budget: [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1), $19.87, 4.5 stars (3,724 reviews). The only outdoor plug here that tracks energy use.
+- Best Budget: [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1), $19.87, 4.5 stars (3,727 reviews). The only outdoor plug here that tracks energy use.
 - Best for Apple Home: [Leviton Decora Smart Outdoor Plug D215O](https://www.amazon.com/dp/B0CDYPNS5K?tag=themisreviews-20&linkCode=ll1), $59.99, 4.6 stars (204 reviews). The most rugged and most connected plug here, thanks to Matter.
 - Best for Holiday Lights: [Amazon Basics Outdoor Smart Plug](https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1), $20.87, 4.5 stars (3,875 reviews). An IP65 two-outlet plug for Alexa homes, and only Alexa homes.
 
@@ -25,7 +25,7 @@ We pulled the outdoor smart plugs on Amazon and scored them on rating, review vo
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [meross Outdoor Smart Plug (2 sockets)](https://www.amazon.com/dp/B08HQ2N235?tag=themisreviews-20&linkCode=ll1) | $23.39 | 4.4 | 3998 | 90 | Best Overall |
 | 2 | [Leviton Decora Smart Outdoor Plug D215O](https://www.amazon.com/dp/B0CDYPNS5K?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 204 | 90 | Best for Apple Home |
-| 3 | [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1) | $19.87 | 4.5 | 3724 | 88 | Best Budget |
+| 3 | [Wyze Plug Outdoor](https://www.amazon.com/dp/B08NXY7WWX?tag=themisreviews-20&linkCode=ll1) | $19.87 | 4.5 | 3727 | 88 | Best Budget |
 | 4 | [Amazon Basics Outdoor Smart Plug](https://www.amazon.com/dp/B094YHJJVG?tag=themisreviews-20&linkCode=ll1) | $20.87 | 4.5 | 3875 | 83 | Best for Holiday Lights |
 | 5 | [ELEGRP PQR20 Outdoor Smart Plug](https://www.amazon.com/dp/B0BFWMQTZ7?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.4 | 857 | 82 |  |
 | 6 | [BN-LINK Outdoor Smart Plug (3 outlets)](https://www.amazon.com/dp/B07JQSX11M?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 13824 | 81 |  |
@@ -94,7 +94,7 @@ Review: https://themisreviews.com/wifi-outdoor-plugs.html#B0CDYPNS5K
 
 Wyze Plug Outdoor, Dual Outlets Energy Monitoring, IP64, 2.4GHz WiFi Smart Plug, Works with Alexa, Google Assistant, IFTTT, No Hub Required, Black
 
-Price $19.87, 4.5 stars from 3724 Amazon reviews, score 88. 3K+ bought in past month.
+Price $19.87, 4.5 stars from 3727 Amazon reviews, score 88. 3K+ bought in past month.
 
 The only outdoor plug here that tracks energy use.
 
@@ -323,6 +323,7 @@ Outdoor outlets are often far from the router. If your phone has a weak signal w
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

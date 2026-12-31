@@ -2,7 +2,7 @@
 
 No-hub smart dimmers that connect straight to your router.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-dimmers.html  
 Data (JSON): https://themisreviews.com/wifi-dimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton DN6HD-1RW at $49.98, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Leviton DN6HD-1RW at $49.98, rated 4.2 stars from 67 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Leviton DN6HD-1RW](https://www.amazon.com/dp/B0C9W2G2V9?tag=themisreviews-20&linkCode=ll1), $49.98, 4.2 stars (67 reviews). One of the few Wi-Fi-controlled dimmers that installs without a neutral. It needs Leviton's MLWSB bridge.
-- Best for 3-Way: [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1), $41.69, 4.4 stars (2,739 reviews). Kasa's 3-way dimmer kit for stairs and hallways, with 1% to 100% dimming.
+- Best for 3-Way: [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1), $41.99, 4.4 stars (2,739 reviews). Kasa's 3-way dimmer kit for stairs and hallways, with 1% to 100% dimming.
 - Skip: MOES Smart dual dimmer. Two dimmers in one gang sounds handy, but the listing caps LED loads at 75 W, about half what a normal smart dimmer handles.
 
 We pulled the best-selling Wi-Fi dimmers on Amazon and scored them on rating, review volume, and features: 3-way support, no-neutral options, and adjustable dimming. Wi-Fi dimmers with Matter are on our Matter dimmers page, so this list covers the app-based ones.
@@ -23,7 +23,7 @@ We pulled the best-selling Wi-Fi dimmers on Amazon and scored them on rating, re
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Leviton DN6HD-1RW](https://www.amazon.com/dp/B0C9W2G2V9?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.2 | 67 | 87 | Best Overall |
-| 2 | [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1) | $41.69 | 4.4 | 2739 | 78 | Best for 3-Way |
+| 2 | [Kasa KS230 kit v2](https://www.amazon.com/dp/B0BC2MWTR9?tag=themisreviews-20&linkCode=ll1) | $41.99 | 4.4 | 2739 | 78 | Best for 3-Way |
 | 3 | [Feit Electric DIM/WiFi](https://www.amazon.com/dp/B07SXDFH38?tag=themisreviews-20&linkCode=ll1) | $26.33 | 4.2 | 1612 | 77 |  |
 | 4 | [Leviton D36HD-1RW](https://www.amazon.com/dp/B000U3I4VE?tag=themisreviews-20&linkCode=ll1) | $39.00 | 4.5 | 212 | 76 |  |
 | 5 | [Kasa KS220P3 (3-pack)](https://www.amazon.com/dp/B0BTMWZH3K?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 1104 | 75 |  |
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-dimmers.html#B0C9W2G2V9
 
 Kasa Smart 3-Way Dimmer Switch Kit, KS230 KIT v2, Need Neutral Wire
 
-Price $41.69, 4.4 stars from 2739 Amazon reviews, score 78. 2K+ bought in past month.
+Price $41.99, 4.4 stars from 2739 Amazon reviews, score 78. 2K+ bought in past month.
 
 Kasa's 3-way dimmer kit for stairs and hallways, with 1% to 100% dimming.
 
@@ -355,6 +355,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

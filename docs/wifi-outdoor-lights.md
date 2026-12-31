@@ -2,7 +2,7 @@
 
 Permanent roofline lights and smart string lights you control from your phone, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Outdoor lights. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-lights.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-lights.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-lights.csv
 
 ## Quick answer
 
-Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $399.99, rated 4.2 stars from 2,796 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Govee Permanent Outdoor Lights Pro (200 ft) at $659.99, rated 4.2 stars from 2,812 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $399.99, 4.2 stars (2,796 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
-- Best Budget: [eufy Permanent Outdoor Lights E22 (100 ft)](https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (1,445 reviews). Triple-LED lights bright enough to use as everyday exterior lighting.
+- Best Overall: [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1), $659.99, 4.2 stars (2,812 reviews). The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
+- Best Budget: [eufy Permanent Outdoor Lights E22 (100 ft)](https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.3 stars (1,457 reviews). Triple-LED lights bright enough to use as everyday exterior lighting.
 - Best Premium: [Enbrighten Eternity Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0CZY49ZTL?tag=themisreviews-20&linkCode=ll1), $249.99, 4.5 stars (208 reviews). ETL-listed permanent lights with adjustable white, sold by Amazon.
 
 We pulled the best-selling smart outdoor lights on Amazon, from permanent eave lights to patio string lights, and scored them on rating, review volume, and features: weatherproofing, multicolor effects, and voice control.
@@ -22,13 +22,13 @@ We pulled the best-selling smart outdoor lights on Amazon, from permanent eave l
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1) | $399.99 | 4.2 | 2796 | 93 | Best Overall |
+| 1 | [Govee Permanent Outdoor Lights Pro (200 ft)](https://www.amazon.com/dp/B0DX1WPB9J?tag=themisreviews-20&linkCode=ll1) | $659.99 | 4.2 | 2812 | 93 | Best Overall |
 | 2 | [ASAHOM S107B Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0FKGH55C7?tag=themisreviews-20&linkCode=ll1) | $135.99 | 4.5 | 602 | 89 |  |
 | 3 | [Enbrighten Eternity Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0CZY49ZTL?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.5 | 208 | 89 | Best Premium |
-| 4 | [eufy Permanent Outdoor Lights E22 (100 ft)](https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 1445 | 87 | Best Budget |
+| 4 | [eufy Permanent Outdoor Lights E22 (100 ft)](https://www.amazon.com/dp/B0D4DW6BXC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 1457 | 87 | Best Budget |
 | 5 | [Linkind HP5 Permanent Outdoor Lights (100 ft)](https://www.amazon.com/dp/B0F1XGYD3W?tag=themisreviews-20&linkCode=ll1) | $169.99 | 4.2 | 412 | 87 |  |
-| 6 | [Govee Permanent Outdoor Lights 2 (100 ft)](https://www.amazon.com/dp/B0D14WP9TB?tag=themisreviews-20&linkCode=ll1) | $279.99 | 4.5 | 3582 | 82 |  |
-| 7 | [Govee S14 Bulb Outdoor String Lights 2 (96 ft)](https://www.amazon.com/dp/B0F21SVF9R?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.2 | 1540 | 82 |  |
+| 6 | [Govee Permanent Outdoor Lights 2 (100 ft)](https://www.amazon.com/dp/B0D14WP9TB?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.5 | 3582 | 82 |  |
+| 7 | [Govee S14 Bulb Outdoor String Lights 2 (96 ft)](https://www.amazon.com/dp/B0F21SVF9R?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 1540 | 82 |  |
 | 8 | [Govee Smart Outdoor String Lights 2 (144 ft)](https://www.amazon.com/dp/B0CT4ZR4Y9?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.0 | 1986 | 78 |  |
 | 9 | [XMCOSY+ Smart Patio Lights (50 ft, 25 G40 bulbs)](https://www.amazon.com/dp/B093DFSHN8?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.4 | 2317 | 77 |  |
 | 10 | [Cync GE Dynamic Effects Smart Cafe Lights (48 ft)](https://www.amazon.com/dp/B0DT7LMJJN?tag=themisreviews-20&linkCode=ll1) | $44.09 | 4.2 | 211 | 68 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Govee Permanent Outdoor Lights Pro, 200ft with 120 RGBIC LED Lights, White
 
-Price $399.99, 4.2 stars from 2796 Amazon reviews, score 93. 10K+ bought in past month.
+Price $659.99, 4.2 stars from 2812 Amazon reviews, score 93. 10K+ bought in past month.
 
 The upgrade: twice the length, anti-glare lenses, real white light for everyday use, and Matter.
 
@@ -54,7 +54,7 @@ Pros:
 
 Cons:
 
-- $399.99
+- $659.99
 - 4.2 stars
 - Weather rating isn't in the bullets
 
@@ -119,7 +119,7 @@ Review: https://themisreviews.com/wifi-outdoor-lights.html#B0CZY49ZTL
 
 eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights
 
-Price $99.99, 4.3 stars from 1445 Amazon reviews, score 87. 1K+ bought in past month.
+Price $99.99, 4.3 stars from 1457 Amazon reviews, score 87. 1K+ bought in past month.
 
 Triple-LED lights bright enough to use as everyday exterior lighting.
 
@@ -129,7 +129,7 @@ Pros:
 
 - Up to 90 lumens per light
 - Dedicated warm and cool white
-- 2K+ bought in the past month
+- 1K+ bought in the past month
 
 Cons:
 
@@ -148,7 +148,7 @@ Linkind Permanent Outdoor Lights HP5S, 100ft RGBTW Outdoor Christmas Lights
 
 Price $169.99, 4.2 stars from 412 Amazon reviews, score 87.
 
-A 100 ft tunable-white permanent set for $110 less than Govee's Permanent Outdoor Lights 2.
+A 100 ft tunable-white permanent set for $130 less than Govee's Permanent Outdoor Lights 2.
 
 Works with: Amazon Alexa, Google Home (AiDot app)
 
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/wifi-outdoor-lights.html#B0F1XGYD3W
 
 Govee Permanent Outdoor Lights 2, 100ft RGBIC Outdoor Lights with 100 Modes
 
-Price $279.99, 4.5 stars from 3582 Amazon reviews, score 82. 10K+ bought in past month.
+Price $299.99, 4.5 stars from 3582 Amazon reviews, score 82. 10K+ bought in past month.
 
 The best-selling permanent lights: install once and change colors for every holiday.
 
@@ -190,7 +190,7 @@ Cons:
 
 - RGBIC, no dedicated white LEDs
 - No Matter
-- $279.99
+- $299.99
 
 Specs: type: Permanent eave lights; length: 100 ft; weather: IP67 lights, IP65 controller; light: RGBIC
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/wifi-outdoor-lights.html#B0D14WP9TB
 
 Govee S14 Bulb Outdoor String Lights 2, 96ft RGBICWW, 30 LED Bulbs, IP66
 
-Price $69.99, 4.2 stars from 1540 Amazon reviews, score 82. 8K+ bought in past month.
+Price $99.99, 4.2 stars from 1540 Amazon reviews, score 82. 8K+ bought in past month.
 
 Color string lights with warm white and Matter, so they work in Apple Home too.
 
@@ -321,6 +321,7 @@ Most outdoor light kits connect over Wi-Fi with Bluetooth for setup, so no hub. 
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

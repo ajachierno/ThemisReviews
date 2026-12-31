@@ -2,7 +2,7 @@
 
 Universal remotes and hubs that control your TV, streamer, and smart home, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: IR blasters and remotes. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-universal-remotes.html  
 Data (JSON): https://themisreviews.com/wifi-universal-remotes.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-universal-remotes.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $85.49, rated 4.2 stars from 5,406 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SwitchBot Universal Remote with Hub Mini (Matter) at $85.49, rated 4.2 stars from 5,407 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1), $85.49, 4.2 stars (5,406 reviews). A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.
+- Best Overall: [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1), $85.49, 4.2 stars (5,407 reviews). A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.
 - Best for Home Assistant: [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1), $359.99, 4.1 stars (90 reviews). A touchscreen home theater remote that doubles as a Home Assistant controller.
 
 We pulled the universal remotes on Amazon and scored them on rating, review volume, and features: a hub for hidden devices, Bluetooth and Wi-Fi control, and smart home support.
@@ -21,7 +21,7 @@ We pulled the universal remotes on Amazon and scored them on rating, review volu
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1) | $85.49 | 4.2 | 5406 | 87 | Best Overall |
+| 1 | [SwitchBot Universal Remote with Hub Mini (Matter)](https://www.amazon.com/dp/B0CXJC5ZZT?tag=themisreviews-20&linkCode=ll1) | $85.49 | 4.2 | 5407 | 87 | Best Overall |
 | 2 | [SofaBaton X2](https://www.amazon.com/dp/B0FYPR3KLW?tag=themisreviews-20&linkCode=ll1) | $359.99 | 4.1 | 90 | 77 | Best for Home Assistant |
 | 3 | [SwitchBot Universal Remote with Hub 3](https://www.amazon.com/dp/B0FT3F7ZGZ?tag=themisreviews-20&linkCode=ll1) | $142.49 | 3.1 | 31 | 70 |  |
 | 4 | [SofaBaton X1S](https://www.amazon.com/dp/B0CTH5HGGT?tag=themisreviews-20&linkCode=ll1) | $199.99 | 3.6 | 490 | 69 |  |
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Universal Remote with Hub Mini (Matter), Controls 25 IR/Bluetooth Devices and 10 Scenes
 
-Price $85.49, 4.2 stars from 5406 Amazon reviews, score 87. 50+ bought in past month.
+Price $85.49, 4.2 stars from 5407 Amazon reviews, score 87. 50+ bought in past month.
 
 A remote for TVs, ACs, and SwitchBot gear, bridged to Matter by the included hub.
 
@@ -40,7 +40,7 @@ Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, 
 
 Pros:
 
-- 5,406 reviews
+- 5,407 reviews
 - Matter through the hub
 - $85.49
 
@@ -152,6 +152,7 @@ Logitech discontinued Harmony remotes, so the picks here are from brands still m
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

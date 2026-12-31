@@ -2,7 +2,7 @@
 
 Every in-wall Thread switch we could find on Amazon, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Thread; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-switches.html  
 Data (JSON): https://themisreviews.com/thread-switches.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/thread-switches.csv
 
 ## Quick answer
 
-Our top pick is the THIRDREALITY MT1 at $34.99, rated 4.0 stars from 70 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Aqara H2 switch (2 channels) at $49.99, rated 4.4 stars from 73 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.0 stars (70 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
-- Best Budget: [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1), $49.95, 3.8 stars (93 reviews). The most straightforward Thread switch. It's local-only with no Eve account, and it handles 3-way by replacing one switch.
+- Best Overall: [Aqara H2 switch (2 channels)](https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1), $49.99, 4.4 stars (73 reviews). The two-load version of the H2: one switch runs two circuits over Thread or Zigbee, with or without a neutral.
+- Best Budget: [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1), $34.99, 3.9 stars (71 reviews). A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
 - Best for No-Neutral Boxes: [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (80 reviews). Thread or Zigbee, neutral or no neutral, single-pole or 3-way. The most flexible on/off switch on this list.
 - Best Thread Dimmer: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (71 reviews). A Thread dimmer that works without a neutral and lets you set brightness limits to stop LED flicker.
 - Skip: Wemo Smart Light Switch with Thread. Belkin has wound down the Wemo brand, so this switch won't get new features. It's Apple Home only and has the lowest rating of any Thread switch we found.
@@ -24,20 +24,20 @@ Thread light switches are still uncommon, so this list is short. We pulled the T
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.0 | 70 | 79 | Best Overall |
+| 1 | [THIRDREALITY MT1](https://www.amazon.com/dp/B0F3JD2SK3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 3.9 | 71 | 78 | Best Budget |
 | 2 | [Aqara H2 switch (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 80 | 77 | Best for No-Neutral Boxes |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 | Best Thread Dimmer |
-| 4 | [Aqara H2 switch (2 channels)](https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 73 | 73 |  |
-| 5 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 93 | 69 | Best Budget |
+| 4 | [Aqara H2 switch (2 channels)](https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.4 | 73 | 73 | Best Overall |
+| 5 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 93 | 69 |  |
 | 6 | [Eve Dimmer Switch (Matter)](https://www.amazon.com/dp/B0F18PM6JK?tag=themisreviews-20&linkCode=ll1) | $54.95 | 3.4 | 60 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. THIRDREALITY MT1 (Best Overall)
+### 1. THIRDREALITY MT1 (Best Budget)
 
 THIRDREALITY Smart Switch MT1, Matter over Thread, Retrofit for Toggle/Rocker Switches, No Wiring
 
-Price $34.99, 4.0 stars from 70 Amazon reviews, score 79. 100+ bought in past month.
+Price $34.99, 3.9 stars from 71 Amazon reviews, score 78. 100+ bought in past month.
 
 A no-wiring option for renters. It mounts over your existing toggle or rocker and flips it over Thread.
 
@@ -117,7 +117,7 @@ Specs: type: In-wall dimmer; neutral: Optional; three way text: Not listed; also
 Buy on Amazon: https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-switches.html#B0F2N68K3C
 
-### 4. Aqara H2 switch (2 channels)
+### 4. Aqara H2 switch (2 channels) (Best Overall)
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 2 Channels)
 
@@ -145,7 +145,7 @@ Specs: type: In-wall on/off, 2 loads; neutral: Optional; three way text: Not sta
 Buy on Amazon: https://www.amazon.com/dp/B0DN1KS9MR?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/thread-switches.html#B0DN1KS9MR
 
-### 5. Eve Light Switch (Matter) (Best Budget)
+### 5. Eve Light Switch (Matter)
 
 Eve Light Switch (Matter) – Smart Wall Switch
 
@@ -237,6 +237,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2026-12-31: New Best Overall: Aqara H2 switch (2 channels). New Best Budget: THIRDREALITY MT1. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon. Added Aqara H2 switch (2 channels). Added the Aqara H2 2-channel switch ($49.99, 4.4 stars from 73 reviews), which runs two loads over Thread or Zigbee. The Aqara H2 1-channel is back in stock at $49.99 after a short stockout. All five earlier picks kept; prices and ratings re-checked.
 - 2026-12-26: Prices, ratings, and review counts refreshed from Amazon.

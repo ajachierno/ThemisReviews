@@ -41,7 +41,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 RAINPOINT 2 Zone WiFi Water Timer for Garden Hose, Sprinkler Hose Timer
 
-Price $95.99, 4.9 stars from 69 Amazon reviews, score 97. 50+ bought in past month.
+Price $95.99, 4.9 stars from 69 Amazon reviews, score 97.
 
 Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
 

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart displays",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 10,946 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Amazon Echo Show 8 (newest) at $99.99, rated 4.3 stars from 11,004 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Amazon Echo Show 8 (newest)",
     "price": 99.99,
     "rating": 4.3,
-    "reviews_count": 10946,
+    "reviews_count": 11004,
     "reason": "An all-round smart display: big enough to see, small enough for any counter, with a built-in hub.",
     "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Amazon Echo Show 5 (newest)",
     "price": 64.99,
     "rating": 4.2,
-    "reviews_count": 75935,
+    "reviews_count": 75986,
     "reason": "A cheap, compact display for nightstands and desks.",
     "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Amazon Echo Hub",
     "price": 129.99,
     "rating": 3.9,
-    "reviews_count": 1895,
+    "reviews_count": 1901,
     "reason": "Not a TV, but a wall-mounted smart home control panel for Alexa homes.",
     "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
    }
@@ -93,7 +93,7 @@
    "asin": "B0DC8ZMR1P",
    "name": "Amazon Echo Show 8 (newest)",
    "price": 99.99,
-   "why": "Highest score on the page (94): 4.3 stars from 10,946 reviews, $99.99.",
+   "why": "Highest score on the page (94): 4.3 stars from 11,004 reviews, $99.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -101,7 +101,7 @@
    "asin": "B09B2SBHQK",
    "name": "Amazon Echo Show 5 (newest)",
    "price": 64.99,
-   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 75,935 reviews, $64.99.",
+   "why": "Highest score (73) among the cheapest third of picks (up to $99.99 each): 4.2 stars from 75,986 reviews, $64.99.",
    "amazon_url": "https://www.amazon.com/dp/B09B2SBHQK?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -117,7 +117,7 @@
    "asin": "B0BCR7M9KX",
    "name": "Amazon Echo Hub",
    "price": 129.99,
-   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,895 reviews, $129.99.",
+   "why": "Highest score (78) among picks marked Yes for Built-in smart home hub: 3.9 stars from 1,901 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BCR7M9KX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -132,7 +132,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 10946,
+   "reviews_count": 11004,
    "score": 94,
    "awards": [
     "Best Overall"
@@ -330,7 +330,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 1895,
+   "reviews_count": 1901,
    "score": 78,
    "awards": [
     "Best Control Panel"
@@ -380,7 +380,7 @@
    "price": 64.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 75935,
+   "reviews_count": 75986,
    "score": 73,
    "awards": [
     "Best Budget"
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

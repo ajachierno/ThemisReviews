@@ -2,7 +2,7 @@
 
 Air quality monitors that report to Apple Home, Google Home, and other Matter systems, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Matter; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Matter; product type: Air quality monitors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-air-quality-monitors.html  
 Data (JSON): https://themisreviews.com/matter-air-quality-monitors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-air-quality-monitors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF AirGuard CO2 SAWF-08P at $49.90, rated 4.4 stars from 237 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the SONOFF AirGuard CO2 SAWF-08P at $49.90, rated 4.4 stars from 237 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best for CO2: [SONOFF AirGuard CO2 SAWF-08P](https://www.amazon.com/dp/B0G2WDPB29?tag=themisreviews-20&linkCode=ll1), $49.90, 4.4 stars (237 reviews). A real NDIR CO2 meter that shows up in Apple Home, Google Home, and Home Assistant.
 - Best for Particles: [SONOFF SAWF-07P](https://www.amazon.com/dp/B0G2W4FVQF?tag=themisreviews-20&linkCode=ll1), $39.90, 3.8 stars (230 reviews). A particle monitor for smoke and cooking, with Matter.
@@ -30,7 +30,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF AirGuard CO2 SAWF-08P Smart Air Quality Monitor, Matter, 2.4 GHz Wi-Fi, CO2/Temperature/Humidity Display
 
-Price $49.90, 4.4 stars from 237 Amazon reviews, score 87. 300+ bought in past month.
+Price $49.90, 4.4 stars from 237 Amazon reviews, score 87. 200+ bought in past month.
 
 A real NDIR CO2 meter that shows up in Apple Home, Google Home, and Home Assistant.
 

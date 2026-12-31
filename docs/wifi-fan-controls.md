@@ -2,7 +2,7 @@
 
 Wi-Fi fan speed switches, combos, and canopy controllers, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Fan controls. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-fan-controls.html  
 Data (JSON): https://themisreviews.com/wifi-fan-controls.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/wifi-fan-controls.csv
 
 ## Quick answer
 
-Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,434 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Treatlife Fan + dimmer combo (2-pack) at $61.55, rated 4.4 stars from 1,436 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1), $61.55, 4.4 stars (1,434 reviews). Two Treatlife combos for two fans.
+- Best Overall: [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1), $61.55, 4.4 stars (1,436 reviews). Two Treatlife combos for two fans.
 
 We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, review volume, and features: separate fan and light control, speeds, and voice assistants.
 
@@ -20,7 +20,7 @@ We pulled the Wi-Fi ceiling fan controls on Amazon and scored them on rating, re
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1) | $61.55 | 4.4 | 1434 | 90 | Best Overall |
+| 1 | [Treatlife Fan + dimmer combo (2-pack)](https://www.amazon.com/dp/B086PSPP4X?tag=themisreviews-20&linkCode=ll1) | $61.55 | 4.4 | 1436 | 90 | Best Overall |
 | 2 | [Kasa KS240 fan + dimmer](https://www.amazon.com/dp/B0CTDCQJVZ?tag=themisreviews-20&linkCode=ll1) | $43.99 | 4.4 | 885 | 88 |  |
 | 3 | [Treatlife Fan + dimmer combo](https://www.amazon.com/dp/B086PPRWL7?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.3 | 4760 | 82 |  |
 | 4 | [SONOFF iFAN04 canopy controller](https://www.amazon.com/dp/B09C21LX9R?tag=themisreviews-20&linkCode=ll1) | $19.90 | 4.2 | 190 | 81 |  |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 TREATLIFE Smart Ceiling Fan Control and Dimmer Switch Combo 2-Pack, 2.4 GHz Wi-Fi, Neutral Required, Alexa, Google Home
 
-Price $61.55, 4.4 stars from 1434 Amazon reviews, score 90. 50+ bought in past month.
+Price $61.55, 4.4 stars from 1436 Amazon reviews, score 90. 50+ bought in past month.
 
 Two Treatlife combos for two fans.
 
@@ -46,7 +46,7 @@ Works with: Amazon Alexa, Google Home, SmartThings
 Pros:
 
 - 2 switches
-- 1,434 reviews
+- 1,436 reviews
 - Fan and light in one
 
 Cons:
@@ -320,6 +320,7 @@ Dimmers aren't designed for fan motors and can make them hum or overheat. Use a 
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.

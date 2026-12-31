@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 195 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Aeotec Z-Stick 10 Pro at $59.99, rated 4.5 stars from 196 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aeotec Z-Stick 10 Pro",
     "price": 59.99,
     "rating": 4.5,
-    "reviews_count": 195,
+    "reviews_count": 196,
     "reason": "Z-Wave Long Range and Zigbee 3.0 on one slim stick, so you use one USB port instead of two.",
     "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -61,9 +61,9 @@
     "label": "Best Multi-Radio",
     "asin": "B0CR4G1G8M",
     "name": "Hubitat Elevation C-8 Pro",
-    "price": 209.95,
+    "price": 239.95,
     "rating": 3.9,
-    "reviews_count": 426,
+    "reviews_count": 430,
     "reason": "A local-first hub with 800 Series Long Range, Zigbee, and Matter, and no subscription required.",
     "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
    }
@@ -76,7 +76,7 @@
    "asin": "B0DV9RFSR9",
    "name": "Aeotec Z-Stick 10 Pro",
    "price": 59.99,
-   "why": "Highest score (84) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 195 reviews, $59.99.",
+   "why": "Highest score (84) among picks with at least 4.0 stars and 30 reviews: 4.5 stars from 196 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DV9RFSR9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,8 +91,8 @@
    "label": "Best Multi-Radio",
    "asin": "B0CR4G1G8M",
    "name": "Hubitat Elevation C-8 Pro",
-   "price": 209.95,
-   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 426 reviews, $209.95.",
+   "price": 239.95,
+   "why": "Highest score of the picks that fit this award (86): 3.9 stars from 430 reviews, $239.95.",
    "amazon_url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -104,10 +104,10 @@
    "name": "Hubitat Elevation C-8 Pro Smart Home Hub - Z-Wave Zigbee Matter",
    "brand": "Hubitat",
    "model": "Elevation C-8 Pro",
-   "price": 209.95,
+   "price": 239.95,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 426,
+   "reviews_count": 430,
    "score": 86,
    "awards": [
     "Best Multi-Radio"
@@ -134,7 +134,7 @@
    ],
    "cons": [
     "3.9 stars",
-    "$209.95",
+    "$239.95",
     "Steeper learning curve than SmartThings"
    ],
    "specs": {
@@ -163,7 +163,7 @@
    "price": 59.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 195,
+   "reviews_count": 196,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -379,6 +379,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

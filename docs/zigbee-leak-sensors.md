@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aeotec SmartThings SmartThings Water Leak Sensor, ZigBee, Battery Powered, Smart Home Hub Compatible
 
-Price $39.99, 4.5 stars from 536 Amazon reviews, score 88. 200+ bought in past month.
+Price $39.99, 4.5 stars from 536 Amazon reviews, score 88. 100+ bought in past month.
 
 SmartThings' official leak sensor, with temperature monitoring and the best rating here.
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/zigbee-leak-sensors.html#B09GYFN8VL
 
 THIRDREALITY Zigbee Water Leak Sensor WL2, Dripping and Leaking Detection, Zigbee Hub Needed
 
-Price $13.99, 4.2 stars from 52 Amazon reviews, score 80. 200+ bought in past month.
+Price $13.99, 4.2 stars from 52 Amazon reviews, score 80. 100+ bought in past month.
 
 ThirdReality's newer, cheaper sensor with a 3-year battery.
 

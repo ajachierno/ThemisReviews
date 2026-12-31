@@ -2,7 +2,7 @@
 
 Multi-camera NVR systems that record 24/7 without a subscription, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Camera systems. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-camera-systems.html  
 Data (JSON): https://themisreviews.com/wifi-camera-systems.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-camera-systems.csv
 
 ## Quick answer
 
-Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,259.99, rated 4.4 stars from 1,600 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Reolink RLK16-800B8 (16-channel, 8 x 4K) at $1,259.99, rated 4.4 stars from 1,600 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [Reolink RLK16-800B8 (16-channel, 8 x 4K)](https://www.amazon.com/dp/B082KGF6FX?tag=themisreviews-20&linkCode=ll1), $1,259.99, 4.4 stars (1,600 reviews). A large-property system with room to double the cameras.
 - Best Budget: [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1), $349.99, 4.2 stars (579 reviews). Six pan-tilt cameras that follow people, for $349.99.
@@ -28,10 +28,10 @@ We pulled the security camera systems on Amazon and scored them on rating, revie
 | 4 | [Hiseeu 4K PoE PTZ System (6 x 5MP PTZ)](https://www.amazon.com/dp/B0CF9Y9WMK?tag=themisreviews-20&linkCode=ll1) | $349.99 | 4.2 | 579 | 87 | Best Budget |
 | 5 | [Reolink RLK8-410B4 (8-channel, 4 x 5MP)](https://www.amazon.com/dp/B016UCNP3A?tag=themisreviews-20&linkCode=ll1) | $459.99 | 4.4 | 2907 | 82 |  |
 | 6 | [Reolink RLK8-520D4 (8-channel, 4 x 5MP domes)](https://www.amazon.com/dp/B07H3QVZQ2?tag=themisreviews-20&linkCode=ll1) | $459.98 | 4.4 | 2819 | 82 |  |
-| 7 | [ANNKE Wireless 4K NVR System (4 dual-lens PT cameras)](https://www.amazon.com/dp/B0H6G9MT1M?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.5 | 37 | 77 |  |
+| 7 | [ANNKE Wireless 4K NVR System (4 dual-lens PT cameras)](https://www.amazon.com/dp/B0H6G9MT1M?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.5 | 37 | 77 |  |
 | 8 | [Hiseeu 4K NVR Kit (12 x 5MP, plug-in)](https://www.amazon.com/dp/B0DD3GXD3S?tag=themisreviews-20&linkCode=ll1) | $599.99 | 4.3 | 2341 | 75 |  |
 | 9 | [Hiseeu 5MP Wi-Fi Camera System](https://www.amazon.com/dp/B07QM5996S?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.3 | 882 | 69 |  |
-| 10 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.2 | 4457 | 68 |  |
+| 10 | [aosu D1 Classic 4-Cam Kit (solar)](https://www.amazon.com/dp/B0CNRDG796?tag=themisreviews-20&linkCode=ll1) | $359.99 | 4.2 | 4457 | 68 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -199,7 +199,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B07H3QVZQ2
 
 ANNKE Wireless Security Camera System, 10CH NVR, 4 Dual-Lens Cams, 1TB HDD
 
-Price $239.99, 4.5 stars from 37 Amazon reviews, score 77. 50+ bought in past month.
+Price $299.99, 4.5 stars from 37 Amazon reviews, score 77. 50+ bought in past month.
 
 Dual-lens wireless cameras, so each one watches wide and zoomed at once.
 
@@ -274,7 +274,7 @@ Review: https://themisreviews.com/wifi-camera-systems.html#B07QM5996S
 
 aosu D1 Classic 4-Cam Kit, Security Cameras Wireless Outdoor, Solar Powered
 
-Price $299.99, 4.2 stars from 4457 Amazon reviews, score 68. 1K+ bought in past month.
+Price $359.99, 4.2 stars from 4457 Amazon reviews, score 68. 1K+ bought in past month.
 
 Four battery cameras with solar panels: no wiring at all.
 
@@ -288,7 +288,7 @@ Cons:
 
 - Not continuous recording like an NVR
 - Wi-Fi range limits placement
-- $299.99
+- $359.99
 
 Specs: cameras: 4 wireless cameras; recorder: aosuBase, 32 GB; connection: Wi-Fi, solar powered; extras: No monthly fees, spotlights
 
@@ -311,6 +311,7 @@ Many NVR systems support RTSP streams, and Reolink has an official Home Assistan
 
 ## What changed
 
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

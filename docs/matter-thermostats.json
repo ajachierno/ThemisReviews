@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Thermostats",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 331 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the Aqara Smart Thermostat W200 at $159.99, rated 4.2 stars from 335 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Aqara Smart Thermostat W200",
     "price": 159.99,
     "rating": 4.2,
-    "reviews_count": 331,
+    "reviews_count": 335,
     "reason": "A Matter-over-Thread thermostat with Apple's Adaptive Temperature support and sensor options.",
     "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "meross Matter baseboard thermostat",
     "price": 65.99,
     "rating": 4.3,
-    "reviews_count": 164,
+    "reviews_count": 165,
     "reason": "A line-voltage Matter thermostat for electric baseboard heaters, which ordinary smart thermostats can't run.",
     "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -75,7 +75,7 @@
    "asin": "B0G25F5XC1",
    "name": "Aqara Smart Thermostat W200",
    "price": 159.99,
-   "why": "Highest score on the page (85): 4.2 stars from 331 reviews, $159.99.",
+   "why": "Highest score on the page (85): 4.2 stars from 335 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G25F5XC1?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,7 +83,7 @@
    "asin": "B0FCY3Z1S5",
    "name": "meross Matter baseboard thermostat",
    "price": 65.99,
-   "why": "Highest score (76) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 164 reviews, $65.99.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $65.99 each): 4.3 stars from 165 reviews, $65.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -106,7 +106,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 331,
+   "reviews_count": 335,
    "score": 85,
    "awards": [
     "Best Overall"
@@ -219,7 +219,7 @@
    "price": 65.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 164,
+   "reviews_count": 165,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -247,7 +247,7 @@
     "4.3 stars"
    ],
    "cons": [
-    "Only 164 reviews",
+    "Only 165 reviews",
     "Only for line-voltage heaters",
     "One heater circuit per thermostat"
    ],
@@ -500,6 +500,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [
