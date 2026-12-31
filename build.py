@@ -951,6 +951,7 @@ def render_award(a, p, site):
       <span class="hero-tag">{esc(a['label'])}</span>
       <img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy">
       <div class="hero-body">
+        {best_of.ribbons(p['asin'], link=False)}
         <div class="hero-brand">{esc(p['brand'])}</div>
         <div class="hero-name">{esc(p['brand'])} {esc(p['model'])}</div>
         <div class="hero-meta">{stars(p['rating'])} <b>{p['rating']}</b> <span class="muted">({p['reviews_count']:,})</span></div>
@@ -995,6 +996,7 @@ def render_card(p, site, spec_fields):
       <div class="card-head">
         <div class="card-img"><img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy"></div>
         <div class="card-title">
+          {best_of.ribbons(p['asin'])}
           <div class="badges">{badges}</div>
           <div class="brand">{esc(p['brand'])}</div>
           <h3>{esc(p['name'])}</h3>
@@ -1616,6 +1618,7 @@ def render_pick_card(p, cat, sub, site, label=None, note=""):
       <div class="card-head">
         <div class="card-img"><img src="{esc(thumb(p['image']))}" alt="{esc(p['name'])}" loading="lazy"></div>
         <div class="card-title">
+          {best_of.ribbons(p['asin'])}
           <div class="badges">{tag}</div>
           <div class="brand">{esc(sub['title'])} &middot; {esc(p['brand'])}</div>
           <h3>{esc(p['brand'])} {esc(p['model'])}</h3>
@@ -1905,10 +1908,11 @@ def build_best_of(site, today):
         return f"{d:%b} {d.day}"
 
     table = "".join(
-        f'<tr><td>{cat_cell(r)}</td><td>{esc(r["award"])}</td><td>{esc(r["title"])}</td>'
+        f'<tr id="{best_of.row_id(r)}"><td>{cat_cell(r)}</td><td>{best_of.ribbon(r, link=False, category=False)}</td><td>{esc(r["title"])}</td>'
         f'<td>{money(r["price"])}<br><span class="tiny muted">as of {as_of(r["price_date"])}</span></td>'
         f'<td>{r["rating"]}</td><td>{r["reviews_count"]:,}</td>'
-        f'<td><a class="btn" href="{amazon_url(site, r["asin"])}" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a></td></tr>'
+        f'<td><a class="btn" href="{amazon_url(site, r["asin"])}" target="_blank" rel="sponsored nofollow noopener">View on Amazon</a></td>'
+        f'<td>{best_of.badge_cell(r, site["brand"], base_url(site))}</td></tr>'
         for r in rows)
     locked = best_of.frozen_on()
     lock_note = (f"These picks were locked on {datetime.date.fromisoformat(locked):%B} "
@@ -1925,7 +1929,7 @@ def build_best_of(site, today):
   <section id="best-of-2026">
     <p class="swipe-hint">Swipe the table sideways to see every column.</p>
     <div class="tablewrap"><table class="ptable"><thead><tr><th>Page</th><th>Award</th><th>Product</th>
-      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th></tr></thead><tbody>{table}</tbody></table></div>
+      <th>Current price</th><th>Rating</th><th>Reviews</th><th>Link</th><th>Badge</th></tr></thead><tbody>{table}</tbody></table></div>
   </section>"""
     base = base_url(site)
     url = f"{base}/{best_of.SLUG}.html"
@@ -2240,6 +2244,7 @@ def build_trust_pages(site):
       <li>Most Popular goes to the most Amazon reviews, Best Rated to the highest star rating, and Most Features to the most of the page's scored features.</li>
     </ul>
     <p>A product holds one award at most, so the next award goes to the best product that hasn't won one yet. Ties go to the product with more reviews. Awards move on their own when the numbers change, and each award card shows the figures behind it.</p>
+    <p>The <a href="best-of-2026.html">Best of 2026</a> ribbons are separate and permanent. They were locked on December 31, 2026, and a winner keeps its ribbon whatever its score does later. Each ribbon names the award and the page it was won on.</p>
     <h2>Avoid picks</h2>
     <p>A product lands in "the one to avoid" only for a concrete problem we can point to in the listing, and we quote it. Past examples: a title naming one model while the bullets describe another, an import model that won't work on US power or apps, a reseller charging far more than retail, and a camera that does nothing until you pay for a plan. Being new or having few reviews isn't enough on its own.</p>
     <h2>Works with</h2>
@@ -3192,7 +3197,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,
 """
 # Cinzel is served from our own domain (docs/assets/fonts), so no visitor data goes to Google Fonts.
 FONT_CSS = (ASSETS / "fonts" / "fonts.css").read_text(encoding="utf-8").replace("url(", "url(fonts/")
-CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS + A11Y_CSS + FONT_CSS
+CSS = CSS + price_tracker.CSS + hol_logo_css() + request_form.css("var(--gold)") + QUICK_ANSWER_CSS + A11Y_CSS + best_of.CSS + FONT_CSS
 CSS_VERSION = hashlib.md5(CSS.encode('utf-8')).hexdigest()[:8]
 
 if __name__ == "__main__":
