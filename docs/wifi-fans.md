@@ -14,7 +14,7 @@ Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars
 
 - Best Overall: [Levoit Smart Tower Fan (26 ft/s)](https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1), $129.99, 4.6 stars (522 reviews). The only fan here that also aims air up and down.
 - Best Budget: [Della 42-inch Smart Tower Fan](https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1), $99.96, 4.5 stars (292 reviews). The most airflow listed here at a budget price.
-- Best Premium: [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1), $116.91, 4.5 stars (6,953 reviews). Sweeps 120°, so one fan covers a wide living room.
+- Best Premium: [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1), $116.91, 4.5 stars (6,985 reviews). Sweeps 120°, so one fan covers a wide living room.
 
 We pulled the smart tower fans on Amazon and scored them on rating, review volume, and features: quiet operation, DC motors, wide oscillation, and voice control.
 
@@ -24,11 +24,11 @@ We pulled the smart tower fans on Amazon and scored them on rating, review volum
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Levoit Smart Tower Fan (26 ft/s)](https://www.amazon.com/dp/B0CKQNHK1H?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.6 | 522 | 91 | Best Overall |
 | 2 | [Della 42-inch Smart Tower Fan](https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1) | $99.96 | 4.5 | 292 | 90 | Best Budget |
-| 3 | [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1) | $116.91 | 4.5 | 6953 | 88 | Best Premium |
-| 4 | [DREO 42-inch Smart Tower Fan](https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.5 | 30041 | 84 |  |
-| 5 | [DREO Smart Tower Fan (90°)](https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 30041 | 84 |  |
-| 6 | [DREO Tower Fan 519S](https://www.amazon.com/dp/B0DG8PNJDD?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.6 | 175 | 83 |  |
-| 7 | [DREO Smart Tower Fan (8 speeds)](https://www.amazon.com/dp/B0BTY58CS4?tag=themisreviews-20&linkCode=ll1) | $79.90 | 4.6 | 13107 | 78 |  |
+| 3 | [DREO Pilot Max Tower Fan (120°)](https://www.amazon.com/dp/B09M8PMW26?tag=themisreviews-20&linkCode=ll1) | $116.91 | 4.5 | 6985 | 88 | Best Premium |
+| 4 | [DREO 42-inch Smart Tower Fan](https://www.amazon.com/dp/B09N3HKY79?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.5 | 30119 | 84 |  |
+| 5 | [DREO Smart Tower Fan (90°)](https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.5 | 30119 | 84 |  |
+| 6 | [DREO Tower Fan 519S](https://www.amazon.com/dp/B0DG8PNJDD?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.6 | 177 | 83 |  |
+| 7 | [DREO Smart Tower Fan (8 speeds)](https://www.amazon.com/dp/B0BTY58CS4?tag=themisreviews-20&linkCode=ll1) | $79.90 | 4.6 | 13371 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-fans.html#B0F8Q1GY69
 
 DREO Smart Tower Fan for Bedroom, 120° Oscillating Fan, 12 Speeds
 
-Price $116.91, 4.5 stars from 6953 Amazon reviews, score 88. 1K+ bought in past month.
+Price $116.91, 4.5 stars from 6985 Amazon reviews, score 88. 700+ bought in past month.
 
 Sweeps 120°, so one fan covers a wide living room.
 
@@ -100,7 +100,7 @@ Pros:
 
 - 120° oscillation, adjustable
 - DC motor
-- 1K+ bought in the past month
+- 700+ bought in the past month
 
 Cons:
 
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/wifi-fans.html#B09M8PMW26
 
 DREO Smart 42'' Tower Fan for Bedroom, 12 Speeds, 20dB Quiet Standing Fan
 
-Price $119.99, 4.5 stars from 30041 Amazon reviews, score 84.
+Price $119.99, 4.5 stars from 30119 Amazon reviews, score 84.
 
 Tall, quiet enough for a bedroom, and it comes apart for washing without tools.
 
@@ -144,7 +144,7 @@ Review: https://themisreviews.com/wifi-fans.html#B09N3HKY79
 
 DREO Smart Tower Fan for Bedroom, 90° Oscillating Fan, 26ft/s Wind, 28dB
 
-Price $89.99, 4.5 stars from 30041 Amazon reviews, score 84. 200+ bought in past month.
+Price $89.99, 4.5 stars from 30119 Amazon reviews, score 84. 300+ bought in past month.
 
 The cheap way into a smart fan that changes speed with the room temperature.
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/wifi-fans.html#B0BRKPCJ7P
 
 DREO Smart Tower Fan for Bedroom, Upgraded DC 28ft/s Velocity, 9 Speeds
 
-Price $109.99, 4.6 stars from 175 Amazon reviews, score 83. 50+ bought in past month.
+Price $109.99, 4.6 stars from 177 Amazon reviews, score 83. 50+ bought in past month.
 
 42-inch-class airflow in a shorter body.
 
@@ -179,7 +179,7 @@ Works with: Amazon Alexa, Google Home (DREO app)
 
 Pros:
 
-- 4.6 stars from 175 reviews
+- 4.6 stars from 177 reviews
 - 28 ft/s airflow
 - DC motor
 
@@ -198,13 +198,13 @@ Review: https://themisreviews.com/wifi-fans.html#B0DG8PNJDD
 
 DREO Smart Tower Fan for Bedroom, 28ft/s Velocity, 8 Speeds Ultra Quiet Fan
 
-Price $79.90, 4.6 stars from 13107 Amazon reviews, score 78. 1K+ bought in past month.
+Price $79.90, 4.6 stars from 13371 Amazon reviews, score 78. 1K+ bought in past month.
 
 An 8-speed DREO tower fan with a DC motor and app control.
 
 Pros:
 
-- 13,107 reviews
+- 13,371 reviews
 - Brushless DC motor
 - $79.90
 

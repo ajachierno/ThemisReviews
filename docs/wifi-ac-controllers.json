@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the Cielo Breez Max at $99.60, rated 4.6 stars from 1,139 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the Cielo Breez Max at $99.60, rated 4.6 stars from 1,142 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Cielo Breez Max",
     "price": 99.6,
     "rating": 4.6,
-    "reviews_count": 1139,
+    "reviews_count": 1142,
     "reason": "The most connected AC controller, and it can group units into zones.",
     "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,7 +52,7 @@
     "name": "Cielo Breez Lite",
     "price": 61.2,
     "rating": 4.5,
-    "reviews_count": 764,
+    "reviews_count": 768,
     "reason": "Cielo's cheapest controller still gets SmartThings and both voice assistants.",
     "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
    },
@@ -75,7 +75,7 @@
    "asin": "B0C7VMZ9FG",
    "name": "Cielo Breez Max",
    "price": 99.6,
-   "why": "Highest score on the page (96): 4.6 stars from 1,139 reviews, $99.60.",
+   "why": "Highest score on the page (96): 4.6 stars from 1,142 reviews, $99.60.",
    "amazon_url": "https://www.amazon.com/dp/B0C7VMZ9FG?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,7 +83,7 @@
    "asin": "B0BMTRCNG3",
    "name": "Cielo Breez Lite",
    "price": 61.2,
-   "why": "Highest score (88) among the cheapest third of picks (up to $73.35 each): 4.5 stars from 764 reviews, $61.20.",
+   "why": "Highest score (88) among the cheapest third of picks (up to $69.99 each): 4.5 stars from 768 reviews, $61.20.",
    "amazon_url": "https://www.amazon.com/dp/B0BMTRCNG3?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -106,7 +106,7 @@
    "price": 99.6,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 1139,
+   "reviews_count": 1142,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -210,7 +210,7 @@
    "price": 61.2,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 764,
+   "reviews_count": 768,
    "score": 88,
    "awards": [
     "Best Budget"
@@ -234,7 +234,7 @@
     "4.5 stars"
    ],
    "cons": [
-    "Only 764 reviews",
+    "Only 768 reviews",
     "No display",
     "Sold by a reseller"
    ],
@@ -261,7 +261,7 @@
    "price": 109.0,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1394,
+   "reviews_count": 1395,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -277,7 +277,7 @@
    "verdict": "Sensibo's newer model balances real-feel temperature with indoor and outdoor data.",
    "pros": [
     "Climate zone tech",
-    "1,394 reviews",
+    "1,395 reviews",
     "Home Assistant integration"
    ],
    "cons": [
@@ -301,55 +301,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0CZ6F1BV9",
-   "name": "WOOX Smart AC Controller, Wi-Fi Thermostat for Mini Split, Window and Portable AC, IR Remote, No Hub",
-   "brand": "WOOX",
-   "model": "Smart AC controller",
-   "price": 49.99,
-   "currency": "USD",
-   "rating": 3.7,
-   "reviews_count": 87,
-   "score": 75,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "Smart Life",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "A cheap Smart Life IR controller with a temperature and humidity display.",
-   "pros": [
-    "$49.99",
-    "±0.3°C sensor",
-    "Alexa and Google"
-   ],
-   "cons": [
-    "3.7 stars",
-    "Only 87 reviews",
-    "Tuya app"
-   ],
-   "specs": {
-    "sensors": "Temperature, humidity (Swiss sensor)",
-    "works_with": "Mini-split, window, portable (IR)",
-    "app": "Smart Life"
-   },
-   "features": {
-    "big_platforms": false,
-    "ha": true,
-    "sensors": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61Mi-QHEx5L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CZ6F1BV9?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-ac-controllers.html#B0CZ6F1BV9"
-  },
-  {
-   "rank": 6,
    "asin": "B08RB2Q88Y",
    "name": "Breez Eco Smart AC Controller for Mini-Split, Window, Portable ACS (White)",
    "brand": "Cielo",
@@ -397,12 +348,57 @@
    "page_url": "https://themisreviews.com/wifi-ac-controllers.html#B08RB2Q88Y"
   },
   {
+   "rank": 6,
+   "asin": "B07QJ6WP72",
+   "name": "Senville Mini Split WiFi USB Adapter, iOS and Android App Control",
+   "brand": "Senville",
+   "model": "Mini Split WiFi USB Adapter",
+   "price": 69.99,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 132,
+   "score": 66,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Senville app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "The plug-in Wi-Fi adapter for Senville mini splits, with schedules and usage reports in the Senville app.",
+   "pros": [
+    "Plugs into the unit's USB port",
+    "Schedules and usage reports",
+    "4.3 stars from 132 reviews"
+   ],
+   "cons": [
+    "Senville WiFi Ready models only",
+    "No voice assistants named in the listing",
+    "$69.99"
+   ],
+   "specs": {
+    "sensors": "Not stated in bullets",
+    "works_with": "Senville mini splits (WiFi Ready models)",
+    "app": "Senville"
+   },
+   "features": {
+    "big_platforms": false,
+    "ha": false,
+    "sensors": false
+   },
+   "image": "https://m.media-amazon.com/images/I/61twpxqApSS._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07QJ6WP72?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-ac-controllers.html#B07QJ6WP72"
+  },
+  {
    "rank": 7,
    "asin": "B07QD28C5S",
    "name": "MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System",
    "brand": "MrCool",
    "model": "SmartHVAC Wi-Fi kit",
-   "price": 73.35,
+   "price": 56.35,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 66,
@@ -420,7 +416,7 @@
    "pros": [
     "Made for MrCool units",
     "4.6 stars",
-    "$73.35"
+    "$56.35"
    ],
    "cons": [
     "MrCool systems only",
@@ -461,7 +457,10 @@
   {
    "date": "2026-12-31",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Senville Mini Split WiFi USB Adapter.",
+    "Dropped WOOX Smart AC controller.",
+    "Removed the WOOX Smart AC controller, which has no seller on Amazon right now, and added the Senville Mini Split WiFi USB Adapter ($69.99, 4.3 stars) for Senville owners. The MrCool kit dropped from $73.35 to $56.35."
    ]
   },
   {

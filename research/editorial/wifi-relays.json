@@ -106,44 +106,7 @@
       "cons": [
         "Sold by a reseller",
         "No power metering",
-        "Gen4 adds Zigbee for about $5 more"
-      ]
-    },
-    {
-      "asin": "B0H8YW595V",
-      "brand": "Shelly",
-      "model": "1 Gen4 UL",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "15 A dry contact",
-        "radios": "Wi-Fi, Zigbee, Matter",
-        "extras": "UL certified"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "matter": true,
-        "multi_channel": false
-      },
-      "verdict": "The UL-certified Shelly 1 Gen4, for installs where certification matters.",
-      "pros": [
-        "UL certified",
-        "Wi-Fi, Zigbee, or Matter",
-        "2K+ bought in the past month"
-      ],
-      "cons": [
-        "Only 36 reviews on this listing",
-        "15 A rather than 16 A",
-        "$27.99"
+        "No Zigbee or Matter; the Gen4 models add both"
       ]
     },
     {

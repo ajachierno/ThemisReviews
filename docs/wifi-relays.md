@@ -29,9 +29,8 @@ We pulled the Wi-Fi relays and in-wall modules on Amazon and scored them on rati
 | 4 | [Shelly 1PM Mini Gen4 (2-pack)](https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1) | $54.86 | 4.6 | 538 | 84 | Best With Power Metering |
 | 5 | [MHCOZY 4-channel Wi-Fi/RF/Bluetooth relay](https://www.amazon.com/dp/B09M6HTDVS?tag=themisreviews-20&linkCode=ll1) | $21.90 | 4.5 | 362 | 83 |  |
 | 6 | [Shelly Plus Uni](https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 714 | 81 |  |
-| 7 | [Shelly 1 Gen4 UL](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 63 | 80 |  |
-| 8 | [eWeLink USB/DC Wi-Fi relay](https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 201 | 76 |  |
-| 9 | [SONOFF MINIR4 (4-pack)](https://www.amazon.com/dp/B0C1GTGKQJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 3025 | 71 |  |
+| 7 | [eWeLink USB/DC Wi-Fi relay](https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.4 | 201 | 76 |  |
+| 8 | [SONOFF MINIR4 (4-pack)](https://www.amazon.com/dp/B0C1GTGKQJ?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 3025 | 71 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -110,7 +109,7 @@ Cons:
 
 - Sold by a reseller
 - No power metering
-- Gen4 adds Zigbee for about $5 more
+- No Zigbee or Matter; the Gen4 models add both
 
 Specs: channels: 1; rating: 16 A dry contact; radios: Wi-Fi, Matter; extras: 12 V DC and 24-48 V DC for garage doors
 
@@ -198,34 +197,7 @@ Specs: channels: 2 outputs; rating: Low voltage only; radios: Wi-Fi, Bluetooth; 
 Buy on Amazon: https://www.amazon.com/dp/B0CQD1Z2K8?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-relays.html#B0CQD1Z2K8
 
-### 7. Shelly 1 Gen4 UL
-
-Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact
-
-Price $27.99, 4.5 stars from 63 Amazon reviews, score 80. 2K+ bought in past month.
-
-The UL-certified Shelly 1 Gen4, for installs where certification matters.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- UL certified
-- Wi-Fi, Zigbee, or Matter
-- 2K+ bought in the past month
-
-Cons:
-
-- Only 36 reviews on this listing
-- 15 A rather than 16 A
-- $27.99
-
-Specs: channels: 1; rating: 15 A dry contact; radios: Wi-Fi, Zigbee, Matter; extras: UL certified
-
-Buy on Amazon: https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-relays.html#B0H8YW595V
-
-### 8. eWeLink USB/DC Wi-Fi relay
+### 7. eWeLink USB/DC Wi-Fi relay
 
 WiFi Relay Switch 12V, eWeLink 5V USB DC 7-48V Smart Relay Module
 
@@ -252,7 +224,7 @@ Specs: channels: 1; rating: Low-voltage dry contact; radios: Wi-Fi; extras: Inch
 Buy on Amazon: https://www.amazon.com/dp/B0C7QQHMCX?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-relays.html#B0C7QQHMCX
 
-### 9. SONOFF MINIR4 (4-pack)
+### 8. SONOFF MINIR4 (4-pack)
 
 SONOFF MINIR4 10 A Wi-Fi Smart Switch Module, Alexa and Google, No Hub Required, 4 Pack
 
@@ -296,7 +268,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
-- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon. Dropped Shelly 1 Gen4 UL.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

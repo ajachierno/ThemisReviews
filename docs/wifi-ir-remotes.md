@@ -13,8 +13,8 @@ Data (CSV): https://themisreviews.com/wifi-ir-remotes.csv
 Our top pick is the BroadLink RM4 Pro at $49.99, rated 4.0 stars from 3,415 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (3,415 reviews). Adds RF, so it can also run RF ceiling fans, shades, and outlets.
-- Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $26.99, 4.3 stars (255 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
-- Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (3,626 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
+- Best for Apple Home: [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1), $26.99, 4.2 stars (255 reviews). A Matter IR hub with a built-in chime that also runs Tapo sensors.
+- Best for Home Assistant: [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1), $29.99, 4.2 stars (3,633 reviews). The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
 
 We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored them on rating, review volume, and features: RF support, temperature sensors, and Matter.
 
@@ -23,15 +23,15 @@ We pulled the Wi-Fi IR blasters and universal remote hubs on Amazon and scored t
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [BroadLink RM4 Pro](https://www.amazon.com/dp/B0872P4HX7?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.0 | 3415 | 84 | Best Overall |
-| 2 | [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.3 | 255 | 82 | Best for Apple Home |
-| 3 | [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 3626 | 80 | Best for Home Assistant |
-| 4 | [BroadLink RM4 mini](https://www.amazon.com/dp/B07ZSF46BX?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 3308 | 74 |  |
-| 5 | [BroadLink RM4C mini](https://www.amazon.com/dp/B0CNCKFZK9?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.2 | 328 | 74 |  |
-| 6 | [BroadLink RM mini 3](https://www.amazon.com/dp/B07K2DHXB6?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.0 | 1513 | 72 |  |
-| 7 | [MOES Wi-Fi Smart IR remote](https://www.amazon.com/dp/B07QH1X7PX?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 1258 | 69 |  |
-| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 56021 | 68 |  |
-| 9 | [Frankever Wi-Fi IR blaster](https://www.amazon.com/dp/B07ZP5NQWF?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 692 | 67 |  |
-| 10 | [Xinji Wi-Fi Smart IR remote](https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 250 | 67 |  |
+| 2 | [Tapo H110 IR & IoT Hub](https://www.amazon.com/dp/B0FNXCFN6J?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.2 | 255 | 82 | Best for Apple Home |
+| 3 | [BroadLink RM4 mini with sensor cable](https://www.amazon.com/dp/B0872PPSGM?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 3633 | 80 | Best for Home Assistant |
+| 4 | [BroadLink RM4 mini](https://www.amazon.com/dp/B07ZSF46BX?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.2 | 3314 | 74 |  |
+| 5 | [BroadLink RM4C mini](https://www.amazon.com/dp/B0CNCKFZK9?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.2 | 336 | 74 |  |
+| 6 | [BroadLink RM mini 3](https://www.amazon.com/dp/B07K2DHXB6?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.0 | 1515 | 72 |  |
+| 7 | [MOES Wi-Fi Smart IR remote](https://www.amazon.com/dp/B07QH1X7PX?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.3 | 1259 | 69 |  |
+| 8 | [SwitchBot Hub Mini](https://www.amazon.com/dp/B0BFWH2WD8?tag=themisreviews-20&linkCode=ll1) | $37.99 | 4.2 | 56089 | 68 |  |
+| 9 | [Frankever Wi-Fi IR blaster](https://www.amazon.com/dp/B07ZP5NQWF?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.1 | 694 | 67 |  |
+| 10 | [Xinji Wi-Fi Smart IR remote](https://www.amazon.com/dp/B08N1HJYKJ?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.1 | 253 | 67 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -66,7 +66,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0872P4HX7
 
 Tapo Smart IR & IoT Hub w/ Chime, Matter-Certified, H110, Universal Remote
 
-Price $26.99, 4.3 stars from 255 Amazon reviews, score 82. 500+ bought in past month.
+Price $26.99, 4.2 stars from 255 Amazon reviews, score 82. 500+ bought in past month.
 
 A Matter IR hub with a built-in chime that also runs Tapo sensors.
 
@@ -80,7 +80,7 @@ Pros:
 
 Cons:
 
-- 4.3 stars
+- 4.2 stars
 - Only 255 reviews
 - 2.4 GHz Wi-Fi
 
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0FNXCFN6J
 
 BroadLink RM4mini IR Smart Home Hub AC Univeral Remote with Sensor Cable
 
-Price $29.99, 4.2 stars from 3626 Amazon reviews, score 80. 300+ bought in past month.
+Price $29.99, 4.2 stars from 3633 Amazon reviews, score 80. 200+ bought in past month.
 
 The RM4 mini plus a sensor cable, handy for running an AC by room temperature.
 
@@ -102,7 +102,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 Pros:
 
 - Temperature and humidity cable
-- 3,626 reviews
+- 3,633 reviews
 - Local Home Assistant integration
 
 Cons:
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0872PPSGM
 
 BroadLink RM4 Mini Wi-Fi IR Universal Remote Blaster, 2.4 GHz, Alexa, Google Home, IFTTT
 
-Price $25.99, 4.2 stars from 3308 Amazon reviews, score 74. 500+ bought in past month.
+Price $25.99, 4.2 stars from 3314 Amazon reviews, score 74. 400+ bought in past month.
 
 The Home Assistant favorite: cheap, local, and learns any IR remote.
 
@@ -129,7 +129,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 Pros:
 
 - Local Home Assistant integration
-- 3,308 reviews
+- 3,314 reviews
 - $25.99 from BroadLink
 
 Cons:
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07ZSF46BX
 
 BroadLink RM4C Mini Wi-Fi IR Blaster Universal Remote, 2.4 GHz, Alexa and Google Home
 
-Price $23.99, 4.2 stars from 328 Amazon reviews, score 74. 50+ bought in past month.
+Price $23.99, 4.2 stars from 336 Amazon reviews, score 74. 50+ bought in past month.
 
 BroadLink's RM4C mini, sold by a reseller for $23.99.
 
@@ -162,7 +162,7 @@ Pros:
 Cons:
 
 - Sold by a reseller
-- Only 328 reviews
+- Only 336 reviews
 - IR only
 
 Specs: signals: IR, 50,000+ devices; extras: IFTTT; app: BroadLink
@@ -174,7 +174,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0CNCKFZK9
 
 Broadlink RM Mini 3 2.4G Wi-Fi IR Smart Hub Learning Remote for TV
 
-Price $16.99, 4.0 stars from 1513 Amazon reviews, score 72. 200+ bought in past month.
+Price $16.99, 4.0 stars from 1515 Amazon reviews, score 72. 100+ bought in past month.
 
 The older BroadLink, still fine for basic TV and AC control.
 
@@ -184,7 +184,7 @@ Pros:
 
 - $16.99
 - Local Home Assistant integration
-- 1,513 reviews
+- 1,515 reviews
 
 Cons:
 
@@ -201,7 +201,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07K2DHXB6
 
 MOES Wi-Fi Smart IR Universal Remote Blaster for AC, TV and More, Alexa and Google Assistant, No Hub Required
 
-Price $19.99, 4.3 stars from 1258 Amazon reviews, score 69. 300+ bought in past month.
+Price $19.99, 4.3 stars from 1259 Amazon reviews, score 69. 200+ bought in past month.
 
 A $19.99 Tuya blaster for one room's TV and AC.
 
@@ -210,7 +210,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (MOES / Smart Life)
 Pros:
 
 - $19.99
-- 4.3 stars from 1,258 reviews
+- 4.3 stars from 1,259 reviews
 - Adapter included
 
 Cons:
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07QH1X7PX
 
 SwitchBot Hub Mini Wi-Fi IR Blaster Universal Remote for TV and Air Conditioner, Alexa and Google Home
 
-Price $37.99, 4.2 stars from 56021 Amazon reviews, score 68. 300+ bought in past month.
+Price $37.99, 4.2 stars from 56089 Amazon reviews, score 68. 200+ bought in past month.
 
 The most-reviewed IR blaster, and it brings SwitchBot curtains and bots online too.
 
@@ -236,7 +236,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant (SwitchBot app)
 
 Pros:
 
-- 56,021 reviews
+- 56,089 reviews
 - Learns a remote in 5 seconds
 - Bridges SwitchBot Bluetooth devices
 
@@ -255,7 +255,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B0BFWH2WD8
 
 Smart Home Hub-WiFi Remote Control IR Blaster for All in One IR Blaster Remote, TV DVD AC STB etc IR Remote, Compatible with Alexa, Google Home, IFTTT
 
-Price $14.99, 4.1 stars from 692 Amazon reviews, score 67. 100+ bought in past month.
+Price $14.99, 4.1 stars from 694 Amazon reviews, score 67. 100+ bought in past month.
 
 The cheapest blaster here, running on Smart Life.
 
@@ -265,7 +265,7 @@ Pros:
 
 - $14.99
 - Siri Shortcuts
-- 692 reviews
+- 694 reviews
 
 Cons:
 
@@ -282,7 +282,7 @@ Review: https://themisreviews.com/wifi-ir-remotes.html#B07ZP5NQWF
 
 Wi-Fi Smart IR Universal Remote Blaster for AC, TV and More, No Hub Required, Alexa and Google Home
 
-Price $15.99, 4.1 stars from 250 Amazon reviews, score 67.
+Price $15.99, 4.1 stars from 253 Amazon reviews, score 67.
 
 Another basic Smart Life blaster.
 
@@ -296,7 +296,7 @@ Pros:
 
 Cons:
 
-- Only 250 reviews
+- Only 253 reviews
 - Unknown brand
 - IR only
 

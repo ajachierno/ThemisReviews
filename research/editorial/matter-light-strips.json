@@ -172,43 +172,6 @@
       ]
     },
     {
-      "asin": "B0GFH6QWCT",
-      "brand": "LIFX",
-      "model": "Lightstrip 20 ft",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "LIFX app",
-      "specs": {
-        "length": "20 ft, cuttable, extendable",
-        "color": "RGB + tunable white, 1,000 lm",
-        "extras": "No hub needed"
-      },
-      "features": {
-        "multicolor": false,
-        "white": true,
-        "long": true,
-        "diffused": false
-      },
-      "verdict": "A bright, cuttable LIFX strip on Matter with no hub required.",
-      "pros": [
-        "1,000 lumens",
-        "Cuttable and extendable",
-        "Sold by LIFX"
-      ],
-      "cons": [
-        "Only 71 reviews",
-        "3.9 stars",
-        "One color at a time"
-      ]
-    },
-    {
       "asin": "B0FQ5GXB6H",
       "name": "SwitchBot LED Strip Light 16.4 ft (5 m), Matter over Wi-Fi, RGBICWW with Music Sync",
       "brand": "SwitchBot",
@@ -243,6 +206,44 @@
       "cons": [
         "Only 335 reviews",
         "Matter control needs a hub such as an Apple TV or Nest"
+      ]
+    },
+    {
+      "asin": "B0G2LN8YQK",
+      "name": "SwitchBot RGBIC Neon Rope Light, 16.4 ft (5 m), Matter-Certified, Works with Apple Home, Alexa and Google Home, Music Sync",
+      "brand": "SwitchBot",
+      "model": "RGBIC Neon Rope Light 16.4 ft (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "SwitchBot app",
+      "specs": {
+        "length": "16.4 ft (5 m)",
+        "color": "RGBIC",
+        "extras": "Neon rope, music sync mic, 26 preset effects"
+      },
+      "features": {
+        "multicolor": true,
+        "white": false,
+        "long": true,
+        "diffused": true
+      },
+      "verdict": "A 16.4 ft Matter neon rope with an even, dotless glow and clips for bending it into shapes.",
+      "pros": [
+        "Silicone rope hides the individual LEDs",
+        "Built-in microphone for music sync",
+        "26 preset effects"
+      ],
+      "cons": [
+        "Only 57 reviews",
+        "Matter control needs a hub such as an Apple TV or Nest",
+        "$59.99"
       ]
     }
   ],

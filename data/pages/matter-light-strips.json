@@ -65,7 +65,7 @@
         "type": "budget"
       },
       "asin": "B0FQ5GXB6H",
-      "why": "Highest score (89) among the cheapest third of picks (up to $39.98 each): 4.3 stars from 335 reviews, $36.99."
+      "why": "Highest score (89) among the cheapest third of picks (up to $59.99 each): 4.3 stars from 335 reviews, $36.99."
     },
     {
       "label": "Best Premium",
@@ -210,49 +210,6 @@
       "bought": "500+ bought in past month"
     },
     {
-      "asin": "B0GFH6QWCT",
-      "brand": "LIFX",
-      "model": "Lightstrip 20 ft",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "LIFX app",
-      "specs": {
-        "length": "20 ft, cuttable, extendable",
-        "color": "RGB + tunable white, 1,000 lm",
-        "extras": "No hub needed"
-      },
-      "features": {
-        "multicolor": false,
-        "white": true,
-        "long": true,
-        "diffused": false
-      },
-      "verdict": "A bright, cuttable LIFX strip on Matter with no hub required.",
-      "pros": [
-        "1,000 lumens",
-        "Cuttable and extendable",
-        "Sold by LIFX"
-      ],
-      "cons": [
-        "Only 71 reviews",
-        "3.9 stars",
-        "One color at a time"
-      ],
-      "name": "LIFX Everyday Lightstrip, RGB Tunable White, Matter, 20 ft",
-      "image": "https://m.media-amazon.com/images/I/71ifirI10ML._AC_SL1500_.jpg",
-      "price": 39.98,
-      "rating": 3.9,
-      "reviews_count": 71,
-      "bought": "200+ bought in past month"
-    },
-    {
       "asin": "B0FQ5GXB6H",
       "brand": "SwitchBot",
       "model": "LED Strip Light 16.4 ft (Matter)",
@@ -293,6 +250,49 @@
       "rating": 4.3,
       "reviews_count": 335,
       "bought": "50+ bought in past month"
+    },
+    {
+      "asin": "B0G2LN8YQK",
+      "brand": "SwitchBot",
+      "model": "RGBIC Neon Rope Light 16.4 ft (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "systems_label": "SwitchBot app",
+      "specs": {
+        "length": "16.4 ft (5 m)",
+        "color": "RGBIC",
+        "extras": "Neon rope, music sync mic, 26 preset effects"
+      },
+      "features": {
+        "multicolor": true,
+        "white": false,
+        "long": true,
+        "diffused": true
+      },
+      "verdict": "A 16.4 ft Matter neon rope with an even, dotless glow and clips for bending it into shapes.",
+      "pros": [
+        "Silicone rope hides the individual LEDs",
+        "Built-in microphone for music sync",
+        "26 preset effects"
+      ],
+      "cons": [
+        "Only 57 reviews",
+        "Matter control needs a hub such as an Apple TV or Nest",
+        "$59.99"
+      ],
+      "name": "SwitchBot RGBIC Neon Rope Light, 16.4 ft (5 m), Matter-Certified, Works with Apple Home, Alexa and Google Home, Music Sync",
+      "image": "https://m.media-amazon.com/images/I/714aYp2Hh+L._AC_SL1500_.jpg",
+      "price": 59.99,
+      "rating": 4.1,
+      "reviews_count": 57,
+      "bought": null
     }
   ],
   "avoid": [],

@@ -34,7 +34,7 @@
  },
  "quick_answer": {
   "as_of": "2026-12-31",
-  "lead": "Our top pick is the Tapo MagCam C425 at $89.99, rated 4.2 stars from 4,028 Amazon reviews (prices checked Dec 31, 2026).",
+  "lead": "Our top pick is the Tapo MagCam C425 at $89.99, rated 4.2 stars from 4,030 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -42,7 +42,7 @@
     "name": "Tapo MagCam C425",
     "price": 89.99,
     "rating": 4.2,
-    "reviews_count": 4028,
+    "reviews_count": 4030,
     "reason": "A magnetic, battery-powered 2K camera that sticks anywhere.",
     "amazon_url": "https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1"
    },
@@ -52,19 +52,19 @@
     "name": "Wyze Cam Pan v3",
     "price": 87.98,
     "rating": 4.3,
-    "reviews_count": 34235,
+    "reviews_count": 34556,
     "reason": "An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.",
     "amazon_url": "https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Image",
-    "asin": "B0FP2FKZ5Z",
-    "name": "eufy SoloCam E42",
-    "price": 99.99,
-    "rating": 4.2,
-    "reviews_count": 1579,
-    "reason": "4K solar camera with on-device facial recognition and local storage.",
-    "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0CCYP6KFM",
+    "name": "eufy SoloCam S340",
+    "price": 119.99,
+    "rating": 4.1,
+    "reviews_count": 7081,
+    "reason": "A solar dual-lens camera that pans and zooms, with free local storage.",
+    "amazon_url": "https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -75,7 +75,7 @@
    "asin": "B0CHSK6M21",
    "name": "Tapo MagCam C425",
    "price": 89.99,
-   "why": "Highest score on the page (93): 4.2 stars from 4,028 reviews, $89.99.",
+   "why": "Highest score on the page (93): 4.2 stars from 4,030 reviews, $89.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -83,16 +83,16 @@
    "asin": "B0BWSPP9HH",
    "name": "Wyze Cam Pan v3",
    "price": 87.98,
-   "why": "Most Amazon reviews on the page: 4.3 stars from 34,235 reviews, $87.98.",
+   "why": "Most Amazon reviews on the page: 4.3 stars from 34,556 reviews, $87.98.",
    "amazon_url": "https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Image",
-   "asin": "B0FP2FKZ5Z",
-   "name": "eufy SoloCam E42",
-   "price": 99.99,
-   "why": "Highest score of the picks that fit this award (93): 4.2 stars from 1,579 reviews, $99.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0CCYP6KFM",
+   "name": "eufy SoloCam S340",
+   "price": 119.99,
+   "why": "Highest score of the picks that fit this award (92): 4.1 stars from 7,081 reviews, $119.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Ring and Reolink cameras also have official Home Assistant integrations.",
@@ -106,7 +106,7 @@
    "price": 89.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4028,
+   "reviews_count": 4030,
    "score": 93,
    "awards": [
     "Best Overall"
@@ -152,15 +152,15 @@
   },
   {
    "rank": 2,
-   "asin": "B0FP2FKZ5Z",
-   "name": "eufy Security SoloCam E42, 4K Solar Security Camera, AI Facial Recognition",
+   "asin": "B0CCYP6KFM",
+   "name": "eufy Security SoloCam S340, 3K Dual-Lens Solar Security Camera",
    "brand": "eufy",
-   "model": "SoloCam E42",
-   "price": 99.99,
+   "model": "SoloCam S340",
+   "price": 119.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 1579,
-   "score": 93,
+   "rating": 4.1,
+   "reviews_count": 7081,
+   "score": 92,
    "awards": [
     "Best Image"
    ],
@@ -172,59 +172,12 @@
     "subscription": true
    },
    "bought_last_month": "3K+ bought in past month",
-   "verdict": "4K solar camera with on-device facial recognition and local storage.",
-   "pros": [
-    "4K with solar",
-    "AI facial recognition",
-    "Local storage, 3K+ bought in the past month"
-   ],
-   "cons": [
-    "$99.99",
-    "The listing doesn't name voice assistants",
-    "4.2 stars"
-   ],
-   "specs": {
-    "resolution": "4K",
-    "power": "Solar + battery",
-    "storage": "Local (microSD or HomeBase)",
-    "extras": "AI facial recognition",
-    "pack": "1 camera"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "wire_free": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61lwK6sNA+L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0FP2FKZ5Z"
-  },
-  {
-   "rank": 3,
-   "asin": "B0CCYP6KFM",
-   "name": "eufy Security SoloCam S340, 3K Dual-Lens Solar Security Camera",
-   "brand": "eufy",
-   "model": "SoloCam S340",
-   "price": 119.99,
-   "currency": "USD",
-   "rating": 4.1,
-   "reviews_count": 7036,
-   "score": 92,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "eufy app (no assistants listed)",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "8K+ bought in past month",
    "verdict": "A solar dual-lens camera that pans and zooms, with free local storage.",
    "pros": [
     "Built-in solar panel",
     "3K dual lens with telephoto",
     "Free local storage",
-    "8K+ bought in the past month"
+    "3K+ bought in the past month"
    ],
    "cons": [
     "$119.99",
@@ -248,6 +201,53 @@
    "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0CCYP6KFM"
   },
   {
+   "rank": 3,
+   "asin": "B0FP2FKZ5Z",
+   "name": "eufy Security SoloCam E42, 4K Solar Security Camera, AI Facial Recognition",
+   "brand": "eufy",
+   "model": "SoloCam E42",
+   "price": 99.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 628,
+   "score": 92,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "eufy app (no assistants listed)",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "1K+ bought in past month",
+   "verdict": "4K solar camera with on-device facial recognition and local storage.",
+   "pros": [
+    "4K with solar",
+    "AI facial recognition",
+    "Local storage, 1K+ bought in the past month"
+   ],
+   "cons": [
+    "$99.99",
+    "The listing doesn't name voice assistants",
+    "4.1 stars"
+   ],
+   "specs": {
+    "resolution": "4K",
+    "power": "Solar + battery",
+    "storage": "Local (microSD or HomeBase)",
+    "extras": "AI facial recognition",
+    "pack": "1 camera"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "wire_free": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61lwK6sNA+L._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0FP2FKZ5Z"
+  },
+  {
    "rank": 4,
    "asin": "B09QPJDF78",
    "name": "DEKCO 2K Outdoor WiFi Security Camera, Plug-in Pan-Tilt Dome, 2-Cam-Kit",
@@ -256,7 +256,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6699,
+   "reviews_count": 6727,
    "score": 86,
    "awards": [],
    "works_with": [],
@@ -296,56 +296,6 @@
   },
   {
    "rank": 5,
-   "asin": "B0DCZGNQXB",
-   "name": "REOLINK Lumus Pro 4K Outdoor Security Camera, Plug-in Power WiFi Camera",
-   "brand": "Reolink",
-   "model": "Lumus Pro 4K",
-   "price": 99.99,
-   "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 346,
-   "score": 86,
-   "awards": [],
-   "works_with": [
-    "Home Assistant"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "1K+ bought in past month",
-   "verdict": "Sharp 4K with local recording and no subscription, from a brand Home Assistant users like.",
-   "pros": [
-    "4K",
-    "Free local microSD recording",
-    "Official Home Assistant integration",
-    "1K+ bought in the past month"
-   ],
-   "cons": [
-    "Needs an outlet",
-    "$99.99",
-    "Voice assistants aren't named in the bullets"
-   ],
-   "specs": {
-    "resolution": "4K",
-    "power": "Plug-in",
-    "storage": "microSD, free",
-    "extras": "Spotlight",
-    "pack": "1 camera"
-   },
-   "features": {
-    "local_storage": true,
-    "high_res": true,
-    "wire_free": false
-   },
-   "image": "https://m.media-amazon.com/images/I/51oQsODZPiL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0DCZGNQXB"
-  },
-  {
-   "rank": 6,
    "asin": "B0BY8KN5CG",
    "name": "SEHMUA Solar Wireless Outdoor Security Camera, 2K 360° View, Battery Powered, Wi-Fi",
    "brand": "SEHMUA",
@@ -392,7 +342,7 @@
    "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0BY8KN5CG"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0F6CKH9BB",
    "name": "Aqara 2K Indoor/Outdoor Security Camera G100, HomeKit Secure Video, White",
    "brand": "Aqara",
@@ -400,7 +350,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 2068,
+   "reviews_count": 2100,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -415,7 +365,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A cheap 2K indoor/outdoor camera with HomeKit Secure Video and RTSP.",
    "pros": [
     "HomeKit Secure Video",
@@ -445,6 +395,56 @@
    "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0F6CKH9BB"
   },
   {
+   "rank": 7,
+   "asin": "B0DCZGNQXB",
+   "name": "REOLINK Lumus Pro 4K Outdoor Security Camera, Plug-in Power WiFi Camera",
+   "brand": "Reolink",
+   "model": "Lumus Pro 4K",
+   "price": 99.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 358,
+   "score": 85,
+   "awards": [],
+   "works_with": [
+    "Home Assistant"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "Sharp 4K with local recording and no subscription, from a brand Home Assistant users like.",
+   "pros": [
+    "4K",
+    "Free local microSD recording",
+    "Official Home Assistant integration",
+    "500+ bought in the past month"
+   ],
+   "cons": [
+    "Needs an outlet",
+    "$99.99",
+    "Voice assistants aren't named in the bullets"
+   ],
+   "specs": {
+    "resolution": "4K",
+    "power": "Plug-in",
+    "storage": "microSD, free",
+    "extras": "Spotlight",
+    "pack": "1 camera"
+   },
+   "features": {
+    "local_storage": true,
+    "high_res": true,
+    "wire_free": false
+   },
+   "image": "https://m.media-amazon.com/images/I/51oQsODZPiL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-outdoor-cameras.html#B0DCZGNQXB"
+  },
+  {
    "rank": 8,
    "asin": "B0BW2CYQZJ",
    "name": "TP-Link Tapo 1080P Outdoor Wired Pan/Tilt Security Camera, C500",
@@ -453,7 +453,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 7389,
+   "reviews_count": 7451,
    "score": 79,
    "awards": [],
    "works_with": [
@@ -466,12 +466,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "The best value outdoor camera: wired, pan and tilt, local recording, and Alexa and Google.",
    "pros": [
     "360° pan and tilt",
     "microSD recording",
-    "4.5 stars, 2K+ bought in the past month",
+    "4.5 stars, 1K+ bought in the past month",
     "Sold by Amazon"
    ],
    "cons": [
@@ -504,7 +504,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1741,
+   "reviews_count": 1819,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -520,7 +520,7 @@
    "bought_last_month": "10K+ bought in past month",
    "verdict": "Ring's outdoor camera, now sold as the 2K model, and the natural fit for Ring and Alexa homes.",
    "pros": [
-    "1,741 reviews at 4.4 stars",
+    "1,819 reviews at 4.4 stars",
     "2K video with up to 6x zoom",
     "Built-in siren you trigger from the Ring app",
     "Live View and two-way talk in the Ring app"
@@ -555,7 +555,7 @@
    "price": 87.98,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 34235,
+   "reviews_count": 34556,
    "score": 77,
    "awards": [
     "Most Popular"
@@ -567,12 +567,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "10K+ bought in past month",
+   "bought_last_month": "7K+ bought in past month",
    "verdict": "An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.",
    "pros": [
     "360° pan, tilt, and zoom",
     "IP65 for indoor or outdoor use",
-    "34,235 reviews"
+    "34,556 reviews"
    ],
    "cons": [
     "Some features need a Wyze subscription",
@@ -615,7 +615,8 @@
   {
    "date": "2026-12-31",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "New Best Image: eufy SoloCam S340."
    ]
   },
   {

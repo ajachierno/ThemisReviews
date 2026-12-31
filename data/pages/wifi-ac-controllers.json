@@ -51,7 +51,7 @@
         "type": "overall"
       },
       "asin": "B0C7VMZ9FG",
-      "why": "Highest score on the page (96): 4.6 stars from 1,139 reviews, $99.60."
+      "why": "Highest score on the page (96): 4.6 stars from 1,142 reviews, $99.60."
     },
     {
       "label": "Best Budget",
@@ -60,7 +60,7 @@
         "type": "budget"
       },
       "asin": "B0BMTRCNG3",
-      "why": "Highest score (88) among the cheapest third of picks (up to $73.35 each): 4.5 stars from 764 reviews, $61.20."
+      "why": "Highest score (88) among the cheapest third of picks (up to $69.99 each): 4.5 stars from 768 reviews, $61.20."
     },
     {
       "label": "Best for Apple Home",
@@ -110,7 +110,7 @@
       "image": "https://m.media-amazon.com/images/I/71WzUFKIx8L._AC_SL1500_.jpg",
       "price": 99.6,
       "rating": 4.6,
-      "reviews_count": 1139,
+      "reviews_count": 1142,
       "bought": "500+ bought in past month"
     },
     {
@@ -173,7 +173,7 @@
       "verdict": "Sensibo's newer model balances real-feel temperature with indoor and outdoor data.",
       "pros": [
         "Climate zone tech",
-        "1,394 reviews",
+        "1,395 reviews",
         "Home Assistant integration"
       ],
       "cons": [
@@ -185,7 +185,7 @@
       "image": "https://m.media-amazon.com/images/I/61J1p+POpeL._AC_SL1500_.jpg",
       "price": 109.0,
       "rating": 4.1,
-      "reviews_count": 1394,
+      "reviews_count": 1395,
       "bought": "100+ bought in past month"
     },
     {
@@ -215,7 +215,7 @@
         "4.5 stars"
       ],
       "cons": [
-        "Only 764 reviews",
+        "Only 768 reviews",
         "No display",
         "Sold by a reseller"
       ],
@@ -223,7 +223,7 @@
       "image": "https://m.media-amazon.com/images/I/71Y63c8tE7L._AC_SL1500_.jpg",
       "price": 61.2,
       "rating": 4.5,
-      "reviews_count": 764,
+      "reviews_count": 768,
       "bought": "100+ bought in past month"
     },
     {
@@ -283,7 +283,7 @@
       "pros": [
         "Made for MrCool units",
         "4.6 stars",
-        "$73.35"
+        "$56.35"
       ],
       "cons": [
         "MrCool systems only",
@@ -292,48 +292,44 @@
       ],
       "name": "MrCool Smart HVAC Controller Enhanced WiFi Kit for Ductless Split System",
       "image": "https://m.media-amazon.com/images/I/51JNZ-O9DEL._AC_SY300_SX300_QL70_FMwebp_.jpg",
-      "price": 73.35,
+      "price": 56.35,
       "rating": 4.6,
       "reviews_count": 66,
       "bought": null
     },
     {
-      "asin": "B0CZ6F1BV9",
-      "brand": "WOOX",
-      "model": "Smart AC controller",
-      "systems": [
-        "alexa",
-        "google-home",
-        "home-assistant"
-      ],
-      "systems_label": "Smart Life",
+      "asin": "B07QJ6WP72",
+      "brand": "Senville",
+      "model": "Mini Split WiFi USB Adapter",
+      "systems": [],
+      "systems_label": "Senville app",
       "specs": {
-        "sensors": "Temperature, humidity (Swiss sensor)",
-        "works_with": "Mini-split, window, portable (IR)",
-        "app": "Smart Life"
+        "sensors": "Not stated in bullets",
+        "works_with": "Senville mini splits (WiFi Ready models)",
+        "app": "Senville"
       },
       "features": {
         "big_platforms": false,
-        "ha": true,
-        "sensors": true
+        "ha": false,
+        "sensors": false
       },
-      "verdict": "A cheap Smart Life IR controller with a temperature and humidity display.",
+      "verdict": "The plug-in Wi-Fi adapter for Senville mini splits, with schedules and usage reports in the Senville app.",
       "pros": [
-        "$49.99",
-        "±0.3°C sensor",
-        "Alexa and Google"
+        "Plugs into the unit's USB port",
+        "Schedules and usage reports",
+        "4.3 stars from 132 reviews"
       ],
       "cons": [
-        "3.7 stars",
-        "Only 87 reviews",
-        "Tuya app"
+        "Senville WiFi Ready models only",
+        "No voice assistants named in the listing",
+        "$69.99"
       ],
-      "name": "WOOX Smart AC Controller, Wi-Fi Thermostat for Mini Split, Window and Portable AC, IR Remote, No Hub",
-      "image": "https://m.media-amazon.com/images/I/61Mi-QHEx5L._AC_SL1500_.jpg",
-      "price": 49.99,
-      "rating": 3.7,
-      "reviews_count": 87,
-      "bought": null
+      "name": "Senville Mini Split WiFi USB Adapter, iOS and Android App Control",
+      "image": "https://m.media-amazon.com/images/I/61twpxqApSS._AC_SL1500_.jpg",
+      "price": 69.99,
+      "rating": 4.3,
+      "reviews_count": 132,
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [],

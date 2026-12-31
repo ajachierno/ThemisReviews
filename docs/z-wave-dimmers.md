@@ -24,9 +24,9 @@ We pulled the in-wall Z-Wave dimmers selling on Amazon, checked each listing, an
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Zooz ZEN77 800LR](https://www.amazon.com/dp/B0921T7L2V?tag=themisreviews-20&linkCode=ll1) | $46.95 | 4.4 | 175 | 94 | Best Overall |
 | 2 | [UltraPro 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0FX36Z8VN?tag=themisreviews-20&linkCode=ll1) | $29.32 | 3.9 | 50 | 81 | Best Budget |
-| 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 31 | 80 |  |
+| 3 | [Enbrighten 800 Series LR dimmer, toggle](https://www.amazon.com/dp/B0G1NB8ZFD?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 32 | 81 |  |
 | 4 | [Enbrighten 800 Series LR dimmer, paddle](https://www.amazon.com/dp/B0GTRJT4GK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 30 | 80 |  |
-| 5 | [Leviton ZW6HD-1RW](https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.3 | 113 | 71 |  |
+| 5 | [Leviton ZW6HD-1RW](https://www.amazon.com/dp/B0D2DQXBC2?tag=themisreviews-20&linkCode=ll1) | $37.22 | 4.3 | 115 | 71 |  |
 | 6 | [Aeotec illumino Wall Dimmer (Gen7)](https://www.amazon.com/dp/B0987MJFTL?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 27 | 61 |  |
 | 7 | [Eaton RF9640 Universal Dimmer](https://www.amazon.com/dp/B07NLX2L3M?tag=themisreviews-20&linkCode=ll1) | $19.77 | 3.8 | 44 | 56 |  |
 | 8 | [Leviton DZ6HD-2RW](https://www.amazon.com/dp/B0FWKJ5JWS?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.6 | 10 | 55 |  |
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Zooz ZEN77 800LR Z-Wave Long Range S2 Dimmer Switch, White, Direct 3-Way and 4-Way
 
-Price $46.95, 4.4 stars from 175 Amazon reviews, score 94. 300+ bought in past month.
+Price $46.95, 4.4 stars from 175 Amazon reviews, score 94. 200+ bought in past month.
 
 Zooz's 800 Series Long Range dimmer. It works with the switches already in a 3-way or 4-way circuit and fits shallow boxes.
 
@@ -95,7 +95,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0FX36Z8VN
 
 Enbrighten Z-Wave Long Range Dimmer Switch, 800 Series, Toggle
 
-Price $39.99, 4.1 stars from 31 Amazon reviews, score 80. 200+ bought in past month.
+Price $39.99, 4.2 stars from 32 Amazon reviews, score 81. 200+ bought in past month.
 
 The same Long Range dimmer as a lit toggle.
 
@@ -110,7 +110,7 @@ Pros:
 Cons:
 
 - Sold by a third-party seller with limited stock
-- Only 31 reviews
+- Only 32 reviews
 - Needs a neutral wire
 
 Specs: series: 800 Series; style: Toggle; three way: Standard 3-way or up to 4 add-ons; led load: Not listed; neutral: Required
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0G1NB8ZFD
 
 Enbrighten Z-Wave Long Range Dimmer Switch, 800 Series, Paddle
 
-Price $39.99, 4.1 stars from 30 Amazon reviews, score 80. 500+ bought in past month.
+Price $39.99, 4.1 stars from 30 Amazon reviews, score 80. 400+ bought in past month.
 
 Enbrighten's Long Range dimmer, easy to wire and selling well at 200+ a month.
 
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/z-wave-dimmers.html#B0GTRJT4GK
 
 Leviton Decora Smart Dimmer, Z-Wave 800 Series, ZW6HD-1RW, White
 
-Price $37.22, 4.3 stars from 113 Amazon reviews, score 71. 500+ bought in past month.
+Price $37.22, 4.3 stars from 115 Amazon reviews, score 71. 300+ bought in past month.
 
 A dependable name-brand 800 Series dimmer with settings to tame LED flicker. Sold and shipped by Amazon.
 
@@ -161,7 +161,7 @@ Pros:
 - 800 Series with S2, SmartStart, and over-the-air updates
 - Fade rates and preset light levels
 - Settings to fine-tune LED dimming
-- 500+ bought in the past month, sold by Amazon
+- 300+ bought in the past month, sold by Amazon
 
 Cons:
 

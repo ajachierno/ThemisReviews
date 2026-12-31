@@ -26,7 +26,7 @@ We pulled the LED light strips on Amazon whose listings name Matter support and 
 | 2 | [Govee RGBIC Neon 32.8 ft (Matter)](https://www.amazon.com/dp/B0DL9G5F5R?tag=themisreviews-20&linkCode=ll1) | $164.99 | 4.6 | 1390 | 89 | Best Premium |
 | 3 | [SwitchBot LED Strip Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0FQ5GXB6H?tag=themisreviews-20&linkCode=ll1) | $36.99 | 4.3 | 335 | 89 | Best Budget |
 | 4 | [Govee Strip Light 2 Pro 6.56 ft](https://www.amazon.com/dp/B0D7MHL8YB?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 674 | 85 |  |
-| 5 | [LIFX Lightstrip 20 ft](https://www.amazon.com/dp/B0GFH6QWCT?tag=themisreviews-20&linkCode=ll1) | $39.98 | 3.9 | 71 | 76 |  |
+| 5 | [SwitchBot RGBIC Neon Rope Light 16.4 ft (Matter)](https://www.amazon.com/dp/B0G2LN8YQK?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.1 | 57 | 81 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -139,32 +139,32 @@ Specs: length: 6.56 ft; color: RGBWWIC, 1000-10000K; extras: LuminBlend color mi
 Buy on Amazon: https://www.amazon.com/dp/B0D7MHL8YB?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-light-strips.html#B0D7MHL8YB
 
-### 5. LIFX Lightstrip 20 ft
+### 5. SwitchBot RGBIC Neon Rope Light 16.4 ft (Matter)
 
-LIFX Everyday Lightstrip, RGB Tunable White, Matter, 20 ft
+SwitchBot RGBIC Neon Rope Light, 16.4 ft (5 m), Matter-Certified, Works with Apple Home, Alexa and Google Home, Music Sync
 
-Price $39.98, 3.9 stars from 71 Amazon reviews, score 76. 200+ bought in past month.
+Price $59.99, 4.1 stars from 57 Amazon reviews, score 81.
 
-A bright, cuttable LIFX strip on Matter with no hub required.
+A 16.4 ft Matter neon rope with an even, dotless glow and clips for bending it into shapes.
 
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro (LIFX app)
+Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro (SwitchBot app)
 
 Pros:
 
-- 1,000 lumens
-- Cuttable and extendable
-- Sold by LIFX
+- Silicone rope hides the individual LEDs
+- Built-in microphone for music sync
+- 26 preset effects
 
 Cons:
 
-- Only 71 reviews
-- 3.9 stars
-- One color at a time
+- Only 57 reviews
+- Matter control needs a hub such as an Apple TV or Nest
+- $59.99
 
-Specs: length: 20 ft, cuttable, extendable; color: RGB + tunable white, 1,000 lm; extras: No hub needed
+Specs: length: 16.4 ft (5 m); color: RGBIC; extras: Neon rope, music sync mic, 26 preset effects
 
-Buy on Amazon: https://www.amazon.com/dp/B0GFH6QWCT?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-light-strips.html#B0GFH6QWCT
+Buy on Amazon: https://www.amazon.com/dp/B0G2LN8YQK?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/matter-light-strips.html#B0G2LN8YQK
 
 ## Buyer's guide
 
@@ -182,7 +182,7 @@ Wi-Fi strips connect to your router. Hue and other Zigbee strips need a Zigbee h
 
 ## What changed
 
-- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon. Added SwitchBot RGBIC Neon Rope Light 16.4 ft (Matter). Dropped LIFX Lightstrip 20 ft.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

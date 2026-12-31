@@ -270,7 +270,7 @@
    "cons": [
     "Sold by a reseller",
     "No power metering",
-    "Gen4 adds Zigbee for about $5 more"
+    "No Zigbee or Matter; the Gen4 models add both"
    ],
    "specs": {
     "channels": "1",
@@ -450,61 +450,6 @@
   },
   {
    "rank": 7,
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-   "brand": "Shelly",
-   "model": "1 Gen4 UL",
-   "price": 27.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 63,
-   "score": 80,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "The UL-certified Shelly 1 Gen4, for installs where certification matters.",
-   "pros": [
-    "UL certified",
-    "Wi-Fi, Zigbee, or Matter",
-    "2K+ bought in the past month"
-   ],
-   "cons": [
-    "Only 36 reviews on this listing",
-    "15 A rather than 16 A",
-    "$27.99"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "15 A dry contact",
-    "radios": "Wi-Fi, Zigbee, Matter",
-    "extras": "UL certified"
-   },
-   "features": {
-    "power_meter": false,
-    "dry_contact": true,
-    "matter": true,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-relays.html#B0H8YW595V"
-  },
-  {
-   "rank": 8,
    "asin": "B0C7QQHMCX",
    "name": "WiFi Relay Switch 12V, eWeLink 5V USB DC 7-48V Smart Relay Module",
    "brand": "eWeLink",
@@ -554,7 +499,7 @@
    "page_url": "https://themisreviews.com/wifi-relays.html#B0C7QQHMCX"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0C1GTGKQJ",
    "name": "SONOFF MINIR4 10 A Wi-Fi Smart Switch Module, Alexa and Google, No Hub Required, 4 Pack",
    "brand": "SONOFF",
@@ -624,7 +569,8 @@
   {
    "date": "2026-12-31",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Shelly 1 Gen4 UL."
    ]
   },
   {

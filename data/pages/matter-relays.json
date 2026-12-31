@@ -71,16 +71,6 @@
       },
       "asin": "B0DNQ9DKBV",
       "why": "Highest score of the picks that fit this award (85): 4.4 stars from 563 reviews, $14.99."
-    },
-    {
-      "label": "Best Dry Contact",
-      "kind": "premium",
-      "rule": {
-        "type": "feature",
-        "key": "dry_contact"
-      },
-      "asin": "B0H8YW595V",
-      "why": "Highest score of the picks that fit this award (80): 4.5 stars from 63 reviews, $27.99."
     }
   ],
   "products": [
@@ -256,49 +246,6 @@
       "rating": 4.6,
       "reviews_count": 1089,
       "bought": "100+ bought in past month"
-    },
-    {
-      "asin": "B0H8YW595V",
-      "brand": "Shelly",
-      "model": "1 Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "15 A dry contact",
-        "radios": "Matter, Wi-Fi, Zigbee",
-        "extras": "UL certified, garage door and sunset schedules"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "no_hub": true,
-        "multi_channel": false
-      },
-      "verdict": "A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.",
-      "pros": [
-        "Dry contacts",
-        "Names Alexa, Google, SmartThings, and Home Assistant",
-        "Sold by Shelly USA, UL certified"
-      ],
-      "cons": [
-        "No power metering",
-        "Only 39 reviews on this UL listing",
-        "$27.99"
-      ],
-      "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-      "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-      "price": 27.99,
-      "rating": 4.5,
-      "reviews_count": 63,
-      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B0CNCHW258",

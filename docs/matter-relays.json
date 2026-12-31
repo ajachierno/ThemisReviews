@@ -56,16 +56,6 @@
     "reviews_count": 563,
     "reason": "A metered Matter relay that also extends SwitchBot's Bluetooth range.",
     "amazon_url": "https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best Dry Contact",
-    "asin": "B0H8YW595V",
-    "name": "Shelly 1 Gen4",
-    "price": 27.99,
-    "rating": 4.5,
-    "reviews_count": 63,
-    "reason": "A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.",
-    "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -86,14 +76,6 @@
    "price": 14.99,
    "why": "Highest score of the picks that fit this award (85): 4.4 stars from 563 reviews, $14.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best Dry Contact",
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4",
-   "price": 27.99,
-   "why": "Highest score of the picks that fit this award (80): 4.5 stars from 63 reviews, $27.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Matter relays work with Apple Home, Google Home, Alexa, SmartThings, Home Assistant, Hubitat, and Homey.",
@@ -214,63 +196,6 @@
   },
   {
    "rank": 3,
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-   "brand": "Shelly",
-   "model": "1 Gen4",
-   "price": 27.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 63,
-   "score": 80,
-   "awards": [
-    "Best Dry Contact"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.",
-   "pros": [
-    "Dry contacts",
-    "Names Alexa, Google, SmartThings, and Home Assistant",
-    "Sold by Shelly USA, UL certified"
-   ],
-   "cons": [
-    "No power metering",
-    "Only 39 reviews on this UL listing",
-    "$27.99"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "15 A dry contact",
-    "radios": "Matter, Wi-Fi, Zigbee",
-    "extras": "UL certified, garage door and sunset schedules"
-   },
-   "features": {
-    "power_meter": false,
-    "dry_contact": true,
-    "no_hub": true,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-relays.html#B0H8YW595V"
-  },
-  {
-   "rank": 4,
    "asin": "B0DF1T9V3G",
    "name": "SONOFF MINIR4M Matter Smart Switch Module, Wi-Fi, Neutral Required, 1-Pack",
    "brand": "SONOFF",
@@ -326,7 +251,7 @@
    "page_url": "https://themisreviews.com/matter-relays.html#B0DF1T9V3G"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "asin": "B0DNQ7QB16",
    "name": "SwitchBot Wi-Fi Relay Switch with Dry Contact, Power Measuring, Matter via Hub, 16 A",
    "brand": "SwitchBot",
@@ -381,7 +306,7 @@
    "page_url": "https://themisreviews.com/matter-relays.html#B0DNQ7QB16"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "asin": "B0CNCHW258",
    "name": "2-Pack Matter Smart Switch 16A Mini Wi-Fi Relay Module, Apple Home, Alexa, Google Home",
    "brand": "RODOT",
@@ -436,7 +361,7 @@
    "page_url": "https://themisreviews.com/matter-relays.html#B0CNCHW258"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "asin": "B0CLZGLY8Q",
    "name": "TALTBREX Matter Smart Switch Relay Module, 2 Gang, Apple Home, Alexa, Google, SmartThings",
    "brand": "TALTBREX",
@@ -510,7 +435,8 @@
   {
    "date": "2026-12-31",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Shelly 1 Gen4."
    ]
   },
   {

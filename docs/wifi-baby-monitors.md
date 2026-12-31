@@ -13,7 +13,7 @@ Data (CSV): https://themisreviews.com/wifi-baby-monitors.csv
 Our top pick is the ARENTI C3 kit (PTZ) at $76.49, rated 4.3 stars from 294 Amazon reviews (prices checked Dec 31, 2026).
 
 - Best Overall: [ARENTI C3 kit (PTZ)](https://www.amazon.com/dp/B0H5BVB9CY?tag=themisreviews-20&linkCode=ll1), $76.49, 4.3 stars (294 reviews). A pan-tilt kit that adds Alexa and Google plus feeding reminders.
-- Best Smart Features: [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1), $89.99, 4.6 stars (159 reviews). The biggest parent screen here, with up to 22 hours of battery.
+- Best Smart Features: [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1), $89.99, 4.6 stars (161 reviews). The biggest parent screen here, with up to 22 hours of battery.
 - Best Budget (App Only): [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1), $28.99, 4.5 stars (24,618 reviews). An inexpensive security camera that works fine as an app-only baby monitor.
 
 We pulled the smart baby monitors on Amazon and scored them on rating, review volume, and features: a parent display, pan and tilt, and no-subscription use.
@@ -23,14 +23,14 @@ We pulled the smart baby monitors on Amazon and scored them on rating, review vo
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [ARENTI C3 kit (PTZ)](https://www.amazon.com/dp/B0H5BVB9CY?tag=themisreviews-20&linkCode=ll1) | $76.49 | 4.3 | 294 | 94 | Best Overall |
-| 2 | [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.6 | 159 | 91 | Best Smart Features |
-| 3 | [ARENTI D3 kit](https://www.amazon.com/dp/B0DJS63Y2Q?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 320 | 89 |  |
+| 2 | [Blemil 5.5" smart monitor](https://www.amazon.com/dp/B0H5BR6R7Z?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.6 | 161 | 91 | Best Smart Features |
+| 3 | [ARENTI D3 kit](https://www.amazon.com/dp/B0DJS63Y2Q?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 294 | 89 |  |
 | 4 | [Tapo C210](https://www.amazon.com/dp/B09Y8TLP25?tag=themisreviews-20&linkCode=ll1) | $28.99 | 4.5 | 24618 | 88 | Best Budget (App Only) |
-| 5 | [Jeeber 1080p PTZ monitor](https://www.amazon.com/dp/B0FM6T276Q?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.3 | 993 | 82 |  |
-| 6 | [Momcozy Smart Wi-Fi monitor (BM04)](https://www.amazon.com/dp/B0DQXPWHSK?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.2 | 885 | 82 |  |
-| 7 | [VTech Smart Wi-Fi Baby Monitor](https://www.amazon.com/dp/B07WCV632L?tag=themisreviews-20&linkCode=ll1) | $107.99 | 4.1 | 7718 | 81 |  |
-| 8 | [Simyke Video baby monitor](https://www.amazon.com/dp/B0CJN8C2KK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 1310 | 81 |  |
-| 9 | [Monai Pro 4K](https://www.amazon.com/dp/B0GWL492J9?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.2 | 89 | 80 |  |
+| 5 | [Jeeber 1080p PTZ monitor](https://www.amazon.com/dp/B0FM6T276Q?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 991 | 83 |  |
+| 6 | [Momcozy Smart Wi-Fi monitor (BM04)](https://www.amazon.com/dp/B0DQXPWHSK?tag=themisreviews-20&linkCode=ll1) | $189.99 | 4.3 | 701 | 82 |  |
+| 7 | [VTech Smart Wi-Fi Baby Monitor](https://www.amazon.com/dp/B07WCV632L?tag=themisreviews-20&linkCode=ll1) | $107.99 | 4.1 | 7732 | 81 |  |
+| 8 | [Simyke Video baby monitor](https://www.amazon.com/dp/B0CJN8C2KK?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.1 | 1314 | 81 |  |
+| 9 | [Monai Pro 4K](https://www.amazon.com/dp/B0GWL492J9?tag=themisreviews-20&linkCode=ll1) | $159.99 | 4.2 | 90 | 80 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -65,7 +65,7 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B0H5BVB9CY
 
 Blemil 5.5-inch Smart WiFi Baby Monitor with Camera and Audio
 
-Price $89.99, 4.6 stars from 159 Amazon reviews, score 91. 400+ bought in past month.
+Price $89.99, 4.6 stars from 161 Amazon reviews, score 91. 200+ bought in past month.
 
 The biggest parent screen here, with up to 22 hours of battery.
 
@@ -77,7 +77,7 @@ Pros:
 
 Cons:
 
-- Only 159 reviews
+- Only 161 reviews
 - Cloud storage pricing isn't in the bullets
 - $89.99
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B0H5BR6R7Z
 
 ARENTI Baby Monitor D3 Kit, 3MP 5G WiFi 6 PTZ Camera, 5" Wireless Display
 
-Price $99.99, 4.3 stars from 320 Amazon reviews, score 89. 50+ bought in past month.
+Price $99.99, 4.3 stars from 294 Amazon reviews, score 89.
 
 The single-camera D3 with lullabies and a night light.
 
@@ -103,7 +103,7 @@ Pros:
 Cons:
 
 - 4.3 stars
-- Only 320 reviews
+- Only 294 reviews
 - Fixed camera
 
 Specs: camera: 3MP, Wi-Fi 6; display: 5" display; alerts: Sound and motion zones
@@ -142,15 +142,15 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B09Y8TLP25
 
 1080P WiFi Baby Monitor with Camera and Audio,4" Screen,360° View,2.4GHz
 
-Price $62.99, 4.3 stars from 993 Amazon reviews, score 82. 600+ bought in past month.
+Price $62.99, 4.4 stars from 991 Amazon reviews, score 83. 500+ bought in past month.
 
 A cheap screen-and-app monitor with cry alerts.
 
 Pros:
 
 - $62.99
-- 4.3 stars
-- 600+ bought in the past month
+- 4.4 stars
+- 500+ bought in the past month
 
 Cons:
 
@@ -167,7 +167,7 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B0FM6T276Q
 
 Momcozy Smart WiFi Baby Monitor with Camera and Audio,5" 1080P & Wall Mount
 
-Price $189.99, 4.2 stars from 885 Amazon reviews, score 82. 2K+ bought in past month.
+Price $189.99, 4.3 stars from 701 Amazon reviews, score 82. 1K+ bought in past month.
 
 Works on Wi-Fi or straight to the parent unit when Wi-Fi drops.
 
@@ -175,12 +175,12 @@ Pros:
 
 - Wi-Fi or direct connection
 - Wall mount included
-- 2K+ bought in the past month
+- 1K+ bought in the past month
 
 Cons:
 
 - $189.99
-- 4.2 stars
+- 4.3 stars
 - 1080p
 
 Specs: camera: 1080p, wall mount; display: 5" parent unit; alerts: Not stated in bullets
@@ -192,13 +192,13 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B0DQXPWHSK
 
 VTech VM901 Smart Wi-Fi Baby Monitor, 1080p Pan-Tilt-Zoom Camera, 5-inch Screen, Free App, Night Vision
 
-Price $107.99, 4.1 stars from 7718 Amazon reviews, score 81. 1K+ bought in past month.
+Price $107.99, 4.1 stars from 7732 Amazon reviews, score 81. 1K+ bought in past month.
 
 The safe pick: a dedicated screen at home and a free app when you're out.
 
 Pros:
 
-- 7,718 reviews
+- 7,732 reviews
 - Free app
 - Pan-tilt-zoom
 
@@ -217,7 +217,7 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B07WCV632L
 
 Simyke Video Baby Monitor with Wi-Fi App, 2.8-inch Display, 1200 ft Range, 2-Way Talk, Night Vision
 
-Price $39.99, 4.1 stars from 1310 Amazon reviews, score 81. 100+ bought in past month.
+Price $39.99, 4.1 stars from 1314 Amazon reviews, score 81. 100+ bought in past month.
 
 The cheapest monitor with its own screen, with 1,200 ft range and room for four cameras.
 
@@ -242,7 +242,7 @@ Review: https://themisreviews.com/wifi-baby-monitors.html#B0CJN8C2KK
 
 Monai Pro 4K Smart WiFi Baby Monitor with Camera and Audio, Mount, AI App
 
-Price $159.99, 4.2 stars from 89 Amazon reviews, score 80. 200+ bought in past month.
+Price $159.99, 4.2 stars from 90 Amazon reviews, score 80. 100+ bought in past month.
 
 The most advanced alerts here, with no subscription and 32 GB of local storage.
 
@@ -255,7 +255,7 @@ Pros:
 Cons:
 
 - $159.99
-- Only 89 reviews
+- Only 90 reviews
 - No parent screen
 
 Specs: camera: 4K 8MP, 6x zoom; display: Phone app; alerts: Cry, covered face, danger zone, sleep tracking

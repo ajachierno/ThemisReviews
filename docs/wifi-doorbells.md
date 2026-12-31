@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-doorbells.csv
 
 ## Quick answer
 
-Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,460 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Tapo D225 at $99.99, rated 4.4 stars from 2,462 Amazon reviews (prices checked Dec 31, 2026).
 
-- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (2,460 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
-- Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $49.99, 4.3 stars (2,316 reviews). A no-subscription battery doorbell with 8 GB of local storage.
+- Best Overall: [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1), $99.99, 4.4 stars (2,462 reviews). The most complete doorbell for the money: wired or battery, local storage, and a chime included.
+- Best Budget: [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1), $49.99, 4.2 stars (6,444 reviews). A no-subscription battery doorbell with 8 GB of local storage.
 - Skip: Orbitell M52. It's $9.99, but the listing only describes cloud storage, saves key features for paying cloud subscribers, and never says how the doorbell is powered.
 
 We pulled the best-selling video doorbells on Amazon and scored them on rating, review volume, and features: local storage, wired or battery power, and resolution.
@@ -22,16 +22,16 @@ We pulled the best-selling video doorbells on Amazon and scored them on rating, 
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 2460 | 95 | Best Overall |
-| 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $101.99 | 4.4 | 1630 | 95 |  |
-| 3 | [Aqara Doorbell Camera G410](https://www.amazon.com/dp/B0F6CJ93GS?tag=themisreviews-20&linkCode=ll1) | $144.99 | 3.9 | 1675 | 90 |  |
-| 4 | [aosu 5MP Video Doorbell (battery or wired)](https://www.amazon.com/dp/B09H2T18WD?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 10708 | 87 |  |
-| 5 | [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2316 | 86 | Best Budget |
-| 6 | [Blink Wired Doorbell 2K+](https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.2 | 2596 | 84 |  |
-| 7 | [Ring Wired Doorbell 4K Pro](https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.4 | 2239 | 78 |  |
-| 8 | [Ring Battery Doorbell 2K (newest)](https://www.amazon.com/dp/B0G2D1R15Q?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 12130 | 77 |  |
-| 9 | [Ring Wired Doorbell 2K (newest)](https://www.amazon.com/dp/B0FJJ66YZ1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 4075 | 77 |  |
-| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 2276 | 77 |  |
+| 1 | [Tapo D225](https://www.amazon.com/dp/B0D8MKQ5RC?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.4 | 2462 | 95 | Best Overall |
+| 2 | [Reolink Video Doorbell PoE V2](https://www.amazon.com/dp/B0B7S1HMPC?tag=themisreviews-20&linkCode=ll1) | $101.99 | 4.4 | 1647 | 95 |  |
+| 3 | [Aqara Doorbell Camera G410](https://www.amazon.com/dp/B0F6CJ93GS?tag=themisreviews-20&linkCode=ll1) | $144.99 | 3.8 | 1691 | 89 |  |
+| 4 | [aosu 5MP Video Doorbell (battery or wired)](https://www.amazon.com/dp/B09H2T18WD?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 10755 | 87 |  |
+| 5 | [BOIFUN Wireless video doorbell](https://www.amazon.com/dp/B0CZLFJKYB?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.2 | 6444 | 85 | Best Budget |
+| 6 | [Blink Wired Doorbell 2K+](https://www.amazon.com/dp/B0G62LKVGT?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 2712 | 85 |  |
+| 7 | [Ring Wired Doorbell 4K Pro](https://www.amazon.com/dp/B0F151GFYR?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.4 | 2294 | 78 |  |
+| 8 | [Ring Battery Doorbell 2K (newest)](https://www.amazon.com/dp/B0G2D1R15Q?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 12690 | 77 |  |
+| 9 | [Ring Wired Doorbell 2K (newest)](https://www.amazon.com/dp/B0FJJ66YZ1?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 4170 | 77 |  |
+| 10 | [Arlo Video Doorbell 2K (2nd gen)](https://www.amazon.com/dp/B0C683F516?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 2306 | 77 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo 2K+ Wired or Battery Powered Smart Video Doorbell with Chime, D225
 
-Price $99.99, 4.4 stars from 2460 Amazon reviews, score 95. 2K+ bought in past month.
+Price $99.99, 4.4 stars from 2462 Amazon reviews, score 95. 1K+ bought in past month.
 
 The most complete doorbell for the money: wired or battery, local storage, and a chime included.
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0D8MKQ5RC
 
 REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2
 
-Price $101.99, 4.4 stars from 1630 Amazon reviews, score 95. 2K+ bought in past month.
+Price $101.99, 4.4 stars from 1647 Amazon reviews, score 95. 1K+ bought in past month.
 
 A wired Ethernet doorbell with local storage, for homes that want no Wi-Fi and no cloud.
 
@@ -93,9 +93,9 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0B7S1HMPC
 
 ### 3. Aqara Doorbell Camera G410
 
-Aqara Smart Doorbell Camera G410 with Chime, HomeKit Secure Video, Black
+Aqara Doorbell Camera G410 with Chime, HomeKit Secure Video,No Subscription
 
-Price $144.99, 3.9 stars from 1675 Amazon reviews, score 90. 2K+ bought in past month.
+Price $144.99, 3.8 stars from 1691 Amazon reviews, score 89. 1K+ bought in past month.
 
 A HomeKit Secure Video doorbell with a chime and local storage.
 
@@ -109,7 +109,7 @@ Pros:
 
 Cons:
 
-- 3.9 stars
+- 3.8 stars
 - $144.99
 - HomeKit Secure Video needs iCloud+
 
@@ -122,7 +122,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0F6CJ93GS
 
 aosu 5MP Ultra HD Wireless & Wired Video Doorbell Camera
 
-Price $119.99, 4.4 stars from 10708 Amazon reviews, score 87. 1K+ bought in past month.
+Price $119.99, 4.4 stars from 10755 Amazon reviews, score 87. 1K+ bought in past month.
 
 A 5MP doorbell that runs on battery or doorbell wiring and records to a base station, with no subscription needed.
 
@@ -130,7 +130,7 @@ Works with: Amazon Alexa, Google Home
 
 Pros:
 
-- 4.4 stars from 10,708 reviews
+- 4.4 stars from 10,755 reviews
 - Local storage with no subscription
 - Battery or wired power
 - 1K+ bought in the past month
@@ -150,7 +150,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B09H2T18WD
 
 BOIFUN Video Doorbell Camera Wireless – No Subscription Required, 2K HD
 
-Price $49.99, 4.3 stars from 2316 Amazon reviews, score 86. 3K+ bought in past month.
+Price $49.99, 4.2 stars from 6444 Amazon reviews, score 85. 3K+ bought in past month.
 
 A no-subscription battery doorbell with 8 GB of local storage.
 
@@ -164,7 +164,7 @@ Cons:
 
 - Voice assistants aren't named
 - Sold by the brand
-- 4.3 stars
+- 4.2 stars
 
 Specs: resolution: 2K; power: Battery; storage: 8 GB local, no subscription; extras: Local storage
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0CZLFJKYB
 
 Blink Wired Doorbell 2K+ (newest model), Head-to-Toe 2K Video Doorbell, Hardwired Power
 
-Price $49.99, 4.2 stars from 2596 Amazon reviews, score 84. 10K+ bought in past month.
+Price $49.99, 4.3 stars from 2712 Amazon reviews, score 85. 10K+ bought in past month.
 
 A low-cost wired 2K doorbell for Alexa homes.
 
@@ -191,7 +191,7 @@ Pros:
 Cons:
 
 - Recording needs a subscription or a Sync Module
-- 4.2 stars
+- 4.3 stars
 - Needs doorbell wiring
 
 Specs: resolution: 2K; power: Wired; storage: Cloud subscription (or Sync Module); extras: Works with your existing chime
@@ -203,7 +203,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0G62LKVGT
 
 Ring Wired Doorbell 4K Pro (newest model), Deep Silver
 
-Price $249.99, 4.4 stars from 2239 Amazon reviews, score 78. 10K+ bought in past month.
+Price $249.99, 4.4 stars from 2294 Amazon reviews, score 78. 8K+ bought in past month.
 
 Ring's top wired doorbell, with 4K and 10x zoom.
 
@@ -212,7 +212,7 @@ Works with: Amazon Alexa, Home Assistant
 Pros:
 
 - 4K with 10x zoom
-- 10K+ bought in the past month
+- 8K+ bought in the past month
 - Sold by Amazon
 
 Cons:
@@ -230,7 +230,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0F151GFYR
 
 Ring Battery Doorbell 2K (newest model), Matte Mocha
 
-Price $99.99, 4.3 stars from 12130 Amazon reviews, score 77. 10K+ bought in past month.
+Price $99.99, 4.3 stars from 12690 Amazon reviews, score 77. 10K+ bought in past month.
 
 Ring's newest battery doorbell at a low price, for Ring and Alexa homes.
 
@@ -258,7 +258,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0G2D1R15Q
 
 Ring Wired Doorbell 2K (newest model), Speckled Gray
 
-Price $79.99, 4.3 stars from 4075 Amazon reviews, score 77. 10K+ bought in past month.
+Price $79.99, 4.3 stars from 4170 Amazon reviews, score 77. 10K+ bought in past month.
 
 The wired version of Ring's 2K doorbell, so no recharging.
 
@@ -285,7 +285,7 @@ Review: https://themisreviews.com/wifi-doorbells.html#B0FJJ66YZ1
 
 Arlo Wireless Video Doorbell 2K HDR (2nd Gen) Single-Band WiFi - 1-Cam
 
-Price $39.99, 4.2 stars from 2276 Amazon reviews, score 77. 8K+ bought in past month.
+Price $39.99, 4.2 stars from 2306 Amazon reviews, score 77. 5K+ bought in past month.
 
 A wired-or-battery 2K doorbell that works with Apple Home, Alexa, and Google.
 
@@ -295,7 +295,7 @@ Pros:
 
 - Wired or battery
 - Apple Home, Alexa, and Google
-- $39.99, 8K+ bought last month
+- $39.99, 5K+ bought last month
 
 Cons:
 

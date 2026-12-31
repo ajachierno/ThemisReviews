@@ -219,43 +219,6 @@
       ]
     },
     {
-      "asin": "B0H8YW595V",
-      "brand": "Shelly",
-      "model": "1 Gen4",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "15 A dry contact",
-        "extras": "Wi-Fi + Zigbee + Matter",
-        "neutral": "Not stated in bullets"
-      },
-      "features": {
-        "no_neutral": false,
-        "dry_contact": true,
-        "power_meter": false,
-        "multi_channel": false
-      },
-      "verdict": "A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.",
-      "pros": [
-        "Dry contacts",
-        "Names Alexa, Google, SmartThings, and Home Assistant",
-        "Sold by Shelly USA, 2K+ bought last month"
-      ],
-      "cons": [
-        "No power metering",
-        "Only 63 reviews on this UL listing",
-        "Neutral requirement isn't stated"
-      ]
-    },
-    {
       "asin": "B0D5XCFPTR",
       "brand": "Aqara",
       "model": "Dual Relay Module T2",

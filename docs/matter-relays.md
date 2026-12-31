@@ -14,7 +14,6 @@ Our top pick is the Shelly 2PM Gen4 at $38.99, rated 4.6 stars from 1,089 Amazon
 
 - Best Overall: [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1), $38.99, 4.6 stars (1,089 reviews). Two metered channels on Matter, with the most reviews of any multi-channel relay here.
 - Best With Power Metering: [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1), $14.99, 4.4 stars (563 reviews). A metered Matter relay that also extends SwitchBot's Bluetooth range.
-- Best Dry Contact: [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1), $27.99, 4.5 stars (63 reviews). A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
 
 We pulled the relays and in-wall modules on Amazon whose listings name Matter and scored them on rating, review volume, and features.
 
@@ -24,11 +23,10 @@ We pulled the relays and in-wall modules on Amazon whose listings name Matter an
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Shelly 2PM Gen4](https://www.amazon.com/dp/B0DZJ1W814?tag=themisreviews-20&linkCode=ll1) | $38.99 | 4.6 | 1089 | 91 | Best Overall |
 | 2 | [SwitchBot Relay Switch 1PM](https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1) | $14.99 | 4.4 | 563 | 85 | Best With Power Metering |
-| 3 | [Shelly 1 Gen4](https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.5 | 63 | 80 | Best Dry Contact |
-| 4 | [SONOFF MINIR4M](https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1) | $12.90 | 4.6 | 615 | 79 |  |
-| 5 | [SwitchBot Relay Switch (Matter via hub)](https://www.amazon.com/dp/B0DNQ7QB16?tag=themisreviews-20&linkCode=ll1) | $11.74 | 4.4 | 261 | 77 |  |
-| 6 | [RODOT Matter mini relay (2-pack)](https://www.amazon.com/dp/B0CNCHW258?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.0 | 29 | 63 |  |
-| 7 | [TALTBREX Matter relay module](https://www.amazon.com/dp/B0CLZGLY8Q?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 14 | 62 |  |
+| 3 | [SONOFF MINIR4M](https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1) | $12.90 | 4.6 | 615 | 79 |  |
+| 4 | [SwitchBot Relay Switch (Matter via hub)](https://www.amazon.com/dp/B0DNQ7QB16?tag=themisreviews-20&linkCode=ll1) | $11.74 | 4.4 | 261 | 77 |  |
+| 5 | [RODOT Matter mini relay (2-pack)](https://www.amazon.com/dp/B0CNCHW258?tag=themisreviews-20&linkCode=ll1) | $22.99 | 4.0 | 29 | 63 |  |
+| 6 | [TALTBREX Matter relay module](https://www.amazon.com/dp/B0CLZGLY8Q?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 14 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -86,34 +84,7 @@ Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi, Bluetooth, Mat
 Buy on Amazon: https://www.amazon.com/dp/B0DNQ9DKBV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0DNQ9DKBV
 
-### 3. Shelly 1 Gen4 (Best Dry Contact)
-
-Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact
-
-Price $27.99, 4.5 stars from 63 Amazon reviews, score 80. 2K+ bought in past month.
-
-A 15 A dry-contact relay for garage doors, boilers, and lights, on Shelly USA's UL-certified Matter listing.
-
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- Dry contacts
-- Names Alexa, Google, SmartThings, and Home Assistant
-- Sold by Shelly USA, UL certified
-
-Cons:
-
-- No power metering
-- Only 39 reviews on this UL listing
-- $27.99
-
-Specs: channels: 1; rating: 15 A dry contact; radios: Matter, Wi-Fi, Zigbee; extras: UL certified, garage door and sunset schedules
-
-Buy on Amazon: https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/matter-relays.html#B0H8YW595V
-
-### 4. SONOFF MINIR4M
+### 3. SONOFF MINIR4M
 
 SONOFF MINIR4M Matter Smart Switch Module, Wi-Fi, Neutral Required, 1-Pack
 
@@ -141,7 +112,7 @@ Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi (Matter certifi
 Buy on Amazon: https://www.amazon.com/dp/B0DF1T9V3G?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0DF1T9V3G
 
-### 5. SwitchBot Relay Switch (Matter via hub)
+### 4. SwitchBot Relay Switch (Matter via hub)
 
 SwitchBot Wi-Fi Relay Switch with Dry Contact, Power Measuring, Matter via Hub, 16 A
 
@@ -168,7 +139,7 @@ Specs: channels: 1; rating: Not stated in bullets; radios: Wi-Fi, Bluetooth; Mat
 Buy on Amazon: https://www.amazon.com/dp/B0DNQ7QB16?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0DNQ7QB16
 
-### 6. RODOT Matter mini relay (2-pack)
+### 5. RODOT Matter mini relay (2-pack)
 
 2-Pack Matter Smart Switch 16A Mini Wi-Fi Relay Module, Apple Home, Alexa, Google Home
 
@@ -195,7 +166,7 @@ Specs: channels: 1 each, 2 relays; rating: 16 A; radios: Wi-Fi (Matter); extras:
 Buy on Amazon: https://www.amazon.com/dp/B0CNCHW258?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/matter-relays.html#B0CNCHW258
 
-### 7. TALTBREX Matter relay module
+### 6. TALTBREX Matter relay module
 
 TALTBREX Matter Smart Switch Relay Module, 2 Gang, Apple Home, Alexa, Google, SmartThings
 
@@ -238,7 +209,7 @@ Only if you're comfortable with household wiring and turn the breaker off first.
 
 ## What changed
 
-- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
+- 2026-12-31: Prices, ratings, and review counts refreshed from Amazon. Dropped Shelly 1 Gen4.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

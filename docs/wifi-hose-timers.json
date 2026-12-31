@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Sprinklers and timers",
- "data_captured": "2026-12-30",
- "updated": "2026-12-30",
+ "data_captured": "2026-12-31",
+ "updated": "2026-12-31",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-30",
-  "lead": "Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 69 Amazon reviews (prices checked Dec 30, 2026).",
+  "as_of": "2026-12-31",
+  "lead": "Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 69 Amazon reviews (prices checked Dec 31, 2026).",
   "picks": [
    {
     "label": "Best Overall",
@@ -52,8 +52,8 @@
     "asin": "B0H11D2TS9",
     "name": "GoveeLife H5901 with gateway",
     "price": 59.99,
-    "rating": 4.2,
-    "reviews_count": 159,
+    "rating": 4.3,
+    "reviews_count": 161,
     "reason": "A weather-smart hose timer with brass fittings and long gateway range.",
     "amazon_url": "https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,9 +71,9 @@
     "label": "Best Multi-Zone",
     "asin": "B0B1QWVQPY",
     "name": "Orbit B-hyve XD 4-port",
-    "price": 72.98,
+    "price": 79.73,
     "rating": 4.0,
-    "reviews_count": 1941,
+    "reviews_count": 1957,
     "reason": "Four outlets from one faucet, with weather-based watering from Orbit.",
     "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1"
    }
@@ -101,7 +101,7 @@
    "asin": "B0H11D2TS9",
    "name": "GoveeLife H5901 with gateway",
    "price": 59.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $59.99 each): 4.2 stars from 159 reviews, $59.99.",
+   "why": "Highest score (81) among the cheapest third of picks (up to $59.99 each): 4.3 stars from 161 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -116,8 +116,8 @@
    "label": "Best Multi-Zone",
    "asin": "B0B1QWVQPY",
    "name": "Orbit B-hyve XD 4-port",
-   "price": 72.98,
-   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,941 reviews, $72.98.",
+   "price": 79.73,
+   "why": "Highest score of the picks that fit this award (80): 4.0 stars from 1,957 reviews, $79.73.",
    "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -226,64 +226,15 @@
   },
   {
    "rank": 3,
-   "asin": "B0B1QWVQPY",
-   "name": "Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634",
-   "brand": "Orbit",
-   "model": "B-hyve XD 4-port",
-   "price": 72.98,
-   "currency": "USD",
-   "rating": 4.0,
-   "reviews_count": 1941,
-   "score": 80,
-   "awards": [
-    "Best Multi-Zone"
-   ],
-   "works_with": [],
-   "works_with_note": "B-hyve app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "200+ bought in past month",
-   "verdict": "Four outlets from one faucet, with weather-based watering from Orbit.",
-   "pros": [
-    "Four outlets",
-    "Weather and drought adjustments",
-    "1,941 reviews, sold by Amazon"
-   ],
-   "cons": [
-    "4.0 stars",
-    "Remote control needs a B-hyve Wi-Fi hub",
-    "$72.98"
-   ],
-   "specs": {
-    "zones": "4",
-    "connection": "Bluetooth (Wi-Fi with B-hyve hub)",
-    "inlet": "Not stated in bullets",
-    "extras": "WeatherSense, drought adjustment"
-   },
-   "features": {
-    "weather": true,
-    "multi_zone": true,
-    "brass": false,
-    "flow_meter": false
-   },
-   "image": "https://m.media-amazon.com/images/I/716XruIrPyL._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-hose-timers.html#B0B1QWVQPY"
-  },
-  {
-   "rank": 4,
    "asin": "B0H11D2TS9",
    "name": "GoveeLife H5901 Smart WiFi Sprinkler Timer with Gateway, 1 Water Outlet",
    "brand": "GoveeLife",
    "model": "H5901 with gateway",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 159,
-   "score": 80,
+   "rating": 4.3,
+   "reviews_count": 161,
+   "score": 81,
    "awards": [
     "Best Budget"
    ],
@@ -304,7 +255,7 @@
    ],
    "cons": [
     "One outlet",
-    "Only 159 reviews",
+    "Only 161 reviews",
     "Voice assistants aren't named"
    ],
    "specs": {
@@ -322,6 +273,55 @@
    "image": "https://m.media-amazon.com/images/I/716umfubrAL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-hose-timers.html#B0H11D2TS9"
+  },
+  {
+   "rank": 4,
+   "asin": "B0B1QWVQPY",
+   "name": "Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634",
+   "brand": "Orbit",
+   "model": "B-hyve XD 4-port",
+   "price": 79.73,
+   "currency": "USD",
+   "rating": 4.0,
+   "reviews_count": 1957,
+   "score": 80,
+   "awards": [
+    "Best Multi-Zone"
+   ],
+   "works_with": [],
+   "works_with_note": "B-hyve app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "Four outlets from one faucet, with weather-based watering from Orbit.",
+   "pros": [
+    "Four outlets",
+    "Weather and drought adjustments",
+    "1,957 reviews, sold by Amazon"
+   ],
+   "cons": [
+    "4.0 stars",
+    "Remote control needs a B-hyve Wi-Fi hub",
+    "$79.73"
+   ],
+   "specs": {
+    "zones": "4",
+    "connection": "Bluetooth (Wi-Fi with B-hyve hub)",
+    "inlet": "Not stated in bullets",
+    "extras": "WeatherSense, drought adjustment"
+   },
+   "features": {
+    "weather": true,
+    "multi_zone": true,
+    "brass": false,
+    "flow_meter": false
+   },
+   "image": "https://m.media-amazon.com/images/I/716XruIrPyL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-hose-timers.html#B0B1QWVQPY"
   },
   {
    "rank": 5,
@@ -379,7 +379,7 @@
    "price": 36.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 227,
+   "reviews_count": 229,
    "score": 77,
    "awards": [],
    "works_with": [],
@@ -426,7 +426,7 @@
    "price": 99.98,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 1720,
+   "reviews_count": 1729,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -477,7 +477,7 @@
    "price": 63.64,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 196,
+   "reviews_count": 199,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -528,7 +528,7 @@
    "price": 28.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 66,
+   "reviews_count": 69,
    "score": 73,
    "awards": [],
    "works_with": [
@@ -551,7 +551,7 @@
     "4.4 stars"
    ],
    "cons": [
-    "Only 66 reviews",
+    "Only 69 reviews",
     "One outlet",
     "2.4 GHz Wi-Fi only"
    ],
@@ -632,7 +632,7 @@
    "price": 47.49,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 130,
+   "reviews_count": 132,
    "flag": "Can't decide whether it's 2 or 3 zones",
    "verdict": "The title says 2 zones, but the listing also calls it \"this 3 zone sprinkler timer,\" so you can't be sure what arrives.",
    "reasons": [
@@ -666,6 +666,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-31",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

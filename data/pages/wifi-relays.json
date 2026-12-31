@@ -128,7 +128,7 @@
       "cons": [
         "Sold by a reseller",
         "No power metering",
-        "Gen4 adds Zigbee for about $5 more"
+        "No Zigbee or Matter; the Gen4 models add both"
       ],
       "name": "Shelly 1 Gen3 Relay Switch, WiFi Matter, Dry Contacts, No hub Required",
       "image": "https://m.media-amazon.com/images/I/81tVH2RktPL._SL1500_.jpg",
@@ -136,49 +136,6 @@
       "rating": 4.6,
       "reviews_count": 1606,
       "bought": "50+ bought in past month"
-    },
-    {
-      "asin": "B0H8YW595V",
-      "brand": "Shelly",
-      "model": "1 Gen4 UL",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "channels": "1",
-        "rating": "15 A dry contact",
-        "radios": "Wi-Fi, Zigbee, Matter",
-        "extras": "UL certified"
-      },
-      "features": {
-        "power_meter": false,
-        "dry_contact": true,
-        "matter": true,
-        "multi_channel": false
-      },
-      "verdict": "The UL-certified Shelly 1 Gen4, for installs where certification matters.",
-      "pros": [
-        "UL certified",
-        "Wi-Fi, Zigbee, or Matter",
-        "2K+ bought in the past month"
-      ],
-      "cons": [
-        "Only 36 reviews on this listing",
-        "15 A rather than 16 A",
-        "$27.99"
-      ],
-      "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-      "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-      "price": 27.99,
-      "rating": 4.5,
-      "reviews_count": 63,
-      "bought": "2K+ bought in past month"
     },
     {
       "asin": "B0DZJ1W814",

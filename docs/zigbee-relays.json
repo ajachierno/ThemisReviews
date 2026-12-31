@@ -389,61 +389,6 @@
   },
   {
    "rank": 6,
-   "asin": "B0H8YW595V",
-   "name": "Shelly 1 Gen4 UL, Smart Relay Switch, Wi-Fi, Zigbee, Matter, Dry Contact",
-   "brand": "Shelly",
-   "model": "1 Gen4",
-   "price": 27.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 63,
-   "score": 74,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "2K+ bought in past month",
-   "verdict": "A 15 A dry-contact relay that works on Zigbee, Wi-Fi, or Matter, on Shelly's UL-certified listing.",
-   "pros": [
-    "Dry contacts",
-    "Names Alexa, Google, SmartThings, and Home Assistant",
-    "Sold by Shelly USA, 2K+ bought last month"
-   ],
-   "cons": [
-    "No power metering",
-    "Only 63 reviews on this UL listing",
-    "Neutral requirement isn't stated"
-   ],
-   "specs": {
-    "channels": "1",
-    "rating": "15 A dry contact",
-    "extras": "Wi-Fi + Zigbee + Matter",
-    "neutral": "Not stated in bullets"
-   },
-   "features": {
-    "no_neutral": false,
-    "dry_contact": true,
-    "power_meter": false,
-    "multi_channel": false
-   },
-   "image": "https://m.media-amazon.com/images/I/71F3GYN4yyL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0H8YW595V?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-relays.html#B0H8YW595V"
-  },
-  {
-   "rank": 7,
    "asin": "B0BYNRF8GV",
    "name": "SONOFF ZBMINIL2 Zigbee Smart Light Switch Module, No Neutral, Hub Required, 2 Pack",
    "brand": "SONOFF",
@@ -497,7 +442,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0BYNRF8GV"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "asin": "B0DFLR468J",
    "name": "SONOFF ZBMINIR2 Zigbee 3.0 Smart Relay Switch Module, 4-Pack (Zigbee Hub and Neutral Required)",
    "brand": "SONOFF",
@@ -551,7 +496,7 @@
    "page_url": "https://themisreviews.com/zigbee-relays.html#B0DFLR468J"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0HCZD5HS4",
    "name": "SONOFF MINI ONE MINI-ZB1GS Zigbee Smart Switch 16A Relay",
    "brand": "SONOFF",
@@ -623,7 +568,8 @@
   {
    "date": "2026-12-31",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped Shelly 1 Gen4."
    ]
   },
   {
