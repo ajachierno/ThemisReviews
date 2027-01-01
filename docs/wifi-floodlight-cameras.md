@@ -2,7 +2,7 @@
 
 Wi-Fi security cameras with built-in floodlights for driveways and backyards, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Floodlight cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-floodlight-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-floodlight-cameras.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-floodlight-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Floodlight Camera v2 at $99.98, rated 4.2 stars from 3,173 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Wyze Floodlight Camera v2 at $79.99, rated 4.2 stars from 3,173 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1), $99.98, 4.2 stars (3,173 reviews). Bright, sharp, and records around the clock to a microSD card for free.
+- Best Overall: [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1), $79.99, 4.2 stars (3,173 reviews). Bright, sharp, and records around the clock to a microSD card for free.
 - Best Budget: [Tapo C615F Kit (solar pan-tilt floodlight)](https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1), $97.99, 4.3 stars (757 reviews). No wiring at all: a solar pan-tilt camera with a modest floodlight.
-- Best High-Resolution: [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1), $125.00, 4.2 stars (2,030 reviews). Wyze's Pro adds 2.5K video and three aimable light panels.
+- Best High-Resolution: [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1), $149.98, 4.2 stars (2,030 reviews). Wyze's Pro adds 2.5K video and three aimable light panels.
 
 We pulled the floodlight cameras on Amazon and scored them on rating, review volume, and features: video resolution, light brightness, local storage, and whether recordings need a subscription.
 
@@ -22,15 +22,15 @@ We pulled the floodlight cameras on Amazon and scored them on rating, review vol
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.2 | 3173 | 89 | Best Overall |
-| 2 | [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1) | $125.00 | 4.2 | 2030 | 89 | Best High-Resolution |
+| 1 | [Wyze Floodlight Camera v2](https://www.amazon.com/dp/B0C9W1K5Y8?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.2 | 3173 | 89 | Best Overall |
+| 2 | [Wyze Floodlight Camera Pro](https://www.amazon.com/dp/B0B9TTCVS8?tag=themisreviews-20&linkCode=ll1) | $149.98 | 4.2 | 2030 | 89 | Best High-Resolution |
 | 3 | [Reolink Elite Floodlight Wi-Fi 4K](https://www.amazon.com/dp/B0F7XHV4DZ?tag=themisreviews-20&linkCode=ll1) | $269.99 | 4.1 | 90 | 89 |  |
 | 4 | [Tapo C615F Kit (solar pan-tilt floodlight)](https://www.amazon.com/dp/B0FQ1ZGF98?tag=themisreviews-20&linkCode=ll1) | $97.99 | 4.3 | 757 | 87 | Best Budget |
 | 5 | [Reolink Solar Floodlight Camera](https://www.amazon.com/dp/B0GVSSP9JC?tag=themisreviews-20&linkCode=ll1) | $169.97 | 3.8 | 554 | 79 |  |
 | 6 | [Ring Floodlight Cam 2K](https://www.amazon.com/dp/B0FWFJ5Q2Z?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.6 | 1093 | 78 |  |
 | 7 | [Arlo Wired Floodlight 2K HDR](https://www.amazon.com/dp/B0DB6LX5SW?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 581 | 77 |  |
-| 8 | [eufy Floodlight Camera E30](https://www.amazon.com/dp/B0DDTRM7DJ?tag=themisreviews-20&linkCode=ll1) | $113.99 | 4.4 | 1120 | 76 |  |
-| 9 | [Ring Floodlight Cam Wired Plus](https://www.amazon.com/dp/B08F6GPQQ7?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.7 | 45054 | 72 |  |
+| 8 | [eufy Floodlight Camera E30](https://www.amazon.com/dp/B0DDTRM7DJ?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.4 | 1120 | 76 |  |
+| 9 | [Ring Floodlight Cam Wired Plus](https://www.amazon.com/dp/B08F6GPQQ7?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.7 | 45054 | 72 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 WYZE Floodlight Camera v2, 2K HD Outdoor Security Camera with 2800 Lumens
 
-Price $99.98, 4.2 stars from 3173 Amazon reviews, score 89. 500+ bought in past month.
+Price $79.99, 4.2 stars from 3173 Amazon reviews, score 89. 500+ bought in past month.
 
 Bright, sharp, and records around the clock to a microSD card for free.
 
@@ -50,7 +50,7 @@ Pros:
 
 Cons:
 
-- $99.98
+- $79.99
 - Wyze app only
 - 4.2 stars
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-floodlight-cameras.html#B0C9W1K5Y8
 
 WYZE Floodlight Camera Pro, 2.5K HD Outdoor Security Camera 3000-Lumen LEDs
 
-Price $125.00, 4.2 stars from 2030 Amazon reviews, score 89. 1K+ bought in past month.
+Price $149.98, 4.2 stars from 2030 Amazon reviews, score 89. 1K+ bought in past month.
 
 Wyze's Pro adds 2.5K video and three aimable light panels.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $125.00
+- $149.98
 - 4.2 stars
 - Wyze app only
 
@@ -221,7 +221,7 @@ Review: https://themisreviews.com/wifi-floodlight-cameras.html#B0DB6LX5SW
 
 eufy Security Floodlight Camera E30, 2K, AI Detection & Tracking, Outdoor
 
-Price $113.99, 4.4 stars from 1120 Amazon reviews, score 76. 500+ bought in past month.
+Price $119.99, 4.4 stars from 1120 Amazon reviews, score 76. 500+ bought in past month.
 
 2K with AI detection and tracking from eufy.
 
@@ -234,7 +234,7 @@ Pros:
 Cons:
 
 - Storage terms aren't in the bullets
-- $113.99
+- $119.99
 - 2,000 lumens
 
 Specs: video: 2K, AI tracking; light: 2,000 lumens; storage: Not stated in bullets; power: Hardwired
@@ -246,7 +246,7 @@ Review: https://themisreviews.com/wifi-floodlight-cameras.html#B0DDTRM7DJ
 
 Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White
 
-Price $79.99, 4.7 stars from 45054 Amazon reviews, score 72. 10K+ bought in past month.
+Price $179.99, 4.7 stars from 45054 Amazon reviews, score 72. 10K+ bought in past month.
 
 The most-reviewed floodlight camera, deeply tied into Alexa.
 
@@ -285,6 +285,7 @@ It depends on the brand. Ring and Arlo keep recorded video behind a plan; eufy, 
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

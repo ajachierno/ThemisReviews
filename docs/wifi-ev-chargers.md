@@ -2,7 +2,7 @@
 
 Wi-Fi home EV chargers with scheduling and charging history, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: EV chargers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-ev-chargers.html  
 Data (JSON): https://themisreviews.com/wifi-ev-chargers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-ev-chargers.csv
 
 ## Quick answer
 
-Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 285 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the IYILO 48 A hardwired at $339.97, rated 4.6 stars from 285 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [IYILO 48 A hardwired](https://www.amazon.com/dp/B0FP886BVQ?tag=themisreviews-20&linkCode=ll1), $339.97, 4.6 stars (285 reviews). 48 A with power sharing, so two chargers can run on one breaker.
 - Best Budget: [AIMILER 32 A Wi-Fi charger](https://www.amazon.com/dp/B0CG8D445Q?tag=themisreviews-20&linkCode=ll1), $229.99, 4.6 stars (1,414 reviews). A cheap plug-in charger with app scheduling and a touch screen.

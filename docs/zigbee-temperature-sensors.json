@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 1,023 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the SONOFF SNZB-02DR2 AirGuard TH at $14.90, rated 4.5 stars from 1,024 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "SONOFF SNZB-02DR2 AirGuard TH",
     "price": 14.9,
     "rating": 4.5,
-    "reviews_count": 1023,
+    "reviews_count": 1024,
     "reason": "A big, readable display with daily highs and lows, and it can show a second room's sensor too.",
     "amazon_url": "https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "SONOFF SNZB-02D",
     "price": 15.9,
     "rating": 4.3,
-    "reviews_count": 3725,
+    "reviews_count": 3730,
     "reason": "An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.",
     "amazon_url": "https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,7 +73,7 @@
    "asin": "B0G56QWSSZ",
    "name": "SONOFF SNZB-02DR2 AirGuard TH",
    "price": 14.9,
-   "why": "Highest score on the page (96): 4.5 stars from 1,023 reviews, $14.90.",
+   "why": "Highest score on the page (96): 4.5 stars from 1,024 reviews, $14.90.",
    "amazon_url": "https://www.amazon.com/dp/B0G56QWSSZ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -81,7 +81,7 @@
    "asin": "B0BYZP8NK2",
    "name": "SONOFF SNZB-02D",
    "price": 15.9,
-   "why": "Highest score (89) among the cheapest third of picks (up to $17.99 each): 4.3 stars from 3,725 reviews, $15.90.",
+   "why": "Highest score (89) among the cheapest third of picks (up to $17.99 each): 4.3 stars from 3,730 reviews, $15.90.",
    "amazon_url": "https://www.amazon.com/dp/B0BYZP8NK2?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -96,7 +96,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 1023,
+   "reviews_count": 1024,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -114,7 +114,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A big, readable display with daily highs and lows, and it can show a second room's sensor too.",
    "pros": [
     "3.6 in. display, readable from across a room",
@@ -124,7 +124,7 @@
    ],
    "cons": [
     "Bigger than a mini sensor",
-    "Only 1,023 reviews",
+    "Only 1,024 reviews",
     "Needs a Zigbee hub"
    ],
    "specs": {
@@ -207,7 +207,7 @@
    "price": 15.9,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 3725,
+   "reviews_count": 3730,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -226,12 +226,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "An all-rounder: cheap, accurate, easy to read, and it pairs with any Zigbee 3.0 hub.",
    "pros": [
     "±0.4°F and ±2% RH stated accuracy",
     "LCD display",
-    "3,725 reviews at 4.3 stars",
+    "3,730 reviews at 4.3 stars",
     "$15.90"
    ],
    "cons": [
@@ -502,7 +502,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "500+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A climate display with three programmable buttons that works over Zigbee or Matter over Thread.",
    "pros": [
     "Zigbee or Thread, Matter compatible",
@@ -686,6 +686,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

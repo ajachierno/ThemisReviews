@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "In-wall outlets",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Tapo P210M at $25.99, rated 4.4 stars from 472 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Tapo P210M at $25.99, rated 4.4 stars from 473 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,19 +43,19 @@
     "name": "Tapo P210M",
     "price": 25.99,
     "rating": 4.4,
-    "reviews_count": 472,
+    "reviews_count": 473,
     "reason": "Energy monitoring and Matter in an in-wall outlet for $25.99.",
     "amazon_url": "https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0C741MSY2",
-    "name": "TOPELER Smart wall outlet",
-    "price": 13.99,
-    "rating": 4.3,
-    "reviews_count": 286,
-    "reason": "One of the cheapest two-socket smart outlets here, and tamper resistant.",
-    "amazon_url": "https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B094YN5VZH",
+    "name": "Amazon Basics Smart In-Wall Outlet",
+    "price": 12.54,
+    "rating": 4.4,
+    "reviews_count": 1450,
+    "reason": "Amazon's own in-wall outlet. It works with Alexa and nothing else.",
+    "amazon_url": "https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best With Energy Monitoring",
@@ -86,16 +86,16 @@
    "asin": "B0DLLQR3K7",
    "name": "Tapo P210M",
    "price": 25.99,
-   "why": "Highest score on the page (90): 4.4 stars from 472 reviews, $25.99.",
+   "why": "Highest score on the page (90): 4.4 stars from 473 reviews, $25.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0C741MSY2",
-   "name": "TOPELER Smart wall outlet",
-   "price": 13.99,
-   "why": "Highest score (75) among the cheapest third of picks (up to $15.00 each): 4.3 stars from 286 reviews, $13.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B094YN5VZH",
+   "name": "Amazon Basics Smart In-Wall Outlet",
+   "price": 12.54,
+   "why": "Highest score (76) among the cheapest third of picks (up to $13.99 each): 4.4 stars from 1,450 reviews, $12.54.",
+   "amazon_url": "https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best With Energy Monitoring",
@@ -125,7 +125,7 @@
    "price": 25.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 472,
+   "reviews_count": 473,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -154,7 +154,7 @@
    ],
    "cons": [
     "Neutral required",
-    "Only 472 reviews",
+    "Only 473 reviews",
     "4.4 stars"
    ],
    "specs": {
@@ -168,7 +168,7 @@
     "big_platforms": true,
     "usb": false
    },
-   "image": "https://m.media-amazon.com/images/I/61PHxUzYs9L._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/715drB8wokL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-outlets.html#B0DLLQR3K7"
   },
@@ -383,12 +383,14 @@
    "name": "Amazon Basics Smart In-Wall Outlet, Wi-Fi, 15 A, 2 Individually Controlled Outlets, Works with Alexa",
    "brand": "Amazon Basics",
    "model": "Smart In-Wall Outlet",
-   "price": 22.43,
+   "price": 12.54,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 1450,
    "score": 76,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa"
    ],
@@ -401,7 +403,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "Amazon's own in-wall outlet. It works with Alexa and nothing else.",
    "pros": [
-    "$22.43",
+    "$12.54",
     "Guided install video",
     "4.4 stars from 1,450 reviews"
    ],
@@ -436,9 +438,7 @@
    "rating": 4.3,
    "reviews_count": 286,
    "score": 75,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home",
@@ -594,6 +594,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "New Best Budget: Amazon Basics Smart In-Wall Outlet.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,14 +33,14 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Tapo S515 at $19.99, rated 4.4 stars from 648 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Tapo S515 at $16.99, rated 4.4 stars from 648 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DKHCF53T",
     "name": "Tapo S515",
-    "price": 19.99,
+    "price": 16.99,
     "rating": 4.4,
     "reviews_count": 648,
     "reason": "The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.",
@@ -71,8 +71,8 @@
    "label": "Best Overall",
    "asin": "B0DKHCF53T",
    "name": "Tapo S515",
-   "price": 19.99,
-   "why": "Highest score on the page (88): 4.4 stars from 648 reviews, $19.99.",
+   "price": 16.99,
+   "why": "Highest score on the page (88): 4.4 stars from 648 reviews, $16.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -80,7 +80,7 @@
    "asin": "B0C2B6RSDX",
    "name": "Tapo S505",
    "price": 14.39,
-   "why": "Highest score (71) among the cheapest third of picks (up to $19.99 each): 4.6 stars from 639 reviews, $14.39.",
+   "why": "Highest score (71) among the cheapest third of picks (up to $16.99 each): 4.6 stars from 639 reviews, $14.39.",
    "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -92,7 +92,7 @@
    "name": "Tapo Smart Switch, S515, Single-Pole/3-Way/4-Way, Matter Compatible",
    "brand": "Tapo",
    "model": "S515",
-   "price": 19.99,
+   "price": 16.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 648,
@@ -115,7 +115,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.",
    "pros": [
     "Works single-pole, 3-way, or 4-way",
@@ -140,7 +140,7 @@
     "no_neutral": false,
     "energy_monitoring": true
    },
-   "image": "https://m.media-amazon.com/images/I/6172ICKagjL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71OdfcXtc+L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-switches.html#B0DKHCF53T"
   },
@@ -262,7 +262,7 @@
    "name": "Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire",
    "brand": "Kasa",
    "model": "KS205",
-   "price": 21.54,
+   "price": 21.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1241,
@@ -365,7 +365,7 @@
     "no_neutral": false,
     "energy_monitoring": false
    },
-   "image": "https://m.media-amazon.com/images/I/6108Lynye6L._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71HS8PvT4hL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-switches.html#B0C2B6RSDX"
   },
@@ -710,6 +710,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

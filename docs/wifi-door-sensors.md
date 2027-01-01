@@ -2,7 +2,7 @@
 
 No-hub contact sensors that connect straight to your router.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Door and window sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-door-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-door-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-door-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 315 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Xinji Wi-Fi + Bluetooth door sensor at $11.99, rated 4.0 stars from 315 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Xinji Wi-Fi + Bluetooth door sensor](https://www.amazon.com/dp/B0BPXVQ359?tag=themisreviews-20&linkCode=ll1), $11.99, 4.0 stars (315 reviews). The same idea with Bluetooth added for easier pairing, and a history log of every open and close.
-- Built-in Alarm: [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (1,092 reviews). The best-reviewed Wi-Fi door alarm here: a sensor that sounds on its own and sends Tuya app alerts, with three alarm or chime modes.
+- Built-in Alarm: [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1), $26.99, 4.4 stars (1,092 reviews). The best-reviewed Wi-Fi door alarm here: a sensor that sounds on its own and sends Tuya app alerts, with three alarm or chime modes.
 
 We pulled the Wi-Fi door and window sensors selling on Amazon and scored them on rating, review volume, and features. Wi-Fi sensors need no hub, but they use more battery, and almost all of them run on the cloud-based Smart Life (Tuya) app.
 
@@ -25,7 +25,7 @@ We pulled the Wi-Fi door and window sensors selling on Amazon and scored them on
 | 2 | [Xinji Wi-Fi door sensor](https://www.amazon.com/dp/B0DG2HF6R6?tag=themisreviews-20&linkCode=ll1) | $11.98 | 3.9 | 317 | 78 |  |
 | 3 | [Gaoducash Wi-Fi door sensor (4-pack)](https://www.amazon.com/dp/B0BKT1RBW4?tag=themisreviews-20&linkCode=ll1) | $32.47 | 3.9 | 298 | 78 |  |
 | 4 | [Gaoducash Wi-Fi door sensor](https://www.amazon.com/dp/B0CLTSX9DC?tag=themisreviews-20&linkCode=ll1) | $12.99 | 3.8 | 278 | 77 |  |
-| 5 | [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 1092 | 76 | Built-in Alarm |
+| 5 | [TECKNET Wi-Fi door alarm sensor and chime](https://www.amazon.com/dp/B0H4TX9FZM?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.4 | 1092 | 76 | Built-in Alarm |
 | 6 | [KINGWANT Wi-Fi door chime with sensor](https://www.amazon.com/dp/B0GPW2KHRX?tag=themisreviews-20&linkCode=ll1) | $29.98 | 4.4 | 936 | 76 |  |
 | 7 | [Gaoducash Wi-Fi door sensor (2-pack)](https://www.amazon.com/dp/B0B76PR3X8?tag=themisreviews-20&linkCode=ll1) | $20.74 | 4.1 | 67 | 73 |  |
 | 8 | [SONOFF DW2 Wi-Fi](https://www.amazon.com/dp/B08P41B5JH?tag=themisreviews-20&linkCode=ll1) | $12.90 | 3.8 | 171 | 63 |  |
@@ -146,7 +146,7 @@ Review: https://themisreviews.com/wifi-door-sensors.html#B0CLTSX9DC
 
 TECKNET 2.4G WiFi Wireless Window Door Alarm Sensor & Chime with App
 
-Price $24.99, 4.4 stars from 1092 Amazon reviews, score 76. 300+ bought in past month.
+Price $26.99, 4.4 stars from 1092 Amazon reviews, score 76. 300+ bought in past month.
 
 The best-reviewed Wi-Fi door alarm here: a sensor that sounds on its own and sends Tuya app alerts, with three alarm or chime modes.
 
@@ -318,6 +318,7 @@ They can trigger alerts and sirens through your smart home system, but they aren
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-25: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Key fob remote relays rated for 240 V pumps and motors, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: 433 MHz RF; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: 433 MHz RF; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/rf-240v-relays.html  
 Data (JSON): https://themisreviews.com/rf-240v-relays.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/rf-240v-relays.csv
 
 ## Quick answer
 
-Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,422 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the DieseRC 433 MHz 30 A Remote Relay, 2 remotes at $15.99, rated 4.5 stars from 2,423 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,422 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
+- Best Overall: [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1), $15.99, 4.5 stars (2,423 reviews). A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 - Best Budget: [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1), $12.99, 4.5 stars (38 reviews). A 30 A relay that learns several remotes, with the longest listed range of the three.
 - Best Outdoor: [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1), $19.99, 4.2 stars (541 reviews). The same 30 A DieseRC relay in an IP65 box for pumps, sprayers and other gear outside.
 
@@ -22,7 +22,7 @@ We pulled the 433 MHz remote relay kits on Amazon whose listings give a 240 V ra
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2422 | 87 | Best Overall |
+| 1 | [DieseRC 433 MHz 30 A Remote Relay, 2 remotes](https://www.amazon.com/dp/B098RSF6X3?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.5 | 2423 | 87 | Best Overall |
 | 2 | [DieseRC IP65 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0DB72LJNK?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 541 | 84 | Best Outdoor |
 | 3 | [VONVOFF 433 MHz 30 A Remote Relay](https://www.amazon.com/dp/B0D2L9BDSX?tag=themisreviews-20&linkCode=ll1) | $12.99 | 4.5 | 38 | 69 | Best Budget |
 
@@ -32,7 +32,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 DieseRC 433MHz Wireless Remote Control Switch, AC 110-240V 30A Relay Receiver with 2 Transmitters for Water Pumps and Appliances
 
-Price $15.99, 4.5 stars from 2422 Amazon reviews, score 87.
+Price $15.99, 4.5 stars from 2423 Amazon reviews, score 87.
 
 A 30 A relay box and two key fobs for switching a pump or other heavy load from up to about 50 m away.
 
@@ -127,6 +127,7 @@ Only through an RF bridge that learns 433 MHz codes, such as a SONOFF RF Bridge 
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

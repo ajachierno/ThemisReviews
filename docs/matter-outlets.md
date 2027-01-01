@@ -2,7 +2,7 @@
 
 In-wall outlets that work with every major smart home platform.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Matter; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Matter; product type: In-wall outlets. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-outlets.html  
 Data (JSON): https://themisreviews.com/matter-outlets.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-outlets.csv
 
 ## Quick answer
 
-Our top pick is the Eve Energy Outlet at $54.95, rated 4.1 stars from 185 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Eve Energy Outlet at $54.95, rated 4.1 stars from 185 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Eve Energy Outlet](https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1), $54.95, 4.1 stars (185 reviews). A Thread outlet with a power meter that extends your Thread network.
 
@@ -21,7 +21,7 @@ Matter in-wall outlets are new, so this list is short. We scored the ones on Ama
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Eve Energy Outlet](https://www.amazon.com/dp/B0CT62FC6W?tag=themisreviews-20&linkCode=ll1) | $54.95 | 4.1 | 185 | 91 | Best Overall |
-| 2 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 472 | 87 |  |
+| 2 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 473 | 87 |  |
 | 3 | [Legrand Radiant Wi-Fi Matter outlet](https://www.amazon.com/dp/B0CLVR6GSH?tag=themisreviews-20&linkCode=ll1) | $28.35 | 4.0 | 63 | 60 |  |
 | 4 | [JUNLIT Matter in-wall outlet (4-pack)](https://www.amazon.com/dp/B0CPLKGMQ3?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.1 | 22 | 55 |  |
 
@@ -58,7 +58,7 @@ Review: https://themisreviews.com/matter-outlets.html#B0CT62FC6W
 
 Tapo Smart Plug, Wi-Fi in-Wall Outlet, P210M, Matter Compatible
 
-Price $25.99, 4.4 stars from 472 Amazon reviews, score 87. 1K+ bought in past month.
+Price $25.99, 4.4 stars from 473 Amazon reviews, score 87. 1K+ bought in past month.
 
 The best value Matter outlet, with energy monitoring.
 
@@ -151,6 +151,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

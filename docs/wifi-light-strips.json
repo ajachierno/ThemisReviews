@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Light strips",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $104.99, rated 4.4 stars from 674 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Govee Strip Light 2 Pro (RGBWWIC) at $104.99, rated 4.4 stars from 676 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Govee Strip Light 2 Pro (RGBWWIC)",
     "price": 104.99,
     "rating": 4.4,
-    "reviews_count": 674,
+    "reviews_count": 676,
     "reason": "The best-looking strip here: real white LEDs plus multicolor effects, on Matter.",
     "amazon_url": "https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,9 +51,9 @@
     "label": "Best Budget",
     "asin": "B08NP8WRJ9",
     "name": "DAYBETTER 100 ft Tuya Wi-Fi strip",
-    "price": 18.99,
+    "price": 13.99,
     "rating": 4.3,
-    "reviews_count": 25425,
+    "reviews_count": 25446,
     "reason": "The Tuya version, so it joins a Smart Life setup and Home Assistant's Tuya integration.",
     "amazon_url": "https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1"
    },
@@ -71,9 +71,9 @@
     "label": "Best Premium",
     "asin": "B09VBZC2CX",
     "name": "Govee RGBIC 100 ft (2 x 50 ft)",
-    "price": 44.99,
+    "price": 59.99,
     "rating": 4.4,
-    "reviews_count": 7792,
+    "reviews_count": 7869,
     "reason": "Multicolor RGBIC effects across 100 ft, split into two reels for two rooms or a big ceiling.",
     "amazon_url": "https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,15 +86,15 @@
    "asin": "B0D7MKV1CK",
    "name": "Govee Strip Light 2 Pro (RGBWWIC)",
    "price": 104.99,
-   "why": "Highest score on the page (90): 4.4 stars from 674 reviews, $104.99.",
+   "why": "Highest score on the page (90): 4.4 stars from 676 reviews, $104.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D7MKV1CK?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B08NP8WRJ9",
    "name": "DAYBETTER 100 ft Tuya Wi-Fi strip",
-   "price": 18.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $19.99 each): 4.3 stars from 25,425 reviews, $18.99.",
+   "price": 13.99,
+   "why": "Highest score (80) among the cheapest third of picks (up to $19.99 each): 4.3 stars from 25,446 reviews, $13.99.",
    "amazon_url": "https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -109,8 +109,8 @@
    "label": "Best Premium",
    "asin": "B09VBZC2CX",
    "name": "Govee RGBIC 100 ft (2 x 50 ft)",
-   "price": 44.99,
-   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 7,792 reviews, $44.99.",
+   "price": 59.99,
+   "why": "Highest score (88) among the priciest third of picks: 4.4 stars from 7,869 reviews, $59.99.",
    "amazon_url": "https://www.amazon.com/dp/B09VBZC2CX?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 104.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 674,
+   "reviews_count": 676,
    "score": 90,
    "awards": [
     "Best Overall"
@@ -154,7 +154,7 @@
    ],
    "cons": [
     "$104.99",
-    "Only 674 reviews",
+    "Only 676 reviews",
     "16.4 ft"
    ],
    "specs": {
@@ -179,10 +179,10 @@
    "name": "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
    "brand": "Govee",
    "model": "RGBIC 100 ft (2 x 50 ft)",
-   "price": 44.99,
+   "price": 59.99,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 7792,
+   "reviews_count": 7869,
    "score": 88,
    "awards": [
     "Best Premium"
@@ -206,7 +206,7 @@
     "10K+ bought in the past month"
    ],
    "cons": [
-    "$44.99",
+    "$59.99",
     "Mixed-RGB white",
     "4.4 stars"
    ],
@@ -337,10 +337,10 @@
    "name": "DAYBETTER Smart Wi-Fi LED Strip Lights 100 ft, Tuya App, Alexa and Google Assistant",
    "brand": "DAYBETTER",
    "model": "100 ft Tuya Wi-Fi strip",
-   "price": 18.99,
+   "price": 13.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 25425,
+   "reviews_count": 25446,
    "score": 80,
    "awards": [
     "Best Budget"
@@ -356,7 +356,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "6K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "The Tuya version, so it joins a Smart Life setup and Home Assistant's Tuya integration.",
    "pros": [
     "Tuya / Smart Life app",
@@ -380,7 +380,7 @@
     "white": false,
     "long": true
    },
-   "image": "https://m.media-amazon.com/images/I/7130OJGDStL._AC_SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71uBnUCDjyL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B08NP8WRJ9?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-light-strips.html#B08NP8WRJ9"
   },
@@ -443,7 +443,7 @@
    "price": 18.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 8515,
+   "reviews_count": 8514,
    "score": 80,
    "awards": [],
    "works_with": [
@@ -603,6 +603,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

@@ -2,7 +2,7 @@
 
 Thread motion sensors that work through Matter with every major smart home system, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Thread; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/thread-motion-sensors.html  
 Data (JSON): https://themisreviews.com/thread-motion-sensors.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/thread-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.5 stars from 38 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SONOFF SNZT-03P at $24.90, rated 4.5 stars from 38 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SONOFF SNZT-03P](https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1), $24.90, 4.5 stars (38 reviews). A low-cost PIR sensor that can join over Zigbee or Matter over Thread.
 - Best Budget: [THIRDREALITY Smart Night Light-T](https://www.amazon.com/dp/B0GS5F4V6R?tag=themisreviews-20&linkCode=ll1), $21.99, 3.6 stars (59 reviews). A night light that also works as a motion sensor and Thread repeater.
-- Best Presence Sensor: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,167 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
+- Best Presence Sensor: [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,171 reviews). Knows you're still in the room, not just that you walked in, without a power cord.
 
 We pulled the motion sensors on Amazon whose listings name Thread and scored them on rating, review volume, and features.
 
@@ -22,7 +22,7 @@ We pulled the motion sensors on Amazon whose listings name Thread and scored the
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1167 | 84 | Best Presence Sensor |
+| 1 | [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1171 | 84 | Best Presence Sensor |
 | 2 | [Eve Motion (Matter)](https://www.amazon.com/dp/B0BZT5W3V5?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.6 | 369 | 80 |  |
 | 3 | [meross MS605](https://www.amazon.com/dp/B0G8HN5THR?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.5 | 33 | 80 |  |
 | 4 | [SONOFF SNZT-03P](https://www.amazon.com/dp/B0HMQYTH7D?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.5 | 38 | 78 | Best Overall |
@@ -37,7 +37,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $49.99, 3.8 stars from 1167 Amazon reviews, score 84. 2K+ bought in past month.
+Price $49.99, 3.8 stars from 1171 Amazon reviews, score 84. 1K+ bought in past month.
 
 Knows you're still in the room, not just that you walked in, without a power cord.
 
@@ -172,7 +172,7 @@ Review: https://themisreviews.com/thread-motion-sensors.html#B0CT8W9NRB
 
 THIRDREALITY Smart Night Light-T, Matter over Thread, RGB Night Light with Motion and Illumination Sensor
 
-Price $21.99, 3.6 stars from 59 Amazon reviews, score 72. 300+ bought in past month.
+Price $21.99, 3.6 stars from 59 Amazon reviews, score 72. 200+ bought in past month.
 
 A night light that also works as a motion sensor and Thread repeater.
 
@@ -269,6 +269,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

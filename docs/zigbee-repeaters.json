@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Range extenders",
- "data_captured": "2026-12-31",
- "updated": "2026-12-29",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 190 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Aeotec Range Extender Zi at $29.49, rated 4.5 stars from 190 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -53,7 +53,7 @@
     "name": "THIRDREALITY Zigbee Smart Plug (power monitoring)",
     "price": 11.69,
     "rating": 4.4,
-    "reviews_count": 283,
+    "reviews_count": 282,
     "reason": "Repeat the mesh and switch a lamp, with energy tracking, for $11.69.",
     "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "THIRDREALITY Smart Plug Gen3",
     "price": 13.49,
     "rating": 4.4,
-    "reviews_count": 93,
+    "reviews_count": 94,
     "reason": "The newer plug, with an enhanced radio for repeating.",
     "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,7 +84,7 @@
    "asin": "B0BPY2KRHH",
    "name": "THIRDREALITY Zigbee Smart Plug (power monitoring)",
    "price": 11.69,
-   "why": "Highest score (87) among the cheapest third of picks (up to $13.49 each): 4.4 stars from 283 reviews, $11.69.",
+   "why": "Highest score (87) among the cheapest third of picks (up to $13.49 each): 4.4 stars from 282 reviews, $11.69.",
    "amazon_url": "https://www.amazon.com/dp/B0BPY2KRHH?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0G4VZB6NC",
    "name": "THIRDREALITY Smart Plug Gen3",
    "price": 13.49,
-   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 93 reviews, $13.49.",
+   "why": "Highest score of the picks that fit this award (86): 4.4 stars from 94 reviews, $13.49.",
    "amazon_url": "https://www.amazon.com/dp/B0G4VZB6NC?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The simplest fix for Zigbee dead spots.",
    "pros": [
     "Purpose-built repeater",
@@ -161,7 +161,7 @@
    "price": 11.69,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 283,
+   "reviews_count": 282,
    "score": 87,
    "awards": [
     "Best Budget"
@@ -179,7 +179,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "700+ bought in past month",
+   "bought_last_month": "600+ bought in past month",
    "verdict": "Repeat the mesh and switch a lamp, with energy tracking, for $11.69.",
    "pros": [
     "$11.69",
@@ -187,7 +187,7 @@
     "Doesn't block the second outlet"
    ],
    "cons": [
-    "Only 283 reviews",
+    "Only 282 reviews",
     "4.4 stars",
     "Not a dedicated repeater"
    ],
@@ -215,7 +215,7 @@
    "price": 13.49,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 93,
+   "reviews_count": 94,
    "score": 86,
    "awards": [
     "Best Multi-Use"
@@ -375,6 +375,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-29",
    "notes": [

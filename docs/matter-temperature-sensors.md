@@ -87,7 +87,7 @@ Review: https://themisreviews.com/matter-temperature-sensors.html#B0D81BVH6P
 
 Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control
 
-Price $39.99, 3.8 stars from 153 Amazon reviews, score 82. 500+ bought in past month.
+Price $39.99, 3.8 stars from 153 Amazon reviews, score 82. 400+ bought in past month.
 
 A sensor and scene remote in one, on Thread or Zigbee.
 

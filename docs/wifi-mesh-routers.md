@@ -2,7 +2,7 @@
 
 Mesh routers that keep dozens of smart devices online, ranked from live Amazon data.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Mesh Wi-Fi routers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Mesh Wi-Fi routers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-mesh-routers.html  
 Data (JSON): https://themisreviews.com/wifi-mesh-routers.json  
@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-mesh-routers.csv
 
 ## Quick answer
 
-Our top pick is the eero 7 (2-pack) at $229.99, rated 4.4 stars from 2,427 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the eero 7 (2-pack) at $229.99, rated 4.4 stars from 2,427 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1), $229.99, 4.4 stars (2,427 reviews). Wi-Fi 7 from eero for multi-gig internet plans.
-- Best Wi-Fi 7: [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1), $468.99, 4.3 stars (2,538 reviews). The most capable mesh here, with a 10G WAN and four 2.5G ports.
-- Best High-End: [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1), $289.99, 4.3 stars (2,483 reviews). Affordable Wi-Fi 7 with 2.5G Ethernet backhaul.
+- Best Wi-Fi 7: [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1), $473.33, 4.3 stars (2,538 reviews). The most capable mesh here, with a 10G WAN and four 2.5G ports.
+- Best High-End: [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1), $289.99, 4.3 stars (2,529 reviews). Affordable Wi-Fi 7 with 2.5G Ethernet backhaul.
 
 We pulled the best-selling mesh Wi-Fi systems on Amazon and scored them on rating, review volume, and features: Wi-Fi 6 or 7, coverage, and a built-in smart home hub.
 
@@ -23,14 +23,14 @@ We pulled the best-selling mesh Wi-Fi systems on Amazon and scored them on ratin
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [eero 7 (2-pack)](https://www.amazon.com/dp/B0D9555PBN?tag=themisreviews-20&linkCode=ll1) | $229.99 | 4.4 | 2427 | 86 | Best Overall |
-| 2 | [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1) | $468.99 | 4.3 | 2538 | 85 | Best Wi-Fi 7 |
-| 3 | [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.3 | 2483 | 85 | Best High-End |
+| 2 | [TP-Link Deco 7 Pro BE10000 (3-pack)](https://www.amazon.com/dp/B0CN8QLS4K?tag=themisreviews-20&linkCode=ll1) | $473.33 | 4.3 | 2538 | 85 | Best Wi-Fi 7 |
+| 3 | [TP-Link Deco 7 BE5000](https://www.amazon.com/dp/B0DKVDZXSN?tag=themisreviews-20&linkCode=ll1) | $289.99 | 4.3 | 2529 | 85 | Best High-End |
 | 4 | [eero 6 (1-pack)](https://www.amazon.com/dp/B085VM9ZDD?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 29691 | 78 |  |
 | 5 | [eero 6+ (3-pack)](https://www.amazon.com/dp/B08ZK2BHP2?tag=themisreviews-20&linkCode=ll1) | $299.99 | 4.4 | 10678 | 78 |  |
 | 6 | [TP-Link Deco S4 (2-pack)](https://www.amazon.com/dp/B08B3QNN9P?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.5 | 29703 | 70 |  |
 | 7 | [TP-Link Deco X55 (3-pack)](https://www.amazon.com/dp/B09PRB1MZM?tag=themisreviews-20&linkCode=ll1) | $199.99 | 4.4 | 17551 | 70 |  |
 | 8 | [TP-Link Deco X55 (1-pack)](https://www.amazon.com/dp/B09VJ5CSD6?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.4 | 17551 | 70 |  |
-| 9 | [TP-Link Deco XE75 (3-pack)](https://www.amazon.com/dp/B0B88T5RDY?tag=themisreviews-20&linkCode=ll1) | $249.99 | 4.4 | 7973 | 70 |  |
+| 9 | [TP-Link Deco XE75 (3-pack)](https://www.amazon.com/dp/B0B88T5RDY?tag=themisreviews-20&linkCode=ll1) | $283.13 | 4.4 | 7973 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -38,7 +38,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Amazon eero 7 dual-band mesh Wi-Fi 7 router (newest model) - Supports internet plans up to 2.5 Gbps, Coverage up to 4,000 sq. ft., 2-pack
 
-Price $229.99, 4.4 stars from 2427 Amazon reviews, score 86. 3K+ bought in past month.
+Price $229.99, 4.4 stars from 2427 Amazon reviews, score 86. 2K+ bought in past month.
 
 Wi-Fi 7 from eero for multi-gig internet plans.
 
@@ -63,7 +63,7 @@ Review: https://themisreviews.com/wifi-mesh-routers.html#B0D9555PBN
 
 Deco 7 Pro Tri-Band WiFi 7 BE10000 Whole Home Mesh System 6-Stream 10 Gbps
 
-Price $468.99, 4.3 stars from 2538 Amazon reviews, score 85. 6K+ bought in past month.
+Price $473.33, 4.3 stars from 2538 Amazon reviews, score 85. 6K+ bought in past month.
 
 The most capable mesh here, with a 10G WAN and four 2.5G ports.
 
@@ -75,7 +75,7 @@ Pros:
 
 Cons:
 
-- $468.99
+- $473.33
 - 4.3 stars
 - No smart home hub
 
@@ -88,7 +88,7 @@ Review: https://themisreviews.com/wifi-mesh-routers.html#B0CN8QLS4K
 
 Deco 7 Dual-Band BE5000 WiFi 7 Mesh Wi-Fi System 4-Stream 5 Gbps, 240 Mhz
 
-Price $289.99, 4.3 stars from 2483 Amazon reviews, score 85. 3K+ bought in past month.
+Price $289.99, 4.3 stars from 2529 Amazon reviews, score 85. 2K+ bought in past month.
 
 Affordable Wi-Fi 7 with 2.5G Ethernet backhaul.
 
@@ -244,7 +244,7 @@ Review: https://themisreviews.com/wifi-mesh-routers.html#B09VJ5CSD6
 
 TP-Link Deco XE75 AXE5400 Tri-Band WiFi 6E System, 3-Pack
 
-Price $249.99, 4.4 stars from 7973 Amazon reviews, score 70. 5K+ bought in past month.
+Price $283.13, 4.4 stars from 7973 Amazon reviews, score 70. 5K+ bought in past month.
 
 Wi-Fi 6E with a 6 GHz backhaul for big homes.
 
@@ -258,7 +258,7 @@ Pros:
 
 Cons:
 
-- $249.99
+- $283.13
 - Sold by a reseller
 - No smart home hub
 
@@ -283,6 +283,7 @@ Some can. eero 6 and later models include a Thread border router and a Zigbee hu
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

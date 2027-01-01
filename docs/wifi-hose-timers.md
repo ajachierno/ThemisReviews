@@ -2,7 +2,7 @@
 
 Wi-Fi and app-controlled garden hose timers, ranked from live Amazon data.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Sprinklers and timers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-hose-timers.html  
 Data (JSON): https://themisreviews.com/wifi-hose-timers.json  
@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-hose-timers.csv
 
 ## Quick answer
 
-Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 69 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the RAINPOINT 2-zone with flow meter (HWG023 gateway) at $95.99, rated 4.9 stars from 69 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1), $95.99, 4.9 stars (69 reviews). Two zones with a built-in flow meter, so you see exactly how much water each zone uses.
 - Best Budget: [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1), $59.99, 4.3 stars (161 reviews). A weather-smart hose timer with brass fittings and long gateway range.
 - Best Water Tracking: [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1), $89.99, 4.3 stars (955 reviews). A two-zone RainPoint timer with the Wi-Fi hub in the box and a flow meter for water-use reports.
-- Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $79.73, 4.0 stars (1,957 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
+- Best Multi-Zone: [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1), $72.98, 4.0 stars (1,957 reviews). Four outlets from one faucet, with weather-based watering from Orbit.
 - Skip: OlsenXF "2 Zone" Wi-Fi timer. The title says 2 zones, but the listing also calls it "this 3 zone sprinkler timer," so you can't be sure what arrives.
 
 We pulled the smart hose and faucet timers selling on Amazon and scored them on rating, review volume, and features: Wi-Fi gateways, multiple zones, and brass fittings.
@@ -27,7 +27,7 @@ We pulled the smart hose and faucet timers selling on Amazon and scored them on 
 | 1 | [RAINPOINT 2-zone with flow meter (HWG023 gateway)](https://www.amazon.com/dp/B0HDS4CTKS?tag=themisreviews-20&linkCode=ll1) | $95.99 | 4.9 | 69 | 97 | Best Overall |
 | 2 | [RAINPOINT 2-zone Wi-Fi timer with hub](https://www.amazon.com/dp/B09PNND4ZQ?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.3 | 955 | 89 | Best Water Tracking |
 | 3 | [GoveeLife H5901 with gateway](https://www.amazon.com/dp/B0H11D2TS9?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.3 | 161 | 81 | Best Budget |
-| 4 | [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1) | $79.73 | 4.0 | 1957 | 80 | Best Multi-Zone |
+| 4 | [Orbit B-hyve XD 4-port](https://www.amazon.com/dp/B0B1QWVQPY?tag=themisreviews-20&linkCode=ll1) | $72.98 | 4.0 | 1957 | 80 | Best Multi-Zone |
 | 5 | [RAINPOINT Wi-Fi hose timer (1 zone)](https://www.amazon.com/dp/B0D3PVJMX8?tag=themisreviews-20&linkCode=ll1) | $73.99 | 4.1 | 225 | 79 |  |
 | 6 | [Orbit B-hyve XD 1-port](https://www.amazon.com/dp/B09YFWNH9Y?tag=themisreviews-20&linkCode=ll1) | $36.98 | 4.4 | 229 | 77 |  |
 | 7 | [Rachio Smart Hose Timer (1 valve + hub)](https://www.amazon.com/dp/B0BWXZWJ1C?tag=themisreviews-20&linkCode=ll1) | $99.98 | 4.0 | 1729 | 74 |  |
@@ -120,7 +120,7 @@ Review: https://themisreviews.com/wifi-hose-timers.html#B0H11D2TS9
 
 Orbit B-hyve XD 4-Port Smart Hose Watering Timer - 24634
 
-Price $79.73, 4.0 stars from 1957 Amazon reviews, score 80. 200+ bought in past month.
+Price $72.98, 4.0 stars from 1957 Amazon reviews, score 80. 200+ bought in past month.
 
 Four outlets from one faucet, with weather-based watering from Orbit.
 
@@ -134,7 +134,7 @@ Cons:
 
 - 4.0 stars
 - Remote control needs a B-hyve Wi-Fi hub
-- $79.73
+- $72.98
 
 Specs: zones: 4; connection: Bluetooth (Wi-Fi with B-hyve hub); inlet: Not stated in bullets; extras: WeatherSense, drought adjustment
 
@@ -333,6 +333,7 @@ Bring timers inside before the first hard freeze. Water left inside can crack th
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

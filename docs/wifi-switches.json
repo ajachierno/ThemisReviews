@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Light switches",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Kasa HS210 kit at $32.99, rated 4.6 stars from 20,054 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Kasa HS210 kit at $27.99, rated 4.6 stars from 20,056 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B07724HNTX",
     "name": "Kasa HS210 kit",
-    "price": 32.99,
+    "price": 27.99,
     "rating": 4.6,
-    "reviews_count": 20054,
+    "reviews_count": 20056,
     "reason": "The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.",
     "amazon_url": "https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1"
    },
@@ -81,8 +81,8 @@
    "label": "Best Overall",
    "asin": "B07724HNTX",
    "name": "Kasa HS210 kit",
-   "price": 32.99,
-   "why": "Highest score on the page (96): 4.6 stars from 20,054 reviews, $32.99.",
+   "price": 27.99,
+   "why": "Highest score on the page (96): 4.6 stars from 20,056 reviews, $27.99.",
    "amazon_url": "https://www.amazon.com/dp/B07724HNTX?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,10 +110,10 @@
    "name": "Kasa Smart 3 Way Switch, HS210 KIT, Need Neutral Wire",
    "brand": "Kasa",
    "model": "HS210 kit",
-   "price": 32.99,
+   "price": 27.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 20054,
+   "reviews_count": 20056,
    "score": 96,
    "awards": [
     "Best Overall"
@@ -133,12 +133,12 @@
    "verdict": "The easy answer for a light controlled from two places. The kit includes both switches, so you replace both ends at once.",
    "pros": [
     "Complete 3-way kit in one box",
-    "20,054 reviews at 4.6 stars",
+    "20,056 reviews at 4.6 stars",
     "Also works as a single-pole switch",
     "Alexa and Google with no hub"
    ],
    "cons": [
-    "Costs about twice as much as a single HS200",
+    "Costs $12 more than a single HS200",
     "Needs a neutral wire",
     "No Apple Home or Matter"
    ],
@@ -237,7 +237,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "TP-Link's Tapo switch in a four-pack. If you're doing several rooms, the four-pack keeps the price per switch low.",
    "pros": [
     "Four switches for about $10 each",
@@ -263,7 +263,7 @@
     "alexa_and_google": true,
     "safety_listed": true
    },
-   "image": "https://m.media-amazon.com/images/I/61VvHFGA9PL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71x3v7es84L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DHYLF7PQ?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-switches.html#B0DHYLF7PQ"
   },
@@ -588,7 +588,7 @@
    "name": "Amazon Basics Smart Light Switch, Single Pole, Works with Alexa Only, Voice Control, Schedule, 2.4 GHz Wi-Fi, No Hub Required, Easy to Install, White",
    "brand": "Amazon Basics",
    "model": "Smart Light Switch",
-   "price": 14.99,
+   "price": 13.06,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 4259,
@@ -606,7 +606,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "A low-cost switch for an Alexa-only home. It's set up and controlled entirely through the Alexa app.",
    "pros": [
-    "$14.99",
+    "$13.06",
     "Sets up in the Alexa app with no extra app",
     "4.4 stars from 4,259 reviews, sold by Amazon",
     "Schedules through Alexa routines"
@@ -691,6 +691,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

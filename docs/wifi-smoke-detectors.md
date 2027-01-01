@@ -2,7 +2,7 @@
 
 Wi-Fi smoke and carbon monoxide alarms that alert your phone, ranked from live Amazon data.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Smoke and CO detectors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-smoke-detectors.html  
 Data (JSON): https://themisreviews.com/wifi-smoke-detectors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-smoke-detectors.csv
 
 ## Quick answer
 
-Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 614 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Kidde Smart Smoke + CO with Ring (RGCUDR) at $69.97, rated 4.3 stars from 617 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1), $69.97, 4.3 stars (614 reviews). Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.
-- Best Budget: [Kidde Smart Smoke with Ring (RGSDR)](https://www.amazon.com/dp/B0FP3F4GJS?tag=themisreviews-20&linkCode=ll1), $49.98, 4.2 stars (312 reviews). The smoke-only version, for bedrooms and rooms without gas appliances.
+- Best Overall: [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1), $69.97, 4.3 stars (617 reviews). Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.
+- Best Budget: [Kidde Smart Smoke with Ring (RGSDR)](https://www.amazon.com/dp/B0FP3F4GJS?tag=themisreviews-20&linkCode=ll1), $49.98, 4.2 stars (317 reviews). The smoke-only version, for bedrooms and rooms without gas appliances.
 - Skip: Google Google Nest Protect (discontinued). The Nest Protect was a great alarm, but Google stopped making it in 2025, and Amazon now has only third-party offers for it.
 
 We pulled the smart smoke and CO alarms selling on Amazon and scored them on rating, review volume, and features: CO detection, interconnection, and hardwired or 10-year battery power. Some kits use their own radio to a Wi-Fi base station; the table shows which.
@@ -22,11 +22,11 @@ We pulled the smart smoke and CO alarms selling on Amazon and scored them on rat
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1) | $69.97 | 4.3 | 614 | 89 | Best Overall |
+| 1 | [Kidde Smart Smoke + CO with Ring (RGCUDR)](https://www.amazon.com/dp/B0FP3MM8W4?tag=themisreviews-20&linkCode=ll1) | $69.97 | 4.3 | 617 | 89 | Best Overall |
 | 2 | [Kidde Smart Smoke + CO with Ring, hardwired (RGCUAR)](https://www.amazon.com/dp/B0F7N7WGWY?tag=themisreviews-20&linkCode=ll1) | $74.97 | 4.0 | 564 | 86 |  |
 | 3 | [Kidde Hardwired smart smoke + CO (Kidde app)](https://www.amazon.com/dp/B0F7JVW1TZ?tag=themisreviews-20&linkCode=ll1) | $74.97 | 3.7 | 243 | 83 |  |
 | 4 | [Kidde Smart CO + indoor air quality (COPDLQW)](https://www.amazon.com/dp/B0G1CRBH9K?tag=themisreviews-20&linkCode=ll1) | $79.97 | 4.4 | 122 | 83 |  |
-| 5 | [Kidde Smart Smoke with Ring (RGSDR)](https://www.amazon.com/dp/B0FP3F4GJS?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.2 | 312 | 80 | Best Budget |
+| 5 | [Kidde Smart Smoke with Ring (RGSDR)](https://www.amazon.com/dp/B0FP3F4GJS?tag=themisreviews-20&linkCode=ll1) | $49.98 | 4.2 | 317 | 80 | Best Budget |
 | 6 | [Kidde Smart Smoke with Ring, hardwired (RGSAR)](https://www.amazon.com/dp/B0F7N5YS7T?tag=themisreviews-20&linkCode=ll1) | $54.97 | 4.1 | 272 | 79 |  |
 | 7 | [X-Sense XS01-WX Wi-Fi smoke alarm](https://www.amazon.com/dp/B0HN4GDFZZ?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.4 | 720 | 76 |  |
 | 8 | [Kidde Hardwired smart smoke (Kidde app)](https://www.amazon.com/dp/B0F7JNJ2CL?tag=themisreviews-20&linkCode=ll1) | $54.97 | 3.8 | 129 | 76 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Kidde AA Battery-Powered Smart Smoke & CO Detector with Ring App, RGCUDR-RW
 
-Price $69.97, 4.3 stars from 614 Amazon reviews, score 89. 4K+ bought in past month.
+Price $69.97, 4.3 stars from 617 Amazon reviews, score 89. 4K+ bought in past month.
 
 Smoke and CO in one battery alarm, with phone alerts through the Ring app without a subscription, and wire-free interconnection.
 
@@ -148,7 +148,7 @@ Review: https://themisreviews.com/wifi-smoke-detectors.html#B0G1CRBH9K
 
 Kidde AA Battery-Powered Smart Smoke Detector with Ring App, RGSDR-RW
 
-Price $49.98, 4.2 stars from 312 Amazon reviews, score 80. 1K+ bought in past month.
+Price $49.98, 4.2 stars from 317 Amazon reviews, score 80. 1K+ bought in past month.
 
 The smoke-only version, for bedrooms and rooms without gas appliances.
 
@@ -164,7 +164,7 @@ Cons:
 
 - No CO
 - AA batteries
-- Only 312 reviews
+- Only 317 reviews
 
 Specs: detects: Smoke; power: 2 AA batteries; connection: Wi-Fi (Ring app); extras: Fewer cooking false alarms
 
@@ -332,6 +332,7 @@ If your home has hardwired alarms, replace them with hardwired smart alarms so t
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon. Added Kidde Smart Smoke + CO with Ring, hardwired (RGCUAR), X-Sense XS01-WX Wi-Fi smoke alarm. All eight picks kept. Added the X-Sense XS01-WX Wi-Fi smoke alarm ($29.99, 4.4 stars from 720 reviews) and the hardwired Kidde smoke and CO alarm with the Ring app, RGCUAR ($74.97, 4.0 stars from 564 reviews). The discontinued Nest Protect stays on the avoid list: its only buy-box offer is now a third-party seller at $549.99.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

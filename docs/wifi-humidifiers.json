@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Humidifiers",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,31 +34,21 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.92, rated 4.5 stars from 1,095 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Dreo HM717S Smart Humidifier 8L at $99.90, rated 4.4 stars from 1,100 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0DT48R3BR",
     "name": "Dreo HM717S Smart Humidifier 8L",
-    "price": 99.92,
-    "rating": 4.5,
-    "reviews_count": 1095,
+    "price": 99.9,
+    "rating": 4.4,
+    "reviews_count": 1100,
     "reason": "The large-room pick: 8 liters, warm or cool, and voice control.",
     "amazon_url": "https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Budget",
-    "asin": "B0BT93MJ4G",
-    "name": "GoveeLife Smart Humidifier 3L",
-    "price": 39.99,
-    "rating": 4.2,
-    "reviews_count": 3766,
-    "reason": "A cheap top-fill humidifier with auto humidity and voice control.",
-    "amazon_url": "https://www.amazon.com/dp/B0BT93MJ4G?tag=themisreviews-20&linkCode=ll1"
-   },
-   {
-    "label": "Best for Large Rooms",
     "asin": "B0DHRD584W",
     "name": "GoveeLife Smart Humidifier 6L",
     "price": 69.99,
@@ -66,6 +56,16 @@
     "reviews_count": 615,
     "reason": "Warm or cool mist, auto humidity, and voice control in one.",
     "amazon_url": "https://www.amazon.com/dp/B0DHRD584W?tag=themisreviews-20&linkCode=ll1"
+   },
+   {
+    "label": "Best for Large Rooms",
+    "asin": "B095KGXPW5",
+    "name": "Levoit LV600S (warm and cool)",
+    "price": 109.0,
+    "rating": 4.3,
+    "reviews_count": 12743,
+    "reason": "Levoit's warm-and-cool large-room model.",
+    "amazon_url": "https://www.amazon.com/dp/B095KGXPW5?tag=themisreviews-20&linkCode=ll1"
    }
   ],
   "avoid": []
@@ -75,25 +75,25 @@
    "label": "Best Overall",
    "asin": "B0DT48R3BR",
    "name": "Dreo HM717S Smart Humidifier 8L",
-   "price": 99.92,
-   "why": "Highest score on the page (96): 4.5 stars from 1,095 reviews, $99.92.",
+   "price": 99.9,
+   "why": "Highest score on the page (95): 4.4 stars from 1,100 reviews, $99.90.",
    "amazon_url": "https://www.amazon.com/dp/B0DT48R3BR?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
-   "asin": "B0BT93MJ4G",
-   "name": "GoveeLife Smart Humidifier 3L",
-   "price": 39.99,
-   "why": "Highest score (80) among the cheapest third of picks (up to $67.98 each): 4.2 stars from 3,766 reviews, $39.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0BT93MJ4G?tag=themisreviews-20&linkCode=ll1"
-  },
-  {
-   "label": "Best for Large Rooms",
    "asin": "B0DHRD584W",
    "name": "GoveeLife Smart Humidifier 6L",
    "price": 69.99,
-   "why": "Highest score of the picks that fit this award (95): 4.4 stars from 615 reviews, $69.99.",
+   "why": "Highest score (95) among the cheapest third of picks (up to $69.99 each): 4.4 stars from 615 reviews, $69.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DHRD584W?tag=themisreviews-20&linkCode=ll1"
+  },
+  {
+   "label": "Best for Large Rooms",
+   "asin": "B095KGXPW5",
+   "name": "Levoit LV600S (warm and cool)",
+   "price": 109.0,
+   "why": "Highest score of the picks that fit this award (87): 4.3 stars from 12,743 reviews, $109.00.",
+   "amazon_url": "https://www.amazon.com/dp/B095KGXPW5?tag=themisreviews-20&linkCode=ll1"
   }
  ],
  "systems_note": "Levoit (VeSync) humidifiers work with Home Assistant's official VeSync integration; their listings here don't name Alexa or Google.",
@@ -104,11 +104,11 @@
    "name": "DREO 8L Smart Humidifier Large Room, 80H Runtime, Cool & Warm Mist, HM717S",
    "brand": "Dreo",
    "model": "HM717S Smart Humidifier 8L",
-   "price": 99.92,
+   "price": 99.9,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 1095,
-   "score": 96,
+   "rating": 4.4,
+   "reviews_count": 1100,
+   "score": 95,
    "awards": [
     "Best Overall"
    ],
@@ -130,8 +130,8 @@
     "Alexa and Google"
    ],
    "cons": [
-    "$99.92",
-    "Only 1,095 reviews",
+    "$99.90",
+    "Only 1,100 reviews",
     "Large footprint"
    ],
    "specs": {
@@ -162,7 +162,7 @@
    "reviews_count": 615,
    "score": 95,
    "awards": [
-    "Best for Large Rooms"
+    "Best Budget"
    ],
    "works_with": [
     "Amazon Alexa",
@@ -208,12 +208,14 @@
    "name": "Levoit LV600S Smart Warm&Cool Mist Humidifiers for Home Bedroom Large Room",
    "brand": "Levoit",
    "model": "LV600S (warm and cool)",
-   "price": 98.99,
+   "price": 109.0,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 12743,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best for Large Rooms"
+   ],
    "works_with": [
     "Home Assistant"
    ],
@@ -231,7 +233,7 @@
     "12,743 reviews"
    ],
    "cons": [
-    "$98.99",
+    "$109.00",
     "4.3 stars",
     "Voice assistants aren't named in the bullets"
    ],
@@ -257,7 +259,7 @@
    "name": "DREO 6L Smart Humidifiers for Bedroom, Warm & Cool Mist for Large Room",
    "brand": "Dreo",
    "model": "Smart Humidifier 6L (warm and cool)",
-   "price": 89.99,
+   "price": 79.9,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 4598,
@@ -280,7 +282,7 @@
    "cons": [
     "Voice control isn't in the bullets",
     "4.3 stars",
-    "$89.99"
+    "$79.90"
    ],
    "specs": {
     "tank": "6 L",
@@ -304,7 +306,7 @@
    "name": "DREO 11L Smart Humidifier Large Room 700 ft², 100H Runtime, 21dB Quiet 747S",
    "brand": "Dreo",
    "model": "747S Smart Humidifier 11L",
-   "price": 99.94,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 368,
@@ -327,7 +329,7 @@
    "cons": [
     "Only 368 reviews",
     "Voice control isn't in the bullets",
-    "$99.94"
+    "$119.99"
    ],
    "specs": {
     "tank": "11 L, 100-hour runtime",
@@ -354,11 +356,9 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 3766,
+   "reviews_count": 3771,
    "score": 80,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -403,7 +403,7 @@
    "name": "Levoit Humidifiers for Bedroom Large Room, 6.2L Tank, Smart App, Quiet 26dB",
    "brand": "Levoit",
    "model": "Smart Humidifier 6.2L",
-   "price": 67.98,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 181,
@@ -428,7 +428,7 @@
    "cons": [
     "Cool mist only",
     "Voice assistants aren't named in the bullets",
-    "$67.98"
+    "$79.99"
    ],
    "specs": {
     "tank": "6.2 L",
@@ -611,6 +611,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "New Best Budget: GoveeLife Smart Humidifier 6L.",
+    "New Best for Large Rooms: Levoit LV600S (warm and cool).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

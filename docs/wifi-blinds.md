@@ -33,7 +33,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Blind Tilt Motorized Blinds Kit 3-Pack, Solar Powered, 2.4 GHz Wi-Fi Remote, Alexa, Google Home, Siri
 
-Price $164.99, 4.4 stars from 848 Amazon reviews, score 85. 500+ bought in past month.
+Price $164.99, 4.4 stars from 848 Amazon reviews, score 85. 400+ bought in past month.
 
 The easiest way to automate the horizontal blinds you already own.
 

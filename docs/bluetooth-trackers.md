@@ -2,7 +2,7 @@
 
 AirTags, Tiles, SmartTags, and the cheaper alternatives, ranked from live Amazon data.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Bluetooth; product type: Trackers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-trackers.html  
 Data (JSON): https://themisreviews.com/bluetooth-trackers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/bluetooth-trackers.csv
 
 ## Quick answer
 
-Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.6 stars from 2,250 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Ultrbeka Air Tracker Tag (4-pack) at $14.39, rated 4.6 stars from 2,274 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (2,250 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
-- Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $19.49, 4.4 stars (12,828 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
+- Best Budget: [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (2,274 reviews). An MFi-certified Find My four-pack with replaceable batteries for $14.39.
+- Best for Samsung: [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (12,834 reviews). The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
 - Best for Mixed Households: [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1), $34.99, 4.1 stars (649 reviews). A credit-card tracker for wallets and passports that charges wirelessly.
 
 We pulled the Bluetooth item trackers selling on Amazon and scored them on rating, review volume, and features: Apple or Google network support, replaceable batteries, and multi-packs.
@@ -22,13 +22,13 @@ We pulled the Bluetooth item trackers selling on Amazon and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $19.49 | 4.4 | 12828 | 90 | Best for Samsung |
+| 1 | [Samsung Galaxy SmartTag2](https://www.amazon.com/dp/B0CCBXRYRC?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.4 | 12834 | 90 | Best for Samsung |
 | 2 | [Pebblebee Card 5](https://www.amazon.com/dp/B0FVYDTHZ3?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.1 | 649 | 86 | Best for Mixed Households |
-| 3 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 2250 | 85 | Best Budget |
+| 3 | [Ultrbeka Air Tracker Tag (4-pack)](https://www.amazon.com/dp/B0FSKPVR91?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 2274 | 85 | Best Budget |
 | 4 | [UGREEN FineTrack (4-pack)](https://www.amazon.com/dp/B0F82HR8QZ?tag=themisreviews-20&linkCode=ll1) | $20.98 | 4.4 | 6750 | 83 |  |
 | 5 | [Chipolo POP](https://www.amazon.com/dp/B0DZXTLD38?tag=themisreviews-20&linkCode=ll1) | $29.00 | 4.0 | 1544 | 78 |  |
 | 6 | [ATUVOS Air Tracker Tags (4-pack)](https://www.amazon.com/dp/B0C2ZL46QC?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.2 | 17532 | 75 |  |
-| 7 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.2 | 17850 | 73 |  |
+| 7 | [Tile Mate (Life360)](https://www.amazon.com/dp/B0D63657GY?tag=themisreviews-20&linkCode=ll1) | $24.24 | 4.2 | 17850 | 73 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Samsung Galaxy SmartTag2 Bluetooth Tracker, for Android 11 or Later, 1 Pack, Black
 
-Price $19.49, 4.4 stars from 12828 Amazon reviews, score 90. 500+ bought in past month.
+Price $24.99, 4.4 stars from 12834 Amazon reviews, score 90. 500+ bought in past month.
 
 The tracker for Galaxy phones, with UWB precision finding and SmartThings control.
 
@@ -53,7 +53,7 @@ Cons:
 
 - Galaxy phones only
 - CR2032 battery not included, per the listing
-- $19.49
+- $24.99
 
 Specs: network: SmartThings Find; phones: Galaxy phones; battery: Up to 500 days; extras: UWB, IP67, triggers SmartThings devices; pack: 1
 
@@ -90,7 +90,7 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0FVYDTHZ3
 
 Air Tag Tracker 4 Pack for Apple Find My, MFi Certified, IP67
 
-Price $14.39, 4.6 stars from 2250 Amazon reviews, score 85. 1K+ bought in past month.
+Price $14.39, 4.6 stars from 2274 Amazon reviews, score 85. 1K+ bought in past month.
 
 An MFi-certified Find My four-pack with replaceable batteries for $14.39.
 
@@ -103,7 +103,7 @@ Pros:
 Cons:
 
 - iPhone only
-- Only 2,250 reviews
+- Only 2,274 reviews
 - Sold by a reseller
 
 Specs: network: Apple Find My; phones: iPhone, iPad; battery: Replaceable; extras: MFi certified; pack: 4
@@ -192,7 +192,7 @@ Review: https://themisreviews.com/bluetooth-trackers.html#B0C2ZL46QC
 
 Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 1-Pack (Black)
 
-Price $24.99, 4.2 stars from 17850 Amazon reviews, score 73. 10K+ bought in past month.
+Price $24.24, 4.2 stars from 17850 Amazon reviews, score 73. 10K+ bought in past month.
 
 Works on iPhone and Android, with an SOS button and a phone finder built in.
 
@@ -230,6 +230,7 @@ Mostly no. Trackers report to their phone network, not to Apple Home, Alexa, or 
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

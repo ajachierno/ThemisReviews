@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Smart speakers",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,16 +33,16 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Amazon Echo Dot Max at $49.99, rated 4.3 stars from 6,932 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Amazon Echo Dot Max at $119.99, rated 4.3 stars from 6,969 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
     "asin": "B0D6SX8VLQ",
     "name": "Amazon Echo Dot Max",
-    "price": 49.99,
+    "price": 119.99,
     "rating": 4.3,
-    "reviews_count": 6932,
+    "reviews_count": 6969,
     "reason": "The Echo for smart homes: a built-in hub, much better bass, and it extends an eero network.",
     "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -50,7 +50,7 @@
     "label": "Best Smart Home Hub",
     "asin": "B0DMQ1QMVV",
     "name": "Amazon Echo Studio (newest)",
-    "price": 154.99,
+    "price": 219.99,
     "rating": 4.0,
     "reviews_count": 1676,
     "reason": "Amazon's big Echo: spatial audio with Dolby Atmos and the same built-in smart home hub as the Echo Dot Max.",
@@ -60,7 +60,7 @@
     "label": "Best for Bedrooms",
     "asin": "B0BFCBKXWL",
     "name": "Amazon Echo Spot (newest)",
-    "price": 44.99,
+    "price": 109.99,
     "rating": 4.5,
     "reviews_count": 48519,
     "reason": "An Alexa alarm clock with a small screen for nightstands and desks.",
@@ -84,24 +84,24 @@
    "label": "Best Overall",
    "asin": "B0D6SX8VLQ",
    "name": "Amazon Echo Dot Max",
-   "price": 49.99,
-   "why": "Highest score on the page (86): 4.3 stars from 6,932 reviews, $49.99.",
+   "price": 119.99,
+   "why": "Highest score on the page (86): 4.3 stars from 6,969 reviews, $119.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Smart Home Hub",
    "asin": "B0DMQ1QMVV",
    "name": "Amazon Echo Studio (newest)",
-   "price": 154.99,
-   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,676 reviews, $154.99.",
+   "price": 219.99,
+   "why": "Highest score (84) among picks marked Yes for Built-in smart home hub: 4.0 stars from 1,676 reviews, $219.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Bedrooms",
    "asin": "B0BFCBKXWL",
    "name": "Amazon Echo Spot (newest)",
-   "price": 44.99,
-   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 48,519 reviews, $44.99.",
+   "price": 109.99,
+   "why": "Highest score of the picks that fit this award (78): 4.5 stars from 48,519 reviews, $109.99.",
    "amazon_url": "https://www.amazon.com/dp/B0BFCBKXWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -121,10 +121,10 @@
    "name": "Amazon Echo Dot Max (newest model), Alexa Speaker with Room-Filling Sound and Nearly 2x Bass, Designed for Alexa+, Graphite",
    "brand": "Amazon",
    "model": "Echo Dot Max",
-   "price": 49.99,
+   "price": 119.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 6932,
+   "reviews_count": 6969,
    "score": 86,
    "awards": [
     "Best Overall"
@@ -148,7 +148,7 @@
    ],
    "cons": [
     "4.3 stars",
-    "$49.99",
+    "$119.99",
     "Alexa only"
    ],
    "specs": {
@@ -170,7 +170,7 @@
    "name": "Amazon Echo Studio, Smart speaker with immersive Dolby Atmos sound, Built-in smart home hub, Designed for Alexa+, Graphite",
    "brand": "Amazon",
    "model": "Echo Studio (newest)",
-   "price": 154.99,
+   "price": 219.99,
    "currency": "USD",
    "rating": 4.0,
    "reviews_count": 1676,
@@ -196,7 +196,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$154.99",
+    "$219.99",
     "4.0 stars from 1,676 reviews",
     "Alexa only"
    ],
@@ -219,7 +219,7 @@
    "name": "Amazon Echo Dot (newest model), Compact smart speaker with smart home hub, Designed for Alexa+, Glacier White",
    "brand": "Amazon",
    "model": "Echo Dot (newest, with hub)",
-   "price": 49.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 432,
@@ -243,7 +243,7 @@
     "Sold by Amazon"
    ],
    "cons": [
-    "$49.99, $10 more than the 5th-gen Echo Dot",
+    "$99.99, $20 more than the 5th-gen Echo Dot",
     "Only 432 reviews so far",
     "Alexa only"
    ],
@@ -266,7 +266,7 @@
    "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Glacier White",
    "brand": "Amazon",
    "model": "Echo Spot (newest)",
-   "price": 44.99,
+   "price": 109.99,
    "currency": "USD",
    "rating": 4.5,
    "reviews_count": 48519,
@@ -293,7 +293,7 @@
    "cons": [
     "Small screen, no video",
     "Alexa only",
-    "$44.99"
+    "$109.99"
    ],
    "specs": {
     "assistant": "Alexa",
@@ -410,7 +410,7 @@
    "name": "Bose Lifestyle Ultra Speaker, Wireless Home Speaker",
    "brand": "Bose",
    "model": "Lifestyle Ultra Speaker",
-   "price": 299.0,
+   "price": 274.99,
    "currency": "USD",
    "rating": 4.2,
    "reviews_count": 463,
@@ -431,7 +431,7 @@
     "AUX input"
    ],
    "cons": [
-    "$299.00",
+    "$274.99",
     "4.2 stars",
     "The listing doesn't name which voice assistant"
    ],
@@ -454,10 +454,10 @@
    "name": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
    "brand": "Amazon",
    "model": "Echo Show 5 (newest)",
-   "price": 64.99,
+   "price": 99.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 75986,
+   "reviews_count": 76041,
    "score": 75,
    "awards": [],
    "works_with": [
@@ -473,12 +473,12 @@
    "verdict": "A small Alexa screen for a nightstand or kitchen counter, with video calls and camera feeds.",
    "pros": [
     "5.5-inch screen for video, cameras, and photos",
-    "75,986 reviews at 4.2 stars",
+    "76,041 reviews at 4.2 stars",
     "Built-in camera with a shutter",
     "Sold by Amazon"
    ],
    "cons": [
-    "$64.99",
+    "$99.99",
     "No built-in hub",
     "Alexa only"
    ],
@@ -501,7 +501,7 @@
    "name": "Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, Charcoal",
    "brand": "Amazon",
    "model": "Echo Dot (5th gen)",
-   "price": 39.99,
+   "price": 79.99,
    "currency": "USD",
    "rating": 4.7,
    "reviews_count": 203963,
@@ -517,9 +517,9 @@
     "subscription": true
    },
    "bought_last_month": "10K+ bought in past month",
-   "verdict": "A smart speaker for most rooms: cheap, small, and the most-reviewed speaker on Amazon.",
+   "verdict": "A smart speaker for most rooms: small, and the most-reviewed speaker on Amazon.",
    "pros": [
-    "$39.99",
+    "$79.99",
     "203,963 reviews at 4.7 stars",
     "Built-in motion and temperature sensors trigger routines",
     "Sold by Amazon"
@@ -559,6 +559,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

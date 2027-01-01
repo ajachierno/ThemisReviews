@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Smart locks",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -33,8 +33,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,429 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the ULTRALOQ Bolt SE at $79.99, rated 4.3 stars from 10,429 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -294,7 +294,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "The cheapest way to Apple Home Key tap-to-unlock, with Matter through Aqara's hub.",
    "pros": [
     "Apple Home Key",
@@ -491,7 +491,7 @@
    "name": "Yale Smart Lock Deadbolt with Google Matter, Keyless Entry, Matte Black",
    "brand": "Yale",
    "model": "Smart Lock with Matter (Google)",
-   "price": 159.0,
+   "price": 159.99,
    "currency": "USD",
    "rating": 3.6,
    "reviews_count": 335,
@@ -523,7 +523,7 @@
    "cons": [
     "3.6 stars",
     "Google Home features are US and Canada only, per the listing",
-    "$159.00"
+    "$159.99"
    ],
    "specs": {
     "radio": "Thread",
@@ -557,6 +557,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

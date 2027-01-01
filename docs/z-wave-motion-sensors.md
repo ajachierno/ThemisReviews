@@ -2,7 +2,7 @@
 
 Battery and wired Z-Wave motion sensors, ranked from live Amazon data.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Z-Wave; product type: Motion sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/z-wave-motion-sensors.html  
 Data (JSON): https://themisreviews.com/z-wave-motion-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/z-wave-motion-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Zooz ZSE18 800LR at $37.95, rated 4.1 stars from 272 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Zooz ZSE18 800LR](https://www.amazon.com/dp/B07FHL7J11?tag=themisreviews-20&linkCode=ll1), $37.95, 4.1 stars (272 reviews). The Z-Wave motion sensor to buy: Long Range, adjustable, and it can run on USB power and repeat signal.
 - Best Multi-Sensor: [Enbrighten Motion sensor light switch](https://www.amazon.com/dp/B07226MG2T?tag=themisreviews-20&linkCode=ll1), $57.99, 4.2 stars (579 reviews). A wall switch with a built-in motion sensor, for lights that should switch themselves on and off.
@@ -26,7 +26,7 @@ We pulled the Z-Wave motion sensors selling on Amazon and scored them on rating,
 | 3 | [Zooz ZSE70 outdoor/indoor](https://www.amazon.com/dp/B0DCL43CS2?tag=themisreviews-20&linkCode=ll1) | $47.95 | 3.9 | 70 | 77 |  |
 | 4 | [HomeSeer HSM200](https://www.amazon.com/dp/B00Q59PBZE?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.5 | 115 | 75 |  |
 | 5 | [Aeotec MultiSensor 7](https://www.amazon.com/dp/B08XHZP7NV?tag=themisreviews-20&linkCode=ll1) | $69.99 | 3.8 | 115 | 70 |  |
-| 6 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.59 | 4.2 | 693 | 68 |  |
+| 6 | [Ecolink PIRZWAVE2.5-ECO](https://www.amazon.com/dp/B01MQXXG0I?tag=themisreviews-20&linkCode=ll1) | $32.99 | 4.2 | 693 | 68 |  |
 | 7 | [Ecolink PIRZWAVE2-ECO](https://www.amazon.com/dp/B00FB1TBKS?tag=themisreviews-20&linkCode=ll1) | $30.94 | 3.9 | 409 | 65 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -173,7 +173,7 @@ Review: https://themisreviews.com/z-wave-motion-sensors.html#B08XHZP7NV
 
 Ecolink Z-Wave PIR Motion Detector Pet Immune, White (PIRZWAVE2.5-ECO)
 
-Price $32.59, 4.2 stars from 693 Amazon reviews, score 68.
+Price $32.99, 4.2 stars from 693 Amazon reviews, score 68.
 
 A long-running PIR sensor with pet immunity and a 5-year battery rating.
 
@@ -240,6 +240,7 @@ In a corner about 6 to 8 feet up, facing across the room rather than straight at
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: New Best Multi-Sensor: Enbrighten Motion sensor light switch. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-24: Prices, ratings, and review counts refreshed from Amazon.

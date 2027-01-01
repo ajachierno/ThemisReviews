@@ -2,7 +2,7 @@
 
 Wi-Fi switches rated for 240 V water heaters, pool pumps and well pumps, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Wi-Fi; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: 240-volt relays. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-240v-relays.html  
 Data (JSON): https://themisreviews.com/wifi-240v-relays.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-240v-relays.csv
 
 ## Quick answer
 
-Our top pick is the DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal at $57.99, rated 4.4 stars from 214 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal at $57.99, rated 4.4 stars from 214 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 240 V 3 HP, metal](https://www.amazon.com/dp/B0CZP682FR?tag=themisreviews-20&linkCode=ll1), $57.99, 4.4 stars (214 reviews). A 240 V-only timer box in a metal housing that can run one or two devices up to 3 HP.
 - Best Budget: [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1), $41.50, 4.4 stars (109 reviews). Switches its load through an AC contactor instead of a relay, rated for 3 HP pool equipment at 240 V.
@@ -28,10 +28,10 @@ We pulled the Wi-Fi switches on Amazon whose listings give a 240 V rating at 15 
 | 2 | [SURAIELEC Wi-Fi Pool Timer 40 A, 2-speed pump control](https://www.amazon.com/dp/B0C1R5255D?tag=themisreviews-20&linkCode=ll1) | $56.99 | 4.2 | 133 | 83 | Best Metal Timer Box |
 | 3 | [SURAIELEC Wi-Fi Pool Timer 40 A 240 V 3 HP (contactor)](https://www.amazon.com/dp/B0DQL8GRD8?tag=themisreviews-20&linkCode=ll1) | $41.50 | 4.4 | 109 | 80 | Best Budget |
 | 4 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A](https://www.amazon.com/dp/B0F2FVK19P?tag=themisreviews-20&linkCode=ll1) | $51.99 | 3.8 | 103 | 80 | Best 3 HP Timer Box |
-| 5 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $40.84 | 4.1 | 125 | 76 |  |
+| 5 | [SURAIELEC Wi-Fi Pool Timer 40 A, metal enclosure](https://www.amazon.com/dp/B0BHY69T8K?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.1 | 125 | 76 |  |
 | 6 | [DEWENWILS Outdoor Wi-Fi Timer Box 40 A 2 HP (ECO Plugs app)](https://www.amazon.com/dp/B07PP2KNNH?tag=themisreviews-20&linkCode=ll1) | $59.99 | 3.8 | 2934 | 75 |  |
 | 7 | [DEWENWILS Heavy Duty Wi-Fi Timer Box 40 A 2 HP](https://www.amazon.com/dp/B09D91MP9D?tag=themisreviews-20&linkCode=ll1) | $44.59 | 4.4 | 393 | 75 |  |
-| 8 | [SURAIELEC Wi-Fi Pool Timer 40 A (ETL)](https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1) | $44.64 | 4.3 | 658 | 74 |  |
+| 8 | [SURAIELEC Wi-Fi Pool Timer 40 A (ETL)](https://www.amazon.com/dp/B08VRJSH5Z?tag=themisreviews-20&linkCode=ll1) | $46.99 | 4.3 | 658 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -147,7 +147,7 @@ Review: https://themisreviews.com/wifi-240v-relays.html#B0F2FVK19P
 
 SURAIELEC WiFi Pool Timer, 40Amp 2HP, 120/240/277VAC, Metal Enclosure
 
-Price $40.84, 4.1 stars from 125 Amazon reviews, score 76. 50+ bought in past month.
+Price $42.99, 4.1 stars from 125 Amazon reviews, score 76. 50+ bought in past month.
 
 The same 40 A Smart Life timer in a lockable metal box for an exposed outdoor wall.
 
@@ -228,7 +228,7 @@ Review: https://themisreviews.com/wifi-240v-relays.html#B09D91MP9D
 
 SURAIELEC WiFi Pool Timer, 40 AMP, 1HP 120V, 2HP 240V, ETL Listed
 
-Price $44.64, 4.3 stars from 658 Amazon reviews, score 74. 50+ bought in past month.
+Price $46.99, 4.3 stars from 658 Amazon reviews, score 74. 50+ bought in past month.
 
 A 40 A Wi-Fi timer box that runs a 2 HP pump or a water heater on a 240 V circuit from the Smart Life app.
 
@@ -291,6 +291,7 @@ No. They join 2.4 GHz Wi-Fi and run from the maker's app, usually Smart Life or 
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-27: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-23: Prices, ratings, and review counts refreshed from Amazon.

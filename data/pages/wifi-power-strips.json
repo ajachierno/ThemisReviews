@@ -60,7 +60,7 @@
         "type": "overall"
       },
       "asin": "B0F5LNYTR7",
-      "why": "Highest score on the page (96): 4.6 stars from 403 reviews, $59.99."
+      "why": "Highest score on the page (96): 4.6 stars from 404 reviews, $44.99."
     },
     {
       "label": "Best Budget",
@@ -68,18 +68,8 @@
       "rule": {
         "type": "budget"
       },
-      "asin": "B0B9WQL3FD",
-      "why": "Highest score (76) among the cheapest third of picks (up to $34.99 each): 4.4 stars from 1,779 reviews, $29.99."
-    },
-    {
-      "label": "Best for Apple Home",
-      "kind": "premium",
-      "rule": {
-        "type": "system",
-        "key": "apple-home"
-      },
       "asin": "B0CYGSFFFW",
-      "why": "Highest score (84) among picks that work with Apple Home: 4.5 stars from 688 reviews, $39.99."
+      "why": "Highest score (84) among the cheapest third of picks (up to $34.99 each): 4.5 stars from 688 reviews, $34.99."
     }
   ],
   "products": [
@@ -112,12 +102,12 @@
       ],
       "cons": [
         "No Apple Home",
-        "$49.99",
+        "$39.99",
         "Joule rating isn't in the bullets"
       ],
       "name": "Kasa Smart Plug Power Strip HS300, Smart Outlet, No Hub Required",
       "image": "https://m.media-amazon.com/images/I/61PI8akrKOL._AC_SL1500_.jpg",
-      "price": 49.99,
+      "price": 39.99,
       "rating": 4.6,
       "reviews_count": 25099,
       "bought": "7K+ bought in past month"
@@ -155,15 +145,15 @@
       ],
       "cons": [
         "USB ports aren't switchable",
-        "Only 403 reviews",
+        "Only 404 reviews",
         "4.6 stars"
       ],
       "name": "Tapo Smart Wi-Fi Power Strip, Matter, P316M, Energy Monitoring",
-      "image": "https://m.media-amazon.com/images/I/611LrgoYkvL._SL1500_.jpg",
-      "price": 59.99,
+      "image": "https://m.media-amazon.com/images/I/71NRBZ-o81L._SL1500_.jpg",
+      "price": 44.99,
       "rating": 4.6,
-      "reviews_count": 403,
-      "bought": "2K+ bought in past month"
+      "reviews_count": 404,
+      "bought": "1K+ bought in past month"
     },
     {
       "asin": "B0CYGSFFFW",
@@ -195,12 +185,12 @@
       ],
       "cons": [
         "Surge protection isn't in the bullets",
-        "$39.99",
+        "$34.99",
         "Only 688 reviews"
       ],
       "name": "Tapo Smart Plug Outlet Extender, P306, 3 Individual Smart Outlets",
       "image": "https://m.media-amazon.com/images/I/61dqJe+2c8L._SL1254_.jpg",
-      "price": 39.99,
+      "price": 34.99,
       "rating": 4.5,
       "reviews_count": 688,
       "bought": "1K+ bought in past month"
@@ -237,7 +227,7 @@
       ],
       "name": "Amazon Basics Smart Plug Power Strip, 6 Individually Controlled Outlets, 3 USB Ports, Works with Alexa Only",
       "image": "https://m.media-amazon.com/images/I/61omiaaLXQL._AC_SL1500_.jpg",
-      "price": 34.79,
+      "price": 34.99,
       "rating": 4.4,
       "reviews_count": 739,
       "bought": "2K+ bought in past month"
@@ -383,7 +373,7 @@
       "verdict": "A cheaper wall-plug extender with smart USB ports.",
       "pros": [
         "$29.99",
-        "1,779 reviews",
+        "1,781 reviews",
         "Smart USB ports"
       ],
       "cons": [
@@ -395,7 +385,7 @@
       "image": "https://m.media-amazon.com/images/I/51iqEWtr35L._AC_SL1500_.jpg",
       "price": 29.99,
       "rating": 4.4,
-      "reviews_count": 1779,
+      "reviews_count": 1781,
       "bought": "1K+ bought in past month"
     }
   ],

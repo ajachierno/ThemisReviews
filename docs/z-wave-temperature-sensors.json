@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#z-wave"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 138 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Zooz ZSE44 800LR at $44.95, rated 4.0 stars from 139 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Zooz ZSE44 800LR",
     "price": 44.95,
     "rating": 4.0,
-    "reviews_count": 138,
+    "reviews_count": 139,
     "reason": "The best dedicated Z-Wave climate sensor: extra small, with Long Range.",
     "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B0B3G9Z4LJ",
    "name": "Zooz ZSE44 800LR",
    "price": 44.95,
-   "why": "Highest score on the page (80): 4.0 stars from 138 reviews, $44.95.",
+   "why": "Highest score on the page (80): 4.0 stars from 139 reviews, $44.95.",
    "amazon_url": "https://www.amazon.com/dp/B0B3G9Z4LJ?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -114,7 +114,7 @@
    "price": 44.95,
    "currency": "USD",
    "rating": 4.0,
-   "reviews_count": 138,
+   "reviews_count": 139,
    "score": 80,
    "awards": [
     "Best Overall"
@@ -514,6 +514,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

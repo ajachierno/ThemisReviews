@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#bluetooth"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $19.99, rated 4.7 stars from 609 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the ELEGOO ESP-32 dev boards (3-pack) at $19.99, rated 4.7 stars from 612 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "ELEGOO ESP-32 dev boards (3-pack)",
     "price": 19.99,
     "rating": 4.7,
-    "reviews_count": 609,
+    "reviews_count": 612,
     "reason": "Three standard ESP32 boards with USB-C that take ESPHome's generic proxy firmware.",
     "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -76,7 +76,7 @@
    "asin": "B0D8T53CQ5",
    "name": "ELEGOO ESP-32 dev boards (3-pack)",
    "price": 19.99,
-   "why": "Highest score on the page (84): 4.7 stars from 609 reviews, $19.99.",
+   "why": "Highest score on the page (84): 4.7 stars from 612 reviews, $19.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D8T53CQ5?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 19.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 609,
+   "reviews_count": 612,
    "score": 84,
    "awards": [
     "Best Overall"
@@ -156,7 +156,7 @@
    "name": "M5Stack Official ATOM Lite Compact ESP32 IoT Development Kit, Grey",
    "brand": "M5Stack",
    "model": "ATOM Lite",
-   "price": 15.37,
+   "price": 15.21,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 100,
@@ -176,7 +176,7 @@
    "pros": [
     "24 x 24 mm with a case",
     "Supported by ESPHome's ready-made Bluetooth proxy",
-    "$15.37, 500+ bought in the past month"
+    "$15.21, 500+ bought in the past month"
    ],
    "cons": [
     "Wi-Fi only",
@@ -273,7 +273,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "3K+ bought in past month",
+   "bought_last_month": "2K+ bought in past month",
    "verdict": "The most-reviewed generic ESP32 board here.",
    "pros": [
     "1,310 reviews",
@@ -623,6 +623,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

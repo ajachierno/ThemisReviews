@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Lamps",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 531 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Govee Lantern Floor Lamp at $129.99, rated 4.7 stars from 536 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Govee Lantern Floor Lamp",
     "price": 129.99,
     "rating": 4.7,
-    "reviews_count": 531,
+    "reviews_count": 536,
     "reason": "A soft lantern that looks good switched off.",
     "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -51,9 +51,9 @@
     "label": "Best Budget",
     "asin": "B0D41XL87F",
     "name": "Govee RGBIC Smart Table Lamp 2",
-    "price": 79.99,
+    "price": 69.99,
     "rating": 4.7,
-    "reviews_count": 2846,
+    "reviews_count": 2852,
     "reason": "The best-selling smart table lamp, with real white light and Matter.",
     "amazon_url": "https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1"
    },
@@ -76,15 +76,15 @@
    "asin": "B0GQTF4X6H",
    "name": "Govee Lantern Floor Lamp",
    "price": 129.99,
-   "why": "Highest score on the page (94): 4.7 stars from 531 reviews, $129.99.",
+   "why": "Highest score on the page (94): 4.7 stars from 536 reviews, $129.99.",
    "amazon_url": "https://www.amazon.com/dp/B0GQTF4X6H?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Budget",
    "asin": "B0D41XL87F",
    "name": "Govee RGBIC Smart Table Lamp 2",
-   "price": 79.99,
-   "why": "Highest score (86) among the cheapest third of picks (up to $109.99 each): 4.7 stars from 2,846 reviews, $79.99.",
+   "price": 69.99,
+   "why": "Highest score (86) among the cheapest third of picks (up to $104.99 each): 4.7 stars from 2,852 reviews, $69.99.",
    "amazon_url": "https://www.amazon.com/dp/B0D41XL87F?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 129.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 531,
+   "reviews_count": 536,
    "score": 94,
    "awards": [
     "Best Overall"
@@ -127,7 +127,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "2K+ bought in past month",
+   "bought_last_month": "1K+ bought in past month",
    "verdict": "A soft lantern that looks good switched off.",
    "pros": [
     "4.7 stars",
@@ -135,7 +135,7 @@
     "1,400 lm"
    ],
    "cons": [
-    "Only 531 reviews",
+    "Only 536 reviews",
     "$129.99",
     "Decor more than reading"
    ],
@@ -273,10 +273,10 @@
    "name": "Govee RGBIC Smart Table Lamp 2, Touch Bedside Small Table Lamp (Corded)",
    "brand": "Govee",
    "model": "RGBIC Smart Table Lamp 2",
-   "price": 79.99,
+   "price": 69.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 2846,
+   "reviews_count": 2852,
    "score": 86,
    "awards": [
     "Best Budget"
@@ -386,7 +386,7 @@
    "name": "Govee Uplighter Floor Lamp for Living Room, RGBIC Ripple Projector",
    "brand": "Govee",
    "model": "Uplighter Floor Lamp (ripple projector)",
-   "price": 179.99,
+   "price": 169.99,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 1741,
@@ -415,7 +415,7 @@
     "7K+ bought in the past month"
    ],
    "cons": [
-    "$179.99",
+    "$169.99",
     "Needs a tall ceiling for the ripples",
     "Corded"
    ],
@@ -444,7 +444,7 @@
    "price": 79.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 250,
+   "reviews_count": 253,
    "score": 85,
    "awards": [],
    "works_with": [
@@ -606,7 +606,7 @@
    "name": "Govee Torchiere Floor Lamp Work with Matter, Alexa, RGBIC Standing Lamp",
    "brand": "Govee",
    "model": "Torchiere Floor Lamp",
-   "price": 109.99,
+   "price": 104.99,
    "currency": "USD",
    "rating": 4.3,
    "reviews_count": 296,
@@ -632,7 +632,7 @@
    "pros": [
     "3 light zones",
     "Matter certified",
-    "$109.99"
+    "$104.99"
    ],
    "cons": [
     "Brightness isn't in the bullets",
@@ -676,6 +676,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

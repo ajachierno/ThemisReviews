@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Buttons and remotes",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,294 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Philips Hue Dimmer Switch V2 at $27.98, rated 4.7 stars from 4,297 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Philips Hue Dimmer Switch V2",
     "price": 27.98,
     "rating": 4.7,
-    "reviews_count": 4294,
+    "reviews_count": 4297,
     "reason": "The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.",
     "amazon_url": "https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "THIRDREALITY Smart Button",
     "price": 15.99,
     "rating": 4.3,
-    "reviews_count": 782,
+    "reviews_count": 783,
     "reason": "A simple Zigbee 3.0 button that names SmartThings, Hubitat, and Home Assistant.",
     "amazon_url": "https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Philips Hue Smart Button",
     "price": 32.99,
     "rating": 4.7,
-    "reviews_count": 4291,
+    "reviews_count": 4297,
     "reason": "A one-button Hue remote that sets the right light for the time of day.",
     "amazon_url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1"
    }
@@ -86,7 +86,7 @@
    "asin": "B08W8GLPD5",
    "name": "Philips Hue Dimmer Switch V2",
    "price": 27.98,
-   "why": "Highest score on the page (97): 4.7 stars from 4,294 reviews, $27.98.",
+   "why": "Highest score on the page (97): 4.7 stars from 4,297 reviews, $27.98.",
    "amazon_url": "https://www.amazon.com/dp/B08W8GLPD5?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -94,7 +94,7 @@
    "asin": "B09ZQGZX3G",
    "name": "THIRDREALITY Smart Button",
    "price": 15.99,
-   "why": "Highest score (82) among the cheapest third of picks (up to $22.99 each): 4.3 stars from 782 reviews, $15.99.",
+   "why": "Highest score (82) among the cheapest third of picks (up to $22.99 each): 4.3 stars from 783 reviews, $15.99.",
    "amazon_url": "https://www.amazon.com/dp/B09ZQGZX3G?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,7 +110,7 @@
    "asin": "B0FCZRXH8Z",
    "name": "Philips Hue Smart Button",
    "price": 32.99,
-   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,291 reviews, $32.99.",
+   "why": "Highest score (91) among the priciest third of picks: 4.7 stars from 4,297 reviews, $32.99.",
    "amazon_url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -125,7 +125,7 @@
    "price": 27.98,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4294,
+   "reviews_count": 4297,
    "score": 97,
    "awards": [
     "Best Overall"
@@ -146,7 +146,7 @@
    "bought_last_month": "3K+ bought in past month",
    "verdict": "The best all-around Zigbee remote: dimming, scenes, and a wall plate it pops out of.",
    "pros": [
-    "4.7 stars from 4,294 reviews",
+    "4.7 stars from 4,297 reviews",
     "Magnetic remote doubles as a wall switch",
     "Cycles through four scenes",
     "Sold by Amazon"
@@ -236,7 +236,7 @@
    "price": 32.99,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 4291,
+   "reviews_count": 4297,
    "score": 91,
    "awards": [
     "Best Premium"
@@ -263,7 +263,7 @@
    ],
    "cons": [
     "Requires a Hue Bridge",
-    "Only 4,291 reviews",
+    "Only 4,297 reviews",
     "$32.99"
    ],
    "specs": {
@@ -344,7 +344,7 @@
    "price": 15.99,
    "currency": "USD",
    "rating": 4.3,
-   "reviews_count": 782,
+   "reviews_count": 783,
    "score": 82,
    "awards": [
     "Best Budget"
@@ -362,12 +362,12 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "300+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "A simple Zigbee 3.0 button that names SmartThings, Hubitat, and Home Assistant.",
    "pros": [
     "Names SmartThings, Hubitat, and Home Assistant",
     "Magnet or tape mount",
-    "4.3 stars from 782 reviews"
+    "4.3 stars from 783 reviews"
    ],
    "cons": [
     "One button",
@@ -560,6 +560,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

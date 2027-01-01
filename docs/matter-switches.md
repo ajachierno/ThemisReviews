@@ -2,7 +2,7 @@
 
 Switches that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Matter; product type: Light switches. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-switches.html  
 Data (JSON): https://themisreviews.com/matter-switches.json  
@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/matter-switches.csv
 
 ## Quick answer
 
-Our top pick is the Tapo S515 at $19.99, rated 4.4 stars from 648 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Tapo S515 at $16.99, rated 4.4 stars from 648 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $19.99, 4.4 stars (648 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
+- Best Overall: [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1), $16.99, 4.4 stars (648 reviews). The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 - Best Budget: [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1), $14.39, 4.6 stars (639 reviews). One of the cheapest well-reviewed Matter switches. It keeps working on your local network when the internet is down.
 - Skip: MOES Matter-WiFi 1 gang switch. You can't tell from this listing what you're buying. The title says a single 1-gang switch, and the bullets describe a double switch that controls two fixtures.
 
@@ -22,10 +22,10 @@ We pulled the Matter light switches selling on Amazon and scored them on rating,
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.4 | 648 | 88 | Best Overall |
+| 1 | [Tapo S515](https://www.amazon.com/dp/B0DKHCF53T?tag=themisreviews-20&linkCode=ll1) | $16.99 | 4.4 | 648 | 88 | Best Overall |
 | 2 | [Aqara H2 (1 channel)](https://www.amazon.com/dp/B0DN1H69ZP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 80 | 84 |  |
 | 3 | [Eve Light Switch (Matter)](https://www.amazon.com/dp/B0DCK65T2Y?tag=themisreviews-20&linkCode=ll1) | $49.95 | 3.8 | 93 | 72 |  |
-| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $21.54 | 4.6 | 1241 | 71 |  |
+| 4 | [Kasa KS205](https://www.amazon.com/dp/B0CC8NP7ZD?tag=themisreviews-20&linkCode=ll1) | $21.99 | 4.6 | 1241 | 71 |  |
 | 5 | [Tapo S505](https://www.amazon.com/dp/B0C2B6RSDX?tag=themisreviews-20&linkCode=ll1) | $14.39 | 4.6 | 639 | 71 | Best Budget |
 | 6 | [Leviton D315S-1RW](https://www.amazon.com/dp/B0GR1TR26Y?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 323 | 71 |  |
 | 7 | [Tapo S505 (2-pack)](https://www.amazon.com/dp/B0CBNX6Q51?tag=themisreviews-20&linkCode=ll1) | $23.99 | 4.5 | 967 | 70 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Tapo Smart Switch, S515, Single-Pole/3-Way/4-Way, Matter Compatible
 
-Price $19.99, 4.4 stars from 648 Amazon reviews, score 88. 3K+ bought in past month.
+Price $16.99, 4.4 stars from 648 Amazon reviews, score 88. 2K+ bought in past month.
 
 The most capable Matter switch for the money: single-pole, 3-way, or 4-way, with energy tracking.
 
@@ -123,7 +123,7 @@ Review: https://themisreviews.com/matter-switches.html#B0DCK65T2Y
 
 Kasa Matter Smart Light Switch, KS205, Single Pole, Need Neutral Wire
 
-Price $21.54, 4.6 stars from 1241 Amazon reviews, score 71. 500+ bought in past month.
+Price $21.99, 4.6 stars from 1241 Amazon reviews, score 71. 500+ bought in past month.
 
 Kasa's Matter switch has the highest rating among the big sellers here. Good pick if you already use the Kasa app.
 
@@ -359,6 +359,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

@@ -2,7 +2,7 @@
 
 Wi-Fi and Bluetooth mmWave presence sensors, including Home Assistant favorites, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-presence-sensors.html  
 Data (JSON): https://themisreviews.com/wifi-presence-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the meross MS600 at $26.99, rated 4.0 stars from 211 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the meross MS600 at $26.99, rated 4.0 stars from 211 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [meross MS600](https://www.amazon.com/dp/B0DYC9235W?tag=themisreviews-20&linkCode=ll1), $26.99, 4.0 stars (211 reviews). A corded Matter-over-Wi-Fi presence sensor that pairs radar with PIR and a light sensor.
 - Best for Home Assistant: [AKAMATIS Presence Sensor v2.2](https://www.amazon.com/dp/B0FX7FXQGB?tag=themisreviews-20&linkCode=ll1), $24.99, 4.4 stars (61 reviews). A ready-made ESPHome presence sensor for Home Assistant, with an external antenna.
@@ -26,7 +26,7 @@ We pulled the Wi-Fi presence sensors on Amazon and scored them on rating, review
 | 3 | [Akamatis Presence Sensor v1.3](https://www.amazon.com/dp/B0H1TJD88B?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.8 | 30 | 84 |  |
 | 4 | [Aqara FP2](https://www.amazon.com/dp/B0BXWZMQJ3?tag=themisreviews-20&linkCode=ll1) | $82.99 | 3.6 | 2577 | 80 |  |
 | 5 | [SwitchBot mmWave Radar Motion Sensor](https://www.amazon.com/dp/B0FSRJT4KW?tag=themisreviews-20&linkCode=ll1) | $19.99 | 3.5 | 504 | 79 |  |
-| 6 | [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 276 | 76 |  |
+| 6 | [GoveeLife Human Presence Sensor](https://www.amazon.com/dp/B0CNRRT45G?tag=themisreviews-20&linkCode=ll1) | $27.99 | 4.0 | 277 | 76 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/wifi-presence-sensors.html#B0FSRJT4KW
 
 GoveeLife Human Presence Sensor, mmWave Radar & PIR Wired Motion Sensor
 
-Price $27.99, 4.0 stars from 276 Amazon reviews, score 76. 200+ bought in past month.
+Price $27.99, 4.0 stars from 277 Amazon reviews, score 76. 200+ bought in past month.
 
 A Wi-Fi radar and PIR presence sensor for Govee homes, with Alexa and Google support.
 
@@ -210,6 +210,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: New Best Overall: meross MS600. New Best for Home Assistant: AKAMATIS Presence Sensor v2.2. Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

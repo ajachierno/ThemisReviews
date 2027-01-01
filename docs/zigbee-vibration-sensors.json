@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#zigbee"
  },
  "product_type": "Vibration sensors",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,18 +34,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the THIRDREALITY Smart Vibration Sensor at $15.99, rated 4.2 stars from 672 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the THIRDREALITY Smart Vibration Sensor (3-pack) at $42.99, rated 4.2 stars from 670 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0C9DP249C",
-    "name": "THIRDREALITY Smart Vibration Sensor",
-    "price": 15.99,
+    "asin": "B0DG4KD97V",
+    "name": "THIRDREALITY Smart Vibration Sensor (3-pack)",
+    "price": 42.99,
     "rating": 4.2,
-    "reviews_count": 672,
-    "reason": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
-    "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 670,
+    "reason": "Three of the same sensor for washer, dryer, and mailbox.",
+    "amazon_url": "https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best for Aqara Homes",
@@ -63,11 +63,11 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0C9DP249C",
-   "name": "THIRDREALITY Smart Vibration Sensor",
-   "price": 15.99,
-   "why": "Highest score on the page (87): 4.2 stars from 672 reviews, $15.99.",
-   "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0DG4KD97V",
+   "name": "THIRDREALITY Smart Vibration Sensor (3-pack)",
+   "price": 42.99,
+   "why": "Highest score on the page (87): 4.2 stars from 670 reviews, $42.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best for Aqara Homes",
@@ -82,61 +82,6 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B0C9DP249C",
-   "name": "THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
-   "brand": "THIRDREALITY",
-   "model": "Smart Vibration Sensor",
-   "price": 15.99,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 672,
-   "score": 87,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "700+ bought in past month",
-   "verdict": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
-   "pros": [
-    "Built-in 110 dB alarm",
-    "Works with Echo, Home Assistant, SmartThings",
-    "700+ bought in the past month"
-   ],
-   "cons": [
-    "4.2 stars",
-    "No tilt detection listed",
-    "Sensitivity set by switches"
-   ],
-   "specs": {
-    "detects": "Vibration",
-    "sensitivity": "4 levels, physical switches",
-    "hub": "Any Zigbee 3.0 hub, incl. Echo",
-    "extras": "110 dB alarm with mute switch"
-   },
-   "features": {
-    "open_hub": true,
-    "tilt": false,
-    "alarm": true,
-    "adjust": true
-   },
-   "image": "https://m.media-amazon.com/images/I/419dq+VxnWL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-vibration-sensors.html#B0C9DP249C"
-  },
-  {
-   "rank": 2,
    "asin": "B0DG4KD97V",
    "name": "THIRDREALITY Zigbee Vibration Sensor 3 Pack with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
    "brand": "THIRDREALITY",
@@ -146,7 +91,9 @@
    "rating": 4.2,
    "reviews_count": 670,
    "score": 87,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant",
     "Amazon Alexa",
@@ -187,6 +134,59 @@
    "image": "https://m.media-amazon.com/images/I/51hCSa5V9tL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DG4KD97V?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/zigbee-vibration-sensors.html#B0DG4KD97V"
+  },
+  {
+   "rank": 2,
+   "asin": "B0C9DP249C",
+   "name": "THIRDREALITY Zigbee Vibration Sensor with 110 dB Alarm, Adjustable Sensitivity, Zigbee Hub Required",
+   "brand": "THIRDREALITY",
+   "model": "Smart Vibration Sensor",
+   "price": 15.99,
+   "currency": "USD",
+   "rating": 4.2,
+   "reviews_count": 668,
+   "score": 87,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "500+ bought in past month",
+   "verdict": "The best all-round vibration sensor: works with open hubs and sounds its own alarm.",
+   "pros": [
+    "Built-in 110 dB alarm",
+    "Works with Echo, Home Assistant, SmartThings",
+    "700+ bought in the past month"
+   ],
+   "cons": [
+    "4.2 stars",
+    "No tilt detection listed",
+    "Sensitivity set by switches"
+   ],
+   "specs": {
+    "detects": "Vibration",
+    "sensitivity": "4 levels, physical switches",
+    "hub": "Any Zigbee 3.0 hub, incl. Echo",
+    "extras": "110 dB alarm with mute switch"
+   },
+   "features": {
+    "open_hub": true,
+    "tilt": false,
+    "alarm": true,
+    "adjust": true
+   },
+   "image": "https://m.media-amazon.com/images/I/419dq+VxnWL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0C9DP249C?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/zigbee-vibration-sensors.html#B0C9DP249C"
   },
   {
    "rank": 3,
@@ -352,7 +352,7 @@
    "price": 29.99,
    "currency": "USD",
    "rating": 3.3,
-   "reviews_count": 164,
+   "reviews_count": 166,
    "score": 66,
    "awards": [],
    "works_with": [
@@ -415,6 +415,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "New Best Overall: THIRDREALITY Smart Vibration Sensor (3-pack).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

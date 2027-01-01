@@ -2,7 +2,7 @@
 
 SwitchBot curtain openers and blind tilters that retrofit what you already have, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Bluetooth; product type: Blinds and shades. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/bluetooth-blinds.html  
 Data (JSON): https://themisreviews.com/bluetooth-blinds.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/bluetooth-blinds.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.4 stars from 64 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SwitchBot Curtain opener 2-pack + Hub Mini at $179.99, rated 4.4 stars from 64 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1), $179.99, 4.4 stars (64 reviews). Everything you need for voice-controlled curtains in one box.
 
@@ -23,7 +23,7 @@ We pulled the Bluetooth curtain robots and blind tilters on Amazon and scored th
 | 1 | [SwitchBot Curtain opener 2-pack + Hub Mini](https://www.amazon.com/dp/B0FKH3PQT1?tag=themisreviews-20&linkCode=ll1) | $179.99 | 4.4 | 64 | 83 | Best Overall |
 | 2 | [SwitchBot Curtain 3 Rod (2025) 2-pack](https://www.amazon.com/dp/B0F9W85LWF?tag=themisreviews-20&linkCode=ll1) | $134.99 | 4.3 | 186 | 79 |  |
 | 3 | [SwitchBot Blind Tilt](https://www.amazon.com/dp/B0BMLFZ4CP?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.4 | 1496 | 77 |  |
-| 4 | [SwitchBot Curtain 3 Rod (2025) 2-pack with remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $144.99 | 3.9 | 277 | 75 |  |
+| 4 | [SwitchBot Curtain 3 Rod (2025) 2-pack with remote](https://www.amazon.com/dp/B0FB38TSRV?tag=themisreviews-20&linkCode=ll1) | $144.99 | 3.9 | 278 | 75 |  |
 | 5 | [SwitchBot Curtain 3 (U Rail)](https://www.amazon.com/dp/B0C6XZYFS7?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.4 | 556 | 70 |  |
 | 6 | [SwitchBot Curtain 3 Rod (2025)](https://www.amazon.com/dp/B0F8BR5Q66?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.5 | 187 | 70 |  |
 | 7 | [SwitchBot Curtain opener with solar panel](https://www.amazon.com/dp/B0FSL2PLK6?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.3 | 37 | 70 |  |
@@ -36,7 +36,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Automatic Curtain Opener 2-Pack with Hub Mini, Wi-Fi Remote Control, Alexa, Google Home, HomeKit
 
-Price $179.99, 4.4 stars from 64 Amazon reviews, score 83. 200+ bought in past month.
+Price $179.99, 4.4 stars from 64 Amazon reviews, score 83. 100+ bought in past month.
 
 Everything you need for voice-controlled curtains in one box.
 
@@ -117,7 +117,7 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0BMLFZ4CP
 
 SwitchBot 2025 Automatic Curtain Opener 2-Pack with Remote, Bluetooth, Add Hub for Alexa, Google, HomeKit
 
-Price $144.99, 3.9 stars from 277 Amazon reviews, score 75. 300+ bought in past month.
+Price $144.99, 3.9 stars from 278 Amazon reviews, score 75. 300+ bought in past month.
 
 Two openers plus a Bluetooth remote, for $4 more than the plain 2-pack.
 
@@ -171,7 +171,7 @@ Review: https://themisreviews.com/bluetooth-blinds.html#B0C6XZYFS7
 
 SwitchBot 2025 Curtain 3 Rod Automatic Curtain Opener, Bluetooth, Add Hub for Alexa, Google, HomeKit via Matter
 
-Price $69.99, 4.5 stars from 187 Amazon reviews, score 70. 300+ bought in past month.
+Price $69.99, 4.5 stars from 187 Amazon reviews, score 70. 200+ bought in past month.
 
 The 2025 rod model clears telescoping-rod bumps up to 4 mm.
 
@@ -291,6 +291,7 @@ Bluetooth robots need a hub for remote control and automations. Zigbee motors ne
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

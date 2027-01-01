@@ -2,7 +2,7 @@
 
 Air purifiers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Matter; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Matter; product type: Air purifiers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-air-purifiers.html  
 Data (JSON): https://themisreviews.com/matter-air-purifiers.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/matter-air-purifiers.csv
 
 ## Quick answer
 
-Our top pick is the SwitchBot Air Purifier at $89.99, rated 4.5 stars from 773 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SwitchBot Air Purifier at $89.99, rated 4.5 stars from 773 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [SwitchBot Air Purifier](https://www.amazon.com/dp/B0DG5QLWP6?tag=themisreviews-20&linkCode=ll1), $89.99, 4.5 stars (773 reviews). A Matter purifier that works natively with Apple Home, Alexa, and Google.
 
@@ -29,7 +29,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SwitchBot Air Purifier for Large Rooms, Matter, Up to 3620 ft², Washable Pre-filter, Pet Mode
 
-Price $89.99, 4.5 stars from 773 Amazon reviews, score 88. 400+ bought in past month.
+Price $89.99, 4.5 stars from 773 Amazon reviews, score 88. 300+ bought in past month.
 
 A Matter purifier that works natively with Apple Home, Alexa, and Google.
 

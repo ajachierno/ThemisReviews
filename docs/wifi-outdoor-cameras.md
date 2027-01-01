@@ -2,7 +2,7 @@
 
 Weatherproof Wi-Fi cameras, battery and wired, ranked from live Amazon data.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Outdoor cameras. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-outdoor-cameras.html  
 Data (JSON): https://themisreviews.com/wifi-outdoor-cameras.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-outdoor-cameras.csv
 
 ## Quick answer
 
-Our top pick is the Tapo MagCam C425 at $89.99, rated 4.2 stars from 4,030 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Tapo MagCam C425 at $89.99, rated 4.2 stars from 4,030 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1), $89.99, 4.2 stars (4,030 reviews). A magnetic, battery-powered 2K camera that sticks anywhere.
 - Most Popular: [Wyze Cam Pan v3](https://www.amazon.com/dp/B0BWSPP9HH?tag=themisreviews-20&linkCode=ll1), $87.98, 4.3 stars (34,556 reviews). An IP65 pan-tilt-zoom camera that works indoors or out, with microSD recording.
@@ -24,8 +24,8 @@ We pulled the best-selling outdoor Wi-Fi cameras on Amazon and scored them on ra
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo MagCam C425](https://www.amazon.com/dp/B0CHSK6M21?tag=themisreviews-20&linkCode=ll1) | $89.99 | 4.2 | 4030 | 93 | Best Overall |
 | 2 | [eufy SoloCam S340](https://www.amazon.com/dp/B0CCYP6KFM?tag=themisreviews-20&linkCode=ll1) | $119.99 | 4.1 | 7081 | 92 | Best Image |
-| 3 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.1 | 628 | 92 |  |
-| 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.3 | 6727 | 86 |  |
+| 3 | [eufy SoloCam E42](https://www.amazon.com/dp/B0FP2FKZ5Z?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.1 | 628 | 92 |  |
+| 4 | [DEKCO 2K pan-tilt dome (2-pack)](https://www.amazon.com/dp/B09QPJDF78?tag=themisreviews-20&linkCode=ll1) | $67.95 | 4.3 | 6727 | 86 |  |
 | 5 | [SEHMUA Solar 2K 360°](https://www.amazon.com/dp/B0BY8KN5CG?tag=themisreviews-20&linkCode=ll1) | $35.99 | 4.3 | 4722 | 85 |  |
 | 6 | [Aqara Camera G100](https://www.amazon.com/dp/B0F6CKH9BB?tag=themisreviews-20&linkCode=ll1) | $39.99 | 4.2 | 2100 | 85 |  |
 | 7 | [Reolink Lumus Pro 4K](https://www.amazon.com/dp/B0DCZGNQXB?tag=themisreviews-20&linkCode=ll1) | $99.99 | 4.2 | 358 | 85 |  |
@@ -93,7 +93,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0CCYP6KFM
 
 eufy Security SoloCam E42, 4K Solar Security Camera, AI Facial Recognition
 
-Price $99.99, 4.1 stars from 628 Amazon reviews, score 92. 1K+ bought in past month.
+Price $149.99, 4.1 stars from 628 Amazon reviews, score 92. 1K+ bought in past month.
 
 4K solar camera with on-device facial recognition and local storage.
 
@@ -105,7 +105,7 @@ Pros:
 
 Cons:
 
-- $99.99
+- $149.99
 - The listing doesn't name voice assistants
 - 4.1 stars
 
@@ -118,7 +118,7 @@ Review: https://themisreviews.com/wifi-outdoor-cameras.html#B0FP2FKZ5Z
 
 DEKCO 2K Outdoor WiFi Security Camera, Plug-in Pan-Tilt Dome, 2-Cam-Kit
 
-Price $79.99, 4.3 stars from 6727 Amazon reviews, score 86. 500+ bought in past month.
+Price $67.95, 4.3 stars from 6727 Amazon reviews, score 86. 500+ bought in past month.
 
 Two plug-in 2K pan-and-tilt domes for under $80.
 
@@ -317,6 +317,7 @@ Most cameras use 2.4 GHz, which reaches farther through walls. Some newer ones s
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon. New Best Image: eufy SoloCam S340.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

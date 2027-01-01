@@ -2,7 +2,7 @@
 
 Dimmers that work with Apple Home, Google Home, Alexa, SmartThings, and Home Assistant.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Matter; product type: Dimmers. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/matter-dimmers.html  
 Data (JSON): https://themisreviews.com/matter-dimmers.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/matter-dimmers.csv
 
 ## Quick answer
 
-Our top pick is the Leviton D26HD-1RW (2nd gen) at $57.24, rated 4.6 stars from 336 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Leviton D26HD-1RW (2nd gen) at $59.64, rated 4.6 stars from 338 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $57.24, 4.6 stars (336 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
-- Best Budget: [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1), $21.68, 4.6 stars (1,129 reviews). Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.
+- Best Overall: [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1), $59.64, 4.6 stars (338 reviews). The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
+- Best Budget: [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1), $21.68, 4.6 stars (1,130 reviews). Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.
 - Best No-Neutral: [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (71 reviews). The only Matter dimmer here that installs without a neutral, with brightness limits to tame LEDs.
 - Skip: Legrand Radiant Wi-Fi Matter dimmer (listing). The title says smart dimmer light switch, but the bullets describe a smart outlet. With the listing contradicting itself, you can't be sure what will arrive.
 
@@ -23,10 +23,10 @@ We pulled the Matter dimmers selling on Amazon and scored them on rating, review
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $57.24 | 4.6 | 336 | 85 | Best Overall |
-| 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $41.99 | 4.4 | 470 | 83 |  |
+| 1 | [Leviton D26HD-1RW (2nd gen)](https://www.amazon.com/dp/B0BVKYKKRK?tag=themisreviews-20&linkCode=ll1) | $59.64 | 4.6 | 338 | 85 | Best Overall |
+| 2 | [Tapo S515D kit](https://www.amazon.com/dp/B0DKGXY4DL?tag=themisreviews-20&linkCode=ll1) | $36.99 | 4.4 | 470 | 83 |  |
 | 3 | [Aqara H2 dimmer](https://www.amazon.com/dp/B0F2N68K3C?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 71 | 76 | Best No-Neutral |
-| 4 | [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1) | $21.68 | 4.6 | 1129 | 71 | Best Budget |
+| 4 | [Kasa KS225](https://www.amazon.com/dp/B0CC8KRB2N?tag=themisreviews-20&linkCode=ll1) | $21.68 | 4.6 | 1130 | 71 | Best Budget |
 | 5 | [Tapo S505D](https://www.amazon.com/dp/B0C2B8SP3W?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.6 | 857 | 71 |  |
 | 6 | [Tapo S505D (2-pack)](https://www.amazon.com/dp/B0CBNXTBSY?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.6 | 857 | 71 |  |
 | 7 | [Leviton D2710-1BW (0-10V)](https://www.amazon.com/dp/B0F63SKQXF?tag=themisreviews-20&linkCode=ll1) | $71.99 | 4.8 | 36 | 70 |  |
@@ -40,7 +40,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Leviton Decora Smart Dimmer Switch, Wi-Fi 2nd Gen, Matter, Neutral Required, D26HD-1RW
 
-Price $57.24, 4.6 stars from 336 Amazon reviews, score 85. 100+ bought in past month.
+Price $59.64, 4.6 stars from 338 Amazon reviews, score 85. 100+ bought in past month.
 
 The most configurable Matter dimmer here, with bulb-type, min-dim, and max-bright settings to stop flicker.
 
@@ -69,7 +69,7 @@ Review: https://themisreviews.com/matter-dimmers.html#B0BVKYKKRK
 
 Tapo Matter Smart 3-Way Dimmer Switch Kit, S515D KIT
 
-Price $41.99, 4.4 stars from 470 Amazon reviews, score 83. 1K+ bought in past month.
+Price $36.99, 4.4 stars from 470 Amazon reviews, score 83. 1K+ bought in past month.
 
 The Matter dimmer to get for a light you control from two places. It tracks energy use too.
 
@@ -125,7 +125,7 @@ Review: https://themisreviews.com/matter-dimmers.html#B0F2N68K3C
 
 Kasa Matter Smart Dimmer Switch, KS225, Single Pole, Need Neutral Wire
 
-Price $21.68, 4.6 stars from 1129 Amazon reviews, score 71.
+Price $21.68, 4.6 stars from 1130 Amazon reviews, score 71.
 
 Kasa's Matter dimmer, with the most reviews of any Matter dimmer here.
 
@@ -361,6 +361,7 @@ If you're comfortable replacing an ordinary switch, the job is similar: power of
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

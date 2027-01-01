@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Hubs and controllers",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Aqara Hub M3 at $149.99, rated 4.1 stars from 1,817 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Aqara Hub M3 at $149.99, rated 4.1 stars from 1,819 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Aqara Hub M3",
     "price": 149.99,
     "rating": 4.1,
-    "reviews_count": 1817,
+    "reviews_count": 1819,
     "reason": "The most capable Matter hub here: a Thread border router, IR blaster, and local automations in one box.",
     "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Aqara Hub M100",
     "price": 49.99,
     "rating": 3.8,
-    "reviews_count": 1153,
+    "reviews_count": 1154,
     "reason": "A tiny, cheap Thread border router and Matter bridge that plugs into any USB port.",
     "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
    },
@@ -83,7 +83,7 @@
    "asin": "B0CWLHSKYC",
    "name": "Aqara Hub M3",
    "price": 149.99,
-   "why": "Highest score on the page (88): 4.1 stars from 1,817 reviews, $149.99.",
+   "why": "Highest score on the page (88): 4.1 stars from 1,819 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -91,7 +91,7 @@
    "asin": "B0DWK8318H",
    "name": "Aqara Hub M100",
    "price": 49.99,
-   "why": "Highest score (85) among the cheapest third of picks (up to $59.90 each): 3.8 stars from 1,153 reviews, $49.99.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $59.90 each): 3.8 stars from 1,154 reviews, $49.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DWK8318H?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -114,7 +114,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.1,
-   "reviews_count": 1817,
+   "reviews_count": 1819,
    "score": 88,
    "awards": [
     "Best Overall"
@@ -283,7 +283,7 @@
    "price": 49.99,
    "currency": "USD",
    "rating": 3.8,
-   "reviews_count": 1153,
+   "reviews_count": 1154,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -338,7 +338,7 @@
    "name": "Amazon Echo Hub (newest model), 8\", Redesigned with customizable control and Alexa+, Smart home hub compatible with thousands of devices",
    "brand": "Amazon",
    "model": "Echo Hub",
-   "price": 129.99,
+   "price": 179.99,
    "currency": "USD",
    "rating": 3.9,
    "reviews_count": 1901,
@@ -494,9 +494,9 @@
    "model": "H110",
    "price": 26.99,
    "currency": "USD",
-   "rating": 4.3,
+   "rating": 4.2,
    "reviews_count": 255,
-   "score": 75,
+   "score": 74,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -635,6 +635,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

@@ -2,7 +2,7 @@
 
 mmWave presence sensors that know when you're sitting still, ranked.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Zigbee; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Zigbee; product type: Presence sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-presence-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-presence-sensors.json  
@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/zigbee-presence-sensors.csv
 
 ## Quick answer
 
-Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 320 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the SONOFF SNZB-06P24 at $24.90, rated 4.0 stars from 323 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (320 reviews). Detects breathing-level movement and lets you set up to seven zones.
-- Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,167 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
+- Best Overall: [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1), $24.90, 4.0 stars (323 reviews). Detects breathing-level movement and lets you set up to seven zones.
+- Best Battery-Powered: [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1), $49.99, 3.8 stars (1,171 reviews). A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
 - Best for Aqara Homes: [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1), $49.99, 4.0 stars (530 reviews). Aqara's wired presence sensor that ignores small pets, for Aqara hub owners.
 
 We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating, review volume, and features: radar band, light sensing, and open Zigbee 3.0 pairing.
@@ -22,8 +22,8 @@ We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.0 | 320 | 86 | Best Overall |
-| 2 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1167 | 83 | Best Battery-Powered |
+| 1 | [SONOFF SNZB-06P24](https://www.amazon.com/dp/B0GZVPQQRX?tag=themisreviews-20&linkCode=ll1) | $24.90 | 4.0 | 323 | 86 | Best Overall |
+| 2 | [Aqara FP300](https://www.amazon.com/dp/B0FG2MD3YP?tag=themisreviews-20&linkCode=ll1) | $49.99 | 3.8 | 1171 | 83 | Best Battery-Powered |
 | 3 | [SONOFF SNZB-06P](https://www.amazon.com/dp/B0CNGKFG9Y?tag=themisreviews-20&linkCode=ll1) | $17.90 | 4.0 | 569 | 80 |  |
 | 4 | [Haozee Zigbee presence sensor](https://www.amazon.com/dp/B0GY3ZBWFL?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.8 | 65 | 76 |  |
 | 5 | [THIRDREALITY Presence Sensor R3](https://www.amazon.com/dp/B0GJZ3B7WY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.5 | 82 | 74 |  |
@@ -39,7 +39,7 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 SONOFF SNZB-06P24 Zigbee Presence Sensor, 24GHz mmWave and Light Sensor, Zone Positioning, USB-C Powered, Hub Required
 
-Price $24.90, 4.0 stars from 320 Amazon reviews, score 86. 400+ bought in past month.
+Price $24.90, 4.0 stars from 323 Amazon reviews, score 86. 400+ bought in past month.
 
 Detects breathing-level movement and lets you set up to seven zones.
 
@@ -67,7 +67,7 @@ Review: https://themisreviews.com/zigbee-presence-sensors.html#B0GZVPQQRX
 
 Aqara Presence Sensor FP300 1 Pack, Wireless 5-in-1 mmWave Motion Sensor
 
-Price $49.99, 3.8 stars from 1167 Amazon reviews, score 83. 2K+ bought in past month.
+Price $49.99, 3.8 stars from 1171 Amazon reviews, score 83. 1K+ bought in past month.
 
 A 5-in-1 battery sensor that works over Zigbee or Matter over Thread.
 
@@ -324,6 +324,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

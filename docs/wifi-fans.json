@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#wifi"
  },
  "product_type": "Fans",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,8 +34,8 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 522 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the Levoit Smart Tower Fan (26 ft/s) at $129.99, rated 4.6 stars from 522 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -49,13 +49,13 @@
    },
    {
     "label": "Best Budget",
-    "asin": "B0F8Q1GY69",
-    "name": "Della 42-inch Smart Tower Fan",
-    "price": 99.96,
+    "asin": "B0BRKPCJ7P",
+    "name": "DREO Smart Tower Fan (90°)",
+    "price": 89.99,
     "rating": 4.5,
-    "reviews_count": 292,
-    "reason": "The most airflow listed here at a budget price.",
-    "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
+    "reviews_count": 30119,
+    "reason": "The cheap way into a smart fan that changes speed with the room temperature.",
+    "amazon_url": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Premium",
@@ -81,11 +81,11 @@
   },
   {
    "label": "Best Budget",
-   "asin": "B0F8Q1GY69",
-   "name": "Della 42-inch Smart Tower Fan",
-   "price": 99.96,
-   "why": "Highest score (90) among the cheapest third of picks (up to $99.96 each): 4.5 stars from 292 reviews, $99.96.",
-   "amazon_url": "https://www.amazon.com/dp/B0F8Q1GY69?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0BRKPCJ7P",
+   "name": "DREO Smart Tower Fan (90°)",
+   "price": 89.99,
+   "why": "Highest score (84) among the cheapest third of picks (up to $98.94 each): 4.5 stars from 30,119 reviews, $89.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Premium",
@@ -161,9 +161,7 @@
    "rating": 4.5,
    "reviews_count": 292,
    "score": 90,
-   "awards": [
-    "Best Budget"
-   ],
+   "awards": [],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -315,7 +313,9 @@
    "rating": 4.5,
    "reviews_count": 30119,
    "score": 84,
-   "awards": [],
+   "awards": [
+    "Best Budget"
+   ],
    "works_with": [
     "Amazon Alexa",
     "Google Home"
@@ -360,7 +360,7 @@
    "name": "DREO Smart Tower Fan for Bedroom, Upgraded DC 28ft/s Velocity, 9 Speeds",
    "brand": "DREO",
    "model": "Tower Fan 519S",
-   "price": 109.99,
+   "price": 98.94,
    "currency": "USD",
    "rating": 4.6,
    "reviews_count": 177,
@@ -384,7 +384,7 @@
     "DC motor"
    ],
    "cons": [
-    "$109.99",
+    "$98.94",
     "90° oscillation",
     "Noise level isn't in the bullets"
    ],
@@ -468,6 +468,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "New Best Budget: DREO Smart Tower Fan (90°).",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

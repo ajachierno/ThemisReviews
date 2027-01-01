@@ -2,7 +2,7 @@
 
 Smart deadbolts with built-in Wi-Fi, no hub needed.
 
-Data captured 2026-12-31 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Wi-Fi; product type: Smart locks. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/wifi-locks.html  
 Data (JSON): https://themisreviews.com/wifi-locks.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/wifi-locks.csv
 
 ## Quick answer
 
-Our top pick is the Wyze Lock Bolt v2 at $79.00, rated 4.5 stars from 1,768 Amazon reviews (prices checked Dec 31, 2026).
+Our top pick is the Wyze Lock Bolt v2 at $79.00, rated 4.5 stars from 1,768 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Wyze Lock Bolt v2](https://www.amazon.com/dp/B0FD3WMV2T?tag=themisreviews-20&linkCode=ll1), $79.00, 4.5 stars (1,768 reviews). A fast fingerprint lock with auto-lock and a USB-C emergency port, for $79.00.
 - Best Budget: [Veise VE012W](https://www.amazon.com/dp/B0F6N86ZTM?tag=themisreviews-20&linkCode=ll1), $79.99, 4.3 stars (928 reviews). A fingerprint Wi-Fi lock with auto-lock and unlimited one-time codes.

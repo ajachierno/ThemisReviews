@@ -2,7 +2,7 @@
 
 Cheap Zigbee leak sensors, many with built-in alarms, ranked.
 
-Data captured 2026-12-30 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
+Data captured 2027-01-01 from Amazon listings; protocol: Zigbee; product type: Leak sensors. Prices, ratings and review counts change daily; check the listing before relying on a number.
 
 Web page: https://themisreviews.com/zigbee-leak-sensors.html  
 Data (JSON): https://themisreviews.com/zigbee-leak-sensors.json  
@@ -10,7 +10,7 @@ Data (CSV): https://themisreviews.com/zigbee-leak-sensors.csv
 
 ## Quick answer
 
-Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 536 Amazon reviews (prices checked Dec 30, 2026).
+Our top pick is the Aeotec SmartThings Water Leak Sensor at $39.99, rated 4.5 stars from 536 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Aeotec SmartThings Water Leak Sensor](https://www.amazon.com/dp/B095TR9NYR?tag=themisreviews-20&linkCode=ll1), $39.99, 4.5 stars (536 reviews). SmartThings' official leak sensor, with temperature monitoring and the best rating here.
 - Best Budget: [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1), $13.99, 4.2 stars (52 reviews). ThirdReality's newer, cheaper sensor with a 3-year battery.
@@ -28,7 +28,7 @@ We pulled the Zigbee water leak sensors selling on Amazon and scored them on rat
 | 3 | [SONOFF SNZB-05P with cable](https://www.amazon.com/dp/B0DFVYCBK2?tag=themisreviews-20&linkCode=ll1) | $22.90 | 4.4 | 275 | 86 |  |
 | 4 | [THIRDREALITY Zigbee leak sensor](https://www.amazon.com/dp/B09GYFN8VL?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.2 | 364 | 85 | Best with Alarm |
 | 5 | [THIRDREALITY WL2](https://www.amazon.com/dp/B0GK19F6Z2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.2 | 52 | 80 | Best Budget |
-| 6 | [Centralite Water Sensor](https://www.amazon.com/dp/B072DYHPY7?tag=themisreviews-20&linkCode=ll1) | $9.72 | 3.8 | 150 | 71 |  |
+| 6 | [Centralite Water Sensor](https://www.amazon.com/dp/B072DYHPY7?tag=themisreviews-20&linkCode=ll1) | $14.95 | 3.8 | 150 | 71 |  |
 | 7 | [Aqara Water Leak Sensor](https://www.amazon.com/dp/B07D39MSZS?tag=themisreviews-20&linkCode=ll1) | $18.99 | 4.2 | 3725 | 68 |  |
 | 8 | [Haozee Zigbee water detector](https://www.amazon.com/dp/B0GWQKHST5?tag=themisreviews-20&linkCode=ll1) | $14.99 | 3.4 | 14 | 63 |  |
 
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/zigbee-leak-sensors.html#B0GK19F6Z2
 
 Centralite by Ezlo Zigbee Smart Water Sensor, Water Leak Detector
 
-Price $9.72, 3.8 stars from 150 Amazon reviews, score 71.
+Price $14.95, 3.8 stars from 150 Amazon reviews, score 71.
 
 A simple leak sensor with pull-tab pairing. Works on any non-conductive floor.
 
@@ -184,7 +184,7 @@ Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey 
 Pros:
 
 - Pull-tab pairing
-- $9.72
+- $14.95
 - Battery pre-installed
 
 Cons:
@@ -272,6 +272,7 @@ Not on its own. Paired with a smart water shut-off valve through your hub or app
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-28: Prices, ratings, and review counts refreshed from Amazon.

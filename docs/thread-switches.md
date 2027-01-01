@@ -121,7 +121,7 @@ Review: https://themisreviews.com/thread-switches.html#B0F2N68K3C
 
 Aqara Smart Light Switch H2 (2-in-1 Neutral, 2 Buttons, 2 Channels)
 
-Price $49.99, 4.4 stars from 73 Amazon reviews, score 73. 200+ bought in past month.
+Price $49.99, 4.4 stars from 73 Amazon reviews, score 73. 100+ bought in past month.
 
 The two-load version of the H2: one switch runs two circuits over Thread or Zigbee, with or without a neutral.
 
