@@ -10,9 +10,9 @@ Data (CSV): https://themisreviews.com/bluetooth-propane-monitors.csv
 
 ## Quick answer
 
-Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,924 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the Mopeka Pro Check at $65.99, rated 4.3 stars from 2,929 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Mopeka Pro Check](https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1), $65.99, 4.3 stars (2,924 reviews). The standard for grill and RV tanks: it reads the level through the steel.
+- Best Overall: [Mopeka Pro Check](https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1), $65.99, 4.3 stars (2,929 reviews). The standard for grill and RV tanks: it reads the level through the steel.
 
 We pulled the Bluetooth propane tank monitors on Amazon and scored them on rating, review volume, and features: range, Wi-Fi bridge support, tank compatibility, and battery life.
 
@@ -20,8 +20,8 @@ We pulled the Bluetooth propane tank monitors on Amazon and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Mopeka Pro Check](https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1) | $65.99 | 4.3 | 2924 | 80 | Best Overall |
-| 2 | [Mopeka Pro Check Universal](https://www.amazon.com/dp/B0C7HJ9J14?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.2 | 1048 | 79 |  |
+| 1 | [Mopeka Pro Check](https://www.amazon.com/dp/B09J6MXJKT?tag=themisreviews-20&linkCode=ll1) | $65.99 | 4.3 | 2929 | 80 | Best Overall |
+| 2 | [Mopeka Pro Check Universal](https://www.amazon.com/dp/B0C7HJ9J14?tag=themisreviews-20&linkCode=ll1) | $72.99 | 4.2 | 1065 | 79 |  |
 | 3 | [Senso4s Wireless Propane Tank Gauge](https://www.amazon.com/dp/B0FBSQV5HR?tag=themisreviews-20&linkCode=ll1) | $69.00 | 3.7 | 31 | 59 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
@@ -30,13 +30,13 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 Mopeka Pro Check Bluetooth Propane Tank Sensor, Magnetic, 250 Gallon Max
 
-Price $65.99, 4.3 stars from 2924 Amazon reviews, score 80. 2K+ bought in past month.
+Price $65.99, 4.3 stars from 2929 Amazon reviews, score 80. 2K+ bought in past month.
 
 The standard for grill and RV tanks: it reads the level through the steel.
 
 Pros:
 
-- 2,924 reviews
+- 2,929 reviews
 - No tools to install
 - Works with Mopeka's Wi-Fi bridge
 
@@ -55,7 +55,7 @@ Review: https://themisreviews.com/bluetooth-propane-monitors.html#B09J6MXJKT
 
 Mopeka Pro Check Universal Bluetooth Sensor for Steel Tanks, 250-Gallon
 
-Price $72.99, 4.2 stars from 1048 Amazon reviews, score 79. 1K+ bought in past month.
+Price $72.99, 4.2 stars from 1065 Amazon reviews, score 79. 1K+ bought in past month.
 
 Mopeka's universal sensor with up to five years of battery.
 

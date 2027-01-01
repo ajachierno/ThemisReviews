@@ -14,7 +14,7 @@
  },
  "product_type": "Fireplace controls",
  "data_captured": "2027-01-01",
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -73,7 +73,7 @@
     "name": "Durablow SH4001D",
     "price": 76.46,
     "rating": 4.8,
-    "reviews_count": 7,
+    "reviews_count": 8,
     "reason": "Runs the gas valve and the fireplace blower fan from one app, with off, low, medium and high fan settings.",
     "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1"
    }
@@ -110,7 +110,7 @@
    "asin": "B0BN1K67CT",
    "name": "Durablow SH4001D",
    "price": 76.46,
-   "why": "Highest score of the picks that fit this award (66): 4.8 stars from 7 reviews, $76.46.",
+   "why": "Highest score of the picks that fit this award (67): 4.8 stars from 8 reviews, $76.46.",
    "amazon_url": "https://www.amazon.com/dp/B0BN1K67CT?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -343,7 +343,7 @@
    "price": 129.0,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 4134,
+   "reviews_count": 4137,
    "score": 74,
    "awards": [],
    "works_with": [
@@ -357,12 +357,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "No wiring at all: BOND learns your fireplace's existing remote and sends its signal from the app or a voice command.",
    "pros": [
     "No wiring at the valve",
     "Also runs ceiling fans and shades",
-    "4,134 reviews"
+    "4,137 reviews"
    ],
    "cons": [
     "Only works if the fireplace already has a remote",
@@ -395,7 +395,7 @@
    "price": 35.96,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 499,
+   "reviews_count": 500,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -499,8 +499,8 @@
    "price": 76.46,
    "currency": "USD",
    "rating": 4.8,
-   "reviews_count": 7,
-   "score": 66,
+   "reviews_count": 8,
+   "score": 67,
    "awards": [
     "Best with Blower Control"
    ],
@@ -524,7 +524,7 @@
     "Lists Dexen and SIT IPI modules"
    ],
    "cons": [
-    "Only 7 reviews",
+    "Only 8 reviews",
     "No thermostat",
     "Needs an outlet near the fireplace"
    ],
@@ -570,6 +570,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-28",
    "notes": [

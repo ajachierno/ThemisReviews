@@ -93,45 +93,6 @@
       ]
     },
     {
-      "asin": "B0CCP6HLN5",
-      "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter Enabled), IP65 Indoor/Outdoor Thermometer",
-      "brand": "SwitchBot",
-      "model": "4 outdoor sensors + Hub 2 (Matter)",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "SwitchBot app",
-      "specs": {
-        "measures": "Temperature, humidity, dew point",
-        "radio": "Bluetooth sensors, Matter through Hub 2",
-        "display": "Hub 2 screen",
-        "extras": "IP65 sensors"
-      },
-      "features": {
-        "display": true,
-        "thread": false,
-        "outdoor": true,
-        "extra": true
-      },
-      "verdict": "Four weatherproof sensors and the hub that brings them into Matter.",
-      "pros": [
-        "4 IP65 sensors",
-        "Hub 2 included",
-        "10,411 reviews"
-      ],
-      "cons": [
-        "Sensors reach Matter only through the hub",
-        "$88.39",
-        "4.2 stars"
-      ]
-    },
-    {
       "asin": "B0D81BVH6P",
       "brand": "Eve",
       "model": "Weather (Matter)",
@@ -240,7 +201,8 @@
         "$39.99",
         "Alexa isn't named in the bullets"
       ]
-    }
+    },
+    {"asin": "B0HK46FX5S", "name": "Qingping Temp & RH Monitor T (CGG3T), Thermometer Hygrometer with Matter over Thread and E-Ink Display", "brand": "Qingping", "model": "Temp & RH Monitor T (Matter)", "systems": ["home-assistant", "apple-home", "google-home", "alexa", "smartthings", "hubitat", "homey"], "specs": {"measures": "Temperature, humidity", "radio": "Thread (Matter), Bluetooth", "display": "E-Ink", "extras": "Magnetic, desk, or wall mount"}, "features": {"display": true, "thread": true, "outdoor": false, "extra": false}, "verdict": "An indoor Thread sensor with an E-Ink screen that reads like paper and a Sensirion sensor inside.", "pros": ["E-Ink display", "Sensirion temperature and humidity sensor", "Sticks to metal, stands, or mounts on a wall", "Up to 12 months on one AAA battery, per the listing"], "cons": ["Only 26 reviews", "Updates the app about every 10 minutes", "Needs a Matter hub and a Thread border router"]}
   ],
   "avoid": []
 }

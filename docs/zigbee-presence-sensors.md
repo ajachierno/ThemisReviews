@@ -29,9 +29,8 @@ We pulled the Zigbee mmWave presence sensors on Amazon and scored them on rating
 | 5 | [THIRDREALITY Presence Sensor R3](https://www.amazon.com/dp/B0GJZ3B7WY?tag=themisreviews-20&linkCode=ll1) | $37.99 | 3.5 | 82 | 74 |  |
 | 6 | [Aqara FP1E](https://www.amazon.com/dp/B0D5QPH3T6?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.0 | 530 | 66 | Best for Aqara Homes |
 | 7 | [WenzhiIoT 5.8 GHz Zigbee presence sensor](https://www.amazon.com/dp/B0D8Y63LGN?tag=themisreviews-20&linkCode=ll1) | $15.99 | 3.8 | 52 | 63 |  |
-| 8 | [THIRDREALITY Presence Sensor R2](https://www.amazon.com/dp/B0GWM6YVQL?tag=themisreviews-20&linkCode=ll1) | $31.99 | 3.4 | 26 | 62 |  |
-| 9 | [Blindsmart Battery Zigbee presence sensor](https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.9 | 28 | 59 |  |
-| 10 | [PersianCat Zigbee mmWave presence sensor](https://www.amazon.com/dp/B0GYJ3LQ5W?tag=themisreviews-20&linkCode=ll1) | $18.99 | 3.3 | 21 | 55 |  |
+| 8 | [Blindsmart Battery Zigbee presence sensor](https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1) | $29.99 | 3.9 | 28 | 59 |  |
+| 9 | [PersianCat Zigbee mmWave presence sensor](https://www.amazon.com/dp/B0GYJ3LQ5W?tag=themisreviews-20&linkCode=ll1) | $18.99 | 3.3 | 21 | 55 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -227,34 +226,7 @@ Specs: radar: 5.8 GHz; power: Not stated in bullets; extras: Light, distance; hu
 Buy on Amazon: https://www.amazon.com/dp/B0D8Y63LGN?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-presence-sensors.html#B0D8Y63LGN
 
-### 8. THIRDREALITY Presence Sensor R2
-
-THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings
-
-Price $31.99, 3.4 stars from 26 Amazon reviews, score 62. 100+ bought in past month.
-
-A battery-powered mmWave sensor that names ZHA, Zigbee2MQTT, SmartThings, and Homey.
-
-Works with: Home Assistant, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
-
-Pros:
-
-- AA battery powered
-- Names Home Assistant, SmartThings, and Homey
-- Detects through wood and glass
-
-Cons:
-
-- 3.4 stars from 26 reviews
-- No light sensor
-- $31.99
-
-Specs: radar: 24 GHz mmWave; power: 3 AA batteries; extras: Adjustable sensitivity; hub: Zigbee hub
-
-Buy on Amazon: https://www.amazon.com/dp/B0GWM6YVQL?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/zigbee-presence-sensors.html#B0GWM6YVQL
-
-### 9. Blindsmart Battery Zigbee presence sensor
+### 8. Blindsmart Battery Zigbee presence sensor
 
 Zigbee Human Presence Sensor, Battery-Powered, Zigbee Hub Required
 
@@ -281,7 +253,7 @@ Specs: radar: 24 GHz; power: 1 replaceable battery; extras: None listed; hub: Tu
 Buy on Amazon: https://www.amazon.com/dp/B0H5CLBGWV?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/zigbee-presence-sensors.html#B0H5CLBGWV
 
-### 10. PersianCat Zigbee mmWave presence sensor
+### 9. PersianCat Zigbee mmWave presence sensor
 
 Zigbee Human Presence Sensor, Millimeter Wave Radar, Detects Stationary People, Works with Home Assistant, SmartThings, Hubitat or Echo
 
@@ -324,7 +296,7 @@ Some models, like the Aqara FP2, support zones, so a desk, couch, and bed can tr
 
 ## What changed
 
-- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon. Dropped THIRDREALITY Presence Sensor R2.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

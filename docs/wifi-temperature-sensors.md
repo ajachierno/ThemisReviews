@@ -30,7 +30,7 @@ We pulled the Wi-Fi temperature and humidity monitors selling on Amazon and scor
 | 5 | [GoveeLife 2.0 Gateway + 3 mini sensors](https://www.amazon.com/dp/B0DQ88P15G?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 818 | 87 |  |
 | 6 | [YoLink Freezer thermometer kit (3 + hub)](https://www.amazon.com/dp/B0F245PNYH?tag=themisreviews-20&linkCode=ll1) | $79.59 | 4.7 | 1090 | 85 |  |
 | 7 | [Govee H5179](https://www.amazon.com/dp/B0872ZWV8X?tag=themisreviews-20&linkCode=ll1) | $33.99 | 4.3 | 8000 | 81 |  |
-| 8 | [SwitchBot 4 outdoor sensors + Hub 2](https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1) | $88.39 | 4.2 | 10632 | 80 |  |
+| 8 | [SwitchBot Meter + Hub Mini](https://www.amazon.com/dp/B0BGL91SLD?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.2 | 15349 | 80 |  |
 | 9 | [Temp Stick Remote Wi-Fi sensor](https://www.amazon.com/dp/B01HH7YD2Y?tag=themisreviews-20&linkCode=ll1) | $149.00 | 4.4 | 3977 | 76 |  |
 | 10 | [Gaoducash Tuya Wi-Fi sensor](https://www.amazon.com/dp/B0B58VSJDG?tag=themisreviews-20&linkCode=ll1) | $13.99 | 3.8 | 805 | 70 |  |
 
@@ -222,32 +222,33 @@ Specs: connection: Wi-Fi + Bluetooth; accuracy: ±0.54°F, ±3% RH; display: No 
 Buy on Amazon: https://www.amazon.com/dp/B0872ZWV8X?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-temperature-sensors.html#B0872ZWV8X
 
-### 8. SwitchBot 4 outdoor sensors + Hub 2
+### 8. SwitchBot Meter + Hub Mini
 
-SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer
+SwitchBot WiFi Hygrometer Thermometer with Hub Mini, Dew Point and VPD, Works with Alexa and Google Home
 
-Price $88.39, 4.2 stars from 10632 Amazon reviews, score 80. 50+ bought in past month.
+Price $29.99, 4.2 stars from 15349 Amazon reviews, score 80.
 
-Four IP65 indoor-outdoor sensors and a Matter hub that shares them with every major platform.
+A screen you can read across the room, plus the hub that gets it online and talking to Alexa and Google.
 
-Works with: Home Assistant, Apple Home, Google Home, Amazon Alexa, SmartThings, Hubitat Elevation, Homey Pro
+Works with: Amazon Alexa, Google Home, Home Assistant (SwitchBot app)
 
 Pros:
 
-- IP65 for indoors or out
-- Hub 2 bridges the sensors to Matter
-- 10,632 reviews
+- Hub Mini included
+- Display with dew point and VPD in the app
+- Unlimited data storage through the hub
+- 4.2 stars from 15,349 reviews
 
 Cons:
 
-- $88.39
-- Accuracy isn't in the bullets
-- No displays on the sensors
+- Accuracy isn't stated in the bullets
+- One sensor in the box
+- Hub Mini is 2.4 GHz only
 
-Specs: connection: Bluetooth to Hub 2 on Wi-Fi; accuracy: Not stated in bullets; display: No display; pack: 4 sensors + Hub 2; extras: IP65, Matter through Hub 2
+Specs: connection: Bluetooth to Hub Mini on Wi-Fi; accuracy: Not stated in bullets; display: Yes, large digits; pack: 1 sensor + Hub Mini; extras: Dew point and VPD, CSV export
 
-Buy on Amazon: https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-temperature-sensors.html#B0CCP6HLN5
+Buy on Amazon: https://www.amazon.com/dp/B0BGL91SLD?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-temperature-sensors.html#B0BGL91SLD
 
 ### 9. Temp Stick Remote Wi-Fi sensor
 
@@ -334,7 +335,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
-- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon. Added SwitchBot Meter + Hub Mini. Dropped SwitchBot 4 outdoor sensors + Hub 2.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

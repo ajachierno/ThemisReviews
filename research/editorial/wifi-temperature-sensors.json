@@ -267,45 +267,6 @@
       ]
     },
     {
-      "asin": "B0CCP6HLN5",
-      "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
-      "brand": "SwitchBot",
-      "model": "4 outdoor sensors + Hub 2",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "connection": "Bluetooth to Hub 2 on Wi-Fi",
-        "accuracy": "Not stated in bullets",
-        "display": "No display",
-        "pack": "4 sensors + Hub 2",
-        "extras": "IP65, Matter through Hub 2"
-      },
-      "features": {
-        "display": false,
-        "accuracy": false,
-        "multi_sensor": true,
-        "no_sub": true
-      },
-      "verdict": "Four IP65 indoor-outdoor sensors and a Matter hub that shares them with every major platform.",
-      "pros": [
-        "IP65 for indoors or out",
-        "Hub 2 bridges the sensors to Matter",
-        "10,632 reviews"
-      ],
-      "cons": [
-        "$88.39",
-        "Accuracy isn't in the bullets",
-        "No displays on the sensors"
-      ]
-    },
-    {
       "asin": "B0CZ8ZSP67",
       "name": "MOCREO WiFi Freezer Thermometer Alarm with Hub and 2 Remote Sensors, No Subscription",
       "brand": "MOCREO",
@@ -406,7 +367,8 @@
         "2.4 GHz Wi-Fi only",
         "Accuracy isn't in the bullets"
       ]
-    }
+    },
+    {"asin": "B0BGL91SLD", "name": "SwitchBot WiFi Hygrometer Thermometer with Hub Mini, Dew Point and VPD, Works with Alexa and Google Home", "brand": "SwitchBot", "model": "Meter + Hub Mini", "systems": ["alexa", "google-home", "home-assistant"], "systems_label": "SwitchBot app", "specs": {"connection": "Bluetooth to Hub Mini on Wi-Fi", "accuracy": "Not stated in bullets", "display": "Yes, large digits", "pack": "1 sensor + Hub Mini", "extras": "Dew point and VPD, CSV export"}, "features": {"display": true, "accuracy": false, "multi_sensor": false, "no_sub": true}, "verdict": "A screen you can read across the room, plus the hub that gets it online and talking to Alexa and Google.", "pros": ["Hub Mini included", "Display with dew point and VPD in the app", "Unlimited data storage through the hub", "4.2 stars from 15,349 reviews"], "cons": ["Accuracy isn't stated in the bullets", "One sensor in the box", "Hub Mini is 2.4 GHz only"]}
   ],
   "avoid": [
     {

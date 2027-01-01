@@ -77,7 +77,7 @@
         "type": "budget"
       },
       "asin": "B0G7VC5D3F",
-      "why": "Highest score (89) among the cheapest third of picks (up to $39.99 each): 4.5 stars from 604 reviews, $38.99."
+      "why": "Highest score (89) among the cheapest third of picks (up to $38.99 each): 4.5 stars from 604 reviews, $38.99."
     },
     {
       "label": "Best Multi-Sensor Kit",
@@ -322,50 +322,6 @@
       "bought": "100+ bought in past month"
     },
     {
-      "asin": "B0CCP6HLN5",
-      "brand": "SwitchBot",
-      "model": "4 outdoor sensors + Hub 2",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "connection": "Bluetooth to Hub 2 on Wi-Fi",
-        "accuracy": "Not stated in bullets",
-        "display": "No display",
-        "pack": "4 sensors + Hub 2",
-        "extras": "IP65, Matter through Hub 2"
-      },
-      "features": {
-        "display": false,
-        "accuracy": false,
-        "multi_sensor": true,
-        "no_sub": true
-      },
-      "verdict": "Four IP65 indoor-outdoor sensors and a Matter hub that shares them with every major platform.",
-      "pros": [
-        "IP65 for indoors or out",
-        "Hub 2 bridges the sensors to Matter",
-        "10,632 reviews"
-      ],
-      "cons": [
-        "$88.39",
-        "Accuracy isn't in the bullets",
-        "No displays on the sensors"
-      ],
-      "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
-      "image": "https://m.media-amazon.com/images/I/61cw0AH6kYL._SL1500_.jpg",
-      "price": 88.39,
-      "rating": 4.2,
-      "reviews_count": 10632,
-      "bought": "50+ bought in past month"
-    },
-    {
       "asin": "B0CZ8ZSP67",
       "brand": "MOCREO",
       "model": "Freezer alarm kit (H5Lite hub)",
@@ -482,6 +438,48 @@
       "rating": 3.8,
       "reviews_count": 805,
       "bought": "100+ bought in past month"
+    },
+    {
+      "asin": "B0BGL91SLD",
+      "brand": "SwitchBot",
+      "model": "Meter + Hub Mini",
+      "systems": [
+        "alexa",
+        "google-home",
+        "home-assistant"
+      ],
+      "systems_label": "SwitchBot app",
+      "specs": {
+        "connection": "Bluetooth to Hub Mini on Wi-Fi",
+        "accuracy": "Not stated in bullets",
+        "display": "Yes, large digits",
+        "pack": "1 sensor + Hub Mini",
+        "extras": "Dew point and VPD, CSV export"
+      },
+      "features": {
+        "display": true,
+        "accuracy": false,
+        "multi_sensor": false,
+        "no_sub": true
+      },
+      "verdict": "A screen you can read across the room, plus the hub that gets it online and talking to Alexa and Google.",
+      "pros": [
+        "Hub Mini included",
+        "Display with dew point and VPD in the app",
+        "Unlimited data storage through the hub",
+        "4.2 stars from 15,349 reviews"
+      ],
+      "cons": [
+        "Accuracy isn't stated in the bullets",
+        "One sensor in the box",
+        "Hub Mini is 2.4 GHz only"
+      ],
+      "name": "SwitchBot WiFi Hygrometer Thermometer with Hub Mini, Dew Point and VPD, Works with Alexa and Google Home",
+      "image": "https://m.media-amazon.com/images/I/61iAedRaqZL._SL1500_.jpg",
+      "price": 29.99,
+      "rating": 4.2,
+      "reviews_count": 15349,
+      "bought": null
     }
   ],
   "avoid": [

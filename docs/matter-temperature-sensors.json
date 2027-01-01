@@ -13,8 +13,8 @@
   "url": "https://themisreviews.com/#matter"
  },
  "product_type": "Temperature sensors",
- "data_captured": "2026-12-31",
- "updated": "2026-12-31",
+ "data_captured": "2027-01-01",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -34,18 +34,18 @@
   "method_url": "https://themisreviews.com/how-we-rank.html"
  },
  "quick_answer": {
-  "as_of": "2026-12-31",
-  "lead": "Our top pick is the SwitchBot 4 outdoor sensors + Hub 2 (Matter) at $88.39, rated 4.2 stars from 10,632 Amazon reviews (prices checked Dec 31, 2026).",
+  "as_of": "2027-01-01",
+  "lead": "Our top pick is the mirsz Matter Temperature Humidity Sensor (LCD) at $33.99, rated 4.0 stars from 37 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
-    "asin": "B0CCP6HLN5",
-    "name": "SwitchBot 4 outdoor sensors + Hub 2 (Matter)",
-    "price": 88.39,
-    "rating": 4.2,
-    "reviews_count": 10632,
-    "reason": "Four weatherproof sensors and the hub that brings them into Matter.",
-    "amazon_url": "https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1"
+    "asin": "B0HB4LXMWL",
+    "name": "mirsz Matter Temperature Humidity Sensor (LCD)",
+    "price": 33.99,
+    "rating": 4.0,
+    "reviews_count": 37,
+    "reason": "A cheap Thread sensor with a display and good stated accuracy.",
+    "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
    },
    {
     "label": "Best Outdoor",
@@ -63,11 +63,11 @@
  "awards": [
   {
    "label": "Best Overall",
-   "asin": "B0CCP6HLN5",
-   "name": "SwitchBot 4 outdoor sensors + Hub 2 (Matter)",
-   "price": 88.39,
-   "why": "Highest score on the page (87): 4.2 stars from 10,632 reviews, $88.39.",
-   "amazon_url": "https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1"
+   "asin": "B0HB4LXMWL",
+   "name": "mirsz Matter Temperature Humidity Sensor (LCD)",
+   "price": 33.99,
+   "why": "Highest score (73) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 37 reviews, $33.99.",
+   "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1"
   },
   {
    "label": "Best Outdoor",
@@ -82,63 +82,6 @@
  "products": [
   {
    "rank": 1,
-   "asin": "B0CCP6HLN5",
-   "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter Enabled), IP65 Indoor/Outdoor Thermometer",
-   "brand": "SwitchBot",
-   "model": "4 outdoor sensors + Hub 2 (Matter)",
-   "price": 88.39,
-   "currency": "USD",
-   "rating": 4.2,
-   "reviews_count": 10632,
-   "score": 87,
-   "awards": [
-    "Best Overall"
-   ],
-   "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": "SwitchBot app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Four weatherproof sensors and the hub that brings them into Matter.",
-   "pros": [
-    "4 IP65 sensors",
-    "Hub 2 included",
-    "10,411 reviews"
-   ],
-   "cons": [
-    "Sensors reach Matter only through the hub",
-    "$88.39",
-    "4.2 stars"
-   ],
-   "specs": {
-    "measures": "Temperature, humidity, dew point",
-    "radio": "Bluetooth sensors, Matter through Hub 2",
-    "display": "Hub 2 screen",
-    "extras": "IP65 sensors"
-   },
-   "features": {
-    "display": true,
-    "thread": false,
-    "outdoor": true,
-    "extra": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61cw0AH6kYL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0CCP6HLN5"
-  },
-  {
-   "rank": 2,
    "asin": "B0D81BVH6P",
    "name": "Eve Weather (Matter) – Smart Weather Station",
    "brand": "Eve",
@@ -195,7 +138,7 @@
    "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0D81BVH6P"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "asin": "B0DWSK5H33",
    "name": "Aqara Thread/Zigbee Smart Climate Sensor W100, Wireless Remote HVAC Control",
    "brand": "Aqara",
@@ -250,7 +193,7 @@
    "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0DWSK5H33"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B0HB4LXMWL",
    "name": "Matter Over Thread Temperature and Humidity Sensor with LCD",
    "brand": "mirsz",
@@ -260,7 +203,9 @@
    "rating": 4.0,
    "reviews_count": 37,
    "score": 73,
-   "awards": [],
+   "awards": [
+    "Best Overall"
+   ],
    "works_with": [
     "Home Assistant",
     "Apple Home",
@@ -303,6 +248,62 @@
    "image": "https://m.media-amazon.com/images/I/61YFSci3R1L._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0HB4LXMWL?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0HB4LXMWL"
+  },
+  {
+   "rank": 4,
+   "asin": "B0HK46FX5S",
+   "name": "Qingping Temp & RH Monitor T (CGG3T), Thermometer Hygrometer with Matter over Thread and E-Ink Display",
+   "brand": "Qingping",
+   "model": "Temp & RH Monitor T (Matter)",
+   "price": 38.99,
+   "currency": "USD",
+   "rating": 4.5,
+   "reviews_count": 26,
+   "score": 72,
+   "awards": [],
+   "works_with": [
+    "Home Assistant",
+    "Apple Home",
+    "Google Home",
+    "Amazon Alexa",
+    "SmartThings",
+    "Hubitat Elevation",
+    "Homey Pro"
+   ],
+   "works_with_note": null,
+   "works_without": {
+    "neutral_wire": false,
+    "hub": false,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "An indoor Thread sensor with an E-Ink screen that reads like paper and a Sensirion sensor inside.",
+   "pros": [
+    "E-Ink display",
+    "Sensirion temperature and humidity sensor",
+    "Sticks to metal, stands, or mounts on a wall",
+    "Up to 12 months on one AAA battery, per the listing"
+   ],
+   "cons": [
+    "Only 26 reviews",
+    "Updates the app about every 10 minutes",
+    "Needs a Matter hub and a Thread border router"
+   ],
+   "specs": {
+    "measures": "Temperature, humidity",
+    "radio": "Thread (Matter), Bluetooth",
+    "display": "E-Ink",
+    "extras": "Magnetic, desk, or wall mount"
+   },
+   "features": {
+    "display": true,
+    "thread": true,
+    "outdoor": false,
+    "extra": false
+   },
+   "image": "https://m.media-amazon.com/images/I/616+1f5WQBL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0HK46FX5S?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/matter-temperature-sensors.html#B0HK46FX5S"
   },
   {
    "rank": 5,
@@ -375,6 +376,14 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Added Qingping Temp & RH Monitor T (Matter).",
+    "Dropped SwitchBot 4 outdoor sensors + Hub 2 (Matter).",
+    "New Best Overall: mirsz Matter Temperature Humidity Sensor (LCD)."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

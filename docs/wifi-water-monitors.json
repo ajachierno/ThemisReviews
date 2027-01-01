@@ -14,7 +14,7 @@
  },
  "product_type": "Water monitors",
  "data_captured": "2027-01-01",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -35,7 +35,7 @@
  },
  "quick_answer": {
   "as_of": "2027-01-01",
-  "lead": "Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 193 Amazon reviews (prices checked Jan 1, 2027).",
+  "lead": "Our top pick is the Frizzlife LP365 at $279.98, rated 4.5 stars from 194 Amazon reviews (prices checked Jan 1, 2027).",
   "picks": [
    {
     "label": "Best Overall",
@@ -43,7 +43,7 @@
     "name": "Frizzlife LP365",
     "price": 279.98,
     "rating": 4.5,
-    "reviews_count": 193,
+    "reviews_count": 194,
     "reason": "Catches the tiniest leaks and closes the main line automatically.",
     "amazon_url": "https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1"
    },
@@ -53,7 +53,7 @@
     "name": "Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
     "price": 608.0,
     "rating": 3.9,
-    "reviews_count": 2367,
+    "reviews_count": 2377,
     "reason": "The best-known whole-home shutoff, sized for 1-inch pipes.",
     "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1"
    },
@@ -76,7 +76,7 @@
    "asin": "B0DSKG73XB",
    "name": "Frizzlife LP365",
    "price": 279.98,
-   "why": "Highest score on the page (89): 4.5 stars from 193 reviews, $279.98.",
+   "why": "Highest score on the page (89): 4.5 stars from 194 reviews, $279.98.",
    "amazon_url": "https://www.amazon.com/dp/B0DSKG73XB?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -84,7 +84,7 @@
    "asin": "B081HT5LD6",
    "name": "Moen Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
    "price": 608.0,
-   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,367 reviews, $608.00.",
+   "why": "Highest score (84) among picks marked Yes for Auto shutoff: 3.9 stars from 2,377 reviews, $608.00.",
    "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -107,7 +107,7 @@
    "price": 279.98,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 193,
+   "reviews_count": 194,
    "score": 89,
    "awards": [
     "Best Overall"
@@ -149,61 +149,14 @@
   },
   {
    "rank": 2,
-   "asin": "B0FLF5Y2K6",
-   "name": "Flume F2X Smart Home Water Monitor and Leak Detector, Real-Time Usage Tracking, No-Plumbing Install",
-   "brand": "Flume",
-   "model": "F2X Smart Water Monitor",
-   "price": 269.0,
-   "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 97,
-   "score": 85,
-   "awards": [],
-   "works_with": [],
-   "works_with_note": "Flume app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": "300+ bought in past month",
-   "verdict": "Know exactly where your water goes, without a plumber.",
-   "pros": [
-    "No plumbing at all",
-    "Indoor and outdoor leak alerts",
-    "Standard AA batteries"
-   ],
-   "cons": [
-    "Can't shut off water",
-    "$269.00",
-    "Only 97 reviews"
-   ],
-   "specs": {
-    "type": "Meter strap-on monitor",
-    "install": "DIY, no tools, fits 95%+ of meters",
-    "shutoff": "No",
-    "extras": "AA battery packs, irrigation leak alerts"
-   },
-   "features": {
-    "shutoff": false,
-    "diy": true,
-    "micro": true,
-    "alerts": true
-   },
-   "image": "https://m.media-amazon.com/images/I/61e4iQrXfXL._AC_SL1000_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0FLF5Y2K6?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-water-monitors.html#B0FLF5Y2K6"
-  },
-  {
-   "rank": 3,
    "asin": "B081HT5LD6",
-   "name": "Moen 900-006 Flo Smart Water Monitor and Automatic Shutoff Sensor, Wi-Fi Connected Water Leak Detector for 1-Inch Diameter Pipe",
+   "name": "Moen Flo Shutoff 1\" Automatic Water Leak Detector & Shutoff, 900-006",
    "brand": "Moen",
    "model": "Flo Smart Water Monitor and Shutoff (900-006, 1 in)",
    "price": 608.0,
    "currency": "USD",
    "rating": 3.9,
-   "reviews_count": 2367,
+   "reviews_count": 2377,
    "score": 84,
    "awards": [
     "Best with Shutoff"
@@ -220,7 +173,7 @@
    "bought_last_month": "500+ bought in past month",
    "verdict": "The best-known whole-home shutoff, sized for 1-inch pipes.",
    "pros": [
-    "2,367 reviews",
+    "2,377 reviews",
     "App, phone, and email alerts",
     "Sold by Amazon"
    ],
@@ -244,6 +197,53 @@
    "image": "https://m.media-amazon.com/images/I/71m4g98TEeL._AC_SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B081HT5LD6?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-water-monitors.html#B081HT5LD6"
+  },
+  {
+   "rank": 3,
+   "asin": "B0FLF5Y2K6",
+   "name": "Flume F2X Smart Home Water Monitor and Leak Detector, Real-Time Usage Tracking, No-Plumbing Install",
+   "brand": "Flume",
+   "model": "F2X Smart Water Monitor",
+   "price": 269.0,
+   "currency": "USD",
+   "rating": 4.3,
+   "reviews_count": 103,
+   "score": 84,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Flume app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "200+ bought in past month",
+   "verdict": "Know exactly where your water goes, without a plumber.",
+   "pros": [
+    "No plumbing at all",
+    "Indoor and outdoor leak alerts",
+    "Standard AA batteries"
+   ],
+   "cons": [
+    "Can't shut off water",
+    "$269.00",
+    "Only 103 reviews"
+   ],
+   "specs": {
+    "type": "Meter strap-on monitor",
+    "install": "DIY, no tools, fits 95%+ of meters",
+    "shutoff": "No",
+    "extras": "AA battery packs, irrigation leak alerts"
+   },
+   "features": {
+    "shutoff": false,
+    "diy": true,
+    "micro": true,
+    "alerts": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61e4iQrXfXL._AC_SL1000_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0FLF5Y2K6?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-water-monitors.html#B0FLF5Y2K6"
   },
   {
    "rank": 4,
@@ -302,9 +302,9 @@
    "model": "WiFi Smart Water Valve and Auto Shut-Off",
    "price": 159.99,
    "currency": "USD",
-   "rating": 3.8,
-   "reviews_count": 46,
-   "score": 70,
+   "rating": 3.9,
+   "reviews_count": 47,
+   "score": 71,
    "awards": [],
    "works_with": [],
    "works_with_note": "Tuya app",
@@ -321,9 +321,9 @@
     "$159.99"
    ],
    "cons": [
-    "3.8 stars",
+    "3.9 stars",
     "Needs a power outlet",
-    "Only 46 reviews"
+    "Only 47 reviews"
    ],
    "specs": {
     "type": "Inline ultrasonic monitor and valve",
@@ -405,6 +405,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "New Best Budget: Haozee WiFi Smart Water Valve and Auto Shut-Off.",
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-30",
    "notes": [

@@ -10,10 +10,10 @@ Data (CSV): https://themisreviews.com/wifi-mailbox-sensors.csv
 
 ## Quick answer
 
-Our top pick is the X-Sense Smart Mailbox Alarm at $29.99, rated 4.3 stars from 1,607 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the X-Sense Smart Mailbox Alarm at $29.99, rated 4.3 stars from 1,611 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,607 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
-- Best Long-Range: [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1), $36.99, 3.8 stars (54 reviews). A Tuya sensor that shares alerts with the whole family.
+- Best Overall: [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1), $29.99, 4.3 stars (1,611 reviews). The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
+- Best Long-Range: [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1), $36.99, 3.8 stars (55 reviews). A Tuya sensor that shares alerts with the whole family.
 
 We pulled the mailbox sensors on Amazon with app alerts and scored them on rating, review volume, and features: range, battery life, and smart home support.
 
@@ -21,9 +21,9 @@ We pulled the mailbox sensors on Amazon with app alerts and scored them on ratin
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1607 | 76 | Best Overall |
-| 2 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 54 | 71 | Best Long-Range |
-| 3 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.2 | 62 | 61 |  |
+| 1 | [X-Sense Smart Mailbox Alarm](https://www.amazon.com/dp/B0CPLQ16K7?tag=themisreviews-20&linkCode=ll1) | $29.99 | 4.3 | 1611 | 76 | Best Overall |
+| 2 | [Evernary Tuya Smart Mailbox Chime](https://www.amazon.com/dp/B0CL6431MV?tag=themisreviews-20&linkCode=ll1) | $36.99 | 3.8 | 55 | 71 | Best Long-Range |
+| 3 | [linkshow Smart Mailbox Sensor with WiFi](https://www.amazon.com/dp/B0GGZXF4Y5?tag=themisreviews-20&linkCode=ll1) | $26.99 | 3.3 | 63 | 62 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -31,13 +31,13 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 X-Sense Smart Mailbox Alarm for Delivered Mail, APP Alerts
 
-Price $29.99, 4.3 stars from 1607 Amazon reviews, score 76. 500+ bought in past month.
+Price $29.99, 4.3 stars from 1611 Amazon reviews, score 76. 500+ bought in past month.
 
 The most-reviewed mailbox sensor, with a base station that connects to Wi-Fi.
 
 Pros:
 
-- 1,607 reviews
+- 1,611 reviews
 - Base station included
 - $29.99
 
@@ -56,7 +56,7 @@ Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0CPLQ16K7
 
 Evernary Tuya Wi-Fi Smart Mailbox Chime, 800ft Wireless Mailbox Alarm, 2.4GHz Wi-Fi
 
-Price $36.99, 3.8 stars from 54 Amazon reviews, score 71.
+Price $36.99, 3.8 stars from 55 Amazon reviews, score 71.
 
 A Tuya sensor that shares alerts with the whole family.
 
@@ -81,7 +81,7 @@ Review: https://themisreviews.com/wifi-mailbox-sensors.html#B0CL6431MV
 
 linkshow Wi-Fi Smart Mailbox Sensor, 500 ft Long Range Mailbox Alarm with LED and Sound
 
-Price $26.99, 3.2 stars from 62 Amazon reviews, score 61. 50+ bought in past month.
+Price $26.99, 3.3 stars from 63 Amazon reviews, score 62. 50+ bought in past month.
 
 A cheap app-alert mailbox sensor.
 
@@ -93,9 +93,9 @@ Pros:
 
 Cons:
 
-- 3.2 stars
+- 3.3 stars
 - 2.4 GHz Wi-Fi only
-- Only 62 reviews
+- Only 63 reviews
 
 Specs: range: Up to 500 ft; alerts: App push; power: Battery; extras: Waterproof sensor
 
@@ -118,6 +118,7 @@ Most do. The hub plugs in indoors and passes alerts to the app.
 
 ## What changed
 
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

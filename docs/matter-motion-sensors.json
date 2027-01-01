@@ -14,7 +14,7 @@
  },
  "product_type": "Motion sensors",
  "data_captured": "2027-01-01",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "data_source": "Amazon product listings on the data_captured date. Prices, ratings and review counts change daily; check the listing before relying on a number.",
  "scoring": {
   "scale": "0-100",
@@ -51,8 +51,8 @@
     "asin": "B0F9YVNJ1C",
     "name": "GL Technologies LWR01",
     "price": 39.99,
-    "rating": 3.1,
-    "reviews_count": 154,
+    "rating": 3.2,
+    "reviews_count": 156,
     "reason": "The earlier GL presence sensor, splashproof for bathrooms.",
     "amazon_url": "https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1"
    }
@@ -73,7 +73,7 @@
    "asin": "B0F9YVNJ1C",
    "name": "GL Technologies LWR01",
    "price": 39.99,
-   "why": "Highest score of the picks that fit this award (75): 3.1 stars from 154 reviews, $39.99.",
+   "why": "Highest score of the picks that fit this award (76): 3.2 stars from 156 reviews, $39.99.",
    "amazon_url": "https://www.amazon.com/dp/B0F9YVNJ1C?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -199,9 +199,9 @@
    "model": "LWR01",
    "price": 39.99,
    "currency": "USD",
-   "rating": 3.1,
-   "reviews_count": 154,
-   "score": 75,
+   "rating": 3.2,
+   "reviews_count": 156,
+   "score": 76,
    "awards": [
     "Best Presence Sensor"
    ],
@@ -220,7 +220,7 @@
     "hub": false,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
+   "bought_last_month": null,
    "verdict": "The earlier GL presence sensor, splashproof for bathrooms.",
    "pros": [
     "Battery mmWave presence",
@@ -228,7 +228,7 @@
     "Detects stillness up to 3.5 m"
    ],
    "cons": [
-    "3.1 stars",
+    "3.2 stars",
     "Shorter range for still people",
     "Needs a Thread border router"
    ],
@@ -265,6 +265,12 @@
   }
  ],
  "changes": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Prices, ratings, and review counts refreshed from Amazon."
+   ]
+  },
   {
    "date": "2026-12-31",
    "notes": [

@@ -78,7 +78,7 @@
         "type": "budget"
       },
       "asin": "B0DWGXFS8H",
-      "why": "Highest score (74) among the cheapest third of picks (up to $193.33 each): 4.1 stars from 400 reviews, $114.99."
+      "why": "Highest score (74) among the cheapest third of picks (up to $193.33 each): 4.1 stars from 402 reviews, $114.99."
     },
     {
       "label": "Best Long Range",
@@ -98,51 +98,10 @@
         "key": "fingerprint"
       },
       "asin": "B0D97134GL",
-      "why": "Highest score of the picks that fit this award (67): 3.5 stars from 60 reviews, $229.99."
+      "why": "Highest score of the picks that fit this award (68): 3.6 stars from 61 reviews, $229.99."
     }
   ],
   "products": [
-    {
-      "asin": "B07KQPQMXS",
-      "brand": "Schlage",
-      "model": "Connect (Camelot trim)",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "Z-Wave Plus",
-        "entry": "Touchscreen keypad",
-        "key": "Yes",
-        "extras": "Snap 'n Stay install"
-      },
-      "features": {
-        "long_range": false,
-        "fingerprint": false,
-        "touchscreen": true,
-        "auto_unlock": false
-      },
-      "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
-      "pros": [
-        "5,482 reviews",
-        "Snap 'n Stay holds the deadbolt in place while you install",
-        "Works with Ring Alarm and SmartThings",
-        "Sold by Amazon"
-      ],
-      "cons": [
-        "$227.29",
-        "No Long Range",
-        "Only 4 left in stock at capture time"
-      ],
-      "name": "Schlage Connect Smart Deadbolt Lock with Camelot Trim, Satin Nickel",
-      "image": "https://m.media-amazon.com/images/I/71YvKowQ3aL._AC_SL1500_.jpg",
-      "price": 227.29,
-      "rating": 4.1,
-      "reviews_count": 5482,
-      "bought": null
-    },
     {
       "asin": "B0DWGXFS8H",
       "brand": "Kwikset",
@@ -179,7 +138,7 @@
       "image": "https://m.media-amazon.com/images/I/71rfV7RloQL._AC_SL1500_.jpg",
       "price": 114.99,
       "rating": 4.1,
-      "reviews_count": 400,
+      "reviews_count": 402,
       "bought": null
     },
     {
@@ -208,7 +167,7 @@
       "pros": [
         "Touchscreen keypad",
         "Z-Wave Long Range",
-        "100+ bought in the past month, sold by Amazon"
+        "50+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "$213.00",
@@ -300,7 +259,7 @@
       "price": 229.99,
       "rating": 4.2,
       "reviews_count": 227,
-      "bought": "50+ bought in past month"
+      "bought": null
     },
     {
       "asin": "B0BMSVX3Z2",
@@ -412,15 +371,15 @@
         "Works with SmartThings and Hubitat"
       ],
       "cons": [
-        "3.5 stars",
+        "3.6 stars",
         "$229.99",
-        "Only 60 reviews"
+        "Only 61 reviews"
       ],
       "name": "Yale Assure Lock 2 Touch Z-Wave Deadbolt Smart Lock, Keyless Fingerprint",
       "image": "https://m.media-amazon.com/images/I/71ZuvMdvMcL._AC_SL1500_.jpg",
       "price": 229.99,
-      "rating": 3.5,
-      "reviews_count": 60,
+      "rating": 3.6,
+      "reviews_count": 61,
       "bought": "50+ bought in past month"
     }
   ],

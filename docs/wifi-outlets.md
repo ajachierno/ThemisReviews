@@ -13,9 +13,9 @@ Data (CSV): https://themisreviews.com/wifi-outlets.csv
 Our top pick is the Tapo P210M at $25.99, rated 4.4 stars from 473 Amazon reviews (prices checked Jan 1, 2027).
 
 - Best Overall: [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1), $25.99, 4.4 stars (473 reviews). Energy monitoring and Matter in an in-wall outlet for $25.99.
-- Best Budget: [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1), $12.54, 4.4 stars (1,450 reviews). Amazon's own in-wall outlet. It works with Alexa and nothing else.
+- Best Budget: [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1), $12.54, 4.4 stars (1,457 reviews). Amazon's own in-wall outlet. It works with Alexa and nothing else.
 - Best With Energy Monitoring: [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1), $79.99, 4.6 stars (42 reviews). Six energy-monitoring outlets for about $13 each, without Matter.
-- Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $34.99, 4.6 stars (144 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
+- Best for Apple Home: [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1), $34.99, 4.6 stars (152 reviews). A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
 
 We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, review volume, and features: individually controlled sockets, USB ports, and tamper resistance.
 
@@ -24,14 +24,14 @@ We pulled the Wi-Fi in-wall smart outlets on Amazon and scored them on rating, r
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [Tapo P210M](https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1) | $25.99 | 4.4 | 473 | 90 | Best Overall |
-| 2 | [MOES In-wall outlet with USB-A and USB-C](https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1) | $20.99 | 4.5 | 344 | 82 |  |
-| 3 | [BN-LINK In-wall outlet with USB-C](https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1) | $17.99 | 4.4 | 473 | 81 |  |
-| 4 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $24.99 | 4.6 | 7856 | 78 |  |
-| 5 | [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 144 | 77 | Best for Apple Home |
-| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $12.54 | 4.4 | 1450 | 76 | Best Budget |
+| 2 | [BN-LINK In-wall outlet with USB-C](https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1) | $15.99 | 4.4 | 473 | 81 |  |
+| 3 | [Kasa KP200](https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1) | $19.99 | 4.6 | 7876 | 78 |  |
+| 4 | [MOES In-wall outlet with USB-A and USB-C](https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1) | $26.99 | 4.1 | 201 | 78 |  |
+| 5 | [Leviton Decora D215R (2nd Gen)](https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1) | $34.99 | 4.6 | 152 | 77 | Best for Apple Home |
+| 6 | [Amazon Basics Smart In-Wall Outlet](https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1) | $12.54 | 4.4 | 1457 | 76 | Best Budget |
 | 7 | [TOPELER Smart wall outlet](https://www.amazon.com/dp/B0C741MSY2?tag=themisreviews-20&linkCode=ll1) | $13.99 | 4.3 | 286 | 75 |  |
 | 8 | [ELEGRP Smart in-wall outlet (6-pack)](https://www.amazon.com/dp/B0CBBN4K7Y?tag=themisreviews-20&linkCode=ll1) | $79.99 | 4.6 | 42 | 75 | Best With Energy Monitoring |
-| 9 | [Geeni In-wall outlet (4-pack)](https://www.amazon.com/dp/B0FCZJ48JV?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.5 | 35 | 69 |  |
+| 9 | [Geeni In-wall outlet (4-pack)](https://www.amazon.com/dp/B0FCZJ48JV?tag=themisreviews-20&linkCode=ll1) | $59.99 | 4.6 | 36 | 70 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -62,46 +62,19 @@ Specs: controlled: 2, individually; extras: Energy monitoring; radio: 2.4 GHz Wi
 Buy on Amazon: https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-outlets.html#B0DLLQR3K7
 
-### 2. MOES In-wall outlet with USB-A and USB-C
-
-MOES Smart in-Wall Outlet, USB-A, 15A, 2.4GHz WiFi, No Hub Required
-
-Price $20.99, 4.5 stars from 344 Amazon reviews, score 82.
-
-Smart sockets plus USB-A and USB-C ports you can switch from the app.
-
-Works with: Amazon Alexa, Google Home, Home Assistant (MOES / Tuya app)
-
-Pros:
-
-- USB-A and USB-C
-- Each output controlled separately
-- 4.5 stars
-
-Cons:
-
-- Some units ship with ports switched off in the app
-- Tuya app
-- No Apple Home
-
-Specs: controlled: Sockets plus USB ports, individually; extras: USB-A and USB-C; radio: 2.4 GHz Wi-Fi
-
-Buy on Amazon: https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-outlets.html#B07R3R5PWS
-
-### 3. BN-LINK In-wall outlet with USB-C
+### 2. BN-LINK In-wall outlet with USB-C
 
 BN-LINK Smart In-Wall Wi-Fi Outlet with 2 Controlled Plugs and USB-C Charging, Alexa and Google Assistant
 
-Price $17.99, 4.4 stars from 473 Amazon reviews, score 81.
+Price $15.99, 4.4 stars from 473 Amazon reviews, score 81.
 
-Two controlled sockets plus a USB-C charging port for $17.99.
+Two controlled sockets plus a USB-C charging port for $15.99.
 
 Works with: Amazon Alexa, Google Home, Home Assistant (Smart Life)
 
 Pros:
 
-- $17.99
+- $15.99
 - USB-C port
 - Physical buttons on the faceplate
 
@@ -116,11 +89,11 @@ Specs: controlled: 2, individually; extras: USB-C (5 V, 2.4 A); radio: 2.4 GHz W
 Buy on Amazon: https://www.amazon.com/dp/B07KZSG2CT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-outlets.html#B07KZSG2CT
 
-### 4. Kasa KP200
+### 3. Kasa KP200
 
 Kasa Smart Plug KP200, In-Wall Smart Home Wi-Fi Outlet
 
-Price $24.99, 4.6 stars from 7856 Amazon reviews, score 78.
+Price $19.99, 4.6 stars from 7876 Amazon reviews, score 78.
 
 The proven in-wall outlet: two sockets you can name and control separately.
 
@@ -129,7 +102,7 @@ Works with: Amazon Alexa, Google Home, Home Assistant
 Pros:
 
 - Each socket controlled separately
-- 4.6 stars from 7,856 reviews
+- 4.6 stars from 7,876 reviews
 - Away mode
 - Home Assistant integration
 
@@ -137,18 +110,45 @@ Cons:
 
 - No Apple Home
 - No energy monitoring
-- $24.99
+- $19.99
 
 Specs: controlled: 2, individually; extras: Away mode, 1875 W max total; radio: 2.4 GHz Wi-Fi
 
 Buy on Amazon: https://www.amazon.com/dp/B07N3CK3MM?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-outlets.html#B07N3CK3MM
 
+### 4. MOES In-wall outlet with USB-A and USB-C
+
+MOES Smart in-Wall Outlet, USB-C & USB-A, 15A, 2.4GHz WiFi, No Hub Required
+
+Price $26.99, 4.1 stars from 201 Amazon reviews, score 78. 50+ bought in past month.
+
+Smart sockets plus USB-A and USB-C ports you can switch from the app.
+
+Works with: Amazon Alexa, Google Home, Home Assistant (MOES / Tuya app)
+
+Pros:
+
+- USB-A and USB-C
+- Each output controlled separately
+- 4.1 stars
+
+Cons:
+
+- Some units ship with ports switched off in the app
+- Tuya app
+- No Apple Home
+
+Specs: controlled: Sockets plus USB ports, individually; extras: USB-A and USB-C; radio: 2.4 GHz Wi-Fi
+
+Buy on Amazon: https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-outlets.html#B07R3R5PWS
+
 ### 5. Leviton Decora D215R (2nd Gen) (Best for Apple Home)
 
 Leviton Decora Smart Outlet, 15A, Wi-Fi 2nd Gen, D215R-1RW, White
 
-Price $34.99, 4.6 stars from 144 Amazon reviews, score 77. 1K+ bought in past month.
+Price $34.99, 4.6 stars from 152 Amazon reviews, score 77. 500+ bought in past month.
 
 A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.
 
@@ -163,7 +163,7 @@ Pros:
 Cons:
 
 - One switched socket
-- Only 144 reviews
+- Only 152 reviews
 - Sold by a reseller
 
 Specs: controlled: 1 switched; extras: Sunrise/sunset schedules, vacation mode, Anywhere companion; radio: Wi-Fi
@@ -175,7 +175,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0DR3BNNLM
 
 Amazon Basics Smart In-Wall Outlet, Wi-Fi, 15 A, 2 Individually Controlled Outlets, Works with Alexa
 
-Price $12.54, 4.4 stars from 1450 Amazon reviews, score 76. 500+ bought in past month.
+Price $12.54, 4.4 stars from 1457 Amazon reviews, score 76. 500+ bought in past month.
 
 Amazon's own in-wall outlet. It works with Alexa and nothing else.
 
@@ -185,7 +185,7 @@ Pros:
 
 - $12.54
 - Guided install video
-- 4.4 stars from 1,450 reviews
+- 4.4 stars from 1,457 reviews
 
 Cons:
 
@@ -256,7 +256,7 @@ Review: https://themisreviews.com/wifi-outlets.html#B0CBBN4K7Y
 
 Geeni Smart Wi-Fi in-Wall Outlet, Tamper & Fire Resistant, White, 4-Pack
 
-Price $59.99, 4.5 stars from 35 Amazon reviews, score 69. 100+ bought in past month.
+Price $59.99, 4.6 stars from 36 Amazon reviews, score 70. 50+ bought in past month.
 
 Four tamper-resistant smart outlets for $59.99, about $15 each.
 
@@ -266,11 +266,11 @@ Pros:
 
 - 4-pack
 - Tamper and fire resistant
-- 4.5 stars
+- 4.6 stars
 
 Cons:
 
-- Only 35 reviews
+- Only 36 reviews
 - Neutral required
 - Geeni app
 
@@ -295,7 +295,7 @@ Most battery sensors on these lists are rated for one to three years, depending 
 
 ## What changed
 
-- 2027-01-01: New Best Budget: Amazon Basics Smart In-Wall Outlet. Prices, ratings, and review counts refreshed from Amazon.
+- 2027-01-01: New Best Budget: Amazon Basics Smart In-Wall Outlet. Prices, ratings, and review counts refreshed from Amazon. All nine picks kept. The Kasa KP200 dropped from $24.99 to $19.99, and the MOES outlet is back in stock at $26.99 with a lower 4.1-star rating.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

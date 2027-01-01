@@ -91,7 +91,7 @@
    "asin": "B0G7VC5D3F",
    "name": "X-Sense Temperature and humidity monitor kit",
    "price": 38.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $39.99 each): 4.5 stars from 604 reviews, $38.99.",
+   "why": "Highest score (89) among the cheapest third of picks (up to $38.99 each): 4.5 stars from 604 reviews, $38.99.",
    "amazon_url": "https://www.amazon.com/dp/B0G7VC5D3F?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -461,59 +461,56 @@
   },
   {
    "rank": 8,
-   "asin": "B0CCP6HLN5",
-   "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter), IP65 Indoor/Outdoor Thermometer",
+   "asin": "B0BGL91SLD",
+   "name": "SwitchBot WiFi Hygrometer Thermometer with Hub Mini, Dew Point and VPD, Works with Alexa and Google Home",
    "brand": "SwitchBot",
-   "model": "4 outdoor sensors + Hub 2",
-   "price": 88.39,
+   "model": "Meter + Hub Mini",
+   "price": 29.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 10632,
+   "reviews_count": 15349,
    "score": 80,
    "awards": [],
    "works_with": [
-    "Home Assistant",
-    "Apple Home",
-    "Google Home",
     "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
+    "Google Home",
+    "Home Assistant"
    ],
-   "works_with_note": null,
+   "works_with_note": "SwitchBot app",
    "works_without": {
     "neutral_wire": false,
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "50+ bought in past month",
-   "verdict": "Four IP65 indoor-outdoor sensors and a Matter hub that shares them with every major platform.",
+   "bought_last_month": null,
+   "verdict": "A screen you can read across the room, plus the hub that gets it online and talking to Alexa and Google.",
    "pros": [
-    "IP65 for indoors or out",
-    "Hub 2 bridges the sensors to Matter",
-    "10,632 reviews"
+    "Hub Mini included",
+    "Display with dew point and VPD in the app",
+    "Unlimited data storage through the hub",
+    "4.2 stars from 15,349 reviews"
    ],
    "cons": [
-    "$88.39",
-    "Accuracy isn't in the bullets",
-    "No displays on the sensors"
+    "Accuracy isn't stated in the bullets",
+    "One sensor in the box",
+    "Hub Mini is 2.4 GHz only"
    ],
    "specs": {
-    "connection": "Bluetooth to Hub 2 on Wi-Fi",
+    "connection": "Bluetooth to Hub Mini on Wi-Fi",
     "accuracy": "Not stated in bullets",
-    "display": "No display",
-    "pack": "4 sensors + Hub 2",
-    "extras": "IP65, Matter through Hub 2"
+    "display": "Yes, large digits",
+    "pack": "1 sensor + Hub Mini",
+    "extras": "Dew point and VPD, CSV export"
    },
    "features": {
-    "display": false,
+    "display": true,
     "accuracy": false,
-    "multi_sensor": true,
+    "multi_sensor": false,
     "no_sub": true
    },
-   "image": "https://m.media-amazon.com/images/I/61cw0AH6kYL._SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0CCP6HLN5?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-temperature-sensors.html#B0CCP6HLN5"
+   "image": "https://m.media-amazon.com/images/I/61iAedRaqZL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0BGL91SLD?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-temperature-sensors.html#B0BGL91SLD"
   },
   {
    "rank": 9,
@@ -658,7 +655,9 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added SwitchBot Meter + Hub Mini.",
+    "Dropped SwitchBot 4 outdoor sensors + Hub 2."
    ]
   },
   {

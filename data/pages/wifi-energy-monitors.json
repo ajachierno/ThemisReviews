@@ -69,7 +69,7 @@
         "type": "budget"
       },
       "asin": "B0C79TVH4Y",
-      "why": "Highest score (89) among the cheapest third of picks (up to $149.99 each): 4.6 stars from 350 reviews, $149.99."
+      "why": "Highest score (89) among the cheapest third of picks (up to $149.99 each): 4.6 stars from 351 reviews, $149.99."
     },
     {
       "label": "Best for Home Assistant",
@@ -79,7 +79,7 @@
         "key": "home-assistant"
       },
       "asin": "B0DJNV3GPR",
-      "why": "Highest score (89) among picks that work with Home Assistant: 4.2 stars from 213 reviews, $159.99."
+      "why": "Highest score (89) among picks that work with Home Assistant: 4.2 stars from 214 reviews, $159.99."
     }
   ],
   "products": [
@@ -117,7 +117,7 @@
       "image": "https://m.media-amazon.com/images/I/51+b2R+UWsL._SL1000_.jpg",
       "price": 199.99,
       "rating": 4.6,
-      "reviews_count": 952,
+      "reviews_count": 956,
       "bought": "1K+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -154,7 +154,7 @@
       "image": "https://m.media-amazon.com/images/I/518wmq8r5SL._SL1000_.jpg",
       "price": 149.99,
       "rating": 4.6,
-      "reviews_count": 350,
+      "reviews_count": 351,
       "bought": "500+ bought in past month"
     },
     {
@@ -190,7 +190,7 @@
       "image": "https://m.media-amazon.com/images/I/51WSkqqndKL._SL1000_.jpg",
       "price": 99.99,
       "rating": 4.5,
-      "reviews_count": 257,
+      "reviews_count": 258,
       "bought": "400+ bought in past month",
       "first_available": "2023-06-06"
     },
@@ -229,8 +229,8 @@
       "image": "https://m.media-amazon.com/images/I/71BkferqpzL._AC_SL1500_.jpg",
       "price": 159.99,
       "rating": 4.2,
-      "reviews_count": 213,
-      "bought": "400+ bought in past month",
+      "reviews_count": 214,
+      "bought": "300+ bought in past month",
       "first_available": "2024-10-31"
     },
     {
@@ -260,7 +260,7 @@
         "Usage-spike alerts"
       ],
       "cons": [
-        "Only 54 reviews",
+        "Only 55 reviews",
         "Circuit sensors aren't detailed",
         "$159.98"
       ],
@@ -268,7 +268,7 @@
       "image": "https://m.media-amazon.com/images/I/71K3rwKlrqL._AC_SL1500_.jpg",
       "price": 159.98,
       "rating": 4.4,
-      "reviews_count": 54,
+      "reviews_count": 55,
       "bought": "100+ bought in past month",
       "first_available": "2025-11-24"
     },
@@ -385,6 +385,44 @@
       "reviews_count": 10,
       "bought": null,
       "first_available": "2023-10-26"
+    },
+    {
+      "asin": "B0CTTSC7DR",
+      "brand": "Siemens",
+      "model": "Inhab with 16 circuit sensors",
+      "systems": [],
+      "systems_label": "Inhab app",
+      "specs": {
+        "sensors": "16 x 50 A, plus 2 x 200 A mains",
+        "local": "Not stated in bullets",
+        "solar": "Yes, net metering and excess solar management",
+        "cert": "UL listed (US and Canada)"
+      },
+      "features": {
+        "circuits": true,
+        "local": false,
+        "solar": true,
+        "ul": true
+      },
+      "verdict": "A 16-circuit monitor from a breaker-panel brand, with alerts and time-of-use controls in its app.",
+      "pros": [
+        "16 circuit sensors included",
+        "UL listed in the US and Canada",
+        "Net metering and peak demand management",
+        "Sold by Amazon"
+      ],
+      "cons": [
+        "$227.59, $27.60 more than the 16-sensor Emporia",
+        "Only 83 reviews",
+        "Home Assistant isn't mentioned in the listing"
+      ],
+      "name": "Siemens Inhab Smart Home Energy Monitor INHEM1216, 16 x 50 A Circuit Sensors, 2 x 200 A Mains, UL Listed",
+      "image": "https://m.media-amazon.com/images/I/61rTsrH2skL._AC_SL1500_.jpg",
+      "price": 227.59,
+      "rating": 4.6,
+      "reviews_count": 83,
+      "bought": "50+ bought in past month",
+      "first_available": "2024-02-02"
     }
   ],
   "avoid": [],

@@ -18,7 +18,6 @@
     "extra_sensors": 0.4,
     "recessed": 0.2
   },
-  "systems_note": "Ring's sensor is made for the Ring Alarm base station; Ring doesn't support other Z-Wave hubs.",
   "spec_fields": [
     {
       "key": "series",
@@ -74,16 +73,6 @@
       },
       "asin": "B09JKKLRLW",
       "why": "Highest score on the page (77): 4.1 stars from 187 reviews, $39.75."
-    },
-    {
-      "label": "Best for Ring Alarm",
-      "kind": "budget",
-      "rule": {
-        "type": "brand",
-        "key": "Ring"
-      },
-      "asin": "B07ZB2QLC2",
-      "why": "Highest score (72) among Ring picks: 4.7 stars from 29,734 reviews, $19.99."
     },
     {
       "label": "Best Multi-Sensor",
@@ -348,45 +337,6 @@
       "rating": 3.5,
       "reviews_count": 21,
       "bought": null
-    },
-    {
-      "asin": "B07ZB2QLC2",
-      "brand": "Ring",
-      "model": "Alarm Contact Sensor (2nd gen)",
-      "systems": [
-        "alexa"
-      ],
-      "specs": {
-        "series": "Not stated in listing",
-        "mount": "Surface, slim",
-        "extras": "Open/close only",
-        "hub": "Ring Alarm base station",
-        "battery": "About 3 years"
-      },
-      "features": {
-        "long_range": false,
-        "extra_sensors": false,
-        "recessed": false
-      },
-      "verdict": "The most-reviewed contact sensor by far. Ring Alarm sensors run on Z-Wave, but this one is built for Ring Alarm, not general Z-Wave hubs.",
-      "pros": [
-        "4.7 stars from 29,734 reviews",
-        "$19.99, about 3-year battery",
-        "Tool-free installation",
-        "Sold by Amazon"
-      ],
-      "cons": [
-        "Needs a Ring Alarm base station",
-        "Ring doesn't support other Z-Wave hubs",
-        "Professional monitoring needs a Ring subscription"
-      ],
-      "name": "Ring Alarm Contact Sensor (2nd Gen), Window and Door Alerts, Base Station Required",
-      "image": "https://m.media-amazon.com/images/I/51RDFM5cidL._SL1000_.jpg",
-      "price": 19.99,
-      "rating": 4.7,
-      "reviews_count": 29734,
-      "bought": "3K+ bought in past month",
-      "first_available": "2020-04-08"
     }
   ],
   "avoid": [],

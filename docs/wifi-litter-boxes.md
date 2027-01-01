@@ -10,11 +10,11 @@ Data (CSV): https://themisreviews.com/wifi-litter-boxes.csv
 
 ## Quick answer
 
-Our top pick is the PETKIT PuraMax 2 at $389.99, rated 4.2 stars from 2,854 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the PETKIT PuraMax 2 at $389.99, rated 4.2 stars from 2,856 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $389.99, 4.2 stars (2,854 reviews). The best-known smart litter box, with odor control and health tracking.
-- Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $175.00, 4.1 stars (902 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
-- Best for Big Cats: [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1), $239.99, 4.0 stars (1,427 reviews). An extra-large open-top box for cats that won't use a covered one.
+- Best Overall: [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1), $389.99, 4.2 stars (2,856 reviews). The best-known smart litter box, with odor control and health tracking.
+- Best Budget: [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1), $175.00, 4.1 stars (904 reviews). An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
+- Best for Big Cats: [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1), $239.99, 4.0 stars (1,443 reviews). An extra-large open-top box for cats that won't use a covered one.
 
 We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored them on rating, review volume, and features: cat safety sensors, waste drawer size, health tracking, and odor control.
 
@@ -22,13 +22,13 @@ We pulled the self-cleaning litter boxes on Amazon with Wi-Fi apps and scored th
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1) | $389.99 | 4.2 | 2854 | 88 | Best Overall |
-| 2 | [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1) | $175.00 | 4.1 | 902 | 87 | Best Budget |
-| 3 | [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.0 | 1427 | 86 | Best for Big Cats |
-| 4 | [Fumoi Automatic Litter Box (washable tray)](https://www.amazon.com/dp/B0HGWT16KH?tag=themisreviews-20&linkCode=ll1) | $189.98 | 4.5 | 382 | 83 |  |
-| 5 | [Cumrige Automatic Litter Box (95 L)](https://www.amazon.com/dp/B0DFM4Z71X?tag=themisreviews-20&linkCode=ll1) | $199.92 | 4.3 | 5062 | 81 |  |
-| 6 | [WARCAT Self-Cleaning Litter Box (90 L)](https://www.amazon.com/dp/B0F8N6MQ34?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.1 | 453 | 79 |  |
-| 7 | [Neakasa M1 Plus (with 2-year protection plan)](https://www.amazon.com/dp/B0CSKBWBF6?tag=themisreviews-20&linkCode=ll1) | $379.97 | 4.0 | 6207 | 78 |  |
+| 1 | [PETKIT PuraMax 2](https://www.amazon.com/dp/B0DFYF2D7D?tag=themisreviews-20&linkCode=ll1) | $389.99 | 4.2 | 2856 | 88 | Best Overall |
+| 2 | [CATLINK Open-X](https://www.amazon.com/dp/B0GD73F98D?tag=themisreviews-20&linkCode=ll1) | $175.00 | 4.1 | 904 | 87 | Best Budget |
+| 3 | [Meowant Self-Cleaning Litter Box (75 L open top)](https://www.amazon.com/dp/B0D1QWZDKT?tag=themisreviews-20&linkCode=ll1) | $239.99 | 4.0 | 1443 | 86 | Best for Big Cats |
+| 4 | [Fumoi Automatic Litter Box (washable tray)](https://www.amazon.com/dp/B0HGWT16KH?tag=themisreviews-20&linkCode=ll1) | $189.98 | 4.5 | 404 | 83 |  |
+| 5 | [Cumrige Automatic Litter Box (95 L)](https://www.amazon.com/dp/B0DFM4Z71X?tag=themisreviews-20&linkCode=ll1) | $199.92 | 4.2 | 5140 | 80 |  |
+| 6 | [WARCAT Self-Cleaning Litter Box (90 L)](https://www.amazon.com/dp/B0F8N6MQ34?tag=themisreviews-20&linkCode=ll1) | $149.99 | 4.2 | 468 | 80 |  |
+| 7 | [Neakasa M1 Plus (with 2-year protection plan)](https://www.amazon.com/dp/B0CSKBWBF6?tag=themisreviews-20&linkCode=ll1) | $379.97 | 4.0 | 6046 | 78 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
@@ -36,13 +36,13 @@ Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.htm
 
 PETKIT PuraMax 2 Odor Free Automatic Cat Litter Box,with 2-Year Coverage
 
-Price $389.99, 4.2 stars from 2854 Amazon reviews, score 88. 2K+ bought in past month.
+Price $389.99, 4.2 stars from 2856 Amazon reviews, score 88. 2K+ bought in past month.
 
 The best-known smart litter box, with odor control and health tracking.
 
 Pros:
 
-- 2,854 reviews
+- 2,856 reviews
 - Weight and visit tracking
 - 2-year coverage
 
@@ -61,7 +61,7 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0DFYF2D7D
 
 CATLINK Open-X Open-Top Automatic Litter Box
 
-Price $175.00, 4.1 stars from 902 Amazon reviews, score 87. 500+ bought in past month.
+Price $175.00, 4.1 stars from 904 Amazon reviews, score 87. 500+ bought in past month.
 
 An open design on 5 GHz or 2.4 GHz Wi-Fi, so it connects on any router.
 
@@ -74,7 +74,7 @@ Pros:
 Cons:
 
 - 4.1 stars
-- Only 902 reviews
+- Only 904 reviews
 - $175.00
 
 Specs: design: Open top; capacity: Not stated in bullets; safety: Safety sensors; tracking: Weight
@@ -86,7 +86,7 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0GD73F98D
 
 Meowant Self-Cleaning Cat Litter Box, 75L Extra Large Open-Top, APP Control
 
-Price $239.99, 4.0 stars from 1427 Amazon reviews, score 86. 400+ bought in past month.
+Price $239.99, 4.0 stars from 1443 Amazon reviews, score 86. 500+ bought in past month.
 
 An extra-large open-top box for cats that won't use a covered one.
 
@@ -111,7 +111,7 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0D1QWZDKT
 
 Automatic Litter Box,Safety Sensor,App Control,Washable Litter Tray
 
-Price $189.98, 4.5 stars from 382 Amazon reviews, score 83. 2K+ bought in past month.
+Price $189.98, 4.5 stars from 404 Amazon reviews, score 83. 2K+ bought in past month.
 
 A highly rated box with a washable tray.
 
@@ -123,7 +123,7 @@ Pros:
 
 Cons:
 
-- Only 382 reviews
+- Only 404 reviews
 - $189.98
 - Health tracking isn't in the bullets
 
@@ -136,20 +136,20 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0HGWT16KH
 
 Cumrige Automatic Litter Box,Safety Sensor,App Control,95L Large Capacity
 
-Price $199.92, 4.3 stars from 5062 Amazon reviews, score 81. 6K+ bought in past month.
+Price $199.92, 4.2 stars from 5140 Amazon reviews, score 80. 3K+ bought in past month.
 
 A roomy drum for large cats, with the most reviews of the budget brands.
 
 Pros:
 
 - 95 L capacity
-- 5,062 reviews
+- 5,140 reviews
 - Safety sensor
 
 Cons:
 
 - 2.4 GHz Wi-Fi only
-- 4.3 stars
+- 4.2 stars
 - Lesser-known brand
 
 Specs: design: Enclosed drum; capacity: 95 L; safety: Safety sensors; tracking: Health tracking
@@ -161,7 +161,7 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0DFM4Z71X
 
 WARCAT Self-Cleaning Automatic Cat Litter Box, 90 L, App-Controlled with Safety Sensors, for Multiple Cats
 
-Price $149.99, 4.1 stars from 453 Amazon reviews, score 79. 300+ bought in past month.
+Price $149.99, 4.2 stars from 468 Amazon reviews, score 80. 200+ bought in past month.
 
 Another 90 L drum, and one of the cheaper boxes here.
 
@@ -173,8 +173,8 @@ Pros:
 
 Cons:
 
-- 4.1 stars
-- Only 453 reviews
+- 4.2 stars
+- Only 468 reviews
 - 2.4 GHz Wi-Fi only
 
 Specs: design: Enclosed drum; capacity: 90 L; safety: Sensors; tracking: Visit frequency and time
@@ -186,13 +186,13 @@ Review: https://themisreviews.com/wifi-litter-boxes.html#B0F8N6MQ34
 
 Neakasa M1 Plus Open-Top Automatic Self-Cleaning Cat Litter Box with App Control and 2-Year Protection Plan
 
-Price $379.97, 4.0 stars from 6207 Amazon reviews, score 78. 2K+ bought in past month.
+Price $379.97, 4.0 stars from 6046 Amazon reviews, score 78. 2K+ bought in past month.
 
 An open-top box for up to three cats from 3.3 to 33 lbs, with per-cat tracking in the Neakasa app and the most reviews on this page.
 
 Pros:
 
-- 6,207 reviews
+- 6,046 reviews
 - Open top suits large cats
 - Tells cats apart in the app
 

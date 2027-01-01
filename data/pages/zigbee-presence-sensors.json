@@ -293,47 +293,6 @@
       "bought": "200+ bought in past month"
     },
     {
-      "asin": "B0GWM6YVQL",
-      "brand": "THIRDREALITY",
-      "model": "Presence Sensor R2",
-      "systems": [
-        "home-assistant",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "radar": "24 GHz mmWave",
-        "power": "3 AA batteries",
-        "extras": "Adjustable sensitivity",
-        "hub": "Zigbee hub"
-      },
-      "features": {
-        "zones": false,
-        "light": false,
-        "open_zigbee": true,
-        "battery": true
-      },
-      "verdict": "A battery-powered mmWave sensor that names ZHA, Zigbee2MQTT, SmartThings, and Homey.",
-      "pros": [
-        "AA battery powered",
-        "Names Home Assistant, SmartThings, and Homey",
-        "Detects through wood and glass"
-      ],
-      "cons": [
-        "3.4 stars from 26 reviews",
-        "No light sensor",
-        "$31.99"
-      ],
-      "name": "THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings",
-      "image": "https://m.media-amazon.com/images/I/41mrCZAvV7L._AC_SL1500_.jpg",
-      "price": 31.99,
-      "rating": 3.4,
-      "reviews_count": 26,
-      "bought": "100+ bought in past month"
-    },
-    {
       "asin": "B0GY3ZBWFL",
       "brand": "Haozee",
       "model": "Zigbee presence sensor",

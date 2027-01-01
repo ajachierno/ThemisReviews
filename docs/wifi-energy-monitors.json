@@ -53,7 +53,7 @@
     "name": "Emporia Vue 3 with 8 circuit sensors",
     "price": 149.99,
     "rating": 4.6,
-    "reviews_count": 350,
+    "reviews_count": 351,
     "reason": "The middle option: eight circuit sensors for the biggest loads.",
     "amazon_url": "https://www.amazon.com/dp/B0C79TVH4Y?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Refoss EM16P",
     "price": 159.99,
     "rating": 4.2,
-    "reviews_count": 213,
+    "reviews_count": 214,
     "reason": "The privacy pick: everything runs locally, with native Home Assistant support.",
     "amazon_url": "https://www.amazon.com/dp/B0DJNV3GPR?tag=themisreviews-20&linkCode=ll1"
    }
@@ -84,7 +84,7 @@
    "asin": "B0C79TVH4Y",
    "name": "Emporia Vue 3 with 8 circuit sensors",
    "price": 149.99,
-   "why": "Highest score (89) among the cheapest third of picks (up to $149.99 each): 4.6 stars from 350 reviews, $149.99.",
+   "why": "Highest score (89) among the cheapest third of picks (up to $149.99 each): 4.6 stars from 351 reviews, $149.99.",
    "amazon_url": "https://www.amazon.com/dp/B0C79TVH4Y?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -92,7 +92,7 @@
    "asin": "B0DJNV3GPR",
    "name": "Refoss EM16P",
    "price": 159.99,
-   "why": "Highest score (89) among picks that work with Home Assistant: 4.2 stars from 213 reviews, $159.99.",
+   "why": "Highest score (89) among picks that work with Home Assistant: 4.2 stars from 214 reviews, $159.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DJNV3GPR?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -158,7 +158,7 @@
    "price": 199.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 952,
+   "reviews_count": 956,
    "score": 89,
    "awards": [],
    "works_with": [],
@@ -206,7 +206,7 @@
    "price": 149.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 350,
+   "reviews_count": 351,
    "score": 89,
    "awards": [
     "Best Budget"
@@ -255,7 +255,7 @@
    "price": 159.99,
    "currency": "USD",
    "rating": 4.2,
-   "reviews_count": 213,
+   "reviews_count": 214,
    "score": 89,
    "awards": [
     "Best for Home Assistant"
@@ -269,7 +269,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "300+ bought in past month",
    "verdict": "The privacy pick: everything runs locally, with native Home Assistant support.",
    "pros": [
     "Local web UI, open API, and MQTT",
@@ -299,6 +299,54 @@
   },
   {
    "rank": 5,
+   "asin": "B0CTTSC7DR",
+   "name": "Siemens Inhab Smart Home Energy Monitor INHEM1216, 16 x 50 A Circuit Sensors, 2 x 200 A Mains, UL Listed",
+   "brand": "Siemens",
+   "model": "Inhab with 16 circuit sensors",
+   "price": 227.59,
+   "currency": "USD",
+   "rating": 4.6,
+   "reviews_count": 83,
+   "score": 84,
+   "awards": [],
+   "works_with": [],
+   "works_with_note": "Inhab app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "A 16-circuit monitor from a breaker-panel brand, with alerts and time-of-use controls in its app.",
+   "pros": [
+    "16 circuit sensors included",
+    "UL listed in the US and Canada",
+    "Net metering and peak demand management",
+    "Sold by Amazon"
+   ],
+   "cons": [
+    "$227.59, $27.60 more than the 16-sensor Emporia",
+    "Only 83 reviews",
+    "Home Assistant isn't mentioned in the listing"
+   ],
+   "specs": {
+    "sensors": "16 x 50 A, plus 2 x 200 A mains",
+    "local": "Not stated in bullets",
+    "solar": "Yes, net metering and excess solar management",
+    "cert": "UL listed (US and Canada)"
+   },
+   "features": {
+    "circuits": true,
+    "local": false,
+    "solar": true,
+    "ul": true
+   },
+   "image": "https://m.media-amazon.com/images/I/61rTsrH2skL._AC_SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B0CTTSC7DR?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-energy-monitors.html#B0CTTSC7DR"
+  },
+  {
+   "rank": 6,
    "asin": "B0FSZYR7V4",
    "name": "Meross Smart Home Energy Monitor, Real-Time Power & Cost Tracking",
    "brand": "Meross",
@@ -306,7 +354,7 @@
    "price": 159.98,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 54,
+   "reviews_count": 55,
    "score": 82,
    "awards": [],
    "works_with": [
@@ -326,7 +374,7 @@
     "Usage-spike alerts"
    ],
    "cons": [
-    "Only 54 reviews",
+    "Only 55 reviews",
     "Circuit sensors aren't detailed",
     "$159.98"
    ],
@@ -347,7 +395,7 @@
    "page_url": "https://themisreviews.com/wifi-energy-monitors.html#B0FSZYR7V4"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "asin": "B0C7B1LKDW",
    "name": "Emporia Vue 3 Smart Home Energy Monitor, Real-Time Electricity Usage, Solar and Net Metering, UL Certified",
    "brand": "Emporia",
@@ -355,7 +403,7 @@
    "price": 99.99,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 257,
+   "reviews_count": 258,
    "score": 79,
    "awards": [],
    "works_with": [],
@@ -394,7 +442,7 @@
    "page_url": "https://themisreviews.com/wifi-energy-monitors.html#B0C7B1LKDW"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "asin": "B0FGYLV8QC",
    "name": "Emporia Energy Monitor Bundle with 16 Circuit Sensors and 4 Smart Plugs, Solar Net Metering, Alexa",
    "brand": "Emporia",
@@ -443,7 +491,7 @@
    "page_url": "https://themisreviews.com/wifi-energy-monitors.html#B0FGYLV8QC"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "asin": "B0CD2SZX35",
    "name": "Smart Home Energy Monitor 200A 2.4GHz WiFi/Ethernet Net Metering",
    "brand": "Eyedro",
@@ -510,7 +558,9 @@
    "date": "2027-01-01",
    "notes": [
     "New Best Budget: Emporia Vue 3 with 8 circuit sensors.",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Added Siemens Inhab with 16 circuit sensors.",
+    "Added the Siemens Inhab, a UL listed monitor with 16 circuit sensors, at $227.59. The eight existing picks stay, with prices and ratings re-checked."
    ]
   },
   {

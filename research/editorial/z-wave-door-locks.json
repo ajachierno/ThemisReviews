@@ -81,41 +81,6 @@
   ],
   "products": [
     {
-      "asin": "B07KQPQMXS",
-      "brand": "Schlage",
-      "model": "Connect (Camelot trim)",
-      "systems": [
-        "home-assistant",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "specs": {
-        "series": "Z-Wave Plus",
-        "entry": "Touchscreen keypad",
-        "key": "Yes",
-        "extras": "Snap 'n Stay install"
-      },
-      "features": {
-        "long_range": false,
-        "fingerprint": false,
-        "touchscreen": true,
-        "auto_unlock": false
-      },
-      "verdict": "The Z-Wave lock with the longest track record. It works with Ring Alarm, SmartThings, and other Z-Wave hubs.",
-      "pros": [
-        "5,482 reviews",
-        "Snap 'n Stay holds the deadbolt in place while you install",
-        "Works with Ring Alarm and SmartThings",
-        "Sold by Amazon"
-      ],
-      "cons": [
-        "$227.29",
-        "No Long Range",
-        "Only 4 left in stock at capture time"
-      ]
-    },
-    {
       "asin": "B0DWGXFS8H",
       "name": "Kwikset HomeConnect 620 Z-Wave Long Range Keypad Smart Lock, Ring Alarm Compatible, Satin Nickel",
       "brand": "Kwikset",
@@ -176,7 +141,7 @@
       "pros": [
         "Touchscreen keypad",
         "Z-Wave Long Range",
-        "100+ bought in the past month, sold by Amazon"
+        "50+ bought in the past month, sold by Amazon"
       ],
       "cons": [
         "$213.00",
@@ -352,9 +317,9 @@
         "Works with SmartThings and Hubitat"
       ],
       "cons": [
-        "3.5 stars",
+        "3.6 stars",
         "$229.99",
-        "Only 60 reviews"
+        "Only 61 reviews"
       ]
     }
   ],

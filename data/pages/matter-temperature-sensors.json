@@ -58,8 +58,8 @@
       "rule": {
         "type": "overall"
       },
-      "asin": "B0CCP6HLN5",
-      "why": "Highest score on the page (87): 4.2 stars from 10,632 reviews, $88.39."
+      "asin": "B0HB4LXMWL",
+      "why": "Highest score (73) among picks with at least 4.0 stars and 30 reviews: 4.0 stars from 37 reviews, $33.99."
     },
     {
       "label": "Best Outdoor",
@@ -115,50 +115,6 @@
       "rating": 3.8,
       "reviews_count": 153,
       "bought": "400+ bought in past month"
-    },
-    {
-      "asin": "B0CCP6HLN5",
-      "brand": "SwitchBot",
-      "model": "4 outdoor sensors + Hub 2 (Matter)",
-      "systems": [
-        "home-assistant",
-        "apple-home",
-        "google-home",
-        "alexa",
-        "smartthings",
-        "hubitat",
-        "homey"
-      ],
-      "systems_label": "SwitchBot app",
-      "specs": {
-        "measures": "Temperature, humidity, dew point",
-        "radio": "Bluetooth sensors, Matter through Hub 2",
-        "display": "Hub 2 screen",
-        "extras": "IP65 sensors"
-      },
-      "features": {
-        "display": true,
-        "thread": false,
-        "outdoor": true,
-        "extra": true
-      },
-      "verdict": "Four weatherproof sensors and the hub that brings them into Matter.",
-      "pros": [
-        "4 IP65 sensors",
-        "Hub 2 included",
-        "10,411 reviews"
-      ],
-      "cons": [
-        "Sensors reach Matter only through the hub",
-        "$88.39",
-        "4.2 stars"
-      ],
-      "name": "SwitchBot Wi-Fi Humidity Sensor 4-Pack with Hub 2 (Matter Enabled), IP65 Indoor/Outdoor Thermometer",
-      "image": "https://m.media-amazon.com/images/I/61cw0AH6kYL._SL1500_.jpg",
-      "price": 88.39,
-      "rating": 4.2,
-      "reviews_count": 10632,
-      "bought": "50+ bought in past month"
     },
     {
       "asin": "B0D81BVH6P",
@@ -287,6 +243,50 @@
       "rating": 2.7,
       "reviews_count": 54,
       "bought": null
+    },
+    {
+      "asin": "B0HK46FX5S",
+      "brand": "Qingping",
+      "model": "Temp & RH Monitor T (Matter)",
+      "systems": [
+        "home-assistant",
+        "apple-home",
+        "google-home",
+        "alexa",
+        "smartthings",
+        "hubitat",
+        "homey"
+      ],
+      "specs": {
+        "measures": "Temperature, humidity",
+        "radio": "Thread (Matter), Bluetooth",
+        "display": "E-Ink",
+        "extras": "Magnetic, desk, or wall mount"
+      },
+      "features": {
+        "display": true,
+        "thread": true,
+        "outdoor": false,
+        "extra": false
+      },
+      "verdict": "An indoor Thread sensor with an E-Ink screen that reads like paper and a Sensirion sensor inside.",
+      "pros": [
+        "E-Ink display",
+        "Sensirion temperature and humidity sensor",
+        "Sticks to metal, stands, or mounts on a wall",
+        "Up to 12 months on one AAA battery, per the listing"
+      ],
+      "cons": [
+        "Only 26 reviews",
+        "Updates the app about every 10 minutes",
+        "Needs a Matter hub and a Thread border router"
+      ],
+      "name": "Qingping Temp & RH Monitor T (CGG3T), Thermometer Hygrometer with Matter over Thread and E-Ink Display",
+      "image": "https://m.media-amazon.com/images/I/616+1f5WQBL._SL1500_.jpg",
+      "price": 38.99,
+      "rating": 4.5,
+      "reviews_count": 26,
+      "bought": "50+ bought in past month"
     }
   ],
   "avoid": [],

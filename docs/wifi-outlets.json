@@ -53,7 +53,7 @@
     "name": "Amazon Basics Smart In-Wall Outlet",
     "price": 12.54,
     "rating": 4.4,
-    "reviews_count": 1450,
+    "reviews_count": 1457,
     "reason": "Amazon's own in-wall outlet. It works with Alexa and nothing else.",
     "amazon_url": "https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1"
    },
@@ -73,7 +73,7 @@
     "name": "Leviton Decora D215R (2nd Gen)",
     "price": 34.99,
     "rating": 4.6,
-    "reviews_count": 144,
+    "reviews_count": 152,
     "reason": "A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.",
     "amazon_url": "https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1"
    }
@@ -94,7 +94,7 @@
    "asin": "B094YN5VZH",
    "name": "Amazon Basics Smart In-Wall Outlet",
    "price": 12.54,
-   "why": "Highest score (76) among the cheapest third of picks (up to $13.99 each): 4.4 stars from 1,450 reviews, $12.54.",
+   "why": "Highest score (76) among the cheapest third of picks (up to $13.99 each): 4.4 stars from 1,457 reviews, $12.54.",
    "amazon_url": "https://www.amazon.com/dp/B094YN5VZH?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -110,7 +110,7 @@
    "asin": "B0DR3BNNLM",
    "name": "Leviton Decora D215R (2nd Gen)",
    "price": 34.99,
-   "why": "Highest score (77) among picks that work with Apple Home: 4.6 stars from 144 reviews, $34.99.",
+   "why": "Highest score (77) among picks that work with Apple Home: 4.6 stars from 152 reviews, $34.99.",
    "amazon_url": "https://www.amazon.com/dp/B0DR3BNNLM?tag=themisreviews-20&linkCode=ll1"
   }
  ],
@@ -168,67 +168,17 @@
     "big_platforms": true,
     "usb": false
    },
-   "image": "https://m.media-amazon.com/images/I/715drB8wokL._SL1500_.jpg",
+   "image": "https://m.media-amazon.com/images/I/71re5ZSrHgL._SL1500_.jpg",
    "amazon_url": "https://www.amazon.com/dp/B0DLLQR3K7?tag=themisreviews-20&linkCode=ll1",
    "page_url": "https://themisreviews.com/wifi-outlets.html#B0DLLQR3K7"
   },
   {
    "rank": 2,
-   "asin": "B07R3R5PWS",
-   "name": "MOES Smart in-Wall Outlet, USB-A, 15A, 2.4GHz WiFi, No Hub Required",
-   "brand": "MOES",
-   "model": "In-wall outlet with USB-A and USB-C",
-   "price": 20.99,
-   "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 344,
-   "score": 82,
-   "awards": [],
-   "works_with": [
-    "Amazon Alexa",
-    "Google Home",
-    "Home Assistant"
-   ],
-   "works_with_note": "MOES / Tuya app",
-   "works_without": {
-    "neutral_wire": false,
-    "hub": true,
-    "subscription": true
-   },
-   "bought_last_month": null,
-   "verdict": "Smart sockets plus USB-A and USB-C ports you can switch from the app.",
-   "pros": [
-    "USB-A and USB-C",
-    "Each output controlled separately",
-    "4.5 stars"
-   ],
-   "cons": [
-    "Some units ship with ports switched off in the app",
-    "Tuya app",
-    "No Apple Home"
-   ],
-   "specs": {
-    "controlled": "Sockets plus USB ports, individually",
-    "extras": "USB-A and USB-C",
-    "radio": "2.4 GHz Wi-Fi"
-   },
-   "features": {
-    "independent": true,
-    "energy": false,
-    "big_platforms": false,
-    "usb": true
-   },
-   "image": "https://m.media-amazon.com/images/I/51kSUhv4ugL._SL1001_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/wifi-outlets.html#B07R3R5PWS"
-  },
-  {
-   "rank": 3,
    "asin": "B07KZSG2CT",
    "name": "BN-LINK Smart In-Wall Wi-Fi Outlet with 2 Controlled Plugs and USB-C Charging, Alexa and Google Assistant",
    "brand": "BN-LINK",
    "model": "In-wall outlet with USB-C",
-   "price": 17.99,
+   "price": 15.99,
    "currency": "USD",
    "rating": 4.4,
    "reviews_count": 473,
@@ -246,9 +196,9 @@
     "subscription": true
    },
    "bought_last_month": null,
-   "verdict": "Two controlled sockets plus a USB-C charging port for $17.99.",
+   "verdict": "Two controlled sockets plus a USB-C charging port for $15.99.",
    "pros": [
-    "$17.99",
+    "$15.99",
     "USB-C port",
     "Physical buttons on the faceplate"
    ],
@@ -273,15 +223,15 @@
    "page_url": "https://themisreviews.com/wifi-outlets.html#B07KZSG2CT"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "asin": "B07N3CK3MM",
    "name": "Kasa Smart Plug KP200, In-Wall Smart Home Wi-Fi Outlet",
    "brand": "Kasa",
    "model": "KP200",
-   "price": 24.99,
+   "price": 19.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 7856,
+   "reviews_count": 7876,
    "score": 78,
    "awards": [],
    "works_with": [
@@ -299,14 +249,14 @@
    "verdict": "The proven in-wall outlet: two sockets you can name and control separately.",
    "pros": [
     "Each socket controlled separately",
-    "4.6 stars from 7,856 reviews",
+    "4.6 stars from 7,876 reviews",
     "Away mode",
     "Home Assistant integration"
    ],
    "cons": [
     "No Apple Home",
     "No energy monitoring",
-    "$24.99"
+    "$19.99"
    ],
    "specs": {
     "controlled": "2, individually",
@@ -324,6 +274,56 @@
    "page_url": "https://themisreviews.com/wifi-outlets.html#B07N3CK3MM"
   },
   {
+   "rank": 4,
+   "asin": "B07R3R5PWS",
+   "name": "MOES Smart in-Wall Outlet, USB-C & USB-A, 15A, 2.4GHz WiFi, No Hub Required",
+   "brand": "MOES",
+   "model": "In-wall outlet with USB-A and USB-C",
+   "price": 26.99,
+   "currency": "USD",
+   "rating": 4.1,
+   "reviews_count": 201,
+   "score": 78,
+   "awards": [],
+   "works_with": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+   ],
+   "works_with_note": "MOES / Tuya app",
+   "works_without": {
+    "neutral_wire": false,
+    "hub": true,
+    "subscription": true
+   },
+   "bought_last_month": "50+ bought in past month",
+   "verdict": "Smart sockets plus USB-A and USB-C ports you can switch from the app.",
+   "pros": [
+    "USB-A and USB-C",
+    "Each output controlled separately",
+    "4.1 stars"
+   ],
+   "cons": [
+    "Some units ship with ports switched off in the app",
+    "Tuya app",
+    "No Apple Home"
+   ],
+   "specs": {
+    "controlled": "Sockets plus USB ports, individually",
+    "extras": "USB-A and USB-C",
+    "radio": "2.4 GHz Wi-Fi"
+   },
+   "features": {
+    "independent": true,
+    "energy": false,
+    "big_platforms": false,
+    "usb": true
+   },
+   "image": "https://m.media-amazon.com/images/I/512Mq7jhqwL._SL1500_.jpg",
+   "amazon_url": "https://www.amazon.com/dp/B07R3R5PWS?tag=themisreviews-20&linkCode=ll1",
+   "page_url": "https://themisreviews.com/wifi-outlets.html#B07R3R5PWS"
+  },
+  {
    "rank": 5,
    "asin": "B0DR3BNNLM",
    "name": "Leviton Decora Smart Outlet, 15A, Wi-Fi 2nd Gen, D215R-1RW, White",
@@ -332,7 +332,7 @@
    "price": 34.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 144,
+   "reviews_count": 152,
    "score": 77,
    "awards": [
     "Best for Apple Home"
@@ -350,7 +350,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "1K+ bought in past month",
+   "bought_last_month": "500+ bought in past month",
    "verdict": "A Decora-style outlet that works with Apple Home, Alexa, Google, and SmartThings.",
    "pros": [
     "HomeKit, Alexa, Google, and SmartThings",
@@ -359,7 +359,7 @@
    ],
    "cons": [
     "One switched socket",
-    "Only 144 reviews",
+    "Only 152 reviews",
     "Sold by a reseller"
    ],
    "specs": {
@@ -386,7 +386,7 @@
    "price": 12.54,
    "currency": "USD",
    "rating": 4.4,
-   "reviews_count": 1450,
+   "reviews_count": 1457,
    "score": 76,
    "awards": [
     "Best Budget"
@@ -405,7 +405,7 @@
    "pros": [
     "$12.54",
     "Guided install video",
-    "4.4 stars from 1,450 reviews"
+    "4.4 stars from 1,457 reviews"
    ],
    "cons": [
     "Alexa only",
@@ -536,9 +536,9 @@
    "model": "In-wall outlet (4-pack)",
    "price": 59.99,
    "currency": "USD",
-   "rating": 4.5,
-   "reviews_count": 35,
-   "score": 69,
+   "rating": 4.6,
+   "reviews_count": 36,
+   "score": 70,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -550,15 +550,15 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Four tamper-resistant smart outlets for $59.99, about $15 each.",
    "pros": [
     "4-pack",
     "Tamper and fire resistant",
-    "4.5 stars"
+    "4.6 stars"
    ],
    "cons": [
-    "Only 35 reviews",
+    "Only 36 reviews",
     "Neutral required",
     "Geeni app"
    ],
@@ -598,7 +598,8 @@
    "date": "2027-01-01",
    "notes": [
     "New Best Budget: Amazon Basics Smart In-Wall Outlet.",
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "All nine picks kept. The Kasa KP200 dropped from $24.99 to $19.99, and the MOES outlet is back in stock at $26.99 with a lower 4.1-star rating."
    ]
   },
   {

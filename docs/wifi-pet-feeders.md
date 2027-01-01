@@ -10,12 +10,12 @@ Data (CSV): https://themisreviews.com/wifi-pet-feeders.csv
 
 ## Quick answer
 
-Our top pick is the Frienhund Feeder with 2K camera (7 L) at $69.99, rated 4.4 stars from 2,873 Amazon reviews (prices checked Jan 1, 2027).
+Our top pick is the HoneyGuaridan S303D feeder for 2 cats at $54.99, rated 4.3 stars from 5,502 Amazon reviews (prices checked Jan 1, 2027).
 
-- Best Overall: [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1), $69.99, 4.4 stars (2,873 reviews). The best value camera feeder: 2K video and dual-band Wi-Fi for $69.99.
+- Best Overall: [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1), $54.99, 4.3 stars (5,502 reviews). A $54.99 two-bowl feeder that splits every portion evenly between two pets, with 5,502 reviews at 4.3 stars.
 - Best Budget: [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1), $56.69, 4.4 stars (159 reviews). A big camera feeder with an elevated bowl and removable legs.
-- Best for Two Pets: [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1), $129.99, 4.5 stars (502 reviews). Two hoppers on separate schedules, for two pets or two foods.
-- Most Popular: [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (12,131 reviews). The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.
+- Best for Two Pets: [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1), $129.99, 4.5 stars (505 reviews). Two hoppers on separate schedules, for two pets or two foods.
+- Most Popular: [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1), $139.99, 4.1 stars (12,163 reviews). The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.
 
 We pulled the Wi-Fi automatic pet feeders on Amazon and scored them on rating, review volume, and features: cameras, battery backup, and capacity.
 
@@ -23,24 +23,49 @@ We pulled the Wi-Fi automatic pet feeders on Amazon and scored them on rating, r
 
 | Rank | Product | Price | Rating | Reviews | Score | Award |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 2873 | 85 | Best Overall |
-| 2 | [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1) | $56.69 | 4.4 | 159 | 85 | Best Budget |
-| 3 | [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.5 | 502 | 84 | Best for Two Pets |
-| 4 | [Yuposl YPF05 Feeder with 1080p camera](https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.3 | 426 | 84 |  |
-| 5 | [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 12131 | 82 | Most Popular |
-| 6 | [oneisall Feeder for 2 cats (5 L)](https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 2719 | 81 |  |
-| 7 | [IMIPAW 5G Wi-Fi feeder](https://www.amazon.com/dp/B0F1Y6NLT2?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.4 | 161 | 81 |  |
-| 8 | [iPettie Camera feeder and water dispenser](https://www.amazon.com/dp/B0GJS115H7?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.1 | 61 | 79 |  |
-| 9 | [PAPIFEED 6 L Wi-Fi feeder](https://www.amazon.com/dp/B09TKH9Q31?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 4308 | 74 |  |
-| 10 | [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1) | $54.99 | 3.8 | 34 | 74 |  |
+| 1 | [HoneyGuaridan S303D feeder for 2 cats](https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1) | $54.99 | 4.3 | 5502 | 85 | Best Overall |
+| 2 | [Frienhund Feeder with 2K camera (7 L)](https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1) | $69.99 | 4.4 | 2875 | 85 |  |
+| 3 | [Yuposl YPF05 Feeder with 1080p camera](https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1) | $66.99 | 4.4 | 435 | 85 |  |
+| 4 | [MUBBI Feeder with camera (7 L)](https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1) | $56.69 | 4.4 | 159 | 85 | Best Budget |
+| 5 | [PETKIT YumShare Dual-Hopper with camera](https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1) | $129.99 | 4.5 | 505 | 84 | Best for Two Pets |
+| 6 | [PETLIBRO Feeder with 1080p camera](https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1) | $139.99 | 4.1 | 12163 | 82 | Most Popular |
+| 7 | [oneisall Feeder for 2 cats (5 L)](https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1) | $62.99 | 4.4 | 2751 | 81 |  |
+| 8 | [IMIPAW 5G Wi-Fi feeder](https://www.amazon.com/dp/B0F1Y6NLT2?tag=themisreviews-20&linkCode=ll1) | $42.99 | 4.3 | 168 | 80 |  |
+| 9 | [iPettie Camera feeder and water dispenser](https://www.amazon.com/dp/B0GJS115H7?tag=themisreviews-20&linkCode=ll1) | $109.99 | 4.2 | 66 | 80 |  |
+| 10 | [PAPIFEED 6 L Wi-Fi feeder](https://www.amazon.com/dp/B09TKH9Q31?tag=themisreviews-20&linkCode=ll1) | $49.99 | 4.3 | 4315 | 74 |  |
 
 Scores are 0-100 on published weights: https://themisreviews.com/how-we-rank.html
 
-### 1. Frienhund Feeder with 2K camera (7 L) (Best Overall)
+### 1. HoneyGuaridan S303D feeder for 2 cats (Best Overall)
+
+HoneyGuaridan S303D Automatic Cat Feeder for 2 Cats, 2.4/5G Wi-Fi, Stainless Steel Bowls, Dual Power
+
+Price $54.99, 4.3 stars from 5502 Amazon reviews, score 85. 400+ bought in past month.
+
+A $54.99 two-bowl feeder that splits every portion evenly between two pets, with 5,502 reviews at 4.3 stars.
+
+Pros:
+
+- Feeds two pets from one hopper
+- Runs on 3 D batteries if the power goes out
+- 5 GHz Wi-Fi
+
+Cons:
+
+- No camera
+- Wi-Fi only works while plugged in
+- Up to 6 meals a day
+
+Specs: capacity: Not stated in bullets; camera: No; wifi: 2.4 + 5 GHz
+
+Buy on Amazon: https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-pet-feeders.html#B0GTY42R3Z
+
+### 2. Frienhund Feeder with 2K camera (7 L)
 
 Frienhund Automatic Pet Feeder with 2K Camera, 5G Wi-Fi, Night Vision, 7 L Food Container
 
-Price $69.99, 4.4 stars from 2873 Amazon reviews, score 85. 3K+ bought in past month.
+Price $69.99, 4.4 stars from 2875 Amazon reviews, score 85. 3K+ bought in past month.
 
 The best value camera feeder: 2K video and dual-band Wi-Fi for $69.99.
 
@@ -61,7 +86,32 @@ Specs: capacity: 7 L; camera: 2K, night vision; wifi: 2.4 + 5 GHz
 Buy on Amazon: https://www.amazon.com/dp/B0DCNNN5FC?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0DCNNN5FC
 
-### 2. MUBBI Feeder with camera (7 L) (Best Budget)
+### 3. Yuposl YPF05 Feeder with 1080p camera
+
+Yuposl Automatic Cat Feeder with 1080P Camera, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals
+
+Price $66.99, 4.4 stars from 435 Amazon reviews, score 85. 100+ bought in past month.
+
+A 1080p camera feeder with two-way audio and dual-band Wi-Fi, rated 4.4 stars by 435 buyers.
+
+Pros:
+
+- 1080p camera with night vision and two-way audio
+- Works on 5 GHz Wi-Fi
+- Alerts for low food, clogs, and Wi-Fi drops
+
+Cons:
+
+- Single bowl
+- Capacity isn't in the bullets
+- Backup power isn't spelled out in the bullets
+
+Specs: capacity: Not stated in bullets; camera: 1080p, night vision; wifi: 2.4 + 5 GHz
+
+Buy on Amazon: https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1  
+Review: https://themisreviews.com/wifi-pet-feeders.html#B0CNNN3BMR
+
+### 4. MUBBI Feeder with camera (7 L) (Best Budget)
 
 Automatic Cat Feeder with 1080P Camera, 7 L, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals
 
@@ -86,11 +136,11 @@ Specs: capacity: 7 L / 29 cups; camera: 1080p, night vision, 2-way audio; wifi: 
 Buy on Amazon: https://www.amazon.com/dp/B0GSR1GTHW?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0GSR1GTHW
 
-### 3. PETKIT YumShare Dual-Hopper with camera (Best for Two Pets)
+### 5. PETKIT YumShare Dual-Hopper with camera (Best for Two Pets)
 
 PETKIT Automatic Cat Dog Feeder with Camera, Upgraded Multi-Pet Recognition
 
-Price $129.99, 4.5 stars from 502 Amazon reviews, score 84. 500+ bought in past month.
+Price $129.99, 4.5 stars from 505 Amazon reviews, score 84. 400+ bought in past month.
 
 Two hoppers on separate schedules, for two pets or two foods.
 
@@ -104,49 +154,24 @@ Cons:
 
 - $129.99
 - 2.4 GHz only
-- Only 502 reviews
+- Only 505 reviews
 
 Specs: capacity: 2 hoppers; camera: 1080p, 140°, AI motion capture; wifi: 2.4 GHz
 
 Buy on Amazon: https://www.amazon.com/dp/B0CFFKBW58?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0CFFKBW58
 
-### 4. Yuposl YPF05 Feeder with 1080p camera
-
-Yuposl Automatic Cat Feeder with 1080P Camera, 5G Wi-Fi, Night Vision, 2-Way Audio, 1-15 Meals
-
-Price $66.99, 4.3 stars from 426 Amazon reviews, score 84. 100+ bought in past month.
-
-A 1080p camera feeder with two-way audio and dual-band Wi-Fi, rated 4.3 stars by 426 buyers.
-
-Pros:
-
-- 1080p camera with night vision and two-way audio
-- Works on 5 GHz Wi-Fi
-- Alerts for low food, clogs, and Wi-Fi drops
-
-Cons:
-
-- Single bowl
-- Capacity isn't in the bullets
-- Backup power isn't spelled out in the bullets
-
-Specs: capacity: Not stated in bullets; camera: 1080p, night vision; wifi: 2.4 + 5 GHz
-
-Buy on Amazon: https://www.amazon.com/dp/B0CNNN3BMR?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-pet-feeders.html#B0CNNN3BMR
-
-### 5. PETLIBRO Feeder with 1080p camera (Most Popular)
+### 6. PETLIBRO Feeder with 1080p camera (Most Popular)
 
 PETLIBRO Automatic Cat Feeder with Camera, 1080P HD Video & Night Vision
 
-Price $139.99, 4.1 stars from 12131 Amazon reviews, score 82. 3K+ bought in past month.
+Price $139.99, 4.1 stars from 12163 Amazon reviews, score 82. 2K+ bought in past month.
 
 The most-reviewed camera feeder, with an anti-clog outlet and infrared food detection.
 
 Pros:
 
-- 12,131 reviews
+- 12,163 reviews
 - Anti-clog outlet
 - Dual-band Wi-Fi
 
@@ -161,11 +186,11 @@ Specs: capacity: Not stated in bullets; camera: 1080p, night vision; wifi: 2.4 +
 Buy on Amazon: https://www.amazon.com/dp/B0B5ZJY9MT?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0B5ZJY9MT
 
-### 6. oneisall Feeder for 2 cats (5 L)
+### 7. oneisall Feeder for 2 cats (5 L)
 
 oneisall 5G WiFi Automatic Cat Feeder for 2 Cats, App Control, 20 Cups/5L
 
-Price $62.99, 4.4 stars from 2719 Amazon reviews, score 81. 3K+ bought in past month.
+Price $62.99, 4.4 stars from 2751 Amazon reviews, score 81. 2K+ bought in past month.
 
 A no-camera feeder that splits each meal between two bowls.
 
@@ -173,7 +198,7 @@ Pros:
 
 - Feeds two cats
 - 5 GHz Wi-Fi
-- 3K+ bought in the past month
+- 2K+ bought in the past month
 
 Cons:
 
@@ -186,11 +211,11 @@ Specs: capacity: 5 L / 20 cups; camera: No; wifi: 2.4 + 5 GHz
 Buy on Amazon: https://www.amazon.com/dp/B0C5X4N132?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0C5X4N132
 
-### 7. IMIPAW 5G Wi-Fi feeder
+### 8. IMIPAW 5G Wi-Fi feeder
 
 IMIPAW Automatic Cat Feeder, 5G Wi-Fi App Control, Dry Food Dispenser, Dual Power, 1-10 Meals a Day
 
-Price $42.99, 4.4 stars from 161 Amazon reviews, score 81. 200+ bought in past month.
+Price $42.99, 4.3 stars from 168 Amazon reviews, score 80. 200+ bought in past month.
 
 A $42.99 dual-band feeder with app schedules.
 
@@ -203,7 +228,7 @@ Pros:
 Cons:
 
 - No camera
-- 4.4 stars
+- 4.3 stars
 - PetTech app
 
 Specs: capacity: Not stated in bullets; camera: No; wifi: 2.4 + 5 GHz
@@ -211,11 +236,11 @@ Specs: capacity: Not stated in bullets; camera: No; wifi: 2.4 + 5 GHz
 Buy on Amazon: https://www.amazon.com/dp/B0F1Y6NLT2?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0F1Y6NLT2
 
-### 8. iPettie Camera feeder and water dispenser
+### 9. iPettie Camera feeder and water dispenser
 
 iPettie Camera Automatic Cat Feeder and Water Dispenser, 5G/2.4GHz WiFi
 
-Price $109.99, 4.1 stars from 61 Amazon reviews, score 79.
+Price $109.99, 4.2 stars from 66 Amazon reviews, score 80.
 
 Food and water in one footprint, with a camera on top.
 
@@ -227,20 +252,20 @@ Pros:
 
 Cons:
 
-- 4.1 stars
+- 4.2 stars
 - $109.99
-- Only 61 reviews
+- Only 66 reviews
 
 Specs: capacity: Food and water in one unit; camera: Yes; wifi: 2.4 + 5 GHz
 
 Buy on Amazon: https://www.amazon.com/dp/B0GJS115H7?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B0GJS115H7
 
-### 9. PAPIFEED 6 L Wi-Fi feeder
+### 10. PAPIFEED 6 L Wi-Fi feeder
 
 PAPIFEED Automatic Cat Feeder with App, Wi-Fi, 6 L Slow-Feed Dry Food Dispenser, Dual Power
 
-Price $49.99, 4.3 stars from 4308 Amazon reviews, score 74.
+Price $49.99, 4.3 stars from 4315 Amazon reviews, score 74.
 
 A cheap app feeder with slow-feed portions and dual power.
 
@@ -248,7 +273,7 @@ Pros:
 
 - $49.99
 - Dual power supply
-- 4,308 reviews
+- 4,315 reviews
 
 Cons:
 
@@ -260,31 +285,6 @@ Specs: capacity: 6 L / 25 cups; camera: No; wifi: Wi-Fi
 
 Buy on Amazon: https://www.amazon.com/dp/B09TKH9Q31?tag=themisreviews-20&linkCode=ll1  
 Review: https://themisreviews.com/wifi-pet-feeders.html#B09TKH9Q31
-
-### 10. HoneyGuaridan S303D feeder for 2 cats
-
-HoneyGuaridan S303D Automatic Cat Feeder for 2 Cats, 2.4/5G Wi-Fi, Stainless Steel Bowls, Dual Power
-
-Price $54.99, 3.8 stars from 34 Amazon reviews, score 74. 500+ bought in past month.
-
-A $54.99 two-bowl feeder that splits every portion evenly between two pets, with 34 reviews at 3.8 stars.
-
-Pros:
-
-- Feeds two pets from one hopper
-- Runs on 3 D batteries if the power goes out
-- 5 GHz Wi-Fi
-
-Cons:
-
-- No camera
-- Wi-Fi only works while plugged in
-- Up to 6 meals a day
-
-Specs: capacity: Not stated in bullets; camera: No; wifi: 2.4 + 5 GHz
-
-Buy on Amazon: https://www.amazon.com/dp/B0GTY42R3Z?tag=themisreviews-20&linkCode=ll1  
-Review: https://themisreviews.com/wifi-pet-feeders.html#B0GTY42R3Z
 
 ## Buyer's guide
 
@@ -302,7 +302,7 @@ A camera lets you watch your pet eat and confirms the food actually dropped. If 
 
 ## What changed
 
-- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon.
+- 2027-01-01: Prices, ratings, and review counts refreshed from Amazon. New Best Overall: HoneyGuaridan S303D feeder for 2 cats.
 - 2026-12-31: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-30: Prices, ratings, and review counts refreshed from Amazon.
 - 2026-12-29: Prices, ratings, and review counts refreshed from Amazon.

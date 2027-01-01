@@ -473,59 +473,6 @@
   },
   {
    "rank": 8,
-   "asin": "B0GWM6YVQL",
-   "name": "THIRDREALITY Presence Sensor R2, 24GHz mmWave Radar, Battery Powered, Zigbee Hub Required, Works with Home Assistant and SmartThings",
-   "brand": "THIRDREALITY",
-   "model": "Presence Sensor R2",
-   "price": 31.99,
-   "currency": "USD",
-   "rating": 3.4,
-   "reviews_count": 26,
-   "score": 62,
-   "awards": [],
-   "works_with": [
-    "Home Assistant",
-    "Amazon Alexa",
-    "SmartThings",
-    "Hubitat Elevation",
-    "Homey Pro"
-   ],
-   "works_with_note": null,
-   "works_without": {
-    "neutral_wire": false,
-    "hub": false,
-    "subscription": true
-   },
-   "bought_last_month": "100+ bought in past month",
-   "verdict": "A battery-powered mmWave sensor that names ZHA, Zigbee2MQTT, SmartThings, and Homey.",
-   "pros": [
-    "AA battery powered",
-    "Names Home Assistant, SmartThings, and Homey",
-    "Detects through wood and glass"
-   ],
-   "cons": [
-    "3.4 stars from 26 reviews",
-    "No light sensor",
-    "$31.99"
-   ],
-   "specs": {
-    "radar": "24 GHz mmWave",
-    "power": "3 AA batteries",
-    "extras": "Adjustable sensitivity",
-    "hub": "Zigbee hub"
-   },
-   "features": {
-    "zones": false,
-    "light": false,
-    "open_zigbee": true,
-    "battery": true
-   },
-   "image": "https://m.media-amazon.com/images/I/41mrCZAvV7L._AC_SL1500_.jpg",
-   "amazon_url": "https://www.amazon.com/dp/B0GWM6YVQL?tag=themisreviews-20&linkCode=ll1",
-   "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0GWM6YVQL"
-  },
-  {
-   "rank": 9,
    "asin": "B0H5CLBGWV",
    "name": "Zigbee Human Presence Sensor, Battery-Powered, Zigbee Hub Required",
    "brand": "Blindsmart",
@@ -574,7 +521,7 @@
    "page_url": "https://themisreviews.com/zigbee-presence-sensors.html#B0H5CLBGWV"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "asin": "B0GYJ3LQ5W",
    "name": "Zigbee Human Presence Sensor, Millimeter Wave Radar, Detects Stationary People, Works with Home Assistant, SmartThings, Hubitat or Echo",
    "brand": "PersianCat",
@@ -646,7 +593,8 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Prices, ratings, and review counts refreshed from Amazon."
+    "Prices, ratings, and review counts refreshed from Amazon.",
+    "Dropped THIRDREALITY Presence Sensor R2."
    ]
   },
   {

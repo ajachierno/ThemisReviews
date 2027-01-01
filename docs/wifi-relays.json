@@ -53,7 +53,7 @@
     "name": "SONOFF MINI-D (Matter)",
     "price": 14.9,
     "rating": 4.7,
-    "reviews_count": 1304,
+    "reviews_count": 1310,
     "reason": "A small Matter dry-contact relay for boilers, garage door openers, and access control, for $14.90.",
     "amazon_url": "https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1"
    },
@@ -63,7 +63,7 @@
     "name": "Shelly 1PM Mini Gen4 (2-pack)",
     "price": 54.86,
     "rating": 4.6,
-    "reviews_count": 538,
+    "reviews_count": 547,
     "reason": "Two small metered relays to track what lights and gadgets use.",
     "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1"
    },
@@ -94,7 +94,7 @@
    "asin": "B0DGXMZ9GD",
    "name": "SONOFF MINI-D (Matter)",
    "price": 14.9,
-   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,304 reviews, $14.90.",
+   "why": "Highest score (85) among the cheapest third of picks (up to $14.90 each): 4.7 stars from 1,310 reviews, $14.90.",
    "amazon_url": "https://www.amazon.com/dp/B0DGXMZ9GD?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -102,7 +102,7 @@
    "asin": "B0F9LJYSQS",
    "name": "Shelly 1PM Mini Gen4 (2-pack)",
    "price": 54.86,
-   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 538 reviews, $54.86.",
+   "why": "Highest score of the picks that fit this award (84): 4.6 stars from 547 reviews, $54.86.",
    "amazon_url": "https://www.amazon.com/dp/B0F9LJYSQS?tag=themisreviews-20&linkCode=ll1"
   },
   {
@@ -182,7 +182,7 @@
    "price": 14.9,
    "currency": "USD",
    "rating": 4.7,
-   "reviews_count": 1304,
+   "reviews_count": 1310,
    "score": 85,
    "awards": [
     "Best Budget"
@@ -208,7 +208,7 @@
     "Matter, so it works with Apple Home, Google, Alexa, SmartThings, and Home Assistant",
     "Normally open and normally closed outputs",
     "Takes AC or DC input",
-    "4.7 stars from 1,304 reviews"
+    "4.7 stars from 1,310 reviews"
    ],
    "cons": [
     "Outputs aren't for AC loads; DC motors and valves up to 8 W only",
@@ -270,7 +270,7 @@
    "cons": [
     "Sold by a reseller",
     "No power metering",
-    "No Zigbee or Matter; the Gen4 models add both"
+    "No Zigbee; the Gen4 models add it"
    ],
    "specs": {
     "channels": "1",
@@ -297,7 +297,7 @@
    "price": 54.86,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 538,
+   "reviews_count": 547,
    "score": 84,
    "awards": [
     "Best With Power Metering"
@@ -317,7 +317,7 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "400+ bought in past month",
+   "bought_last_month": "200+ bought in past month",
    "verdict": "Two small metered relays to track what lights and gadgets use.",
    "pros": [
     "Power metering",
@@ -354,7 +354,7 @@
    "price": 21.9,
    "currency": "USD",
    "rating": 4.5,
-   "reviews_count": 362,
+   "reviews_count": 366,
    "score": 83,
    "awards": [],
    "works_with": [
@@ -378,7 +378,7 @@
    "cons": [
     "DC power only",
     "Smart Life app",
-    "Only 362 reviews"
+    "Only 366 reviews"
    ],
    "specs": {
     "channels": "4",
@@ -404,9 +404,9 @@
    "model": "Plus Uni",
    "price": 19.99,
    "currency": "USD",
-   "rating": 4.3,
-   "reviews_count": 714,
-   "score": 81,
+   "rating": 4.4,
+   "reviews_count": 726,
+   "score": 82,
    "awards": [],
    "works_with": [
     "Home Assistant",
@@ -420,12 +420,12 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "600+ bought in past month",
+   "bought_last_month": "400+ bought in past month",
    "verdict": "A tiny low-voltage module that turns buttons and old gadgets smart.",
    "pros": [
     "$19.99",
     "Names Alexa, Google, SmartThings, and Home Assistant",
-    "600+ bought in the past month"
+    "400+ bought in the past month"
    ],
    "cons": [
     "Low-voltage systems only",
@@ -456,9 +456,9 @@
    "model": "USB/DC Wi-Fi relay",
    "price": 12.99,
    "currency": "USD",
-   "rating": 4.4,
-   "reviews_count": 201,
-   "score": 76,
+   "rating": 4.3,
+   "reviews_count": 202,
+   "score": 75,
    "awards": [],
    "works_with": [
     "Amazon Alexa",
@@ -480,7 +480,7 @@
    "cons": [
     "Low voltage only",
     "Unknown brand",
-    "Only 201 reviews"
+    "Only 202 reviews"
    ],
    "specs": {
     "channels": "1",
@@ -507,7 +507,7 @@
    "price": 39.99,
    "currency": "USD",
    "rating": 4.6,
-   "reviews_count": 3025,
+   "reviews_count": 3089,
    "score": 71,
    "awards": [],
    "works_with": [
@@ -520,13 +520,13 @@
     "hub": true,
     "subscription": true
    },
-   "bought_last_month": "100+ bought in past month",
+   "bought_last_month": "50+ bought in past month",
    "verdict": "Four tiny 10 A Wi-Fi relays for $39.99, about $10 each, to put existing wall switches on an app.",
    "pros": [
     "About $10 per relay",
     "Detach relay mode keeps smart bulbs powered",
     "Takes momentary, latching, and SPDT wall switches",
-    "4.6 stars from 3,025 reviews"
+    "4.6 stars from 3,089 reviews"
    ],
    "cons": [
     "No Matter; eWeLink app with Alexa and Google",

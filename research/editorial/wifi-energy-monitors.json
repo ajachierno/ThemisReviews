@@ -216,7 +216,7 @@
         "Usage-spike alerts"
       ],
       "cons": [
-        "Only 54 reviews",
+        "Only 55 reviews",
         "Circuit sensors aren't detailed",
         "$159.98"
       ]
@@ -316,7 +316,8 @@
         "$225.58",
         "Cloud only"
       ]
-    }
+    },
+    {"asin": "B0CTTSC7DR", "name": "Siemens Inhab Smart Home Energy Monitor INHEM1216, 16 x 50 A Circuit Sensors, 2 x 200 A Mains, UL Listed", "brand": "Siemens", "model": "Inhab with 16 circuit sensors", "systems": [], "systems_label": "Inhab app", "specs": {"sensors": "16 x 50 A, plus 2 x 200 A mains", "local": "Not stated in bullets", "solar": "Yes, net metering and excess solar management", "cert": "UL listed (US and Canada)"}, "features": {"circuits": true, "local": false, "solar": true, "ul": true}, "verdict": "A 16-circuit monitor from a breaker-panel brand, with alerts and time-of-use controls in its app.", "pros": ["16 circuit sensors included", "UL listed in the US and Canada", "Net metering and peak demand management", "Sold by Amazon"], "cons": ["$227.59, $27.60 more than the 16-sensor Emporia", "Only 83 reviews", "Home Assistant isn't mentioned in the listing"]}
   ],
   "avoid": []
 }
