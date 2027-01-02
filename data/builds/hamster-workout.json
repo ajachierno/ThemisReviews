@@ -1,0 +1,60 @@
+{
+ "slug": "hamster-workout",
+ "title": "Hank's Outsourced Workout",
+ "platform": "Homey",
+ "checked": "2027-01-01",
+ "hook": "Hank the hamster's New Year's resolution is a workout every day. It doesn't say whose. One tap on a remote and a motor does his wheel for him, then the curtains open on a doughnut. It takes $237.45 of smart home gear (plus a Homey Pro) to skip one workout.",
+ "extra": "Props not included: one giant exercise wheel, one small motor and belt, one weight, one winner's podium, one doughnut, one hamster.",
+ "total": 237.45,
+ "devices": [
+  {
+   "label": "Philips Hue Dimmer",
+   "role": "trigger",
+   "price": 27.98,
+   "asin": "B08W8GLPD5",
+   "review": "zigbee-buttons"
+  },
+  {
+   "label": "THIRDREALITY Plug Gen3",
+   "role": "action",
+   "price": 13.49,
+   "asin": "B0G4VZB6NC",
+   "review": "zigbee-smart-plugs"
+  },
+  {
+   "label": "THIRDREALITY Vibration Sensor",
+   "role": "trigger",
+   "price": 15.99,
+   "asin": "B0C9DP249C",
+   "review": "zigbee-vibration-sensors"
+  },
+  {
+   "label": "SwitchBot Curtain",
+   "role": "payoff",
+   "price": 179.99,
+   "asin": "B0FKH3PQT1",
+   "review": "wifi-curtain-openers"
+  }
+ ],
+ "needs": [
+  "a Homey Pro with Zigbee (the 2026 model was $449.00 on Amazon on 2027-01-01)",
+  "the community app \"Philips Hue, without the bridge\" in Homey for the dimmer. It pairs straight to Homey Pro over Zigbee, so no Hue Bridge. The Amazon title says it requires a bridge; here Homey Pro does that job",
+  "the official Third Reality app in Homey for the plug and the vibration sensor (both Zigbee)",
+  "the official SwitchBot app in Homey for the curtains, through the Hub Mini that comes in the 2-pack. These are the rod version, so they need a curtain rod, not a track"
+ ],
+ "rules": [
+  "Flow 1. When: the Hue dimmer's Button On/Off (pressed). Then: turn on the THIRDREALITY plug (the motor is plugged into it).",
+  "Flow 2 (Advanced Flow). When: the vibration sensor's generic alarm turned on. And: the plug is turned on. Delay 5 seconds. Then: turn off the plug and open the SwitchBot curtains."
+ ],
+ "caveats": [
+  "The \"plug is turned on\" check in the Flow that stops the wheel keeps it from running again if the wheel is still shaking the sensor after the plug goes off.",
+  "ThirdReality doesn't publish how hard a shake the sensor needs. Use the highest of its four sensitivity levels, mount it on wood or plastic instead of metal, and test it. Its siren switch is under the battery cover; turn it off.",
+  "If your two SwitchBot motors show up in Homey as separate devices, add an Open card for each.",
+  "The plug is rated 15 A at 100 to 120 V and has no published motor rating, so use a small motor and check its label.",
+  "The dumbbell taped to the wheel is a cartoon. On a real one it could fly off: bolt on a small weight, run it slowly, cover the belt, and keep hands, hair, children and pets away. Never run it with an animal inside. Unplug the motor before you touch it.",
+  "Add a separate Flow that turns the plug off after a minute, so the sensor isn't the only thing that stops the wheel.",
+  "We did not test this exact set of devices together."
+ ],
+ "timing": "The 5 second wait in the video is the one in the Flow and plays in real time. The curtains are sped up.",
+ "video": "https://www.youtube.com/shorts/UcxSkITqbKw"
+}
